@@ -229,17 +229,21 @@ jobs:
                && grep -Fq 'Mūlamadhyamakakārikā with Candrakīrti’s Commentary</a></li>' /tmp/vd-subject-home.html \
                && grep -Fq 'Buddhism' /tmp/vd-subject-home.html \
               && grep -Fq 'Varṇa and Social Topics' /tmp/vd-subject-home.html \
-              && grep -Fq 'Prasthānatrayī · Vedānta' /tmp/vd-subject-home.html \
-              && grep -Fq 'Mahāpurāṇas' /tmp/vd-subject-home.html \
-              && grep -Fq 'Smṛti · Dharmaśāstra Authorities' /tmp/vd-subject-home.html \
+              && grep -Fq 'Prasthānatrayī — Vedānta' /tmp/vd-subject-home.html \
+              && grep -Fq 'Purāṇas' /tmp/vd-subject-home.html \
+              && grep -Fq 'Smṛtis' /tmp/vd-subject-home.html \
+              && grep -Fq 'Upaniṣads (13)' /tmp/vd-subject-home.html \
+              && grep -Fq 'Devībhāgavata Purāṇa' /tmp/vd-subject-home.html \
+              && grep -Fq 'Brahmasaṃbhava' /tmp/vd-subject-home.html \
               && grep -Fq 'Advaita Darśana' /tmp/vd-subject-home.html \
-              && grep -Fq 'Articles on Hindu Topics' /tmp/vd-subject-home.html \
+              && grep -Fq 'Articles on Various Hindu Topics' /tmp/vd-subject-home.html \
               && grep -Fq 'History &amp; Indology' /tmp/vd-subject-home.html \
-              && grep -Fq 'Matsya Purāṇa 53.11–56' /tmp/vd-subject-home.html \
-              && grep -Fq 'Vāyu (53.18)' /tmp/vd-subject-home.html \
-              && grep -Fq 'Yājñavalkya Smṛti 1.4–5' /tmp/vd-subject-home.html \
+              && ! grep -Fq 'Browse foundational texts, living traditions, and research.' /tmp/vd-subject-home.html \
+              && ! grep -Fq 'This expanded selection follows Hume' /tmp/vd-subject-home.html \
+              && ! grep -Fq 'Matsya Purāṇa 53.11–56' /tmp/vd-subject-home.html \
+              && ! grep -Fq 'Thirty Sanskrit and English treatises and stotrams.' /tmp/vd-subject-home.html \
               && grep -Fq 'library-catalog-home' /tmp/vd-subject-home.html \
-              && grep -Fq 'home-library.css?v=20261228-library-catalog-grid-1' /tmp/vd-subject-home.html \
+              && grep -Fq 'home-library.css?v=20261228-library-catalog-grid-2' /tmp/vd-subject-home.html \
               && grep -Fq 'class="hp-mobile-home-bar"' /tmp/vd-subject-home.html \
               && ! grep -Fq 'vd-docs-sidebar' /tmp/vd-subject-home.html \
               && ! grep -Fq 'vd-mobile-library' /tmp/vd-subject-home.html \

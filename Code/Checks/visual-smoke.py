@@ -94,7 +94,7 @@ def run() -> None:
                 assert "Vivekadrishti" in page.title(), page.title()
                 assert page.locator(".hp-home-title-iast").count() == 0
                 assert page.locator(".hp-home-title").inner_text().strip() == "Library"
-                assert page.locator(".hp-home-intro").count() == 1
+                assert page.locator(".hp-home-intro").count() == 0
                 assert page.locator(".hp-home-index").count() == 0
                 assert page.locator(".site-footer").count() == 0
                 home_text = page.locator(".hp-home").inner_text().lower()
@@ -124,26 +124,22 @@ def run() -> None:
                 assert header.locator(".vd-search-form:visible").count() == 1, "Homepage search is missing"
                 panels = page.locator(".vd-topic-directory .hp-column > .hp-panel")
                 assert panels.count() == 9
-                expected_subjects = {"Varṇa and Social Topics", "Prasthānatrayī · Vedānta", "Itihāsas", "Mahāpurāṇas", "Smṛti · Dharmaśāstra Authorities", "Advaita Darśana", "Buddhism", "Articles on Hindu Topics", "History & Indology"}
+                expected_subjects = {"Varṇa and Social Topics", "Prasthānatrayī — Vedānta", "Itihāsas", "Purāṇas", "Smṛtis", "Advaita Darśana", "Buddhism", "Articles on Various Hindu Topics", "History & Indology"}
                 assert set(panels.locator(".hp-section-en").all_text_contents()) == expected_subjects
                 advaita_home_link = page.locator("#advaita .hp-link-list a")
                 assert advaita_home_link.count() == 1
                 assert advaita_home_link.get_attribute("href") == "/advaita/pages/advaita-treatises-and-stotrams/"
-                assert advaita_home_link.inner_text().strip() == "Browse the collection"
-                assert page.locator("#advaita .library-catalog-note").inner_text().strip() == "Thirty Sanskrit and English treatises and stotrams."
+                assert advaita_home_link.inner_text().strip() == "Advaita treatises and stotrams"
+                assert page.locator(".library-catalog-note, .library-source-links, .hp-link-desc, .hp-home-intro").count() == 0
                 assert page.locator(".hp-home a[href='/advaita/articles/scripture/']").count() == 0
                 assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
                 assert page.locator(".hp-home a[href='/advaita/pages/introduction-to-eastern-philosophy/']").count() == 0
                 assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
-                assert page.locator("#buddhism .hp-link-desc").count() == 0
-                assert page.locator(".hp-link-list a").count() == 75
-                assert page.locator(".hp-home a").count() == 80
+                assert page.locator(".hp-link-list a").count() == 94
+                assert page.locator(".hp-home a").count() == 94
                 assert page.locator("#upanishads .hp-link-list li").count() == 13
-                assert page.locator("#puranas .catalog-purana-list li").count() == 18
-                assert page.locator("#puranas .catalog-variant-list li").count() == 2
-                assert page.locator("#smritis .catalog-smriti-list li").count() == 20
-                assert page.locator("#puranas .library-source-links a[href^='https://gretil.sub.uni-goettingen.de/']").count() == 2
-                assert page.locator("#smritis .library-source-links a[href^='https://gretil.sub.uni-goettingen.de/']").count() == 1
+                assert page.locator("#puranas .catalog-purana-list li").count() == 20
+                assert page.locator("#smritis .catalog-smriti-list li").count() == 39
                 assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
                 assert page.locator("#dharma a[href='/advaita/articles/hinduism-on-women/']").count() == 1
                 assert page.locator("#dharma a[href='/advaita/articles/varna-vicara/']").count() == 1
@@ -151,6 +147,8 @@ def run() -> None:
                 assert page.locator("#hindu-articles a[href='/advaita/articles/practical-guide-to-learning-sanskrit/']").count() == 1
                 assert page.locator("#gita a[href='/advaita/pages/bhagavad-gita/']").count() == 1
                 assert page.locator("#itihasa a[href^='https://en.wikipedia.org/']").count() == 2
+                assert page.locator("#puranas .catalog-purana-list a").first.evaluate("(el)=>getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
+                assert page.locator("#smritis .catalog-smriti-list a").first.evaluate("(el)=>getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
                 assert page.locator("body.library-catalog-home").count() == 1
                 desktop_metrics = page.evaluate("""() => ({
                     width: document.body.getBoundingClientRect().width,
@@ -161,11 +159,11 @@ def run() -> None:
                 assert desktop_metrics["width"] > 1200, desktop_metrics
                 assert len(desktop_metrics["columns"].split()) == 2, desktop_metrics
                 assert desktop_metrics["scrollWidth"] <= desktop_metrics["innerWidth"] + 2, desktop_metrics
-                report["home"] = {"categories": 9, "linked_entries": 75, "source_links": 5, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
+                report["home"] = {"categories": 9, "linked_entries": 94, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
                 page.screenshot(path=str(OUT / "home.png"))
                 page.set_viewport_size({"width": 1024, "height": 900})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Tablet homepage overflows horizontally"
-                assert page.locator("#puranas .catalog-purana-list a").count() == 18
+                assert page.locator("#puranas .catalog-purana-list a").count() == 20
                 report["home_tablet"] = {"columns": page.locator(".library-catalog-grid").evaluate("el => getComputedStyle(el).gridTemplateColumns"), "horizontal_overflow": False}
                 page.set_viewport_size({"width": 390, "height": 844})
                 page.reload(wait_until="domcontentloaded")
