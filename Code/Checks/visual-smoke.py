@@ -129,7 +129,7 @@ def run() -> None:
                 advaita_home_link = page.locator("#advaita .hp-link-list a")
                 assert advaita_home_link.count() == 1
                 assert advaita_home_link.get_attribute("href") == "/advaita/pages/advaita-treatises-and-stotrams/"
-                assert advaita_home_link.inner_text().strip() == "Advaita treatises and stotrams"
+                assert advaita_home_link.text_content().strip() == "Advaita treatises and stotrams"
                 assert page.locator(".library-catalog-note, .library-source-links, .hp-link-desc, .hp-home-intro").count() == 0
                 assert page.locator(".hp-home a[href='/advaita/articles/scripture/']").count() == 0
                 assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
@@ -140,6 +140,11 @@ def run() -> None:
                 assert page.locator("#upanishads .hp-link-list li").count() == 13
                 assert page.locator("#puranas .catalog-purana-list li").count() == 20
                 assert page.locator("#smritis .catalog-smriti-list li").count() == 39
+                hidden_sections = page.locator("#advaita, #buddhism, #hindu-articles, #indology")
+                assert hidden_sections.count() == 4
+                assert hidden_sections.evaluate_all("nodes => nodes.every(node => node.hidden && getComputedStyle(node).display === 'none')")
+                assert page.locator(".vd-topic-directory .hp-panel:visible").count() == 5
+                assert page.locator(".hp-home a:visible").count() == 80
                 assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
                 assert page.locator("#dharma a[href='/advaita/articles/hinduism-on-women/']").count() == 1
                 assert page.locator("#dharma a[href='/advaita/articles/varna-vicara/']").count() == 1
@@ -155,15 +160,17 @@ def run() -> None:
                     display: getComputedStyle(document.querySelector('.library-catalog-grid')).display,
                     puranaColumns: getComputedStyle(document.querySelector('.catalog-purana-list')).columnCount,
                     smritiColumns: getComputedStyle(document.querySelector('.catalog-smriti-list')).columnCount,
+                    upanishadColumns: getComputedStyle(document.querySelector('.catalog-upanishad-list')).columnCount,
                     scrollWidth: document.documentElement.scrollWidth,
                     innerWidth: innerWidth
                 })""")
-                assert 1000 <= desktop_metrics["width"] <= 1200, desktop_metrics
+                assert 900 <= desktop_metrics["width"] <= 1000, desktop_metrics
                 assert desktop_metrics["display"] == "block", desktop_metrics
-                assert desktop_metrics["puranaColumns"] == "4", desktop_metrics
-                assert desktop_metrics["smritiColumns"] == "4", desktop_metrics
+                assert desktop_metrics["puranaColumns"] == "3", desktop_metrics
+                assert desktop_metrics["smritiColumns"] == "3", desktop_metrics
+                assert desktop_metrics["upanishadColumns"] == "2", desktop_metrics
                 assert desktop_metrics["scrollWidth"] <= desktop_metrics["innerWidth"] + 2, desktop_metrics
-                report["home"] = {"categories": 9, "linked_entries": 94, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
+                report["home"] = {"categories": 5, "linked_entries": 80, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
                 page.screenshot(path=str(OUT / "home.png"))
                 page.set_viewport_size({"width": 1024, "height": 900})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Tablet homepage overflows horizontally"
