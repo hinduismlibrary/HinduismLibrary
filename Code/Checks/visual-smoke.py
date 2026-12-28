@@ -152,19 +152,24 @@ def run() -> None:
                 assert page.locator("body.library-catalog-home").count() == 1
                 desktop_metrics = page.evaluate("""() => ({
                     width: document.body.getBoundingClientRect().width,
-                    columns: getComputedStyle(document.querySelector('.library-catalog-grid')).gridTemplateColumns,
+                    display: getComputedStyle(document.querySelector('.library-catalog-grid')).display,
+                    puranaColumns: getComputedStyle(document.querySelector('.catalog-purana-list')).columnCount,
+                    smritiColumns: getComputedStyle(document.querySelector('.catalog-smriti-list')).columnCount,
                     scrollWidth: document.documentElement.scrollWidth,
                     innerWidth: innerWidth
                 })""")
-                assert desktop_metrics["width"] > 1200, desktop_metrics
-                assert len(desktop_metrics["columns"].split()) == 2, desktop_metrics
+                assert 1000 <= desktop_metrics["width"] <= 1200, desktop_metrics
+                assert desktop_metrics["display"] == "block", desktop_metrics
+                assert desktop_metrics["puranaColumns"] == "4", desktop_metrics
+                assert desktop_metrics["smritiColumns"] == "4", desktop_metrics
                 assert desktop_metrics["scrollWidth"] <= desktop_metrics["innerWidth"] + 2, desktop_metrics
                 report["home"] = {"categories": 9, "linked_entries": 94, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
                 page.screenshot(path=str(OUT / "home.png"))
                 page.set_viewport_size({"width": 1024, "height": 900})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Tablet homepage overflows horizontally"
                 assert page.locator("#puranas .catalog-purana-list a").count() == 20
-                report["home_tablet"] = {"columns": page.locator(".library-catalog-grid").evaluate("el => getComputedStyle(el).gridTemplateColumns"), "horizontal_overflow": False}
+                report["home_tablet"] = {"purana_columns": page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).columnCount"), "horizontal_overflow": False}
+                assert page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).columnCount") == "3"
                 page.set_viewport_size({"width": 390, "height": 844})
                 page.reload(wait_until="domcontentloaded")
                 page.wait_for_function("""() => {
@@ -177,7 +182,7 @@ def run() -> None:
                 assert page.locator("body > header.vd-global-header:visible").count() == 0, "Desktop header should be hidden on mobile"
                 assert page.locator(".vd-docs-sidebar:visible, .side-toc:visible, [data-page-toc]:visible").count() == 0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Mobile homepage overflows horizontally"
-                assert len(page.locator(".library-catalog-grid").evaluate("el => getComputedStyle(el).gridTemplateColumns").split()) == 1
+                assert page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).columnCount") == "1"
                 report["home_mobile"] = {"brand": "visible", "search": "visible", "contents_sidebar": "absent", "horizontal_overflow": False}
                 page.emulate_media(color_scheme="light")
 

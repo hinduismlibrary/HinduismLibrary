@@ -636,11 +636,11 @@ body#home-directory.home-page #cantos .bhagavatam-chapter-list a:focus-visible {
 }
 
 
-/* The homepage keeps the site's plain linked lists and uses the wider page area. */
+/* The homepage keeps its plain linked lists while using the page width evenly. */
 body#home-directory.home-page.library-catalog-home {
   width: 100% !important;
-  max-width: 84rem !important;
-  padding: 0 1.5rem 3rem !important;
+  max-width: 70rem !important;
+  padding: 0 1.25rem 2.5rem !important;
 }
 
 body#home-directory.home-page.library-catalog-home .hp-home {
@@ -649,44 +649,26 @@ body#home-directory.home-page.library-catalog-home .hp-home {
 }
 
 body#home-directory.home-page.library-catalog-home .hp-home-header {
-  margin-bottom: .35rem !important;
+  margin-bottom: .5rem !important;
 }
 
 body#home-directory.home-page.library-catalog-home .hp-directory.library-catalog-grid {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  align-items: start !important;
-  column-gap: 3rem !important;
-  row-gap: 0 !important;
-}
-
-body#home-directory.home-page.library-catalog-home .hp-column {
-  display: contents !important;
+  display: block !important;
+  width: 100% !important;
 }
 
 body#home-directory.home-page.library-catalog-home .hp-panel {
-  box-sizing: border-box !important;
   min-width: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-}
-
-body#home-directory.home-page.library-catalog-home .hp-panel.library-wide {
-  grid-column: 1 / -1 !important;
 }
 
 body#home-directory.home-page.library-catalog-home .hp-section-title {
-  margin: 1.35em 0 .4em !important;
+  margin: 1.15em 0 .35em !important;
   font-size: 1.1rem !important;
   line-height: 1.3 !important;
 }
 
 body#home-directory.home-page.library-catalog-home #dharma .hp-section-title {
-  margin-top: .7em !important;
+  margin-top: .45em !important;
 }
 
 body#home-directory.home-page.library-catalog-home .hp-subsection-title {
@@ -698,7 +680,7 @@ body#home-directory.home-page.library-catalog-home .hp-subsection-title {
 body#home-directory.home-page.library-catalog-home .library-subgrid {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 0 2rem !important;
+  column-gap: 2rem !important;
 }
 
 body#home-directory.home-page.library-catalog-home .library-subpanel {
@@ -710,30 +692,38 @@ body#home-directory.home-page.library-catalog-home .library-subpanel-wide {
 }
 
 body#home-directory.home-page.library-catalog-home .catalog-grid-list {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: .15rem 1rem !important;
+  display: block !important;
+  columns: 4 !important;
+  column-gap: 2rem !important;
   margin-bottom: .7em !important;
 }
 
 body#home-directory.home-page.library-catalog-home .catalog-grid-list li {
-  min-width: 0 !important;
-  align-self: start !important;
+  break-inside: avoid-column !important;
   line-height: 1.45 !important;
 }
 
 body#home-directory.home-page.library-catalog-home .catalog-upanishad-list {
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  columns: 3 !important;
+}
+
+body#home-directory.home-page.library-catalog-home :is(#dharma, #itihasa, #hindu-articles, #indology) .hp-link-list {
+  columns: 2 !important;
+  column-gap: 2rem !important;
+}
+
+body#home-directory.home-page.library-catalog-home .hp-link-list li {
+  break-inside: avoid-column !important;
 }
 
 body#home-directory.home-page.library-catalog-home .hp-link-list a {
   text-underline-offset: 2px !important;
 }
 
-@media (max-width: 1040px) {
-  body#home-directory.home-page.library-catalog-home .catalog-grid-list,
-  body#home-directory.home-page.library-catalog-home .catalog-upanishad-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+@media (max-width: 1050px) {
+  body#home-directory.home-page.library-catalog-home .catalog-grid-list {
+    columns: 3 !important;
+    column-gap: 1.5rem !important;
   }
 }
 
@@ -743,24 +733,25 @@ body#home-directory.home-page.library-catalog-home .hp-link-list a {
     padding: 0 1rem 2rem !important;
   }
 
-  body#home-directory.home-page.library-catalog-home .hp-directory.library-catalog-grid {
+  body#home-directory.home-page.library-catalog-home .library-subgrid {
     grid-template-columns: minmax(0, 1fr) !important;
     column-gap: 0 !important;
   }
 
-  body#home-directory.home-page.library-catalog-home .hp-panel.library-wide,
   body#home-directory.home-page.library-catalog-home .library-subpanel-wide {
     grid-column: 1 !important;
   }
 
-  body#home-directory.home-page.library-catalog-home .library-subgrid {
-    grid-template-columns: minmax(0, 1fr) !important;
+  body#home-directory.home-page.library-catalog-home .catalog-grid-list,
+  body#home-directory.home-page.library-catalog-home :is(#dharma, #itihasa, #hindu-articles, #indology) .hp-link-list {
+    columns: 2 !important;
+    column-gap: 1.25rem !important;
   }
 }
 
-@media (max-width: 420px) {
+@media (max-width: 460px) {
   body#home-directory.home-page.library-catalog-home .catalog-grid-list,
-  body#home-directory.home-page.library-catalog-home .catalog-upanishad-list {
-    grid-template-columns: minmax(0, 1fr) !important;
+  body#home-directory.home-page.library-catalog-home :is(#dharma, #itihasa, #hindu-articles, #indology) .hp-link-list {
+    columns: 1 !important;
   }
 }

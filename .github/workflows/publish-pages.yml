@@ -243,7 +243,7 @@ jobs:
               && ! grep -Fq 'Matsya Purāṇa 53.11–56' /tmp/vd-subject-home.html \
               && ! grep -Fq 'Thirty Sanskrit and English treatises and stotrams.' /tmp/vd-subject-home.html \
               && grep -Fq 'library-catalog-home' /tmp/vd-subject-home.html \
-              && grep -Fq 'home-library.css?v=20261228-library-catalog-grid-2' /tmp/vd-subject-home.html \
+              && grep -Fq 'home-library.css?v=20261228-library-catalog-balanced-1' /tmp/vd-subject-home.html \
               && grep -Fq 'class="hp-mobile-home-bar"' /tmp/vd-subject-home.html \
               && ! grep -Fq 'vd-docs-sidebar' /tmp/vd-subject-home.html \
               && ! grep -Fq 'vd-mobile-library' /tmp/vd-subject-home.html \
