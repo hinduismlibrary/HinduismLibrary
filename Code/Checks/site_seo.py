@@ -249,7 +249,7 @@ def is_full_document(content: str) -> bool:
 # Curated search intent for major entry pages; spelling is deliberately accessible
 # to English-language searchers while the original IAST/Sanskrit remains in the text.
 CURATED_SEO = {
-    "index.html": ("Hindu Scriptures, Dharma & Philosophy | Vivekadrishti", "Explore Hindu scriptures in Sanskrit and English, Bhagavad Gita, Puranas, Advaita Vedanta, scriptural studies of dharma, and Sanskrit learning resources."),
+    "index.html": ("Hindu Scriptures, Dharma & Philosophy | Vivekadrishti", "Explore the Prasthanatrayi, Itihasas, Puranas, Smriti traditions, Advaita Vedanta, Buddhism, Hindu studies, and Indology at Vivekadrishti."),
     "articles/hinduism-on-women/index.html": ("Women in Hinduism: Marriage, Rights and Stri Dharma", "Explore Hindu scriptural teachings on women, marriage, remarriage, inheritance, education, religious practice and moksha, with Sanskrit sources."),
     "articles/varna-vicara/index.html": ("Varna in Hinduism: Birth, Qualities and Karma", "A textual inquiry into the Hindu varna system, birth, guna and karma, with Sanskrit citations and analysis of competing scriptural interpretations."),
     "articles/a-shashtric-lens-of-varna-part-one/index.html": ("Varna System in Hindu Scriptures: A Shastric Study", "Study the varna system through Hindu scriptures, including birth, qualities, changes in varna and traditional interpretations in Sadvarnarthaprakashini."),
