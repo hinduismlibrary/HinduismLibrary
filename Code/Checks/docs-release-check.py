@@ -138,44 +138,40 @@ def main():
                     assert sidebar.count() == 0, route
                     if not route:
                         home_groups = page.locator(".vd-topic-directory .hp-panel")
-                        expected_home_titles = ["Varna and Social Topics", "Other Topics", "Scriptures", "Advaita treatises and stotrams", "Buddhism", "History & Indology"]
-                        assert home_groups.count() == 6
+                        expected_home_titles = ["Varṇa and Social Topics", "Prasthānatrayī · Vedānta", "Itihāsas", "Mahāpurāṇas", "Smṛti · Dharmaśāstra Authorities", "Advaita Darśana", "Buddhism", "Articles on Hindu Topics", "History & Indology"]
+                        assert home_groups.count() == 9
                         home_titles = home_groups.locator(".hp-section-en").all_text_contents()
                         assert home_titles == expected_home_titles, home_titles
                         advaita_home_link = page.locator("#advaita .hp-link-list a")
                         assert advaita_home_link.count() == 1
                         assert advaita_home_link.get_attribute("href") == "/advaita/pages/advaita-treatises-and-stotrams/"
                         assert advaita_home_link.inner_text().strip() == "Browse the collection"
-                        assert page.locator("#advaita .hp-link-desc").inner_text().strip() == ", with 30 Sanskrit and English treatises and stotrams."
+                        assert page.locator("#advaita .library-catalog-note").inner_text().strip() == "Thirty Sanskrit and English treatises and stotrams."
                         home_index = page.locator(".hp-home-index")
                         assert home_index.count() == 0
-                        assert page.locator(".hp-home-intro").count() == 0
+                        assert page.locator(".hp-home-intro").inner_text().startswith("Browse foundational texts, living traditions, and research.")
                         assert page.locator(".hp-home a[href='/advaita/articles/scripture/']").count() == 0
-                        assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 0
+                        assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
                         assert page.locator("#buddhism .hp-section-title").count() == 1
                         assert page.locator("#buddhism .hp-section-title").inner_text().strip() == "Buddhism"
                         assert page.locator("#buddhism .hp-link-list li").count() == 1
-                        assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā"]
+                        assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
                         assert page.locator("#buddhism .hp-link-desc").count() == 0
-                        assert page.locator("#buddhism a[href='/advaita/pages/introduction-to-eastern-philosophy/']").count() == 0
-                        assert [home_groups.nth(i).locator(".hp-link-list li").count() for i in range(home_groups.count())] == [3, 2, 3, 1, 1, 3]
-                        assert home_groups.locator(".hp-subsection-title").count() == 0
-                        assert home_groups.locator(".hp-link-desc").count() == 12
+                        assert page.locator("#upanishads .hp-link-list li").count() == 13
+                        assert page.locator("#puranas .catalog-purana-list li").count() == 18
+                        assert page.locator("#puranas .catalog-variant-list li").count() == 2
+                        assert page.locator("#smritis .catalog-smriti-list li").count() == 20
+                        assert page.locator("#smritis .library-source-links a[href^='https://gretil.sub.uni-goettingen.de/']").count() == 1
+                        assert page.locator("#puranas .library-source-links a[href^='https://gretil.sub.uni-goettingen.de/']").count() == 2
+                        assert home_groups.locator(".hp-subsection-title").count() == 4
                         home_links = page.locator(".hp-home .hp-link-list a").evaluate_all("nodes=>nodes.map(a=>a.getAttribute('href'))")
-                        hidden_home_links = {
-                            "/advaita/articles/a-defence-of-the-manusmriti/",
-                            "/advaita/articles/a-vaishnava-lens-on-vishnu-as-the-supreme-deity/",
-                            "/advaita/articles/a-shaiva-lens-on-shiva-as-the-supreme-deity/",
-                            "/advaita/pages/vishnu-purana/",
-                            "/advaita/pages/introduction-to-hinduism/",
-                            "/advaita/articles/a-case-for-the-scriptural-validity-of-the-agamas/",
-                            "/advaita/pages/purana-library/",
-                        }
-                        assert len(home_links) == len(set(home_links)) == 13, home_links
+                        assert len(home_links) == 75, home_links
+                        assert page.locator(".hp-home a").count() == 80
+                        smriti_source = "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/4_dharma/smrti/yajn2_pu.htm"
+                        assert page.locator("#smritis .catalog-smriti-list a").evaluate_all("(nodes, expected) => nodes.every(a => a.href === expected)", smriti_source)
                         assert home_links[0] == "/advaita/articles/varna-vicara/", home_links
-                        assert page.locator(".hp-home .hp-link-desc").count() == 12
-                        assert not (set(home_links) & hidden_home_links), home_links
                         assert page.locator("#documents").count() == 1
+                        assert page.locator("body.library-catalog-home").count() == 1
                     if route == "pages/advaita-treatises-and-stotrams/":
                         assert page.get_by_role("heading", name="Advaita treatises and stotrams", level=1).count() == 1
                         assert page.locator("main .hp-link-list a").count() == 30

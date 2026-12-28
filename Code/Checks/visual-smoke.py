@@ -79,7 +79,7 @@ def run() -> None:
         try:
             with sync_playwright() as playwright:
                 browser = playwright.chromium.launch(headless=True)
-                page = browser.new_page(viewport={"width": 1366, "height": 900})
+                page = browser.new_page(viewport={"width": 1920, "height": 1080})
                 page.emulate_media(color_scheme="dark")
                 browser_errors = []
                 javascript_errors = []
@@ -94,16 +94,17 @@ def run() -> None:
                 assert "Vivekadrishti" in page.title(), page.title()
                 assert page.locator(".hp-home-title-iast").count() == 0
                 assert page.locator(".hp-home-title").inner_text().strip() == "Library"
-                assert page.locator(".hp-home-intro, .hp-home-index").count() == 0
+                assert page.locator(".hp-home-intro").count() == 1
+                assert page.locator(".hp-home-index").count() == 0
                 assert page.locator(".site-footer").count() == 0
                 home_text = page.locator(".hp-home").inner_text().lower()
                 for note in ("reference library for hindu scripture", "verification in progress", "pinned source mirror", "audit log", "translation review is ongoing"):
                     assert note not in home_text, note
                 assert page.locator("a[href='/advaita/pages/introduction-to-hinduism/']").count() == 0
-                assert page.locator("a[href='/advaita/articles/a-case-for-the-scriptural-validity-of-the-agamas/']").count() == 0
-                assert page.locator("a[href='/advaita/articles/a-shaiva-lens-on-shiva-as-the-supreme-deity/']").count() == 0
-                assert page.locator("a[href='/advaita/articles/a-vaishnava-lens-on-vishnu-as-the-supreme-deity/']").count() == 0
-                assert page.locator("a[href='/advaita/articles/a-defence-of-the-manusmriti/']").count() == 0
+                assert page.locator("a[href='/advaita/articles/a-case-for-the-scriptural-validity-of-the-agamas/']").count() == 1
+                assert page.locator("a[href='/advaita/articles/a-shaiva-lens-on-shiva-as-the-supreme-deity/']").count() == 1
+                assert page.locator("a[href='/advaita/articles/a-vaishnava-lens-on-vishnu-as-the-supreme-deity/']").count() == 1
+                assert page.locator("a[href='/advaita/articles/a-defence-of-the-manusmriti/']").count() == 1
                 page.evaluate("() => document.fonts.ready")
                 home_style = page.evaluate("""() => {
                     const body = getComputedStyle(document.body);
@@ -122,30 +123,50 @@ def run() -> None:
                 assert page.locator(".vd-docs-sidebar:visible, .side-toc:visible, [data-page-toc]:visible").count() == 0, "Homepage contents sidebar should be absent"
                 assert header.locator(".vd-search-form:visible").count() == 1, "Homepage search is missing"
                 panels = page.locator(".vd-topic-directory .hp-column > .hp-panel")
-                assert panels.count() == 6
-                expected_subjects = {"Varna and Social Topics", "Other Topics", "Scriptures", "Advaita treatises and stotrams", "Buddhism", "History & Indology"}
+                assert panels.count() == 9
+                expected_subjects = {"Varṇa and Social Topics", "Prasthānatrayī · Vedānta", "Itihāsas", "Mahāpurāṇas", "Smṛti · Dharmaśāstra Authorities", "Advaita Darśana", "Buddhism", "Articles on Hindu Topics", "History & Indology"}
                 assert set(panels.locator(".hp-section-en").all_text_contents()) == expected_subjects
                 advaita_home_link = page.locator("#advaita .hp-link-list a")
                 assert advaita_home_link.count() == 1
-                assert advaita_home_link.get_attribute("href") == "/advaita/books/adi-shankaracharya/"
+                assert advaita_home_link.get_attribute("href") == "/advaita/pages/advaita-treatises-and-stotrams/"
                 assert advaita_home_link.inner_text().strip() == "Browse the collection"
-                assert page.locator("#advaita .hp-link-desc").inner_text().strip() == ", with 30 Sanskrit and English treatises and stotrams."
+                assert page.locator("#advaita .library-catalog-note").inner_text().strip() == "Thirty Sanskrit and English treatises and stotrams."
                 assert page.locator(".hp-home a[href='/advaita/articles/scripture/']").count() == 0
-                assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 0
+                assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
                 assert page.locator(".hp-home a[href='/advaita/pages/introduction-to-eastern-philosophy/']").count() == 0
-                assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā"]
+                assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
                 assert page.locator("#buddhism .hp-link-desc").count() == 0
-                assert page.locator(".hp-link-list a").count() == 13
-                assert page.locator(".hp-link-desc").count() == 12
-                assert panels.locator(".hp-link-list a").count() == 13
-                assert panels.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.closest('#buddhism') ? !a.nextElementSibling?.classList.contains('hp-link-desc') : a.nextElementSibling?.classList.contains('hp-link-desc'))")
+                assert page.locator(".hp-link-list a").count() == 75
+                assert page.locator(".hp-home a").count() == 80
+                assert page.locator("#upanishads .hp-link-list li").count() == 13
+                assert page.locator("#puranas .catalog-purana-list li").count() == 18
+                assert page.locator("#puranas .catalog-variant-list li").count() == 2
+                assert page.locator("#smritis .catalog-smriti-list li").count() == 20
+                assert page.locator("#puranas .library-source-links a[href^='https://gretil.sub.uni-goettingen.de/']").count() == 2
+                assert page.locator("#smritis .library-source-links a[href^='https://gretil.sub.uni-goettingen.de/']").count() == 1
+                assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
                 assert page.locator("#dharma a[href='/advaita/articles/hinduism-on-women/']").count() == 1
                 assert page.locator("#dharma a[href='/advaita/articles/varna-vicara/']").count() == 1
-                assert page.locator("#other-topics a[href='/advaita/articles/meat-eating-in-hinduism-through-the-lens-of-shastra/']").count() == 1
-                assert page.locator("#other-topics a[href='/advaita/articles/practical-guide-to-learning-sanskrit/']").count() == 1
-                assert page.locator("#shastras a").count() == 3
-                report["home"] = {"categories": 6, "documents": 13, "scripture_index": "hidden", "contents_sidebar": "absent", "search_visible": True}
+                assert page.locator("#hindu-articles a[href='/advaita/articles/meat-eating-in-hinduism-through-the-lens-of-shastra/']").count() == 1
+                assert page.locator("#hindu-articles a[href='/advaita/articles/practical-guide-to-learning-sanskrit/']").count() == 1
+                assert page.locator("#gita a[href='/advaita/pages/bhagavad-gita/']").count() == 1
+                assert page.locator("#itihasa a[href^='https://en.wikipedia.org/']").count() == 2
+                assert page.locator("body.library-catalog-home").count() == 1
+                desktop_metrics = page.evaluate("""() => ({
+                    width: document.body.getBoundingClientRect().width,
+                    columns: getComputedStyle(document.querySelector('.library-catalog-grid')).gridTemplateColumns,
+                    scrollWidth: document.documentElement.scrollWidth,
+                    innerWidth: innerWidth
+                })""")
+                assert desktop_metrics["width"] > 1200, desktop_metrics
+                assert len(desktop_metrics["columns"].split()) == 2, desktop_metrics
+                assert desktop_metrics["scrollWidth"] <= desktop_metrics["innerWidth"] + 2, desktop_metrics
+                report["home"] = {"categories": 9, "linked_entries": 75, "source_links": 5, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
                 page.screenshot(path=str(OUT / "home.png"))
+                page.set_viewport_size({"width": 1024, "height": 900})
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Tablet homepage overflows horizontally"
+                assert page.locator("#puranas .catalog-purana-list a").count() == 18
+                report["home_tablet"] = {"columns": page.locator(".library-catalog-grid").evaluate("el => getComputedStyle(el).gridTemplateColumns"), "horizontal_overflow": False}
                 page.set_viewport_size({"width": 390, "height": 844})
                 page.reload(wait_until="domcontentloaded")
                 page.wait_for_function("""() => {
@@ -157,7 +178,9 @@ def run() -> None:
                 assert page.locator(".hp-mobile-home-bar .vd-mobile-search").is_visible(), "Mobile search link is hidden"
                 assert page.locator("body > header.vd-global-header:visible").count() == 0, "Desktop header should be hidden on mobile"
                 assert page.locator(".vd-docs-sidebar:visible, .side-toc:visible, [data-page-toc]:visible").count() == 0
-                report["home_mobile"] = {"brand": "visible", "search": "visible", "contents_sidebar": "absent"}
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Mobile homepage overflows horizontally"
+                assert len(page.locator(".library-catalog-grid").evaluate("el => getComputedStyle(el).gridTemplateColumns").split()) == 1
+                report["home_mobile"] = {"brand": "visible", "search": "visible", "contents_sidebar": "absent", "horizontal_overflow": False}
                 page.emulate_media(color_scheme="light")
 
                 page.set_viewport_size({"width": 1366, "height": 900})
@@ -254,7 +277,7 @@ def run() -> None:
                 assert "Coverage runs through" not in page.locator("body").inner_text()
 
                 page.goto(base, wait_until="domcontentloaded")
-                bhavishya_home_link = page.locator('#shastras a[href="/advaita/pages/bhavishya-purana/"]')
+                bhavishya_home_link = page.locator('#puranas a[href="/advaita/pages/bhavishya-purana/"]')
                 assert bhavishya_home_link.count() == 1
                 bhavishya_home_link.click()
                 expect(page.locator("#brahmaparvan")).to_be_visible()
