@@ -652,6 +652,14 @@ body#home-directory.home-page.library-catalog-home .hp-home-header {
   margin-bottom: .5rem !important;
 }
 
+body#home-directory.home-page.library-catalog-home .library-note {
+  max-width: 52rem !important;
+  margin: .1rem 0 .9rem !important;
+  color: var(--hl-muted) !important;
+  font-size: .9rem !important;
+  line-height: 1.45 !important;
+}
+
 body#home-directory.home-page.library-catalog-home .hp-directory.library-catalog-grid {
   display: block !important;
   width: 100% !important;
@@ -708,6 +716,11 @@ body#home-directory.home-page.library-catalog-home .catalog-grid-list li {
 body#home-directory.home-page.library-catalog-home .catalog-upanishad-list {
   columns: 2 !important;
   column-gap: 2rem !important;
+  margin-bottom: .1em !important;
+}
+
+body#home-directory.home-page.library-catalog-home #itihasa .hp-section-title {
+  margin-top: .4em !important;
 }
 
 body#home-directory.home-page.library-catalog-home .hp-link-list a {
