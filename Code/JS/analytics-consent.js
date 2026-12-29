@@ -64,11 +64,9 @@
       "#vd-analytics-panel p{font:inherit!important;margin:0 0 8px!important;color:inherit!important;text-align:left!important}",
       "#vd-analytics-panel a{color:#5143b7;text-decoration:underline}",
       "#vd-analytics-panel .vd-analytics-actions{display:flex;flex-wrap:wrap;gap:8px}",
-      "#vd-analytics-panel button,#vd-analytics-settings{font:500 13px/1.4 system-ui,sans-serif;min-height:36px;padding:7px 12px;border:1px solid #b9bbc5;border-radius:4px;background:white;color:#343747;cursor:pointer}",
-      "#vd-analytics-panel button:focus-visible,#vd-analytics-settings:focus-visible{outline:2px solid #5143b7;outline-offset:2px}",
-      "#vd-analytics-settings-wrap{margin:12px auto 18px;text-align:center;width:100%;box-sizing:border-box;clear:both}",
-      "#vd-analytics-settings{border:0;background:transparent;text-decoration:underline;color:#626675}",
-      "@media print{#vd-analytics-panel,#vd-analytics-settings-wrap{display:none!important}}"
+      "#vd-analytics-panel button{font:500 13px/1.4 system-ui,sans-serif;min-height:36px;padding:7px 12px;border:1px solid #b9bbc5;border-radius:4px;background:white;color:#343747;cursor:pointer}",
+      "#vd-analytics-panel button:focus-visible{outline:2px solid #5143b7;outline-offset:2px}",
+      "@media print{#vd-analytics-panel{display:none!important}}"
     ].join("\n");
     document.head.appendChild(style);
     const panel = document.createElement("section");
@@ -76,25 +74,11 @@
     panel.setAttribute("aria-label", "Optional website analytics");
     panel.setAttribute("data-pagefind-ignore", "");
     panel.hidden = choice === "allow" || choice === "deny";
-    panel.innerHTML = '<p><strong>Optional analytics</strong> — Allow Google Analytics to measure visits and improve the library? It uses cookies and sends usage data to Google. No advertising features are enabled by this tag. You can decline or change your choice at any time. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a>.</p><div class="vd-analytics-actions"><button type="button" data-choice="deny">Reject analytics</button><button type="button" data-choice="allow">Allow analytics</button></div>';
+    panel.innerHTML = '<p><strong>Optional analytics</strong> — Allow Google Analytics to measure visits and improve the library? It uses cookies and sends usage data to Google. No advertising features are enabled by this tag. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy policy</a>.</p><div class="vd-analytics-actions"><button type="button" data-choice="deny">Reject analytics</button><button type="button" data-choice="allow">Allow analytics</button></div>';
     panel.querySelectorAll("button").forEach(button => button.addEventListener("click", () => choose(button.dataset.choice)));
     const main = document.querySelector("main");
     if (main && main.parentElement) main.parentElement.insertBefore(panel, main);
     else document.body.prepend(panel);
-    const settings = document.createElement("div");
-    settings.id = "vd-analytics-settings-wrap";
-    settings.setAttribute("data-pagefind-ignore", "");
-    const button = document.createElement("button");
-    button.type = "button";
-    button.id = "vd-analytics-settings";
-    button.textContent = "Analytics preferences";
-    button.addEventListener("click", () => {
-      panel.hidden = false;
-      panel.scrollIntoView({ block: "center" });
-      panel.querySelector("button").focus({ preventScroll: true });
-    });
-    settings.appendChild(button);
-    document.body.appendChild(settings);
   }
   if (choice === "allow") start();
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", makeUI, { once: true });

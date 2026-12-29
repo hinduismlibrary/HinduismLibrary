@@ -898,3 +898,55 @@ html body.vd-docs-reader:not(.home-page):not(#home-directory):not(#never-reader)
     display:none!important;
   }
 }
+/* Library edition pages use a wider outline while keeping the shared reader shell. */
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) {
+  width:100%!important;
+  max-width:112rem!important;
+  margin:0 auto!important;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body)>main.site-main {
+  width:100%!important;
+  max-width:none!important;
+  padding:0!important;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .hp-home {
+  width:100%!important;
+  max-width:none!important;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .hp-home-title {
+  text-align:left!important;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-unit-list {
+  display:block!important;
+  columns:auto!important;
+  column-gap:normal!important;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-edition-contents {
+  columns:1!important;
+  column-gap:0!important;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-edition-contents>h2 {
+  column-span:all;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-edition-contents h3 {
+  break-after:avoid-column!important;
+}
+html body.vd-docs-reader.library-edition-page.library-edition-wide-toc:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-edition-contents {
+  columns:2!important;
+  column-gap:2rem!important;
+}
+html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-unit-list li {
+  min-width:0!important;
+  margin:0!important;
+  line-height:1.5!important;
+  break-inside:avoid-column!important;
+}
+@media(max-width:900px){
+  html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) {
+    max-width:none!important;
+  }
+  html body.vd-docs-reader.library-edition-page.library-edition-wide-toc:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-edition-contents {
+    columns:1!important;
+    column-gap:0!important;
+  }
+}

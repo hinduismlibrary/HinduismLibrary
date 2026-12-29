@@ -14,6 +14,8 @@ HERE = Path(__file__).resolve()
 ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
+sys.path.insert(0, str(ROOT / "Code/Maintenance"))
+from library_work_templates import _outline_chapter_count, _sanskrit_outline_label
 
 
 class Page(HTMLParser):
@@ -27,15 +29,44 @@ class Page(HTMLParser):
         self.languages: set[str] = set()
         self.ids: list[str] = []
         self.h1_text: list[str] = []
+        self.unit_link_texts: list[str] = []
+        self.template_title_texts: list[str] = []
+        self.heading_texts: list[str] = []
+        self.anchor_texts: list[str] = []
+        self.body_classes: set[str] = set()
+        self.body_chapter_count = ""
+        self.has_back_link = False
+        self.has_script_name = False
         self._in_h1 = False
+        self._in_unit_link = False
+        self._unit_link_buffer: list[str] = []
+        self._in_template_title = False
+        self._template_title_buffer: list[str] = []
+        self._in_anchor = False
+        self._anchor_buffer: list[str] = []
+        self._heading_tag = ""
+        self._heading_buffer: list[str] = []
         self.feed(source)
 
     def handle_starttag(self, tag: str, attrs):
         values = {key: value or "" for key, value in attrs}
         if tag == "a" and values.get("href"):
             self.links.append(values["href"])
+            self._in_anchor = True
+            self._anchor_buffer = []
             if "library-unit-link" in values.get("class", "").split():
                 self.unit_links.append(values["href"])
+                self._in_unit_link = True
+                self._unit_link_buffer = []
+        if tag == "body":
+            self.body_classes = set(values.get("class", "").split())
+            self.body_chapter_count = values.get("data-chapter-count", "")
+        classes = set(values.get("class", "").split())
+        self.has_back_link = self.has_back_link or "library-back" in classes
+        self.has_script_name = self.has_script_name or "library-script-name" in classes
+        if "library-unit-title" in classes:
+            self._in_template_title = True
+            self._template_title_buffer = []
         if values.get("id"):
             self.ids.append(values["id"])
         classes = set(values.get("class", "").split())
@@ -44,6 +75,9 @@ class Page(HTMLParser):
             self.template_classes.append(classes)
         if tag == "h1":
             self._in_h1 = True
+        if tag in {"h1", "h2", "h3", "h4", "h5", "h6"}:
+            self._heading_tag = tag
+            self._heading_buffer = []
         if values.get("data-template-slot"):
             self.slots.append(values["data-template-slot"])
         if values.get("lang"):
@@ -52,14 +86,34 @@ class Page(HTMLParser):
     def handle_endtag(self, tag: str):
         if tag == "h1":
             self._in_h1 = False
+        if tag == "a" and self._in_unit_link:
+            self.unit_link_texts.append("".join(self._unit_link_buffer).strip())
+            self._in_unit_link = False
+        if tag == "a" and self._in_anchor:
+            self.anchor_texts.append("".join(self._anchor_buffer).strip())
+            self._in_anchor = False
+        if tag == self._heading_tag and self._heading_tag:
+            self.heading_texts.append("".join(self._heading_buffer).strip())
+            self._heading_tag = ""
+        if tag == "h2" and self._in_template_title:
+            self.template_title_texts.append("".join(self._template_title_buffer).strip())
+            self._in_template_title = False
 
     def handle_data(self, data: str):
         if self._in_h1:
             self.h1_text.append(data)
+        if self._in_unit_link:
+            self._unit_link_buffer.append(data)
+        if self._in_template_title:
+            self._template_title_buffer.append(data)
+        if self._in_anchor:
+            self._anchor_buffer.append(data)
+        if self._heading_tag:
+            self._heading_buffer.append(data)
 
 
 def is_chapter_template_unit(division: dict) -> bool:
-    return bool(re.match(r"^(?:Chapter|Adhyāya|Adhyaya)\b", str(division.get("label", ""))))
+    return bool(re.match(r"^(?:Chapter|Adhyāya|Adhyaya|Sarga)\b", str(division.get("label", ""))))
 
 
 def division_unit_count(division: dict) -> int:
@@ -101,10 +155,19 @@ def fail(message: str) -> None:
 def main() -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     works = catalog.get("works", [])
-    if len(works) != 107 or len({work.get("id") for work in works}) != len(works):
-        fail(f"Expected 107 unique library works; found {len(works)}.")
+    if len(works) != 109 or len({work.get("id") for work in works}) != len(works):
+        fail(f"Expected 109 unique library works; found {len(works)}.")
 
     errors: list[str] = []
+    smriti_ids = {work["id"] for work in works if work.get("group") == "smritis"}
+    if not {"guru", "taittira", "sankhya-smriti"}.issubset(smriti_ids) or "yogisvara" in smriti_ids:
+        errors.append("Smṛti titles do not match the verified list update")
+    if _outline_chapter_count({"divisions": [{"label": "Canto 1", "unitLabel": "Chapter", "count": 19}]}) != 19:
+        errors.append("Canto containers with chapter counts are not counted as chapters")
+    if _sanskrit_outline_label({"id": "narada"}, "Chapter 15–16 — vāgdaṇḍapāruṣye") != "अध्यायः १५–१६ — वाग्दण्डपारुष्ये":
+        errors.append("Sanskrit chapter labels do not preserve the source title in Devanāgarī")
+    if _sanskrit_outline_label({"id": "bhagavata-purana"}, "Canto 1") != "स्कन्धः १":
+        errors.append("Bhāgavata canto headings do not render their Sanskrit unit name")
     edition_count = 0
     unit_count = 0
     for work in works:
@@ -156,9 +219,21 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: expected {expected_units * len(expected_fields)} empty text slots, found {len(page.slots)}")
             if kind == "sanskrit" and not {"sa-Deva", "sa-Latn"}.issubset(page.languages):
                 errors.append(f"{work_id}: Sanskrit route is missing Devanāgarī or IAST language markers")
-            expected_title = work["title"] + (" — English translation" if kind == "english" else " — Sanskrit text")
+            expected_title = work["sanskritTitleDeva"] if kind == "sanskrit" else work["title"] + (" — English translation" if kind == "english" else " — Sanskrit text")
             if "".join(page.h1_text).strip() != expected_title:
                 errors.append(f"{work_id}/{kind}: expected one clean h1 {expected_title!r}, found {''.join(page.h1_text).strip()!r}")
+            if page.has_back_link or page.has_script_name:
+                errors.append(f"{work_id}/{kind}: edition page has extra title lines above the contents")
+            chapter_count = _outline_chapter_count(outline)
+            has_two_columns = "library-edition-wide-toc" in page.body_classes
+            if page.body_chapter_count != str(chapter_count):
+                errors.append(f"{work_id}/{kind}: page chapter count {page.body_chapter_count!r} differs from outline count {chapter_count}")
+            if has_two_columns != (chapter_count > 100):
+                errors.append(f"{work_id}/{kind}: two-column threshold does not match {chapter_count} source chapters")
+            if kind == "sanskrit" and any(re.search(r"[A-Za-z]", label) for label in page.unit_link_texts + page.template_title_texts + page.heading_texts + page.anchor_texts):
+                errors.append(f"{work_id}: Sanskrit chapter navigation contains Latin-script text")
+            if kind == "english" and any(re.search(r"\b(?:Chapter|Canto|Section|Book|Part|Adhyāya|Adhyaya|Sarga)\s+[IVXLCDM]+\b", label) for label in page.unit_link_texts + page.template_title_texts):
+                errors.append(f"{work_id}: English chapter navigation contains a Roman-numeral label")
             unit_count += expected_units
             edition_count += 1
 
@@ -188,6 +263,8 @@ def main() -> None:
                 errors.append(f"{work_id}/{edition_id}: expected {expected_units * 6} empty text slots, found {len(page.slots)}")
             if not {"sa-Deva", "sa-Latn"}.issubset(page.languages):
                 errors.append(f"{work_id}/{edition_id}: commentary Sanskrit language markers missing")
+            if page.has_back_link or page.has_script_name:
+                errors.append(f"{work_id}/{edition_id}: edition page has extra title lines above the contents")
             unit_count += expected_units
             edition_count += 1
 

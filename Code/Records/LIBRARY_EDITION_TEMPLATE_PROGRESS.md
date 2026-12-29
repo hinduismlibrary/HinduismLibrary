@@ -158,6 +158,22 @@ This follow-up corrects the edition pages after the first review. It supersedes 
 
 - Generated work and edition pages now receive the same homepage stylesheet rules after deployment normalizes the generated `<body>` element. The stylesheet cache key was bumped so browsers request the corrected rules.
 - Edition contents remain plain blue links. Clicking a chapter or division reveals only its own text template, shown as a homepage-style heading and language slots above the contents list; it no longer appears as a native accordion.
+
+## Current layout and source-list correction
+
+- English edition pages now show only the work and “English translation” in the page heading. Contents use “Chapters” and Arabic numerals. A two-column contents list is enabled only when the source outline contains more than 100 chapter-like units; smaller works remain one column, and narrow screens use one column.
+- Sanskrit edition headings and navigation use Devanāgarī labels. The Mārkaṇḍeya Purāṇa Sanskrit outline follows the linked Sanskrit Wikisource chapter batches through Adhyāya 134; the English edition retains its 137-canto source outline. The Bhāgavata Sanskrit route follows the local Śrīdhara reader’s 335 chapter counts across 12 skandhas.
+- Smṛti names were checked against three separate attestations: the Paithināsi 36-name verse quoted by Kane (*History of Dharmaśāstra* I, 1930, p. 80 n. 260; https://archive.org/details/in.ernet.dli.2015.37698/page/n187/mode/1up), Yājñavalkya Smṛti 1.4–5 (https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAjJavalkyasmRti.htm#Yaj%C3%B1S_1.4), and Padma Purāṇa, Uttarakhaṇḍa 236.22b–27 (Motilal Banarsidass 1956, p. 3195; https://archive.org/details/dli.bengal.10689.12954/page/n263/mode/1up). The distinct list readings Guru, Taittira, and Śāṅkhya are represented; Yogīśvara was removed as a separate entry because Kane records it as an epithet of Yājñavalkya. Bṛhaspati remains separately attested by the Padma/Yājñavalkya lists and the surviving fragment edition. No chapter outlines were invented for scaffold-only Smṛtis.
+- The analytics consent choice and tracking remain active; the persistent “Analytics preferences” footer button is removed.
+- Nārada now has distinct edition maps: Jolly’s 1889 SBE 33 contents for the English route (including its 26 named debt divisions and the separate legal-title list), and the GRETIL TEI’s three-part Sanskrit hierarchy with its named headings. The uploaded *Smṛti Sandarbha* gives generic or selected `Chapter n` lists, so it does not fill gaps or supply invented topical titles.
 - Final clean build: 2,164 public files, 107 work pages, 259 edition pages, and 32,074 linked unit templates.
 - Final checks: template validator passed (107 work pages / 259 editions / 32,074 templates); shared chrome passed on 1,783 full HTML pages; site integrity passed on 1,783 HTML documents, 108,740 local references, and 1,737 sitemap URLs.
 - Shared-browser inspection confirmed the Chāndogya English route’s blue three-column contents links and that selecting Section 1.1 displays one plain text template above the contents list. Automated Playwright visual smoke remains unavailable in this environment because its Chromium binary is missing.
+
+## Final release validation for the current layout and catalog update
+
+- Fresh build passed: 2,163 public files, 109 work pages, 263 edition routes, and 32,097 linked unit templates.
+- Template validation passed for all 109 work pages, 263 edition routes, and 32,097 templates. Advaita reader validation passed for 30 works, 5,890 units, and 105,714 gloss rows. The MMK check passed for 448 verse pages; quotation alignment passed for 8 documents and 716 blocks.
+- Deployment preparation and shared chrome passed across 1,789 full HTML pages. Integrity passed for 1,789 HTML documents, 108,595 local references, and 1,743 canonical sitemap URLs.
+- Analytics consent checks passed for opt-in, rejection, persistence, and absence of the footer preferences button. The edition release check passed for the responsive layout and reader routes at desktop and mobile widths.
+- The repository’s broader advisory visual smoke still has unrelated legacy assertions and a slow Bhaviṣya reader-page timeout; the workflow marks that step non-blocking.
