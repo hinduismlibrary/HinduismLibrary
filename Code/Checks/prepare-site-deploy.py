@@ -13,7 +13,7 @@ import json
 
 CACHE_VERSION = "20261229-library-edition-wide-2"
 ARTICLE_STANDARD_ASSET_VERSION = "20261121-joined-quote-rail-1"
-DEFAULT_REPOSITORY = "hinduismlibrary/HinduismLibrary"
+DEFAULT_REPOSITORY = "hinduismlibrary/home"
 ROOT_HOME_PATHS = frozenset({"index.html", "Website/index.html"})
 
 PAIR_CSS_ASSETS = (
@@ -375,7 +375,7 @@ def rewrite_project_base(site: Path, repository: str) -> int:
             content = path.read_text(encoding="utf-8")
         except UnicodeDecodeError:
             continue
-        updated = re.sub(r"/advaita(?![A-Za-z0-9._-])", lambda _match: replacement, content)
+        updated = re.sub(r"/(?:advaita|HinduismLibrary)(?![A-Za-z0-9._-])", lambda _match: replacement, content)
         if updated != content:
             path.write_text(updated, encoding="utf-8")
             changed_files += 1

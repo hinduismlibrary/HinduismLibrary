@@ -38,6 +38,6 @@ The previously documented Naiṣkarmyasiddhi source gap remains: 880 present rea
 
 ## Google Search
 
-The public sitemap is `https://hinduismlibrary.github.io/HinduismLibrary/sitemap.xml`. Submit it in the owner's Google Search Console property. Redirects, internal source pages, parameter-only reader shells, and search results are excluded from the canonical sitemap. Article text, navigation, and search metadata are delivered in HTML, and article/breadcrumb structured data contains only supported source information.
+The public sitemap is `https://hinduismlibrary.github.io/home/sitemap.xml`. Submit it in the owner's Google Search Console property. Redirects, internal source pages, parameter-only reader shells, and search results are excluded from the canonical sitemap. Article text, navigation, and search metadata are delivered in HTML, and article/breadcrumb structured data contains only supported source information.
 
-This project cannot set the host-root `/robots.txt` for `hinduismlibrary.github.io` from its `/HinduismLibrary/` directory. A file placed at `/HinduismLibrary/robots.txt` would not control crawling of this host. Search Console submission uses the real sitemap URL above.
+This project cannot set the host-root `/robots.txt` for `hinduismlibrary.github.io` from its `/home/` directory. A file placed at `/home/robots.txt` would not control crawling of this host. Search Console submission uses the real sitemap URL above.

@@ -14,7 +14,7 @@ from site_seo import base_path_for, base_url_for
 
 ROOT = Path(__file__).resolve().parents[3]
 SITE = ROOT / "site"
-REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/HinduismLibrary")
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/home")
 BASE_PATH = base_path_for(REPOSITORY)
 BASE = base_url_for(REPOSITORY).rstrip("/") + "/"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}

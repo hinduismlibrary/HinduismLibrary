@@ -8,7 +8,7 @@ from site_seo import base_path_for
 
 ROOT = Path(__file__).resolve().parents[3]
 SITE = Path(os.environ.get("VERIFY_SITE_ROOT", ROOT / "site")).resolve()
-REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/HinduismLibrary")
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/home")
 BASE_PATH = base_path_for(REPOSITORY)
 
 
