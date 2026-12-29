@@ -234,6 +234,23 @@ def main() -> None:
                 errors.append(f"{work_id}: Sanskrit chapter navigation contains Latin-script text")
             if kind == "english" and any(re.search(r"\b(?:Chapter|Canto|Section|Book|Part|Adhyāya|Adhyaya|Sarga)\s+[IVXLCDM]+\b", label) for label in page.unit_link_texts + page.template_title_texts):
                 errors.append(f"{work_id}: English chapter navigation contains a Roman-numeral label")
+            if work_id == "manu" and kind == "english":
+                expected_manu_chapters = [
+                    "Chapter 1 — Origin of the Work—Creation of the World—Summary of Contents of the Book",
+                    "Chapter 2 — Sources of Knowledge of Dharma",
+                    "Chapter 3 — Duties of the Householder",
+                    "Chapter 4 — Duties of the Householder: Means of Livelihood",
+                    "Chapter 5 — Sources of Evil",
+                    "Chapter 6 — Duties of the Hermit and the Renunciate",
+                    "Chapter 7 — Duties of the King",
+                    "Chapter 8 — Law (Civil and Criminal)",
+                    "Chapter 9 — Duties of the King (concluded)",
+                    "Chapter 10 — Abnormal Social Conditions",
+                    "Chapter 11 — Expiation of Sins",
+                    "Chapter 12 — Philosophy",
+                ]
+                if page.unit_link_texts != expected_manu_chapters:
+                    errors.append("Manu English chapter links do not match the Wisdomlib Medhātithi contents")
             unit_count += expected_units
             edition_count += 1
 

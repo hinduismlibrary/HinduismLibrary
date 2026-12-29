@@ -26446,7 +26446,56 @@
             "id": "contents",
             "label": "Contents",
             "unitLabel": "Chapter",
-            "count": 12
+            "units": [
+              {
+                "id": "chapter-1",
+                "label": "Chapter 1 — Origin of the Work—Creation of the World—Summary of Contents of the Book"
+              },
+              {
+                "id": "chapter-2",
+                "label": "Chapter 2 — Sources of Knowledge of Dharma"
+              },
+              {
+                "id": "chapter-3",
+                "label": "Chapter 3 — Duties of the Householder"
+              },
+              {
+                "id": "chapter-4",
+                "label": "Chapter 4 — Duties of the Householder: Means of Livelihood"
+              },
+              {
+                "id": "chapter-5",
+                "label": "Chapter 5 — Sources of Evil"
+              },
+              {
+                "id": "chapter-6",
+                "label": "Chapter 6 — Duties of the Hermit and the Renunciate"
+              },
+              {
+                "id": "chapter-7",
+                "label": "Chapter 7 — Duties of the King"
+              },
+              {
+                "id": "chapter-8",
+                "label": "Chapter 8 — Law (Civil and Criminal)"
+              },
+              {
+                "id": "chapter-9",
+                "label": "Chapter 9 — Duties of the King (concluded)"
+              },
+              {
+                "id": "chapter-10",
+                "label": "Chapter 10 — Abnormal Social Conditions"
+              },
+              {
+                "id": "chapter-11",
+                "label": "Chapter 11 — Expiation of Sins"
+              },
+              {
+                "id": "chapter-12",
+                "label": "Chapter 12 — Philosophy"
+              }
+            ]
           }
         ],
         "sources": [
@@ -26454,6 +26503,11 @@
             "name": "Manu Smṛti — Bühler translation",
             "url": "https://archive.sacred-texts.com/hin/manu.htm",
             "locator": "Chapters I–XII"
+          },
+          {
+            "name": "Manusmṛti with the Commentary of Medhātithi — chapter contents",
+            "url": "https://www.wisdomlib.org/hinduism/book/manusmriti-with-the-commentary-of-medhatithi",
+            "locator": "Discourse I–XII, Adhyāya 1–12"
           }
         ],
         "note": null
