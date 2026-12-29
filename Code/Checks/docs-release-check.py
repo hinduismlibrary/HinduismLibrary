@@ -4,6 +4,7 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import json
+import shutil
 import tempfile
 import threading
 from playwright.sync_api import sync_playwright
@@ -118,7 +119,8 @@ def main():
         report = []
         try:
             with sync_playwright() as playwright:
-                browser = playwright.chromium.launch()
+                system_chromium = shutil.which("chromium") or shutil.which("chromium-browser") or shutil.which("google-chrome")
+                browser = playwright.chromium.launch(executable_path=system_chromium) if system_chromium else playwright.chromium.launch()
                 page = browser.new_page(viewport={"width": 1366, "height": 900})
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
@@ -164,16 +166,16 @@ def main():
                         assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
                         assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Bhagavad Gītā with Śrīdhara Bhāṣya"]
                         assert page.locator("#puranas .catalog-purana-list li").count() == 20
-                        assert page.locator("#smritis .catalog-smriti-list li").count() == 39
+                        assert page.locator("#smritis .catalog-smriti-list li").count() == 41
                         assert page.locator("#puranas a[href='/advaita/pages/library-work/bhavisya-purana/']").count() == 1
                         assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                         gap = page.locator("#itihasa .hp-section-title").evaluate("el => el.getBoundingClientRect().top - document.querySelector('#upanishads .catalog-upanishad-list').getBoundingClientRect().bottom")
                         assert 0 <= gap <= 44, gap
                         assert home_groups.locator(".hp-subsection-title").count() == 1
                         home_links = page.locator(".hp-home .hp-link-list a").evaluate_all("nodes=>nodes.map(a=>a.getAttribute('href'))")
-                        assert len(home_links) == 93, home_links
-                        assert page.locator(".hp-home a").count() == 93
-                        assert page.locator(".hp-home a:visible").count() == 79
+                        assert len(home_links) == 95, home_links
+                        assert page.locator(".hp-home a").count() == 95
+                        assert page.locator(".hp-home a:visible").count() == 81
                         assert page.locator("#puranas .catalog-purana-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert page.locator("#smritis .catalog-smriti-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert home_links[0] == "/advaita/articles/varna-vicara/", home_links
@@ -251,6 +253,40 @@ def main():
                         assert_in_flow_contents(page, route, 390)
                         assert page.locator("#source-content").is_visible(), route
                     report.append({"route":route or "/", "desktop":"pass", "mobile":"pass"})
+                edition_routes = [
+                    ("pages/library-work/markandeya-purana/english-translation/", "137", 137, True),
+                    ("pages/library-work/bhagavata-purana/sanskrit-text/", "335", 335, True),
+                    ("pages/library-work/narada/english-translation/", "29", 46, False),
+                ]
+                for route, chapter_count, link_count, wide in edition_routes:
+                    for width in (2048, 1440, 901, 900, 390):
+                        page.set_viewport_size({"width": width, "height": 900})
+                        response = page.goto(base + route, wait_until="domcontentloaded")
+                        assert response and response.ok, (route, width)
+                        page.wait_for_function("""() => {
+                            const link = document.querySelector('link[rel~="stylesheet"][href*="docs-design.css"]');
+                            return !!(link && link.sheet && link.sheet.cssRules.length);
+                        }""", timeout=15000)
+                        state = page.evaluate("""() => {
+                            const body=document.body,contents=document.querySelector('#contents');
+                            const list=document.querySelector('.library-unit-list');
+                            return {count:body.dataset.chapterCount,wide:body.classList.contains('library-edition-wide-toc'),
+                                columns:getComputedStyle(contents).columnCount,listColumns:getComputedStyle(list).columnCount,
+                                links:document.querySelectorAll('#contents .library-unit-link').length,
+                                wrapped:[...document.querySelectorAll('#contents .library-unit-link')].filter(a=>{const range=document.createRange();range.selectNodeContents(a);return range.getClientRects().length>1}).length,
+                                overflow:document.documentElement.scrollWidth-innerWidth};
+                        }""")
+                        expected_columns = "2" if wide and width > 900 else "1"
+                        assert state["count"] == chapter_count and state["wide"] == wide, (route, width, state)
+                        assert state["columns"] == expected_columns and state["listColumns"] == "auto", (route, width, state)
+                        assert state["links"] == link_count and state["overflow"] <= 2, (route, width, state)
+                        if route.startswith("pages/library-work/markandeya-purana/") and width == 2048:
+                            assert state["wrapped"] == 0, (route, width, state)
+                        if width == 1440:
+                            first = page.locator("#contents .library-unit-link").first
+                            first.click()
+                            assert page.locator(first.get_attribute("href")).is_visible(), (route, "chapter target did not open")
+                    report.append({"route":route, "columns":"source threshold", "chapter-links":"pass", "mobile":"pass"})
                 # The dedicated all-reader workflow owns the large Gītā browser regression.
                 browser.close()
         finally:

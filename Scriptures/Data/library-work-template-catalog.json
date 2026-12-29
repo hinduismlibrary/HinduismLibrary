@@ -11583,6 +11583,26 @@
           }
         ]
       },
+      "editionOutlines": {
+        "sanskrit-text": {
+          "status": "source-indexed-partial",
+          "divisions": [
+            {
+              "id": "adhyayas",
+              "label": "Chapters",
+              "unitLabel": "Adhyāya",
+              "count": 134
+            }
+          ],
+          "sources": [
+            {
+              "name": "Sanskrit Wikisource Mārkaṇḍeya Purāṇa chapter index",
+              "url": "https://sa.wikisource.org/wiki/मार्कण्डेयपुराणम्",
+              "locator": "Revision 415411; linked chapter batches cover 001–134; no linked batch for 135–137"
+            }
+          ]
+        }
+      },
       "commentaries": [],
       "existingEditions": []
     },
@@ -26944,6 +26964,23 @@
       "existingEditions": []
     },
     {
+      "id": "guru",
+      "group": "smritis",
+      "title": "Guru",
+      "homeLabel": "Guru",
+      "sanskritTitleIast": "Gurusmṛti",
+      "sanskritTitleDeva": "गुरुस्मृति",
+      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Guru%20Smriti",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
       "id": "pracetas",
       "group": "smritis",
       "title": "Pracetas",
@@ -26972,43 +27009,462 @@
         "status": "edition-sourced",
         "divisions": [
           {
-            "id": "parts",
-            "label": "Parts",
+            "id": "matrika",
+            "label": "Mātṛkā",
             "units": [
               {
-                "id": "matrika",
-                "label": "Mātṛkā",
-                "unitLabel": "Part"
+                "id": "chapter-1",
+                "label": "Chapter 1 — vyavahāraḥ"
               },
               {
-                "id": "vyavahara",
-                "label": "Vyavahārapadāni",
-                "unitLabel": "Part"
+                "id": "chapter-2",
+                "label": "Chapter 2 — bhāṣā"
               },
               {
-                "id": "parisista",
-                "label": "Pariśiṣṭam",
-                "unitLabel": "Part"
+                "id": "chapter-3",
+                "label": "Chapter 3 — sabhā"
               }
             ]
           },
           {
-            "id": "chapters",
-            "label": "Numbered divisions",
-            "unitLabel": "Division",
-            "count": 20
+            "id": "vyavahārapadāni",
+            "label": "Vyavahārapadāni",
+            "units": [
+              {
+                "id": "chapter-1",
+                "label": "Chapter 1 — ṛṇādānam"
+              },
+              {
+                "id": "chapter-2",
+                "label": "Chapter 2 — nikṣipaḥ"
+              },
+              {
+                "id": "chapter-3",
+                "label": "Chapter 3 — saṃbhūyasamutthānam"
+              },
+              {
+                "id": "chapter-4",
+                "label": "Chapter 4 — dattāpradānikam"
+              },
+              {
+                "id": "chapter-5",
+                "label": "Chapter 5 — abhyupetyāśuśrūṣā"
+              },
+              {
+                "id": "chapter-6",
+                "label": "Chapter 6 — vetanasyānapākarma"
+              },
+              {
+                "id": "chapter-7",
+                "label": "Chapter 7 — asvāmivikrayaḥ"
+              },
+              {
+                "id": "chapter-8",
+                "label": "Chapter 8 — krītānuśayaḥ"
+              },
+              {
+                "id": "chapter-9",
+                "label": "Chapter 9 — vikrīyāsaṃpradānam"
+              },
+              {
+                "id": "chapter-10",
+                "label": "Chapter 10 — samayasyānapākarma"
+              },
+              {
+                "id": "chapter-11",
+                "label": "Chapter 11 — kṣetrajavivādaḥ"
+              },
+              {
+                "id": "chapter-12",
+                "label": "Chapter 12 — strīpuṃsayogaḥ"
+              },
+              {
+                "id": "chapter-13",
+                "label": "Chapter 13 — dāyabhāgaḥ"
+              },
+              {
+                "id": "chapter-14",
+                "label": "Chapter 14 — sāhasam"
+              },
+              {
+                "id": "chapter-15-16",
+                "label": "Chapter 15–16 — vāgdaṇḍapāruṣye"
+              },
+              {
+                "id": "chapter-17",
+                "label": "Chapter 17 — dyūtasamāhvayam"
+              },
+              {
+                "id": "chapter-18",
+                "label": "Chapter 18 — prakīrṇakam"
+              }
+            ]
+          },
+          {
+            "id": "parisista",
+            "label": "Pariśiṣṭam",
+            "units": [
+              {
+                "id": "chapter-19",
+                "label": "Chapter 19 — steyam"
+              },
+              {
+                "id": "chapter-20",
+                "label": "Chapter 20 — divyāni"
+              }
+            ]
           }
         ],
         "sources": [
           {
             "name": "Nāradasmṛti critical edition, GRETIL TEI",
             "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAradasmRti.xml",
-            "locator": "Three parts and 20 chapter divisions; not a universal chapter scheme"
+            "locator": "Three parts with the source’s Devanāgarī/IAST titles and numbering; 15–16 is one combined heading."
           }
         ]
       },
       "commentaries": [],
-      "existingEditions": []
+      "existingEditions": [],
+      "editionOutlines": {
+        "english-translation": {
+          "status": "translation-indexed",
+          "divisions": [
+            {
+              "id": "introduction",
+              "label": "Introduction",
+              "units": [
+                {
+                  "id": "chapter-1",
+                  "label": "Chapter 1 — Legal Procedure"
+                },
+                {
+                  "id": "chapter-2",
+                  "label": "Chapter 2 — The Plaint"
+                },
+                {
+                  "id": "chapter-3",
+                  "label": "Chapter 3 — Courts of Justice"
+                }
+              ]
+            },
+            {
+              "id": "first-title-law-of-debt",
+              "label": "First Title: The Law of Debt",
+              "units": [
+                {
+                  "id": "debt-chapter-1",
+                  "label": "Chapter 1 — Payment of a Debt"
+                },
+                {
+                  "id": "debt-chapter-2",
+                  "label": "Chapter 2 — Valid and Invalid Transactions"
+                },
+                {
+                  "id": "debt-chapter-3",
+                  "label": "Chapter 3 — Property"
+                },
+                {
+                  "id": "debt-chapter-4",
+                  "label": "Chapter 4 — Means of Livelihood for a Brahman in Times of Distress"
+                },
+                {
+                  "id": "debt-chapter-5",
+                  "label": "Chapter 5 — Modes of Proof"
+                },
+                {
+                  "id": "debt-chapter-6",
+                  "label": "Chapter 6 — Lending Money at Interest"
+                },
+                {
+                  "id": "debt-chapter-7",
+                  "label": "Chapter 7 — Usurers"
+                },
+                {
+                  "id": "debt-chapter-8",
+                  "label": "Chapter 8 — Sureties"
+                },
+                {
+                  "id": "debt-chapter-9",
+                  "label": "Chapter 9 — Pledges"
+                },
+                {
+                  "id": "debt-chapter-10",
+                  "label": "Chapter 10 — Documents"
+                },
+                {
+                  "id": "debt-chapter-11",
+                  "label": "Chapter 11 — Witnesses"
+                },
+                {
+                  "id": "debt-chapter-12",
+                  "label": "Chapter 12 — Incompetent Witnesses"
+                },
+                {
+                  "id": "debt-chapter-13",
+                  "label": "Chapter 13 — Six Cases Where Witnesses Are Unnecessary"
+                },
+                {
+                  "id": "debt-chapter-14",
+                  "label": "Chapter 14 — False Witnesses"
+                },
+                {
+                  "id": "debt-chapter-15",
+                  "label": "Chapter 15 — Exhorting the Witnesses"
+                },
+                {
+                  "id": "debt-chapter-16",
+                  "label": "Chapter 16 — Valid Evidence"
+                },
+                {
+                  "id": "debt-chapter-17",
+                  "label": "Chapter 17 — Invalid Evidence"
+                },
+                {
+                  "id": "debt-chapter-18",
+                  "label": "Chapter 18 — What Has to Be Done in Default of Both Witnesses and Documents"
+                },
+                {
+                  "id": "debt-chapter-19",
+                  "label": "Chapter 19 — Proof by Ordeal"
+                },
+                {
+                  "id": "debt-chapter-20",
+                  "label": "Chapter 20 — The Ordeal by Balance"
+                },
+                {
+                  "id": "debt-chapter-21",
+                  "label": "Chapter 21 — The Ordeal by Fire"
+                },
+                {
+                  "id": "debt-chapter-22",
+                  "label": "Chapter 22 — The Ordeal by Water"
+                },
+                {
+                  "id": "debt-chapter-23",
+                  "label": "Chapter 23 — The Ordeal by Poison"
+                },
+                {
+                  "id": "debt-chapter-24",
+                  "label": "Chapter 24 — The Ordeal by Sacred Libation"
+                },
+                {
+                  "id": "debt-chapter-25",
+                  "label": "Chapter 25 — The Rice Ordeal"
+                },
+                {
+                  "id": "debt-chapter-26",
+                  "label": "Chapter 26 — The Ordeal of the Hot Piece of Gold"
+                }
+              ]
+            },
+            {
+              "id": "other-titles",
+              "label": "Titles of Law",
+              "units": [
+                {
+                  "id": "title-2",
+                  "label": "Title 2 — Deposits"
+                },
+                {
+                  "id": "title-3",
+                  "label": "Title 3 — Partnership"
+                },
+                {
+                  "id": "title-4",
+                  "label": "Title 4 — Resumption of Gift"
+                },
+                {
+                  "id": "title-5",
+                  "label": "Title 5 — Breach of a Contract of Service"
+                },
+                {
+                  "id": "title-6",
+                  "label": "Title 6 — Non-Payment of Wages"
+                },
+                {
+                  "id": "title-7",
+                  "label": "Title 7 — Sales Effected by Another Than the Rightful Owner"
+                },
+                {
+                  "id": "title-8",
+                  "label": "Title 8 — Non-Delivery of a Sold Chattel"
+                },
+                {
+                  "id": "title-9",
+                  "label": "Title 9 — Rescission of Purchase"
+                },
+                {
+                  "id": "title-10",
+                  "label": "Title 10 — Transgression of a Compact"
+                },
+                {
+                  "id": "title-11",
+                  "label": "Title 11 — Boundary Disputes"
+                },
+                {
+                  "id": "title-12",
+                  "label": "Title 12 — The Mutual Duties of Husband and Wife"
+                },
+                {
+                  "id": "title-13",
+                  "label": "Title 13 — The Law of Inheritance"
+                },
+                {
+                  "id": "title-14",
+                  "label": "Title 14 — Heinous Offences"
+                },
+                {
+                  "id": "title-15",
+                  "label": "Title 15 — Abuse and Assault"
+                },
+                {
+                  "id": "title-16",
+                  "label": "Title 16 — Games"
+                },
+                {
+                  "id": "title-17",
+                  "label": "Title 17 — Miscellaneous"
+                }
+              ]
+            },
+            {
+              "id": "appendix",
+              "label": "Appendix",
+              "units": [
+                {
+                  "id": "theft",
+                  "label": "Appendix: Theft"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "Nārada, translated by Julius Jolly, Sacred Books of the East 33 (1889)",
+              "url": "https://archive.sacred-texts.com/hin/sbe33/index.htm",
+              "locator": "Contents: Introduction, First Title (26 chapter headings), Titles of Law 2–18, Appendix: Theft."
+            }
+          ]
+        },
+        "sanskrit-text": {
+          "status": "edition-sourced",
+          "divisions": [
+            {
+              "id": "matrika",
+              "label": "Mātṛkā",
+              "units": [
+                {
+                  "id": "chapter-1",
+                  "label": "Chapter 1 — vyavahāraḥ"
+                },
+                {
+                  "id": "chapter-2",
+                  "label": "Chapter 2 — bhāṣā"
+                },
+                {
+                  "id": "chapter-3",
+                  "label": "Chapter 3 — sabhā"
+                }
+              ]
+            },
+            {
+              "id": "vyavahārapadāni",
+              "label": "Vyavahārapadāni",
+              "units": [
+                {
+                  "id": "chapter-1",
+                  "label": "Chapter 1 — ṛṇādānam"
+                },
+                {
+                  "id": "chapter-2",
+                  "label": "Chapter 2 — nikṣipaḥ"
+                },
+                {
+                  "id": "chapter-3",
+                  "label": "Chapter 3 — saṃbhūyasamutthānam"
+                },
+                {
+                  "id": "chapter-4",
+                  "label": "Chapter 4 — dattāpradānikam"
+                },
+                {
+                  "id": "chapter-5",
+                  "label": "Chapter 5 — abhyupetyāśuśrūṣā"
+                },
+                {
+                  "id": "chapter-6",
+                  "label": "Chapter 6 — vetanasyānapākarma"
+                },
+                {
+                  "id": "chapter-7",
+                  "label": "Chapter 7 — asvāmivikrayaḥ"
+                },
+                {
+                  "id": "chapter-8",
+                  "label": "Chapter 8 — krītānuśayaḥ"
+                },
+                {
+                  "id": "chapter-9",
+                  "label": "Chapter 9 — vikrīyāsaṃpradānam"
+                },
+                {
+                  "id": "chapter-10",
+                  "label": "Chapter 10 — samayasyānapākarma"
+                },
+                {
+                  "id": "chapter-11",
+                  "label": "Chapter 11 — kṣetrajavivādaḥ"
+                },
+                {
+                  "id": "chapter-12",
+                  "label": "Chapter 12 — strīpuṃsayogaḥ"
+                },
+                {
+                  "id": "chapter-13",
+                  "label": "Chapter 13 — dāyabhāgaḥ"
+                },
+                {
+                  "id": "chapter-14",
+                  "label": "Chapter 14 — sāhasam"
+                },
+                {
+                  "id": "chapter-15-16",
+                  "label": "Chapter 15–16 — vāgdaṇḍapāruṣye"
+                },
+                {
+                  "id": "chapter-17",
+                  "label": "Chapter 17 — dyūtasamāhvayam"
+                },
+                {
+                  "id": "chapter-18",
+                  "label": "Chapter 18 — prakīrṇakam"
+                }
+              ]
+            },
+            {
+              "id": "parisista",
+              "label": "Pariśiṣṭam",
+              "units": [
+                {
+                  "id": "chapter-19",
+                  "label": "Chapter 19 — steyam"
+                },
+                {
+                  "id": "chapter-20",
+                  "label": "Chapter 20 — divyāni"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "name": "Nāradasmṛti critical edition, GRETIL TEI",
+              "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAradasmRti.xml",
+              "locator": "Three parts with the source’s Devanāgarī/IAST titles and numbering; 15–16 is one combined heading."
+            }
+          ]
+        }
+      }
     },
     {
       "id": "yogi",
@@ -27392,13 +27848,30 @@
       "existingEditions": []
     },
     {
-      "id": "yogisvara",
+      "id": "taittira",
       "group": "smritis",
-      "title": "Yogīśvara",
-      "homeLabel": "Yogīśvara",
-      "sanskritTitleIast": "Yogīśvarasmṛti",
-      "sanskritTitleDeva": "योगीश्वरस्मृति",
-      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Yogishvara%20Smriti",
+      "title": "Taittira",
+      "homeLabel": "Taittira",
+      "sanskritTitleIast": "Taittirasmṛti",
+      "sanskritTitleDeva": "तैत्तिरस्मृति",
+      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Taittira%20Smriti",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "sankhya-smriti",
+      "group": "smritis",
+      "title": "Śāṅkhya",
+      "homeLabel": "Śāṅkhya",
+      "sanskritTitleIast": "Śāṅkhyasmṛti",
+      "sanskritTitleDeva": "शाङ्ख्यस्मृति",
+      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Shankhya%20Smriti",
       "outline": {
         "status": "scaffold",
         "divisions": [],

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import tempfile
 import threading
 from functools import partial
@@ -78,7 +79,8 @@ def run() -> None:
         report = {}
         try:
             with sync_playwright() as playwright:
-                browser = playwright.chromium.launch(headless=True)
+                system_chromium = shutil.which("chromium") or shutil.which("chromium-browser") or shutil.which("google-chrome")
+                browser = playwright.chromium.launch(executable_path=system_chromium, headless=True) if system_chromium else playwright.chromium.launch(headless=True)
                 page = browser.new_page(viewport={"width": 1920, "height": 1080})
                 page.emulate_media(color_scheme="dark")
                 browser_errors = []
@@ -136,18 +138,18 @@ def run() -> None:
                 assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
                 assert page.locator(".hp-home a[href='/advaita/pages/introduction-to-eastern-philosophy/']").count() == 0
                 assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
-                assert page.locator(".hp-link-list a").count() == 93
-                assert page.locator(".hp-home a").count() == 93
+                assert page.locator(".hp-link-list a").count() == 95
+                assert page.locator(".hp-home a").count() == 95
                 assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Bhagavad Gītā with Śrīdhara Bhāṣya"]
                 assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
                 assert page.locator("#upanishads .hp-link-list li").count() == 13
                 assert page.locator("#puranas .catalog-purana-list li").count() == 20
-                assert page.locator("#smritis .catalog-smriti-list li").count() == 39
+                assert page.locator("#smritis .catalog-smriti-list li").count() == 41
                 hidden_sections = page.locator("#advaita, #buddhism, #hindu-articles, #indology")
                 assert hidden_sections.count() == 4
                 assert hidden_sections.evaluate_all("nodes => nodes.every(node => node.hidden && getComputedStyle(node).display === 'none')")
                 assert page.locator(".vd-topic-directory .hp-panel:visible").count() == 5
-                assert page.locator(".hp-home a:visible").count() == 79
+                assert page.locator(".hp-home a:visible").count() == 81
                 assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                 assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
                 assert page.locator("#dharma a[href='/advaita/articles/hinduism-on-women/']").count() == 1
@@ -208,11 +210,11 @@ def run() -> None:
                 assert page.locator('.library-script-name [lang="sa-Deva"]').is_visible()
                 assert page.locator('.library-script-name [lang="sa-Latn"]').is_visible()
                 page.locator("a[href='/advaita/pages/library-work/mahabharata/sanskrit-text/']").click()
-                assert page.locator("h1").inner_text() == "Mahābhārata — Sanskrit text"
+                assert page.locator("h1").inner_text() == "महाभारतम्"
                 page.wait_for_function("document.querySelectorAll('a.library-unit-link').length === 1995", timeout=30000)
                 chapter_links = page.locator("a.library-unit-link")
                 assert chapter_links.count() == 1995
-                assert chapter_links.first.inner_text() == "Adhyāya 1"
+                assert chapter_links.first.inner_text() == "अध्यायः १"
                 assert chapter_links.first.evaluate("el => getComputedStyle(el).color") != "rgb(0, 0, 0)"
                 assert page.locator(".library-template-unit:visible").count() == 0
                 first_target = chapter_links.first.get_attribute("href")
@@ -256,7 +258,8 @@ def run() -> None:
                 page.set_viewport_size({"width": 390, "height": 844})
                 page.goto(base + "pages/library-work/mahabharata/sanskrit-text/", wait_until="domcontentloaded")
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Mobile edition contents overflow horizontally"
-                assert page.locator(".library-unit-list").first.evaluate("el => getComputedStyle(el).columnCount") == "1"
+                assert page.locator(".library-edition-contents").evaluate("el => getComputedStyle(el).columnCount") == "1"
+                assert page.locator(".library-unit-list").first.evaluate("el => getComputedStyle(el).columnCount") == "auto"
                 report["library_templates_mobile"] = {"chapter_links": 1995, "columns": 1, "horizontal_overflow": False}
 
                 page.goto(base + "articles/a-defence-of-the-manusmriti/", wait_until="domcontentloaded")

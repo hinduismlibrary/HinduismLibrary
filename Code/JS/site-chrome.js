@@ -44,7 +44,7 @@ if(!window.__vivekaHideDevanagariRuns){
 }
 const SITE="/advaita/";
 const FAVICON=SITE+"favicon.svg";
-const CSS=SITE+"assets/css/site-chrome.css?v=20261229-library-template-1";
+const CSS=SITE+"assets/css/site-chrome.css?v=20261229-library-edition-wide-2";
 
 function addFavicon(){
   let icons=[...document.querySelectorAll('link[rel~="icon"]')];
@@ -854,6 +854,31 @@ function constrainReaderMain(){
     if(!main.dataset.fhFirehymnLayout){
       window.addEventListener("resize",setFirehymnReaderWidth,{passive:true});
       main.dataset.fhFirehymnLayout="true";
+    }
+    return true;
+  }
+  if(body.classList.contains("library-edition-page")){
+    const compact=window.matchMedia("(max-width: 740px)").matches;
+    body.style.setProperty("display","block","important");
+    body.style.setProperty("box-sizing","border-box","important");
+    body.style.setProperty("width","100%","important");
+    body.style.setProperty("max-width","112rem","important");
+    body.style.setProperty("min-width","0","important");
+    body.style.setProperty("margin","0 auto","important");
+    body.style.setProperty("padding",compact?"0 1rem 2rem":"0 1.25rem 2.5rem","important");
+    main.style.setProperty("box-sizing","border-box","important");
+    main.style.setProperty("width","100%","important");
+    main.style.setProperty("max-width","none","important");
+    main.style.setProperty("min-width","0","important");
+    main.style.setProperty("margin","0","important");
+    main.style.setProperty("padding","0","important");
+    const article=main.querySelector(":scope > article.hp-home");
+    if(article){
+      article.style.setProperty("box-sizing","border-box","important");
+      article.style.setProperty("width","100%","important");
+      article.style.setProperty("max-width","none","important");
+      article.style.setProperty("min-width","0","important");
+      article.style.setProperty("margin","0","important");
     }
     return true;
   }

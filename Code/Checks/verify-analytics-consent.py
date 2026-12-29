@@ -2,6 +2,7 @@
 """Exercise opt-in analytics without sending data to Google."""
 import functools
 import http.server
+import shutil
 import threading
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -22,37 +23,45 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Handler
     threading.Thread(target=server.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{server.server_port}/advaita/"
     with sync_playwright() as p:
-        browser = p.chromium.launch()
-        context = browser.new_context(viewport={"width":390,"height":844})
+        system_chromium = shutil.which("chromium")
+        browser = p.chromium.launch(executable_path=system_chromium) if system_chromium else p.chromium.launch()
         requests = []
         def intercept(route):
             requests.append(route.request.url)
             route.fulfill(status=200, content_type="application/javascript", body="")
-        context.route("https://www.googletagmanager.com/**", intercept)
-        page = context.new_page()
-        # The source uses absolute production URLs for the analytics asset.
-        context.route("https://hinduismlibrary.github.io/advaita/assets/js/analytics-consent.js*", lambda route: route.fulfill(status=200, content_type="application/javascript", body=(SITE/"assets/js/analytics-consent.js").read_text()))
-        page.goto(base, wait_until="domcontentloaded")
-        panel = page.locator("#vd-analytics-panel")
-        panel.wait_for(state="visible")
+        def setup_context():
+            context = browser.new_context(viewport={"width":390,"height":844})
+            context.route("https://www.googletagmanager.com/**", intercept)
+            # The source uses absolute production URLs for the analytics asset.
+            context.route("https://hinduismlibrary.github.io/advaita/assets/js/analytics-consent.js*", lambda route: route.fulfill(status=200, content_type="application/javascript", body=(SITE/"assets/js/analytics-consent.js").read_text()))
+            return context
+
+        reject_context = setup_context()
+        reject_page = reject_context.new_page()
+        reject_page.goto(base, wait_until="domcontentloaded")
+        reject_panel = reject_page.locator("#vd-analytics-panel")
+        reject_panel.wait_for(state="visible")
         assert not requests, requests
-        panel.get_by_role("button", name="Reject analytics").click()
-        page.reload(wait_until="domcontentloaded")
-        page.locator("#vd-analytics-settings").wait_for()
-        assert not panel.is_visible() and not requests
-        page.locator("#vd-analytics-settings").click()
-        panel.get_by_role("button", name="Allow analytics").click()
-        page.wait_for_function("() => !!document.querySelector('script[src*=\"googletagmanager.com/gtag/js\"]')")
-        page.wait_for_timeout(300)
+        reject_panel.get_by_role("button", name="Reject analytics").click()
+        reject_page.reload(wait_until="domcontentloaded")
+        reject_panel.wait_for(state="attached")
+        assert not reject_panel.is_visible() and not requests
+        assert reject_page.locator("#vd-analytics-settings").count() == 0
+
+        allow_context = setup_context()
+        allow_page = allow_context.new_page()
+        allow_page.goto(base, wait_until="domcontentloaded")
+        allow_panel = allow_page.locator("#vd-analytics-panel")
+        allow_panel.wait_for(state="visible")
+        allow_panel.get_by_role("button", name="Allow analytics").click()
+        allow_page.wait_for_function("() => !!document.querySelector('script[src*=\"googletagmanager.com/gtag/js\"]')")
+        allow_page.wait_for_timeout(300)
         assert any("G-FH734CL0CY" in url for url in requests), requests
-        assert page.evaluate("window['ga-disable-G-FH734CL0CY'] === false")
-        page.locator("#vd-analytics-settings").click()
-        panel.get_by_role("button", name="Reject analytics").click()
-        assert page.evaluate("window['ga-disable-G-FH734CL0CY'] === true")
-        count = len(requests)
-        page.reload(wait_until="domcontentloaded")
-        page.locator("#vd-analytics-settings").wait_for()
-        assert len(requests) == count, requests
+        assert allow_page.evaluate("window['ga-disable-G-FH734CL0CY'] === false")
+        assert allow_page.locator("#vd-analytics-settings").count() == 0
+        allow_page.goto(base + "pages/library-work/markandeya-purana/english-translation/", wait_until="domcontentloaded")
+        assert allow_page.locator("#vd-analytics-settings").count() == 0
+        assert allow_page.locator("#vd-analytics-panel").is_hidden()
         browser.close()
     server.shutdown()
-print("Analytics opt-in, rejection, persistence and withdrawal passed.")
+print("Analytics opt-in, rejection, persistence, and hidden settings button passed.")
