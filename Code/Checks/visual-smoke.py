@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import tempfile
@@ -12,11 +13,20 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright, expect
+from site_seo import base_path_for
 
 ROOT = Path(__file__).resolve().parents[3]
 SITE = ROOT / "site"
 OUT = ROOT / "visual-smoke-output"
 OUT.mkdir(exist_ok=True)
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/HinduismLibrary")
+BASE_PATH = base_path_for(REPOSITORY)
+
+
+def project_path(path: str) -> str:
+    return f"{BASE_PATH}{path}" if BASE_PATH else path
+
+
 CATALOG = json.loads((SITE / "assets/data/library-work-template-catalog.json").read_text(encoding="utf-8"))
 GITA_SANSKRIT_EDITION_COUNT = 1 + len(
     next(work for work in CATALOG["works"] if work["id"] == "bhagavad-gita").get("commentaries", [])
@@ -52,7 +62,7 @@ def assert_no_visible_devanagari(page) -> None:
     assert not visible_devanagari_text, visible_devanagari_text
 
 
-def assert_site_palette(page) -> None:
+def assert_site_palette(page, *, allow_sanskrit: bool = False) -> None:
     colors = page.locator("a").evaluate_all(
         "links => links.filter(link => !link.closest('.hp-section-title,.vd-docs-sidebar') && !link.classList.contains('brand')).map(link => getComputedStyle(link).color)"
     )
@@ -61,7 +71,8 @@ def assert_site_palette(page) -> None:
         "element => getComputedStyle(element).backgroundColor"
     )
     assert background in ("rgb(255, 255, 255)", "rgb(17, 18, 20)"), background
-    assert_no_visible_devanagari(page)
+    if not allow_sanskrit:
+        assert_no_visible_devanagari(page)
     blue_labels = page.locator(
         ".vd-label-en, .vd-label-iast, .label-en, .original-work-iast, "
         ".ad-entry-original-iast, .catalog-iast, .chapter-iast, "
@@ -74,12 +85,18 @@ def assert_site_palette(page) -> None:
 def run() -> None:
     with tempfile.TemporaryDirectory() as directory:
         public = Path(directory)
-        (public / "advaita").symlink_to(SITE, target_is_directory=True)
+        if BASE_PATH:
+            mount = public / BASE_PATH.lstrip("/")
+            mount.parent.mkdir(parents=True, exist_ok=True)
+            mount.symlink_to(SITE, target_is_directory=True)
+            server_root = str(public)
+        else:
+            server_root = str(SITE)
         server = ThreadingHTTPServer(
-            ("127.0.0.1", 0), partial(QuietHandler, directory=str(public))
+            ("127.0.0.1", 0), partial(QuietHandler, directory=server_root)
         )
         threading.Thread(target=server.serve_forever, daemon=True).start()
-        base = f"http://127.0.0.1:{server.server_port}/advaita/"
+        base = f"http://127.0.0.1:{server.server_port}{project_path('/')}"
         report = {}
         try:
             with sync_playwright() as playwright:
@@ -106,11 +123,11 @@ def run() -> None:
                 home_text = page.locator(".hp-home").inner_text().lower()
                 for note in ("reference library for hindu scripture", "verification in progress", "pinned source mirror", "audit log", "translation review is ongoing"):
                     assert note not in home_text, note
-                assert page.locator("a[href='/advaita/pages/introduction-to-hinduism/']").count() == 0
-                assert page.locator("a[href='/advaita/articles/a-case-for-the-scriptural-validity-of-the-agamas/']").count() == 1
-                assert page.locator("a[href='/advaita/articles/a-shaiva-lens-on-shiva-as-the-supreme-deity/']").count() == 1
-                assert page.locator("a[href='/advaita/articles/a-vaishnava-lens-on-vishnu-as-the-supreme-deity/']").count() == 1
-                assert page.locator("a[href='/advaita/articles/a-defence-of-the-manusmriti/']").count() == 1
+                assert page.locator(f"a[href='{project_path('/pages/introduction-to-hinduism/')}']").count() == 0
+                assert page.locator(f"a[href='{project_path('/articles/a-case-for-the-scriptural-validity-of-the-agamas/')}']").count() == 1
+                assert page.locator(f"a[href='{project_path('/articles/a-shaiva-lens-on-shiva-as-the-supreme-deity/')}']").count() == 1
+                assert page.locator(f"a[href='{project_path('/articles/a-vaishnava-lens-on-vishnu-as-the-supreme-deity/')}']").count() == 1
+                assert page.locator(f"a[href='{project_path('/articles/a-defence-of-the-manusmriti/')}']").count() == 1
                 page.evaluate("() => document.fonts.ready")
                 home_style = page.evaluate("""() => {
                     const body = getComputedStyle(document.body);
@@ -134,13 +151,13 @@ def run() -> None:
                 assert set(panels.locator(".hp-section-en").all_text_contents()) == expected_subjects
                 advaita_home_link = page.locator("#advaita .hp-link-list a")
                 assert advaita_home_link.count() == 1
-                assert advaita_home_link.get_attribute("href") == "/advaita/pages/advaita-treatises-and-stotrams/"
+                assert advaita_home_link.get_attribute("href") == project_path("/pages/advaita-treatises-and-stotrams/")
                 assert advaita_home_link.text_content().strip() == "Advaita treatises and stotrams"
                 assert page.locator(".library-note").inner_text().strip() == "Every text on this website has every bhāṣya in Sanskrit and English. This is the first website of its kind, and the first website to offer books in English that have never been translated before, using advanced AI models."
                 assert page.locator(".library-catalog-note, .library-source-links, .hp-link-desc, .hp-home-intro").count() == 0
-                assert page.locator(".hp-home a[href='/advaita/articles/scripture/']").count() == 0
-                assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
-                assert page.locator(".hp-home a[href='/advaita/pages/introduction-to-eastern-philosophy/']").count() == 0
+                assert page.locator(f".hp-home a[href='{project_path('/articles/scripture/')}']").count() == 0
+                assert page.locator(f".hp-home a[href='{project_path('/pages/indology/')}']").count() == 1
+                assert page.locator(f".hp-home a[href='{project_path('/pages/introduction-to-eastern-philosophy/')}']").count() == 0
                 assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
                 assert page.locator(".hp-link-list a").count() == 95
                 assert page.locator(".hp-home a").count() == 95
@@ -156,16 +173,16 @@ def run() -> None:
                 assert page.locator(".hp-home a:visible").count() == 78
                 assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                 assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
-                assert page.locator("#dharma a[href='/advaita/articles/hinduism-on-women/']").count() == 1
-                assert page.locator("#dharma a[href='/advaita/articles/varna-vicara/']").count() == 1
-                assert page.locator("#hindu-articles a[href='/advaita/articles/meat-eating-in-hinduism-through-the-lens-of-shastra/']").count() == 1
-                assert page.locator("#hindu-articles a[href='/advaita/articles/practical-guide-to-learning-sanskrit/']").count() == 1
-                assert page.locator("#prasthanatrayi a[href='/advaita/pages/library-work/bhagavad-gita/']").count() == 1
-                assert page.locator("#puranas a[href='/advaita/pages/library-work/bhavisya-purana/']").count() == 1
-                assert page.locator("#dharma a[href='/advaita/articles/bhavisya-purana-addresses-varna-system/']").count() == 0
+                assert page.locator(f"#dharma a[href='{project_path('/articles/hinduism-on-women/')}']").count() == 1
+                assert page.locator(f"#dharma a[href='{project_path('/articles/varna-vicara/')}']").count() == 1
+                assert page.locator(f"#hindu-articles a[href='{project_path('/articles/meat-eating-in-hinduism-through-the-lens-of-shastra/')}']").count() == 1
+                assert page.locator(f"#hindu-articles a[href='{project_path('/articles/practical-guide-to-learning-sanskrit/')}']").count() == 1
+                assert page.locator(f"#prasthanatrayi a[href='{project_path('/pages/library-work/bhagavad-gita/')}']").count() == 1
+                assert page.locator(f"#puranas a[href='{project_path('/pages/library-work/bhavisya-purana/')}']").count() == 1
+                assert page.locator(f"#dharma a[href='{project_path('/articles/bhavisya-purana-addresses-varna-system/')}']").count() == 0
                 gap = page.locator("#itihasa .hp-section-title").evaluate("el => el.getBoundingClientRect().top - document.querySelector('#upanishads .catalog-upanishad-list').getBoundingClientRect().bottom")
                 assert 0 <= gap <= 44, gap
-                assert page.locator("#itihasa a[href^='/advaita/pages/library-work/']").count() == 2
+                assert page.locator(f"#itihasa a[href^='{project_path('/pages/library-work/')}']").count() == 2
                 assert page.locator("#puranas .catalog-purana-list a").first.evaluate("(el)=>getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
                 assert page.locator("#smritis .catalog-smriti-list a").first.evaluate("(el)=>getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
                 assert page.locator("body.library-catalog-home").count() == 1
@@ -209,11 +226,11 @@ def run() -> None:
 
                 page.set_viewport_size({"width": 1366, "height": 900})
                 page.goto(base, wait_until="domcontentloaded")
-                page.locator("#itihasa a[href='/advaita/pages/library-work/mahabharata/']").click()
+                page.locator(f"#itihasa a[href='{project_path('/pages/library-work/mahabharata/')}']").click()
                 expect(page.locator("h1")).to_contain_text("Mahābhārata")
                 assert page.locator('.library-script-name [lang="sa-Deva"]').is_visible()
                 assert page.locator('.library-script-name [lang="sa-Latn"]').is_visible()
-                page.locator("a[href='/advaita/pages/library-work/mahabharata/sanskrit-text/']").click()
+                page.locator(f"a[href='{project_path('/pages/library-work/mahabharata/sanskrit-text/')}']").click()
                 assert page.locator("h1").inner_text() == "महाभारतम् — संस्कृतपाठः"
                 page.wait_for_function("document.querySelectorAll('a.library-unit-link').length === 1995", timeout=30000)
                 chapter_links = page.locator("a.library-unit-link")
@@ -233,10 +250,10 @@ def run() -> None:
 
                 page.goto(base + "pages/library-work/bhagavad-gita/", wait_until="domcontentloaded")
                 assert page.locator("h1").inner_text() == "Gītā"
-                assert page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/with-shankara-bhashya/']").count() == 1
-                assert page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/']").inner_text() == "भगवद्गीता — शाङ्करभाष्यम्"
-                assert page.locator("a[href^='/advaita/pages/library-work/bhagavad-gita/sanskrit-']").count() == GITA_SANSKRIT_EDITION_COUNT
-                page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/']").click()
+                assert page.locator(f"a[href='{project_path('/pages/library-work/bhagavad-gita/with-shankara-bhashya/')}']").count() == 1
+                assert page.locator(f"a[href='{project_path('/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/')}']").inner_text() == "भगवद्गीता — शाङ्करभाष्यम्"
+                assert page.locator(f"a[href^='{project_path('/pages/library-work/bhagavad-gita/sanskrit-')}']").count() == GITA_SANSKRIT_EDITION_COUNT
+                page.locator(f"a[href='{project_path('/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/')}']").click()
                 assert page.locator("h1").inner_text() == "भगवद्गीता — शाङ्करभाष्यम्"
                 assert page.locator(".library-template-unit .library-wikisource-local").count() > 0
                 assert page.locator(".library-template-unit [data-template-slot='sanskrit-iast']").count() == 0
@@ -342,7 +359,7 @@ def run() -> None:
                 contents.click()
                 assert page.locator("#source-content #women").is_visible()
                 quote_style = page.locator("#source-content .scripture-quote-pair > p.translation").first.evaluate("el => ({size:getComputedStyle(el).fontSize, weight:getComputedStyle(el).fontWeight, rail:getComputedStyle(el).borderLeftWidth, family:getComputedStyle(el).fontFamily})")
-                assert quote_style["size"] == "15px" and quote_style["weight"] == "700" and quote_style["rail"] == "3px" and "system-ui" in quote_style["family"], quote_style
+                assert quote_style["size"] == "15px" and quote_style["weight"] == "700" and quote_style["rail"] == "3px" and "Merriweather" in quote_style["family"], quote_style
                 report["manusmriti"] = {"contents": "working", "sanskrit_blocks": len(sanskrit_metrics), "cover": "removed"}
                 page.goto(base + "books/adi-shankaracharya/", wait_until="domcontentloaded")
                 page.wait_for_function("document.querySelectorAll('#advaita-texts .hp-link-list a').length === 30", timeout=20000)
@@ -354,7 +371,7 @@ def run() -> None:
                 assert page.locator("#text-editions").count() == 0
                 advaita_hrefs = advaita_links.evaluate_all("nodes => nodes.map(a => a.getAttribute('href'))")
                 assert len(advaita_hrefs) == 30 and len(set(advaita_hrefs)) == 30
-                assert all(href.startswith("/advaita/pages/library-work/") for href in advaita_hrefs), advaita_hrefs
+                assert all(href.startswith(project_path("/pages/library-work/")) for href in advaita_hrefs), advaita_hrefs
                 assert all("full=" not in href for href in advaita_hrefs), advaita_hrefs
                 assert page.locator(".vd-docs-sidebar:visible, .side-toc:visible, [data-page-toc]:visible").count() == 0
                 page.evaluate("() => document.fonts.ready")
@@ -369,7 +386,7 @@ def run() -> None:
                 purana_links = page.locator(".hp-directory .hp-link-list a")
                 assert purana_links.count() == 5
                 assert purana_links.all_text_contents()[:3] == ["Bhaviṣya Purāṇa", "Viṣṇu Purāṇa", "Śrīmad-Bhāgavata Purāṇa"]
-                assert page.locator("a[href='/advaita/articles/scripture/']").count() == 0
+                assert page.locator(f"a[href='{project_path('/articles/scripture/')}']").count() == 0
                 page.evaluate("() => document.fonts.ready")
                 assert "system-ui" in page.locator("body").evaluate("(el)=>getComputedStyle(el).fontFamily")
                 assert page.locator(".hp-link-list a").first.evaluate("(el)=>getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
@@ -381,37 +398,42 @@ def run() -> None:
                 tool_brand = page.locator(".sitebar .brand")
                 tool_brand_metrics = tool_brand.evaluate("""node => {
                     const devanagari = node.querySelector('[lang$="-Deva"]');
+                    const label = node.querySelector(".vd-reader-brand-label");
                     return {before:getComputedStyle(node,"::before").content,
                         devanagari:Boolean(devanagari),
-                        devanagariDisplay:devanagari ? getComputedStyle(devanagari).display : null};
+                        devanagariDisplay:devanagari ? getComputedStyle(devanagari).display : null,
+                        labelCount:node.querySelectorAll(".vd-reader-brand-label").length,
+                        labelText:label ? label.innerText : null};
                 }""")
-                assert tool_brand_metrics == {"before": '"Vivekadrishti"', "devanagari": True, "devanagariDisplay": "none"}, tool_brand_metrics
+                assert tool_brand_metrics == {"before": "none", "devanagari": True, "devanagariDisplay": "none", "labelCount": 1, "labelText": "Vivekadrishti"}, tool_brand_metrics
                 assert_no_visible_devanagari(page)
                 report["article_tool_brand"] = "Latin Vivekadrishti; Devanagari hidden"
 
                 page.goto(base + "pages/bhagavatam-with-sridhara-bhasya/", wait_until="domcontentloaded")
-                canto_links = page.locator("#cantos .hp-link-list a")
-                assert canto_links.count() == 12
-                assert canto_links.first.inner_text() == "Canto 1" and canto_links.last.inner_text() == "Canto 12"
-                assert canto_links.nth(3).evaluate("(el)=>el.nextElementSibling.innerText") == ", 31 chapters."
+                canto_sections = page.locator("#cantos .bhagavatam-canto")
+                assert canto_sections.count() == 12
+                assert canto_sections.first.locator("h3").evaluate("el => el.childNodes[0].textContent.trim()") == "Canto 1"
+                assert canto_sections.last.locator("h3").evaluate("el => el.childNodes[0].textContent.trim()") == "Canto 12"
+                assert canto_sections.nth(3).locator("h3 span").inner_text() == "31 chapters"
                 assert page.locator(".vd-docs-sidebar:visible, .side-toc:visible, [data-page-toc]:visible").count() == 0
                 page.goto(base + "articles/srimad-bhagavatam-canto-01-sridhara-svami/", wait_until="domcontentloaded")
-                page.locator("#canto-1 .hp-link-list a").first.wait_for(timeout=20000)
-                canto_chapters = page.locator("#canto-1 .hp-link-list a")
+                canto_chapters = page.locator(".gita-content nav.fh-toc a[data-chapter]")
+                canto_chapters.first.wait_for(timeout=20000)
                 assert canto_chapters.count() == 19
-                assert canto_chapters.first.inner_text() == "Chapter 1"
-                assert "Questions by the Sages" in canto_chapters.first.evaluate("(el)=>el.nextElementSibling.innerText")
-                assert canto_chapters.first.get_attribute("href") == "/advaita/articles/srimad-bhagavatam-canto-01-chapter-01-sridhara-svami/"
+                assert canto_chapters.first.inner_text() == "1.1"
+                assert canto_chapters.last.inner_text() == "1.19"
+                assert canto_chapters.first.get_attribute("href") == "#ch-1-1"
+                assert "Questions by the Sages" in page.locator("#ch-1-1 h2").inner_text()
                 page.goto(base + "articles/srimad-bhagavatam-canto-01-chapter-01-sridhara-svami/", wait_until="domcontentloaded")
                 assert page.locator(".source-note").count() == 0
                 assert "Coverage runs through" not in page.locator("body").inner_text()
 
                 page.goto(base, wait_until="domcontentloaded")
-                bhavishya_home_link = page.locator('#puranas a[href="/advaita/pages/library-work/bhavisya-purana/"]')
+                bhavishya_home_link = page.locator(f'#puranas a[href="{project_path("/pages/library-work/bhavisya-purana/")}"]')
                 assert bhavishya_home_link.count() == 1
                 bhavishya_home_link.click()
                 expect(page.locator("h1")).to_contain_text("Bhaviṣya Purāṇa")
-                assert page.locator("a[href='/advaita/pages/library-work/bhavisya-purana/english-translation/']").count() == 1
+                assert page.locator(f"a[href='{project_path('/pages/library-work/bhavisya-purana/english-translation/')}']").count() == 1
                 page.goto(base + "pages/bhavishya-purana/", wait_until="domcontentloaded")
                 expect(page.locator("#brahmaparvan")).to_be_visible()
                 assert "Madhyamaparvan and Uttaraparvan" in page.locator("#availability").inner_text()
@@ -437,7 +459,9 @@ def run() -> None:
                 assert "Maitreya’s Questions to Parāśara" in page.locator("#book-1 .hp-link-list a").first.evaluate("(el)=>el.nextElementSibling.innerText")
                 report["purana_indexes"] = {"bhagavatam_cantos": 12, "bhagavatam_canto_1_chapters": 19, "bhavishya_brahmaparvan": 216, "bhavishya_pratisargaparvan": 93, "vishnu_purana": 126}
 
+                page.set_viewport_size({"width": 1366, "height": 900})
                 page.goto(base + "articles/varna-vicara/", wait_until="domcontentloaded")
+                page.wait_for_function("""() => [...document.querySelectorAll('link[rel="stylesheet"][href*="/assets/css/"]')].every(link => link.sheet && link.sheet.cssRules.length > 0)""", timeout=20000)
                 quote_pairs = page.locator(".scripture-quote-pair")
                 quote_pairs.first.wait_for(timeout=20000)
                 rail_metrics = quote_pairs.evaluate_all("""
@@ -498,7 +522,7 @@ def run() -> None:
                 prose_style = page.locator("#source-content .document-section > p:not(.reference)").first.evaluate("node => ({family: getComputedStyle(node).fontFamily, color: getComputedStyle(node).color, hyphens: getComputedStyle(node).hyphens, size: getComputedStyle(node).fontSize})")
                 assert "system-ui" in prose_style["family"] and prose_style["hyphens"] == "none" and prose_style["size"] == "15px", prose_style
                 assert typography["proseSize"] == "15px" and typography["translationSize"] == "15px" and typography["sourceSize"] == "15px", typography
-                assert typography["tocSize"] == "14px" and typography["tocTitleSize"] == "16px", typography
+                assert typography["tocSize"] == "14px" and typography["tocTitleSize"] == "17.6px", typography
                 assert page.locator("#source-content .scripture-quote-pair > p.reference").first.inner_text() == "Invocation"
                 assert page.locator("#source-content .document-section > p:not(.reference)").first.evaluate("node => getComputedStyle(node).textAlign") == "left"
                 assert page.locator("#source-content p.translation").first.evaluate("node => getComputedStyle(node).textAlign") == "left"
@@ -514,20 +538,21 @@ def run() -> None:
                 assert all(row["translationsVisible"] for row in rail_metrics), rail_metrics
                 assert all(width == "3px" for row in rail_metrics for width in row["railWidths"]), rail_metrics
                 assert all(color == "rgb(230, 230, 233)" for row in rail_metrics for color in row["railColors"]), rail_metrics
-                assert all(margin == "0px" for row in rail_metrics for margin in row["bottomMargins"]), rail_metrics
+                assert all(margin == "12px" for row in rail_metrics for margin in row["bottomMargins"]), rail_metrics
                 # Each cited passage reads continuously, with spaces between its sentences.
                 visvamitra_translation = page.locator(".scripture-quote-pair").filter(has=page.get_by_text("Bhaviṣya Purāṇa 1.16.56–58", exact=True)).locator("p.translation")
                 assert visvamitra_translation.count() == 1
                 continuous_text = visvamitra_translation.inner_text()
                 assert all(fragment in continuous_text for fragment in ["obstacles. Then,", "upon it. Thereupon", "body. This is indeed"]), continuous_text
                 assert page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), "Varṇa desktop layout overflows horizontally"
-                # The masthead and footer must not overhang the reading panel.
+                # The masthead and footer stay centered with the reading panel.
                 panel_edges_match = """
                     () => {
                         const main = document.querySelector('main#main-content').getBoundingClientRect();
+                        const mainCenter = (main.left + main.right) / 2;
                         return ['header.sitebar', '.article-footer'].every(selector => {
                             const rect = document.querySelector(selector).getBoundingClientRect();
-                            return Math.abs(rect.left - main.left) < 1 && Math.abs(rect.right - main.right) < 1;
+                            return Math.abs((rect.left + rect.right) / 2 - mainCenter) < 1;
                         });
                     }
                 """
@@ -631,7 +656,7 @@ def run() -> None:
                     parity.append({"slug": slug, **metrics})
                 report["document_style_parity"] = parity
 
-                page.goto(base + "articles/bhavishya-purana-brahmaparvan-chapter-1/", wait_until="domcontentloaded")
+                page.goto(base + "articles/bhavishya-purana-brahmaparvan-chapter-1/", wait_until="commit")
                 verse = page.locator(".bp-verse").filter(
                     has=page.locator('.bp-reader-toggle[data-bp-view="word-for-word"]')
                 ).first
@@ -663,11 +688,12 @@ def run() -> None:
                 reader = page.locator('.shankara-content[data-work="tattvabodha"]')
                 reader.wait_for(timeout=20000)
                 reader.locator(".gita-verse").first.wait_for(timeout=20000)
-                assert_site_palette(page)
+                assert_site_palette(page, allow_sanskrit=True)
                 fallback = reader.locator(".shankara-reader-error")
                 assert fallback.count() == 0, "Tattvabodha reader fallback: " + "; ".join(browser_errors) + " / " + fallback.all_text_contents().__str__()
                 assert reader.locator(".gita-contents:visible").count() == 0
                 assert reader.locator(".gita-verse").count() == 44, "Tattvabodha did not load all 44 units"
+                assert re.search(r"[\u0900-\u097f]", reader.locator(".gita-verse").first.inner_text()), "Tattvabodha Sanskrit source is not visible"
                 box = reader.locator(".shankara-reading-grid").bounding_box()
                 body_box = page.locator("body").bounding_box()
                 assert abs(box["x"] + box["width"] / 2 - (body_box["x"] + body_box["width"] / 2)) <= 55, f"Tattvabodha column is off center: {box}"

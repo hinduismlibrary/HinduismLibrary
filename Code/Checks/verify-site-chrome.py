@@ -4,9 +4,18 @@ from pathlib import Path
 import os
 import re
 import sys
+from site_seo import base_path_for
 
 ROOT = Path(__file__).resolve().parents[3]
 SITE = Path(os.environ.get("VERIFY_SITE_ROOT", ROOT / "site")).resolve()
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/HinduismLibrary")
+BASE_PATH = base_path_for(REPOSITORY)
+
+
+def project_path(path: str) -> str:
+    return f"{BASE_PATH}{path}" if BASE_PATH else path
+
+
 SUPPORTED_THEME_VERSIONS = (
     "20261019-unified-theme-4",
     "20261020-on-site-search-1",
@@ -107,16 +116,16 @@ expected_loader = re.compile(
     rf"""<script\b[^>]*\bsrc=["'][^"']*/assets/js/(?:site|site-chrome)\.js\?v={re.escape(cache_version)}["']""",
     re.IGNORECASE,
 )
-expected_css = f"/advaita/assets/css/site-chrome.css?v={cache_version}"
+expected_css = f"{project_path('/assets/css/site-chrome.css')}?v={cache_version}"
 ISOLATED_READER = re.compile(r"""\bdata-reader-isolated\s*=\s*(["'])mandukya\1""", re.IGNORECASE)
 LOCAL_NAV = re.compile(
     r"""<nav\b(?=[^>]*\bclass\s*=\s*(["'])[^"']*\bmk-local-nav\b[^"']*\1)[^>]*>([\s\S]*?)</nav\s*>""",
     re.IGNORECASE,
 )
 LOCAL_HEADER = re.compile(r"""<header\b[^>]*\bclass\s*=\s*(["'])[^"']*\bmk-local-header\b[^"']*\1""", re.IGNORECASE)
-HOME_LINK = re.compile(r"""<a\b[^>]*\bhref\s*=\s*(["'])/advaita/\1[^>]*>""", re.IGNORECASE)
-TEXTS_LINK = re.compile(r"""<a\b[^>]*\bhref\s*=\s*(["'])/advaita/books/adi-shankaracharya/\1[^>]*>""", re.IGNORECASE)
-SEARCH_LINK = re.compile(r"""<a\b[^>]*\bhref\s*=\s*(["'])/advaita/search/\1[^>]*>""", re.IGNORECASE)
+HOME_LINK = re.compile(rf"""<a\b[^>]*\bhref\s*=\s*(["']){re.escape(project_path('/'))}\1[^>]*>""", re.IGNORECASE)
+TEXTS_LINK = re.compile(rf"""<a\b[^>]*\bhref\s*=\s*(["']){re.escape(project_path('/books/adi-shankaracharya/'))}\1[^>]*>""", re.IGNORECASE)
+SEARCH_LINK = re.compile(rf"""<a\b[^>]*\bhref\s*=\s*(["']){re.escape(project_path('/search/'))}\1[^>]*>""", re.IGNORECASE)
 READER_STYLESHEET = re.compile(r"<link\b(?=[^>]*mandukya-editorial-reader\.css)[^>]*>", re.IGNORECASE)
 SHARED_CHROME = re.compile(r"(?:site-chrome\.(?:css|js))", re.IGNORECASE)
 

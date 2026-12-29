@@ -201,14 +201,22 @@ def trim_description(value: str, limit: int = 160) -> str:
     return value[:boundary].rstrip(" ,;:—-") + "…"
 
 
-def base_url_for(repository: str) -> str:
+def base_path_for(repository: str) -> str:
     owner, separator, name = repository.partition("/")
     if not separator or not owner or not name:
         raise RuntimeError(f"Invalid GitHub repository: {repository!r}")
     host = owner.casefold() + ".github.io"
     if name.casefold() == host:
-        return "https://" + host
-    return "https://" + host + "/" + quote(name, safe="-._~")
+        return ""
+    return "/" + quote(name, safe="-._~")
+
+
+def base_url_for(repository: str) -> str:
+    owner, separator, name = repository.partition("/")
+    if not separator or not owner or not name:
+        raise RuntimeError(f"Invalid GitHub repository: {repository!r}")
+    host = owner.casefold() + ".github.io"
+    return "https://" + host + base_path_for(repository)
 
 
 def url_for_page(relative: str, base_url: str) -> str:
