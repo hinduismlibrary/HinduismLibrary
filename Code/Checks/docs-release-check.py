@@ -138,7 +138,7 @@ def main():
                     assert sidebar.count() == 0, route
                     if not route:
                         home_groups = page.locator(".vd-topic-directory .hp-panel")
-                        expected_home_titles = ["Varṇa and Social Topics", "Prasthānatrayī — Vedānta", "Itihāsas", "Purāṇas", "Smṛtis", "Advaita Darśana", "Buddhism", "Articles on Various Hindu Topics", "History & Indology"]
+                        expected_home_titles = ["Varṇa and Social Topics", "Prasthānatrayī — Vedānta", "Itihāsas", "Purāṇas — with all bhāṣyas", "Smṛtis — with all bhāṣyas", "Advaita Darśana", "Buddhism", "Articles on Various Hindu Topics", "History & Indology"]
                         assert home_groups.count() == 9
                         home_titles = home_groups.locator(".hp-section-en").all_text_contents()
                         assert home_titles == expected_home_titles, home_titles
@@ -160,17 +160,22 @@ def main():
                         assert page.locator("#buddhism .hp-link-list li").count() == 1
                         assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
                         assert page.locator("#upanishads .hp-link-list li").count() == 13
+                        assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13) — with all bhāṣyas"
+                        assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras — with all bhāṣyas", "Bhagavad Gītā — with all bhāṣyas"]
                         assert page.locator("#puranas .catalog-purana-list li").count() == 20
                         assert page.locator("#smritis .catalog-smriti-list li").count() == 39
-                        assert home_groups.locator(".hp-subsection-title").count() == 3
+                        assert page.locator("#puranas a[href='/advaita/pages/bhavishya-purana/']").count() == 1
+                        assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
+                        assert home_groups.locator(".hp-subsection-title").count() == 1
                         home_links = page.locator(".hp-home .hp-link-list a").evaluate_all("nodes=>nodes.map(a=>a.getAttribute('href'))")
-                        assert len(home_links) == 94, home_links
-                        assert page.locator(".hp-home a").count() == 94
-                        assert page.locator(".hp-home a:visible").count() == 80
+                        assert len(home_links) == 93, home_links
+                        assert page.locator(".hp-home a").count() == 93
+                        assert page.locator(".hp-home a:visible").count() == 79
                         assert page.locator("#puranas .catalog-purana-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert page.locator("#smritis .catalog-smriti-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert home_links[0] == "/advaita/articles/varna-vicara/", home_links
                         assert page.locator("#documents").count() == 1
+                        assert page.locator("#dharma a[href='/advaita/articles/bhavisya-purana-addresses-varna-system/']").count() == 0
                         assert page.locator("body.library-catalog-home").count() == 1
                     if route == "pages/advaita-treatises-and-stotrams/":
                         assert page.get_by_role("heading", name="Advaita treatises and stotrams", level=1).count() == 1
