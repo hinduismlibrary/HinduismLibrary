@@ -145,9 +145,9 @@ def main():
                         home_titles = home_groups.locator(".hp-section-en").all_text_contents()
                         assert home_titles == expected_home_titles, home_titles
                         visible_groups = page.locator(".vd-topic-directory .hp-panel:visible")
-                        hidden_groups = page.locator("#advaita, #buddhism, #hindu-articles, #indology")
-                        assert visible_groups.locator(".hp-section-en").all_text_contents() == expected_home_titles[:5]
-                        assert hidden_groups.count() == 4
+                        hidden_groups = page.locator("#dharma, #advaita, #buddhism, #hindu-articles, #indology")
+                        assert visible_groups.locator(".hp-section-en").all_text_contents() == expected_home_titles[1:5]
+                        assert hidden_groups.count() == 5
                         assert hidden_groups.evaluate_all("nodes => nodes.every(node => node.hidden && getComputedStyle(node).display === 'none')")
                         advaita_home_link = page.locator("#advaita .hp-link-list a")
                         assert advaita_home_link.count() == 1
@@ -175,7 +175,7 @@ def main():
                         home_links = page.locator(".hp-home .hp-link-list a").evaluate_all("nodes=>nodes.map(a=>a.getAttribute('href'))")
                         assert len(home_links) == 95, home_links
                         assert page.locator(".hp-home a").count() == 95
-                        assert page.locator(".hp-home a:visible").count() == 81
+                        assert page.locator(".hp-home a:visible").count() == 78
                         assert page.locator("#puranas .catalog-purana-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert page.locator("#smritis .catalog-smriti-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert home_links[0] == "/advaita/articles/varna-vicara/", home_links

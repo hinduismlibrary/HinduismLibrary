@@ -145,11 +145,11 @@ def run() -> None:
                 assert page.locator("#upanishads .hp-link-list li").count() == 13
                 assert page.locator("#puranas .catalog-purana-list li").count() == 20
                 assert page.locator("#smritis .catalog-smriti-list li").count() == 41
-                hidden_sections = page.locator("#advaita, #buddhism, #hindu-articles, #indology")
-                assert hidden_sections.count() == 4
+                hidden_sections = page.locator("#dharma, #advaita, #buddhism, #hindu-articles, #indology")
+                assert hidden_sections.count() == 5
                 assert hidden_sections.evaluate_all("nodes => nodes.every(node => node.hidden && getComputedStyle(node).display === 'none')")
-                assert page.locator(".vd-topic-directory .hp-panel:visible").count() == 5
-                assert page.locator(".hp-home a:visible").count() == 81
+                assert page.locator(".vd-topic-directory .hp-panel:visible").count() == 4
+                assert page.locator(".hp-home a:visible").count() == 78
                 assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                 assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
                 assert page.locator("#dharma a[href='/advaita/articles/hinduism-on-women/']").count() == 1
@@ -180,7 +180,7 @@ def run() -> None:
                 assert desktop_metrics["smritiColumns"] == "3", desktop_metrics
                 assert desktop_metrics["upanishadColumns"] == "2", desktop_metrics
                 assert desktop_metrics["scrollWidth"] <= desktop_metrics["innerWidth"] + 2, desktop_metrics
-                report["home"] = {"categories": 5, "linked_entries": 80, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
+                report["home"] = {"categories": 4, "linked_entries": 78, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
                 page.screenshot(path=str(OUT / "home.png"))
                 page.set_viewport_size({"width": 1024, "height": 900})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Tablet homepage overflows horizontally"
