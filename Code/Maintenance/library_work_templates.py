@@ -11,7 +11,6 @@ ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "Scriptures/Data/library-work-template-catalog.json"
 BASE = "/advaita/pages/library-work"
 HOME_LABEL_OVERRIDES = {
-    "Bhagavad Gītā with Śrīdhara Bhāṣya": "bhagavad-gita",
     "Mūlamadhyamakakārikā with Candrakīrti’s Commentary": "mulamadhyamakakarika",
 }
 
@@ -28,7 +27,30 @@ def _url(work_id: str, edition_id: str | None = None) -> str:
 
 def _outline_for_edition(work: dict, edition: dict) -> dict:
     edition_outlines = work.get("editionOutlines") or {}
-    return edition_outlines.get(edition["id"]) or work.get("outline") or {}
+    outline = edition_outlines.get(edition["id"])
+    if outline:
+        return outline
+    if edition.get("kind") == "sanskrit-bhashya":
+        english_commentary_id = edition["id"].removeprefix("sanskrit-")
+        outline = edition_outlines.get(english_commentary_id)
+        if outline:
+            return outline
+        outline = edition_outlines.get("sanskrit-text")
+        if outline:
+            return outline
+    return work.get("outline") or {}
+
+
+def _sanskrit_edition_title(work: dict, edition: dict) -> str:
+    title = str(work["sanskritTitleDeva"]).strip()
+    if edition["kind"] == "sanskrit":
+        return title + " — संस्कृतपाठः"
+    if edition["kind"] == "sanskrit-bhashya":
+        commentary_title = str(edition["commentary"].get("sanskritTitleDeva", "")).strip()
+        if not commentary_title:
+            raise RuntimeError(f"{work['id']} has a Sanskrit commentary route without a Devanāgarī title.")
+        return title + " — " + commentary_title
+    raise ValueError(f"{edition['kind']} is not a Sanskrit edition.")
 
 
 def _division_is_template_unit(division: dict) -> bool:
@@ -233,7 +255,8 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
     # labels with Sanskrit diacritics; translated chapter titles use numbered labels.
     words = {word.casefold() for word in re.findall(r"[A-Za-z]+", label)}
     if not words.intersection(english_heading_words) and re.search(r"[āīūṛṝḷṃḥśṣṭḍṇṅñĀĪŪṚṜḶṂḤŚṢṬḌṆṄÑ]", label):
-        return _iast_to_devanagari(label)
+        rendered = _iast_to_devanagari(label)
+        return re.sub(r"[0-9]", lambda match: _devanagari_number(match.group(0)), rendered)
     return "विभागः"
 
 
@@ -275,8 +298,8 @@ def _text_page(work: dict, edition: dict) -> str:
     deva = escape(work["sanskritTitleDeva"])
     outline = _outline_for_edition(work, edition)
     divisions = outline.get("divisions") or []
-    page_title = f"{title} — {edition_label}"
-    is_sanskrit = edition["kind"] == "sanskrit"
+    is_sanskrit = edition["kind"] in {"sanskrit", "sanskrit-bhashya"}
+    page_title = _sanskrit_edition_title(work, edition) if is_sanskrit else f"{title} — {edition_label}"
     chapter_count = _outline_chapter_count(outline)
     body_classes = "home-page library-catalog-home vd-chrome-page library-edition-page"
     if chapter_count > 100:
@@ -287,8 +310,8 @@ def _text_page(work: dict, edition: dict) -> str:
             return _sanskrit_outline_label(work, label)
         return _english_outline_label(label, unit=unit)
 
-    page_heading = deva if is_sanskrit else escape(page_title)
-    browser_title = deva if is_sanskrit else page_title
+    page_heading = escape(page_title)
+    browser_title = page_title
     page_language = "sa" if is_sanskrit else "en"
     contents_label = "विषयसूची" if is_sanskrit else "Chapters"
     return_label = "विषयसूची" if is_sanskrit else "Chapters"
@@ -308,8 +331,14 @@ def _text_page(work: dict, edition: dict) -> str:
         if kind == "sanskrit":
             return (
                 '<div class="library-template-fields">'
-                + field("देवनागरी", "sanskrit-deva", "sa-Deva")
-                + field("रोमनलिप्यन्तरम्", "sanskrit-iast", "sa-Latn")
+                + field("मूलपाठः", "sanskrit-deva", "sa-Deva")
+                + "</div>"
+            )
+        if kind == "sanskrit-bhashya":
+            return (
+                '<div class="library-template-fields">'
+                + field("मूलपाठः", "sanskrit-deva", "sa-Deva")
+                + field("भाष्यम् / टीका", "bhashya-deva", "sa-Deva")
                 + "</div>"
             )
         return (
@@ -384,9 +413,9 @@ def _text_page(work: dict, edition: dict) -> str:
                     f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
                     f'{heading_html}</section>'
                 )
-            unit_label = str(division.get("unitLabel") or label)
+            unit_label = display_label(source_label) if is_sanskrit else label
             unit_id = _slug("-".join((work["id"], *path_ids, "entry")))
-            unit_templates.append((" — ".join(parent_labels + (label, unit_label)), unit_id))
+            unit_templates.append((" — ".join(parent_labels + (label,)), unit_id))
             return (
                 f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
                 f'{heading_html}'
@@ -489,7 +518,16 @@ def _work_page(site: Path, work: dict) -> str:
                 "commentary": commentary,
             }
         )
-    options.append({"id": sanskrit_id, "kind": "sanskrit", "label": "Sanskrit text"})
+    options.append({"id": sanskrit_id, "kind": "sanskrit", "label": "संस्कृतपाठः"})
+    for commentary in work.get("commentaries", []):
+        options.append(
+            {
+                "id": "sanskrit-with-" + _slug(commentary["id"]) + "-bhashya",
+                "kind": "sanskrit-bhashya",
+                "label": commentary["sanskritTitleDeva"],
+                "commentary": commentary,
+            }
+        )
 
     for option in options:
         output = site / "pages" / "library-work" / work_id / option["id"] / "index.html"
@@ -502,8 +540,11 @@ def _work_page(site: Path, work: dict) -> str:
         for option in options
         if option["kind"] == "bhashya"
     ]
-    sanskrit_label = escape(title + " — " + options[-1]["label"])
-    sanskrit_link = link(sanskrit_label, _url(work_id, sanskrit_id))
+    sanskrit_options = [option for option in options if option["kind"] in {"sanskrit", "sanskrit-bhashya"}]
+    sanskrit_links = [
+        link(escape(_sanskrit_edition_title(work, option)), _url(work_id, option["id"]))
+        for option in sanskrit_options
+    ]
     commentary_section = (
         '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
         '<ul class="hp-link-list">' + "".join(commentary_links) + "</ul></section>"
@@ -537,9 +578,9 @@ def _work_page(site: Path, work: dict) -> str:
       <p class="library-script-name"><span lang="sa-Deva">{deva}</span><span lang="sa-Latn">{iast}</span></p>
     </header>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
-      <section class="hp-panel"><h2 class="hp-section-title">English translation</h2><ul class="hp-link-list">{''.join(contents)}</ul></section>
+      <section class="hp-panel"><h2 class="hp-section-title">English editions</h2><ul class="hp-link-list">{''.join(contents)}</ul></section>
       {commentary_section}
-      <section class="hp-panel"><h2 class="hp-section-title">Sanskrit text</h2><ul class="hp-link-list">{sanskrit_link}</ul></section>
+      <section class="hp-panel"><h2 class="hp-section-title" lang="sa-Deva">संस्कृतपाठाः</h2><ul class="hp-link-list">{''.join(sanskrit_links)}</ul></section>
       {existing_section}
     </div></div>
   </article></main>
@@ -653,14 +694,32 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
         work_path.parent.mkdir(parents=True, exist_ok=True)
         work_path.write_text(_work_page(site, work), encoding="utf-8")
         work_count += 1
-        edition_ids = ["english-translation", "sanskrit-text"] + [
+        english_commentary_ids = [
             "with-" + _slug(commentary["id"]) + "-bhashya"
             for commentary in work.get("commentaries", [])
         ]
-        edition_count += len(edition_ids)
-        for edition_id in edition_ids:
-            outline = (work.get("editionOutlines") or {}).get(edition_id) or work.get("outline") or {}
-            unit_count += outline_units(outline)
+        sanskrit_commentary_ids = [
+            "sanskrit-with-" + _slug(commentary["id"]) + "-bhashya"
+            for commentary in work.get("commentaries", [])
+        ]
+        edition_definitions = [
+            {"id": "english-translation", "kind": "english"},
+            {"id": "sanskrit-text", "kind": "sanskrit"},
+        ]
+        edition_definitions.extend(
+            {"id": edition_id, "kind": "bhashya"} for edition_id in english_commentary_ids
+        )
+        edition_definitions.extend(
+            {
+                "id": edition_id,
+                "kind": "sanskrit-bhashya",
+                "commentary": commentary,
+            }
+            for edition_id, commentary in zip(sanskrit_commentary_ids, work.get("commentaries", []))
+        )
+        edition_count += len(edition_definitions)
+        for edition in edition_definitions:
+            unit_count += outline_units(_outline_for_edition(work, edition))
     linked_home, linked_advaita = _replace_home_links(site, works)
     if linked_home + linked_advaita != len(works):
         raise RuntimeError("Not all catalog works received a homepage or Advaita index link.")
