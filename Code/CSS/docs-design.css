@@ -898,7 +898,6 @@ html body.vd-docs-reader:not(.home-page):not(#home-directory):not(#never-reader)
     display:none!important;
   }
 }
-
 /* Library edition pages use a wider outline while keeping the shared reader shell. */
 html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) {
   width:100%!important;
@@ -949,12 +948,5 @@ html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body
   html body.vd-docs-reader.library-edition-page.library-edition-wide-toc:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-edition-contents {
     columns:1!important;
     column-gap:0!important;
-  }
-}
-
-/* Keep the generated article contents disclosure visible on small screens. */
-@media screen and (max-width:620px) {
-  html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).article-standard-page:not(.advaita-standard-reader) .reader-grid>article.article>.mobile-toc {
-    display:block!important;
   }
 }
