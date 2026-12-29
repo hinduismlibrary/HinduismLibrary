@@ -141,6 +141,13 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
                 "status": "source-indexed",
                 "divisions": [{"id": "complete-text", "label": "पूर्णपाठः"}],
             }
+        # If a whole-work source is not indexed yet, search for the complete
+        # edition once. Repeating an English contents hierarchy with one broad
+        # source search per chapter produced empty, unreliable pseudo-fragments.
+        return {
+            "status": "source-indexed",
+            "divisions": [{"id": "complete-text", "label": "पूर्णपाठः"}],
+        }
     outline = edition_outlines.get(edition["id"])
     if outline:
         return outline
@@ -588,6 +595,8 @@ def _text_page(work: dict, edition: dict) -> str:
     page_title = _sanskrit_edition_title(work, edition) if is_sanskrit else f"{title} — {edition_label}"
     chapter_count = _outline_chapter_count(outline)
     body_classes = "home-page library-catalog-home vd-chrome-page library-edition-page"
+    if is_sanskrit:
+        body_classes += " library-sanskrit-edition"
     if chapter_count > 100:
         body_classes += " library-edition-wide-toc"
 
@@ -692,7 +701,7 @@ def _text_page(work: dict, edition: dict) -> str:
                 commentary_author = str((edition.get("commentary") or {}).get("author", ""))
                 commentary_author_deva = _iast_to_devanagari(commentary_author) if commentary_author else ""
                 edition_source = str((edition.get("commentary") or {}).get("source", ""))
-                chapter_title = display_label(label, unit=True)
+                chapter_title = "" if unit_id.endswith("complete-text") else display_label(label, unit=True)
                 content_html = (
                     '<div class="library-wikisource-loader" '
                     f'data-work-title="{escape(work["sanskritTitleDeva"], quote=True)}" '
@@ -705,10 +714,14 @@ def _text_page(work: dict, edition: dict) -> str:
                 )
         else:
             content_html = fields()
+        return_link = (
+            "" if is_sanskrit else
+            f'<p class="library-template-return"><a href="#contents">{return_label}</a></p>'
+        )
         return (
             f'<section class="library-template-unit" id="{escape(unit_id, quote=True)}">'
             f'<h2 class="hp-section-title library-unit-title">{escape(label)}</h2>{content_html}'
-            f'<p class="library-template-return"><a href="#contents">{return_label}</a></p></section>'
+            f'{return_link}</section>'
         )
 
     def render_division(
@@ -808,7 +821,7 @@ def _text_page(work: dict, edition: dict) -> str:
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-actual-sanskrit-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-full-sanskrit-page-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -822,7 +835,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261229-actual-sanskrit-3"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261229-full-sanskrit-page-1"></script>
 </body>
 </html>
 '''
