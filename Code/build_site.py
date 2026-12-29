@@ -182,7 +182,7 @@ def main():
         print(
             f"Assembled {len(seen)} public files, generated {generated_chapters} Bhāgavatam chapter routes, "
             f"{work_pages} library work pages, {edition_pages} edition templates, "
-            f"and navigation for {template_units} work divisions."
+            f"and {template_units} linked unit templates across those editions."
         )
         site.rename(ROOT / "site")
         tools.rename(ROOT / "tools")

@@ -26,13 +26,23 @@ def _url(work_id: str, edition_id: str | None = None) -> str:
     return path if edition_id is None else f"{path}{edition_id}/"
 
 
+def _outline_for_edition(work: dict, edition: dict) -> dict:
+    edition_outlines = work.get("editionOutlines") or {}
+    return edition_outlines.get(edition["id"]) or work.get("outline") or {}
+
+
+def _division_is_template_unit(division: dict) -> bool:
+    """Chapter-level parent headings also need their own linked text template."""
+    return bool(re.match(r"^(?:Chapter|Adhyāya|Adhyaya)\b", str(division.get("label", ""))))
+
+
 def _text_page(work: dict, edition: dict) -> str:
     title = escape(work["title"])
     edition_label = escape(edition["label"])
     canonical = "https://hinduismlibrary.github.io" + _url(work["id"], edition["id"])
     deva = escape(work["sanskritTitleDeva"])
     iast = escape(work["sanskritTitleIast"])
-    outline = work.get("outline") or {}
+    outline = _outline_for_edition(work, edition)
     divisions = outline.get("divisions") or []
     page_title = f"{title} — {edition_label}"
 
@@ -65,63 +75,111 @@ def _text_page(work: dict, edition: dict) -> str:
             + "</div>"
         )
 
-    def unit_details(label: str, unit_id: str) -> str:
-        unit_id = _slug(unit_id)
+    unit_templates: list[tuple[str, str]] = []
+
+    def division_units(division: dict) -> list[dict]:
+        if "count" in division:
+            unit_label = str(division.get("unitLabel") or "").strip()
+            if not unit_label:
+                raise RuntimeError(
+                    f"{work['id']} outline division {division.get('id', division.get('label'))!r} has a count but no unitLabel."
+                )
+            return [
+                {"id": f"{_slug(unit_label)}-{number}", "label": f"{unit_label} {number}"}
+                for number in range(1, int(division["count"]) + 1)
+            ]
+        return division.get("units") or []
+
+    def unit_template(label: str, unit_id: str) -> str:
         return (
-            f'<li><details class="library-template-unit" id="{escape(unit_id, quote=True)}">'
-            f'<summary>{escape(label)}</summary>{fields()}</details></li>'
+            f'<section class="library-template-unit" id="{escape(unit_id, quote=True)}">'
+            f'<h2 class="hp-section-title library-unit-title">{escape(label)}</h2>{fields()}'
+            '<p class="library-template-return"><a href="#contents">Contents</a></p></section>'
         )
 
-    def render_division(division: dict, prefix: str = "") -> str:
+    def render_division(
+        division: dict,
+        parent_labels: tuple[str, ...] = (),
+        parent_ids: tuple[str, ...] = (),
+    ) -> str:
         label = str(division.get("label", "Contents"))
-        division_id = _slug(prefix + "-" + str(division.get("id", label)))
+        division_key = str(division.get("id", label))
+        path_ids = parent_ids + (division_key,)
+        division_id = _slug(work["id"] + "-" + "-".join(path_ids))
+        is_template_unit = _division_is_template_unit(division)
+        heading = escape(label)
+        if is_template_unit:
+            target_id = _slug("-".join((work["id"], *path_ids, "chapter-text")))
+            unit_templates.append((" — ".join(parent_labels + (label,)), target_id))
+            heading = (
+                f'<a class="library-unit-link library-division-link" href="#{escape(target_id, quote=True)}">'
+                f'{escape(label)}</a>'
+            )
         if division.get("children"):
-            content = "".join(render_division(child, division_id) for child in division["children"])
+            content = "".join(
+                render_division(child, parent_labels + (label,), path_ids)
+                for child in division["children"]
+            )
             return (
-                f'<section class="hp-panel library-outline-group" id="{escape(division_id, quote=True)}">'
-                f'<h3 class="hp-subsection-title">{escape(label)}</h3>{content}</section>'
+                f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
+                f'<h3 class="hp-subsection-title">{heading}</h3>{content}</section>'
             )
 
-        if "count" in division:
-            count = int(division["count"])
-            unit_label = str(division.get("unitLabel", "Section"))
-            units = [
-                {"id": f'{division_id}-{unit_label.lower()}-{number}', "label": f"{unit_label} {number}"}
-                for number in range(1, count + 1)
-            ]
-        else:
-            units = division.get("units") or []
+        units = division_units(division)
 
         if not units:
+            if is_template_unit:
+                return (
+                    f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
+                    f'<h3 class="hp-subsection-title">{heading}</h3></section>'
+                )
+            unit_label = str(division.get("unitLabel") or label)
+            unit_id = _slug("-".join((work["id"], *path_ids, "entry")))
+            unit_templates.append((" — ".join(parent_labels + (label, unit_label)), unit_id))
             return (
-                f'<section class="hp-panel library-outline-group" id="{escape(division_id, quote=True)}">'
+                f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
                 f'<h3 class="hp-subsection-title">{escape(label)}</h3>'
-                f'<ul class="hp-link-list">{unit_details(label + " — contents template", division_id + "-contents")}</ul></section>'
+                f'<ul class="hp-link-list catalog-grid-list library-unit-list">'
+                f'<li><a class="library-unit-link" href="#{unit_id}">{escape(unit_label)}</a></li></ul>'
+                '</section>'
             )
 
         items = []
         for number, unit in enumerate(units, 1):
-            unit_label = str(unit.get("label") or f'{division.get("unitLabel", "Section")} {number}')
+            unit_label = str(unit.get("label") or f'{division.get("unitLabel", "Unit")} {number}')
             unit_id = str(unit.get("id") or f"unit-{number}")
-            if unit.get("children"):
-                items.append(render_division(unit, division_id))
+            if unit.get("children") or unit.get("units") or "count" in unit:
+                items.append(
+                    '<li class="library-unit-group">'
+                    + render_division(unit, parent_labels + (label,), path_ids)
+                    + '</li>'
+                )
             else:
-                items.append(unit_details(unit_label, division_id + "-" + unit_id))
+                target_id = _slug("-".join((work["id"], *path_ids, unit_id)))
+                full_label = " — ".join(parent_labels + (label, unit_label))
+                items.append(
+                    f'<li><a class="library-unit-link" href="#{escape(target_id, quote=True)}">'
+                    f'{escape(unit_label)}</a></li>'
+                )
+                unit_templates.append((full_label, target_id))
         list_class = "hp-link-list catalog-grid-list library-unit-list"
         return (
-            f'<section class="hp-panel library-outline-group" id="{escape(division_id, quote=True)}">'
-            f'<h3 class="hp-subsection-title">{escape(label)}</h3>'
+            f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
+            f'<h3 class="hp-subsection-title">{heading}</h3>'
             f'<ul class="{list_class}">{"".join(items)}</ul></section>'
         )
 
-    outline_html = "".join(render_division(division, work["id"]) for division in divisions)
+    outline_html = "".join(render_division(division) for division in divisions)
     if not outline_html:
+        unit_id = _slug(work["id"] + "-complete-text")
         outline_html = (
-            '<section class="hp-panel library-outline-group"><h2 class="hp-section-title">Contents</h2>'
-            '<ul class="hp-link-list">'
-            + unit_details("Contents template", "contents-template")
-            + "</ul></section>"
+            '<section class="library-outline-group">'
+            '<ul class="hp-link-list catalog-grid-list library-unit-list">'
+            f'<li><a class="library-unit-link" href="#{unit_id}">Complete text</a></li></ul></section>'
         )
+        unit_templates.append(("Complete text", unit_id))
+
+    template_html = "".join(unit_template(label, unit_id) for label, unit_id in unit_templates)
 
     return f'''<!doctype html>
 <html lang="en" class="home-library-shell">
@@ -132,7 +190,7 @@ def _text_page(work: dict, edition: dict) -> str:
   <title>{escape(page_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-library-template-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-library-edition-blue-links-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page">
   <main class="site-main"><article class="hp-home">
@@ -141,8 +199,9 @@ def _text_page(work: dict, edition: dict) -> str:
       <h1 class="hp-home-title">{escape(page_title)}</h1>
       <p class="library-script-name"><span lang="sa-Deva">{deva}</span><span lang="sa-Latn">{iast}</span></p>
     </header>
+    <section class="library-template-targets" aria-label="Text template">{template_html}</section>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
-      <section class="hp-panel"><h2 class="hp-section-title">Contents</h2>{outline_html}</section>
+      <section class="hp-panel library-edition-contents" id="contents"><h2 class="hp-section-title">Contents</h2>{outline_html}</section>
     </div></div>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
@@ -168,7 +227,7 @@ def _work_page(site: Path, work: dict) -> str:
         {
             "id": english_id,
             "kind": "english",
-            "label": work["title"] + " — English translation",
+            "label": "English translation",
         }
     ]
     for commentary in work.get("commentaries", []):
@@ -176,24 +235,24 @@ def _work_page(site: Path, work: dict) -> str:
             {
                 "id": "with-" + _slug(commentary["id"]) + "-bhashya",
                 "kind": "bhashya",
-                "label": f'{work["title"]} with {commentary["author"]}’s {commentary.get("work", "Bhāṣya")}',
+                "label": f'with {commentary["author"]}’s {commentary.get("work", "Bhāṣya")}',
                 "commentary": commentary,
             }
         )
-    options.append({"id": sanskrit_id, "kind": "sanskrit", "label": work["title"] + " — Sanskrit text"})
+    options.append({"id": sanskrit_id, "kind": "sanskrit", "label": "Sanskrit text"})
 
     for option in options:
         output = site / "pages" / "library-work" / work_id / option["id"] / "index.html"
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(_text_page(work, option), encoding="utf-8")
 
-    contents = [link(escape(options[0]["label"]), _url(work_id, english_id))]
+    contents = [link(escape(title + " — " + options[0]["label"]), _url(work_id, english_id))]
     commentary_links = [
-        link(escape(option["label"]), _url(work_id, option["id"]))
+        link(escape(title + " " + option["label"]), _url(work_id, option["id"]))
         for option in options
         if option["kind"] == "bhashya"
     ]
-    sanskrit_label = escape(options[-1]["label"])
+    sanskrit_label = escape(title + " — " + options[-1]["label"])
     sanskrit_link = link(sanskrit_label, _url(work_id, sanskrit_id))
     commentary_section = (
         '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
@@ -218,7 +277,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-library-template-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-library-edition-blue-links-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page">
   <main class="site-main"><article class="hp-home">
@@ -316,13 +375,25 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
     edition_count = 0
     unit_count = 0
     def division_units(division: dict) -> int:
+        own = 1 if _division_is_template_unit(division) else 0
         if "count" in division:
-            return int(division["count"])
+            return own + int(division["count"])
         if division.get("children"):
-            return sum(division_units(child) for child in division["children"])
+            return own + sum(division_units(child) for child in division["children"])
         if "units" in division:
-            return max(1, len(division.get("units", [])))
-        return 1
+            units = division.get("units", [])
+            if not units:
+                return own + (0 if own else 1)
+            return own + sum(
+                division_units(unit)
+                if unit.get("children") or unit.get("units") or "count" in unit
+                else 1
+                for unit in units
+            )
+        return own or 1
+
+    def outline_units(outline: dict) -> int:
+        return sum(division_units(division) for division in outline.get("divisions", [])) or 1
 
     for work in works:
         for required in ("id", "group", "title", "sanskritTitleIast", "sanskritTitleDeva", "outline"):
@@ -332,9 +403,14 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
         work_path.parent.mkdir(parents=True, exist_ok=True)
         work_path.write_text(_work_page(site, work), encoding="utf-8")
         work_count += 1
-        edition_count += 2 + len(work.get("commentaries", []))
-        for division in (work.get("outline") or {}).get("divisions", []):
-            unit_count += division_units(division)
+        edition_ids = ["english-translation", "sanskrit-text"] + [
+            "with-" + _slug(commentary["id"]) + "-bhashya"
+            for commentary in work.get("commentaries", [])
+        ]
+        edition_count += len(edition_ids)
+        for edition_id in edition_ids:
+            outline = (work.get("editionOutlines") or {}).get(edition_id) or work.get("outline") or {}
+            unit_count += outline_units(outline)
     linked_home, linked_advaita = _replace_home_links(site, works)
     if linked_home + linked_advaita != len(works):
         raise RuntimeError("Not all catalog works received a homepage or Advaita index link.")

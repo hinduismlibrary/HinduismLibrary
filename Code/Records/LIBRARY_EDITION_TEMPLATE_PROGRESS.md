@@ -143,3 +143,21 @@ Scope: add a work page, English translation template, Sanskrit template (Devanā
 - Shared chrome: passed on 1,783 full pages. Site integrity: passed for 1,783 HTML documents, 44,592 local references, and 1,737 sitemap URLs.
 - MMK, quotation alignment, analytics consent, Pagefind, and docs release checks: passed.
 - The advisory visual smoke check passed its Mahābhārata Critical Edition path and Devanāgarī/IAST slots, then stopped on an existing hidden Contents link in the unrelated Manusmṛti article. The workflow marks that legacy visual smoke step as non-blocking.
+
+## Follow-up: homepage-style edition navigation and named contents
+
+This follow-up corrects the edition pages after the first review. It supersedes earlier contents counts where the new per-edition source outline differs.
+
+- Every contents entry is a blue link using the homepage link styling. Selecting it opens the matching blank template on the edition page. Chapter-level parents in nested outlines are links too.
+- Chāndogya now shows eight linked chapters with the source’s exact section labels (for example, “Section 1.1”) below them. Bṛhadāraṇyaka shows six linked chapters with the 47 source-titled sections underneath. The word “section” remains only where it is the source’s actual division name.
+- Source-based English maps now cover Brahma Purāṇa (131 pages), Nāradīya Purāṇa (247), Garuḍa Purāṇa (248), Viṣṇu Purāṇa / Wilson (125), Śiva Purāṇa (457), Skanda Purāṇa (1,741), Devībhāgavata Purāṇa (318), Brahma Sūtras (190 Adhikaraṇas plus source Introduction pages), Chāndogya (154 sections), Bṛhadāraṇyaka (47 sections), Liṅga Purāṇa (163), Mārkaṇḍeya Purāṇa (137 cantos), Agni Purāṇa (382), Padma Purāṇa (676), Brahmāṇḍa Purāṇa (116 chapters plus the direct Lalitā-māhātmya page), and Bhāgavata Purāṇa (347 Wisdomlib pages including lettered subdivisions).
+- Source labels are retained where available. The current interface does not invent topical chapter titles. Thirty previously fake one-item “Section 1” scaffolds now use a single “Complete text” link until an edition-specific contents list is verified.
+- Viṣṇu, Bhāgavata, and Liṅga Sanskrit outlines remain distinct from the newly sourced English edition maps where the local source’s counts or order differ. Non-Śaṅkara Brahma Sūtra templates retain chapter/pāda divisions; only the Śaṅkara route uses the Wisdomlib Adhikaraṇa list.
+
+## Latest correction: homepage styling on generated text pages
+
+- Generated work and edition pages now receive the same homepage stylesheet rules after deployment normalizes the generated `<body>` element. The stylesheet cache key was bumped so browsers request the corrected rules.
+- Edition contents remain plain blue links. Clicking a chapter or division reveals only its own text template, shown as a homepage-style heading and language slots above the contents list; it no longer appears as a native accordion.
+- Final clean build: 2,164 public files, 107 work pages, 259 edition pages, and 32,074 linked unit templates.
+- Final checks: template validator passed (107 work pages / 259 editions / 32,074 templates); shared chrome passed on 1,783 full HTML pages; site integrity passed on 1,783 HTML documents, 108,740 local references, and 1,737 sitemap URLs.
+- Shared-browser inspection confirmed the Chāndogya English route’s blue three-column contents links and that selecting Section 1.1 displays one plain text template above the contents list. Automated Playwright visual smoke remains unavailable in this environment because its Chromium binary is missing.
