@@ -208,14 +208,56 @@ def run() -> None:
                 assert page.locator('.library-script-name [lang="sa-Deva"]').is_visible()
                 assert page.locator('.library-script-name [lang="sa-Latn"]').is_visible()
                 page.locator("a[href='/advaita/pages/library-work/mahabharata/sanskrit-text/']").click()
-                page.wait_for_function("document.querySelectorAll('details.library-template-unit').length === 1995", timeout=30000)
-                chapter_units = page.locator("details.library-template-unit")
-                assert chapter_units.count() == 1995
-                assert chapter_units.first.locator("summary").inner_text() == "Adhyāya 1"
-                chapter_units.first.locator("summary").click()
-                assert chapter_units.first.locator('[data-template-slot="sanskrit-deva"]').is_visible()
-                assert chapter_units.first.locator('[data-template-slot="sanskrit-iast"]').is_visible()
+                assert page.locator("h1").inner_text() == "Mahābhārata — Sanskrit text"
+                page.wait_for_function("document.querySelectorAll('a.library-unit-link').length === 1995", timeout=30000)
+                chapter_links = page.locator("a.library-unit-link")
+                assert chapter_links.count() == 1995
+                assert chapter_links.first.inner_text() == "Adhyāya 1"
+                assert chapter_links.first.evaluate("el => getComputedStyle(el).color") != "rgb(0, 0, 0)"
+                assert page.locator(".library-template-unit:visible").count() == 0
+                first_target = chapter_links.first.get_attribute("href")
+                chapter_links.first.click()
+                chapter_unit = page.locator(".library-template-unit" + first_target)
+                assert chapter_unit.is_visible()
+                assert page.locator(".library-template-unit:visible").count() == 1
+                assert chapter_unit.locator('[data-template-slot="sanskrit-deva"]').is_visible()
+                assert chapter_unit.locator('[data-template-slot="sanskrit-iast"]').is_visible()
                 report["library_templates"] = {"Mahābhārata Critical Edition navigation": 1995, "Sanskrit slots": "Devanāgarī + IAST"}
+
+                page.goto(base + "pages/library-work/chandogya-upanisad/english-translation/", wait_until="domcontentloaded")
+                assert page.locator("h1").inner_text() == "Chāndogya Upaniṣad — English translation"
+                assert page.locator(".library-division-link").count() == 8
+                chapter_one = page.get_by_role("link", name="Chapter 1", exact=True)
+                assert chapter_one.is_visible()
+                section_links = page.locator(".library-unit-list a.library-unit-link")
+                assert section_links.count() == 154
+                assert section_links.first.inner_text() == "Section 1.1"
+                assert not any(re.fullmatch(r"Section \d+", label.strip()) for label in section_links.all_text_contents())
+                assert section_links.first.evaluate("el => getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
+                assert page.locator(".library-template-unit:visible").count() == 0
+                chapter_target = chapter_one.get_attribute("href")
+                chapter_one.click()
+                chapter_unit = page.locator(".library-template-unit" + chapter_target)
+                assert chapter_unit.is_visible() and page.locator(".library-template-unit:visible").count() == 1
+                assert chapter_unit.locator('[data-template-slot="translation"]').is_visible()
+                section_target = section_links.first.get_attribute("href")
+                section_links.first.click()
+                section_unit = page.locator(".library-template-unit" + section_target)
+                assert section_unit.is_visible() and page.locator(".library-template-unit:visible").count() == 1
+                report["chapter_navigation"] = {"Chāndogya chapters": 8, "numbered sections": 154, "labels": "Wisdomlib chapter and section hierarchy"}
+
+                page.goto(base + "pages/library-work/brahma-purana/english-translation/", wait_until="domcontentloaded")
+                purana_links = page.locator("a.library-unit-link")
+                assert purana_links.count() == 131
+                assert purana_links.first.inner_text() == "Chapter 1 - On the Origin of Devas and Asuras"
+                assert purana_links.last.inner_text() == "Chapter 138 - In praise of the (Brahmā-) Purāṇa"
+                report["puranic_navigation"] = {"Brahma Purāṇa named source pages": 131}
+
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.goto(base + "pages/library-work/mahabharata/sanskrit-text/", wait_until="domcontentloaded")
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Mobile edition contents overflow horizontally"
+                assert page.locator(".library-unit-list").first.evaluate("el => getComputedStyle(el).columnCount") == "1"
+                report["library_templates_mobile"] = {"chapter_links": 1995, "columns": 1, "horizontal_overflow": False}
 
                 page.goto(base + "articles/a-defence-of-the-manusmriti/", wait_until="domcontentloaded")
                 page.locator(".article-head h1").wait_for(timeout=20000)
