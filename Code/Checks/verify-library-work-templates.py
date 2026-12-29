@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Check generated library work routes, edition links, and empty text slots."""
+"""Check generated library routes, edition links, and Sanskrit source content."""
 from __future__ import annotations
 
 from html.parser import HTMLParser
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -15,7 +16,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_outline_label
+from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_outline_label, _wikisource_record
 
 
 class Page(HTMLParser):
@@ -26,6 +27,12 @@ class Page(HTMLParser):
         self.template_classes: list[set[str]] = []
         self.unit_links: list[str] = []
         self.slots: list[str] = []
+        self.sanskrit_content = 0
+        self.source_loaders = 0
+        self.local_sources = 0
+        self.local_source_files: list[str] = []
+        self.api_sources = 0
+        self.critical_sources = 0
         self.languages: set[str] = set()
         self.ids: list[str] = []
         self.h1_text: list[str] = []
@@ -62,6 +69,18 @@ class Page(HTMLParser):
             self.body_classes = set(values.get("class", "").split())
             self.body_chapter_count = values.get("data-chapter-count", "")
         classes = set(values.get("class", "").split())
+        if "library-sanskrit-content" in classes:
+            self.sanskrit_content += 1
+        if "library-wikisource-loader" in classes:
+            self.source_loaders += 1
+        if "library-wikisource-local" in classes:
+            self.local_sources += 1
+            if values.get("data-source-file"):
+                self.local_source_files.append(values["data-source-file"])
+        if "library-wikisource-api" in classes:
+            self.api_sources += 1
+        if "library-critical-source" in classes:
+            self.critical_sources += 1
         self.has_back_link = self.has_back_link or "library-back" in classes
         self.has_script_name = self.has_script_name or "library-script-name" in classes
         if "library-unit-title" in classes:
@@ -113,6 +132,8 @@ class Page(HTMLParser):
 
 
 def is_chapter_template_unit(division: dict) -> bool:
+    if division.get("template") is False:
+        return False
     return bool(re.match(r"^(?:Chapter|Adhyāya|Adhyaya|Sarga)\b", str(division.get("label", ""))))
 
 
@@ -159,6 +180,23 @@ def main() -> None:
         fail(f"Expected 109 unique library works; found {len(works)}.")
 
     errors: list[str] = []
+    source_manifest_path = SITE / "assets/data/wikisource-sanskrit-sources.json"
+    source_manifest = json.loads(source_manifest_path.read_text(encoding="utf-8")) if source_manifest_path.is_file() else {"routes": {}}
+    source_files: dict[str, str] = {}
+    for route_id, route_data in source_manifest.get("routes", {}).items():
+        for record in list((route_data.get("pages") or {}).values()) + ([route_data["default"]] if route_data.get("default") else []):
+            if not record.get("file"):
+                continue
+            source_file = str(record["file"])
+            source_path = SITE / "assets/data" / source_file
+            if not source_path.is_file():
+                errors.append(f"{route_id}: local Sanskrit source file is missing: {source_file}")
+                continue
+            if record.get("sha256"):
+                digest = hashlib.sha256(source_path.read_bytes()).hexdigest()
+                if digest != record["sha256"]:
+                    errors.append(f"{route_id}: local Sanskrit source hash does not match: {source_file}")
+            source_files[source_file] = route_id
     smriti_ids = {work["id"] for work in works if work.get("group") == "smritis"}
     if not {"guru", "taittira", "sankhya-smriti"}.issubset(smriti_ids) or "yogisvara" in smriti_ids:
         errors.append("Smṛti titles do not match the verified list update")
@@ -168,6 +206,24 @@ def main() -> None:
         errors.append("Sanskrit chapter labels do not preserve the source title in Devanāgarī")
     if _sanskrit_outline_label({"id": "bhagavata-purana"}, "Canto 1") != "स्कन्धः १":
         errors.append("Bhāgavata canto headings do not render their Sanskrit unit name")
+    if _sanskrit_outline_label({"id": "advaita-siddhi"}, "2. Examination of disagreement · विप्रतिपत्तिविचारः — श्लोकः 1.1.2") != "विप्रतिपत्तिविचारः — श्लोकः १.१.२":
+        errors.append("Sanskrit labels retain only their Devanāgarī titles")
+    work_by_id = {work["id"]: work for work in works}
+    source_checks = [
+        ("brahma-sutras", "अध्यायः १ — विभागः १ — अधिकरणम् १"),
+        ("katha-upanisad", "अध्यायः १ — वल्ली १"),
+        ("brhadaranyaka-upanisad", "अध्यायः ६ — विभागः १"),
+        ("bhagavata-purana", "स्कन्धः १ — अध्यायः १"),
+        ("visnu-purana", "अंशः १ — अध्यायः १"),
+        ("markandeya-purana", "अध्यायः १३४"),
+        ("manu", "अध्यायः १२"),
+    ]
+    for work_id, label in source_checks:
+        record = _wikisource_record(
+            work_by_id[work_id], {"id": "sanskrit-text"}, label, "chapter-1"
+        )
+        if not record or not record.get("file"):
+            errors.append(f"{work_id}: expected a pinned Sanskrit source for {label}")
     edition_count = 0
     unit_count = 0
     for work in works:
@@ -216,7 +272,7 @@ def main() -> None:
 
         for edition_id, kind, expected_fields in [
             ("english-translation", "english", {"translation"}),
-            ("sanskrit-text", "sanskrit", {"sanskrit-deva"}),
+            ("sanskrit-text", "sanskrit", set()),
         ]:
             route = base + edition_id + "/"
             page_file = route_file(route)
@@ -240,9 +296,13 @@ def main() -> None:
             if set(page.slots) != expected_fields:
                 errors.append(f"{work_id}/{kind}: text slots differ from {sorted(expected_fields)}")
             if len(page.slots) != expected_units * len(expected_fields):
-                errors.append(f"{work_id}/{kind}: expected {expected_units * len(expected_fields)} empty text slots, found {len(page.slots)}")
+                errors.append(f"{work_id}/{kind}: expected {expected_units * len(expected_fields)} template slots, found {len(page.slots)}")
             if kind == "sanskrit" and "sa-Deva" not in page.languages:
                 errors.append(f"{work_id}: Sanskrit route is missing its Devanāgarī language marker")
+            if kind == "sanskrit" and page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources != expected_units:
+                errors.append(f"{work_id}: Sanskrit units do not have text or a source loader")
+            if kind == "sanskrit" and any(source_file not in source_files for source_file in page.local_source_files):
+                errors.append(f"{work_id}: generated Sanskrit reader refers to an unmanifested local source")
             expected_title = work["sanskritTitleDeva"] + " — संस्कृतपाठः" if kind == "sanskrit" else work["title"] + " — English translation"
             if "".join(page.h1_text).strip() != expected_title:
                 errors.append(f"{work_id}/{kind}: expected one clean h1 {expected_title!r}, found {''.join(page.h1_text).strip()!r}")
@@ -254,6 +314,9 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: page chapter count {page.body_chapter_count!r} differs from outline count {chapter_count}")
             if has_two_columns != (chapter_count > 100):
                 errors.append(f"{work_id}/{kind}: two-column threshold does not match {chapter_count} source chapters")
+            if work_id == "markandeya-purana" and kind == "sanskrit":
+                if chapter_count != 134 or len(page.local_source_files) != 26 or len(set(page.local_source_files)) != 26:
+                    errors.append("Mārkaṇḍeya Sanskrit route must expose 26 distinct sourced batches for 134 chapters")
             if kind == "sanskrit" and any(re.search(r"[A-Za-z]", label) for label in page.unit_link_texts + page.template_title_texts + page.heading_texts + page.anchor_texts):
                 errors.append(f"{work_id}: Sanskrit chapter navigation contains Latin-script text")
             if kind == "english" and any(re.search(r"\b(?:Chapter|Canto|Section|Book|Part|Adhyāya|Adhyaya|Sarga)\s+[IVXLCDM]+\b", label) for label in page.unit_link_texts + page.template_title_texts):
@@ -284,7 +347,7 @@ def main() -> None:
             edition_id = f"with-{commentary['id']}-bhashya"
             route_definitions = [
                 (edition_id, {"sanskrit-deva", "sanskrit-iast", "translation", "bhashya-deva", "bhashya-iast", "bhashya-translation"}, None),
-                ("sanskrit-" + edition_id, {"sanskrit-deva", "bhashya-deva"}, work["sanskritTitleDeva"] + " — " + commentary["sanskritTitleDeva"]),
+                ("sanskrit-" + edition_id, set(), work["sanskritTitleDeva"] + " — " + commentary["sanskritTitleDeva"]),
             ]
             for route_id, expected_fields, expected_sanskrit_title in route_definitions:
                 page_file = route_file(base + route_id + "/")
@@ -309,10 +372,12 @@ def main() -> None:
                 if set(page.slots) != expected_fields:
                     errors.append(f"{work_id}/{route_id}: commentary slots differ from {sorted(expected_fields)}")
                 if len(page.slots) != expected_units * len(expected_fields):
-                    errors.append(f"{work_id}/{route_id}: expected {expected_units * len(expected_fields)} text slots, found {len(page.slots)}")
+                    errors.append(f"{work_id}/{route_id}: expected {expected_units * len(expected_fields)} template slots, found {len(page.slots)}")
                 if ("library-edition-wide-toc" in page.body_classes) != (_outline_chapter_count(outline) > 100):
                     errors.append(f"{work_id}/{route_id}: wide TOC threshold does not match its source units")
                 if expected_sanskrit_title:
+                    if page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources != expected_units:
+                        errors.append(f"{work_id}/{route_id}: Sanskrit units do not have text or a source loader")
                     if "sa-Deva" not in page.languages:
                         errors.append(f"{work_id}/{route_id}: Devanāgarī language marker missing")
                     labels = page.unit_link_texts + page.template_title_texts + page.heading_texts + page.anchor_texts + page.h1_text
