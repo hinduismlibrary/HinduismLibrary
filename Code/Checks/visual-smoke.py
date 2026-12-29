@@ -154,12 +154,12 @@ def run() -> None:
                 assert page.locator("#dharma a[href='/advaita/articles/varna-vicara/']").count() == 1
                 assert page.locator("#hindu-articles a[href='/advaita/articles/meat-eating-in-hinduism-through-the-lens-of-shastra/']").count() == 1
                 assert page.locator("#hindu-articles a[href='/advaita/articles/practical-guide-to-learning-sanskrit/']").count() == 1
-                assert page.locator("#prasthanatrayi a[href='/advaita/pages/bhagavad-gita/']").count() == 1
-                assert page.locator("#puranas a[href='/advaita/pages/bhavishya-purana/']").count() == 1
+                assert page.locator("#prasthanatrayi a[href='/advaita/pages/library-work/bhagavad-gita/']").count() == 1
+                assert page.locator("#puranas a[href='/advaita/pages/library-work/bhavisya-purana/']").count() == 1
                 assert page.locator("#dharma a[href='/advaita/articles/bhavisya-purana-addresses-varna-system/']").count() == 0
                 gap = page.locator("#itihasa .hp-section-title").evaluate("el => el.getBoundingClientRect().top - document.querySelector('#upanishads .catalog-upanishad-list').getBoundingClientRect().bottom")
                 assert 0 <= gap <= 44, gap
-                assert page.locator("#itihasa a[href^='https://en.wikipedia.org/']").count() == 2
+                assert page.locator("#itihasa a[href^='/advaita/pages/library-work/']").count() == 2
                 assert page.locator("#puranas .catalog-purana-list a").first.evaluate("(el)=>getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
                 assert page.locator("#smritis .catalog-smriti-list a").first.evaluate("(el)=>getComputedStyle(el).color") in ("rgb(47, 91, 211)", "rgb(138, 169, 255)")
                 assert page.locator("body.library-catalog-home").count() == 1
@@ -202,6 +202,21 @@ def run() -> None:
                 page.emulate_media(color_scheme="light")
 
                 page.set_viewport_size({"width": 1366, "height": 900})
+                page.goto(base, wait_until="domcontentloaded")
+                page.locator("#itihasa a[href='/advaita/pages/library-work/mahabharata/']").click()
+                expect(page.locator("h1")).to_contain_text("Mahābhārata")
+                assert page.locator('.library-script-name [lang="sa-Deva"]').is_visible()
+                assert page.locator('.library-script-name [lang="sa-Latn"]').is_visible()
+                page.locator("a[href='/advaita/pages/library-work/mahabharata/sanskrit-text/']").click()
+                page.wait_for_function("document.querySelectorAll('details.library-template-unit').length === 1995", timeout=30000)
+                chapter_units = page.locator("details.library-template-unit")
+                assert chapter_units.count() == 1995
+                assert chapter_units.first.locator("summary").inner_text() == "Adhyāya 1"
+                chapter_units.first.locator("summary").click()
+                assert chapter_units.first.locator('[data-template-slot="sanskrit-deva"]').is_visible()
+                assert chapter_units.first.locator('[data-template-slot="sanskrit-iast"]').is_visible()
+                report["library_templates"] = {"Mahābhārata Critical Edition navigation": 1995, "Sanskrit slots": "Devanāgarī + IAST"}
+
                 page.goto(base + "articles/a-defence-of-the-manusmriti/", wait_until="domcontentloaded")
                 page.locator(".article-head h1").wait_for(timeout=20000)
                 assert "Manusm" in page.locator(".article-head h1").inner_text()
@@ -242,7 +257,7 @@ def run() -> None:
                 assert page.locator("#text-editions").count() == 0
                 advaita_hrefs = advaita_links.evaluate_all("nodes => nodes.map(a => a.getAttribute('href'))")
                 assert len(advaita_hrefs) == 30 and len(set(advaita_hrefs)) == 30
-                assert all(href.startswith("/advaita/books/adi-shankaracharya/book-contents.html?work=") for href in advaita_hrefs), advaita_hrefs
+                assert all(href.startswith("/advaita/pages/library-work/") for href in advaita_hrefs), advaita_hrefs
                 assert all("full=" not in href for href in advaita_hrefs), advaita_hrefs
                 assert page.locator(".vd-docs-sidebar:visible, .side-toc:visible, [data-page-toc]:visible").count() == 0
                 page.evaluate("() => document.fonts.ready")
@@ -295,12 +310,14 @@ def run() -> None:
                 assert "Coverage runs through" not in page.locator("body").inner_text()
 
                 page.goto(base, wait_until="domcontentloaded")
-                bhavishya_home_link = page.locator('#puranas a[href="/advaita/pages/bhavishya-purana/"]')
+                bhavishya_home_link = page.locator('#puranas a[href="/advaita/pages/library-work/bhavisya-purana/"]')
                 assert bhavishya_home_link.count() == 1
                 bhavishya_home_link.click()
+                expect(page.locator("h1")).to_contain_text("Bhaviṣya Purāṇa")
+                assert page.locator("a[href='/advaita/pages/library-work/bhavisya-purana/english-translation/']").count() == 1
+                page.goto(base + "pages/bhavishya-purana/", wait_until="domcontentloaded")
                 expect(page.locator("#brahmaparvan")).to_be_visible()
                 assert "Madhyamaparvan and Uttaraparvan" in page.locator("#availability").inner_text()
-                page.goto(base + "pages/bhavishya-purana/", wait_until="domcontentloaded")
                 assert page.locator("#brahmaparvan .hp-link-list a").count() == 216
                 assert sum([7, 35, 32, 19]) == page.locator("#part-1 .hp-link-list a, #part-2 .hp-link-list a, #part-3 .hp-link-list a, #part-4 .hp-link-list a").count()
                 page.goto(base + "pages/bhavishya-purana-pratisargaparvan/", wait_until="domcontentloaded")

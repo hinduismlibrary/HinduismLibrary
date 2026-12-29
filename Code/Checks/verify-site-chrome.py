@@ -68,6 +68,7 @@ SUPPORTED_THEME_VERSIONS = (
     "20261225-all-scripture-layout-4",
     "20261226-firehymn-first-verse-1",
     "20261226-firehymn-chapter-1-1-13",
+    "20261229-library-template-1",
 )
 SUPPORTED_THEME_PATTERN = "|".join(re.escape(version) for version in SUPPORTED_THEME_VERSIONS)
 LOADER = re.compile(

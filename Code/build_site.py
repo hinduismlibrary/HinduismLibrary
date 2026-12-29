@@ -6,8 +6,12 @@ import re
 from pathlib import Path
 from shutil import copy2, copytree
 from tempfile import TemporaryDirectory
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "Code/Maintenance"))
+from library_work_templates import generate_library_work_template_pages
+
 MOUNTS = (
     ("Scriptures/Gita", "articles"),
     ("Scriptures/Bhavishya", "articles"),
@@ -174,7 +178,12 @@ def main():
         copy2(ROOT / "Code/article-content-audit.json", tools)
         copy2(ROOT / "Code/tools.gitignore", tools / ".gitignore")
         generated_chapters = generate_bhagavatam_chapter_pages(site)
-        print(f"Assembled {len(seen)} public files and generated {generated_chapters} Bhāgavatam chapter routes.")
+        work_pages, edition_pages, template_units = generate_library_work_template_pages(site)
+        print(
+            f"Assembled {len(seen)} public files, generated {generated_chapters} Bhāgavatam chapter routes, "
+            f"{work_pages} library work pages, {edition_pages} edition templates, "
+            f"and navigation for {template_units} work divisions."
+        )
         site.rename(ROOT / "site")
         tools.rename(ROOT / "tools")
 
