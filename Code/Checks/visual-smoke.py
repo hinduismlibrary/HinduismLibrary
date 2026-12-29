@@ -17,6 +17,10 @@ ROOT = Path(__file__).resolve().parents[3]
 SITE = ROOT / "site"
 OUT = ROOT / "visual-smoke-output"
 OUT.mkdir(exist_ok=True)
+CATALOG = json.loads((SITE / "assets/data/library-work-template-catalog.json").read_text(encoding="utf-8"))
+GITA_SANSKRIT_EDITION_COUNT = 1 + len(
+    next(work for work in CATALOG["works"] if work["id"] == "bhagavad-gita").get("commentaries", [])
+)
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -222,21 +226,57 @@ def run() -> None:
                 chapter_unit = page.locator(".library-template-unit" + first_target)
                 assert chapter_unit.is_visible()
                 assert page.locator(".library-template-unit:visible").count() == 1
-                assert chapter_unit.locator('[data-template-slot="sanskrit-deva"]').is_visible()
-                assert chapter_unit.locator('[data-template-slot="sanskrit-iast"]').count() == 0
-                report["library_templates"] = {"Mahābhārata Critical Edition navigation": 1995, "Sanskrit slots": "Devanāgarī only"}
+                assert chapter_unit.locator(".library-critical-source a").count() == 1
+                assert "mahabharata" in chapter_unit.locator(".library-critical-source a").get_attribute("href").lower()
+                assert chapter_unit.locator("[data-template-slot]").count() == 0
+                report["library_templates"] = {"Mahābhārata Critical Edition navigation": 1995, "Sanskrit source": "BORI electronic CE"}
 
                 page.goto(base + "pages/library-work/bhagavad-gita/", wait_until="domcontentloaded")
                 assert page.locator("h1").inner_text() == "Gītā"
                 assert page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/with-shankara-bhashya/']").count() == 1
                 assert page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/']").inner_text() == "भगवद्गीता — शाङ्करभाष्यम्"
-                assert page.locator("a[href^='/advaita/pages/library-work/bhagavad-gita/sanskrit-']").count() == 15
+                assert page.locator("a[href^='/advaita/pages/library-work/bhagavad-gita/sanskrit-']").count() == GITA_SANSKRIT_EDITION_COUNT
                 page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/']").click()
                 assert page.locator("h1").inner_text() == "भगवद्गीता — शाङ्करभाष्यम्"
-                assert page.locator(".library-template-unit [data-template-slot='sanskrit-deva']").count() > 0
-                assert page.locator(".library-template-unit [data-template-slot='bhashya-deva']").count() > 0
+                assert page.locator(".library-template-unit .library-wikisource-local").count() > 0
                 assert page.locator(".library-template-unit [data-template-slot='sanskrit-iast']").count() == 0
-                report["parallel_sanskrit_editions"] = {"Gītā Sanskrit titles": 15, "Śaṅkara Devanāgarī route": "present"}
+                report["parallel_sanskrit_editions"] = {"Gītā Sanskrit titles": 18, "Śaṅkara Devanāgarī route": "pinned source text"}
+
+                page.goto(base + "pages/library-work/bhagavad-gita/sanskrit-with-sridhara-bhashya/", wait_until="domcontentloaded")
+                sridhara_link = page.locator("a.library-unit-link").first
+                sridhara_target = sridhara_link.get_attribute("href")
+                sridhara_link.click()
+                sridhara_unit = page.locator(".library-template-unit" + sridhara_target)
+                expect(sridhara_unit).to_be_visible(timeout=10000)
+                assert sridhara_unit.locator(".library-sanskrit-content .library-sanskrit-text").count() > 0
+                assert sridhara_unit.locator("[data-template-slot]").count() == 0
+
+                page.goto(base + "pages/library-work/mundaka-upanisad/sanskrit-text/", wait_until="domcontentloaded")
+                page.locator("a.library-unit-link").first.click()
+                page.wait_for_selector(".library-template-unit:target .library-wikisource-local pre.library-sanskrit-text", timeout=10000)
+                assert "ॐ" in page.locator(".library-template-unit:target pre.library-sanskrit-text").inner_text()
+                report["upanishad_sanskrit"] = {"Muṇḍaka source": "pinned Sanskrit Wikisource text"}
+
+                for work_slug, work_title, first_text in [
+                    ("markandeya-purana", "मार्कण्डेयपुराणम् — संस्कृतपाठः", "आरम्भमङ्गलम्"),
+                    ("manu", "मनुस्मृति — संस्कृतपाठः", "मनुं एकाग्रं"),
+                    ("brahma-sutras", "ब्रह्मसूत्राणि — संस्कृतपाठः", "अथातो ब्रह्मजिज्ञासा"),
+                    ("bhagavata-purana", "श्रीमद्भागवतम् — संस्कृतपाठः", "जन्माद्यस्य"),
+                    ("visnu-purana", "विष्णुपुराणम् — संस्कृतपाठः", "पराशरं"),
+                ]:
+                    page.goto(base + f"pages/library-work/{work_slug}/sanskrit-text/", wait_until="domcontentloaded")
+                    assert page.locator("h1").inner_text() == work_title
+                    first_link = page.locator("a.library-unit-link").first
+                    target = first_link.get_attribute("href")
+                    first_link.click()
+                    text = page.locator(".library-template-unit" + target + " pre.library-sanskrit-text")
+                    expect(text).to_be_visible(timeout=10000)
+                    assert first_text in text.inner_text()
+                report["purana_smriti_and_sutra_sanskrit"] = {
+                    "Mārkaṇḍeya": "chapter source loaded",
+                    "Manu": "chapter source loaded",
+                    "Brahma Sūtra": "pāda source loaded",
+                }
 
                 page.goto(base + "pages/library-work/chandogya-upanisad/english-translation/", wait_until="domcontentloaded")
                 assert page.locator("h1").inner_text() == "Chāndogya Upaniṣad — English translation"

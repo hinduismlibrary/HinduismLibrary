@@ -826,6 +826,55 @@ body:is(#home-directory.home-page, .library-catalog-home).library-catalog-home .
   min-height: 1.8rem !important;
 }
 
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-sanskrit-content,
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-wikisource-loader,
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-wikisource-local,
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-wikisource-api,
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-critical-source {
+  max-width: 78rem !important;
+  margin: .8rem 0 1rem !important;
+  font-size: 1.08rem !important;
+  line-height: 1.85 !important;
+}
+
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-sanskrit-text {
+  margin: .4rem 0 1rem !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+  font-family: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif !important;
+}
+
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page pre.library-sanskrit-text {
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: var(--hl-fg) !important;
+  font-size: inherit !important;
+}
+
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-sanskrit-content h3,
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-sanskrit-content h4 {
+  margin: 1rem 0 .45rem !important;
+}
+
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-source-attribution {
+  margin-bottom: 1rem !important;
+  color: var(--hl-muted) !important;
+  font-size: .88rem !important;
+}
+
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-wikisource-loader a {
+  color: var(--hl-accent) !important;
+}
+
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-wikisource-local a {
+  color: var(--hl-accent) !important;
+}
+
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-wikisource-api a {
+  color: var(--hl-accent) !important;
+}
+
 @media (max-width: 740px) {
   body:is(#home-directory.home-page, .library-catalog-home).library-catalog-home .library-template-fields {
     grid-template-columns: minmax(0, 1fr) !important;

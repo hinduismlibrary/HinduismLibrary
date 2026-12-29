@@ -1073,6 +1073,46 @@
           "source": "https://en.wikipedia.org/wiki/Brahma_Sutras#Commentaries",
           "status": "secondary-source-identified",
           "sanskritTitleDeva": "विज्ञानामृतभाष्यम्"
+        },
+        {
+          "id": "vachaspati-misra",
+          "author": "Vācaspati Miśra",
+          "work": "Bhāmatī",
+          "source": "https://archive.org/details/The.Brahmasutra.Sankara.Bhasya.with.Bhamati.Kalpataru.and.Parimala",
+          "status": "identified-subcommentary",
+          "sanskritTitleDeva": "भामती"
+        },
+        {
+          "id": "govindananda",
+          "author": "Govindānanda",
+          "work": "Ratnaprabhā",
+          "source": "https://archive.org/details/The.Brahmasutra.Sankara.Bhasya.with.Ratna-Prabha.Bhamati.and.Nyaya-Nirnaya",
+          "status": "identified-subcommentary",
+          "sanskritTitleDeva": "रत्नप्रभा"
+        },
+        {
+          "id": "anandagiri-tika",
+          "author": "Ānandagiri",
+          "work": "Nyāya-nirṇaya",
+          "source": "https://archive.org/details/The.Brahmasutra.Sankara.Bhasya.with.Ratna-Prabha.Bhamati.and.Nyaya-Nirnaya",
+          "status": "identified-subcommentary",
+          "sanskritTitleDeva": "न्यायनिर्णयः"
+        },
+        {
+          "id": "amalananda",
+          "author": "Amalānanda",
+          "work": "Kalpataru",
+          "source": "https://archive.org/details/The.Brahmasutra.Sankara.Bhasya.with.Bhamati.Kalpataru.and.Parimala",
+          "status": "identified-subcommentary",
+          "sanskritTitleDeva": "कल्पतरुः"
+        },
+        {
+          "id": "appayya-diksita",
+          "author": "Appayya Dīkṣita",
+          "work": "Parimala",
+          "source": "https://archive.org/details/The.Brahmasutra.Sankara.Bhasya.with.Bhamati.Kalpataru.and.Parimala",
+          "status": "identified-subcommentary",
+          "sanskritTitleDeva": "परिमलः"
         }
       ],
       "existingEditions": [],
@@ -2388,6 +2428,30 @@
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
           "status": "titlepage-verified-selected-anthology",
           "sanskritTitleDeva": "रक्षा"
+        },
+        {
+          "id": "abhinavagupta",
+          "author": "Abhinavagupta",
+          "work": "Gītārthasaṃgraha",
+          "source": "https://archive.org/details/abhinavagupta-s-commentary-on-the-bhagavad-gita-pdfdrive",
+          "status": "identified-commentary",
+          "sanskritTitleDeva": "गीतार्थसङ्ग्रहः"
+        },
+        {
+          "id": "baladeva-vidyabhusana",
+          "author": "Baladeva Vidyābhūṣaṇa",
+          "work": "Gītā-bhūṣaṇa",
+          "source": "https://archive.org/details/BhagavadGitaGitaBhushanaByBaladevaVidyabhushana",
+          "status": "identified-commentary",
+          "sanskritTitleDeva": "गीताभूषणम्"
+        },
+        {
+          "id": "visvanatha-cakravartin",
+          "author": "Viśvanātha Cakravartin",
+          "work": "Sārārtha-varṣiṇī",
+          "source": "https://github.com/vishvAsa/mahAbhAratam/tree/8cd4d2bb95c93b9fa056f667a9faa11869cacbc5/vyAsaH/shlokashaH/bhagavad-gItA-parva/TIkA/shrIdhara-vishvanAtha-baladevAH",
+          "status": "identified-commentary",
+          "sanskritTitleDeva": "सारार्थवर्षिणी"
         }
       ],
       "existingEditions": [
@@ -4376,7 +4440,8 @@
         "note": "This is edition-specific navigation from BORI-derived CE numbering."
       },
       "commentaries": [],
-      "existingEditions": []
+      "existingEditions": [],
+      "criticalEditionSourceUrl": "https://indology.info/bombay/mahabharata/welcome.html"
     },
     {
       "id": "ramayana",
@@ -4442,7 +4507,8 @@
         "note": "CE sarga IDs total 606. The portal cautions its electronic text is still far from correct; this is a structural locator, not a transcription certification."
       },
       "commentaries": [],
-      "existingEditions": []
+      "existingEditions": [],
+      "criticalEditionSourceUrl": "https://github.com/vishvAsa/rAmAyaNam/tree/96d9ced310ac27fba6d4866e6738a01188e4ac4a/vAlmIkIyam/baroda-pAThaH"
     },
     {
       "id": "brahma-purana",
@@ -8322,7 +8388,24 @@
           }
         ]
       },
-      "commentaries": [],
+      "commentaries": [
+        {
+          "id": "sridhara",
+          "author": "Śrīdhara Svāmī",
+          "work": "Ātmaprakāśa",
+          "source": "https://archive.org/details/vishnu-purana-sridhara-svami-vishnuchitta-english",
+          "status": "titlepage-verified-commentary",
+          "sanskritTitleDeva": "आत्मप्रकाशः"
+        },
+        {
+          "id": "vishnucitta",
+          "author": "Viṣṇucitta",
+          "work": "Viṣṇucittīya-vyākhyā",
+          "source": "https://archive.org/details/vishnu-purana-sridhara-svami-vishnuchitta-english",
+          "status": "titlepage-verified-commentary",
+          "sanskritTitleDeva": "विष्णुचित्तीयव्याख्या"
+        }
+      ],
       "existingEditions": [
         {
           "id": "sridhara-reader",
@@ -9909,6 +9992,30 @@
           "source": "https://hinduismlibrary.github.io/advaita/pages/bhagavatam-with-sridhara-bhasya/",
           "status": "existing-reader",
           "sanskritTitleDeva": "भावार्थदीपिका"
+        },
+        {
+          "id": "viraraghava",
+          "author": "Vīrarāghava",
+          "work": "Bhāgavata-candra-candrikā",
+          "source": "https://archive.org/details/Bhagavata_Purana_With_Multiple_Commentaries_TTD_Critical_Edition",
+          "status": "titlepage-verified-commentary",
+          "sanskritTitleDeva": "भागवतचन्द्रचन्द्रिका"
+        },
+        {
+          "id": "vijayadhvaja",
+          "author": "Vijayadhvaja Tīrtha",
+          "work": "Padaratnāvalī",
+          "source": "https://archive.org/details/Bhagavata_Purana_With_Multiple_Commentaries_TTD_Critical_Edition",
+          "status": "titlepage-verified-commentary",
+          "sanskritTitleDeva": "पादरत्नावली"
+        },
+        {
+          "id": "radhakrishna",
+          "author": "Rādhākṛṣṇa",
+          "work": "Sudhī-sudhā",
+          "source": "https://archive.org/details/Bhagavata_Purana_With_Multiple_Commentaries_TTD_Critical_Edition",
+          "status": "titlepage-verified-commentary",
+          "sanskritTitleDeva": "सुधीसुधा"
         }
       ],
       "existingEditions": [

@@ -1,6 +1,7 @@
 """Generate consistent work and edition navigation templates for the library."""
 
 from html import escape, unescape
+from functools import lru_cache
 import json
 from pathlib import Path
 import re
@@ -27,6 +28,119 @@ def _url(work_id: str, edition_id: str | None = None) -> str:
 
 def _outline_for_edition(work: dict, edition: dict) -> dict:
     edition_outlines = work.get("editionOutlines") or {}
+    if edition.get("kind") in {"sanskrit", "sanskrit-bhashya"}:
+        route = _wikisource_manifest().get("routes", {}).get(work["id"] + "/" + edition["id"], {})
+        pages = route.get("pages") or {}
+        if pages:
+            if work["id"] == "markandeya-purana":
+                unique_records: dict[str, dict] = {}
+                for record in pages.values():
+                    unique_records.setdefault(record.get("file") or record["title"], record)
+                units = []
+                for source_file, record in unique_records.items():
+                    source_name = str(record.get("title", "")).rsplit("/", 1)[-1]
+                    range_match = re.search(r"अध्याय(?:ः|ाः)\s*([०-९0-9]+)\s*(?:‌?[-–]\s*([०-९0-9]+))?", source_name)
+                    if not range_match:
+                        continue
+                    start = int(range_match.group(1).translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+                    end = range_match.group(2)
+                    range_label = f"Chapter {start}" + (
+                        f"–{int(end.translate(str.maketrans('०१२३४५६७८९', '0123456789')))}" if end else ""
+                    )
+                    file_id = Path(str(record.get("file", source_file))).stem
+                    units.append({"id": f"source-{file_id}", "label": range_label, "_sort": start, "_end": end})
+                ranges = [
+                    (unit["_sort"], int(unit["_end"].translate(str.maketrans("०१२३४५६७८९", "0123456789"))) if unit["_end"] else unit["_sort"])
+                    for unit in units
+                ]
+                units = [
+                    unit
+                    for index, unit in enumerate(units)
+                    if not any(
+                        other_index != index
+                        and other_start <= unit["_sort"]
+                        and other_end >= (int(unit["_end"].translate(str.maketrans("०१२३४५६७८९", "0123456789"))) if unit["_end"] else unit["_sort"])
+                        and (other_start < unit["_sort"] or other_end > (int(unit["_end"].translate(str.maketrans("०१२३४५६७८९", "0123456789"))) if unit["_end"] else unit["_sort"]))
+                        for other_index, (other_start, other_end) in enumerate(ranges)
+                    )
+                ]
+                units.sort(key=lambda unit: unit["_sort"])
+                for unit in units:
+                    del unit["_sort"]
+                    del unit["_end"]
+                if units:
+                    return {
+                        "status": "source-indexed",
+                        "chapterCount": 134,
+                        "divisions": [{"id": "contents", "label": "Contents", "units": units}],
+                    }
+            numeric_keys = sorted(
+                pages,
+                key=lambda key: tuple(int(part) for part in re.findall(r"\d+", key)),
+            )
+            if work["id"] in {"bhagavata-purana", "visnu-purana"}:
+                division_label = "Skandha" if work["id"] == "bhagavata-purana" else "Aṃśa"
+                groups: dict[str, list[dict]] = {}
+                for key in numeric_keys:
+                    parts = re.findall(r"\d+", key)
+                    if len(parts) != 2:
+                        continue
+                    groups.setdefault(parts[0], []).append(
+                        {"id": f"chapter-{parts[1]}", "label": f"Chapter {parts[1]}"}
+                    )
+                return {
+                    "status": "source-indexed",
+                    "divisions": [
+                        {
+                            "id": f"division-{number}",
+                            "label": f"{division_label} {number}",
+                            "units": units,
+                        }
+                        for number, units in groups.items()
+                    ],
+                }
+            if work["id"] in {"brahma-sutras", "katha-upanisad"}:
+                divisions: dict[str, dict] = {}
+                child_label = "Pāda" if work["id"] == "brahma-sutras" else "Vallī"
+                for key in numeric_keys:
+                    parts = re.findall(r"\d+", key)
+                    if not parts:
+                        continue
+                    number = parts[0]
+                    division = divisions.setdefault(
+                        number,
+                        {
+                            "id": f"adhyaya-{number}",
+                            "label": f"Adhyāya {number}",
+                            "units": [],
+                            **({"template": False} if work["id"] == "katha-upanisad" else {}),
+                        },
+                    )
+                    if len(parts) > 1:
+                        division["units"].append(
+                            {"id": f"{child_label.casefold()}-{parts[1]}", "label": f"{child_label} {parts[1]}"}
+                        )
+                    elif work["id"] == "brahma-sutras":
+                        division["units"] = []
+                return {"status": "source-indexed", "divisions": list(divisions.values())}
+
+            chapter_label = {
+                "prasna-upanisad": "Praśna",
+                "taittiriya-upanisad": "Vallī",
+            }.get(work["id"], "Chapter")
+            return {
+                "status": "source-indexed",
+                "divisions": [
+                    {"id": f"chapter-{key}", "label": f"{chapter_label} {key}"}
+                    for key in numeric_keys
+                    if len(re.findall(r"\d+", key)) == 1
+                ],
+            }
+        if route.get("default"):
+            return {
+                "status": "source-indexed",
+                "divisions": [{"id": "complete-text", "label": "पूर्णपाठः"}],
+            }
     outline = edition_outlines.get(edition["id"])
     if outline:
         return outline
@@ -55,7 +169,13 @@ def _sanskrit_edition_title(work: dict, edition: dict) -> str:
 
 def _division_is_template_unit(division: dict) -> bool:
     """Chapter-level parent headings also need their own linked text template."""
-    return bool(re.match(r"^(?:Chapter|Adhyāya|Adhyaya|Sarga)\b", str(division.get("label", ""))))
+    if division.get("template") is False:
+        return False
+    label = str(division.get("label", ""))
+    return bool(
+        re.match(r"^(?:Chapter|Adhyāya|Adhyaya|Sarga)\b", label)
+        or re.match(r"^(?:अध्यायः|सर्गः)\s*[०-९0-9]+", label)
+    )
 
 
 _ROMAN_VALUES = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100, "D": 500, "M": 1000}
@@ -105,6 +225,147 @@ def _english_outline_label(label: str, *, unit: bool = False) -> str:
             label = "Chapter" + unit_prefix.group(1) + unit_prefix.group(2) + label[unit_prefix.end():]
         label = re.sub(r"^(Adhyāya|Adhyaya|Sarga)(\s+)(\d+)\b", r"Chapter\2\3", label, flags=re.IGNORECASE)
     return label
+
+
+_DEVA_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
+
+
+def _deva_number(value: int | str) -> str:
+    return str(value).translate(_DEVA_DIGITS)
+
+
+def _chapter_numbers(label: str) -> tuple[int | None, int | None]:
+    """Return (division, chapter) numbers from a flattened English outline label."""
+    numbers = [int(value) for value in re.findall(r"\d+", label)]
+    if not numbers:
+        return None, None
+    return (numbers[0], numbers[-1]) if len(numbers) > 1 else (None, numbers[0])
+
+
+def _sanskrit_block(text: str, *, class_name: str = "library-sanskrit-text") -> str:
+    text = str(text or "").strip()
+    if not text:
+        return ""
+    return f'<p class="{class_name}" lang="sa-Deva">{escape(text)}</p>'
+
+
+@lru_cache(maxsize=128)
+def _read_json(path: str) -> dict:
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+@lru_cache(maxsize=1)
+def _wikisource_manifest() -> dict:
+    path = ROOT / "Scriptures/Data/wikisource-sanskrit-sources.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"routes": {}}
+
+
+def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> dict | None:
+    route_id = work["id"] + "/" + edition["id"]
+    route = _wikisource_manifest().get("routes", {}).get(route_id)
+    if not route:
+        return None
+    pages = route.get("pages", {})
+    if work["id"] == "markandeya-purana":
+        source_match = re.search(r"source-([a-f0-9]{16})", unit_id)
+        if source_match:
+            return next(
+                (record for record in pages.values() if Path(str(record.get("file", ""))).stem == source_match.group(1)),
+                None,
+            )
+    # Sanskrit edition labels are rendered in Devanāgarī before they reach
+    # this lookup. Normalize those digits before matching the source manifest,
+    # whose keys stay ASCII so they are easy to audit and regenerate.
+    ascii_label = str(label).translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+    numbers = re.findall(r"\d+", ascii_label)
+    key = numbers[0] if numbers else ""
+    if work["id"] in {"katha-upanisad", "brahma-sutras", "bhagavata-purana", "visnu-purana"} and len(numbers) > 1:
+        key = ".".join(numbers[:2])
+    if work["id"] == "taittiriya-upanisad" and not key:
+        if "shiksha-valli" in unit_id:
+            key = "1"
+        elif "brahmavalli" in unit_id:
+            key = "2"
+        elif "bhrguvalli" in unit_id:
+            key = "3"
+    return pages.get(key) if pages else route.get("default")
+
+
+def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str) -> str:
+    """Render Sanskrit records already pinned in the repository for one unit."""
+    work_id = work["id"]
+    division, chapter = _chapter_numbers(label)
+    commentary_id = (edition.get("commentary") or {}).get("id", "")
+
+    if work_id in {"bhagavad-gita"} and chapter is not None:
+        if edition["kind"] == "sanskrit":
+            source = ROOT / "Scriptures/Data/bhagavad-gita-reader" / f"chapter-{chapter:02d}.json"
+            if not source.exists():
+                return ""
+            data = _read_json(str(source))
+            verses = data.get("common", {}).get("chapters", [{}])[0].get("verses", [])
+            blocks = "".join(_sanskrit_block(verse.get("sanskrit_text", "")) for verse in verses)
+            return f'<h3 lang="sa">अध्यायः {_deva_number(chapter)}</h3>{blocks}' if blocks else ""
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara":
+            source = ROOT / "Scriptures/Data/Sridhara/Gita" / f"chapter-{chapter:02d}.json"
+            base_source = ROOT / "Scriptures/Data/bhagavad-gita-reader" / f"chapter-{chapter:02d}.json"
+            if not source.exists():
+                return ""
+            data = _read_json(str(source))
+            commentaries = data.get("units", [])
+            blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in commentaries)
+            base = ""
+            if base_source.exists():
+                base_data = _read_json(str(base_source))
+                verses = base_data.get("common", {}).get("chapters", [{}])[0].get("verses", [])
+                base = "<h4 lang=\"sa\">मूलपाठः</h4>" + "".join(
+                    _sanskrit_block(verse.get("sanskrit_text", "")) for verse in verses
+                )
+            return f'<h3 lang="sa">अध्यायः {_deva_number(chapter)}</h3>{base}<h4 lang="sa">भाष्यम्</h4>{blocks}' if blocks else ""
+
+    purana_index = {
+        "bhagavata-purana": ("Bhagavata", "स्कन्धः"),
+        "visnu-purana": ("Vishnu", "अंशः"),
+    }.get(work_id)
+    if purana_index and edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara" and chapter is not None:
+        directory, division_title = purana_index
+        source = ROOT / "Scriptures/Data/Sridhara" / directory / f"{(division or 1):02d}" / f"chapter-{chapter:02d}.json"
+        if source.exists():
+            data = _read_json(str(source))
+            blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in data.get("units", []))
+            return f'<h3 lang="sa">{division_title} {_deva_number(division or 1)} — अध्यायः {_deva_number(chapter)}</h3>{blocks}' if blocks else ""
+
+    source = ROOT / "Scriptures/Data/shankara" / f"{work_id}.json"
+    if edition["kind"] == "sanskrit" and source.exists():
+        data = _read_json(str(source))
+        units = data.get("units", [])
+        matched = [unit for unit in units if unit.get("id") and unit_id.endswith(str(unit["id"]))]
+        if matched:
+            units = matched
+        elif "complete-text" not in unit_id:
+            return ""
+        blocks = "".join(_sanskrit_block(unit.get("deva", "")) for unit in units)
+        return blocks
+
+    return ""
+
+
+def _local_sanskrit_source(work: dict, edition: dict) -> str:
+    if work["id"] == "bhagavad-gita":
+        if edition["kind"] == "sanskrit-bhashya" and (edition.get("commentary") or {}).get("id") == "sridhara":
+            return "https://github.com/vishvAsa/mahAbhAratam/tree/8cd4d2bb95c93b9fa056f667a9faa11869cacbc5/vyAsaH/shlokashaH/bhagavad-gItA-parva/TIkA/shrIdhara-vishvanAtha-baladevAH"
+        return "https://sa.wikisource.org/wiki/भगवद्गीता"
+    purana_index = {
+        "bhagavata-purana": ("purANam_vaiShNavam", "dc971cbbfd9be928560eea09ba2a859ddec1f711", "bhAgavatam"),
+        "visnu-purana": ("purANam_vaiShNavam", "dc971cbbfd9be928560eea09ba2a859ddec1f711", "viShNu-purANam"),
+    }.get(work["id"])
+    if purana_index and (edition.get("commentary") or {}).get("id") == "sridhara":
+        repository, commit, path = purana_index
+        return f"https://github.com/vishvAsa/{repository}/tree/{commit}/{path}"
+    source = ROOT / "Scriptures/Data/shankara" / f"{work['id']}.json"
+    if edition["kind"] == "sanskrit" and source.exists():
+        return str(_read_json(str(source)).get("source", {}).get("url", ""))
+    return ""
 
 
 _IAST_TO_DEVA = {
@@ -188,6 +449,17 @@ def _devanagari_number(value: str) -> str:
 def _sanskrit_outline_label(work: dict, label: str) -> str:
     """Render a structural label in Devanāgarī, omitting English chapter titles."""
     label = str(label).strip()
+    if re.search(r"[\u0900-\u097f]", label):
+        if re.search(r"[A-Za-z]", label):
+            runs = re.findall(r"[\u0900-\u097f०-९0-9][\u0900-\u097f०-९0-9\s।॥:;,.·—–-]*", label)
+            devanagari_runs = [
+                cleaned
+                for run in runs
+                if (cleaned := run.strip(" .·—–:-"))
+                and not re.fullmatch(r"[०-९0-9]+", cleaned)
+            ]
+            label = " — ".join(devanagari_runs)
+        return label.translate(str.maketrans("0123456789", "०१२३४५६७८९"))
     key = label.casefold()
     simple_labels = {
         "contents": "विषयसूची", "cantos": "अध्यायाः", "chapters": "अध्यायाः",
@@ -197,6 +469,18 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
     }
     if key in simple_labels:
         return simple_labels[key]
+
+    locator_match = re.match(
+        r"^(?:Verse|Śloka|Sloka|Text\s+)?\s*(?P<locator>[IVXLCDM0-9]+(?:[.·/-][IVXLCDM0-9]+)*)$",
+        label,
+        re.IGNORECASE,
+    )
+    if locator_match:
+        locator = ".".join(
+            _devanagari_number(_arabic_number(part))
+            for part in re.split(r"[.·/-]", locator_match.group("locator"))
+        )
+        return "श्लोकः " + locator
 
     english_heading_words = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "the", "to", "with"}
     number_match = re.match(
@@ -266,6 +550,8 @@ def _chapter_unit_label(label: str) -> bool:
 
 def _outline_chapter_count(outline: dict) -> int:
     """Count actual chapter-like units, excluding sections, verses, and subtopics."""
+    if isinstance(outline.get("chapterCount"), int):
+        return outline["chapterCount"]
     def division_count(division: dict) -> int:
         label = str(division.get("label", ""))
         unit_label = str(division.get("unitLabel", ""))
@@ -368,9 +654,60 @@ def _text_page(work: dict, edition: dict) -> str:
         return division.get("units") or []
 
     def unit_template(label: str, unit_id: str) -> str:
+        if is_sanskrit:
+            critical_source = work.get("criticalEditionSourceUrl", "") if work["id"] in {"mahabharata", "ramayana"} else ""
+            source_content = _local_sanskrit_content(work, edition, label, unit_id)
+            wikisource_record = _wikisource_record(work, edition, label, unit_id)
+            if critical_source:
+                content_html = (
+                    '<div class="library-critical-source"><p class="library-source-attribution" lang="sa">'
+                    f'<a href="{escape(critical_source, quote=True)}" target="_blank" '
+                    'rel="noopener noreferrer">आलोचनात्मकसंस्करणम्</a></p></div>'
+                )
+            elif source_content:
+                source_url = _local_sanskrit_source(work, edition)
+                source_link = (
+                    f'<p class="library-source-attribution" lang="sa"><a href="{escape(source_url, quote=True)}" '
+                    'target="_blank" rel="noopener noreferrer">स्रोतः</a></p>'
+                    if source_url else ""
+                )
+                content_html = f'<div class="library-sanskrit-content">{source_content}{source_link}</div>'
+            elif wikisource_record and wikisource_record.get("file"):
+                content_html = (
+                    '<div class="library-wikisource-local" '
+                    f'data-source-file="{escape(wikisource_record["file"], quote=True)}" '
+                    f'data-source-title="{escape(wikisource_record["title"], quote=True)}" '
+                    f'data-source-url="{escape(wikisource_record.get("revisionUrl") or wikisource_record["url"], quote=True)}">'
+                    '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
+                )
+            elif wikisource_record:
+                content_html = (
+                    '<div class="library-wikisource-api" '
+                    f'data-source-title="{escape(wikisource_record["title"], quote=True)}" '
+                    f'data-source-url="{escape(wikisource_record.get("revisionUrl") or wikisource_record["url"], quote=True)}">'
+                    '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
+                )
+            else:
+                commentary_title = str((edition.get("commentary") or {}).get("sanskritTitleDeva", ""))
+                commentary_author = str((edition.get("commentary") or {}).get("author", ""))
+                commentary_author_deva = _iast_to_devanagari(commentary_author) if commentary_author else ""
+                edition_source = str((edition.get("commentary") or {}).get("source", ""))
+                chapter_title = display_label(label, unit=True)
+                content_html = (
+                    '<div class="library-wikisource-loader" '
+                    f'data-work-title="{escape(work["sanskritTitleDeva"], quote=True)}" '
+                    f'data-commentary-title="{escape(commentary_title, quote=True)}" '
+                    f'data-commentary-author="{escape(commentary_author_deva, quote=True)}" '
+                    f'data-edition-source="{escape(edition_source, quote=True)}" '
+                    f'data-chapter-title="{escape(chapter_title, quote=True)}">'
+                    '<p lang="sa">संस्कृतपाठः विकिस्रोतसि अन्विष्यते…</p>'
+                    '</div>'
+                )
+        else:
+            content_html = fields()
         return (
             f'<section class="library-template-unit" id="{escape(unit_id, quote=True)}">'
-            f'<h2 class="hp-section-title library-unit-title">{escape(label)}</h2>{fields()}'
+            f'<h2 class="hp-section-title library-unit-title">{escape(label)}</h2>{content_html}'
             f'<p class="library-template-return"><a href="#contents">{return_label}</a></p></section>'
         )
 
@@ -471,12 +808,12 @@ def _text_page(work: dict, edition: dict) -> str:
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-library-edition-wide-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261229-actual-sanskrit-2">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
     <header class="hp-home-header">
-      <h1 class="hp-home-title" lang="{page_language}">{page_heading}</h1>
+      <h1 class="hp-home-title" lang="{'sa-Deva' if is_sanskrit else page_language}">{page_heading}</h1>
     </header>
     <section class="library-template-targets" aria-label="{'पाठरूपम्' if is_sanskrit else 'Text template'}">{template_html}</section>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
@@ -485,6 +822,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261229-actual-sanskrit-3"></script>
 </body>
 </html>
 '''

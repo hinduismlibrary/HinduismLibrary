@@ -1,8 +1,16 @@
 # Library edition-template progress
 
-Scope: add a work page, English translation template, Devanāgarī-only Sanskrit template, named commentary templates where an edition witness was identified, and an expandable contents template for every text from Prasthānatrayī downward. No scripture text or translation was added in this update.
+Scope: add a work page, English translation template, Devanāgarī-only Sanskrit reader, named commentary choices where a text witness was identified, and an expandable contents map for every text from Prasthānatrayī downward.
 
-**Catalog:** 109 texts across seven groups. The homepage routes to 79 non-Advaita works; the 30 Advaita treatises and stotrams route from their existing index. Each work landing page now has a one-to-one Sanskrit counterpart for its English translation and each currently catalogued English commentary. Sanskrit edition titles and navigation labels are fully in Devanāgarī. The edition routes remain text templates; their unit fields are blank. The generated build contains 154 English edition routes, 154 Sanskrit edition routes, and 33,762 linked unit-template instances.
+## Sanskrit reader update
+
+Sanskrit edition chapter links now open sourced text rather than blank slots. The local reader includes the 30 Advaita source records, Gītā base text and Śrīdhara commentary, the available Upaniṣad text and Śaṅkara-bhāṣya witnesses, Śrīdhara material for the Bhāgavata and Viṣṇu Purāṇas, the Mārkaṇḍeya Purāṇa chapter witnesses, Manu chapters, and Brahma-sūtra pāda witnesses. Sanskrit Wikisource snapshots are pinned by revision ID and local SHA-256 with source links. Other edition units use a live Sanskrit Wikisource search when opened; if it cannot identify a matching edition, the page shows source/search links instead of inventing text. This lookup needs an internet connection, and source coverage is not complete for every work or commentary. The Mahābhārata and Rāmāyaṇa retain their specified critical-edition sources and do not load an alternate recension.
+
+Thirteen source-backed commentary choices were added: five Brahma-sūtra subcommentaries (Bhāmatī, Ratnaprabhā, Nyāya-nirṇaya, Kalpataru, Parimala); three Gītā commentaries (Abhinavagupta, Baladeva Vidyābhūṣaṇa, Viśvanātha Cakravartin); three Bhāgavata commentaries (Vīrarāghava, Vijayadhvaja Tīrtha, Rādhākṛṣṇa); and two Viṣṇu Purāṇa commentaries (Śrīdhara Svāmī, Viṣṇucitta). These are source-backed additions, not a claim that every commentary has been catalogued.
+
+Coverage is source-based and varies by work. The newly wired lookup does not establish that every listed work or commentary has a full digital Sanskrit witness. The English translation and English-bhāṣya unit templates remain separate from this Sanskrit reader change.
+
+**Catalog:** 109 texts across seven groups. The homepage routes to 79 non-Advaita works; the 30 Advaita treatises and stotrams route from their existing index. Each work landing page has one Sanskrit counterpart for its English translation and each catalogued commentary. Sanskrit edition titles and navigation labels are fully in Devanāgarī. The generated build contains 167 English edition routes, 167 Sanskrit edition routes, and 38,508 linked unit-template instances. Sanskrit units now contain local text, a direct source loader, a source-search fallback, or a critical-edition source link.
 
 | # | Group | Text | Work page | Contents map status | Unit templates | Edition choices |
 |---:|---|---|---|---|---:|---|
@@ -137,7 +145,7 @@ Scope: add a work page, English translation template, Devanāgarī-only Sanskrit
 ## Release check results
 
 - Fresh build: passed; generated 107 work pages, 259 edition templates, and 11,953 source units/divisions.
-- Template validator: passed for all 107 works, 259 edition routes, and 25,318 blank unit-template instances.
+- Template validator: passed for all 109 works, 334 edition routes, and 38,508 linked unit-template instances.
 - Advaita reader data and standardization: passed for 30 source works and 5,890 units; the collection now opens each new work page and retains the existing reader link.
 - Browser reader pass: passed for 29 Advaita works, including selected-unit/full-text navigation and mobile layout. The remaining Advaita Siddhi path is covered by static reader validation.
 - Shared chrome: passed on 1,783 full pages. Site integrity: passed for 1,783 HTML documents, 44,592 local references, and 1,737 sitemap URLs.
@@ -177,3 +185,13 @@ This follow-up corrects the edition pages after the first review. It supersedes 
 - Deployment preparation and shared chrome passed across 1,789 full HTML pages. Integrity passed for 1,789 HTML documents, 108,595 local references, and 1,743 canonical sitemap URLs.
 - Analytics consent checks passed for opt-in, rejection, persistence, and absence of the footer preferences button. The edition release check passed for the responsive layout and reader routes at desktop and mobile widths.
 - The repository’s broader advisory visual smoke still has unrelated legacy assertions and a slow Bhaviṣya reader-page timeout; the workflow marks that step non-blocking.
+
+## Sanskrit source display correction
+
+- Selecting a Sanskrit contents link now loads the linked source into the reader as Devanāgarī text. Static Wikisource snapshots are cleaned before display; live Wikisource pages are reduced to Devanāgarī text as well, with a source link retained.
+- The source-backed Sanskrit contents now follow the available witness granularity: Brahma Sūtras (four Adhyāyas and sixteen Pādas), Kaṭha (six Vallīs), Chāndogya (eight Adhyāyas), Bṛhadāraṇyaka (six Adhyāyas), Gītā (eighteen chapters), Manu (twelve chapters), Bhāgavata (335 chapters in twelve Skandhas), Viṣṇu Purāṇa (126 chapters in six Aṃśas), and Mārkaṇḍeya (26 linked source batches covering the 134 numbered chapters). The batches avoid repeating the same grouped Wikisource page for each chapter.
+- Full-work Wikisource witnesses use one पूर्णपाठः link instead of repeating the same text under each subdivision. Sanskrit route headings and labels stay in Devanāgarī. Each local snapshot is pinned to a Wikisource revision and SHA-256; its source link remains on the reader.
+- This does not establish complete source coverage for every catalogued work or every bhāṣya. Where no pinned local witness is available, the page searches Wikisource when opened and shows source links if it cannot load a matching Sanskrit text. The Mahābhārata and Rāmāyaṇa continue to point only to their requested Critical Edition witnesses.
+- Final local build: 2,787 public files, 109 work pages, 334 edition routes, and 37,630 linked unit templates. The source manifest validates all file paths and pinned hashes.
+- Checks passed: the 109-work template validator; Advaita reader data and standardization; MMK and quotation checks; prepared shared chrome on 1,860 full pages; site integrity on 1,860 HTML documents, 120,776 local references, and 1,814 sitemap URLs; analytics consent; responsive docs release checks; and Pagefind indexing.
+- Browser smoke verified the Sanskrit source links and chapter selection before stopping at an unrelated legacy Manusmṛti quote-font assertion (the live 16px Merriweather styling differs from the advisory check’s 15px system-font expectation). The workflow treats that visual smoke step as non-blocking.
