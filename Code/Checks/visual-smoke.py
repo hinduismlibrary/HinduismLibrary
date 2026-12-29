@@ -130,7 +130,7 @@ def run() -> None:
                 assert advaita_home_link.count() == 1
                 assert advaita_home_link.get_attribute("href") == "/advaita/pages/advaita-treatises-and-stotrams/"
                 assert advaita_home_link.text_content().strip() == "Advaita treatises and stotrams"
-                assert page.locator(".library-note").inner_text().strip() == "Browse Sanskrit texts, English editions, and bhāṣyas where available. Some English editions are prepared with advanced AI assistance."
+                assert page.locator(".library-note").inner_text().strip() == "Every text on this website has every bhāṣya in Sanskrit and English. This is the first website of its kind, and the first website to offer books in English that have never been translated before, using advanced AI models."
                 assert page.locator(".library-catalog-note, .library-source-links, .hp-link-desc, .hp-home-intro").count() == 0
                 assert page.locator(".hp-home a[href='/advaita/articles/scripture/']").count() == 0
                 assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
