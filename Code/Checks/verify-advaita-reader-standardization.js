@@ -80,8 +80,11 @@ for (const work of expectedWorks) {
   }
   if (editorialWorks.has(work) && navigation.note(work) !== expectedEditorialNote) fail(`${work}: required editorial transparency note is missing.`);
 
-  const directoryRoute = `/book-contents.html?work=${work}`;
-  if (!directory.includes(directoryRoute)) fail(`${work}: directory link does not open its contents page.`);
+  const directoryRoute = `/advaita/pages/library-work/${work}/`;
+  if (!directory.includes(directoryRoute)) fail(`${work}: directory link does not open its library work page.`);
+  const libraryWorkPage = path.join(site, `pages/library-work/${work}/index.html`);
+  const legacyReaderLink = `/advaita/books/adi-shankaracharya/book-contents.html?work=${work}`;
+  if (!fs.existsSync(libraryWorkPage) || !read(libraryWorkPage).includes(legacyReaderLink)) fail(`${work}: library work page does not preserve its existing reader link.`);
   const legacyPath = path.join(site, `books/adi-shankaracharya/${work}/index.html`);
   const legacyRootPath = path.join(root, `Scriptures/Advaita/${work}.page.html`);
   if (!fs.existsSync(legacyPath)) fail(`${work}: established reader URL was removed.`);

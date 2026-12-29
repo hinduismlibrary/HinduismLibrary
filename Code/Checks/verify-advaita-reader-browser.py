@@ -63,7 +63,7 @@ def inspect_all_work(page, work: str, errors: list[str]) -> None:
     for directory in (LIBRARY_PATH, STOTRAMS_PATH):
         response = page.goto(BASE + directory, wait_until="domcontentloaded")
         require(response and response.status == 200, f"{work}: directory did not load ({directory})")
-        directory_link = page.locator(f'a[href*="work={work}"]').first
+        directory_link = page.locator(f'a[href="/advaita/pages/library-work/{work}/"]').first
         if directory_link.count():
             data = page.evaluate(
                 """async work => {
@@ -75,18 +75,25 @@ def inspect_all_work(page, work: str, errors: list[str]) -> None:
             )
             units = data.get("units", [])
             directory_href = directory_link.get_attribute("href") or ""
-            require("book-contents.html" in directory_href,
-                    f"{work}: directory link must open its contents page")
-            require(parse_qs(urlparse(directory_href).query).get("work") == [work],
-                    f"{work}: directory contents link names the wrong work")
+            require(directory_href == f"/advaita/pages/library-work/{work}/",
+                    f"{work}: directory link must open its library work page")
             directory_link.click()
             found = True
             break
-    require(found, f"{work}: no directory route to its contents page")
+    require(found, f"{work}: no directory route to its library work page")
 
-    page.wait_for_function("!!window.AdvaitaReaderNavigation", timeout=30000)
     require(units and len(units) == data.get("expectedUnits"),
             f"{work}: contents page source has incomplete units")
+    require(page.locator('.library-script-name [lang="sa-Deva"]').is_visible()
+            and page.locator('.library-script-name [lang="sa-Latn"]').is_visible(),
+            f"{work}: library title must display Devanāgarī and IAST")
+    require(page.locator('a[href*="english-translation/"]').count() == 1
+            and page.locator('a[href*="sanskrit-text/"]').count() == 1,
+            f"{work}: English and Sanskrit templates are missing")
+    existing_reader = page.locator(f'a[href="/advaita/books/adi-shankaracharya/book-contents.html?work={work}"]').first
+    require(existing_reader.count() == 1, f"{work}: existing reader link is missing")
+    existing_reader.click()
+    page.wait_for_function("!!window.AdvaitaReaderNavigation", timeout=30000)
 
     page.wait_for_function(
         "() => location.pathname.endsWith('/book-contents.html') && new URLSearchParams(location.search).has('work')",
@@ -243,7 +250,7 @@ def inspect_all_work(page, work: str, errors: list[str]) -> None:
     else:
         require(not layout["railVisible"] and not layout["sourceTocHidden"] and layout["jumpFormVisible"],
                 f"{work}: continuous text should keep its jump form without an empty Contents rail ({layout})")
-    require(layout["titleAlign"] == "left" and "vd-docs-reader" in layout["bodyClasses"] and layout["titleColor"] in ("rgb(22, 23, 26)", "rgb(228, 228, 231)") and "system-ui" in layout["titleFont"] and layout["paper"] in ("rgb(255, 255, 255)", "rgb(17, 18, 20)") and layout["perUnitReveals"] and layout["readerStylesheets"] and "shankara-reader-standard.css" in " ".join(layout["readerStylesheets"]) and layout["readerStylesheets"] and "docs-design.css" in layout["readerStylesheets"][-1] and "20261226-firehymn-chapter-1-1-13" in layout["readerRuntimeScript"],
+    require(layout["titleAlign"] == "left" and "vd-docs-reader" in layout["bodyClasses"] and layout["titleColor"] in ("rgb(22, 23, 26)", "rgb(228, 228, 231)") and "system-ui" in layout["titleFont"] and layout["paper"] in ("rgb(255, 255, 255)", "rgb(17, 18, 20)") and layout["perUnitReveals"] and layout["readerStylesheets"] and "shankara-reader-standard.css" in " ".join(layout["readerStylesheets"]) and layout["readerStylesheets"] and "docs-design.css" in layout["readerStylesheets"][-1] and "20261229-library-template-1" in layout["readerRuntimeScript"],
             f"{work}: standardized scholarly layout or sole per-entry reveal changed ({layout})")
     require(layout["jumpMax"] == str(len(units)) and layout["jumpFormVisible"] and layout["noSidebar"] and abs(layout["outerBox"]["width"]-1080) <= 1 and abs(layout["outerBox"]["left"]-(1440-1080)/2) <= 1 and abs(layout["readerBox"]["width"]-1040) <= 1 and abs(layout["readerBox"]["left"]-(layout["outerBox"]["left"]+20)) <= 1 and layout["referenceColor"] in ("rgb(22, 23, 26)", "rgb(228, 228, 231)") and layout["sanskritColor"] in ("rgb(22, 23, 26)", "rgb(228, 228, 231)") and layout["sanskritAlign"] == "left" and layout["sanskritTextColor"] in ("rgb(22, 23, 26)", "rgb(228, 228, 231)") and layout["sanskritTextWeight"] == "700" and layout["sanskritBackground"] == "rgba(0, 0, 0, 0)" and layout["translationColor"] in ("rgb(22, 23, 26)", "rgb(228, 228, 231)") and layout["translationWeight"] == "700" and layout["translationAlign"] == "left" and layout["transliterationAlign"] == "left" and layout["transliterationDefault"] and layout["iastStyle"] == "italic" and not layout["sectionIntro"],
             f"{work}: the full-width reader or compact verse jump changed ({layout})")

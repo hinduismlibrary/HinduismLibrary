@@ -746,3 +746,81 @@ body#home-directory.home-page.library-catalog-home .hp-link-list a {
     column-gap: 0 !important;
   }
 }
+
+body#home-directory.home-page.library-catalog-home .library-back {
+  margin: 0 0 .45rem !important;
+  color: var(--hl-muted) !important;
+  font-size: .86rem !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-back a,
+body#home-directory.home-page.library-catalog-home .library-back a:visited {
+  color: var(--hl-accent) !important;
+  text-decoration: none !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-script-name {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: .12rem !important;
+  margin: .2rem 0 .5rem !important;
+  color: var(--hl-muted) !important;
+  font-size: .9rem !important;
+  line-height: 1.5 !important;
+}
+
+html body:is(.library-work-page,.library-edition-page) .library-script-name [lang="sa-Deva"] {
+  display: inline !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-unit-list {
+  list-style: none !important;
+  margin-top: .2rem !important;
+  padding-left: 0 !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-unit-list li {
+  list-style: none !important;
+  margin: .18em 0 !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-template-unit > summary {
+  color: var(--hl-accent) !important;
+  cursor: pointer !important;
+  font: inherit !important;
+  text-underline-offset: 2px !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-template-unit > summary:hover,
+body#home-directory.home-page.library-catalog-home .library-template-unit > summary:focus-visible {
+  text-decoration: underline !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-template-fields {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: .65rem 1.25rem !important;
+  margin: .65rem 0 .5rem !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-template-field {
+  min-width: 0 !important;
+  padding-top: .4rem !important;
+  border-top: 1px solid var(--hl-rule) !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-template-field h3 {
+  margin: 0 !important;
+  color: var(--hl-muted) !important;
+  font: 600 .82rem/1.35 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
+}
+
+body#home-directory.home-page.library-catalog-home .library-template-slot {
+  min-height: 1.8rem !important;
+}
+
+@media (max-width: 740px) {
+  body#home-directory.home-page.library-catalog-home .library-template-fields {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

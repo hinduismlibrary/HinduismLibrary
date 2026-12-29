@@ -4217,7 +4217,7 @@ body.vd-chrome-page.scripture-index-page .chapter-grid>a::after{
 }
 
 /* Keep legacy page-family rules from restoring Devanagari labels. */
-html body.vd-chrome-page.vd-chrome-page.vd-chrome-page.vd-chrome-page.vd-chrome-page:not(.fh-bhagavatam-firehymn-demo) :is(
+html body.vd-chrome-page.vd-chrome-page.vd-chrome-page.vd-chrome-page.vd-chrome-page:not(.fh-bhagavatam-firehymn-demo):not(.library-work-page):not(.library-edition-page) :is(
 [lang$="-Deva"],
 [lang*="-Deva-"],
 .devanagari-hidden-text,

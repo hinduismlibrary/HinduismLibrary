@@ -73,9 +73,16 @@ def inventory_links(markup: str) -> tuple[dict[str, list[str]], set[str]]:
     found: dict[str, list[str]] = {}
     unknown: set[str] = set()
     prefix = "/advaita/books/adi-shankaracharya/"
+    template_prefix = "/advaita/pages/library-work/"
     for raw_href in re.findall(r"""href=["']([^"']+)["']""", markup):
         href = html.unescape(raw_href)
         parsed = urlsplit(href)
+        if parsed.path.startswith(template_prefix):
+            remainder = parsed.path[len(template_prefix):].strip("/")
+            work_id = remainder.split("/", 1)[0]
+            if work_id:
+                found.setdefault(work_id, []).append(href)
+            continue
         if not parsed.path.startswith(prefix):
             continue
         suffix = parsed.path[len(prefix):].strip("/")
@@ -320,12 +327,14 @@ def main() -> int:
             continue
         parsed_href = urlsplit(hrefs[0])
         query = parse_qs(parsed_href.query)
-        is_contents = (
-            parsed_href.path.endswith("/book-contents.html")
-            and query.get("work") == [work_id]
-        )
-        if not is_contents:
-            error(f"{work_id}: collection link should open its work contents page")
+        is_template = parsed_href.path.rstrip("/") == f"/advaita/pages/library-work/{work_id}"
+        if not is_template:
+            error(f"{work_id}: collection link should open its library work page")
+            continue
+        template_page = ROOT / "site" / "pages" / "library-work" / work_id / "index.html"
+        legacy_contents = f"/advaita/books/adi-shankaracharya/book-contents.html?work={work_id}"
+        if not template_page.is_file() or legacy_contents not in text(template_page):
+            error(f"{work_id}: library work page must retain its existing reader link")
 
     if not re.search(
         r"var validWorks=new Set\(window\.AdvaitaReaderNavigation\.workIds\)",

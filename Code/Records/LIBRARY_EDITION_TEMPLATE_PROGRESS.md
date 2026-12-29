@@ -1,0 +1,145 @@
+# Library edition-template progress
+
+Scope: add a work page, English translation template, Sanskrit template (Devanāgarī and IAST), named commentary templates where an edition witness was identified, and an expandable contents template for every text from Prasthānatrayī downward. No scripture text or translation was added.
+
+**Catalog:** 107 texts across seven groups. The homepage routes to all 77 non-Advaita works; the 30 Advaita treatises and stotrams route from their existing index. Each work landing page links to its English and Sanskrit templates, identified commentary templates, and any existing published reader. Each contents unit opens blank language fields. This produces 259 edition routes and 25,318 blank unit-template instances.
+
+| # | Group | Text | Work page | Contents map status | Unit templates | Edition choices |
+|---:|---|---|---|---|---:|---|
+| 1 | Prasthānatrayī — Vedānta | Brahma Sūtras | [`brahma-sutras`](/advaita/pages/library-work/brahma-sutras/) | edition-sourced | 16 | English + Sanskrit; 10 identified Bhāṣya/commentary template(s) |
+| 2 | Prasthānatrayī — Vedānta | Bhagavad Gītā | [`bhagavad-gita`](/advaita/pages/library-work/bhagavad-gita/) | local-edition-sourced | 18 | English + Sanskrit; 14 identified Bhāṣya/commentary template(s) |
+| 3 | Upaniṣads | Īśa Upaniṣad | [`isa-upanisad`](/advaita/pages/library-work/isa-upanisad/) | edition-sourced | 18 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 4 | Upaniṣads | Kena Upaniṣad | [`kena-upanisad`](/advaita/pages/library-work/kena-upanisad/) | edition-sourced | 34 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 5 | Upaniṣads | Kaṭha Upaniṣad | [`katha-upanisad`](/advaita/pages/library-work/katha-upanisad/) | edition-sourced | 6 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 6 | Upaniṣads | Praśna Upaniṣad | [`prasna-upanisad`](/advaita/pages/library-work/prasna-upanisad/) | edition-outline-needs-review | 6 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 7 | Upaniṣads | Muṇḍaka Upaniṣad | [`mundaka-upanisad`](/advaita/pages/library-work/mundaka-upanisad/) | edition-sourced | 6 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 8 | Upaniṣads | Māṇḍūkya Upaniṣad | [`mandukya-upanisad`](/advaita/pages/library-work/mandukya-upanisad/) | edition-sourced | 12 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 9 | Upaniṣads | Taittirīya Upaniṣad | [`taittiriya-upanisad`](/advaita/pages/library-work/taittiriya-upanisad/) | edition-sourced | 3 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 10 | Upaniṣads | Aitareya Upaniṣad | [`aitareya-upanisad`](/advaita/pages/library-work/aitareya-upanisad/) | edition-outline-needs-review | 3 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 11 | Upaniṣads | Chāndogya Upaniṣad | [`chandogya-upanisad`](/advaita/pages/library-work/chandogya-upanisad/) | edition-sourced | 154 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 12 | Upaniṣads | Bṛhadāraṇyaka Upaniṣad | [`brhadaranyaka-upanisad`](/advaita/pages/library-work/brhadaranyaka-upanisad/) | edition-sourced | 47 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 13 | Upaniṣads | Śvetāśvatara Upaniṣad | [`svetasvatara-upanisad`](/advaita/pages/library-work/svetasvatara-upanisad/) | edition-outline-needs-review | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 14 | Upaniṣads | Kauṣītaki Upaniṣad | [`kausitaki-upanisad`](/advaita/pages/library-work/kausitaki-upanisad/) | edition-outline-needs-review | 4 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 15 | Upaniṣads | Maitrāyaṇīya Upaniṣad | [`maitrayaniya-upanisad`](/advaita/pages/library-work/maitrayaniya-upanisad/) | edition-outline-needs-review | 7 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 16 | Itihāsas | Mahābhārata | [`mahabharata`](/advaita/pages/library-work/mahabharata/) | critical-edition-sourced | 1995 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 17 | Itihāsas | Rāmāyaṇa | [`ramayana`](/advaita/pages/library-work/ramayana/) | critical-edition-sourced | 606 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 18 | Purāṇas | Brahma Purāṇa | [`brahma-purana`](/advaita/pages/library-work/brahma-purana/) | abridged-source | 37 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 19 | Purāṇas | Padma Purāṇa | [`padma-purana`](/advaita/pages/library-work/padma-purana/) | source-range-needs-audit | 676 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 20 | Purāṇas | Viṣṇu Purāṇa | [`visnu-purana`](/advaita/pages/library-work/visnu-purana/) | local-edition-sourced | 126 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 21 | Purāṇas | Vāyu Purāṇa | [`vayu-purana`](/advaita/pages/library-work/vayu-purana/) | edition-sourced | 111 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 22 | Purāṇas | Bhāgavata Purāṇa | [`bhagavata-purana`](/advaita/pages/library-work/bhagavata-purana/) | local-edition-sourced | 335 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 23 | Purāṇas | Nāradīya Purāṇa | [`naradiya-purana`](/advaita/pages/library-work/naradiya-purana/) | abridged-source | 28 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 24 | Purāṇas | Mārkaṇḍeya Purāṇa | [`markandeya-purana`](/advaita/pages/library-work/markandeya-purana/) | edition-sourced | 137 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 25 | Purāṇas | Agni Purāṇa | [`agni-purana`](/advaita/pages/library-work/agni-purana/) | source-range-needs-audit | 383 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 26 | Purāṇas | Bhaviṣya Purāṇa | [`bhavisya-purana`](/advaita/pages/library-work/bhavisya-purana/) | partial-local-edition | 311 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 27 | Purāṇas | Brahmavaivarta Purāṇa | [`brahmavaivarta-purana`](/advaita/pages/library-work/brahmavaivarta-purana/) | partial-source | 4 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 28 | Purāṇas | Liṅga Purāṇa | [`linga-purana`](/advaita/pages/library-work/linga-purana/) | source-range-needs-audit | 163 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 29 | Purāṇas | Varāha Purāṇa | [`varaha-purana`](/advaita/pages/library-work/varaha-purana/) | edition-sourced | 218 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 30 | Purāṇas | Skanda Purāṇa | [`skanda-purana`](/advaita/pages/library-work/skanda-purana/) | partial-source | 7 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 31 | Purāṇas | Vāmana Purāṇa | [`vamana-purana`](/advaita/pages/library-work/vamana-purana/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 32 | Purāṇas | Kūrma Purāṇa | [`kurma-purana`](/advaita/pages/library-work/kurma-purana/) | edition-sourced | 99 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 33 | Purāṇas | Matsya Purāṇa | [`matsya-purana`](/advaita/pages/library-work/matsya-purana/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 34 | Purāṇas | Garuḍa Purāṇa | [`garuda-purana`](/advaita/pages/library-work/garuda-purana/) | abridged-source | 40 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 35 | Purāṇas | Brahmāṇḍa Purāṇa | [`brahmanda-purana`](/advaita/pages/library-work/brahmanda-purana/) | source-range-needs-audit | 121 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 36 | Purāṇas | Śiva Purāṇa | [`siva-purana`](/advaita/pages/library-work/siva-purana/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 37 | Purāṇas | Devībhāgavata Purāṇa | [`devibhagavata-purana`](/advaita/pages/library-work/devibhagavata-purana/) | partial-source | 12 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 38 | Smṛtis | Manu | [`manu`](/advaita/pages/library-work/manu/) | edition-sourced | 12 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 39 | Smṛtis | Aṅgiras | [`angiras`](/advaita/pages/library-work/angiras/) | edition-sourced | 14 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 40 | Smṛtis | Vyāsa | [`vyasa`](/advaita/pages/library-work/vyasa/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 41 | Smṛtis | Gautama | [`gautama`](/advaita/pages/library-work/gautama/) | edition-sourced | 28 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 42 | Smṛtis | Atri | [`atri`](/advaita/pages/library-work/atri/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 43 | Smṛtis | Uśanas | [`usanas`](/advaita/pages/library-work/usanas/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 44 | Smṛtis | Yama | [`yama`](/advaita/pages/library-work/yama/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 45 | Smṛtis | Vasiṣṭha | [`vasistha`](/advaita/pages/library-work/vasistha/) | edition-sourced | 30 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 46 | Smṛtis | Dakṣa | [`daksa`](/advaita/pages/library-work/daksa/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 47 | Smṛtis | Saṃvarta | [`samvarta`](/advaita/pages/library-work/samvarta/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 48 | Smṛtis | Śātātapa | [`satatapa`](/advaita/pages/library-work/satatapa/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 49 | Smṛtis | Parāśara | [`parasara`](/advaita/pages/library-work/parasara/) | edition-sourced | 12 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 50 | Smṛtis | Viṣṇu | [`visnu`](/advaita/pages/library-work/visnu/) | edition-sourced | 100 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 51 | Smṛtis | Āpastamba | [`apastamba`](/advaita/pages/library-work/apastamba/) | edition-outline-needs-review | 3 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 52 | Smṛtis | Hārīta | [`harita`](/advaita/pages/library-work/harita/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 53 | Smṛtis | Śaṅkha | [`sankha`](/advaita/pages/library-work/sankha/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 54 | Smṛtis | Kātyāyana | [`katyayana`](/advaita/pages/library-work/katyayana/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 55 | Smṛtis | Bṛhaspati | [`brhaspati`](/advaita/pages/library-work/brhaspati/) | fragment-source | 27 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 56 | Smṛtis | Pracetas | [`pracetas`](/advaita/pages/library-work/pracetas/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 57 | Smṛtis | Nārada | [`narada`](/advaita/pages/library-work/narada/) | edition-sourced | 23 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 58 | Smṛtis | Yogī | [`yogi`](/advaita/pages/library-work/yogi/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 59 | Smṛtis | Baudhāyana | [`baudhayana`](/advaita/pages/library-work/baudhayana/) | edition-outline-needs-review | 4 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 60 | Smṛtis | Pitāmaha | [`pitamaha`](/advaita/pages/library-work/pitamaha/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 61 | Smṛtis | Sumantu | [`sumantu`](/advaita/pages/library-work/sumantu/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 62 | Smṛtis | Kāśyapa | [`kasyapa`](/advaita/pages/library-work/kasyapa/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 63 | Smṛtis | Babhru | [`babhru`](/advaita/pages/library-work/babhru/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 64 | Smṛtis | Paiṭhīna | [`paithina`](/advaita/pages/library-work/paithina/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 65 | Smṛtis | Vyāghra | [`vyaghra`](/advaita/pages/library-work/vyaghra/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 66 | Smṛtis | Satyavrata | [`satyavrata`](/advaita/pages/library-work/satyavrata/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 67 | Smṛtis | Bharadvāja | [`bharadvaja`](/advaita/pages/library-work/bharadvaja/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 68 | Smṛtis | Gārgya | [`gargya`](/advaita/pages/library-work/gargya/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 69 | Smṛtis | Kārṣṇājini | [`karsnajini`](/advaita/pages/library-work/karsnajini/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 70 | Smṛtis | Jābāli | [`jabali`](/advaita/pages/library-work/jabali/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 71 | Smṛtis | Jamadagni | [`jamadagni`](/advaita/pages/library-work/jamadagni/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 72 | Smṛtis | Laugākṣi | [`laugaksi`](/advaita/pages/library-work/laugaksi/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 73 | Smṛtis | Brahmasaṃbhava | [`brahmasambhava`](/advaita/pages/library-work/brahmasambhava/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 74 | Smṛtis | Yājñavalkya | [`yajnavalkya`](/advaita/pages/library-work/yajnavalkya/) | edition-sourced | 3 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 75 | Smṛtis | Likhita | [`likhita`](/advaita/pages/library-work/likhita/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 76 | Smṛtis | Yogīśvara | [`yogisvara`](/advaita/pages/library-work/yogisvara/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 77 | Advaita Darśana | Advaitamakaranda | [`advaita-makaranda`](/advaita/pages/library-work/advaita-makaranda/) | existing-reader-sourced | 28 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 78 | Advaita Darśana | Advaita Siddhi | [`advaita-siddhi`](/advaita/pages/library-work/advaita-siddhi/) | existing-reader-sourced | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 79 | Advaita Darśana | Aparokṣānubhūti | [`aparokshanubhuti`](/advaita/pages/library-work/aparokshanubhuti/) | existing-reader-sourced | 145 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 80 | Advaita Darśana | Ātmabodha | [`atma-bodha`](/advaita/pages/library-work/atma-bodha/) | existing-reader-sourced | 69 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 81 | Advaita Darśana | Ātmavidyāvilāsa | [`atmavidya-vilasa`](/advaita/pages/library-work/atmavidya-vilasa/) | existing-reader-sourced | 66 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 82 | Advaita Darśana | Upadeśapañcakam (Sādhanapañcakam) | [`upadesha-panchakam`](/advaita/pages/library-work/upadesha-panchakam/) | existing-reader-sourced | 5 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 83 | Advaita Darśana | Upadeśasāhasrī | [`upadesha-sahasri`](/advaita/pages/library-work/upadesha-sahasri/) | existing-reader-sourced | 787 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 84 | Advaita Darśana | Ekaślokī | [`ekashloki`](/advaita/pages/library-work/ekashloki/) | existing-reader-sourced | 2 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 85 | Advaita Darśana | Tattvabodha | [`tattvabodha`](/advaita/pages/library-work/tattvabodha/) | existing-reader-sourced | 44 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 86 | Advaita Darśana | Daśaślokī | [`dashashloki`](/advaita/pages/library-work/dashashloki/) | existing-reader-sourced | 11 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 87 | Advaita Darśana | Dṛg-dṛśya-viveka | [`drg-drsya-viveka`](/advaita/pages/library-work/drg-drsya-viveka/) | existing-reader-sourced | 46 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 88 | Advaita Darśana | Naiṣkarmyasiddhi | [`naishkarmya-siddhi`](/advaita/pages/library-work/naishkarmya-siddhi/) | existing-reader-sourced | 880 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 89 | Advaita Darśana | Pañcadaśī | [`panchadasi`](/advaita/pages/library-work/panchadasi/) | existing-reader-sourced | 1570 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 90 | Advaita Darśana | Pañcīkaraṇa-prakaraṇa | [`panchikarana-prakarana`](/advaita/pages/library-work/panchikarana-prakarana/) | existing-reader-sourced | 7 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 91 | Advaita Darśana | Brahmajñānāvalīmālā | [`brahmajnanavali-mala`](/advaita/pages/library-work/brahmajnanavali-mala/) | existing-reader-sourced | 21 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 92 | Advaita Darśana | Brahmasiddhi | [`brahma-siddhi`](/advaita/pages/library-work/brahma-siddhi/) | existing-reader-sourced | 231 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 93 | Advaita Darśana | Māṇḍūkyakārikā | [`mandukya-karika`](/advaita/pages/library-work/mandukya-karika/) | existing-reader-sourced | 215 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 94 | Advaita Darśana | Vedāntasāra | [`vedantasara`](/advaita/pages/library-work/vedantasara/) | existing-reader-sourced | 72 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 95 | Advaita Darśana | Vivekacūḍāmaṇi | [`vivekachudamani`](/advaita/pages/library-work/vivekachudamani/) | existing-reader-sourced | 580 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 96 | Advaita Darśana | Sarvavedāntasiddhāntasārasaṅgraha | [`svsss`](/advaita/pages/library-work/svsss/) | existing-reader-sourced | 1006 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 97 | Advaita Darśana | Advaitapañcaratnam | [`advaita-pancharatnam`](/advaita/pages/library-work/advaita-pancharatnam/) | existing-reader-sourced | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 98 | Advaita Darśana | Kāśīpañcakam | [`kashi-panchakam`](/advaita/pages/library-work/kashi-panchakam/) | existing-reader-sourced | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 99 | Advaita Darśana | Nirvāṇaṣaṭkam | [`nirvana-shatkam`](/advaita/pages/library-work/nirvana-shatkam/) | existing-reader-sourced | 7 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 100 | Advaita Darśana | Bhajagovindam (Mohamudgara) | [`bhaja-govindam`](/advaita/pages/library-work/bhaja-govindam/) | existing-reader-sourced | 31 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 101 | Advaita Darśana | Manīṣāpañcakam | [`manisha-panchakam`](/advaita/pages/library-work/manisha-panchakam/) | existing-reader-sourced | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 102 | Advaita Darśana | Māyāpañcakam | [`maya-panchakam`](/advaita/pages/library-work/maya-panchakam/) | existing-reader-sourced | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 103 | Advaita Darśana | Viṣṇu Ṣaṭpadī Stotram | [`shatpadi-stotram`](/advaita/pages/library-work/shatpadi-stotram/) | existing-reader-sourced | 8 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 104 | Advaita Darśana | Yatipañcakam | [`yati-panchakam`](/advaita/pages/library-work/yati-panchakam/) | existing-reader-sourced | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 105 | Advaita Darśana | Śrī Dakṣiṇāmūrtyaṣṭakam | [`dakshinamurti-ashtakam`](/advaita/pages/library-work/dakshinamurti-ashtakam/) | existing-reader-sourced | 11 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 106 | Advaita Darśana | Hastāmalaka-stotram | [`hastamalaka-stotram`](/advaita/pages/library-work/hastamalaka-stotram/) | existing-reader-sourced | 12 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 107 | Buddhism | Mūlamadhyamakakārikā | [`mulamadhyamakakarika`](/advaita/pages/library-work/mulamadhyamakakarika/) | local-edition-sourced | 27 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+
+## Build log
+
+- **Catalog and routes:** complete for all 107 listed works.
+- **Edition templates:** English translation and Sanskrit templates generated for all 107; each Sanskrit route exposes separate Devanāgarī and IAST slots. Named commentary templates are generated from the recorded edition witnesses.
+- **Contents navigation:** generated from source-specific outlines where contents data was verified; the 30 Advaita outlines use existing reader index metadata for unit numbering and section labels. Unresolved texts keep a blank contents scaffold rather than an invented chapter count. Mahābhārata and Rāmāyaṇa outlines use Critical Edition navigation only.
+- **Existing readers:** remain linked for Bhagavad Gītā with Śrīdhara, Bhāgavata Purāṇa with Śrīdhara, Viṣṇu Purāṇa with Śrīdhara, Bhaviṣya Purāṇa, 30 Advaita works, and Mūlamadhyamakakārikā with Candrakīrti.
+- **Coverage by contents status:** `abridged-source` 3, `critical-edition-sourced` 2, `edition-outline-needs-review` 7, `edition-sourced` 21, `existing-reader-sourced` 30, `fragment-source` 1, `local-edition-sourced` 4, `partial-local-edition` 1, `partial-source` 3, `scaffold` 31, `source-range-needs-audit` 4.
+
+## Source and structure findings
+
+- **Brahma Sūtras:** Wisdomlib’s Śaṅkara-bhāṣya sitemap supports four Adhyāyas and sixteen Pādas. Sacred Books of the East 34/38 is Thibaut’s Śaṅkara commentary translation; SBE 48 is his Rāmānuja translation. Bhāskara, Nimbārka, Vallabha, and Madhva editions were identified in Archive records. Baladeva Vidyābhūṣaṇa, Śrīkaṇṭha, Śrīpati, and Vijñānabhikṣu are retained as secondary-source commentary leads. This is not an exhaustive commentary bibliography.
+- **Bhagavad Gītā:** the local Śrīdhara edition has 18 chapter links and 700 commentary blocks; another pinned source has 701 verses because chapter 13 differs. Counts therefore remain edition-specific. The scanned 1938 Sadhale title page verifies eleven commentaries (Śaṅkara, Ānandagiri, Rāmānuja, Vedānta Deśika, Madhva, Jayatīrtha, Hanumat, Veṅkaṭanātha, Vallabha, Puruṣottama, Nīlakaṇṭha) and separately names Yamuna Muni’s Artha-saṅgraha with Deśika’s Rakṣā. The anthology is selected, not exhaustive.
+- **Advaita Darśana:** all 30 work outlines now reuse existing local reader index metadata (`Scriptures/Data/shankara/*.json`) for unit identifiers, numbering, and section labels. No Sanskrit or English text from those reader files was copied into the new template pages. The set contains 5,890 numbered or named units.
+- **Mahābhārata:** BORI identifies its Critical Edition. GRETIL’s BORI-derived electronic text lists 18 Parvans and Adhyāya counts 225, 72, 299, 67, 197, 117, 173, 69, 64, 18, 27, 353, 154, 96, 47, 9, 3, and 5 (1,995 total). Sources: https://bori.ac.in/department/mahabharata/ and https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/sas/mahabharata.htm .
+- **Rāmāyaṇa:** Bombay Indology’s Baroda Critical Edition electronic text gives 76, 111, 71, 66, 66, 116, and 100 Sargas across seven Kāṇḍas (606 total). Its portal warns that the electronic text is imperfect; chapter identifiers are used for navigation only. Source: https://bombay.indology.info/ramayana/welcome.html .
+- **Upaniṣads:** Wisdomlib structures were recorded for Īśā (18 mantras), Kena (34 verses, four parts), Kaṭha (two Adhyāyas and six Vallīs), Muṇḍaka (three Muṇḍakas and six Khaṇḍas), Māṇḍūkya (12 Upaniṣad mantras kept separate from Kārikā chapters), Taittirīya (three Vallīs), Chāndogya (eight Adhyāyas, 154 sections), and Bṛhadāraṇyaka (six Adhyāyas, 47 sections). Hume’s 1921 selection records the 13-text list and broad divisions for Aitareya, Śvetāśvatara, Kauṣītaki, and Maitrāyaṇīya; those four remain marked for edition-specific TOC review.
+- **Purāṇas:** local contents include Bhāgavata (12 Cantos, 335 chapters), Viṣṇu (six Books, 126 chapters), and Bhaviṣya (216 Brāhmaparvan and 93 Pratisargaparvan chapters; the other two Parvans are unavailable locally). Archive/AITM sources provide Vāyu Parts I–II (61 and 50 entries), Varāha Parts I–II (chapters 1–136 and 137–218), and Kūrma Parts I–II (53 and 46 entries, numbering reset per part). Mārkaṇḍeya’s index gives 137 chapters. Padma, Agni, Liṅga, Brahmāṇḍa, and several Wisdomlib topic lists need mapping/count audits; Brahmavaivarta, Skanda, and Devībhāgavata have partial edition structures only. Vāmana, Matsya, and Śiva still need full TOC audits.
+- **Smṛtis:** GRETIL TEI witnesses provide Aṅgiras (two parts, 12 Adhyāyas), Manu (12 Adhyāyas), Viṣṇu (100 Adhyāyas, Nandapaṇḍita’s Keśavavaijayantī), Nārada (three parts, 20 divisions), Parāśara (two Kāṇḍas, Adhyāyas 1–12, with Sāyaṇa Mādhava), and Yājñavalkya (three named Adhyāyas, with Vijñāneśvara’s Mitākṣarā). Sacred Texts supplies Vasiṣṭha I–XXX and fragment headings for Bṛhaspati. Āpastamba and Baudhāyana retain named traditional division scaffolds pending full edition-level hierarchy checks. Yama has distinct witnesses (78-, 99-, 182-verse and South Indian recensions); it is not assigned a single merged count. Most of the remaining homepage Smṛti names are attested as authority labels or fragments, without a verified complete TOC.
+- **Commentary coverage:** the catalog includes only identified commentary witnesses and anthology entries. No text is represented as having no bhāṣya merely because an exhaustive list was not found. The UI does not claim that the current named list is exhaustive.
+
+## Release check results
+
+- Fresh build: passed; generated 107 work pages, 259 edition templates, and 11,953 source units/divisions.
+- Template validator: passed for all 107 works, 259 edition routes, and 25,318 blank unit-template instances.
+- Advaita reader data and standardization: passed for 30 source works and 5,890 units; the collection now opens each new work page and retains the existing reader link.
+- Browser reader pass: passed for 29 Advaita works, including selected-unit/full-text navigation and mobile layout. The remaining Advaita Siddhi path is covered by static reader validation.
+- Shared chrome: passed on 1,783 full pages. Site integrity: passed for 1,783 HTML documents, 44,592 local references, and 1,737 sitemap URLs.
+- MMK, quotation alignment, analytics consent, Pagefind, and docs release checks: passed.
+- The advisory visual smoke check passed its Mahābhārata Critical Edition path and Devanāgarī/IAST slots, then stopped on an existing hidden Contents link in the unrelated Manusmṛti article. The workflow marks that legacy visual smoke step as non-blocking.

@@ -165,7 +165,7 @@ def main():
                         assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Bhagavad Gītā with Śrīdhara Bhāṣya"]
                         assert page.locator("#puranas .catalog-purana-list li").count() == 20
                         assert page.locator("#smritis .catalog-smriti-list li").count() == 39
-                        assert page.locator("#puranas a[href='/advaita/pages/bhavishya-purana/']").count() == 1
+                        assert page.locator("#puranas a[href='/advaita/pages/library-work/bhavisya-purana/']").count() == 1
                         assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                         gap = page.locator("#itihasa .hp-section-title").evaluate("el => el.getBoundingClientRect().top - document.querySelector('#upanishads .catalog-upanishad-list').getBoundingClientRect().bottom")
                         assert 0 <= gap <= 44, gap
