@@ -877,18 +877,18 @@ body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .
 
 /* Sanskrit editions open as a continuous, complete text. The contents list is
    kept in the markup for stable anchors, but the reader needs no chapter clicks. */
-html body.library-sanskrit-edition.library-edition-page .library-edition-contents {
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-edition-contents {
   display: none !important;
 }
 
-html body.library-sanskrit-edition.library-edition-page .library-template-unit {
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-template-unit {
   display: block !important;
   max-width: 76rem !important;
   margin: 0 0 2.2rem !important;
   scroll-margin-top: 1.25rem !important;
 }
 
-html body.library-sanskrit-edition.library-edition-page .library-unit-title {
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-unit-title {
   margin: 1.6rem 0 .65rem !important;
   padding: .8rem 0 .35rem !important;
   border-top: 1px solid var(--hl-rule) !important;
@@ -896,18 +896,18 @@ html body.library-sanskrit-edition.library-edition-page .library-unit-title {
   font: 600 1.08rem/1.5 "Noto Serif Devanagari", "Nirmala UI", serif !important;
 }
 
-html body.library-sanskrit-edition.library-edition-page .library-sanskrit-content,
-html body.library-sanskrit-edition.library-edition-page .library-wikisource-loader,
-html body.library-sanskrit-edition.library-edition-page .library-wikisource-local,
-html body.library-sanskrit-edition.library-edition-page .library-wikisource-api,
-html body.library-sanskrit-edition.library-edition-page .library-critical-source {
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-content,
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-wikisource-loader,
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-wikisource-local,
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-wikisource-api,
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-critical-source {
   max-width: 76rem !important;
   margin: .25rem 0 1.5rem !important;
   font-size: 1.12rem !important;
   line-height: 1.9 !important;
 }
 
-html body.library-sanskrit-edition.library-edition-page pre.library-sanskrit-text {
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
   margin: .25rem 0 0 !important;
   padding: 0 !important;
   border: 0 !important;
@@ -919,18 +919,18 @@ html body.library-sanskrit-edition.library-edition-page pre.library-sanskrit-tex
   word-break: normal !important;
 }
 
-html body.library-sanskrit-edition.library-edition-page .library-source-attribution {
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-source-attribution {
   margin: 0 0 .85rem !important;
   color: var(--hl-muted) !important;
   font-size: .82rem !important;
 }
 
 @media (max-width: 740px) {
-  html body.library-sanskrit-edition.library-edition-page .library-unit-title {
+  html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-unit-title {
     margin-top: 1.25rem !important;
   }
 
-  html body.library-sanskrit-edition.library-edition-page pre.library-sanskrit-text {
+  html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
     font-size: 1.04rem !important;
     line-height: 1.9 !important;
   }

@@ -124,6 +124,29 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
                         division["units"] = []
                 return {"status": "source-indexed", "divisions": list(divisions.values())}
 
+            if route.get("keyDepth") == 2:
+                groups: dict[str, list[dict]] = {}
+                for key in numeric_keys:
+                    parts = re.findall(r"\d+", key)
+                    if len(parts) != 2:
+                        continue
+                    groups.setdefault(parts[0], []).append(
+                        {"id": f"chapter-{parts[1]}", "label": f"{route.get('chapterLabel', 'Chapter')} {parts[1]}"}
+                    )
+                if groups:
+                    division_label = route.get("divisionLabel", "Part")
+                    return {
+                        "status": "source-indexed",
+                        "divisions": [
+                            {
+                                "id": f"division-{number}",
+                                "label": f"{division_label} {number}",
+                                "units": units,
+                            }
+                            for number, units in groups.items()
+                        ],
+                    }
+
             chapter_label = {
                 "prasna-upanisad": "Praśna",
                 "taittiriya-upanisad": "Vallī",
@@ -264,7 +287,29 @@ def _read_json(path: str) -> dict:
 @lru_cache(maxsize=1)
 def _wikisource_manifest() -> dict:
     path = ROOT / "Scriptures/Data/wikisource-sanskrit-sources.json"
-    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"routes": {}}
+    manifest = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"routes": {}}
+    manifest.setdefault("routes", {})
+    for additions_path in sorted((ROOT / "Scriptures/Data").glob("*-source-additions.json")):
+        additions = json.loads(additions_path.read_text(encoding="utf-8"))
+        for route_id, route in additions.get("routes", {}).items():
+            if route_id not in manifest["routes"]:
+                manifest["routes"][route_id] = route
+                continue
+            existing = manifest["routes"][route_id]
+            for page_key, record in route.get("pages", {}).items():
+                previous = existing.setdefault("pages", {}).get(page_key)
+                if previous is not None and previous != record:
+                    raise RuntimeError(f"Conflicting Sanskrit source record for {route_id}/{page_key}.")
+                existing["pages"][page_key] = record
+            if "default" in route:
+                previous = existing.get("default")
+                if previous is not None and previous != route["default"]:
+                    raise RuntimeError(f"Conflicting complete Sanskrit source record for {route_id}.")
+                existing["default"] = route["default"]
+            for key, value in route.items():
+                if key not in {"pages", "default"}:
+                    existing.setdefault(key, value)
+    return manifest
 
 
 def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> dict | None:
@@ -286,8 +331,11 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     ascii_label = str(label).translate(str.maketrans("०१२३४५६७८९", "0123456789"))
     numbers = re.findall(r"\d+", ascii_label)
     key = numbers[0] if numbers else ""
-    if work["id"] in {"katha-upanisad", "brahma-sutras", "bhagavata-purana", "visnu-purana"} and len(numbers) > 1:
-        key = ".".join(numbers[:2])
+    key_depth = route.get("keyDepth")
+    if key_depth is None and work["id"] in {"katha-upanisad", "brahma-sutras", "bhagavata-purana", "visnu-purana"}:
+        key_depth = 2
+    if key_depth and len(numbers) >= int(key_depth):
+        key = ".".join(numbers[: int(key_depth)])
     if work["id"] == "taittiriya-upanisad" and not key:
         if "shiksha-valli" in unit_id:
             key = "1"
@@ -304,43 +352,72 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
     division, chapter = _chapter_numbers(label)
     commentary_id = (edition.get("commentary") or {}).get("id", "")
 
-    if work_id in {"bhagavad-gita"} and chapter is not None:
+    if work_id == "bhagavad-gita":
         if edition["kind"] == "sanskrit":
-            source = ROOT / "Scriptures/Data/bhagavad-gita-reader" / f"chapter-{chapter:02d}.json"
-            if not source.exists():
-                return ""
-            data = _read_json(str(source))
-            verses = data.get("common", {}).get("chapters", [{}])[0].get("verses", [])
-            blocks = "".join(_sanskrit_block(verse.get("sanskrit_text", "")) for verse in verses)
-            return f'<h3 lang="sa">अध्यायः {_deva_number(chapter)}</h3>{blocks}' if blocks else ""
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                source = ROOT / "Scriptures/Data/bhagavad-gita-reader" / f"chapter-{number:02d}.json"
+                if not source.exists():
+                    continue
+                data = _read_json(str(source))
+                verses = data.get("common", {}).get("chapters", [{}])[0].get("verses", [])
+                blocks = "".join(_sanskrit_block(verse.get("sanskrit_text", "")) for verse in verses)
+                if blocks:
+                    rendered.append(f'<h3 lang="sa">अध्यायः {_deva_number(number)}</h3>{blocks}')
+            return "".join(rendered)
         if edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara":
-            source = ROOT / "Scriptures/Data/Sridhara/Gita" / f"chapter-{chapter:02d}.json"
-            base_source = ROOT / "Scriptures/Data/bhagavad-gita-reader" / f"chapter-{chapter:02d}.json"
-            if not source.exists():
-                return ""
-            data = _read_json(str(source))
-            commentaries = data.get("units", [])
-            blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in commentaries)
-            base = ""
-            if base_source.exists():
-                base_data = _read_json(str(base_source))
-                verses = base_data.get("common", {}).get("chapters", [{}])[0].get("verses", [])
-                base = "<h4 lang=\"sa\">मूलपाठः</h4>" + "".join(
-                    _sanskrit_block(verse.get("sanskrit_text", "")) for verse in verses
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                source = ROOT / "Scriptures/Data/Sridhara/Gita" / f"chapter-{number:02d}.json"
+                base_source = ROOT / "Scriptures/Data/bhagavad-gita-reader" / f"chapter-{number:02d}.json"
+                if not source.exists():
+                    continue
+                data = _read_json(str(source))
+                commentaries = data.get("units", [])
+                blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in commentaries)
+                base = ""
+                if base_source.exists():
+                    base_data = _read_json(str(base_source))
+                    verses = base_data.get("common", {}).get("chapters", [{}])[0].get("verses", [])
+                    base = '<h4 lang="sa">मूलपाठः</h4>' + "".join(
+                        _sanskrit_block(verse.get("sanskrit_text", "")) for verse in verses
+                    )
+                rendered.append(
+                    f'<h3 lang="sa">अध्यायः {_deva_number(number)}</h3>{base}'
+                    f'<h4 lang="sa">भाष्यम्</h4>{blocks}'
                 )
-            return f'<h3 lang="sa">अध्यायः {_deva_number(chapter)}</h3>{base}<h4 lang="sa">भाष्यम्</h4>{blocks}' if blocks else ""
+            return "".join(rendered)
 
     purana_index = {
         "bhagavata-purana": ("Bhagavata", "स्कन्धः"),
         "visnu-purana": ("Vishnu", "अंशः"),
     }.get(work_id)
-    if purana_index and edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara" and chapter is not None:
+    if purana_index and edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara":
         directory, division_title = purana_index
-        source = ROOT / "Scriptures/Data/Sridhara" / directory / f"{(division or 1):02d}" / f"chapter-{chapter:02d}.json"
-        if source.exists():
-            data = _read_json(str(source))
-            blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in data.get("units", []))
-            return f'<h3 lang="sa">{division_title} {_deva_number(division or 1)} — अध्यायः {_deva_number(chapter)}</h3>{blocks}' if blocks else ""
+        root = ROOT / "Scriptures/Data/Sridhara" / directory
+        if chapter is not None:
+            sources = [root / f"{(division or 1):02d}" / f"chapter-{chapter:02d}.json"]
+        else:
+            sources = sorted(
+                root.glob("*/chapter-*.json"),
+                key=lambda path: (int(path.parent.name), int(re.search(r"chapter-(\d+)", path.name).group(1))),
+            )
+        rendered = []
+        for source in sources:
+            if source.exists():
+                source_division = int(source.parent.name)
+                source_chapter = int(re.search(r"chapter-(\d+)", source.name).group(1))
+                data = _read_json(str(source))
+                blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in data.get("units", []))
+                if blocks:
+                    rendered.append(
+                        f'<h3 lang="sa">{division_title} {_deva_number(source_division)} — '
+                        f'अध्यायः {_deva_number(source_chapter)}</h3>{blocks}'
+                    )
+        if rendered:
+            return "".join(rendered)
 
     source = ROOT / "Scriptures/Data/shankara" / f"{work_id}.json"
     if edition["kind"] == "sanskrit" and source.exists():
@@ -1010,6 +1087,13 @@ def _replace_home_links(site: Path, works: list[dict]) -> tuple[int, int]:
 def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
     """Create work pages and linked blank edition/content templates for all catalog texts."""
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    combined_manifest = _wikisource_manifest()
+    manifest_output = site / "assets/data/wikisource-sanskrit-sources.json"
+    manifest_output.parent.mkdir(parents=True, exist_ok=True)
+    manifest_output.write_text(
+        json.dumps(combined_manifest, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
     works = catalog.get("works", [])
     if not works or len({work.get("id") for work in works}) != len(works):
         raise RuntimeError("Library work catalog is empty or contains duplicate work IDs.")
