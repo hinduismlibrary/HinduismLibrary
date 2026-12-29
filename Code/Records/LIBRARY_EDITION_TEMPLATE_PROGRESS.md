@@ -1,8 +1,8 @@
 # Library edition-template progress
 
-Scope: add a work page, English translation template, Sanskrit template (Devanāgarī and IAST), named commentary templates where an edition witness was identified, and an expandable contents template for every text from Prasthānatrayī downward. No scripture text or translation was added.
+Scope: add a work page, English translation template, Devanāgarī-only Sanskrit template, named commentary templates where an edition witness was identified, and an expandable contents template for every text from Prasthānatrayī downward. No scripture text or translation was added in this update.
 
-**Catalog:** 107 texts across seven groups. The homepage routes to all 77 non-Advaita works; the 30 Advaita treatises and stotrams route from their existing index. Each work landing page links to its English and Sanskrit templates, identified commentary templates, and any existing published reader. Each contents unit opens blank language fields. This produces 259 edition routes and 25,318 blank unit-template instances.
+**Catalog:** 109 texts across seven groups. The homepage routes to 79 non-Advaita works; the 30 Advaita treatises and stotrams route from their existing index. Each work landing page now has a one-to-one Sanskrit counterpart for its English translation and each currently catalogued English commentary. Sanskrit edition titles and navigation labels are fully in Devanāgarī. The edition routes remain text templates; their unit fields are blank. The generated build contains 154 English edition routes, 154 Sanskrit edition routes, and 33,762 linked unit-template instances.
 
 | # | Group | Text | Work page | Contents map status | Unit templates | Edition choices |
 |---:|---|---|---|---|---:|---|

@@ -999,70 +999,80 @@
           "author": "Śaṅkara",
           "work": "Brahmasūtrabhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book/brahma-sutras",
-          "status": "identified-edition"
+          "status": "identified-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
           "id": "ramanuja",
           "author": "Rāmānuja",
           "work": "Śrībhāṣya",
           "source": "https://archive.sacred-texts.com/hin/sbe48/index.htm",
-          "status": "identified-edition"
+          "status": "identified-edition",
+          "sanskritTitleDeva": "श्रीभाष्यम्"
         },
         {
           "id": "bhaskara",
           "author": "Bhāskara",
           "work": "Brahmasūtrabhāṣya",
           "source": "https://archive.org/details/brahmasutrabhaskarabhashyavindhyesvariprasadadvivedinchowkambha_202003_910_l",
-          "status": "identified-edition"
+          "status": "identified-edition",
+          "sanskritTitleDeva": "भास्करभाष्यम्"
         },
         {
           "id": "nimbarka",
           "author": "Nimbārka",
           "work": "Vedānta-pārijāta-saurabha",
           "source": "https://archive.org/details/vedantaparijatas0002bada",
-          "status": "identified-edition"
+          "status": "identified-edition",
+          "sanskritTitleDeva": "वेदान्तपारिजातसौरभम्"
         },
         {
           "id": "vallabha",
           "author": "Vallabha",
           "work": "Aṇubhāṣya",
           "source": "https://archive.org/details/zwaf_anubhashya-of-vallabhacharya-hemachandravidyaratna-1897-bibliotheca-indica-the-a",
-          "status": "identified-edition"
+          "status": "identified-edition",
+          "sanskritTitleDeva": "अणुभाष्यम्"
         },
         {
           "id": "madhva",
           "author": "Madhva",
           "work": "Brahma-sūtra-bhāṣya",
           "source": "https://archive.org/details/en-brahma-sutras-with-madhvacharyas-commentary-shyamsunder-mathihalli",
-          "status": "identified-modern-translation"
+          "status": "identified-modern-translation",
+          "sanskritTitleDeva": "मध्वभाष्यम्"
         },
         {
           "id": "baladeva",
           "author": "Baladeva Vidyābhūṣaṇa",
           "work": "Govinda-bhāṣya",
           "source": "https://en.wikipedia.org/wiki/Brahma_Sutras#Commentaries",
-          "status": "secondary-source-identified"
+          "status": "secondary-source-identified",
+          "sanskritTitleDeva": "गोविन्दभाष्यम्"
         },
         {
           "id": "srikantha",
           "author": "Śrīkaṇṭha",
           "work": "Śaiva-bhāṣya",
           "source": "https://en.wikipedia.org/wiki/Brahma_Sutras#Commentaries",
-          "status": "secondary-source-identified"
+          "status": "secondary-source-identified",
+          "sanskritTitleDeva": "शैवभाष्यम्"
         },
         {
           "id": "sripati",
           "author": "Śrīpati",
           "work": "Śrīkara-bhāṣya",
           "source": "https://en.wikipedia.org/wiki/Brahma_Sutras#Commentaries",
-          "status": "secondary-source-identified"
+          "status": "secondary-source-identified",
+          "sanskritTitleDeva": "श्रीकरभाष्यम्"
         },
         {
           "id": "vijnanabhikshu",
           "author": "Vijñānabhikṣu",
           "work": "Vijñānāmṛtabhāṣya",
           "source": "https://en.wikipedia.org/wiki/Brahma_Sutras#Commentaries",
-          "status": "secondary-source-identified"
+          "status": "secondary-source-identified",
+          "sanskritTitleDeva": "विज्ञानामृतभाष्यम्"
         }
       ],
       "existingEditions": [],
@@ -2170,8 +2180,8 @@
     {
       "id": "bhagavad-gita",
       "group": "prasthanatrayi",
-      "title": "Bhagavad Gītā",
-      "homeLabel": "Bhagavad Gītā",
+      "title": "Gītā",
+      "homeLabel": "Gītā",
       "sanskritTitleIast": "Bhagavadgītā",
       "sanskritTitleDeva": "भगवद्गीता",
       "homepageHref": "/advaita/pages/bhagavad-gita/",
@@ -2272,98 +2282,112 @@
           "author": "Śrīdhara Svāmī",
           "work": "Subodhinī",
           "source": "https://hinduismlibrary.github.io/advaita/pages/bhagavad-gita/",
-          "status": "existing-reader"
+          "status": "existing-reader",
+          "sanskritTitleDeva": "सुबोधिनी"
         },
         {
           "id": "shankara",
           "author": "Śaṅkara",
           "work": "Gītābhāṣya",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "identified-selected-anthology"
+          "status": "identified-selected-anthology",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
           "id": "ramanuja",
           "author": "Rāmānuja",
           "work": "Gītābhāṣya",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "identified-selected-anthology"
+          "status": "identified-selected-anthology",
+          "sanskritTitleDeva": "रामानुजभाष्यम्"
         },
         {
           "id": "madhva",
           "author": "Madhva",
           "work": "Gītābhāṣya",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "identified-selected-anthology"
+          "status": "identified-selected-anthology",
+          "sanskritTitleDeva": "मध्वभाष्यम्"
         },
         {
           "id": "vallabha",
           "author": "Vallabha",
           "work": "Tattvadīpikā",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "identified-selected-anthology"
+          "status": "identified-selected-anthology",
+          "sanskritTitleDeva": "तत्त्वदीपिका"
         },
         {
           "id": "anandagiri",
           "author": "Ānandagiri",
           "work": "Vyākhyā",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "आनन्दगिरिव्याख्या"
         },
         {
           "id": "desika",
           "author": "Vedānta Deśika",
           "work": "Tātparya-candrikā",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "तात्पर्यचन्द्रिका"
         },
         {
           "id": "jayatirtha",
           "author": "Jayatīrtha",
           "work": "Prameya-dīpikā",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "प्रमेयदीपिका"
         },
         {
           "id": "hanumat",
           "author": "Hanumat",
           "work": "Paiśāca-bhāṣya",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "पैशाचभाष्यम्"
         },
         {
           "id": "venkatanatha",
           "author": "Veṅkaṭanātha",
           "work": "Brahmānandagiri",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "ब्रह्मानन्दगिरि"
         },
         {
           "id": "purushottama",
           "author": "Puruṣottama",
           "work": "Amṛta-taraṅgiṇī",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "अमृततरङ्गिणी"
         },
         {
           "id": "nilakantha",
           "author": "Nīlakaṇṭha",
           "work": "Bhāva-dīpa",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "भावदीप"
         },
         {
           "id": "yamuna",
           "author": "Yamuna Muni",
           "work": "Artha-saṅgraha",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "गीतार्थसंग्रहः"
         },
         {
           "id": "desika-raksha",
           "author": "Vedānta Deśika",
           "work": "Rakṣā",
           "source": "https://archive.org/details/tkIl_the-bhagavad-gita-with-eleven-commentaries-ed-by-shastri-gajanana-shambhu-sadhal",
-          "status": "titlepage-verified-selected-anthology"
+          "status": "titlepage-verified-selected-anthology",
+          "sanskritTitleDeva": "रक्षा"
         }
       ],
       "existingEditions": [
@@ -2479,7 +2503,8 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -2670,14 +2695,16 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
           "id": "madhva",
           "author": "Madhva",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "मध्वभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -2750,7 +2777,8 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -2812,14 +2840,16 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
           "id": "madhva",
           "author": "Madhva",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "मध्वभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -2898,14 +2928,16 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
           "id": "madhva",
           "author": "Madhva",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "मध्वभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -2991,14 +3023,16 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
           "id": "madhva",
           "author": "Madhva",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "मध्वभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -3779,14 +3813,16 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
           "id": "madhva",
           "author": "Madhva",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "मध्वभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -4041,7 +4077,8 @@
           "author": "Śaṅkara",
           "work": "Bhāṣya",
           "source": "https://www.wisdomlib.org/hinduism/book",
-          "status": "index-listed-edition"
+          "status": "index-listed-edition",
+          "sanskritTitleDeva": "शाङ्करभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -9870,7 +9907,8 @@
           "author": "Śrīdhara Svāmī",
           "work": "Bhāvārtha-dīpikā",
           "source": "https://hinduismlibrary.github.io/advaita/pages/bhagavatam-with-sridhara-bhasya/",
-          "status": "existing-reader"
+          "status": "existing-reader",
+          "sanskritTitleDeva": "भावार्थदीपिका"
         }
       ],
       "existingEditions": [
@@ -26518,14 +26556,16 @@
           "author": "Kullūka Bhaṭṭa",
           "work": "Manvarthamuktāvalī",
           "source": "https://archive.sacred-texts.com/hin/manu.htm",
-          "status": "edition-apparatus-listed"
+          "status": "edition-apparatus-listed",
+          "sanskritTitleDeva": "मन्वर्थमुक्तावली"
         },
         {
           "id": "medhatithi",
           "author": "Medhātithi",
           "work": "Manubhāṣya",
           "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_manusmRti.xml",
-          "status": "identified-commentary-witness"
+          "status": "identified-commentary-witness",
+          "sanskritTitleDeva": "मनुभाष्यम्"
         }
       ],
       "existingEditions": []
@@ -26851,7 +26891,8 @@
           "author": "Sāyaṇa Mādhava",
           "work": "Commentary on Parāśara Smṛti",
           "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_parAzarasmRti-AcAra-prAyazcitta.xml",
-          "status": "identified-commentary-witness"
+          "status": "identified-commentary-witness",
+          "sanskritTitleDeva": "पराशरस्मृतिव्याख्या"
         }
       ],
       "existingEditions": []
@@ -26888,7 +26929,8 @@
           "author": "Nandapaṇḍita",
           "work": "Keśavavaijayantī",
           "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
-          "status": "identified-commentary-witness"
+          "status": "identified-commentary-witness",
+          "sanskritTitleDeva": "केशववैजयन्ती"
         }
       ],
       "existingEditions": []
@@ -27589,7 +27631,8 @@
           "author": "Govinda Svāmin",
           "work": "Vivarana",
           "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_baudhAyanadharmasUtra.xml",
-          "status": "identified-commentary-witness"
+          "status": "identified-commentary-witness",
+          "sanskritTitleDeva": "विवरणम्"
         }
       ],
       "existingEditions": []
@@ -27879,7 +27922,8 @@
           "author": "Vijñāneśvara",
           "work": "Mitākṣarā",
           "source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yAjJavalkyasmRti.xml",
-          "status": "identified-commentary-witness"
+          "status": "identified-commentary-witness",
+          "sanskritTitleDeva": "मिताक्षरा"
         }
       ],
       "existingEditions": []
@@ -53310,7 +53354,8 @@
           "author": "Candrakīrti",
           "work": "Prasannapadā",
           "source": "https://hinduismlibrary.github.io/advaita/articles/mulamadhyamakakarika-with-chandrakirti/",
-          "status": "existing-reader"
+          "status": "existing-reader",
+          "sanskritTitleDeva": "प्रसन्नपदा"
         }
       ],
       "existingEditions": [

@@ -164,7 +164,7 @@ def main():
                         assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
                         assert page.locator("#upanishads .hp-link-list li").count() == 13
                         assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
-                        assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Bhagavad Gītā with Śrīdhara Bhāṣya"]
+                        assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Gītā"]
                         assert page.locator("#puranas .catalog-purana-list li").count() == 20
                         assert page.locator("#smritis .catalog-smriti-list li").count() == 41
                         assert page.locator("#puranas a[href='/advaita/pages/library-work/bhavisya-purana/']").count() == 1

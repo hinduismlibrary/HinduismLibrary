@@ -140,7 +140,7 @@ def run() -> None:
                 assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
                 assert page.locator(".hp-link-list a").count() == 95
                 assert page.locator(".hp-home a").count() == 95
-                assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Bhagavad Gītā with Śrīdhara Bhāṣya"]
+                assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Gītā"]
                 assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
                 assert page.locator("#upanishads .hp-link-list li").count() == 13
                 assert page.locator("#puranas .catalog-purana-list li").count() == 20
@@ -210,7 +210,7 @@ def run() -> None:
                 assert page.locator('.library-script-name [lang="sa-Deva"]').is_visible()
                 assert page.locator('.library-script-name [lang="sa-Latn"]').is_visible()
                 page.locator("a[href='/advaita/pages/library-work/mahabharata/sanskrit-text/']").click()
-                assert page.locator("h1").inner_text() == "महाभारतम्"
+                assert page.locator("h1").inner_text() == "महाभारतम् — संस्कृतपाठः"
                 page.wait_for_function("document.querySelectorAll('a.library-unit-link').length === 1995", timeout=30000)
                 chapter_links = page.locator("a.library-unit-link")
                 assert chapter_links.count() == 1995
@@ -223,8 +223,20 @@ def run() -> None:
                 assert chapter_unit.is_visible()
                 assert page.locator(".library-template-unit:visible").count() == 1
                 assert chapter_unit.locator('[data-template-slot="sanskrit-deva"]').is_visible()
-                assert chapter_unit.locator('[data-template-slot="sanskrit-iast"]').is_visible()
-                report["library_templates"] = {"Mahābhārata Critical Edition navigation": 1995, "Sanskrit slots": "Devanāgarī + IAST"}
+                assert chapter_unit.locator('[data-template-slot="sanskrit-iast"]').count() == 0
+                report["library_templates"] = {"Mahābhārata Critical Edition navigation": 1995, "Sanskrit slots": "Devanāgarī only"}
+
+                page.goto(base + "pages/library-work/bhagavad-gita/", wait_until="domcontentloaded")
+                assert page.locator("h1").inner_text() == "Gītā"
+                assert page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/with-shankara-bhashya/']").count() == 1
+                assert page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/']").inner_text() == "भगवद्गीता — शाङ्करभाष्यम्"
+                assert page.locator("a[href^='/advaita/pages/library-work/bhagavad-gita/sanskrit-']").count() == 15
+                page.locator("a[href='/advaita/pages/library-work/bhagavad-gita/sanskrit-with-shankara-bhashya/']").click()
+                assert page.locator("h1").inner_text() == "भगवद्गीता — शाङ्करभाष्यम्"
+                assert page.locator(".library-template-unit [data-template-slot='sanskrit-deva']").count() > 0
+                assert page.locator(".library-template-unit [data-template-slot='bhashya-deva']").count() > 0
+                assert page.locator(".library-template-unit [data-template-slot='sanskrit-iast']").count() == 0
+                report["parallel_sanskrit_editions"] = {"Gītā Sanskrit titles": 15, "Śaṅkara Devanāgarī route": "present"}
 
                 page.goto(base + "pages/library-work/chandogya-upanisad/english-translation/", wait_until="domcontentloaded")
                 assert page.locator("h1").inner_text() == "Chāndogya Upaniṣad — English translation"

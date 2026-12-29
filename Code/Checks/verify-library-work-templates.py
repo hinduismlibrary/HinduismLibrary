@@ -15,7 +15,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _outline_chapter_count, _sanskrit_outline_label
+from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_outline_label
 
 
 class Page(HTMLParser):
@@ -186,13 +186,37 @@ def main() -> None:
             base + f"with-{commentary['id']}-bhashya/"
             for commentary in work.get("commentaries", [])
         )
+        expected_options.update(
+            base + f"sanskrit-with-{commentary['id']}-bhashya/"
+            for commentary in work.get("commentaries", [])
+        )
         missing_options = sorted(expected_options - set(work_page.links))
         if missing_options:
             errors.append(f"{work_id}: work page missing edition links {missing_options}")
+        english_edition_links = [
+            href for href in work_page.links
+            if href == base + "english-translation/" or href.startswith(base + "with-")
+        ]
+        sanskrit_edition_links = [href for href in work_page.links if href.startswith(base + "sanskrit-")]
+        if len(english_edition_links) != len(sanskrit_edition_links):
+            errors.append(
+                f"{work_id}: English/Sanskrit edition counts differ "
+                f"({len(english_edition_links)} vs {len(sanskrit_edition_links)})"
+            )
+        expected_sanskrit_titles = {
+            work["sanskritTitleDeva"] + " — संस्कृतपाठः",
+            *(
+                work["sanskritTitleDeva"] + " — " + commentary.get("sanskritTitleDeva", "")
+                for commentary in work.get("commentaries", [])
+            ),
+        }
+        missing_sanskrit_titles = sorted(expected_sanskrit_titles - set(work_page.anchor_texts))
+        if missing_sanskrit_titles:
+            errors.append(f"{work_id}: missing Devanāgarī edition titles {missing_sanskrit_titles}")
 
         for edition_id, kind, expected_fields in [
             ("english-translation", "english", {"translation"}),
-            ("sanskrit-text", "sanskrit", {"sanskrit-deva", "sanskrit-iast"}),
+            ("sanskrit-text", "sanskrit", {"sanskrit-deva"}),
         ]:
             route = base + edition_id + "/"
             page_file = route_file(route)
@@ -200,7 +224,7 @@ def main() -> None:
                 errors.append(f"{work_id}: missing {kind} template")
                 continue
             page = Page(page_file.read_text(encoding="utf-8"))
-            outline = (work.get("editionOutlines") or {}).get(edition_id) or work.get("outline") or {}
+            outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
             expected_units = outline_unit_count(outline)
             if len(page.templates) != expected_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
@@ -217,9 +241,9 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: text slots differ from {sorted(expected_fields)}")
             if len(page.slots) != expected_units * len(expected_fields):
                 errors.append(f"{work_id}/{kind}: expected {expected_units * len(expected_fields)} empty text slots, found {len(page.slots)}")
-            if kind == "sanskrit" and not {"sa-Deva", "sa-Latn"}.issubset(page.languages):
-                errors.append(f"{work_id}: Sanskrit route is missing Devanāgarī or IAST language markers")
-            expected_title = work["sanskritTitleDeva"] if kind == "sanskrit" else work["title"] + (" — English translation" if kind == "english" else " — Sanskrit text")
+            if kind == "sanskrit" and "sa-Deva" not in page.languages:
+                errors.append(f"{work_id}: Sanskrit route is missing its Devanāgarī language marker")
+            expected_title = work["sanskritTitleDeva"] + " — संस्कृतपाठः" if kind == "sanskrit" else work["title"] + " — English translation"
             if "".join(page.h1_text).strip() != expected_title:
                 errors.append(f"{work_id}/{kind}: expected one clean h1 {expected_title!r}, found {''.join(page.h1_text).strip()!r}")
             if page.has_back_link or page.has_script_name:
@@ -255,35 +279,53 @@ def main() -> None:
             edition_count += 1
 
         for commentary in work.get("commentaries", []):
+            if not commentary.get("sanskritTitleDeva") or re.search(r"[A-Za-z]", commentary["sanskritTitleDeva"]):
+                errors.append(f"{work_id}/{commentary['id']}: Sanskrit commentary title is missing or contains Latin script")
             edition_id = f"with-{commentary['id']}-bhashya"
-            page_file = route_file(base + edition_id + "/")
-            if not page_file.is_file():
-                errors.append(f"{work_id}: missing {commentary['author']} commentary template")
-                continue
-            page = Page(page_file.read_text(encoding="utf-8"))
-            outline = (work.get("editionOutlines") or {}).get(edition_id) or work.get("outline") or {}
-            expected_units = outline_unit_count(outline)
-            if len(page.templates) != expected_units:
-                errors.append(f"{work_id}/{edition_id}: expected {expected_units} unit templates, found {len(page.templates)}")
-            if any("hp-panel" in classes for classes in page.template_classes):
-                errors.append(f"{work_id}/{edition_id}: template panels inherit shared visible-panel styling")
-            if len(page.unit_links) != expected_units:
-                errors.append(f"{work_id}/{edition_id}: expected {expected_units} blue unit links, found {len(page.unit_links)}")
-            linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
-            if linked_targets != set(page.templates):
-                errors.append(f"{work_id}/{edition_id}: unit links do not exactly match template targets")
-            if set(page.slots) != {
-                "sanskrit-deva", "sanskrit-iast", "translation", "bhashya-deva", "bhashya-iast", "bhashya-translation"
-            }:
-                errors.append(f"{work_id}/{edition_id}: incomplete commentary language slots")
-            if len(page.slots) != expected_units * 6:
-                errors.append(f"{work_id}/{edition_id}: expected {expected_units * 6} empty text slots, found {len(page.slots)}")
-            if not {"sa-Deva", "sa-Latn"}.issubset(page.languages):
-                errors.append(f"{work_id}/{edition_id}: commentary Sanskrit language markers missing")
-            if page.has_back_link or page.has_script_name:
-                errors.append(f"{work_id}/{edition_id}: edition page has extra title lines above the contents")
-            unit_count += expected_units
-            edition_count += 1
+            route_definitions = [
+                (edition_id, {"sanskrit-deva", "sanskrit-iast", "translation", "bhashya-deva", "bhashya-iast", "bhashya-translation"}, None),
+                ("sanskrit-" + edition_id, {"sanskrit-deva", "bhashya-deva"}, work["sanskritTitleDeva"] + " — " + commentary["sanskritTitleDeva"]),
+            ]
+            for route_id, expected_fields, expected_sanskrit_title in route_definitions:
+                page_file = route_file(base + route_id + "/")
+                if not page_file.is_file():
+                    errors.append(f"{work_id}: missing {route_id} commentary template")
+                    continue
+                page = Page(page_file.read_text(encoding="utf-8"))
+                outline = _outline_for_edition(
+                    work,
+                    {"id": route_id, "kind": "sanskrit-bhashya" if route_id.startswith("sanskrit-") else "bhashya"},
+                )
+                expected_units = outline_unit_count(outline)
+                if len(page.templates) != expected_units:
+                    errors.append(f"{work_id}/{route_id}: expected {expected_units} unit templates, found {len(page.templates)}")
+                if any("hp-panel" in classes for classes in page.template_classes):
+                    errors.append(f"{work_id}/{route_id}: template panels inherit shared visible-panel styling")
+                if len(page.unit_links) != expected_units:
+                    errors.append(f"{work_id}/{route_id}: expected {expected_units} blue unit links, found {len(page.unit_links)}")
+                linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
+                if linked_targets != set(page.templates):
+                    errors.append(f"{work_id}/{route_id}: unit links do not exactly match template targets")
+                if set(page.slots) != expected_fields:
+                    errors.append(f"{work_id}/{route_id}: commentary slots differ from {sorted(expected_fields)}")
+                if len(page.slots) != expected_units * len(expected_fields):
+                    errors.append(f"{work_id}/{route_id}: expected {expected_units * len(expected_fields)} text slots, found {len(page.slots)}")
+                if ("library-edition-wide-toc" in page.body_classes) != (_outline_chapter_count(outline) > 100):
+                    errors.append(f"{work_id}/{route_id}: wide TOC threshold does not match its source units")
+                if expected_sanskrit_title:
+                    if "sa-Deva" not in page.languages:
+                        errors.append(f"{work_id}/{route_id}: Devanāgarī language marker missing")
+                    labels = page.unit_link_texts + page.template_title_texts + page.heading_texts + page.anchor_texts + page.h1_text
+                    if any(re.search(r"[A-Za-z]", label) for label in labels):
+                        errors.append(f"{work_id}/{route_id}: Sanskrit route contains Latin-script text")
+                    if "".join(page.h1_text).strip() != expected_sanskrit_title:
+                        errors.append(f"{work_id}/{route_id}: unexpected Sanskrit heading {''.join(page.h1_text).strip()!r}")
+                elif not {"sa-Deva", "sa-Latn"}.issubset(page.languages):
+                    errors.append(f"{work_id}/{route_id}: English commentary Sanskrit language markers missing")
+                if page.has_back_link or page.has_script_name:
+                    errors.append(f"{work_id}/{route_id}: edition page has extra title lines above the contents")
+                unit_count += expected_units
+                edition_count += 1
 
         for existing in work.get("existingEditions", []):
             target = route_file(existing["href"])
