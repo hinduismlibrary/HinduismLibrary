@@ -1992,7 +1992,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-pair-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -2065,7 +2065,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-pair-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -2512,7 +2512,7 @@ def _text_page(work: dict, edition: dict) -> str:
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-pair-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -2528,7 +2528,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-library-sanskrit-pair-2"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-library-sanskrit-visual-contrast-1"></script>
 </body>
 </html>
 '''
@@ -2612,7 +2612,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-pair-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page">
   <main class="site-main"><article class="hp-home">
