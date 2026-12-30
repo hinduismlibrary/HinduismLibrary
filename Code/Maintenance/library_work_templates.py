@@ -466,6 +466,7 @@ def _wikisource_manifest() -> dict:
                     if key in {
                         "duttChapterMap", "duttChapterRanges", "duttChapterPages",
                         "duttChapterRecords", "sourceDivisionByOutlineId", "naradiyaVerseRanges",
+                        "sourcePageByOutlineId", "groupedSourceDivisionsByOutlineId",
                     } and isinstance(value, dict):
                         mapped = existing.setdefault(key, {})
                         for english_chapter, sanskrit_key in value.items():
@@ -486,6 +487,12 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     if not route:
         return None
     pages = route.get("pages", {})
+    for outline_id, source_key in (route.get("sourcePageByOutlineId") or {}).items():
+        outline_slug = _slug(str(outline_id))
+        if outline_slug and (unit_id == outline_slug or unit_id.endswith("-" + outline_slug)):
+            record = pages.get(str(source_key))
+            if record:
+                return record
     # Bhaviṣya Purāṇa's English outline has two continuous chapter lists,
     # while the pinned Sanskrit witness numbers chapters independently inside
     # each parvan and khaṇḍa. Match the named parent division before any
@@ -817,6 +824,27 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
     """Return pinned source records, grouping Brahma Sūtra pādas by adhyāya."""
     route = _wikisource_manifest().get("routes", {}).get(work["id"] + "/" + edition["id"], {})
     pages = route.get("pages", {})
+    # Some English contents entries correspond to an entire source division
+    # (for example an Adhyāya represented by several named prakaraṇa pages).
+    # Group pages only when the route records that parent-level relationship
+    # explicitly; a missing child mapping must never expand to the whole work.
+    grouped_divisions = route.get("groupedSourceDivisionsByOutlineId") or {}
+    for outline_id, source_division_id in grouped_divisions.items():
+        outline_slug = _slug(str(outline_id))
+        if not outline_slug or not unit_id.endswith("-" + outline_slug):
+            continue
+        source_division = next(
+            (division for division in route.get("contents", []) if str(division.get("id", "")) == str(source_division_id)),
+            None,
+        )
+        if source_division:
+            records = [
+                pages[str(unit.get("page", ""))]
+                for unit in source_division.get("units", [])
+                if str(unit.get("page", "")) in pages
+            ]
+            if records:
+                return records
     if work["id"] == "bhavisya-purana":
         parvan_prefixes = {
             "madhyamaparvan": ("2.", "3.", "4."),
@@ -913,11 +941,13 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
     record = _wikisource_record(work, edition, label, unit_id)
     if record:
         return [record]
-    # Some source editions expose named paṭala/prakaraṇa keys while the
-    # English work outline groups them at a coarser level. Keep the complete
-    # pinned witness available in one linked reader instead of falling back
-    # to an unrelated online search or dropping its text.
-    if pages and not any(re.fullmatch(r"\d+(?:\.\d+)*", str(key)) for key in pages):
+    # A single complete-text anchor may safely contain the complete pinned
+    # witness. Named page keys on a multi-entry outline require an explicit
+    # crosswalk; assigning every page to every unmatched chapter duplicates
+    # unrelated Sanskrit across the entire reader.
+    if pages and unit_id.endswith("complete-text") and not any(
+        re.fullmatch(r"\d+(?:\.\d+)*", str(key)) for key in pages
+    ):
         unique: dict[str, dict] = {}
         for key, source_record in pages.items():
             unique.setdefault(

@@ -418,6 +418,58 @@ def main() -> None:
         expected = yajnavalkya_commentary_route.get("pages", {}).get(source_key)
         if not expected or not resolved or resolved.get("file") != expected.get("file"):
             errors.append(f"Yājñavalkya Mitākṣarā {unit} does not resolve to its pinned source chapter")
+    grouped_source_routes = {
+        "angiras": {
+            "purva-angirasam": "purva",
+            "uttara-angirasam": "uttara",
+        },
+        "yajnavalkya": {
+            "acara": "acara",
+            "vyavahara": "vyavahara",
+            "prayascitta": "prayascitta",
+        },
+    }
+    for work_id, outline_to_source in grouped_source_routes.items():
+        route = _wikisource_manifest().get("routes", {}).get(f"{work_id}/sanskrit-text", {})
+        pages = route.get("pages", {})
+        for outline_id, source_division_id in outline_to_source.items():
+            records = _wikisource_records_for_unit(
+                work_by_id[work_id],
+                {"id": "sanskrit-text"},
+                outline_id,
+                f"{work_id}-parts-{outline_id}" if work_id == "angiras" else f"{work_id}-adhyayas-{outline_id}",
+            )
+            source_division = next(
+                (division for division in route.get("contents", []) if division.get("id") == source_division_id),
+                {},
+            )
+            expected_files = [pages[str(unit.get("page", ""))]["file"] for unit in source_division.get("units", []) if str(unit.get("page", "")) in pages]
+            if [record.get("file") for record in records] != expected_files:
+                errors.append(f"{work_id}: {outline_id} must load only its explicitly grouped Sanskrit source division")
+
+    narada_route = _wikisource_manifest().get("routes", {}).get("narada/sanskrit-text", {})
+    narada_pages = narada_route.get("pages", {})
+    for unit_id, source_key in (
+        ("narada-introduction-chapter-1", "matrika.1"),
+        ("narada-introduction-chapter-2", "matrika.2"),
+        ("narada-introduction-chapter-3", "matrika.3"),
+        ("narada-other-titles-title-2", "vyavaharapadani.2"),
+        ("narada-other-titles-title-17", "vyavaharapadani.17"),
+        ("narada-appendix-theft", "vyavaharapadani.18"),
+    ):
+        record = _wikisource_record(work_by_id["narada"], {"id": "sanskrit-text"}, unit_id, unit_id)
+        expected = narada_pages.get(source_key)
+        if not record or not expected or record.get("file") != expected.get("file"):
+            errors.append(f"Nārada outline unit {unit_id} does not resolve to its exact named Sanskrit witness")
+    for work_id, edition_id, unit_id in (
+        ("narada", "sanskrit-text", "narada-first-title-law-of-debt-debt-chapter-1"),
+        ("apastamba", "sanskrit-text", "apastamba-prasnas-prasna-1"),
+        ("apastamba", "sanskrit-text", "apastamba-prasnas-prasna-2"),
+        ("apastamba", "sanskrit-text", "apastamba-prasnas-prasna-3"),
+    ):
+        records = _wikisource_records_for_unit(work_by_id[work_id], {"id": edition_id}, unit_id, unit_id)
+        if records:
+            errors.append(f"{work_id}: unresolved {unit_id} must not expand to unrelated source pages")
     lalita_records = _wikisource_records_for_unit(
         work_by_id["brahmanda-purana"],
         {"id": "sanskrit-text"},
