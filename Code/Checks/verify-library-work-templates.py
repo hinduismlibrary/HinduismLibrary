@@ -34,6 +34,7 @@ class Page(HTMLParser):
         self.local_source_files: list[str] = []
         self.api_sources = 0
         self.critical_sources = 0
+        self.critical_edition_loaders = 0
         self.languages: set[str] = set()
         self.ids: list[str] = []
         self.h1_text: list[str] = []
@@ -82,6 +83,8 @@ class Page(HTMLParser):
             self.api_sources += 1
         if "library-critical-source" in classes:
             self.critical_sources += 1
+        if "library-critical-edition-loader" in classes:
+            self.critical_edition_loaders += 1
         self.has_back_link = self.has_back_link or "library-back" in classes
         self.has_script_name = self.has_script_name or "library-script-name" in classes
         if "library-unit-title" in classes:
@@ -446,13 +449,18 @@ def main() -> None:
             if not page_file.is_file():
                 errors.append(f"{work_id}: missing {kind} template")
                 continue
-            page = Page(page_file.read_text(encoding="utf-8"))
+            page_html = page_file.read_text(encoding="utf-8")
+            page = Page(page_html)
+            contents_position = page_html.find('id="contents"')
+            text_position = page_html.find('class="library-template-targets"')
+            if contents_position < 0 or text_position < 0 or contents_position > text_position:
+                errors.append(f"{work_id}/{kind}: contents must appear before the text on the same page")
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
             expected_units = outline_unit_count(outline)
             if kind == "english" and len(page.templates) != expected_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
-            if kind == "sanskrit" and len(page.templates) > expected_units:
-                errors.append(f"{work_id}/{kind}: more content blocks than English contents entries")
+            if kind == "sanskrit" and len(page.templates) != expected_units:
+                errors.append(f"{work_id}/{kind}: expected one full-text target per English contents entry ({expected_units}), found {len(page.templates)}")
             if len(set(page.templates)) != len(page.templates):
                 errors.append(f"{work_id}/{kind}: duplicate unit IDs")
             if any("hp-panel" in classes for classes in page.template_classes):
@@ -468,7 +476,7 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: expected {expected_units * len(expected_fields)} template slots, found {len(page.slots)}")
             if kind == "sanskrit" and "sa-Deva" not in page.languages:
                 errors.append(f"{work_id}: Sanskrit route is missing its Devanāgarī language marker")
-            if kind == "sanskrit" and page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources < len(page.templates):
+            if kind == "sanskrit" and page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources + page.critical_edition_loaders < len(page.templates):
                 errors.append(f"{work_id}: Sanskrit units do not have text or a source loader")
             if kind == "sanskrit" and any(source_file not in source_files for source_file in page.local_source_files):
                 errors.append(f"{work_id}: generated Sanskrit reader refers to an unmanifested local source")
@@ -484,10 +492,18 @@ def main() -> None:
             if has_two_columns != (chapter_count > 100):
                 errors.append(f"{work_id}/{kind}: two-column threshold does not match {chapter_count} source chapters")
             if work_id == "markandeya-purana" and kind == "sanskrit":
-                if chapter_count != 137 or len(set(page.local_source_files)) != 26 or page.source_loaders != 1:
-                    errors.append("Mārkaṇḍeya Sanskrit route must match its 137 contents entries and expose its 26 pinned batches plus one source fallback")
+                if chapter_count != 137 or len(set(page.local_source_files)) != 26 or page.local_sources + page.source_loaders != 137:
+                    errors.append("Mārkaṇḍeya Sanskrit route must keep 137 chapter targets across its 26 pinned source batches")
             if kind == "sanskrit" and any(re.search(r"[A-Za-z]", label) for label in page.unit_link_texts + page.template_title_texts + page.heading_texts):
                 errors.append(f"{work_id}: Sanskrit chapter navigation contains Latin-script text")
+            if kind == "sanskrit" and any("विषयसूची —" in label for label in page.template_title_texts):
+                errors.append(f"{work_id}: Sanskrit text heading includes the contents label")
+            if kind == "sanskrit" and any(not label.strip() for label in page.unit_link_texts):
+                errors.append(f"{work_id}: Sanskrit contents contain a blank blue link")
+            if work_id == "manu" and kind == "sanskrit" and page.unit_link_texts and page.unit_link_texts[0] != "प्रथमोध्यायः":
+                errors.append("Manu Sanskrit contents must use the pinned Devanāgarī chapter heading")
+            if work_id == "mahabharata" and kind == "sanskrit" and page.critical_edition_loaders != expected_units:
+                errors.append("Mahābhārata Sanskrit route must load one critical-edition chapter for every contents entry")
             if kind == "english" and any(re.search(r"\b(?:Chapter|Canto|Section|Book|Part|Adhyāya|Adhyaya|Sarga)\s+[IVXLCDM]+\b", label) for label in page.unit_link_texts + page.template_title_texts):
                 errors.append(f"{work_id}: English chapter navigation contains a Roman-numeral label")
             if work_id == "manu" and kind == "english":

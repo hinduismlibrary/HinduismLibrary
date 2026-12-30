@@ -38,6 +38,10 @@ const hideDevanagariRuns=()=>{
  };
  const start=()=>{
   if(!document.body)return;
+  // Sanskrit edition pages are intentionally Devanāgarī-first. The legacy
+  // transliteration helper must not hide their headings, contents links, or
+  // source text.
+  if(document.body.classList.contains('library-sanskrit-edition'))return;
   hideIn(document.body);
   new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(node=>{
    if(node.nodeType===Node.ELEMENT_NODE||node.nodeType===Node.TEXT_NODE)hideIn(node);

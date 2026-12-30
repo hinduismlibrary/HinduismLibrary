@@ -135,7 +135,14 @@ def main():
             with sync_playwright() as playwright:
                 system_chromium = shutil.which("chromium") or shutil.which("chromium-browser") or shutil.which("google-chrome")
                 browser = playwright.chromium.launch(executable_path=system_chromium) if system_chromium else playwright.chromium.launch()
-                page = browser.new_page(viewport={"width": 1366, "height": 900})
+                # The managed Cloud browser trusts a different outbound TLS
+                # inspection CA than the shell. These public, read-only source
+                # requests are checked with certificate errors ignored here.
+                context = browser.new_context(
+                    viewport={"width": 1366, "height": 900},
+                    ignore_https_errors=True,
+                )
+                page = context.new_page()
                 errors = []
                 page.on("pageerror", lambda error: errors.append(str(error)))
                 routes = [""]
@@ -306,6 +313,7 @@ def main():
                 continuous_sanskrit_routes = [
                     ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
+                    ("pages/library-work/markandeya-purana/sanskrit-text/", 137, "local-batched"),
                     ("pages/library-work/ramayana/sanskrit-text/", 606, "critical"),
                     ("pages/library-work/mahabharata/sanskrit-text/", 1995, "critical"),
                 ]
@@ -319,6 +327,13 @@ def main():
                     }""", timeout=15000)
                     assert page.locator("body.library-sanskrit-edition").count() == 1, route
                     assert page.locator("#contents").is_visible(), (route, "continuous Sanskrit reader is missing its chapter contents")
+                    toc_state = page.locator("#contents").evaluate("""node => {
+                        const firstText = document.querySelector('.library-template-unit');
+                        const links = [...node.querySelectorAll('.library-unit-link')];
+                        return {beforeText: !!firstText && !!(node.compareDocumentPosition(firstText) & 4),
+                            blankLinks: links.filter(link => !link.innerText.trim() || link.getClientRects().length === 0).length};
+                    }""")
+                    assert toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "contents links must be visible before the full text", toc_state)
                     assert page.locator("#contents .library-unit-link").evaluate_all(
                         "nodes => nodes.every(a => a.getAttribute('href')?.startsWith('#'))"
                     ), (route, "Sanskrit contents must stay on the same full-text page")
@@ -349,12 +364,63 @@ def main():
                             "pages/library-work/ramayana/sanskrit-text/": "https://github.com/vishvAsa/rAmAyaNam/tree/96d9ced310ac27fba6d4866e6738a01188e4ac4a/vAlmIkIyam/baroda-pAThaH",
                             "pages/library-work/mahabharata/sanskrit-text/": "https://indology.info/bombay/mahabharata/welcome.html",
                         }[route]
-                        source = page.locator(".library-critical-source a")
-                        assert source.count() == 1 and source.get_attribute("href") == expected_source, (route, "critical-edition source link is missing or changed")
-                        assert not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in source.inner_text()), route
-                        source_background = page.locator(".library-critical-source").evaluate("node => getComputedStyle(node).backgroundColor")
-                        page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
-                        assert source_background in {page_background, "rgba(0, 0, 0, 0)"}, (route, source_background, page_background)
+                        local_sources = page.locator(".library-wikisource-local")
+                        if local_sources.count():
+                            assert local_sources.count() == expected_units, (route, "critical-edition chapter sources do not match the contents")
+                            page.wait_for_function("""() => [...document.querySelectorAll('.library-wikisource-local')].slice(0, 8).every(host =>
+                                host.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim())""", timeout=30000)
+                            loaded = page.evaluate("""() => [...document.querySelectorAll('.library-wikisource-local pre.library-sanskrit-text')]
+                                .slice(0, 8).map(node => node.textContent || '')""")
+                            assert len(loaded) == 8 and all(loaded), (route, "critical-edition Sanskrit chapters did not load")
+                            assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                            background = page.locator(".library-wikisource-local pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
+                            page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
+                            assert background == page_background, (route, "Sanskrit text background differs from the page", background, page_background)
+                        elif page.locator(".library-critical-edition-loader").count():
+                            critical_sources = page.locator(".library-critical-edition-loader")
+                            assert critical_sources.count() == expected_units, (route, "critical-edition chapter sources do not match the contents")
+                            page.wait_for_function("""() => [...document.querySelectorAll('.library-critical-edition-loader')].slice(0, 8).every(host =>
+                                host.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim())""", timeout=45000)
+                            loaded = page.evaluate("""() => [...document.querySelectorAll('.library-critical-edition-loader pre.library-sanskrit-text')]
+                                .slice(0, 8).map(node => node.textContent || '')""")
+                            assert len(loaded) == 8 and all(loaded), (route, "critical-edition Sanskrit chapters did not load")
+                            assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                            if route.endswith("/mahabharata/sanskrit-text/"):
+                                keys = critical_sources.evaluate_all("nodes => nodes.slice(0, 8).map(node => node.dataset.chapterKey)")
+                                urls = critical_sources.evaluate_all("nodes => nodes.slice(0, 8).map(node => node.dataset.sourceUrl)")
+                                assert keys == [f"1.{number}" for number in range(1, 9)], (route, "critical-edition chapter numbering does not follow the contents", keys)
+                                assert all(url.endswith("/MBh01.txt") for url in urls), (route, "critical-edition parva source mapping is incorrect", urls)
+                            background = page.locator(".library-critical-edition-loader pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
+                            page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
+                            assert background == page_background, (route, "Sanskrit text background differs from the page", background, page_background)
+                        else:
+                            source = page.locator(".library-critical-source a")
+                            assert source.count() == expected_units, (route, "critical-edition source links do not match the contents")
+                            assert source.evaluate_all("(nodes, expected) => nodes.every(node => node.href === expected)", expected_source), (route, "critical-edition source link is missing or changed")
+                            assert not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in source.first.inner_text()), route
+                            source_background = page.locator(".library-critical-source").first.evaluate("node => getComputedStyle(node).backgroundColor")
+                            page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
+                            assert source_background in {page_background, "rgba(0, 0, 0, 0)"}, (route, source_background, page_background)
+                    elif source_mode == "local-batched":
+                        page.wait_for_function("""() => {
+                            const units = [...document.querySelectorAll('.library-template-unit')];
+                            const local = [...document.querySelectorAll('.library-wikisource-local')];
+                            const loaders = [...document.querySelectorAll('.library-wikisource-loader')];
+                            return units.length === 137 && local.length === 134 && loaders.length === 3 &&
+                              units.every(unit => getComputedStyle(unit).display !== 'none') &&
+                              local.every(host => host.dataset.loaded === 'true' &&
+                                !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim());
+                        }""", timeout=30000)
+                        loaded = page.evaluate("""() => [...document.querySelectorAll('.library-wikisource-local pre.library-sanskrit-text')]
+                            .slice(0, 8).map(node => node.textContent || '')""")
+                        assert len(loaded) == 8 and all(loaded), (route, "pinned Sanskrit chapter batches did not load")
+                        assert all("अनुक्रमणिका]]" not in text for text in loaded), (route, "Wikisource navigation markup leaked into Sanskrit verses")
+                        background = page.evaluate("""() => {
+                            const body=getComputedStyle(document.body).backgroundColor;
+                            const text=document.querySelector('.library-wikisource-local pre.library-sanskrit-text');
+                            return {body,text:text?getComputedStyle(text).backgroundColor:null};
+                        }""")
+                        assert background["text"] == background["body"], (route, "Sanskrit text background differs from the page", background)
                     else:
                         page.wait_for_function("""expected => {
                             const units = [...document.querySelectorAll('.library-template-unit')];
@@ -371,6 +437,8 @@ def main():
                         }""")
                         assert len(loaded) == 8 and all(loaded), (route, "initial Sanskrit source pages did not load")
                         assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                        if route.endswith("/manu/sanskrit-text/"):
+                            assert all("अनुक्रमणिका]]" not in text and "]] द्वितीयोध्यायः]]" not in text for text in loaded), (route, "Wikisource page-navigation markup leaked into Sanskrit verses")
                         background = page.evaluate("""() => {
                             const body=getComputedStyle(document.body).backgroundColor;
                             const text=document.querySelector('.library-wikisource-local pre.library-sanskrit-text');
@@ -380,7 +448,7 @@ def main():
                     page.set_viewport_size({"width": 390, "height": 844})
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (route, "mobile overflow")
                     visible_units = page.locator(".library-template-unit:visible").count()
-                    expected_visible_units = 1 if source_mode == "critical" else expected_units
+                    expected_visible_units = expected_units
                     assert visible_units == expected_visible_units, (route, visible_units, expected_visible_units)
                     report.append({"route": route, "Sanskrit contents entries": expected_units, "source mode": source_mode, "mobile": "pass"})
                 # The dedicated all-reader workflow owns the remaining commentary regressions.

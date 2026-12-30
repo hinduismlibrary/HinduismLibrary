@@ -9,6 +9,8 @@
   const normalize = value => String(value || "")
     .toLocaleLowerCase("sa")
     .replace(/[\s्‌‍ः।॥।.,;:—–-]+/gu, "");
+  const localSourceCache = new Map();
+  const criticalEditionCache = new Map();
 
   function activeUnit() {
     const id = decodeURIComponent(window.location.hash.slice(1));
@@ -72,8 +74,11 @@
       .trim();
   }
 
-  function renderSourceText(host, body, sourceLink) {
-    const text = cleanRenderedSanskrit(body);
+  function renderSourceText(host, body, sourceLink, sectionKey = "") {
+    renderPlainText(host, extractSourceSection(cleanRenderedSanskrit(body), sectionKey), sourceLink);
+  }
+
+  function renderPlainText(host, text, sourceLink) {
     if (!text) throw new Error("Source page has no clean Devanāgarī text");
     const attribution = document.createElement("p");
     attribution.className = "library-source-attribution";
@@ -102,6 +107,9 @@
 
   function cleanWikitext(source) {
     let text = String(source || "").replace(/<!--[\s\S]*?-->/g, "");
+    // Wikisource's header template contains page navigation and source
+    // metadata only. Keep previous/next links out of the verse text.
+    text = text.replace(/\{\{header\b[\s\S]*?\}\}/gi, "");
     text = text
       .replace(/<ref\b[^>]*>[\s\S]*?<\/ref\s*>/gi, "")
       .replace(/<ref\b[^>]*\/>/gi, "");
@@ -140,13 +148,106 @@
       .trim();
   }
 
+  function extractSourceSection(text, sectionKey) {
+    const key = String(sectionKey || "").split(".").filter(Boolean);
+    if (!key.length) return text;
+    const lines = String(text || "").split("\n");
+    const chapterMarkers = lines.map((line, index) => {
+      const match = line.match(/^\s*([0-9०-९]+)\s*\(\s*[0-9०-९]+\s*\)\s*$/u);
+      return match ? { index, numbers: [match[1].replace(/[०-९]/g, digit => String("०१२३४५६७८९".indexOf(digit)))] } : null;
+    }).filter(Boolean);
+    const matchesKey = numbers => key.every((part, index) => numbers[index] === part);
+    let start = -1;
+    let end = lines.length;
+    if (chapterMarkers.length) {
+      const selected = chapterMarkers.findIndex(marker => matchesKey(marker.numbers));
+      if (selected >= 0) {
+        start = selected === 0 ? 0 : chapterMarkers[selected - 1].index + 1;
+        end = chapterMarkers[selected + 1]?.index ?? lines.length;
+      }
+    }
+    if (start < 0) {
+      const refs = lines.map((line, index) => {
+        const match = line.match(/॥\s*([0-9०-९]+(?:\.[0-9०-९]+)*)\s*॥/u);
+        if (!match) return null;
+        const numbers = match[1].split(".").map(part => part.replace(/[०-९]/g, digit => String("०१२३४५६७८९".indexOf(digit))));
+        return { index, numbers };
+      }).filter(Boolean);
+      const selected = refs.findIndex(ref => matchesKey(ref.numbers));
+      if (selected < 0) return text;
+      let next = selected + 1;
+      while (next < refs.length && matchesKey(refs[next].numbers)) next++;
+      start = selected === 0 ? 0 : refs[selected - 1].index + 1;
+      end = refs[next]?.index ?? lines.length;
+    }
+    const section = lines.slice(start, end).filter(line => !/^\s*[0-9०-९]+\s*\(\s*[0-9०-९]+\s*\)\s*$/u.test(line)).join("\n").trim();
+    return section || text;
+  }
+
+  function parseCriticalEditionParva(source) {
+    const chapters = new Map();
+    for (const rawLine of String(source || "").replace(/\r/g, "").split("\n")) {
+      const match = rawLine.match(/^(\d{8})[A-Za-z]?\s+(.+)$/u);
+      if (!match) continue;
+      const chapter = Number(match[1].slice(2, 5));
+      const verse = Number(match[1].slice(5, 8));
+      if (!chapters.has(chapter)) chapters.set(chapter, new Map());
+      const verses = chapters.get(chapter);
+      if (!verses.has(verse)) verses.set(verse, []);
+      verses.get(verse).push(match[2].trim());
+    }
+    const devanagari = value => String(value).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
+    return new Map([...chapters.entries()].map(([chapter, verses]) => [chapter, [...verses.entries()]
+      .sort(([left], [right]) => left - right)
+      .map(([verse, lines]) => verse === 0
+        ? lines.join(" ")
+        : `${lines.join(" ")} ॥ ${devanagari(chapter)}.${devanagari(verse)} ॥`)
+      .filter(Boolean).join("\n\n")]));
+  }
+
+  async function loadCriticalEditionWork(host) {
+    if (host.dataset.loaded === "true" || host.dataset.loading === "true") return;
+    host.dataset.loading = "true";
+    const sourceUrl = host.dataset.sourceUrl || "";
+    const chapter = Number(String(host.dataset.chapterKey || "").split(".")[1]);
+    try {
+      if (!criticalEditionCache.has(sourceUrl)) {
+        criticalEditionCache.set(sourceUrl, fetch(sourceUrl, { mode: "cors" }).then(async response => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return parseCriticalEditionParva(await response.text());
+        }).catch(error => {
+          criticalEditionCache.delete(sourceUrl);
+          throw error;
+        }));
+      }
+      const chapters = await criticalEditionCache.get(sourceUrl);
+      renderPlainText(host, chapters.get(chapter) || "", makeEditionSourceLink(sourceUrl));
+    } catch (error) {
+      showMessage(host, "आलोचनात्मकसंस्करणस्य पाठः प्राप्तुं न शक्यते। स्रोतं पश्यतु।");
+      const source = document.createElement("p");
+      source.append(makeEditionSourceLink(sourceUrl));
+      host.append(source);
+    } finally {
+      delete host.dataset.loading;
+    }
+  }
+
   async function loadLocalWikisource(host) {
     if (host.dataset.loaded === "true" || host.dataset.loading === "true") return;
     host.dataset.loading = "true";
     try {
-      const response = await fetch(new URL(host.dataset.sourceFile, LOCAL_SOURCE_BASE));
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const text = cleanWikitext(await response.text());
+      const sourceUrl = new URL(host.dataset.sourceFile, LOCAL_SOURCE_BASE).href;
+      if (!localSourceCache.has(sourceUrl)) {
+        localSourceCache.set(sourceUrl, fetch(sourceUrl).then(async response => {
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return cleanWikitext(await response.text());
+        }).catch(error => {
+          localSourceCache.delete(sourceUrl);
+          throw error;
+        }));
+      }
+      const completeText = await localSourceCache.get(sourceUrl);
+      const text = extractSourceSection(completeText, host.dataset.sourceSectionKey);
       if (!text) throw new Error("Source page contains no Devanāgarī text");
       const attribution = document.createElement("p");
       attribution.className = "library-source-attribution";
@@ -197,7 +298,7 @@
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "स्रोतः";
-      renderSourceText(host, body, link);
+      renderSourceText(host, body, link, host.dataset.sourceSectionKey || "");
     } catch (error) {
       showMessage(host, "स्रोतपाठं प्राप्तुं न शक्यते।");
       const link = document.createElement("a");
@@ -253,7 +354,7 @@
       const doc = new DOMParser().parseFromString(sourceHtml, "text/html");
       const body = doc.querySelector(".mw-parser-output") || doc.body;
       body.querySelectorAll("script,style,form,iframe,object,.mw-editsection,.navbox,.metadata,.printfooter,.catlinks,.reflist,.toc,nav").forEach(node => node.remove());
-      renderSourceText(host, body, makeSourceLink(best.title));
+      renderSourceText(host, body, makeSourceLink(best.title), host.dataset.sourceSectionKey || "");
     } catch (error) {
       showMessage(host, "स्रोतपाठं प्राप्तुं न शक्यते। विकिस्रोतसि अन्वेषणं पश्यतु।");
       const link = makeSourceLink(query);
@@ -275,15 +376,17 @@
     const unit = activeUnit();
     const local = unit?.querySelector(".library-wikisource-local");
     const direct = unit?.querySelector(".library-wikisource-api");
+    const critical = unit?.querySelector(".library-critical-edition-loader");
     const remote = unit?.querySelector(".library-wikisource-loader");
     if (local) loadLocalWikisource(local);
     else if (direct) loadApiWikisource(direct);
+    else if (critical) loadCriticalEditionWork(critical);
     else if (remote) loadSource(remote);
   }
 
   async function loadCompleteSanskritWork() {
     const hosts = Array.from(document.querySelectorAll(
-      ".library-wikisource-local, .library-wikisource-api, .library-wikisource-loader"
+      ".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader"
     ));
     let next = 0;
     const workerCount = Math.min(8, hosts.length);
@@ -292,6 +395,7 @@
         const host = hosts[next++];
         if (host.classList.contains("library-wikisource-local")) await loadLocalWikisource(host);
         else if (host.classList.contains("library-wikisource-api")) await loadApiWikisource(host);
+        else if (host.classList.contains("library-critical-edition-loader")) await loadCriticalEditionWork(host);
         else await loadSource(host);
       }
     }));
