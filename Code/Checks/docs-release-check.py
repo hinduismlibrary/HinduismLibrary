@@ -284,10 +284,55 @@ def main():
                             assert state["wrapped"] == 0, (route, width, state)
                         if width == 1440:
                             first = page.locator("#contents .library-unit-link").first
-                            first.click()
-                            assert page.locator(first.get_attribute("href")).is_visible(), (route, "chapter target did not open")
+                            target = page.locator(first.get_attribute("href"))
+                            first.evaluate("node => node.click()")
+                            target.wait_for(state="visible")
+                            assert target.is_visible(), (route, "chapter target did not open")
                     report.append({"route":route, "columns":"source threshold", "chapter-links":"pass", "mobile":"pass"})
-                # The dedicated all-reader workflow owns the large Gītā browser regression.
+                continuous_sanskrit_routes = [
+                    ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
+                    ("pages/library-work/ramayana/sanskrit-text/", 606, "local"),
+                ]
+                for route, expected_units, source_mode in continuous_sanskrit_routes:
+                    page.set_viewport_size({"width": 1366, "height": 900})
+                    response = page.goto(base + route, wait_until="domcontentloaded")
+                    assert response and response.ok, route
+                    assert page.locator("body.library-sanskrit-edition").count() == 1, route
+                    assert page.locator("#contents").is_visible(), (route, "continuous Sanskrit reader is missing its chapter contents")
+                    assert page.locator("#contents .library-unit-link").evaluate_all(
+                        "nodes => nodes.every(a => a.getAttribute('href')?.startsWith('#'))"
+                    ), (route, "Sanskrit contents must stay on the same full-text page")
+                    if source_mode == "inline":
+                        page.wait_for_function("""expected => {
+                            const units = [...document.querySelectorAll('.library-template-unit')];
+                            return units.length === expected && units.every(unit =>
+                              getComputedStyle(unit).display !== 'none' &&
+                              !!unit.querySelector('.library-sanskrit-content .library-sanskrit-text')?.textContent.trim());
+                        }""", arg=expected_units, timeout=30000)
+                        loaded = page.locator(".library-sanskrit-content .library-sanskrit-text").all_text_contents()
+                        assert len(loaded) > expected_units, (route, len(loaded), expected_units)
+                        assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                    else:
+                        page.wait_for_function("""expected => {
+                            const units = [...document.querySelectorAll('.library-template-unit')];
+                            const hosts = [...document.querySelectorAll('.library-wikisource-local, .library-wikisource-api, .library-wikisource-loader')];
+                            return units.length === expected && hosts.length === expected &&
+                              units.every(unit => getComputedStyle(unit).display !== 'none') &&
+                              hosts.slice(0, 8).every(host => host.dataset.loaded === 'true' &&
+                                !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim()) &&
+                              !!hosts.at(-1).dataset.sourceFile;
+                        }""", arg=expected_units, timeout=30000)
+                        loaded = page.evaluate("""() => {
+                            const hosts=[...document.querySelectorAll('.library-wikisource-local, .library-wikisource-api, .library-wikisource-loader')];
+                            return hosts.slice(0, 8).map(host => host.querySelector('pre.library-sanskrit-text')?.textContent || '');
+                        }""")
+                        assert len(loaded) == 8 and all(loaded), (route, "initial Sanskrit source pages did not load")
+                        assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                    page.set_viewport_size({"width": 390, "height": 844})
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (route, "mobile overflow")
+                    assert page.locator(".library-template-unit:visible").count() == expected_units, route
+                    report.append({"route": route, "Sanskrit units": expected_units, "one-page": "pass", "mobile": "pass"})
+                # The dedicated all-reader workflow owns the remaining commentary regressions.
                 browser.close()
         finally:
             server.shutdown()

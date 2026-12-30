@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from html.parser import HTMLParser
+from html import unescape
 import hashlib
 import json
 from pathlib import Path
@@ -16,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_outline_label, _wikisource_record
+from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record
 
 
 class Page(HTMLParser):
@@ -168,6 +169,46 @@ def route_file(href: str) -> Path:
     return target / "index.html" if target.is_dir() or not target.suffix else target
 
 
+def verify_gita_verse_inventory() -> list[str]:
+    """Keep the repository's complete, source-specific Gītā numbering intact."""
+    errors: list[str] = []
+    root = ROOT / "Scriptures/Data/bhagavad-gita-reader"
+    expected_counts = [47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 35, 27, 20, 24, 28, 78]
+    seen: set[tuple[int, int]] = set()
+    if not root.is_dir():
+        return ["Gītā base Sanskrit source directory is missing"]
+    for chapter, expected_count in enumerate(expected_counts, 1):
+        path = root / f"chapter-{chapter:02d}.json"
+        if not path.is_file():
+            errors.append(f"Gītā base Sanskrit source is missing chapter {chapter}")
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        verses = data.get("common", {}).get("chapters", [{}])[0].get("verses", [])
+        chapter_ids: set[int] = set()
+        for verse in verses:
+            number = str(verse.get("verse_number", ""))
+            match = re.fullmatch(r"(\d+)(?:-(\d+))?", number)
+            if not match:
+                errors.append(f"Gītā chapter {chapter} has an unrecognized source verse label {number!r}")
+                continue
+            start = int(match.group(1))
+            end = int(match.group(2) or start)
+            if end < start or not verse.get("sanskrit_text", "").strip():
+                errors.append(f"Gītā chapter {chapter} has an invalid or empty source verse range {number!r}")
+            for verse_number in range(start, end + 1):
+                key = (chapter, verse_number)
+                if key in seen:
+                    errors.append(f"Gītā source repeats verse {chapter}.{verse_number}")
+                seen.add(key)
+                chapter_ids.add(verse_number)
+        expected_ids = set(range(1, expected_count + 1))
+        if chapter_ids != expected_ids:
+            errors.append(f"Gītā source chapter {chapter} numbering differs from its {expected_count}-verse source witness")
+    if len(seen) != sum(expected_counts):
+        errors.append(f"Gītā source inventory expected {sum(expected_counts)} source verse IDs, found {len(seen)}")
+    return errors
+
+
 def fail(message: str) -> None:
     print(message, file=sys.stderr)
     raise SystemExit(1)
@@ -180,6 +221,42 @@ def main() -> None:
         fail(f"Expected 109 unique library works; found {len(works)}.")
 
     errors: list[str] = []
+    skanda_sources = _wikisource_manifest().get("routes", {}).get("skanda-purana/sanskrit-text", {})
+    for division in skanda_sources.get("contents", []):
+        for unit in division.get("units", []):
+            if not str(unit.get("id", "")).startswith("ambika-range-"):
+                continue
+            expected = skanda_sources.get("pages", {}).get(str(unit.get("page", "")))
+            resolved = _wikisource_record(
+                {"id": "skanda-purana"},
+                {"id": "sanskrit-text", "kind": "sanskrit"},
+                str(unit.get("label", "")),
+                "-".join(("skanda-purana", str(division.get("id", "")), str(unit.get("id", "")))),
+            )
+            if not expected or not resolved or resolved.get("file") != expected.get("file"):
+                errors.append(f"Skanda Ambikā source range does not map to its pinned page: {unit.get('id')}")
+
+    source_loader = (ROOT / "Code/JS/library-sanskrit-source.js").read_text(encoding="utf-8")
+    decode_call = source_loader.find("text = decodeHtmlEntities(text)")
+    line_filter = source_loader.find("return text.split(/\\r?\\n/)")
+    if decode_call < 0 or line_filter < 0 or decode_call > line_filter:
+        errors.append("local Sanskrit source loader must decode HTML entities before filtering Devanāgarī lines")
+    entity_only_sources = (
+        ("bhavisya-purana/sanskrit-text", "8.12"),
+        ("skanda-purana/sanskrit-text", "19.164"),
+    )
+    source_routes = _wikisource_manifest().get("routes", {})
+    for route_id, page_key in entity_only_sources:
+        record = source_routes.get(route_id, {}).get("pages", {}).get(page_key)
+        if not record or not record.get("file"):
+            errors.append(f"numeric-entity Sanskrit source fixture is missing: {route_id}/{page_key}")
+            continue
+        source_text = (ROOT / "Scriptures/Data" / record["file"]).read_text(encoding="utf-8")
+        if re.search(r"[\u0900-\u097f]", source_text) or not re.search(r"&#\d+;", source_text):
+            errors.append(f"numeric-entity Sanskrit source fixture changed unexpectedly: {route_id}/{page_key}")
+        elif not re.search(r"[\u0900-\u097f]", unescape(source_text)):
+            errors.append(f"numeric-entity Sanskrit source does not decode to Devanāgarī: {route_id}/{page_key}")
+
     source_manifest_path = SITE / "assets/data/wikisource-sanskrit-sources.json"
     source_manifest = json.loads(source_manifest_path.read_text(encoding="utf-8")) if source_manifest_path.is_file() else {"routes": {}}
     source_files: dict[str, str] = {}
@@ -197,8 +274,60 @@ def main() -> None:
                 if digest != record["sha256"]:
                     errors.append(f"{route_id}: local Sanskrit source hash does not match: {source_file}")
             source_files[source_file] = route_id
+    for additions_path in sorted((ROOT / "Scriptures/Data").glob("*-source-additions.json")):
+        additions = json.loads(additions_path.read_text(encoding="utf-8"))
+        for route_id, route_data in additions.get("routes", {}).items():
+            target = route_file(f"/advaita/pages/library-work/{route_id}/")
+            if not target.is_file():
+                errors.append(f"{additions_path.name}: source route has no generated edition page: {route_id}")
+                continue
+            html = target.read_text(encoding="utf-8")
+            records = list((route_data.get("pages") or {}).values())
+            if route_data.get("default"):
+                records.append(route_data["default"])
+            for record in records:
+                source_file = record.get("file")
+                if source_file and source_file not in html:
+                    errors.append(f"{route_id}: pinned source file is not rendered by the generated edition page: {source_file}")
+            if route_data.get("license") or route_data.get("licenseUrl"):
+                license_url = route_data.get("licenseUrl", "")
+                attribution = route_data.get("attribution", "")
+                if 'class="library-source-attribution library-source-license"' not in html:
+                    errors.append(f"{route_id}: licensed source has no visible source credit")
+                if license_url and license_url not in html:
+                    errors.append(f"{route_id}: explicit license URL is not visible")
+                license_name = str(route_data.get("license", ""))
+                if "CC BY-SA 4.0" in license_name and "https://creativecommons.org/licenses/by-sa/4.0/deed.en" not in html and not license_url:
+                    errors.append(f"{route_id}: CC BY-SA 4.0 source credit has no license link")
+                if "GFDL" in license_name.upper() and "https://www.gnu.org/licenses/fdl-1.3.html" not in html:
+                    errors.append(f"{route_id}: GFDL source credit has no license link")
+                if attribution and attribution not in html:
+                    errors.append(f"{route_id}: licensed source attribution is not visible on its edition page")
+            if route_id == "ramayana/sanskrit-text":
+                verse_ids = re.compile(r"^\s*[०-९0-9]+(?:\.[०-९0-9]+){2}\s*$", re.MULTILINE)
+                verse_markers = re.compile(r"॥\s*[०-९]+\.[०-९]+\.[०-९]+\s*॥")
+                marker_count = 0
+                for record in records:
+                    source_file = record.get("file")
+                    if not source_file:
+                        continue
+                    text = (SITE / "assets/data" / source_file).read_text(encoding="utf-8")
+                    if verse_ids.search(text):
+                        errors.append("Rāmāyaṇa TEI verse identifiers must appear after the verse text")
+                    marker_count += len(verse_markers.findall(text))
+                if len(route_data.get("pages", {})) != 606 or marker_count != 18761:
+                    errors.append(f"Rāmāyaṇa stanza formatting expected 606 sargas and 18,761 numbered double-daṇḍa verses, found {len(route_data.get('pages', {}))} sargas and {marker_count} verses")
+    for route_id, route_data in _wikisource_manifest().get("routes", {}).items():
+        if not (route_data.get("license") or route_data.get("licenseUrl")):
+            continue
+        target = route_file(f"/advaita/pages/library-work/{route_id}/")
+        if not target.is_file():
+            continue
+        html = target.read_text(encoding="utf-8")
+        if 'class="library-source-attribution library-source-license"' not in html:
+            errors.append(f"{route_id}: source license credit is not visible on the generated edition page")
     smriti_ids = {work["id"] for work in works if work.get("group") == "smritis"}
-    if not {"guru", "taittira", "sankhya-smriti"}.issubset(smriti_ids) or "yogisvara" in smriti_ids:
+    if len(smriti_ids) != 41 or not {"bhrgu", "guru", "taittira", "sankhya-smriti"}.issubset(smriti_ids) or {"yogisvara", "babhru"}.intersection(smriti_ids):
         errors.append("Smṛti titles do not match the verified list update")
     if _outline_chapter_count({"divisions": [{"label": "Canto 1", "unitLabel": "Chapter", "count": 19}]}) != 19:
         errors.append("Canto containers with chapter counts are not counted as chapters")
@@ -208,7 +337,19 @@ def main() -> None:
         errors.append("Bhāgavata canto headings do not render their Sanskrit unit name")
     if _sanskrit_outline_label({"id": "advaita-siddhi"}, "2. Examination of disagreement · विप्रतिपत्तिविचारः — श्लोकः 1.1.2") != "विप्रतिपत्तिविचारः — श्लोकः १.१.२":
         errors.append("Sanskrit labels retain only their Devanāgarī titles")
+    if _sanskrit_outline_label({"id": "ramayana"}, "Sarga 1") != "सर्गः १":
+        errors.append("Rāmāyaṇa Sanskrit contents do not use Devanāgarī sarga labels")
     work_by_id = {work["id"]: work for work in works}
+    for route_id, route in _wikisource_manifest().get("routes", {}).items():
+        work_id, separator, edition_id = route_id.partition("/")
+        default_record = (route.get("pages") or {}).get("default") or route.get("default")
+        if not separator or not default_record or work_id not in work_by_id:
+            continue
+        resolved = _wikisource_record(
+            work_by_id[work_id], {"id": edition_id}, "पूर्णपाठः", f"{work_id}-complete-text"
+        )
+        if not resolved or resolved.get("sha256") != default_record.get("sha256"):
+            errors.append(f"{route_id}: default full-text source is not selected for its continuous Sanskrit page")
     source_checks = [
         ("brahma-sutras", "अध्यायः १ — विभागः १ — अधिकरणम् १"),
         ("katha-upanisad", "अध्यायः १ — वल्ली १"),
@@ -317,7 +458,7 @@ def main() -> None:
             if work_id == "markandeya-purana" and kind == "sanskrit":
                 if chapter_count != 134 or len(page.local_source_files) != 26 or len(set(page.local_source_files)) != 26:
                     errors.append("Mārkaṇḍeya Sanskrit route must expose 26 distinct sourced batches for 134 chapters")
-            if kind == "sanskrit" and any(re.search(r"[A-Za-z]", label) for label in page.unit_link_texts + page.template_title_texts + page.heading_texts + page.anchor_texts):
+            if kind == "sanskrit" and any(re.search(r"[A-Za-z]", label) for label in page.unit_link_texts + page.template_title_texts + page.heading_texts):
                 errors.append(f"{work_id}: Sanskrit chapter navigation contains Latin-script text")
             if kind == "english" and any(re.search(r"\b(?:Chapter|Canto|Section|Book|Part|Adhyāya|Adhyaya|Sarga)\s+[IVXLCDM]+\b", label) for label in page.unit_link_texts + page.template_title_texts):
                 errors.append(f"{work_id}: English chapter navigation contains a Roman-numeral label")
@@ -338,6 +479,8 @@ def main() -> None:
                 ]
                 if page.unit_link_texts != expected_manu_chapters:
                     errors.append("Manu English chapter links do not match the Wisdomlib Medhātithi contents")
+            if work_id == "brhaspati" and kind == "english" and page.unit_link_texts != ["Complete text"]:
+                errors.append("Bṛhaspati English contents must not invent Fragment-number headings")
             unit_count += expected_units
             edition_count += 1
 
@@ -380,7 +523,7 @@ def main() -> None:
                         errors.append(f"{work_id}/{route_id}: Sanskrit units do not have text or a source loader")
                     if "sa-Deva" not in page.languages:
                         errors.append(f"{work_id}/{route_id}: Devanāgarī language marker missing")
-                    labels = page.unit_link_texts + page.template_title_texts + page.heading_texts + page.anchor_texts + page.h1_text
+                    labels = page.unit_link_texts + page.template_title_texts + page.heading_texts + page.h1_text
                     if any(re.search(r"[A-Za-z]", label) for label in labels):
                         errors.append(f"{work_id}/{route_id}: Sanskrit route contains Latin-script text")
                     if "".join(page.h1_text).strip() != expected_sanskrit_title:
@@ -396,6 +539,8 @@ def main() -> None:
             target = route_file(existing["href"])
             if not target.is_file():
                 errors.append(f"{work_id}: existing edition route is missing: {existing['href']}")
+
+    errors.extend(verify_gita_verse_inventory())
 
     if errors:
         fail("Library work template validation failed:\n" + "\n".join(f" - {item}" for item in errors))

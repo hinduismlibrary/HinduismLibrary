@@ -47,6 +47,12 @@
     return link;
   }
 
+  function decodeHtmlEntities(value) {
+    const textarea = document.createElement("textarea");
+    textarea.innerHTML = String(value || "");
+    return textarea.value;
+  }
+
   function cleanRenderedSanskrit(body) {
     const digits = "०१२३४५६७८९";
     return String(body?.innerText || body?.textContent || "")
@@ -117,6 +123,7 @@
       .replace(/^\s*[*#;:]+\s*/gm, "")
       .replace(/&nbsp;|&#160;/gi, " ")
       .replace(/[ \t]+$/gm, "");
+    text = decodeHtmlEntities(text);
     const digits = "०१२३४५६७८९";
     return text.split(/\r?\n/)
       .map(line => line.trim())

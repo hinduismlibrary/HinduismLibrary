@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "templateMode": true,
-  "note": "Routes and edition structures only. No new scripture text or English translation is included.",
+  "note": "Edition routes combine local reader data with revision-pinned external Sanskrit witnesses. Unverified witnesses remain linked to their source.",
   "groups": [
     {
       "id": "prasthanatrayi",
@@ -3142,7 +3142,16 @@
           }
         ]
       },
-      "commentaries": [],
+      "commentaries": [
+        {
+          "id": "shankara",
+          "author": "Śaṅkara",
+          "work": "Bhāṣya",
+          "source": "https://sa.wikisource.org/wiki/%E0%A4%A4%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A5%80%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "status": "full Wikisource transcription",
+          "sanskritTitleDeva": "तैत्तरीयोपनिषद्भाष्यम्"
+        }
+      ],
       "existingEditions": []
     },
     {
@@ -27147,14 +27156,7 @@
       "homepageHref": "https://en.wikipedia.org/w/index.php?search=Brihaspati%20Smriti",
       "outline": {
         "status": "fragment-source",
-        "divisions": [
-          {
-            "id": "fragments",
-            "label": "Fragments",
-            "unitLabel": "Fragment",
-            "count": 27
-          }
-        ],
+        "divisions": [],
         "sources": [
           {
             "name": "Bṛhaspati Smṛti fragments, SBE 33",
@@ -27796,13 +27798,13 @@
       "existingEditions": []
     },
     {
-      "id": "babhru",
+      "id": "bhrgu",
       "group": "smritis",
-      "title": "Babhru",
-      "homeLabel": "Babhru",
-      "sanskritTitleIast": "Babhrusmṛti",
-      "sanskritTitleDeva": "बभ्रुस्मृति",
-      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Babhru%20Smriti",
+      "title": "Bhṛgu",
+      "homeLabel": "Bhṛgu",
+      "sanskritTitleIast": "Bhṛgusmṛti",
+      "sanskritTitleDeva": "भृगुस्मृति",
+      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Bhṛgu%20Smriti",
       "outline": {
         "status": "scaffold",
         "divisions": [],
@@ -28072,15 +28074,21 @@
     {
       "id": "sankhya-smriti",
       "group": "smritis",
-      "title": "Śāṅkhya",
-      "homeLabel": "Śāṅkhya",
-      "sanskritTitleIast": "Śāṅkhyasmṛti",
-      "sanskritTitleDeva": "शाङ्ख्यस्मृति",
-      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Shankhya%20Smriti",
+      "title": "Sāṃkhya",
+      "homeLabel": "Sāṃkhya",
+      "sanskritTitleIast": "Sāṃkhyasmṛti",
+      "sanskritTitleDeva": "सांख्यस्मृति",
+      "homepageHref": "https://en.wikipedia.org/w/index.php?search=Samkhya%20Smriti",
       "outline": {
         "status": "scaffold",
         "divisions": [],
-        "sources": [],
+        "sources": [
+          {
+            "name": "Padma Purāṇa, Uttarakhaṇḍa 236",
+            "url": "https://sa.wikisource.org/wiki/पद्मपुराणम्/खण्डः_६_(उत्तरखण्डः)/अध्यायः_२३६",
+            "locator": "Verses 23–26: source reading साख्यं; the cited English edition reads Sankhya."
+          }
+        ],
         "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
       },
       "commentaries": [],

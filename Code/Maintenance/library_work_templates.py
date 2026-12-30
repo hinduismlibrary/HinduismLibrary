@@ -74,6 +74,24 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
                         "chapterCount": 134,
                         "divisions": [{"id": "contents", "label": "Contents", "units": units}],
                     }
+            if route.get("contents"):
+                return {
+                    "status": "source-indexed",
+                    "divisions": [
+                        {
+                            "id": str(division.get("id", f"division-{index + 1}")),
+                            "label": str(division.get("label", "")),
+                            "units": [
+                                {
+                                    "id": f"{division.get('id', f'division-{index + 1}')}-{unit.get('id', unit_index + 1)}",
+                                    "label": str(unit.get("label", "")),
+                                }
+                                for unit_index, unit in enumerate(division.get("units", []))
+                            ],
+                        }
+                        for index, division in enumerate(route["contents"])
+                    ],
+                }
             numeric_keys = sorted(
                 pages,
                 key=lambda key: tuple(int(part) for part in re.findall(r"\d+", key)),
@@ -86,7 +104,10 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
                     if len(parts) != 2:
                         continue
                     groups.setdefault(parts[0], []).append(
-                        {"id": f"chapter-{parts[1]}", "label": f"Chapter {parts[1]}"}
+                        {
+                            "id": f"chapter-{parts[1]}",
+                            "label": route.get("chapterLabels", {}).get(key, f"Chapter {parts[1]}"),
+                        }
                     )
                 return {
                     "status": "source-indexed",
@@ -118,7 +139,10 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
                     )
                     if len(parts) > 1:
                         division["units"].append(
-                            {"id": f"{child_label.casefold()}-{parts[1]}", "label": f"{child_label} {parts[1]}"}
+                            {
+                                "id": f"{child_label.casefold()}-{parts[1]}",
+                                "label": route.get("chapterLabels", {}).get(key, f"{child_label} {parts[1]}"),
+                            }
                         )
                     elif work["id"] == "brahma-sutras":
                         division["units"] = []
@@ -131,7 +155,12 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
                     if len(parts) != 2:
                         continue
                     groups.setdefault(parts[0], []).append(
-                        {"id": f"chapter-{parts[1]}", "label": f"{route.get('chapterLabel', 'Chapter')} {parts[1]}"}
+                        {
+                            "id": f"chapter-{parts[1]}",
+                            "label": route.get("chapterLabels", {}).get(
+                                key, f"{route.get('chapterLabel', 'Chapter')} {parts[1]}"
+                            ),
+                        }
                     )
                 if groups:
                     division_label = route.get("divisionLabel", "Part")
@@ -140,7 +169,9 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
                         "divisions": [
                             {
                                 "id": f"division-{number}",
-                                "label": f"{division_label} {number}",
+                                "label": route.get("divisionLabels", {}).get(
+                                    number, f"{division_label} {number}"
+                                ),
                                 "units": units,
                             }
                             for number, units in groups.items()
@@ -154,7 +185,10 @@ def _outline_for_edition(work: dict, edition: dict) -> dict:
             return {
                 "status": "source-indexed",
                 "divisions": [
-                    {"id": f"chapter-{key}", "label": f"{chapter_label} {key}"}
+                    {
+                        "id": f"chapter-{key}",
+                        "label": route.get("chapterLabels", {}).get(key, f"{chapter_label} {key}"),
+                    }
                     for key in numeric_keys
                     if len(re.findall(r"\d+", key)) == 1
                 ],
@@ -329,13 +363,63 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     # this lookup. Normalize those digits before matching the source manifest,
     # whose keys stay ASCII so they are easy to audit and regenerate.
     ascii_label = str(label).translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+    # Some Smṛti editions organize their contents by named prakaraṇas rather
+    # than a single numeric chapter sequence. Their source manifest records
+    # the exact Devanāgarī heading-to-page mapping under ``contents``.
+    # Chapter labels can be fully qualified with nested division names
+    # (division — khaṇḍa — adhyāya). Match the leaf chapter title so the
+    # exact source page remains attached to every generated unit.
+    heading = re.split(r"\s+[—–-]\s+", str(label))[-1]
+    normalize_heading = lambda value: re.sub(r"[\s्‌‍ः।॥.,;:—–-]+", "", str(value))
+    target_heading = normalize_heading(heading)
+    route_key_depth = route.get("keyDepth")
+    if route_key_depth is None and work["id"] in {"katha-upanisad", "brahma-sutras", "bhagavata-purana", "visnu-purana", "skanda-purana"}:
+        route_key_depth = 2
+    route_division_match = re.search(r"(?:division|adhyaya)-(\d+)", unit_id)
+    route_division_number = route_division_match.group(1) if route_division_match else None
+    if target_heading:
+        content_divisions = route.get("contents", [])
+        matching_divisions = [
+            division for division in content_divisions
+            if re.search(r"(?:^|-)" + re.escape(_slug(str(division.get("id", "")))) + r"-", unit_id)
+        ]
+        for division in matching_divisions or content_divisions:
+            for unit in division.get("units", []):
+                # The route's own unit id is the stable key for grouped source
+                # pages (such as Skanda Purāṇa's chapter ranges). Match it
+                # before interpreting the visible label as chapter numbers.
+                source_unit_id = str(unit.get("id", ""))
+                if source_unit_id and (unit_id == source_unit_id or unit_id.endswith("-" + source_unit_id)):
+                    source_key = str(unit.get("page", ""))
+                    if source_key in pages:
+                        return pages[source_key]
+                if normalize_heading(unit.get("label", "")) == target_heading:
+                    source_key = str(unit.get("page", ""))
+                    if source_key in pages:
+                        return pages[source_key]
+        for source_key, source_heading in route.get("chapterLabels", {}).items():
+            if route_key_depth is not None and int(route_key_depth) == 2 and route_division_number:
+                if str(source_key).split(".", 1)[0] != route_division_number:
+                    continue
+            if normalize_heading(source_heading) == target_heading and str(source_key) in pages:
+                return pages[str(source_key)]
     numbers = re.findall(r"\d+", ascii_label)
     key = numbers[0] if numbers else ""
-    key_depth = route.get("keyDepth")
-    if key_depth is None and work["id"] in {"katha-upanisad", "brahma-sutras", "bhagavata-purana", "visnu-purana"}:
-        key_depth = 2
+    # Some commentary routes contain one complete source file per Adhyāya
+    # while the base text uses Adhyāya/Pāda keys. Prefer an explicit page key
+    # when it exists before applying the route's deeper numbering scheme.
+    if key and key in pages:
+        return pages[key]
+    key_depth = route_key_depth
     if key_depth and len(numbers) >= int(key_depth):
         key = ".".join(numbers[: int(key_depth)])
+    elif key_depth is not None and int(key_depth) == 2 and numbers:
+        # Sanskrit parent headings are often Devanāgarī-only (for example,
+        # बालकाण्डम्), so the division number is not present in the visible
+        # label. Recover it from the generated anchor path while retaining
+        # the child number from its visible chapter label.
+        if route_division_number:
+            key = route_division_number + "." + numbers[-1]
     if work["id"] == "taittiriya-upanisad" and not key:
         if "shiksha-valli" in unit_id:
             key = "1"
@@ -343,7 +427,10 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
             key = "2"
         elif "bhrguvalli" in unit_id:
             key = "3"
-    return pages.get(key) if pages else route.get("default")
+    # A full-book source can be stored in ``pages.default`` alongside explicit
+    # chapter records. Keep it as the fallback when the edition itself has one
+    # complete-text unit instead of numbered chapter units.
+    return pages.get(key) or pages.get("default") or route.get("default")
 
 
 def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str) -> str:
@@ -667,6 +754,7 @@ def _text_page(work: dict, edition: dict) -> str:
     canonical = "https://hinduismlibrary.github.io" + _url(work["id"], edition["id"])
     deva = escape(work["sanskritTitleDeva"])
     outline = _outline_for_edition(work, edition)
+    source_route = _wikisource_manifest().get("routes", {}).get(work["id"] + "/" + edition["id"], {})
     divisions = outline.get("divisions") or []
     is_sanskrit = edition["kind"] in {"sanskrit", "sanskrit-bhashya"}
     page_title = _sanskrit_edition_title(work, edition) if is_sanskrit else f"{title} — {edition_label}"
@@ -688,6 +776,66 @@ def _text_page(work: dict, edition: dict) -> str:
     contents_label = "विषयसूची" if is_sanskrit else "Chapters"
     return_label = "विषयसूची" if is_sanskrit else "Chapters"
     complete_label = "पूर्णपाठः" if is_sanskrit else "Complete text"
+
+    source_credit_html = ""
+    license_name = str(source_route.get("license", "")).strip().rstrip(". ")
+    if license_name or source_route.get("licenseUrl"):
+        attribution = str(source_route.get("attribution", "")).strip().rstrip(". ")
+        license_url = str(source_route.get("licenseUrl", "")).strip()
+        source_record = next(
+            iter((source_route.get("pages") or {}).values()),
+            source_route.get("default") or {},
+        )
+        source_url = str(
+            source_route.get("sourceHtmlUrl")
+            or source_route.get("sourceUrl")
+            or source_record.get("revisionUrl")
+            or source_record.get("url")
+            or ""
+        ).strip()
+        source_hint = str(source_route.get("source", "")).strip()
+        source_name = (
+            "GRETIL" if "gretil" in (source_url + " " + source_hint).casefold()
+            else "Sanskrit Wikisource" if "wikisource" in (source_url + " " + source_hint).casefold()
+            else "Source edition"
+        )
+        source_link = (
+            f'<a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+            f'{escape(source_name)}</a>'
+            if source_url else escape(source_name)
+        )
+        if "GFDL" in license_name.upper():
+            cc_url = license_url or "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+            license_parts = [
+                f'<a href="{escape(cc_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+                "CC BY-SA 4.0</a>",
+                '<a href="https://www.gnu.org/licenses/fdl-1.3.html" '
+                'target="_blank" rel="noopener noreferrer">GFDL 1.3</a>',
+            ]
+            if "displayed" in license_name.casefold():
+                license_parts.append("as displayed by the source page")
+            license_html = " / ".join(license_parts)
+        elif license_url:
+            license_html = (
+                f'<a href="{escape(license_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+                f'{escape(license_name)}</a>'
+            )
+        elif "CC BY-SA 4.0" in license_name:
+            license_html = (
+                '<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.en" '
+                'target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>'
+            )
+        else:
+            license_html = escape(license_name)
+        credit_parts = [source_link]
+        if attribution:
+            credit_parts.append(escape(attribution))
+        if license_name:
+            credit_parts.append("License: " + license_html)
+        source_credit_html = (
+            '<p class="library-source-attribution library-source-license" lang="en">'
+            + ". ".join(credit_parts) + ".</p>"
+        )
 
     def field(label: str, slot: str, language: str = "") -> str:
         lang_attr = f' lang="{language}"' if language else ""
@@ -744,7 +892,7 @@ def _text_page(work: dict, edition: dict) -> str:
             critical_source = work.get("criticalEditionSourceUrl", "") if work["id"] in {"mahabharata", "ramayana"} else ""
             source_content = _local_sanskrit_content(work, edition, label, unit_id)
             wikisource_record = _wikisource_record(work, edition, label, unit_id)
-            if critical_source:
+            if critical_source and not wikisource_record:
                 content_html = (
                     '<div class="library-critical-source"><p class="library-source-attribution" lang="sa">'
                     f'<a href="{escape(critical_source, quote=True)}" target="_blank" '
@@ -906,6 +1054,7 @@ def _text_page(work: dict, edition: dict) -> str:
       <h1 class="hp-home-title" lang="{'sa-Deva' if is_sanskrit else page_language}">{page_heading}</h1>
     </header>
     <section class="library-template-targets" aria-label="{'पाठरूपम्' if is_sanskrit else 'Text template'}">{template_html}</section>
+    {source_credit_html}
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
       <section class="hp-panel library-edition-contents" id="contents"><h2 class="hp-section-title" lang="{page_language}">{contents_label}</h2>{outline_html}</section>
     </div></div>
