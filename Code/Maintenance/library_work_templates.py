@@ -2010,7 +2010,7 @@ def _text_page(work: dict, edition: dict) -> str:
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-sanskrit-reader-clean-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-gita-contents-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -2026,7 +2026,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-marker-slicing-2"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-gita-contents-1"></script>
 </body>
 </html>
 '''
