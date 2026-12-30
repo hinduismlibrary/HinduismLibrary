@@ -24,6 +24,8 @@ jobs:
   review:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      PAGES_REPOSITORY: hinduismlibrary/home
     steps:
       - uses: actions/checkout@v4
       - name: Assemble single-source website
@@ -33,7 +35,7 @@ jobs:
           node-version: 22
       - name: Prepare full site and search index
         run: |
-          python3 tools/scripts/site-checks/prepare-site-deploy.py
+          python3 tools/scripts/site-checks/prepare-site-deploy.py --repository "$PAGES_REPOSITORY"
           npx --yes pagefind@1.5.2 --site site
       - name: Install browser QA dependencies
         run: |
