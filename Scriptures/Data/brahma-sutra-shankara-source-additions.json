@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "source": "GRETIL TEI: Brahmasūtra with Śaṅkara’s Śārīrakamīmāṃsābhāṣya",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "licenseNote": "The GRETIL TEI publicationStmt explicitly states CC BY-NC-SA 4.0 distribution and includes its good-faith copyright statement/removal-pending-claim procedure.",
+  "attribution": "Bādarāyaṇa; data entry by members of the Sansknet Project; TEI normalization by Reinhold Grünendahl and Maximilian Mehner; GRETIL, SUB Göttingen. IAST-to-Devanāgarī rendering and structural line formatting are noted here.",
+  "sourceUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmasUtra-comm.xml",
+  "sourceHtmlUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm",
+  "sourceRevisionId": "GRETIL-TEI-2020-07-31",
+  "sourceTimestamp": "2020-07-31",
+  "sourceSha256": "dcf45171cffc45761b6927029b29e10dafb5af03d5665befc7037a8c407f69c8",
+  "routes": {
+    "brahma-sutras/sanskrit-with-shankara-bhashya": {
+      "source": "GRETIL TEI, normalized version dated 2020-07-31",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "licenseNote": "The GRETIL TEI publicationStmt explicitly states CC BY-NC-SA 4.0 distribution.",
+      "attribution": "Bādarāyaṇa; data entry by members of the Sansknet Project; TEI normalization by Reinhold Grünendahl and Maximilian Mehner; GRETIL, SUB Göttingen. IAST-to-Devanāgarī rendering and structural line formatting are noted here.",
+      "sourceUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmasUtra-comm.xml",
+      "sourceHtmlUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm",
+      "sourceRevisionId": "GRETIL-TEI-2020-07-31",
+      "sourceTimestamp": "2020-07-31",
+      "sourceSha256": "dcf45171cffc45761b6927029b29e10dafb5af03d5665befc7037a8c407f69c8",
+      "keyDepth": 1,
+      "chapterLabel": "अध्यायः",
+      "chapterLabels": {
+        "1": "अध्यायः १",
+        "2": "अध्यायः २",
+        "3": "अध्यायः ३",
+        "4": "अध्यायः ४"
+      },
+      "chapterNumbering": "Devanāgarī",
+      "contents": [
+        {
+          "id": "adhyaya-1",
+          "label": "अध्यायः १",
+          "units": []
+        },
+        {
+          "id": "adhyaya-2",
+          "label": "अध्यायः २",
+          "units": []
+        },
+        {
+          "id": "adhyaya-3",
+          "label": "अध्यायः ३",
+          "units": []
+        },
+        {
+          "id": "adhyaya-4",
+          "label": "अध्यायः ४",
+          "units": []
+        }
+      ],
+      "pages": {
+        "1": {
+          "file": "GRETILSanskrit/261b5e73c1fa4618.txt",
+          "title": "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — प्रथमाध्यायः",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm",
+          "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmasUtra-comm.xml",
+          "sha256": "261b5e73c1fa4618d6533e2e483d5bf3c48fcf3d02814862d93781b9f42b19ec",
+          "sourceSha256": "dcf45171cffc45761b6927029b29e10dafb5af03d5665befc7037a8c407f69c8",
+          "sourceRevisionId": "GRETIL-TEI-2020-07-31",
+          "sourceTimestamp": "2020-07-31",
+          "sourceCoverage": "Complete Adhyāya 1 segment in the GRETIL TEI, bounded by the type=\"adhyāya\" markers; 240 TEI division nodes, 160 verse groups, 747 verse lines.",
+          "sourceExtraction": "TEI body segment retained in source order; block and verse line breaks retained; IAST converted to Devanāgarī using the repository Sanskrit transliteration table; FN footnote markers rendered as टिप्पणीः; digits converted to Devanāgarī; non-Sanskrit TEI anchor identifiers (BBS_…) omitted.",
+          "bytes": 818513,
+          "characters": 301267,
+          "nonemptyLines": 4291,
+          "footnoteMarkers": 107
+        },
+        "2": {
+          "file": "GRETILSanskrit/6c4793cd85e8e35d.txt",
+          "title": "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — द्वितीयाध्यायः",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm",
+          "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmasUtra-comm.xml",
+          "sha256": "6c4793cd85e8e35deef26c75d0ba3e12bdf45e85c0045247dab0969dd117a49a",
+          "sourceSha256": "dcf45171cffc45761b6927029b29e10dafb5af03d5665befc7037a8c407f69c8",
+          "sourceRevisionId": "GRETIL-TEI-2020-07-31",
+          "sourceTimestamp": "2020-07-31",
+          "sourceCoverage": "Complete Adhyāya 2 segment in the GRETIL TEI, bounded by the type=\"adhyāya\" markers; 245 TEI division nodes, 161 verse groups, 776 verse lines.",
+          "sourceExtraction": "TEI body segment retained in source order; block and verse line breaks retained; IAST converted to Devanāgarī using the repository Sanskrit transliteration table; FN footnote markers rendered as टिप्पणीः; digits converted to Devanāgarī; non-Sanskrit TEI anchor identifiers (BBS_…) omitted.",
+          "bytes": 666950,
+          "characters": 244516,
+          "nonemptyLines": 3593,
+          "footnoteMarkers": 88
+        },
+        "3": {
+          "file": "GRETILSanskrit/ee172c3fdf9336cb.txt",
+          "title": "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — तृतीयाध्यायः",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm",
+          "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmasUtra-comm.xml",
+          "sha256": "ee172c3fdf9336cbe9c3458bc4eb0e924084977d403fdbac7b4250d640f1014b",
+          "sourceSha256": "dcf45171cffc45761b6927029b29e10dafb5af03d5665befc7037a8c407f69c8",
+          "sourceRevisionId": "GRETIL-TEI-2020-07-31",
+          "sourceTimestamp": "2020-07-31",
+          "sourceCoverage": "Complete Adhyāya 3 segment in the GRETIL TEI, bounded by the type=\"adhyāya\" markers; 220 TEI division nodes, 177 verse groups, 842 verse lines.",
+          "sourceExtraction": "TEI body segment retained in source order; block and verse line breaks retained; IAST converted to Devanāgarī using the repository Sanskrit transliteration table; FN footnote markers rendered as टिप्पणीः; digits converted to Devanāgarī; non-Sanskrit TEI anchor identifiers (BBS_…) omitted.",
+          "bytes": 606490,
+          "characters": 223742,
+          "nonemptyLines": 3230,
+          "footnoteMarkers": 36
+        },
+        "4": {
+          "file": "GRETILSanskrit/a8b1a11454001c23.txt",
+          "title": "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — चतुर्थाध्यायः",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_bAdarAyaNa-brahmasUtra-comm.htm",
+          "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmasUtra-comm.xml",
+          "sha256": "a8b1a11454001c2397a0d98c3fe23507f6a6bac47d00ef26971fdb8b2f312b95",
+          "sourceSha256": "dcf45171cffc45761b6927029b29e10dafb5af03d5665befc7037a8c407f69c8",
+          "sourceRevisionId": "GRETIL-TEI-2020-07-31",
+          "sourceTimestamp": "2020-07-31",
+          "sourceCoverage": "Complete Adhyāya 4 segment in the GRETIL TEI, bounded by the type=\"adhyāya\" markers; 78 TEI division nodes, 71 verse groups, 357 verse lines.",
+          "sourceExtraction": "TEI body segment retained in source order; block and verse line breaks retained; IAST converted to Devanāgarī using the repository Sanskrit transliteration table; FN footnote markers rendered as टिप्पणीः; digits converted to Devanāgarī; non-Sanskrit TEI anchor identifiers (BBS_…) omitted.",
+          "bytes": 240947,
+          "characters": 91621,
+          "nonemptyLines": 1246,
+          "footnoteMarkers": 2
+        }
+      }
+    }
+  },
+  "sourceExtraction": "Four Adhyāya body segments were extracted in source order; block and verse line breaks retained; IAST converted to Devanāgarī using the repository Sanskrit transliteration table; FN footnote markers rendered as टिप्पणीः; digits converted to Devanāgarī; non-Sanskrit TEI anchor identifiers (BBS_…) omitted."
+}

@@ -1,0 +1,78 @@
+{
+  "routes": {
+    "brahma-sutras/sanskrit-with-ramanuja-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "license": "CC BY-SA 4.0",
+      "coverage": "Complete source volumes 1 and 2, pinned separately and rendered together on one page.",
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/853b1c7d5157a1dd.txt",
+          "title": "श्रीभाष्यम्/प्रथमः भागः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D%2F%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A5%E0%A4%AE%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83",
+          "sha256": "853b1c7d5157a1dd535df2578325af3425f96dff382e7003e390c4207329028a",
+          "revisionId": 402845,
+          "sourceTimestamp": "2024-06-06T06:41:49Z",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D%2F%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A5%E0%A4%AE%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83&oldid=402845",
+          "rawUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D%2F%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A5%E0%A4%AE%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83&action=raw&oldid=402845",
+          "sourceExtraction": "Verbatim content inside the pinned Wikisource <poem> block; only the navigation header and category metadata are omitted.",
+          "coverage": "The complete first source volume: Brahma Sūtra adhyāya 1, ending with its fourth pāda colophon.",
+          "sourcePageSha256": "3dda73fce0336059e513a4d79d86efacdf8de90e147a65c6d846822e78c08ad3"
+        },
+        "2": {
+          "file": "WikisourceSanskrit/1fbb607c6f755c56.txt",
+          "title": "श्रीभाष्यम्/द्वितीयः भागः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D%2F%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%80%E0%A4%AF%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83",
+          "sha256": "1fbb607c6f755c5604185cc31b96742a68861253ab138cdac776df4a723a8ba8",
+          "revisionId": 402846,
+          "sourceTimestamp": "2024-06-06T06:43:00Z",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D%2F%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%80%E0%A4%AF%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83&oldid=402846",
+          "rawUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D%2F%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%80%E0%A4%AF%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83&action=raw&oldid=402846",
+          "sourceExtraction": "Verbatim content inside the pinned Wikisource <poem> block; only the navigation header and category metadata are omitted.",
+          "coverage": "The complete second source volume: Brahma Sūtra adhyāyas 2–4, ending with the fourth adhyāya, fourth pāda colophon.",
+          "sourcePageSha256": "c875ba8f80ef56b44154eafb451af3374b866b019f0c125bc015261c1818eb9b"
+        }
+      },
+      "chapterLabels": {
+        "1": "प्रथमः भागः",
+        "2": "द्वितीयः भागः"
+      },
+      "chapterLabel": "भागः",
+      "contents": [
+        {
+          "id": "first-volume",
+          "label": "प्रथमः भागः",
+          "units": []
+        },
+        {
+          "id": "second-volume",
+          "label": "द्वितीयः भागः",
+          "units": []
+        }
+      ],
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "attribution": "Sanskrit Wikisource; exact source revisions are linked below. Display formatting is normalized by the reader.",
+      "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D"
+    },
+    "bhagavad-gita/sanskrit-with-yamuna-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "license": "CC BY-SA 4.0",
+      "coverage": "Complete 32-verse Gītārthasaṅgraha attributed on the page to Yāmuna; closes with verse 32 and the text colophon.",
+      "default": {
+        "file": "WikisourceSanskrit/78a7d8ed5c44b416.txt",
+        "title": "गीतार्थसंग्रहम्",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%AE%E0%A5%8D",
+        "sha256": "78a7d8ed5c44b416415119cf35fbe4c88caefeb24ff5e1c87e09c8eb702eda1b",
+        "revisionId": 402955,
+        "sourceTimestamp": "2024-06-12T10:09:44Z",
+        "revisionUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%AE%E0%A5%8D&oldid=402955",
+        "rawUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%AE%E0%A5%8D&action=raw&oldid=402955",
+        "sourceExtraction": "Verbatim content inside the pinned Wikisource <poem> block; only the navigation header and category metadata are omitted.",
+        "coverage": "Complete 32-verse Gītārthasaṅgraha attributed on the page to Yāmuna; closes with verse 32 and the text colophon.",
+        "sourcePageSha256": "eaa507a37c0fd508b7740b318f835881cde164f30bb3c56647eeb6c9c269333f"
+      },
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "attribution": "Sanskrit Wikisource; exact source revisions are linked below. Display formatting is normalized by the reader.",
+      "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%97%E0%A5%80%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%AE%E0%A5%8D"
+    }
+  }
+}

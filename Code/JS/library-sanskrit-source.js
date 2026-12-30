@@ -47,14 +47,23 @@
     return link;
   }
 
+  function decodeHtmlEntities(value) {
+    const textarea = document.createElement("textarea");
+    textarea.innerHTML = String(value || "");
+    return textarea.value;
+  }
+
   function cleanRenderedSanskrit(body) {
     const digits = "०१२३४५६७८९";
     return String(body?.innerText || body?.textContent || "")
+      .replace(/\r/g, "")
       .split(/\r?\n/)
-      .map(line => line.replace(/\s+/g, " ").trim())
-      .filter(line => line && /[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
-      .map(line => line.replace(/[0-9]/g, digit => digits[Number(digit)]))
-      .join("\n\n");
+      .map(line => line.replace(/[ \t]+/g, " ").trim())
+      .map(line => !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
+        ? line.replace(/[0-9]/g, digit => digits[Number(digit)]) : "")
+      .join("\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
   }
 
   function renderSourceText(host, body, sourceLink) {
@@ -87,17 +96,24 @@
 
   function cleanWikitext(source) {
     let text = String(source || "").replace(/<!--[\s\S]*?-->/g, "");
-    for (let i = 0; i < 30 && /\{\{/.test(text); i++) {
-      const next = text.replace(/\{\{[^{}]*\}\}/g, "");
+    text = text
+      .replace(/<ref\b[^>]*>[\s\S]*?<\/ref\s*>/gi, "")
+      .replace(/<ref\b[^>]*\/>/gi, "");
+    for (let i = 0; i < 60 && /\{\{/.test(text); i++) {
+      const next = text.replace(/\{\{([^{}]*)\}\}/g, (_match, body) => {
+        const parts = String(body).split("|").slice(1);
+        return parts
+          .map(part => part.trim())
+          .filter(part => /[\u0900-\u097f]/u.test(part) && !/^[-\w ]+\s*=/.test(part))
+          .join(" ");
+      });
       if (next === text) break;
       text = next;
     }
     text = text
-      .replace(/<ref\b[^>]*>[\s\S]*?<\/ref\s*>/gi, "")
-      .replace(/<ref\b[^>]*\/>/gi, "")
       .replace(/<br\s*\/?\s*>/gi, "\n")
       .replace(/<\/?poem\b[^>]*>/gi, "\n")
-      .replace(/<\/?(?:div|p|span|small|big|center|blockquote|section|sup|sub|noinclude|includeonly)\b[^>]*>/gi, "\n")
+      .replace(/<\/?(?:div|p|span|small|big|center|blockquote|section|sup|sub|noinclude|includeonly|tr|td|table)\b[^>]*>/gi, "\n")
       .replace(/<[^>]*>/g, "")
       .replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, "$2")
       .replace(/\[\[([^\]]+)\]\]/g, "$1")
@@ -107,12 +123,15 @@
       .replace(/^\s*[*#;:]+\s*/gm, "")
       .replace(/&nbsp;|&#160;/gi, " ")
       .replace(/[ \t]+$/gm, "");
+    text = decodeHtmlEntities(text);
     const digits = "०१२३४५६७८९";
     return text.split(/\r?\n/)
       .map(line => line.trim())
-      .filter(line => line && /[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
-      .map(line => line.replace(/[0-9]/g, digit => digits[Number(digit)]))
-      .join("\n\n");
+      .map(line => !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
+        ? line.replace(/[0-9]/g, digit => digits[Number(digit)]) : "")
+      .join("\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
   }
 
   async function loadLocalWikisource(host) {
@@ -139,16 +158,19 @@
       host.replaceChildren(attribution, pre);
       host.dataset.loaded = "true";
     } catch (error) {
+      const title = host.dataset.sourceTitle || "";
+      const url = host.dataset.sourceUrl || "";
+      delete host.dataset.loading;
+      if (title) return loadApiWikisource(host);
       showMessage(host, "स्थानीयस्रोतपाठः लोड् न जातः। स्रोतं पश्यतु।");
       const link = document.createElement("a");
-      link.href = host.dataset.sourceUrl;
+      link.href = url;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "स्रोतः";
       const p = document.createElement("p");
       p.append(link);
       host.append(p);
-      host.dataset.loaded = "true";
     } finally {
       delete host.dataset.loading;
     }
@@ -180,7 +202,6 @@
       const p = document.createElement("p");
       p.append(link);
       host.append(p);
-      host.dataset.loaded = "true";
     } finally {
       delete host.dataset.loading;
     }
@@ -219,7 +240,6 @@
           p.append(makeEditionSourceLink(editionSource));
           host.append(p);
         }
-        host.dataset.loaded = "true";
         return;
       }
 
@@ -240,7 +260,6 @@
         source.append(makeEditionSourceLink(editionSource));
         host.append(source);
       }
-      host.dataset.loaded = "true";
     } finally {
       delete host.dataset.loading;
     }
@@ -256,8 +275,28 @@
     else if (remote) loadSource(remote);
   }
 
+  async function loadCompleteSanskritWork() {
+    const hosts = Array.from(document.querySelectorAll(
+      ".library-wikisource-local, .library-wikisource-api, .library-wikisource-loader"
+    ));
+    let next = 0;
+    const workerCount = Math.min(8, hosts.length);
+    await Promise.all(Array.from({ length: workerCount }, async () => {
+      while (next < hosts.length) {
+        const host = hosts[next++];
+        if (host.classList.contains("library-wikisource-local")) await loadLocalWikisource(host);
+        else if (host.classList.contains("library-wikisource-api")) await loadApiWikisource(host);
+        else await loadSource(host);
+      }
+    }));
+  }
+
   if (document.body.classList.contains("library-edition-page")) {
-    window.addEventListener("hashchange", loadCurrent);
-    if (window.location.hash) loadCurrent();
+    if (document.body.classList.contains("library-sanskrit-edition")) {
+      loadCompleteSanskritWork();
+    } else {
+      window.addEventListener("hashchange", loadCurrent);
+      if (window.location.hash) loadCurrent();
+    }
   }
 })();

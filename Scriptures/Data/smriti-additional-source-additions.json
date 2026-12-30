@@ -1,0 +1,35 @@
+{
+  "routes": {
+    "katyayana/sanskrit-text": {
+      "source": "Sanskrit Wikisource",
+      "sourceUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83",
+      "license": "CC BY-SA 4.0 / GFDL as displayed by the source page",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseNote": "Sanskrit Wikisource page footer displays CC BY-SA 4.0; the revision’s page history is linked for attribution.",
+      "coverage": "Pinned witness is the complete Wikisource page titled कात्यायनस्मृतिसारोद्धारः, with 80 topical headings and 970 numbered verse markers. The witness omits numbered verses 822, 845, and 884; it is a सारोद्धार/compilation witness and is not evidence that the full Kātyāyana corpus is recovered.",
+      "default": {
+        "file": "WikisourceSanskrit/0f9978de960f7931.txt",
+        "title": "कात्यायनस्मृतिसारोद्धारः",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83",
+        "sha256": "0f9978de960f7931c1e89cf8783fcc0be4f61e6f730653223c20fba3d27ce66c",
+        "sourcePageSha256": "0f9978de960f7931c1e89cf8783fcc0be4f61e6f730653223c20fba3d27ce66c",
+        "revisionId": 35158,
+        "sourceTimestamp": "2014-01-17T12:29:44Z",
+        "revisionUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83&oldid=35158",
+        "rawUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%95%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%A8%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83&oldid=35158&action=raw",
+        "sourceCoverage": "Pinned witness is the complete Wikisource page titled कात्यायनस्मृतिसारोद्धारः, with 80 topical headings and 970 numbered verse markers. The witness omits numbered verses 822, 845, and 884; it is a सारोद्धार/compilation witness and is not evidence that the full Kātyāyana corpus is recovered.",
+        "bytes": 269219,
+        "verseMarkers": 970,
+        "verseNumberGaps": [
+          822,
+          845,
+          884
+        ],
+        "topicHeadingCount": 80,
+        "sourceExtraction": "Pinned raw Wikisource revision 35158, page-content wikitext retained in source order; the site reader applies its standard wiki-markup cleanup.",
+        "sourceContributor": "Shubha"
+      },
+      "attribution": "Sanskrit Wikisource; page revision 35158 is attributed to contributor Shubha. The source link preserves the revision history."
+    }
+  }
+}

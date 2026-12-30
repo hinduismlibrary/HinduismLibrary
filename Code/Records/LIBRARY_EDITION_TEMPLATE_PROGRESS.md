@@ -195,3 +195,106 @@ This follow-up corrects the edition pages after the first review. It supersedes 
 - Final local build: 2,787 public files, 109 work pages, 334 edition routes, and 37,630 linked unit templates. The source manifest validates all file paths and pinned hashes.
 - Checks passed: the 109-work template validator; Advaita reader data and standardization; MMK and quotation checks; prepared shared chrome on 1,860 full pages; site integrity on 1,860 HTML documents, 120,776 local references, and 1,814 sitemap URLs; analytics consent; responsive docs release checks; and Pagefind indexing.
 - Browser smoke verified the Sanskrit source links and chapter selection before stopping at an unrelated legacy Manusmṛti quote-font assertion (the live 16px Merriweather styling differs from the advisory check’s 15px system-font expectation). The workflow treats that visual smoke step as non-blocking.
+
+## Continuous Sanskrit edition pages (in progress)
+
+- Sanskrit edition routes now open as a single continuous reading page. Available chapter sources are visible immediately and loaded automatically; the reader no longer requires a click for each chapter. The chapter contents list is hidden on these routes, while English edition navigation is unchanged.
+- Sanskrit text preserves source line breaks and stanza gaps, converts ASCII numerals to Devanāgarī, and keeps the source link with the displayed text. The reader stylesheet uses a single readable column and is scoped to Sanskrit edition pages.
+- The local Śrīdhara data can render complete Gītā, Bhāgavata, and Viṣṇu editions: 18 Gītā chapters / 700 commentary blocks, 335 Bhāgavata chapters / 11,230 commentary blocks, and 126 Viṣṇu chapters / 3,323 commentary blocks. These counts describe the repository records and are not an independent philological certification.
+- Source routes now support explicit two-level keys (`keyDepth: 2`) for editions divided into parts and chapters. Source-family audits are adding only records with exact source title, locator, revision, URL, and hash; they must not replace an existing witness with a conflicting record.
+- A fresh build and the 109-work template validator passed with 334 edition routes and 20,023 generated unit templates. Browser smoke exposed a CSS specificity conflict, which has been corrected; this environment lacks Chromium, so the browser check remains unverified locally and must pass in the PR workflow.
+- Sanskrit source coverage remains incomplete for some listed editions. Mahābhārata and Rāmāyaṇa still have Critical Edition source links but no locally published complete Sanskrit transcription. Their route is one page and does not fabricate text.
+
+## Verified full-page Sanskrit source additions
+
+- The reader uses one continuous page per Sanskrit edition. All source-backed chapter pages load on that page, and the contents links scroll to their named locations. The source formatter preserves verse line breaks and blank stanza spacing.
+- Added four complete Purāṇa source routes: Vāyu (111 chapters), Varāha (218), Matsya (291), and Devībhāgavata (318). Sanskrit source outlines remain separate from any English translation outline when chapter counts differ.
+- Added Smṛti source routes for Vyāsa (4 chapters), Gautama (29), Yama (78-verse witness), Vasiṣṭha (21), Dakṣa (7), Śātātapa (6), Śaṅkha (18), Bṛhaspati (81-verse witness), Kāśyapa (16-verse witness), Viṣṇu (99 of 100 numbered chapters; no distinct chapter 74 witness found), Parāśara (12), Nārada (22 named source units), and Yājñavalkya (43 named prakaraṇas; the corrupt Dāna page is excluded). Three Mitākṣarā chapters are mapped to Yājñavalkya’s Vijñāneśvara commentary route.
+- Added Kaṭha Śaṅkara-bhāṣya (six vallīs), Taittirīya Śaṅkara-bhāṣya (three vallīs), Gītā Rāmānuja-bhāṣya (18 chapters), and Brahma Sūtra Bhāmatī (four adhyāyas). The catalog now includes the Taittirīya Śaṅkara route.
+- These additions comprise 22 source routes and 1,236 pinned page records. Each record includes its source page, revision, URL, and SHA-256; the generated-reader check confirms every staged page record appears in the corresponding one-page route.
+- Full build and template validation passed for 109 work pages, 336 edition pages, and 21,241 linked content units. Python syntax, JavaScript syntax, and whitespace checks passed. The updated branch still needs its pull-request browser workflow before merge.
+- Coverage remains incomplete for several catalogued commentaries and source witnesses. Viṣṇu Smṛti chapter 74 is absent; Yājñavalkya verses 1.198–1.216 are unavailable because the source page is corrupt. BORI’s Mahābhārata Critical Edition has an explicit copyright notice and no open reuse grant found, so its Sanskrit remains link-only. The Rāmāyaṇa GRETIL source’s CC BY-NC-SA terms and attribution are under review before any local copy is published.
+
+## Current coverage snapshot — 2026-12-30
+
+This snapshot supersedes earlier totals in this log. The prepared release build contains 109 library work pages, 336 edition routes, and 27,314 linked reading units. Across the merged source manifest, 73 Sanskrit edition routes contain 8,057 pinned source records (page files plus whole-text witnesses). The route table below records every source-backed edition currently in the build.
+
+Release checks passed: the source/template validator (109 works / 336 editions / 27,314 units); Advaita reader validation (30 works / 5,890 units / 105,714 gloss rows); MMK validation (448 verse pages); quote alignment (8 documents / 716 blocks); shared chrome (1,862 full HTML pages); site integrity (1,862 documents / 92,127 local references / 1,816 sitemap URLs); analytics consent; responsive edition checks (6 routes); and Pagefind (44 pages / 100,639 words). The site build includes the entity-decoding fix and verified nested source mappings for all eight Purāṇa routes in that batch.
+
+Known source limits: the home page’s requested “every bhāṣya” claim exceeds current verified coverage. The 41-name Smṛti catalog has 18 Sanskrit source routes, several of which are short or partial witnesses. The two newly indexed Gītā commentaries preserve only commentary blocks present in the GRETIL source. Agni chapter 369 is omitted because both available Wikisource revisions duplicate chapter 368; Brahmavaivarta chapter 7 has a blank source page (275/276 substantive chapters); Liṅga chapter 32 duplicates chapter 31 (162/163); the Mahābhārata Critical Edition remains link-only because no open reuse grant was verified. The Rāmāyaṇa route uses the Baroda Critical Edition transcription (606 sargas).
+
+| Sanskrit edition route | Pinned records | Recorded source coverage |
+|---|---:|---|
+| `agni-purana/sanskrit-text` | 382 | The source index revision 402899 lists chapters 1–383. Chapters 368 and 369 point to identical 7,671-byte Wikitext (SHA-256 3a88a17ef3592… |
+| `aitareya-upanisad/sanskrit-text` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `aitareya-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `angiras/sanskrit-text` | 13 | Complete GRETIL TEI witness: pūrvāṅgirasam plus uttarāṅgirasam with 12 numbered adhyāyas and the terminal āṅgirasasmṛti colophon. Source… |
+| `apastamba/sanskrit-text` | 22 | Devanāgarī transcription of the Āpastamba Dharmasūtra on the pinned Sanskrit Wikisource revision: two adhyāyas, each with eleven paṭalas… |
+| `baudhayana/sanskrit-text` | 4 | Complete Devanāgarī base-text witness of the Baudhāyana Dharmasūtra on the pinned Wikisource revision. Source numbering runs through Praś… |
+| `bhagavad-gita/sanskrit-text` | 18 | Pinned source mapping; no separate coverage note in the manifest. |
+| `bhagavad-gita/sanskrit-with-baladeva-vidyabhusana-bhashya` | 18 | 18 chapter pages, 1–18. Only Baladeva Vidyābhūṣaṇa commentary blocks are present on this route. GRETIL source-marked absent commentary an… |
+| `bhagavad-gita/sanskrit-with-ramanuja-bhashya` | 18 | All 18 chapter pages of the Bhagavad Gītā Rāmānuja-bhāṣya source family are mapped. Original source numbering is preserved, including com… |
+| `bhagavad-gita/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `bhagavad-gita/sanskrit-with-visvanatha-cakravartin-bhashya` | 18 | 18 chapter pages, 1–18. Only Viśvanātha Cakravartin commentary blocks are present on this route. GRETIL source-marked absent commentary a… |
+| `bhagavad-gita/sanskrit-with-yamuna-bhashya` | 1 | Complete 32-verse Gītārthasaṅgraha attributed on the page to Yāmuna; closes with verse 32 and the text colophon. |
+| `bhagavata-purana/sanskrit-text` | 335 | Pinned source mapping; no separate coverage note in the manifest. |
+| `bhavisya-purana/sanskrit-text` | 585 | Complete source-indexed Wikisource witness: 585 chapter text records are mapped from 9 division indexes. No chapter text was inferred or… |
+| `brahma-purana/sanskrit-text` | 246 | Index revision 328612 lists 1–246; every linked chapter page revision was obtained, with no numbering gap, redirect, or empty Devanāgarī… |
+| `brahma-sutras/sanskrit-text` | 20 | Pinned source mapping; no separate coverage note in the manifest. |
+| `brahma-sutras/sanskrit-with-ramanuja-bhashya` | 2 | Complete source volumes 1 and 2, pinned separately and rendered together on one page. |
+| `brahma-sutras/sanskrit-with-shankara-bhashya` | 4 | Pinned source mapping; no separate coverage note in the manifest. |
+| `brahma-sutras/sanskrit-with-vachaspati-misra-bhashya` | 4 | Four complete Bhāmatī chapter source pages map to the four linked Adhyāya headings; no chapter file is mapped to an individual Pāda or ad… |
+| `brahmanda-purana/sanskrit-text` | 156 | Complete source-indexed Wikisource witness: 156 chapter text records are mapped from 4 division indexes. No chapter text was inferred or… |
+| `brahmavaivarta-purana/sanskrit-text` | 275 | Partial source-indexed witness: 275 substantive chapter pages are pinned; 1 source-indexed chapter is excluded because its page is blank… |
+| `brhadaranyaka-upanisad/sanskrit-text` | 7 | Pinned source mapping; no separate coverage note in the manifest. |
+| `brhadaranyaka-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `brhaspati/sanskrit-text` | 1 | 81-verse short witness with an explicit completion colophon; not the larger surviving Vyavahāra-kāṇḍa corpus. This route is one short ext… |
+| `chandogya-upanisad/sanskrit-text` | 8 | Pinned source mapping; no separate coverage note in the manifest. |
+| `chandogya-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `daksa/sanskrit-text` | 7 | 7 chapters; ends with an explicit Dākṣa-saṃhitā completion colophon. Reader mapping: 7 chapter sections extracted verbatim at the explici… |
+| `devibhagavata-purana/sanskrit-text` | 318 | Complete Sanskrit text: 318 numbered chapters across 12 Skandhas; five Māhātmya pages are a separate text and excluded. |
+| `garuda-purana/sanskrit-text` | 318 | Complete source-indexed Wikisource witness: 318 chapter text records are mapped from 3 division indexes. No chapter text was inferred or… |
+| `gautama/sanskrit-text` | 29 | 29 chapters; source labels the work Gautama-saṃhitā / Gautamīya-dharmaśāstra and closes with a chapter-29 colophon. Classification as a S… |
+| `isa-upanisad/sanskrit-text` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `isa-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `kasyapa/sanskrit-text` | 1 | 16-verse short witness with explicit completion colophon; not evidence of a larger complete Kāśyapa corpus. This route is one short extan… |
+| `katha-upanisad/sanskrit-text` | 8 | Pinned source mapping; no separate coverage note in the manifest. |
+| `katha-upanisad/sanskrit-with-shankara-bhashya` | 6 | Six vallī passages extracted verbatim by source headings from one complete Kaṭha Upaniṣad Śaṅkara-bhāṣya page; mapped to matching adhyāya… |
+| `katyayana/sanskrit-text` | 1 | Pinned witness is the complete Wikisource page titled कात्यायनस्मृतिसारोद्धारः, with 80 topical headings and 970 numbered verse markers.… |
+| `kausitaki-upanisad/sanskrit-text` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `kena-upanisad/sanskrit-text` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `kena-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `kurma-purana/sanskrit-text` | 99 | Complete source-indexed Wikisource witness: 99 chapter text records are mapped from 2 division indexes. No chapter text was inferred or r… |
+| `linga-purana/sanskrit-text` | 162 | Partial source-indexed witness: 162 substantive chapter pages are pinned; 1 source-indexed chapter is excluded because its page is blank… |
+| `maitrayaniya-upanisad/sanskrit-text` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `mandukya-upanisad/sanskrit-text` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `mandukya-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `manu/sanskrit-text` | 13 | Pinned source mapping; no separate coverage note in the manifest. |
+| `markandeya-purana/sanskrit-text` | 135 | Pinned source mapping; no separate coverage note in the manifest. |
+| `matsya-purana/sanskrit-text` | 291 | Complete Sanskrit text: numbered chapters 1–291. The Sanskrit reader derives its chapter links from the pinned source-page sequence; the… |
+| `mundaka-upanisad/sanskrit-text` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `mundaka-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `narada/sanskrit-text` | 22 | 22 source text pages: three Mātṛkā texts and all 19 distinct titled units listed under the Wikisource व्यवहारपदानि index. Page labels and… |
+| `naradiya-purana/sanskrit-text` | 207 | Complete source-indexed Wikisource witness: 207 chapter text records are mapped from 2 division indexes. No chapter text was inferred or… |
+| `padma-purana/sanskrit-text` | 693 | All seven canonical khaṇḍa indexes and every numbered chapter revision were verified; counts 82, 125, 62, 26, 117, 255, 26 (693 total). R… |
+| `parasara/sanskrit-text` | 12 | Devanāgarī source transcription of all 12 Parāśarasmṛti adhyāya pages on Sanskrit Wikisource. Each chapter begins with its corresponding… |
+| `prasna-upanisad/sanskrit-text` | 6 | Pinned source mapping; no separate coverage note in the manifest. |
+| `prasna-upanisad/sanskrit-with-shankara-bhashya` | 1 | Pinned source mapping; no separate coverage note in the manifest. |
+| `ramayana/sanskrit-text` | 606 | All 7 kāṇḍas and 606 sargas verified from TEI identifiers; counts per kāṇḍa: 76, 111, 71, 66, 66, 116, 100. All numbered verse groups are… |
+| `sankha/sanskrit-text` | 18 | 18 chapters; source itself equates Śaṅkha Smṛti and Śaṅkha Saṃhitā and closes at chapter 18. Reader mapping: 18 chapter sections extracte… |
+| `satatapa/sanskrit-text` | 6 | 6 chapters; ends with a named Śātātapīya text colophon. Reader mapping: 6 chapter sections extracted verbatim at the explicit Devanāgarī… |
+| `siva-purana/sanskrit-text` | 457 | 457 chapters mapped from the seven Saṃhitā indexes and the five Rudra-khaṇḍa and two Vāyavīya-bhāga child indexes. The index misspells th… |
+| `skanda-purana/sanskrit-text` | 1755 | Complete source-indexed Wikisource witness: 1755 chapter text records are mapped from 25 division indexes plus 19 source-published Ambikā… |
+| `svetasvatara-upanisad/sanskrit-text` | 6 | Pinned source mapping; no separate coverage note in the manifest. |
+| `taittiriya-upanisad/sanskrit-text` | 3 | Pinned source mapping; no separate coverage note in the manifest. |
+| `taittiriya-upanisad/sanskrit-with-shankara-bhashya` | 3 | All three Taittirīya vallī sections extracted verbatim by source headings from the Sanskrit Śaṅkara-bhāṣya page and mapped to the catalog… |
+| `vamana-purana/sanskrit-text` | 96 | 96 sequential chapter pages listed by the Sanskrit Wikisource root index, through अध्यायः ९६. The root index has one typo in the chapter-… |
+| `varaha-purana/sanskrit-text` | 218 | Sanskrit Wikisource chapter titles run continuously from अध्यायः १ through अध्यायः २१८; route keys are mapped 1–218 in source order. |
+| `vasistha/sanskrit-text` | 21 | 21 chapters; ends with “Vasiṣṭha-saṃhitā complete”. Reader mapping: 21 chapter sections extracted verbatim at the explicit Devanāgarī cha… |
+| `vayu-purana/sanskrit-text` | 111 | Pūrvārdha chapters 1–61 and Uttarārdha chapters 1–50; all 111 numbered chapters mapped. |
+| `visnu-purana/sanskrit-text` | 126 | Pinned source mapping; no separate coverage note in the manifest. |
+| `visnu/sanskrit-text` | 99 | Devanāgarī source transcription for the Viṣṇusmṛti, chapter pages from Sanskrit Wikisource; this is a source transcription, not a critica… |
+| `vyasa/sanskrit-text` | 4 | 4 chapters; chapter 4 ends at 4.71 with an explicit Vedavyāsa Dharmaśāstra colophon. Reader mapping: 4 chapter sections extracted verbati… |
+| `yajnavalkya/sanskrit-text` | 43 | 43 verified text pages mapped under the three Adhyāyas in the order of their Wikisource contents indices. The Dāna page is excluded becau… |
+| `yajnavalkya/sanskrit-with-vijnanesvara-bhashya` | 3 | Mitākṣarā commentary, Sadācāra/Ācāra chapter; source begins with invocation and ends with chapter colophon.; Mitākṣarā commentary, Vyavah… |
+| `yama/sanskrit-text` | 1 | 78-verse short witness; ends with an explicit Yama-dharmaśāstra colophon. This is the 78-verse form, not a universal/complete Yama corpus. |
