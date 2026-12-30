@@ -407,12 +407,12 @@ def main():
                         if local_sources.count():
                             assert local_sources.count() == expected_units, (route, "critical-edition chapter sources do not match the contents")
                             page.wait_for_function("""() => [...document.querySelectorAll('.library-wikisource-local')].slice(0, 1).every(host =>
-                                host.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim())""", timeout=30000)
-                            loaded = page.evaluate("""() => [...document.querySelectorAll('.library-wikisource-local pre.library-sanskrit-text')]
-                                .slice(0, 1).map(node => node.textContent || '')""")
+                                host.dataset.loaded === 'true' && !!window.__librarySourceText(host))""", timeout=30000)
+                            loaded = page.evaluate("""() => [...document.querySelectorAll('.library-wikisource-local')]
+                                .slice(0, 1).map(host => window.__librarySourceText(host))""")
                             assert len(loaded) == 1 and all(loaded), (route, "critical-edition Sanskrit chapter did not load")
                             assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
-                            background = page.locator(".library-wikisource-local pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
+                            background = page.locator(".library-wikisource-local").first.evaluate("node => getComputedStyle(window.__librarySourceNode(node)).backgroundColor")
                             page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
                             assert uses_page_surface(background, page_background), (route, "Sanskrit text background differs from the page", background, page_background)
                         elif page.locator(".library-critical-edition-loader").count():
