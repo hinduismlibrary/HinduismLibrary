@@ -419,9 +419,9 @@ def main():
                             critical_sources = page.locator(".library-critical-edition-loader")
                             assert critical_sources.count() == expected_units, (route, "critical-edition chapter sources do not match the contents")
                             page.wait_for_function("""() => [...document.querySelectorAll('.library-critical-edition-loader')].slice(0, 1).every(host =>
-                                host.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim())""", timeout=45000)
-                            loaded = page.evaluate("""() => [...document.querySelectorAll('.library-critical-edition-loader pre.library-sanskrit-text')]
-                                .slice(0, 1).map(node => node.textContent || '')""")
+                                host.dataset.loaded === 'true' && !!window.__librarySourceText(host))""", timeout=45000)
+                            loaded = page.evaluate("""() => [...document.querySelectorAll('.library-critical-edition-loader')]
+                                .slice(0, 1).map(host => window.__librarySourceText(host))""")
                             assert len(loaded) == 1 and all(loaded), (route, "critical-edition Sanskrit chapter did not load")
                             assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
                             if route.endswith("/mahabharata/sanskrit-text/"):
@@ -429,7 +429,7 @@ def main():
                                 urls = critical_sources.evaluate_all("nodes => nodes.slice(0, 8).map(node => node.dataset.sourceUrl)")
                                 assert keys == [f"1.{number}" for number in range(1, 9)], (route, "critical-edition chapter numbering does not follow the contents", keys)
                                 assert all(url.endswith("/MBh01.txt") for url in urls), (route, "critical-edition parva source mapping is incorrect", urls)
-                            background = page.locator(".library-critical-edition-loader pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
+                            background = critical_sources.first.evaluate("node => getComputedStyle(window.__librarySourceNode(node)).backgroundColor")
                             page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
                             assert uses_page_surface(background, page_background), (route, "Sanskrit text background differs from the page", background, page_background)
                         else:
