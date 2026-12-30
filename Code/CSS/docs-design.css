@@ -35,7 +35,7 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) :is(.hp-home-title,.hp-section-title) {border:0!important;}
 /* Keep source quotations bold and retain the serif translation contrast. */
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) #source-content .scripture-quote-pair > :is(p.translation,blockquote) {
-  font:700 16px/1.5 "Merriweather",Georgia,serif!important;
+  font:700 15px/1.5 "Merriweather",Georgia,serif!important;
 }
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) #source-content .scripture-quote-pair > p.translation * {
   font-family:"Merriweather",Georgia,serif!important;

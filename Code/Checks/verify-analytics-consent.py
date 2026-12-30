@@ -2,12 +2,16 @@
 """Exercise opt-in analytics without sending data to Google."""
 import functools
 import http.server
+import os
 import shutil
 import threading
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+from site_seo import base_path_for
 
 SITE = Path("site").resolve()
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/home")
+BASE_PATH = base_path_for(REPOSITORY)
 class Handler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *args):
         pass
@@ -16,12 +20,19 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Handler
     # Serve the deployed project prefix just as GitHub Pages does.
     class ProjectHandler(Handler):
         def translate_path(self, path):
-            if path.split("?", 1)[0].startswith("/advaita/"):
-                path = "/site/" + path[len("/advaita/"):]
+            request_path = path.split("?", 1)[0]
+            if BASE_PATH:
+                prefix = BASE_PATH + "/"
+                if request_path == BASE_PATH:
+                    path = "/site/"
+                elif request_path.startswith(prefix):
+                    path = "/site/" + request_path[len(prefix):]
+            else:
+                path = "/site/" + request_path.lstrip("/")
             return super().translate_path(path)
     server.RequestHandlerClass = functools.partial(ProjectHandler, directory=str(SITE.parent))
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    base = f"http://127.0.0.1:{server.server_port}/advaita/"
+    base = f"http://127.0.0.1:{server.server_port}{BASE_PATH}/"
     with sync_playwright() as p:
         system_chromium = shutil.which("chromium")
         browser = p.chromium.launch(executable_path=system_chromium) if system_chromium else p.chromium.launch()
@@ -32,8 +43,6 @@ with http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Handler
         def setup_context():
             context = browser.new_context(viewport={"width":390,"height":844})
             context.route("https://www.googletagmanager.com/**", intercept)
-            # The source uses absolute production URLs for the analytics asset.
-            context.route("https://hinduismlibrary.github.io/advaita/assets/js/analytics-consent.js*", lambda route: route.fulfill(status=200, content_type="application/javascript", body=(SITE/"assets/js/analytics-consent.js").read_text()))
             return context
 
         reject_context = setup_context()

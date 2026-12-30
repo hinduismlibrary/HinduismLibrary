@@ -43,12 +43,14 @@ jobs:
   browser-check:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      PAGES_REPOSITORY: hinduismlibrary/home
     steps:
       - uses: actions/checkout@v4
       - name: Assemble single-source website
         run: python3 Code/build_site.py
       - name: Prepare site for local preview
-        run: python3 tools/scripts/site-checks/prepare-site-deploy.py
+        run: python3 tools/scripts/site-checks/prepare-site-deploy.py --repository "$PAGES_REPOSITORY"
       - name: Install browser
         run: |
           python3 -m pip install --quiet playwright

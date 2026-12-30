@@ -475,6 +475,10 @@ body.article-standard-page .sitebar .brand::before,
 body.article-tool-page .sitebar .brand::before {
   content: "Vivekadrishti";
 }
+body.article-standard-page .sitebar .brand.vd-reader-brand-labeled::before,
+body.article-tool-page .sitebar .brand.vd-reader-brand-labeled::before {
+  content: none;
+}
 
 html body.article-standard-page #source-content :is(
 [lang$="-Deva"], [lang*="-Deva-"], .devanagari-hidden-text,

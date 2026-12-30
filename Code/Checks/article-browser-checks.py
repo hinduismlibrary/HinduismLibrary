@@ -3,13 +3,20 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import os
 import json
+import sys
 import tempfile
 import threading
 
 from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "Code" / "Checks"))
+from site_seo import base_path_for
+
+REPOSITORY = os.environ.get("PAGES_REPOSITORY", "hinduismlibrary/home")
+BASE_PATH = base_path_for(REPOSITORY)
 OUT = ROOT / "article-review-output"
 OUT.mkdir(exist_ok=True)
 
@@ -88,10 +95,15 @@ def main():
     articles = json.loads((ROOT / "tools/article-content-audit.json").read_text())
     report = []
     with tempfile.TemporaryDirectory() as directory:
-        (Path(directory) / "advaita").symlink_to(ROOT / "site", target_is_directory=True)
+        project_name = BASE_PATH.lstrip("/")
+        if project_name:
+            (Path(directory) / project_name).symlink_to(ROOT / "site", target_is_directory=True)
+        else:
+            for entry in (ROOT / "site").iterdir():
+                (Path(directory) / entry.name).symlink_to(entry, target_is_directory=entry.is_dir())
         server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=directory))
         threading.Thread(target=server.serve_forever, daemon=True).start()
-        base = f"http://127.0.0.1:{server.server_port}/advaita/"
+        base = f"http://127.0.0.1:{server.server_port}{BASE_PATH}/"
         try:
             with sync_playwright() as p:
                 browser = p.chromium.launch()

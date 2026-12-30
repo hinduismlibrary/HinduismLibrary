@@ -3,15 +3,23 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import os
 import json
 import shutil
 import tempfile
 import threading
 from playwright.sync_api import sync_playwright
+from site_seo import base_path_for
 
 ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "visual-smoke-output"
 OUT.mkdir(exist_ok=True)
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/home")
+BASE_PATH = base_path_for(REPOSITORY)
+
+
+def project_path(path: str) -> str:
+    return f"{BASE_PATH}{path}" if BASE_PATH else path
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_args):
@@ -112,10 +120,16 @@ def assert_in_flow_contents(page, route: str, viewport: int) -> None:
 
 def main():
     with tempfile.TemporaryDirectory() as tmp:
-        (Path(tmp) / "advaita").symlink_to(ROOT / "site", target_is_directory=True)
-        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=tmp))
+        if BASE_PATH:
+            mount = Path(tmp) / BASE_PATH.lstrip("/")
+            mount.parent.mkdir(parents=True, exist_ok=True)
+            mount.symlink_to(ROOT / "site", target_is_directory=True)
+            server_root = tmp
+        else:
+            server_root = str(ROOT / "site")
+        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=server_root))
         threading.Thread(target=server.serve_forever, daemon=True).start()
-        base = f"http://127.0.0.1:{server.server_port}/advaita/"
+        base = f"http://127.0.0.1:{server.server_port}{project_path('/')}"
         report = []
         try:
             with sync_playwright() as playwright:
@@ -151,14 +165,14 @@ def main():
                         assert hidden_groups.evaluate_all("nodes => nodes.every(node => node.hidden && getComputedStyle(node).display === 'none')")
                         advaita_home_link = page.locator("#advaita .hp-link-list a")
                         assert advaita_home_link.count() == 1
-                        assert advaita_home_link.get_attribute("href") == "/advaita/pages/advaita-treatises-and-stotrams/"
+                        assert advaita_home_link.get_attribute("href") == project_path("/pages/advaita-treatises-and-stotrams/")
                         assert advaita_home_link.text_content().strip() == "Advaita treatises and stotrams"
                         assert page.locator(".hp-home-index").count() == 0
                         assert page.locator(".hp-home-intro").count() == 0
                         assert page.locator(".library-note").inner_text().strip() == "Every text on this website has every bhāṣya in Sanskrit and English. This is the first website of its kind, and the first website to offer books in English that have never been translated before, using advanced AI models."
                         assert page.locator(".library-catalog-note, .library-source-links, .hp-link-desc").count() == 0
-                        assert page.locator(".hp-home a[href='/advaita/articles/scripture/']").count() == 0
-                        assert page.locator(".hp-home a[href='/advaita/pages/indology/']").count() == 1
+                        assert page.locator(f".hp-home a[href='{project_path('/articles/scripture/')}']").count() == 0
+                        assert page.locator(f".hp-home a[href='{project_path('/pages/indology/')}']").count() == 1
                         assert page.locator("#buddhism .hp-section-title").inner_text().strip() == "Buddhism"
                         assert page.locator("#buddhism .hp-link-list li").count() == 1
                         assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
@@ -167,7 +181,7 @@ def main():
                         assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Gītā"]
                         assert page.locator("#puranas .catalog-purana-list li").count() == 20
                         assert page.locator("#smritis .catalog-smriti-list li").count() == 41
-                        assert page.locator("#puranas a[href='/advaita/pages/library-work/bhavisya-purana/']").count() == 1
+                        assert page.locator(f"#puranas a[href='{project_path('/pages/library-work/bhavisya-purana/')}']").count() == 1
                         assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                         gap = page.locator("#itihasa .hp-section-title").evaluate("el => el.getBoundingClientRect().top - document.querySelector('#upanishads .catalog-upanishad-list').getBoundingClientRect().bottom")
                         assert 0 <= gap <= 44, gap
@@ -178,9 +192,9 @@ def main():
                         assert page.locator(".hp-home a:visible").count() == 78
                         assert page.locator("#puranas .catalog-purana-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert page.locator("#smritis .catalog-smriti-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
-                        assert home_links[0] == "/advaita/articles/varna-vicara/", home_links
+                        assert home_links[0] == project_path("/articles/varna-vicara/"), home_links
                         assert page.locator("#documents").count() == 1
-                        assert page.locator("#dharma a[href='/advaita/articles/bhavisya-purana-addresses-varna-system/']").count() == 0
+                        assert page.locator(f"#dharma a[href='{project_path('/articles/bhavisya-purana-addresses-varna-system/')}']").count() == 0
                         assert page.locator("body.library-catalog-home").count() == 1
                     if route == "pages/advaita-treatises-and-stotrams/":
                         assert page.get_by_role("heading", name="Advaita treatises and stotrams", level=1).count() == 1
