@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -278,10 +278,16 @@ def verify_gita_reader_rendering() -> list[str]:
             if any(re.search(r"[A-Za-z]", label) for label in labels):
                 errors.append(f"Gītā {route_id} Sanskrit contents contain Latin-script text")
             chapter_hrefs = unit_href_pattern.findall(contents_html)
-            expected_hrefs = [
-                f"/advaita/pages/library-work/bhagavad-gita/chapters/chapter-{number}/"
-                for number in range(1, 19)
-            ]
+            commentary_id = (
+                route_id.removeprefix("sanskrit-with-").removesuffix("-bhashya")
+                if route_id.startswith("sanskrit-with-") else ""
+            )
+            chapter_prefix = (
+                f"/advaita/pages/library-work/bhagavad-gita/{route_id}/chapters"
+                if commentary_id and _gita_commentary_has_local_chapters(commentary_id)
+                else "/advaita/pages/library-work/bhagavad-gita/chapters"
+            )
+            expected_hrefs = [f"{chapter_prefix}/chapter-{number}/" for number in range(1, 19)]
             if chapter_hrefs != expected_hrefs:
                 errors.append(f"Gītā {route_id} chapter links do not point to their matching local chapter pages")
             if any(marker in html for marker in (
@@ -291,9 +297,10 @@ def verify_gita_reader_rendering() -> list[str]:
                 errors.append(f"Gītā {route_id} contents page contains Sanskrit text below the chapter list")
             if 'lang="sa-Deva">भगवद्गीता — विषयसूची</h1>' not in html:
                 errors.append(f"Gītā {route_id} does not use the shared Sanskrit contents title")
-            if shared_sanskrit_body and body_html != shared_sanskrit_body:
+            body_signature = re.sub(r'href="[^"]+"', 'href="__chapter__"', body_html)
+            if shared_sanskrit_body and body_signature != shared_sanskrit_body:
                 errors.append(f"Gītā {route_id} is not identical to the other Sanskrit contents pages")
-            shared_sanskrit_body = body_html
+            shared_sanskrit_body = body_signature
         else:
             targets = anchor_pattern.findall(html)
             if targets != english_targets:
@@ -328,6 +335,60 @@ def verify_gita_reader_rendering() -> list[str]:
             errors.append(f"Gītā Sanskrit chapter {number} has no working contents link")
     if chapter_verse_total != 701:
         errors.append(f"Gītā Sanskrit chapter pages should contain all 701 verses; found {chapter_verse_total}")
+
+    supported_commentaries = [
+        str(commentary["id"])
+        for commentary in gita.get("commentaries", [])
+        if _gita_commentary_has_local_chapters(str(commentary["id"]))
+    ]
+    marker_pattern = re.compile(r"॥\s*([०-९0-9]+)\s*[.-]\s*([०-९0-9]+)\s*॥")
+    digit_map = str.maketrans("०१२३४५६७८९", "0123456789")
+    for commentary_id in supported_commentaries:
+        edition_id = f"sanskrit-with-{commentary_id}-bhashya"
+        expected_edition_title = next(
+            f"भगवद्गीता — {commentary['sanskritTitleDeva']}"
+            for commentary in gita.get("commentaries", [])
+            if str(commentary["id"]) == commentary_id
+        )
+        for number in range(1, 19):
+            chapter_file = root / edition_id / "chapters" / f"chapter-{number}" / "index.html"
+            if not chapter_file.is_file():
+                errors.append(f"Gītā {edition_id} chapter page is missing: {number}")
+                continue
+            chapter_html = chapter_file.read_text(encoding="utf-8")
+            if f'<h1 class="hp-home-title" lang="sa-Deva">{expected_edition_title}</h1>' not in chapter_html:
+                errors.append(f"Gītā {edition_id} chapter {number} has the wrong Devanāgarī edition title")
+            expected_heading = f'<h2 class="library-gita-chapter-title" lang="sa-Deva">अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}</h2>'
+            if expected_heading not in chapter_html:
+                errors.append(f"Gītā {edition_id} chapter {number} has the wrong Devanāgarī chapter heading")
+            if f'href="/advaita/pages/library-work/bhagavad-gita/{edition_id}/"' not in chapter_html:
+                errors.append(f"Gītā {edition_id} chapter {number} has no edition-specific contents link")
+            root_blocks = re.findall(
+                r'<p class="library-sanskrit-text library-gita-root-verse" lang="sa-Deva">(.*?)</p>',
+                chapter_html,
+                flags=re.DOTALL,
+            )
+            root_text = unescape("\n".join(re.sub(r"<[^>]+>", "", block) for block in root_blocks))
+            actual_labels = [
+                f"{chapter.translate(digit_map)}.{verse.translate(digit_map)}"
+                for chapter, verse in marker_pattern.findall(root_text)
+            ]
+            expected_labels = [_gita_verse_number(verse) for verse in _gita_chapter_verses(number)]
+            if actual_labels != expected_labels:
+                errors.append(
+                    f"Gītā {edition_id} chapter {number} root verses do not match the complete ordered Sanskrit chapter"
+                )
+            pairs = re.findall(
+                r'<div class="library-gita-commentary-pair">(.*?)</div>',
+                chapter_html,
+                flags=re.DOTALL,
+            )
+            for pair in pairs:
+                root_position = pair.find("library-gita-root-verse")
+                commentary_position = pair.find("library-gita-bhashya")
+                if root_position < 0 or (commentary_position >= 0 and commentary_position < root_position):
+                    errors.append(f"Gītā {edition_id} chapter {number} has a commentary block out of verse order")
+                    break
 
     shankara_one_intro, shankara_one_verses, _ = _gita_shankara_chapter(1)
     _, shankara_thirteen_verses, _ = _gita_shankara_chapter(13)

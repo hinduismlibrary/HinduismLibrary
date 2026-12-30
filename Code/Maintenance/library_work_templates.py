@@ -1517,7 +1517,9 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 else:
                     intro, verses, groups = _gita_shankara_chapter(number)
                     blocks = _gita_grouped_commentary_html(verses, list(groups))
-                    if intro:
+                    # Śaṅkara's chapter-one prefatory discussion is not a verse bhāṣya.
+                    # Keep standalone chapter pages in the verse-then-commentary rhythm.
+                    if intro and chapter is None:
                         blocks = _sanskrit_block(
                             intro,
                             class_name="library-sanskrit-text library-gita-bhashya",
@@ -1571,6 +1573,37 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
         return blocks
 
     return ""
+
+
+@lru_cache(maxsize=32)
+def _gita_commentary_has_local_chapters(commentary_id: str) -> bool:
+    """Return whether all 18 chapter pages have pinned Sanskrit for this bhāṣya."""
+    catalog = _read_json(str(CATALOG))
+    work = next(
+        (item for item in catalog.get("works", []) if item.get("id") == "bhagavad-gita"),
+        None,
+    )
+    if not work:
+        return False
+    commentary = next(
+        (item for item in work.get("commentaries", []) if item.get("id") == commentary_id),
+        None,
+    )
+    if not commentary:
+        return False
+    edition = {
+        "id": "sanskrit-with-" + _slug(commentary_id) + "-bhashya",
+        "kind": "sanskrit-bhashya",
+        "commentary": commentary,
+    }
+    chapter_content = [
+        _local_sanskrit_content(work, edition, f"Chapter {chapter}", f"chapter-{chapter:02d}")
+        for chapter in range(1, 19)
+    ]
+    return (
+        all(content and "library-gita-root-verse" in content for content in chapter_content)
+        and any("library-gita-bhashya" in content for content in chapter_content)
+    )
 
 
 def _local_sanskrit_source(work: dict, edition: dict) -> str:
@@ -1841,13 +1874,22 @@ def _outline_chapter_count(outline: dict) -> int:
     return sum(division_count(division) for division in outline.get("divisions", []))
 
 
-def _gita_sanskrit_contents_page(canonical: str) -> str:
-    """Render the same contents-only page for every Sanskrit Gītā edition."""
+def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
+    """Render the same contents list, routed to each sourced edition's chapters."""
     chapter_items: list[str] = []
+    commentary_id = (edition.get("commentary") or {}).get("id", "")
+    has_commentary_chapters = (
+        edition.get("kind") == "sanskrit-bhashya"
+        and _gita_commentary_has_local_chapters(commentary_id)
+    )
+    chapter_route = (
+        f"{BASE}/bhagavad-gita/{edition['id']}/chapters"
+        if has_commentary_chapters else f"{BASE}/bhagavad-gita/chapters"
+    )
     for number in range(1, 19):
         chapter_title = _gita_sanskrit_chapter_title(number)
         chapter_label = f"अध्यायः {_deva_number(number)} — {chapter_title}"
-        chapter_href = f"{BASE}/bhagavad-gita/chapters/chapter-{number}/"
+        chapter_href = f"{chapter_route}/chapter-{number}/"
         chapter_items.append(
             f'<li><a class="library-unit-link" lang="sa-Deva" href="{chapter_href}">'
             f'{escape(chapter_label)}</a></li>'
@@ -1880,19 +1922,50 @@ def _gita_sanskrit_contents_page(canonical: str) -> str:
 '''
 
 
-def _gita_sanskrit_chapter_page(chapter: int, canonical: str) -> str:
-    """Render one complete Sanskrit Gītā chapter in the library page style."""
-    verses = _gita_chapter_verses(chapter)
-    if not verses:
-        raise RuntimeError(f"Gītā chapter {chapter} has no Sanskrit verses to render")
+def _gita_sanskrit_chapter_page(
+    chapter: int,
+    canonical: str,
+    edition: dict | None = None,
+    work: dict | None = None,
+) -> str:
+    """Render one Sanskrit Gītā chapter, pairing sourced bhāṣya with each root verse."""
+    work = work or {"id": "bhagavad-gita", "sanskritTitleDeva": "भगवद्गीता"}
     chapter_label = f"अध्यायः {_deva_number(chapter)} — {_gita_sanskrit_chapter_title(chapter)}"
-    contents_href = f"{BASE}/bhagavad-gita/sanskrit-text/"
-    verse_html = "".join(
-        _sanskrit_block(
-            _gita_normalize_root_verse(verse),
-            class_name="library-sanskrit-text library-gita-verse",
+    edition_id = str((edition or {}).get("id", "sanskrit-text"))
+    contents_href = f"{BASE}/bhagavad-gita/{edition_id}/"
+    if edition and edition.get("kind") == "sanskrit-bhashya":
+        commentary = edition.get("commentary") or {}
+        verse_html = _local_sanskrit_content(
+            work,
+            edition,
+            f"Chapter {chapter}",
+            f"chapter-{chapter:02d}",
         )
-        for verse in verses
+        if not verse_html:
+            raise RuntimeError(
+                f"Gītā {commentary.get('id', edition_id)} chapter {chapter} has no sourced Sanskrit content"
+            )
+        page_heading = f"{work['sanskritTitleDeva']} — {commentary.get('sanskritTitleDeva', '')}".strip(" —")
+        chapter_heading = f'<h2 class="library-gita-chapter-title" lang="sa-Deva">{escape(chapter_label)}</h2>'
+        edition_class = " library-gita-commentary-edition"
+    else:
+        verses = _gita_chapter_verses(chapter)
+        if not verses:
+            raise RuntimeError(f"Gītā chapter {chapter} has no Sanskrit verses to render")
+        verse_html = "".join(
+            _sanskrit_block(
+                _gita_normalize_root_verse(verse),
+                class_name="library-sanskrit-text library-gita-verse",
+            )
+            for verse in verses
+        )
+        page_heading = chapter_label
+        chapter_heading = ""
+        edition_class = ""
+    document_title = (
+        f"{page_heading} — {chapter_label}"
+        if edition and edition.get("kind") == "sanskrit-bhashya"
+        else chapter_label
     )
     return f'''<!doctype html>
 <html lang="sa-Deva" class="home-library-shell">
@@ -1900,16 +1973,17 @@ def _gita_sanskrit_chapter_page(chapter: int, canonical: str) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>{escape(chapter_label)} | Viveka Dṛṣṭi</title>
+  <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-gita-contents-1">
 </head>
-<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-number="{chapter}">
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
     <header class="hp-home-header">
       <p class="library-back"><a href="{escape(contents_href, quote=True)}" lang="sa-Deva">विषयसूची</a></p>
-      <h1 class="hp-home-title" lang="sa-Deva">{escape(chapter_label)}</h1>
+      <h1 class="hp-home-title" lang="sa-Deva">{escape(page_heading)}</h1>
+      {chapter_heading}
     </header>
     <section class="library-sanskrit-content" lang="sa-Deva">{verse_html}</section>
   </article></main>
@@ -1930,7 +2004,7 @@ def _text_page(work: dict, edition: dict) -> str:
     divisions = outline.get("divisions") or []
     is_sanskrit = edition["kind"] in {"sanskrit", "sanskrit-bhashya"}
     if work["id"] == "bhagavad-gita" and is_sanskrit:
-        return _gita_sanskrit_contents_page(canonical)
+        return _gita_sanskrit_contents_page(canonical, edition)
     page_title = _sanskrit_edition_title(work, edition) if is_sanskrit else f"{title} — {edition_label}"
     chapter_count = _outline_chapter_count(outline)
     body_classes = "home-page library-catalog-home vd-chrome-page library-edition-page"
@@ -2631,9 +2705,27 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                 chapter_route.mkdir(parents=True, exist_ok=True)
                 chapter_url = f"https://hinduismlibrary.github.io{BASE}/bhagavad-gita/chapters/chapter-{chapter}/"
                 (chapter_route / "index.html").write_text(
-                    _gita_sanskrit_chapter_page(chapter, chapter_url),
+                    _gita_sanskrit_chapter_page(chapter, chapter_url, work=work),
                     encoding="utf-8",
                 )
+            for edition in edition_definitions:
+                commentary_id = (edition.get("commentary") or {}).get("id", "")
+                if edition.get("kind") != "sanskrit-bhashya" or not _gita_commentary_has_local_chapters(commentary_id):
+                    continue
+                for chapter in range(1, 19):
+                    chapter_route = (
+                        site / "pages" / "library-work" / "bhagavad-gita"
+                        / edition["id"] / "chapters" / f"chapter-{chapter}"
+                    )
+                    chapter_route.mkdir(parents=True, exist_ok=True)
+                    chapter_url = (
+                        f"https://hinduismlibrary.github.io{BASE}/bhagavad-gita/"
+                        f"{edition['id']}/chapters/chapter-{chapter}/"
+                    )
+                    (chapter_route / "index.html").write_text(
+                        _gita_sanskrit_chapter_page(chapter, chapter_url, edition, work),
+                        encoding="utf-8",
+                    )
     linked_home, linked_advaita = _replace_home_links(site, works)
     if linked_home + linked_advaita != len(works):
         raise RuntimeError("Not all catalog works received a homepage or Advaita index link.")
