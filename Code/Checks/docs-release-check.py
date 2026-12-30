@@ -316,7 +316,7 @@ def main():
                             assert target.is_visible(), (route, "chapter target did not open")
                     report.append({"route":route, "columns":"source threshold", "chapter-links":"pass", "mobile":"pass"})
                 continuous_sanskrit_routes = [
-                    ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
+                    ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "contents-only"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
                     ("pages/library-work/visnu/sanskrit-text/", 100, "local"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "local"),
@@ -345,6 +345,11 @@ def main():
                         return {beforeText: !!firstText && !!(node.compareDocumentPosition(firstText) & 4),
                             blankLinks: links.filter(link => !link.innerText.trim() || link.getClientRects().length === 0).length};
                     }""")
+                    if source_mode == "contents-only":
+                        assert not toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "contents-only Sanskrit page must have no text targets or blank links", toc_state)
+                        assert page.locator("#contents li").count() == expected_units, (route, "contents-only Sanskrit page has the wrong chapter count")
+                        assert page.locator(".library-template-unit, .library-gita-root-verse, .library-gita-bhashya").count() == 0, (route, "contents-only Sanskrit page contains text or commentary")
+                        continue
                     assert toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "contents links must be visible before the full text", toc_state)
                     assert page.locator("#contents .library-unit-link").evaluate_all(
                         "nodes => nodes.every(a => a.getAttribute('href')?.startsWith('#'))"
