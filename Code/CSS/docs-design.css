@@ -957,3 +957,55 @@ html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-do
   border:0!important;
   box-shadow:none!important;
 }
+
+/* Keep root ślokas distinct from the bhāṣya after the sitewide reader reset. */
+html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) :is(.library-gita-verse,.library-gita-root-verse,.library-commentary-root-verse) {
+  display:block!important;
+  margin:0 0 .75rem!important;
+  padding:.25rem 0 .25rem .75rem!important;
+  border:0!important;
+  border-left:3px solid var(--vd-reader-muted)!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  color:var(--vd-reader-muted)!important;
+  -webkit-text-fill-color:var(--vd-reader-muted)!important;
+  font:500 1.2rem/1.65 "Noto Serif Devanagari","Nirmala UI",Mangal,serif!important;
+  text-align:left!important;
+  white-space:pre-wrap!important;
+  overflow-wrap:anywhere!important;
+}
+html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) :is(.library-gita-bhashya,.library-commentary-prose) {
+  display:block!important;
+  margin:.45rem 0 1rem!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  color:var(--vd-reader-fg)!important;
+  -webkit-text-fill-color:var(--vd-reader-fg)!important;
+  font:400 1rem/1.65 "Noto Serif Devanagari","Nirmala UI",Mangal,serif!important;
+  font-style:normal!important;
+  text-align:left!important;
+  white-space:pre-wrap!important;
+  overflow-wrap:anywhere!important;
+}
+html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-gita-commentary-pair {
+  margin:0 0 1.15rem!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) .library-commentary-verse {
+  margin:0 0 .8rem!important;
+  padding:0!important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+@media(max-width:760px){
+  html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) :is(.library-gita-verse,.library-gita-root-verse,.library-commentary-root-verse){
+    font-size:1.12rem!important;
+  }
+}
