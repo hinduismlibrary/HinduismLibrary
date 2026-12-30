@@ -986,10 +986,12 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
 }
 
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-root-verse {
-  margin: 0 0 .38rem !important;
+  margin: .9rem 0 .42rem !important;
   color: var(--hl-muted) !important;
-  font-size: 1rem !important;
-  line-height: 1.85 !important;
+  font-size: 1.28rem !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  line-height: 1.8 !important;
 }
 
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-bhashya {
@@ -997,6 +999,32 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
   color: var(--hl-fg) !important;
   font-size: 1.08rem !important;
   line-height: 1.85 !important;
+}
+
+/* Source-backed bhāṣya pages use a muted mūla verse above regular commentary. */
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-commentary {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-commentary-root-verse {
+  margin: .9rem 0 .42rem !important;
+  color: var(--hl-muted) !important;
+  font: italic 400 1.28rem/1.8 "Noto Serif Devanagari", "Nirmala UI", Mangal, serif !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-commentary-prose {
+  margin: 0 0 1rem !important;
+  color: var(--hl-fg) !important;
+  font: 400 1.08rem/1.85 "Noto Serif Devanagari", "Nirmala UI", Mangal, serif !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
 }
 
 /* Sanskrit verse blocks share the page surface and never look like code panels. */
@@ -1019,6 +1047,14 @@ html body.library-gita-edition .library-source-credit-details summary {
 @media (max-width: 740px) {
   body:is(#home-directory.home-page, .library-catalog-home).library-catalog-home .library-template-fields {
     grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  html body.library-catalog-home.library-edition-page.library-sanskrit-edition :is(.library-gita-root-verse, .library-commentary-root-verse) {
+    font-size: 1.12rem !important;
+  }
+
+  html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-commentary-prose {
+    font-size: 1rem !important;
   }
 }
 

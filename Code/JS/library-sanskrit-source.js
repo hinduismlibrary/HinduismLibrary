@@ -111,8 +111,74 @@
     renderPlainText(host, extractVerseRange(section, verseStart, verseEnd), sourceLink);
   }
 
+  function isCommentarySource(host) {
+    const title = String(host?.dataset?.sourceTitle || "");
+    return /भाष्य|भाष्यम्|टीका|मिताक्षरा|व्याख्या|दीपिका/u.test(title);
+  }
+
+  function isRootVerseParagraph(paragraph) {
+    const text = String(paragraph || "").trim();
+    if (!text || text.length > 900 || !/[\u0900-\u097f]/u.test(text)) return false;
+    const lines = text.split("\n").map(line => line.trim()).filter(Boolean);
+    if (!lines.length || lines.length > 14) return false;
+    if (/^(?:भाष्य(?:म्)?|टीका|ननु|तत्र|अत्र|अतः|कथम्|उच्यते|व्याख्या)(?:\s|$)/u.test(lines[0])) return false;
+    if (/^ए[.।]\s*[०-९0-9]/u.test(lines[0])) return false;
+    const lastLine = lines[lines.length - 1];
+    // A verse with its source number, for example ॥१.२॥ or ॥ या०ध०२.१.
+    const numbered = /(?:॥|।)\s*(?:[^\s॥।]{0,16})?[०-९0-9]+(?:[.,][०-९0-9]+)*\s*(?:॥|।)?\s*$/u.test(lastLine);
+    // Some metrical source blocks use a closing double-danda without a number.
+    const unnumberedStanza = lines.length >= 2
+      && /॥\s*$/.test(lastLine)
+      && (text.match(/॥/g) || []).length >= 2;
+    return numbered || unnumberedStanza;
+  }
+
+  function isRootSutraParagraph(paragraph, previous, sourceTitle) {
+    if (!/सूत्र/u.test(String(sourceTitle || ""))) return false;
+    const text = String(paragraph || "").trim();
+    const lines = text.split("\n").map(line => line.trim()).filter(Boolean);
+    return /सूत्र/u.test(String(previous || ""))
+      && lines.length === 1
+      && text.length <= 180
+      && /[\u0900-\u097f]/u.test(text)
+      && !/[।॥]/u.test(text);
+  }
+
+  function renderCommentaryText(host, text, sourceLink) {
+    const nodes = [];
+    if (sourceLink && !isGitaEdition(host)) {
+      const attribution = document.createElement("p");
+      attribution.className = "library-source-attribution";
+      attribution.lang = "sa-Deva";
+      attribution.append(sourceLink);
+      nodes.push(attribution);
+    }
+    const wrapper = document.createElement("div");
+    wrapper.className = "library-sanskrit-commentary";
+    wrapper.lang = "sa-Deva";
+    const paragraphs = String(text || "").trim().split(/\n\s*\n+/).filter(Boolean);
+    const sourceTitle = String(host?.dataset?.sourceTitle || "");
+    let pairedVerses = 0;
+    paragraphs.forEach((paragraph, index) => {
+      const block = document.createElement("p");
+      const previous = index ? paragraphs[index - 1] : "";
+      block.className = isRootVerseParagraph(paragraph) || isRootSutraParagraph(paragraph, previous, sourceTitle)
+        ? "library-commentary-root-verse"
+        : "library-commentary-prose";
+      if (block.className === "library-commentary-root-verse") pairedVerses += 1;
+      block.textContent = paragraph.trim();
+      wrapper.append(block);
+    });
+    if (!pairedVerses) return false;
+    nodes.push(wrapper);
+    host.replaceChildren(...nodes);
+    host.dataset.loaded = "true";
+    return true;
+  }
+
   function renderPlainText(host, text, sourceLink) {
     if (!text) throw new Error("Source page has no clean Devanāgarī text");
+    if (isCommentarySource(host) && renderCommentaryText(host, text, sourceLink)) return;
     const nodes = [];
     if (sourceLink && !isGitaEdition(host)) {
       const attribution = document.createElement("p");
