@@ -961,6 +961,44 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
   }
 }
 
+/* Gītā Sanskrit pages keep each verse readable on the site's normal surface. */
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-chapter-title {
+  margin: 0 0 .85rem !important;
+  color: var(--hl-fg) !important;
+  font: 600 1.16rem/1.5 "Noto Serif Devanagari", "Nirmala UI", serif !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-verse {
+  margin: 0 0 1.05rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--hl-fg) !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-commentary-pair {
+  margin: 0 0 1.25rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-root-verse {
+  margin: 0 0 .38rem !important;
+  color: var(--hl-muted) !important;
+  font-size: 1rem !important;
+  line-height: 1.85 !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-bhashya {
+  margin: 0 !important;
+  color: var(--hl-fg) !important;
+  font-size: 1.08rem !important;
+  line-height: 1.85 !important;
+}
+
 /* Sanskrit verse blocks share the page surface and never look like code panels. */
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
   background: transparent !important;

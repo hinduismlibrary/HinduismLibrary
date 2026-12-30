@@ -376,6 +376,27 @@ def _english_outline_label(label: str, *, unit: bool = False) -> str:
 
 _DEVA_DIGITS = str.maketrans("0123456789", "०१२३४५६७८९")
 
+_GITA_CHAPTER_TITLES = {
+    1: "अर्जुनविषादयोगः",
+    2: "साङ्ख्ययोगः",
+    3: "कर्मयोगः",
+    4: "ज्ञानकर्मसंन्यासयोगः",
+    5: "कर्मसंन्यासयोगः",
+    6: "आत्मसंयमयोगः",
+    7: "ज्ञानविज्ञानयोगः",
+    8: "अक्षरब्रह्मयोगः",
+    9: "राजविद्याराजगुह्ययोगः",
+    10: "विभूतियोगः",
+    11: "विश्वरूपदर्शनयोगः",
+    12: "भक्तियोगः",
+    13: "क्षेत्रक्षेत्रज्ञविभागयोगः",
+    14: "गुणत्रयविभागयोगः",
+    15: "पुरुषोत्तमयोगः",
+    16: "दैवासुरसम्पद्विभागयोगः",
+    17: "श्रद्धात्रयविभागयोगः",
+    18: "मोक्षसंन्यासयोगः",
+}
+
 
 def _deva_number(value: int | str) -> str:
     return str(value).translate(_DEVA_DIGITS)
@@ -401,6 +422,155 @@ def _sanskrit_block(text: str, *, class_name: str = "library-sanskrit-text") -> 
     if not text:
         return ""
     return f'<p class="{class_name}" lang="sa-Deva">{escape(text)}</p>'
+
+
+def _gita_normalize_verse(text: str) -> str:
+    """Normalize a Gītā verse's printed marker and danda glyphs for display."""
+    text = str(text or "").strip().replace("\r", "")
+    text = re.sub(r"\|\|", "॥", text)
+    text = text.replace("।।", "॥")
+    text = re.sub(r"(?<!\|)\|(?!\|)", "।", text)
+    marker = re.compile(r"॥\s*([०-९0-9]+)\s*[-.]\s*([०-९0-9]+)\s*॥")
+    text = marker.sub(
+        lambda match: f"॥{match.group(1).translate(_DEVA_DIGITS)}.{match.group(2).translate(_DEVA_DIGITS)}॥",
+        text,
+    )
+    return text.translate(_DEVA_DIGITS)
+
+
+def _gita_verse_number(text: str) -> str:
+    marker = re.search(r"॥\s*([०-९0-9]+)\s*[.-]\s*([०-९0-9]+)\s*॥\s*$", str(text or ""))
+    if not marker:
+        return ""
+    deva_to_ascii = str.maketrans("०१२३४५६७८९", "0123456789")
+    return f"{marker.group(1).translate(deva_to_ascii)}.{marker.group(2).translate(deva_to_ascii)}"
+
+
+def _gita_normalize_commentary(text: str) -> str:
+    """Remove source metadata and normalize clear OCR/encoding artifacts."""
+    text = str(text or "").replace("Sanskrit Commentary By Sri Sridhara Swami", "")
+    text = text.replace("xएxअम्", "एवम्")
+    text = text.replace("क्षेत्र-क्सेत्रज्ञ", "क्षेत्र-क्षेत्रज्ञ")
+    text = text.replace("Bहीष्म", "भीष्म")
+    return _gita_normalize_verse(text)
+
+
+def _gita_commentary_pair(verse: str, commentary: str = "") -> str:
+    """Render a root verse in muted text with its Sanskrit commentary below."""
+    root = _sanskrit_block(
+        _gita_normalize_verse(verse),
+        class_name="library-sanskrit-text library-gita-root-verse",
+    )
+    gloss = _sanskrit_block(
+        _gita_normalize_commentary(commentary),
+        class_name="library-sanskrit-text library-gita-bhashya",
+    ) if str(commentary or "").strip() else ""
+    return f'<div class="library-gita-commentary-pair">{root}{gloss}</div>'
+
+
+def _gita_grouped_commentary_html(
+    verses: tuple[str, ...], groups: list[tuple[tuple[str, ...], str]],
+) -> str:
+    """Keep every root verse in order and place each sourced prose group below it."""
+    verse_by_label = {_gita_verse_number(verse): verse for verse in verses}
+    group_by_first: dict[str, tuple[tuple[str, ...], str]] = {}
+    claimed: set[str] = set()
+    for labels, commentary in groups:
+        clean_labels = tuple(
+            label for label in labels
+            if label in verse_by_label and label not in claimed
+        )
+        if not clean_labels:
+            continue
+        claimed.update(clean_labels)
+        group_by_first[clean_labels[0]] = (clean_labels, commentary)
+
+    output: list[str] = []
+    consumed: set[str] = set()
+    for verse in verses:
+        label = _gita_verse_number(verse)
+        if label in consumed:
+            continue
+        group = group_by_first.get(label)
+        if group:
+            labels, commentary = group
+            roots = "\n\n".join(verse_by_label[item] for item in labels)
+            output.append(_gita_commentary_pair(roots, commentary))
+            consumed.update(labels)
+        else:
+            output.append(_gita_commentary_pair(verse))
+            consumed.add(label)
+    return "".join(output)
+
+
+def _gita_ramanuja_groups(source: str, chapter: int) -> list[tuple[tuple[str, ...], str]]:
+    """Extract Rāmānuja's source-grouped Sanskrit commentary without altering it."""
+    source = re.sub(r"\{\{header\b[\s\S]*?\}\}", "", source, count=1, flags=re.IGNORECASE)
+    source = re.sub(r"<!--.*?-->", "", source, flags=re.DOTALL)
+    source = re.sub(r"<[^>]*>", "", source)
+    source = re.sub(r"\[\[([^]|]+)\|([^]]+)\]\]", r"\2", source)
+    source = re.sub(r"\[\[([^]]+)\]\]", r"\1", source)
+    source = unescape(source)
+    paragraphs = [
+        re.sub(r"[ \t]+", " ", paragraph).strip()
+        for paragraph in re.split(r"\n\s*\n", source)
+        if paragraph.strip()
+    ]
+    root_marker = re.compile(r"॥\s*भगवद्गीता\s*([०-९0-9]+)\.([०-९0-9]+)\s*॥")
+    deva_to_ascii = str.maketrans("०१२३४५६७८९", "0123456789")
+    groups: list[tuple[tuple[str, ...], str]] = []
+    current_labels: list[str] = []
+    commentary: list[str] = []
+
+    def flush() -> None:
+        if current_labels:
+            groups.append((tuple(dict.fromkeys(current_labels)), "\n\n".join(commentary)))
+
+    for paragraph in paragraphs:
+        markers = root_marker.findall(paragraph)
+        if markers:
+            flush()
+            current_labels = [
+                f"{chapter_number}.{verse_number}"
+                for chapter_number, verse_number in (
+                    (int(chapter_text.translate(deva_to_ascii)), int(verse_text.translate(deva_to_ascii)))
+                    for chapter_text, verse_text in markers
+                )
+                if chapter_number == chapter
+            ]
+            commentary = []
+        elif current_labels and not re.search(r"इति\s+भगवद्गीतारामानुजभाष्यम्", paragraph):
+            commentary.append(paragraph)
+    flush()
+    return groups
+
+
+def _gita_gretil_groups(source: str, chapter: int) -> list[tuple[tuple[str, ...], str]]:
+    """Split the pinned GRETIL Devanāgarī commentary by its printed śloka headings."""
+    heading = re.compile(
+        r"(?m)^श्लोकः\s+([०-९0-9]+)\.([०-९0-9]+)(?:\s*[–-]\s*([०-९0-9]+))?\s*$"
+    )
+    headings = list(heading.finditer(source))
+    deva_to_ascii = str.maketrans("०१२३४५६७८९", "0123456789")
+    groups: list[tuple[tuple[str, ...], str]] = []
+    for index, match in enumerate(headings):
+        chapter_number = int(match.group(1).translate(deva_to_ascii))
+        if chapter_number != chapter:
+            continue
+        start = int(match.group(2).translate(deva_to_ascii))
+        end = int((match.group(3) or match.group(2)).translate(deva_to_ascii))
+        body_end = headings[index + 1].start() if index + 1 < len(headings) else len(source)
+        body = source[match.end():body_end].strip()
+        paragraphs = [paragraph.strip() for paragraph in re.split(r"\n\s*\n", body) if paragraph.strip()]
+        if not paragraphs:
+            continue
+        expected_verse_paragraphs = max(1, end - start + 1)
+        verse_paragraphs = paragraphs[:expected_verse_paragraphs]
+        labels = tuple(f"{chapter}.{number}" for number in range(start, end + 1))
+        commentary = "\n\n".join(paragraphs[len(verse_paragraphs):])
+        if commentary.strip():
+            groups.append((labels, commentary))
+    return groups
 
 
 @lru_cache(maxsize=32)
@@ -430,7 +600,35 @@ def _gita_wikisource_verses(chapter: int) -> tuple[str, ...]:
             if "उवाच" in line or "।" in line or marker.search(line):
                 lines.append(line.translate(str.maketrans("0123456789", "०१२३४५६७८९")))
         if lines and any(marker.search(line) for line in lines):
-            verses.append("\n".join(lines))
+            verses.append(_gita_normalize_verse("\n".join(lines)))
+    return tuple(verses)
+
+
+@lru_cache(maxsize=32)
+def _gita_chapter_verses(chapter: int) -> tuple[str, ...]:
+    """Return the standard chapter numbering, including Arjuna's 13.1 question."""
+    verses = list(_gita_wikisource_verses(chapter))
+    if chapter != 13:
+        return tuple(verses)
+
+    reader_path = ROOT / "Scriptures/Data/bhagavad-gita-reader/chapter-13.json"
+    reader = _read_json(str(reader_path)) if reader_path.is_file() else {}
+    source_verses = reader.get("common", {}).get("chapters", [{}])[0].get("verses", [])
+    question = next((
+        str(verse.get("sanskrit_text", ""))
+        for verse in source_verses
+        if str(verse.get("verse_number", "")) == "1"
+    ), "")
+    if question:
+        question = _gita_normalize_verse(question)
+        shifted: list[str] = []
+        marker = re.compile(r"॥१३\.([०-९0-9]+)॥")
+        for verse in verses:
+            shifted.append(marker.sub(
+                lambda match: f"॥१३.{_deva_number(int(match.group(1).translate(str.maketrans('०१२३४५६७८९', '0123456789'))) + 1)}॥",
+                verse,
+            ))
+        verses = [question, *shifted]
     return tuple(verses)
 
 
@@ -963,6 +1161,10 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
 
 def _sanskrit_wikisource_unit_label(work: dict, edition: dict, label: str, unit_id: str) -> str:
     """Use a pinned source page's own Devanāgarī heading when it identifies a unit."""
+    if work["id"] == "bhagavad-gita":
+        chapter = _first_outline_number(label) or _first_outline_number(unit_id)
+        if chapter in _GITA_CHAPTER_TITLES:
+            return _GITA_CHAPTER_TITLES[chapter]
     if work["id"] in {
         "brahma-sutras", "brahmavaivarta-purana", "bhavisya-purana",
         "garuda-purana", "markandeya-purana", "naradiya-purana",
@@ -1017,10 +1219,13 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
             chapters = [chapter] if chapter is not None else list(range(1, 19))
             rendered = []
             for number in chapters:
-                verses = _gita_wikisource_verses(number)
-                blocks = "".join(_sanskrit_block(verse) for verse in verses)
+                verses = _gita_chapter_verses(number)
+                blocks = "".join(
+                    _sanskrit_block(verse, class_name="library-sanskrit-text library-gita-verse")
+                    for verse in verses
+                )
                 if blocks:
-                    heading = f'<h3 lang="sa">अध्यायः {_deva_number(number)}</h3>' if chapter is None else ""
+                    heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
                     rendered.append(heading + blocks)
             return "".join(rendered)
         if edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara":
@@ -1028,20 +1233,52 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
             rendered = []
             for number in chapters:
                 source = ROOT / "Scriptures/Data/Sridhara/Gita" / f"chapter-{number:02d}.json"
-                base_source = ROOT / "Scriptures/Data/bhagavad-gita-reader" / f"chapter-{number:02d}.json"
                 if not source.exists():
                     continue
                 data = _read_json(str(source))
-                commentaries = data.get("units", [])
-                blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in commentaries)
-                base = ""
-                if base_source.exists():
-                    verses = _gita_wikisource_verses(number)
-                    base = '<h4 lang="sa">मूलपाठः</h4>' + "".join(
-                        _sanskrit_block(verse) for verse in verses
-                    )
-                heading = f'<h3 lang="sa">अध्यायः {_deva_number(number)}</h3>' if chapter is None else ""
-                rendered.append(f'{heading}{base}<h4 lang="sa">भाष्यम्</h4>{blocks}')
+                commentary_by_verse = {
+                    str(verse_label): str(unit.get("sanskrit", ""))
+                    for unit in data.get("units", [])
+                    for verse_label in unit.get("source_verse_labels", [])
+                }
+                for unit in data.get("units", []):
+                    unit_numbers = re.fullmatch(r"(\d+)\.(\d+)\.\d+", str(unit.get("id", "")))
+                    if unit_numbers and str(unit_numbers.group(1)) == str(number):
+                        commentary_by_verse.setdefault(
+                            f"{unit_numbers.group(1)}.{unit_numbers.group(2)}",
+                            str(unit.get("sanskrit", "")),
+                        )
+                verses = _gita_chapter_verses(number)
+                pairs = []
+                for verse in verses:
+                    verse_label = _gita_verse_number(verse)
+                    pairs.append(_gita_commentary_pair(verse, commentary_by_verse.get(verse_label, "")))
+                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
+                rendered.append(heading + "".join(pairs))
+            return "".join(rendered)
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id in {
+            "ramanuja", "visvanatha-cakravartin", "baladeva-vidyabhusana",
+        }:
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                edition_id = edition["id"]
+                route = _wikisource_manifest().get("routes", {}).get(f"{work_id}/{edition_id}", {})
+                record = (route.get("pages") or {}).get(str(number), {})
+                source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+                if not source_path.is_file():
+                    continue
+                source = source_path.read_text(encoding="utf-8")
+                groups = (
+                    _gita_ramanuja_groups(source, number)
+                    if commentary_id == "ramanuja"
+                    else _gita_gretil_groups(source, number)
+                )
+                verses = _gita_chapter_verses(number)
+                blocks = _gita_grouped_commentary_html(verses, groups)
+                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
+                if blocks:
+                    rendered.append(heading + blocks)
             return "".join(rendered)
 
     purana_index = {
@@ -1951,9 +2188,9 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
     works = catalog.get("works", [])
     if not works or len({work.get("id") for work in works}) != len(works):
         raise RuntimeError("Library work catalog is empty or contains duplicate work IDs.")
-    gita_verse_groups = sum(len(_gita_wikisource_verses(chapter)) for chapter in range(1, 19))
-    if gita_verse_groups != 700:
-        raise RuntimeError(f"Pinned Bhagavad Gītā Sanskrit witness contains {gita_verse_groups} ślokas; expected 700.")
+    gita_verse_groups = sum(len(_gita_chapter_verses(chapter)) for chapter in range(1, 19))
+    if gita_verse_groups != 701:
+        raise RuntimeError(f"Sanskrit Gītā source and chapter-13 opening contain {gita_verse_groups} ślokas; expected 701 source-counted units.")
     work_count = 0
     edition_count = 0
     unit_count = 0

@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -221,6 +221,72 @@ def verify_gita_verse_inventory() -> list[str]:
             errors.append(f"Gītā source chapter {chapter} numbering differs from its {expected_count}-verse source witness")
     if len(seen) != sum(expected_counts):
         errors.append(f"Gītā source inventory expected {sum(expected_counts)} source verse IDs, found {len(seen)}")
+    return errors
+
+
+def verify_gita_reader_rendering() -> list[str]:
+    """Check the Gītā review routes share chapter anchors and complete root text."""
+    errors: list[str] = []
+    root = SITE / "pages/library-work/bhagavad-gita"
+    route_ids = [
+        "english-translation",
+        "sanskrit-text",
+        "sanskrit-with-sridhara-bhashya",
+        "sanskrit-with-ramanuja-bhashya",
+        "sanskrit-with-visvanatha-cakravartin-bhashya",
+        "sanskrit-with-baladeva-vidyabhusana-bhashya",
+    ]
+    pages: dict[str, str] = {}
+    for route_id in route_ids:
+        path = root / route_id / "index.html"
+        if not path.is_file():
+            errors.append(f"Gītā route is missing: {route_id}")
+            continue
+        pages[route_id] = path.read_text(encoding="utf-8")
+
+    anchor_pattern = re.compile(r'<a class="library-unit-link"[^>]*href="#([^"]+)"')
+    english_targets = anchor_pattern.findall(pages.get("english-translation", ""))
+    expected_verse_markers = [
+        tuple(_deva_number(part) for part in _gita_verse_number(verse).split("."))
+        for chapter in range(1, 19)
+        for verse in _gita_chapter_verses(chapter)
+    ]
+    if len(english_targets) != 18:
+        errors.append(f"Gītā English contents should have 18 chapter anchors; found {len(english_targets)}")
+    for route_id, html in pages.items():
+        targets = anchor_pattern.findall(html)
+        if targets != english_targets:
+            errors.append(f"Gītā {route_id} contents do not match the English chapter anchors")
+        if route_id == "english-translation":
+            continue
+        for title in _GITA_CHAPTER_TITLES.values():
+            if title not in html:
+                errors.append(f"Gītā {route_id} is missing the Sanskrit chapter title {title}")
+                break
+        root_class = "library-gita-verse" if route_id == "sanskrit-text" else "library-gita-root-verse"
+        verse_blocks = re.findall(
+            rf'<p class="library-sanskrit-text {root_class}"[^>]*>(.*?)</p>',
+            html,
+            flags=re.DOTALL,
+        )
+        verse_markers = re.findall(r"॥([०-९]+)\.([०-९]+)॥", "\n".join(verse_blocks))
+        if verse_markers != expected_verse_markers:
+            errors.append(
+                f"Gītā {route_id} root-verse markers differ from the 701 source-ordered Sanskrit verses"
+            )
+        if re.search(r"[A-Za-z]", unescape("\n".join(verse_blocks))):
+            errors.append(f"Gītā {route_id} Sanskrit root verses contain Latin-script text")
+        commentary_blocks = re.findall(
+            r'<p class="library-sanskrit-text library-gita-bhashya"[^>]*>(.*?)</p>',
+            html,
+            flags=re.DOTALL,
+        )
+        if re.search(r"[A-Za-z]", unescape("\n".join(commentary_blocks))):
+            errors.append(f"Gītā {route_id} Sanskrit commentary contains Latin-script text")
+        if route_id != "sanskrit-text" and "library-gita-bhashya" not in html:
+            errors.append(f"Gītā {route_id} has no Sanskrit commentary content")
+        if any(token in html for token in ("library-wikisource-local", "library-wikisource-loader")):
+            errors.append(f"Gītā {route_id} still depends on a runtime text loader")
     return errors
 
 
@@ -809,6 +875,7 @@ def main() -> None:
                 errors.append(f"{work_id}: existing edition route is missing: {existing['href']}")
 
     errors.extend(verify_gita_verse_inventory())
+    errors.extend(verify_gita_reader_rendering())
 
     if errors:
         fail("Library work template validation failed:\n" + "\n".join(f" - {item}" for item in errors))
