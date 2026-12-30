@@ -1766,7 +1766,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-project-root-1"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-marker-slicing-2"></script>
 </body>
 </html>
 '''
