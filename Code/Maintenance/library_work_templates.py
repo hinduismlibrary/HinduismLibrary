@@ -1841,6 +1841,44 @@ def _outline_chapter_count(outline: dict) -> int:
     return sum(division_count(division) for division in outline.get("divisions", []))
 
 
+def _gita_sanskrit_contents_page(canonical: str) -> str:
+    """Render the shared, contents-only page used by every Sanskrit Gītā link."""
+    chapter_items = "".join(
+        "<li>अध्यायः "
+        + _deva_number(number)
+        + " — "
+        + escape(_gita_sanskrit_chapter_title(number))
+        + "</li>"
+        for number in range(1, 19)
+    )
+    return f'''<!doctype html>
+<html lang="sa-Deva" class="home-library-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
+  <link rel="canonical" href="{escape(canonical, quote=True)}">
+  <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-gita-contents-1">
+</head>
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
+  <main class="site-main"><article class="hp-home">
+    <header class="hp-home-header">
+      <h1 class="hp-home-title" lang="sa-Deva">भगवद्गीता — विषयसूची</h1>
+    </header>
+    <section class="hp-panel library-edition-contents" id="contents">
+      <h2 class="hp-section-title" lang="sa-Deva">अध्यायाः</h2>
+      <ul class="hp-link-list catalog-grid-list library-unit-list">{chapter_items}</ul>
+    </section>
+  </article></main>
+  <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
+  <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+</body>
+</html>
+'''
+
+
 def _text_page(work: dict, edition: dict) -> str:
     title = escape(work["title"])
     edition_label = escape(edition["label"])
@@ -1850,6 +1888,8 @@ def _text_page(work: dict, edition: dict) -> str:
     source_route = _wikisource_manifest().get("routes", {}).get(work["id"] + "/" + edition["id"], {})
     divisions = outline.get("divisions") or []
     is_sanskrit = edition["kind"] in {"sanskrit", "sanskrit-bhashya"}
+    if work["id"] == "bhagavad-gita" and is_sanskrit:
+        return _gita_sanskrit_contents_page(canonical)
     page_title = _sanskrit_edition_title(work, edition) if is_sanskrit else f"{title} — {edition_label}"
     chapter_count = _outline_chapter_count(outline)
     body_classes = "home-page library-catalog-home vd-chrome-page library-edition-page"

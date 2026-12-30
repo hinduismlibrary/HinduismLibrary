@@ -225,160 +225,102 @@ def verify_gita_verse_inventory() -> list[str]:
 
 
 def verify_gita_reader_rendering() -> list[str]:
-    """Check every Gītā edition shares internal chapter navigation."""
+    """Check all Sanskrit Gītā editions show one identical contents-only page."""
     errors: list[str] = []
     root = SITE / "pages/library-work/bhagavad-gita"
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     gita = next(work for work in catalog.get("works", []) if work.get("id") == "bhagavad-gita")
     commentary_ids = [str(commentary["id"]) for commentary in gita.get("commentaries", [])]
-    english_root = "with-{}-bhashya"
-    sanskrit_root = "sanskrit-with-{}-bhashya"
-    content_routes = {
-        "english-translation",
-        "sanskrit-text",
-        "sanskrit-with-sridhara-bhashya",
-        "sanskrit-with-shankara-bhashya",
-        "sanskrit-with-ramanuja-bhashya",
-        "sanskrit-with-visvanatha-cakravartin-bhashya",
-        "sanskrit-with-baladeva-vidyabhusana-bhashya",
-    }
     route_ids = [
         "english-translation",
         "sanskrit-text",
-        *(english_root.format(commentary_id) for commentary_id in commentary_ids),
-        *(sanskrit_root.format(commentary_id) for commentary_id in commentary_ids),
+        *(f"with-{commentary_id}-bhashya" for commentary_id in commentary_ids),
+        *(f"sanskrit-with-{commentary_id}-bhashya" for commentary_id in commentary_ids),
     ]
     pages: dict[str, str] = {}
     for route_id in route_ids:
-        path = root / route_id / "index.html"
-        if not path.is_file():
+        page_path = root / route_id / "index.html"
+        if not page_path.is_file():
             errors.append(f"Gītā route is missing: {route_id}")
             continue
-        pages[route_id] = path.read_text(encoding="utf-8")
+        pages[route_id] = page_path.read_text(encoding="utf-8")
 
     anchor_pattern = re.compile(r'<a class="library-unit-link"[^>]*href="#([^"]+)"')
     english_targets = anchor_pattern.findall(pages.get("english-translation", ""))
-    expected_verse_markers = [
-        tuple(_deva_number(part) for part in _gita_verse_number(verse).split("."))
-        for chapter in range(1, 19)
-        for verse in _gita_chapter_verses(chapter)
+    if len(english_targets) != 18:
+        errors.append(f"Gītā English contents should have 18 chapter anchors; found {len(english_targets)}")
+    expected_labels = [
+        f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
+        for number in range(1, 19)
     ]
-    expected_shankara_markers = [
-        tuple(_deva_number(part) for part in _gita_verse_number(verse).split("."))
-        for chapter in range(1, 18)
-        for verse in _gita_shankara_chapter(chapter)[1]
-    ]
-    chapter_18_source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
-    if chapter_18_source.is_file():
-        chapter_18_units = json.loads(chapter_18_source.read_text(encoding="utf-8")).get("verses", [])
-        expected_shankara_markers.extend(
-            ("१८", _deva_number(unit.get("number", "")))
-            for unit in chapter_18_units
+    shared_sanskrit_body = ""
+    for route_id, html in pages.items():
+        contents_match = re.search(
+            r'<section class="hp-panel library-edition-contents" id="contents">(.*?)</section>',
+            html,
+            flags=re.DOTALL,
         )
-    if len(expected_shankara_markers) != 701:
-        errors.append(f"Śaṅkara Gītā edition should contain 701 source-ordered root verses including 13.1; found {len(expected_shankara_markers)}")
+        body_match = re.search(r"<body\b[^>]*>.*?</body>", html, flags=re.DOTALL)
+        if not contents_match or not body_match:
+            errors.append(f"Gītā {route_id} has no complete contents page")
+            continue
+        body_html = body_match.group(0)
+        if re.search(r'<a\b[^>]*href="https?://', body_html):
+            errors.append(f"Gītā {route_id} body contains a clickable external source link")
+
+        if route_id.startswith("sanskrit-"):
+            contents_html = contents_match.group(1)
+            raw_labels = re.findall(r"<li>(.*?)</li>", contents_html, flags=re.DOTALL)
+            labels = [unescape(re.sub(r"<[^>]+>", "", item)).strip() for item in raw_labels]
+            if labels != expected_labels:
+                errors.append(f"Gītā {route_id} does not have the shared 18-chapter Sanskrit contents")
+            if any(re.search(r"[A-Za-z]", label) for label in labels):
+                errors.append(f"Gītā {route_id} Sanskrit contents contain Latin-script text")
+            if any(marker in html for marker in (
+                "library-template-targets", "library-template-unit",
+                "library-gita-root-verse", "library-gita-bhashya",
+                "library-wikisource-loader", "library-wikisource-local",
+            )):
+                errors.append(f"Gītā {route_id} contains content beyond the shared contents list")
+            if 'lang="sa-Deva">भगवद्गीता — विषयसूची</h1>' not in html:
+                errors.append(f"Gītā {route_id} does not use the shared Sanskrit contents title")
+            if shared_sanskrit_body and body_html != shared_sanskrit_body:
+                errors.append(f"Gītā {route_id} is not identical to the other Sanskrit contents pages")
+            shared_sanskrit_body = body_html
+        else:
+            targets = anchor_pattern.findall(html)
+            if targets != english_targets:
+                errors.append(f"Gītā {route_id} contents do not match the English chapter anchors")
+            hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"', contents_match.group(1))
+            if any(not href.startswith("#") for href in hrefs):
+                errors.append(f"Gītā {route_id} contents contain a nonlocal source link")
+
     shankara_one_intro, shankara_one_verses, _ = _gita_shankara_chapter(1)
     _, shankara_thirteen_verses, _ = _gita_shankara_chapter(13)
     _, _, shankara_two_groups = _gita_shankara_chapter(2)
     if len(shankara_one_intro) < 1000 or len(shankara_one_verses) != 47:
-        errors.append("Śaṅkara Gītā chapter 1 must retain its sourced introduction and all 47 root verses")
+        errors.append("Śaṅkara Gītā chapter 1 source data must retain its introduction and 47 root verses")
     if (
         len(shankara_thirteen_verses) != 35
         or not shankara_thirteen_verses[0].startswith("अर्जुन उवाच")
         or not shankara_thirteen_verses[1].startswith("इदं शरीरं")
         or _gita_verse_number(shankara_thirteen_verses[-1]) != "13.35"
     ):
-        errors.append("Śaṅkara Gītā chapter 13 must retain its sourced question and all 35 ordered root verses")
+        errors.append("Śaṅkara Gītā chapter 13 source data must retain its question and 35 ordered root verses")
     if not any(labels == ("2.62", "2.63") for labels, _ in shankara_two_groups):
-        errors.append("Śaṅkara Gītā chapter 2 must keep the grouped 2.62–2.63 commentary with its root verses")
-    if len(english_targets) != 18:
-        errors.append(f"Gītā English contents should have 18 chapter anchors; found {len(english_targets)}")
-    for route_id, html in pages.items():
-        targets = anchor_pattern.findall(html)
-        if targets != english_targets:
-            errors.append(f"Gītā {route_id} contents do not match the English chapter anchors")
-        contents_match = re.search(
-            r'<section class="hp-panel library-edition-contents" id="contents">(.*?)</section>',
-            html,
-            flags=re.DOTALL,
-        )
-        contents_hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"', contents_match.group(1)) if contents_match else []
-        if not contents_match or any(not href.startswith("#") for href in contents_hrefs):
-            errors.append(f"Gītā {route_id} contents contain a nonlocal source link")
-        if route_id.startswith("sanskrit-") and contents_match:
-            contents_html = contents_match.group(1)
-            contents_labels = re.findall(
-                r'<a class="library-unit-link"[^>]*href="#[^"]+"[^>]*>(.*?)</a>',
-                contents_html,
-                flags=re.DOTALL,
-            )
-            expected_labels = [
-                f"अध्यायः {_deva_number(number)} — {title}"
-                for number, title in _GITA_CHAPTER_TITLES.items()
-            ]
-            if contents_labels != expected_labels:
-                errors.append(f"Gītā {route_id} contents need numbered original Sanskrit chapter titles")
-            if "<h3 class=\"hp-subsection-title\"" in contents_html:
-                errors.append(f"Gītā {route_id} contents has a redundant chapter subheading")
-            unit_headings = dict(re.findall(
-                r'<section class="library-template-unit" id="([^"]+)"><h2[^>]*>(.*?)</h2>',
-                html,
-                flags=re.DOTALL,
-            ))
-            for target, expected_label in zip(english_targets, expected_labels):
-                if unit_headings.get(target) != expected_label:
-                    errors.append(f"Gītā {route_id} chapter target {target} does not match its Sanskrit contents link")
-                    break
-        body_match = re.search(r'<body\b[^>]*class="([^"]+)"', html)
-        if not body_match or "library-gita-edition" not in body_match.group(1).split():
-            errors.append(f"Gītā {route_id} is missing the shared Gītā edition behavior")
-        body_html = html[html.find("<body"):] if "<body" in html else html
-        body_html = body_html[:body_html.find("</body>")] if "</body>" in body_html else body_html
-        if re.search(r'<a\b[^>]*href="https?://', body_html):
-            errors.append(f"Gītā {route_id} body contains a clickable external source link")
-        if route_id != "english-translation" and "library-source-credit-details" in html:
-            if re.search(r'<details class="library-source-credit-details">.*?<a\b', html, flags=re.DOTALL):
-                errors.append(f"Gītā {route_id} source/license details contain a clickable external source")
-        if route_id == "english-translation":
-            continue
-        if route_id not in content_routes:
-            continue
-        for title in _GITA_CHAPTER_TITLES.values():
-            if title not in html:
-                errors.append(f"Gītā {route_id} is missing the Sanskrit chapter title {title}")
-                break
-        root_class = "library-gita-verse" if route_id == "sanskrit-text" else "library-gita-root-verse"
-        verse_blocks = re.findall(
-            rf'<p class="library-sanskrit-text {root_class}"[^>]*>(.*?)</p>',
-            html,
-            flags=re.DOTALL,
-        )
-        verse_markers = re.findall(r"॥([०-९]+)\.([०-९]+)॥", "\n".join(verse_blocks))
-        expected_markers = expected_shankara_markers if route_id == "sanskrit-with-shankara-bhashya" else expected_verse_markers
-        if verse_markers != expected_markers:
-            errors.append(
-                f"Gītā {route_id} root-verse markers differ from the source-ordered Sanskrit verses"
-            )
-        if re.search(r"[A-Za-z]", unescape("\n".join(verse_blocks))):
-            errors.append(f"Gītā {route_id} Sanskrit root verses contain Latin-script text")
-        commentary_blocks = re.findall(
-            r'<p class="library-sanskrit-text library-gita-bhashya"[^>]*>(.*?)</p>',
-            html,
-            flags=re.DOTALL,
-        )
-        if re.search(r"[A-Za-z]", unescape("\n".join(commentary_blocks))):
-            errors.append(f"Gītā {route_id} Sanskrit commentary contains Latin-script text")
-        if route_id != "sanskrit-text" and "library-gita-bhashya" not in html:
-            errors.append(f"Gītā {route_id} has no Sanskrit commentary content")
-        if any(token in html for token in ("library-wikisource-local", "library-wikisource-loader")):
-            errors.append(f"Gītā {route_id} still depends on a runtime text loader")
-        template_match = re.search(
-            r'<section class="library-template-targets"[^>]*>(.*?)</section>',
-            html,
-            flags=re.DOTALL,
-        )
-        if template_match and re.search(r'<a\b[^>]*href="https?://', template_match.group(1)):
-            errors.append(f"Gītā {route_id} Sanskrit text contains a clickable source link")
+        errors.append("Śaṅkara Gītā chapter 2 source data must keep the grouped 2.62–2.63 commentary")
+
+    chapter_18_source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
+    if chapter_18_source.is_file():
+        data = json.loads(chapter_18_source.read_text(encoding="utf-8"))
+        verses = data.get("verses", [])
+        if len(verses) != 78 or [unit.get("number") for unit in verses] != list(range(1, 79)):
+            errors.append("Śaṅkara Gītā chapter 18 source data must contain all 78 numbered root verses")
+        if sum(bool(unit.get("commentary")) for unit in verses) != 77 or verses[-1].get("commentary"):
+            errors.append("Śaṅkara Gītā chapter 18 source data must keep 77 bhāṣya blocks without inventing 18.78")
+    else:
+        errors.append("Śaṅkara Gītā chapter 18 source data file is missing")
+
     shankara_route = _wikisource_manifest().get("routes", {}).get("bhagavad-gita/sanskrit-with-shankara-bhashya", {})
     shankara_chapter_18 = shankara_route.get("pages", {}).get("18", {})
     shankara_record = _wikisource_record(
@@ -392,37 +334,8 @@ def verify_gita_reader_rendering() -> list[str]:
         or not shankara_record
         or shankara_record.get("file") != "bhagavad-gita-shankara/chapter-18.json"
     ):
-        errors.append("Śaṅkara Gītā chapter 18 must resolve to its pinned, separate source chapter")
-    if chapter_18_source.is_file():
-        data = json.loads(chapter_18_source.read_text(encoding="utf-8"))
-        verses = data.get("verses", [])
-        if len(verses) != 78 or [unit.get("number") for unit in verses] != list(range(1, 79)):
-            errors.append("Śaṅkara Gītā chapter 18 must contain all 78 numbered root verses in source order")
-        if sum(bool(unit.get("commentary")) for unit in verses) != 77 or verses[-1].get("commentary"):
-            errors.append("Śaṅkara Gītā chapter 18 must show its 77 sourced bhāṣya blocks without inventing 18.78")
-        shankara_html = pages.get("sanskrit-with-shankara-bhashya", "")
-        chapter_18_match = re.search(
-            r'<section class="library-template-unit" id="bhagavad-gita-chapters-chapter-18">(.*?)</section>',
-            shankara_html,
-            flags=re.DOTALL,
-        )
-        chapter_18_html = chapter_18_match.group(1) if chapter_18_match else ""
-        root_count = chapter_18_html.count('class="library-sanskrit-text library-gita-root-verse"')
-        bhashya_count = chapter_18_html.count('class="library-sanskrit-text library-gita-bhashya"')
-        if root_count != 78 or bhashya_count != 77:
-            errors.append(f"Śaṅkara Gītā chapter 18 should render 78 root verses and 77 sourced bhāṣya blocks; found {root_count} and {bhashya_count}")
-    else:
-        errors.append("Śaṅkara Gītā chapter 18 source data file is missing")
-    source_loader = (ROOT / "Code/JS/library-sanskrit-source.js").read_text(encoding="utf-8")
-    for requirement in (
-        'function isGitaEdition(host)',
-        'if (sourceLink && !isGitaEdition(host))',
-        'if (editionSource && !isGitaEdition(host))',
-    ):
-        if requirement not in source_loader:
-            errors.append(f"Gītā source-link suppression is missing: {requirement}")
+        errors.append("Śaṅkara Gītā chapter 18 must retain its pinned source record")
     return errors
-
 
 def fail(message: str) -> None:
     print(message, file=sys.stderr)
@@ -545,6 +458,8 @@ def main() -> None:
                     errors.append(f"Rāmāyaṇa stanza formatting expected 606 sargas and 18,761 numbered double-daṇḍa verses, found {len(route_data.get('pages', {}))} sargas and {marker_count} verses")
     for route_id, route_data in _wikisource_manifest().get("routes", {}).items():
         if not (route_data.get("license") or route_data.get("licenseUrl")):
+            continue
+        if route_id.startswith("bhagavad-gita/sanskrit-"):
             continue
         target = route_file(f"/advaita/pages/library-work/{route_id}/")
         if not target.is_file():
@@ -865,10 +780,13 @@ def main() -> None:
             page = Page(page_html)
             contents_position = page_html.find('id="contents"')
             text_position = page_html.find('class="library-template-targets"')
-            if contents_position < 0 or text_position < 0 or contents_position > text_position:
+            gita_contents_only = work_id == "bhagavad-gita" and kind == "sanskrit"
+            if contents_position < 0 or (not gita_contents_only and (text_position < 0 or contents_position > text_position)):
                 errors.append(f"{work_id}/{kind}: contents must appear before the text on the same page")
+            if gita_contents_only and text_position >= 0:
+                errors.append("Gītā Sanskrit route must contain only its shared contents page")
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
-            expected_units = outline_unit_count(outline)
+            expected_units = 0 if gita_contents_only else outline_unit_count(outline)
             if kind == "english" and len(page.templates) != expected_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
             if kind == "sanskrit" and len(page.templates) != expected_units:
@@ -892,7 +810,13 @@ def main() -> None:
                 errors.append(f"{work_id}: Sanskrit units do not have text or a source loader")
             if kind == "sanskrit" and any(source_file not in source_files for source_file in page.local_source_files):
                 errors.append(f"{work_id}: generated Sanskrit reader refers to an unmanifested local source")
-            expected_title = _sanskrit_edition_title(work, {"kind": "sanskrit"}) if kind == "sanskrit" else work["title"] + " — English translation"
+            expected_title = (
+                "भगवद्गीता — विषयसूची"
+                if gita_contents_only
+                else _sanskrit_edition_title(work, {"kind": "sanskrit"})
+                if kind == "sanskrit"
+                else work["title"] + " — English translation"
+            )
             if "".join(page.h1_text).strip() != expected_title:
                 errors.append(f"{work_id}/{kind}: expected one clean h1 {expected_title!r}, found {''.join(page.h1_text).strip()!r}")
             if page.has_back_link or page.has_script_name:
@@ -924,7 +848,9 @@ def main() -> None:
                     f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
                     for number in range(1, 19)
                 ]
-                if page.unit_link_texts != expected_gita_contents:
+                raw_labels = re.findall(r"<li>(.*?)</li>", page_html, flags=re.DOTALL)
+                labels = [unescape(re.sub(r"<[^>]+>", "", label)).strip() for label in raw_labels]
+                if labels != expected_gita_contents:
                     errors.append("Gītā Sanskrit contents do not match the pinned Wikisource chapter names")
             if work_id == "manu" and kind == "sanskrit" and page.unit_link_texts and page.unit_link_texts[0] != "प्रथमोध्यायः":
                 errors.append("Manu Sanskrit contents must use the pinned Devanāgarī chapter heading")
@@ -960,9 +886,14 @@ def main() -> None:
             if not commentary.get("sanskritTitleDeva") or re.search(r"[A-Za-z]", commentary["sanskritTitleDeva"]):
                 errors.append(f"{work_id}/{commentary['id']}: Sanskrit commentary title is missing or contains Latin script")
             edition_id = f"with-{commentary['id']}-bhashya"
+            sanskrit_title = (
+                "भगवद्गीता — विषयसूची"
+                if work_id == "bhagavad-gita"
+                else work["sanskritTitleDeva"] + " — " + commentary["sanskritTitleDeva"]
+            )
             route_definitions = [
                 (edition_id, {"sanskrit-deva", "sanskrit-iast", "translation", "bhashya-deva", "bhashya-iast", "bhashya-translation"}, None),
-                ("sanskrit-" + edition_id, set(), work["sanskritTitleDeva"] + " — " + commentary["sanskritTitleDeva"]),
+                ("sanskrit-" + edition_id, set(), sanskrit_title),
             ]
             for route_id, expected_fields, expected_sanskrit_title in route_definitions:
                 page_file = route_file(base + route_id + "/")
@@ -974,8 +905,8 @@ def main() -> None:
                     work,
                     {"id": route_id, "kind": "sanskrit-bhashya" if route_id.startswith("sanskrit-") else "bhashya"},
                 )
-                expected_units = outline_unit_count(outline)
                 is_sanskrit_route = route_id.startswith("sanskrit-")
+                expected_units = 0 if work_id == "bhagavad-gita" and is_sanskrit_route else outline_unit_count(outline)
                 if not is_sanskrit_route and len(page.templates) != expected_units:
                     errors.append(f"{work_id}/{route_id}: expected {expected_units} unit templates, found {len(page.templates)}")
                 if is_sanskrit_route and len(page.templates) > expected_units:
@@ -989,7 +920,10 @@ def main() -> None:
                         f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
                         for number in range(1, 19)
                     ]
-                    if page.unit_link_texts != expected_gita_contents:
+                    route_html = page_file.read_text(encoding="utf-8")
+                    raw_labels = re.findall(r"<li>(.*?)</li>", route_html, flags=re.DOTALL)
+                    labels = [unescape(re.sub(r"<[^>]+>", "", label)).strip() for label in raw_labels]
+                    if labels != expected_gita_contents:
                         errors.append(f"{work_id}/{route_id}: Sanskrit contents do not match the pinned Wikisource chapter names")
                 linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
                 if linked_targets != set(page.templates):
