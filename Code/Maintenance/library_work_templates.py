@@ -397,6 +397,23 @@ _GITA_CHAPTER_TITLES = {
     18: "मोक्षसंन्यासयोगः",
 }
 
+
+def _gita_sanskrit_chapter_title(chapter: int | None) -> str:
+    """Return the Gītā chapter title from the pinned Sanskrit Wikisource index."""
+    if chapter not in _GITA_CHAPTER_TITLES:
+        return ""
+    record = (
+        _wikisource_manifest()
+        .get("routes", {})
+        .get("bhagavad-gita/sanskrit-text", {})
+        .get("pages", {})
+        .get(str(chapter), {})
+    )
+    title = str(record.get("title", "")).replace("_", " ").rsplit("/", 1)[-1].strip()
+    if title and re.search(r"[\u0900-\u097f]", title) and not re.search(r"[A-Za-z]", title):
+        return title
+    return _GITA_CHAPTER_TITLES[chapter]
+
 _GITA_SHANKARA_CHAPTER_HEADINGS = (
     "प्रथमोऽध्यायः", "द्वितीयोऽध्यायः", "तृतीयोऽध्यायः", "चतुर्थोऽध्यायः",
     "पञ्चमोऽध्यायः", "षष्ठोऽध्यायः", "सप्तमोऽध्यायः", "अष्टमोऽध्यायः",
@@ -1366,8 +1383,9 @@ def _sanskrit_wikisource_unit_label(work: dict, edition: dict, label: str, unit_
     """Use a pinned source page's own Devanāgarī heading when it identifies a unit."""
     if work["id"] == "bhagavad-gita":
         chapter = _first_outline_number(label) or _first_outline_number(unit_id)
-        if chapter in _GITA_CHAPTER_TITLES:
-            return _GITA_CHAPTER_TITLES[chapter]
+        source_title = _gita_sanskrit_chapter_title(chapter)
+        if source_title:
+            return source_title
     if work["id"] in {
         "brahma-sutras", "brahmavaivarta-purana", "bhavisya-purana",
         "garuda-purana", "markandeya-purana", "naradiya-purana",
@@ -1428,7 +1446,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                     for verse in verses
                 )
                 if blocks:
-                    heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
+                    heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                     rendered.append(heading + blocks)
             return "".join(rendered)
         if edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara":
@@ -1456,7 +1474,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 for verse in verses:
                     verse_label = _gita_verse_number(verse)
                     pairs.append(_gita_commentary_pair(verse, commentary_by_verse.get(verse_label, "")))
-                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
+                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 rendered.append(heading + "".join(pairs))
             return "".join(rendered)
         if edition["kind"] == "sanskrit-bhashya" and commentary_id in {
@@ -1479,7 +1497,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 )
                 verses = _gita_chapter_verses(number)
                 blocks = _gita_grouped_commentary_html(verses, groups)
-                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
+                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 if blocks:
                     rendered.append(heading + blocks)
             return "".join(rendered)
@@ -1504,7 +1522,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                             intro,
                             class_name="library-sanskrit-text library-gita-bhashya",
                         ) + blocks
-                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
+                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 if blocks:
                     rendered.append(heading + blocks)
             return "".join(rendered)
@@ -1846,8 +1864,9 @@ def _text_page(work: dict, edition: dict) -> str:
         if is_sanskrit:
             if work["id"] == "bhagavad-gita" and unit:
                 chapter = _first_outline_number(label) or _first_outline_number(unit_id)
-                if chapter in _GITA_CHAPTER_TITLES:
-                    return f"अध्यायः {_deva_number(chapter)} — {_GITA_CHAPTER_TITLES[chapter]}"
+                source_title = _gita_sanskrit_chapter_title(chapter)
+                if source_title:
+                    return f"अध्यायः {_deva_number(chapter)} — {source_title}"
             if unit_id:
                 source_label = _sanskrit_wikisource_unit_label(work, edition, label, unit_id)
                 if source_label:

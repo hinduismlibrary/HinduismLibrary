@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -919,6 +919,13 @@ def main() -> None:
                 errors.append(f"{work_id}: Sanskrit text heading includes the contents label")
             if kind == "sanskrit" and any(not label.strip() for label in page.unit_link_texts):
                 errors.append(f"{work_id}: Sanskrit contents contain a blank blue link")
+            if work_id == "bhagavad-gita" and kind == "sanskrit":
+                expected_gita_contents = [
+                    f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
+                    for number in range(1, 19)
+                ]
+                if page.unit_link_texts != expected_gita_contents:
+                    errors.append("Gītā Sanskrit contents do not match the pinned Wikisource chapter names")
             if work_id == "manu" and kind == "sanskrit" and page.unit_link_texts and page.unit_link_texts[0] != "प्रथमोध्यायः":
                 errors.append("Manu Sanskrit contents must use the pinned Devanāgarī chapter heading")
             if work_id == "mahabharata" and kind == "sanskrit" and page.critical_edition_loaders != expected_units:
@@ -977,6 +984,13 @@ def main() -> None:
                     errors.append(f"{work_id}/{route_id}: template panels inherit shared visible-panel styling")
                 if len(page.unit_links) != expected_units:
                     errors.append(f"{work_id}/{route_id}: expected {expected_units} blue unit links, found {len(page.unit_links)}")
+                if work_id == "bhagavad-gita" and is_sanskrit_route:
+                    expected_gita_contents = [
+                        f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
+                        for number in range(1, 19)
+                    ]
+                    if page.unit_link_texts != expected_gita_contents:
+                        errors.append(f"{work_id}/{route_id}: Sanskrit contents do not match the pinned Wikisource chapter names")
                 linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
                 if linked_targets != set(page.templates):
                     errors.append(f"{work_id}/{route_id}: unit links do not exactly match template targets")
