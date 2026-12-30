@@ -25,6 +25,13 @@
   }
   const localSourceCache = new Map();
   const criticalEditionCache = new Map();
+  const GITA_SHANKARA_CHAPTER_HEADINGS = [
+    "प्रथमोऽध्यायः", "द्वितीयोऽध्यायः", "तृतीयोऽध्यायः", "चतुर्थोऽध्यायः",
+    "पञ्चमोऽध्यायः", "षष्ठोऽध्यायः", "सप्तमोऽध्यायः", "अष्टमोऽध्यायः",
+    "नवमोऽध्यायः", "दशमोऽध्यायः", "एकादशोऽध्यायः", "द्वादशोऽध्यायः",
+    "त्रयोदशोऽध्यायः", "चतुर्दशोऽध्यायः", "पञ्चदशोऽध्यायः", "षोडशोऽध्यायः",
+    "सप्तदशोऽध्यायः"
+  ];
 
   function activeUnit() {
     const id = decodeURIComponent(window.location.hash.slice(1));
@@ -189,6 +196,29 @@
       : null;
   }
 
+  function extractGitaShankaraChapter(text, chapterNumber) {
+    const heading = GITA_SHANKARA_CHAPTER_HEADINGS[Number(chapterNumber) - 1];
+    if (!heading) return "";
+    const lines = String(text || "").split("\n");
+    const wanted = normalize(heading);
+    const start = lines.findIndex(line => normalize(line) === wanted);
+    if (start < 0) return "";
+    const following = new Set(GITA_SHANKARA_CHAPTER_HEADINGS.slice(Number(chapterNumber)).map(normalize));
+    let end = lines.length;
+    for (let index = start + 1; index < lines.length; index++) {
+      const line = normalize(lines[index]);
+      if (following.has(line)) {
+        end = index;
+        break;
+      }
+    }
+    return lines.slice(start + 1, end)
+      .filter(line => !/^\s*वर्गः\s*[:：]/u.test(line))
+      .join("\n")
+      .replace(/\n{3,}/g, "\n\n")
+      .trim();
+  }
+
   function extractSourceSection(text, sectionKey) {
     const key = String(sectionKey || "").split(".").filter(Boolean);
     if (!key.length) return text;
@@ -312,7 +342,12 @@
         }));
       }
       const completeText = await localSourceCache.get(sourceUrl);
-      const section = extractSourceSection(completeText, host.dataset.sourceSectionKey);
+      const sectionKey = host.dataset.sourceSectionKey || "";
+      const isShankaraGita = (host.dataset.sourceTitle || "").includes("भगवद्गीताभाष्यम् -श्रीशङ्करकृतम्");
+      const shankaraChapter = isShankaraGita && /^\d+$/.test(sectionKey) ? Number(sectionKey) : 0;
+      const section = shankaraChapter
+        ? extractGitaShankaraChapter(completeText, shankaraChapter)
+        : extractSourceSection(completeText, sectionKey);
       const text = extractVerseRange(section, host.dataset.sourceVerseStart, host.dataset.sourceVerseEnd);
       if (!text) throw new Error("Source page contains no Devanāgarī text");
       const attribution = document.createElement("p");

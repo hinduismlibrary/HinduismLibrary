@@ -349,6 +349,35 @@ def verify_gita_reader_rendering() -> list[str]:
         )
         if template_match and re.search(r'<a\b[^>]*href="https?://', template_match.group(1)):
             errors.append(f"Gītā {route_id} Sanskrit text contains a clickable source link")
+    shankara_route = _wikisource_manifest().get("routes", {}).get("bhagavad-gita/sanskrit-with-shankara-bhashya", {})
+    shankara_chapter_18 = shankara_route.get("pages", {}).get("18", {})
+    shankara_record = _wikisource_record(
+        gita,
+        {"id": "sanskrit-with-shankara-bhashya", "kind": "sanskrit-bhashya"},
+        "Chapter 18 — The Yoga of Liberation and Renunciation",
+        "bhagavad-gita-chapters-chapter-18",
+    )
+    if (
+        shankara_chapter_18.get("revisionId") != 422526
+        or not shankara_record
+        or shankara_record.get("file") != "bhagavad-gita-shankara/chapter-18.json"
+    ):
+        errors.append("Śaṅkara Gītā chapter 18 must resolve to its pinned, separate source chapter")
+    chapter_18_source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
+    if chapter_18_source.is_file():
+        data = json.loads(chapter_18_source.read_text(encoding="utf-8"))
+        verses = data.get("verses", [])
+        if len(verses) != 78 or [unit.get("number") for unit in verses] != list(range(1, 79)):
+            errors.append("Śaṅkara Gītā chapter 18 must contain all 78 numbered root verses in source order")
+        if sum(bool(unit.get("commentary")) for unit in verses) != 77 or verses[-1].get("commentary"):
+            errors.append("Śaṅkara Gītā chapter 18 must show its 77 sourced bhāṣya blocks without inventing 18.78")
+        shankara_html = pages.get("sanskrit-with-shankara-bhashya", "")
+        root_count = shankara_html.count('class="library-sanskrit-text library-gita-root-verse"')
+        bhashya_count = shankara_html.count('class="library-sanskrit-text library-gita-bhashya"')
+        if root_count != 78 or bhashya_count != 77:
+            errors.append(f"Śaṅkara Gītā chapter 18 should render 78 root verses and 77 sourced bhāṣya blocks; found {root_count} and {bhashya_count}")
+    else:
+        errors.append("Śaṅkara Gītā chapter 18 source data file is missing")
     source_loader = (ROOT / "Code/JS/library-sanskrit-source.js").read_text(encoding="utf-8")
     for requirement in (
         'function isGitaEdition(host)',

@@ -685,6 +685,14 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     if not route:
         return None
     pages = route.get("pages", {})
+    if work["id"] == "bhagavad-gita" and edition["id"] == "sanskrit-with-shankara-bhashya":
+        _division, chapter = _chapter_numbers(label)
+        chapter = chapter or _first_outline_number(unit_id)
+        if chapter == 18 and pages.get("18"):
+            return pages["18"]
+        default = route.get("default")
+        if default and chapter is not None and 1 <= chapter <= 17:
+            return {**default, "sourceSectionKey": str(chapter)}
     for outline_id, source_key in (route.get("sourcePageByOutlineId") or {}).items():
         outline_slug = _slug(str(outline_id))
         if outline_slug and (unit_id == outline_slug or unit_id.endswith("-" + outline_slug)):
@@ -1280,6 +1288,16 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 if blocks:
                     rendered.append(heading + blocks)
             return "".join(rendered)
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id == "shankara" and chapter == 18:
+            source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
+            if source.is_file():
+                data = _read_json(str(source))
+                pairs = "".join(
+                    _gita_commentary_pair(unit.get("root", ""), unit.get("commentary", ""))
+                    for unit in data.get("verses", [])
+                )
+                if pairs:
+                    return pairs
 
     purana_index = {
         "bhagavata-purana": ("Bhagavata", "स्कन्धः"),

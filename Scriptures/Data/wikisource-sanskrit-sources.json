@@ -173,7 +173,18 @@
     "bhagavad-gita/sanskrit-with-shankara-bhashya": {
       "source": "Sanskrit Wikisource",
       "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
-      "pages": {},
+      "pages": {
+        "18": {
+          "file": "bhagavad-gita-shankara/chapter-18.json",
+          "title": "भगवद्गीता/मोक्षसंन्यासयोगः",
+          "url": "https://sa.wikisource.org/wiki/भगवद्गीता/मोक्षसंन्यासयोगः",
+          "sha256": "6f46b049bb8c667fd25767f2e4ea865ab6b9ff7bb1aa61bd6221a4d2f7f2e64a",
+          "revisionId": 422526,
+          "sourceTimestamp": "2026-12-22T05:57:33Z",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=422526",
+          "sourceSectionKey": "full"
+        }
+      },
       "default": {
         "file": "WikisourceSanskrit/90c798eee9d11bb6.txt",
         "title": "भगवद्गीताभाष्यम् -श्रीशङ्करकृतम्",
