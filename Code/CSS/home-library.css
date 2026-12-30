@@ -841,6 +841,17 @@ body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .
   font-size: 1.08rem !important;
   line-height: 1.85 !important;
 }
+body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-critical-edition-loader {
+  max-width: 78rem !important;
+  margin: .8rem 0 1rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--hl-fg) !important;
+  font-size: 1.08rem !important;
+  line-height: 1.85 !important;
+}
 
 body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-sanskrit-text {
   margin: .15rem 0 .45rem !important;
@@ -913,6 +924,17 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
   font-size: 1.12rem !important;
   line-height: 1.9 !important;
 }
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-critical-edition-loader {
+  max-width: 76rem !important;
+  margin: .25rem 0 .8rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--hl-fg) !important;
+  font-size: 1.12rem !important;
+  line-height: 1.9 !important;
+}
 
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
   margin: .15rem 0 .45rem !important;
@@ -937,6 +959,13 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
     font-size: 1.04rem !important;
     line-height: 1.9 !important;
   }
+}
+
+/* Sanskrit verse blocks share the page surface and never look like code panels. */
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
+  background: var(--hl-bg) !important;
+  border: 0 !important;
+  box-shadow: none !important;
 }
 
 @media (max-width: 740px) {

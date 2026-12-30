@@ -504,6 +504,13 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
         route_key_depth = 2
     route_division_match = re.search(r"(?:division|adhyaya)-(\d+)", unit_id)
     route_division_number = route_division_match.group(1) if route_division_match else None
+    if route_division_number is None and work["id"] == "ramayana":
+        ramayana_divisions = {
+            "balakanda": "1", "ayodhyakanda": "2", "aranyakanda": "3",
+            "kiskindhakanda": "4", "sundarakanda": "5", "yuddhakanda": "6",
+            "uttarakanda": "7",
+        }
+        route_division_number = next((number for key, number in ramayana_divisions.items() if key in unit_id), None)
     if target_heading:
         content_divisions = route.get("contents", [])
         matching_divisions = [
@@ -622,6 +629,28 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
     return []
 
 
+def _sanskrit_wikisource_unit_label(work: dict, edition: dict, label: str, unit_id: str) -> str:
+    """Use a pinned source page's own Devanāgarī heading when it identifies a unit."""
+    if work["id"] in {"brahma-sutras", "markandeya-purana"}:
+        return ""
+    for record in _cached_wikisource_records(work["id"], edition["id"], label, unit_id):
+        source_title = str(record.get("title", "")).replace("_", " ").strip()
+        if "/" not in source_title:
+            continue
+        heading = re.sub(r"\s+", " ", source_title.rsplit("/", 1)[-1]).strip(" .·—–:-")
+        if not re.search(r"[\u0900-\u097f]", heading) or re.search(r"[A-Za-z]", heading):
+            continue
+        if re.search(r"[०-९0-9]\s*[‌‍]?\s*[-–]\s*[०-९0-9]", heading):
+            continue
+        return heading.translate(str.maketrans("0123456789", "०१२३४५६७८९"))
+    return ""
+
+
+@lru_cache(maxsize=32768)
+def _cached_wikisource_records(work_id: str, edition_id: str, label: str, unit_id: str) -> tuple[dict, ...]:
+    return tuple(_wikisource_records_for_unit({"id": work_id}, {"id": edition_id}, label, unit_id))
+
+
 def _sanskrit_content_key(work: dict, edition: dict, label: str, unit_id: str) -> tuple:
     """Group contents links that resolve to the same complete Sanskrit source."""
     if work["id"] == "brahma-sutras":
@@ -632,7 +661,7 @@ def _sanskrit_content_key(work: dict, edition: dict, label: str, unit_id: str) -
     if local_content:
         digest = hashlib.sha256(local_content.encode("utf-8")).hexdigest()
         return ("local", work["id"], edition["id"], digest)
-    records = _wikisource_records_for_unit(work, edition, label, unit_id)
+    records = _cached_wikisource_records(work["id"], edition["id"], label, unit_id)
     if records:
         identities = tuple(sorted(
             str(record.get("file") or record.get("revisionUrl") or record.get("url") or record.get("title", ""))
@@ -825,6 +854,8 @@ def _devanagari_number(value: str) -> str:
 def _sanskrit_outline_label(work: dict, label: str) -> str:
     """Render a structural label in Devanāgarī, omitting English chapter titles."""
     label = str(label).strip()
+    if work["id"] == "isa-upanisad" and label.casefold() == "kāṇva recension":
+        return "काण्वशाखा"
     if re.search(r"[\u0900-\u097f]", label):
         if re.search(r"[A-Za-z]", label):
             runs = re.findall(r"[\u0900-\u097f०-९0-9][\u0900-\u097f०-९0-9\s।॥:;,.·—–-]*", label)
@@ -860,7 +891,7 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
 
     english_heading_words = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "the", "to", "with"}
     number_match = re.match(
-        r"^(?P<kind>Chapter|Adhyāya|Adhyaya|Sarga|Canto|Praśna|Prasna|Book|Part|Section|Pāda|Pada|Adhikaraṇa|Adhikarana|Kāṇḍa|Kanda|Khaṇḍa|Khanda|Skandha|Vallī|Valli|Prapāṭhaka|Prapathaka|Parva|Aṃśa|Amsa)"
+        r"^(?P<kind>Chapter|Adhyāya|Adhyaya|Sarga|Canto|Praśna|Prasna|Mantra|Book|Part|Section|Pāda|Pada|Adhikaraṇa|Adhikarana|Kāṇḍa|Kanda|Khaṇḍa|Khanda|Skandha|Vallī|Valli|Prapāṭhaka|Prapathaka|Parva|Aṃśa|Amsa)"
         r"\s+(?P<number>[0-9]+(?:[-–][0-9]+)?[a-z]?|[IVXLCDM]+)\b",
         label,
         re.IGNORECASE,
@@ -878,6 +909,8 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
             term = "सर्गः"
         elif kind in {"praśna", "prasna"}:
             term = "प्रश्नः"
+        elif kind == "mantra":
+            term = "मन्त्रः"
         elif kind == "adhikaraṇa":
             term = "अधिकरणम्"
         elif kind in {"pāda", "pada"}:
@@ -898,6 +931,8 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
             term = "पर्व"
         elif kind in {"aṃśa", "amsa"}:
             term = "अंशः"
+        elif kind in {"book", "part"} and re.search(r"\bskandha\b", label, re.IGNORECASE):
+            term = "स्कन्धः"
         else:
             term = "भागः"
         rendered_label = f"{term} {number}{' ' + suffix if suffix else ''}"
@@ -913,11 +948,33 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
 
     # Parent divisions are source IAST names, not English summaries. Convert only
     # labels with Sanskrit diacritics; translated chapter titles use numbered labels.
-    words = {word.casefold() for word in re.findall(r"[A-Za-z]+", label)}
+    words = {word.casefold() for word in re.findall(r"[A-Za-z\u00c0-\u024f\u1e00-\u1eff]+", label)}
     if not words.intersection(english_heading_words) and re.search(r"[āīūṛṝḷṃḥśṣṭḍṇṅñĀĪŪṚṜḶṂḤŚṢṬḌṆṄÑ]", label):
         rendered = _iast_to_devanagari(label)
         return re.sub(r"[0-9]", lambda match: _devanagari_number(match.group(0)), rendered)
     return "विभागः"
+
+
+def _sanskrit_source_section_key(work: dict, label: str, unit_number: int | None = None) -> str:
+    """Return the numeric chapter path used to split a cached multi-chapter source."""
+    if work["id"] == "markandeya-purana" and unit_number is not None:
+        return str(unit_number)
+    ascii_label = str(label).translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+    numbers = re.findall(r"\d+", ascii_label)
+    if len(numbers) >= 2:
+        return ".".join(numbers[-2:])
+    if numbers:
+        return numbers[-1]
+    return ""
+
+
+_MAHABHARATA_PARVA_NUMBERS = {
+    "adi-parva": 1, "sabha-parva": 2, "aranyaka-parva": 3, "virata-parva": 4,
+    "udyoga-parva": 5, "bhisma-parva": 6, "drona-parva": 7, "karna-parva": 8,
+    "salya-parva": 9, "sauptika-parva": 10, "stri-parva": 11, "shanti-parva": 12, "santi-parva": 12,
+    "anusasana-parva": 13, "asvamedhika-parva": 14, "asramavasika-parva": 15,
+    "mausala-parva": 16, "mahaprasthanika-parva": 17, "svargarohana-parva": 18,
+}
 
 
 def _chapter_unit_label(label: str) -> bool:
@@ -970,21 +1027,35 @@ def _text_page(work: dict, edition: dict) -> str:
     if chapter_count > 100:
         body_classes += " library-edition-wide-toc"
 
-    def display_label(label: str, *, unit: bool = False) -> str:
+    def display_label(label: str, *, unit: bool = False, unit_id: str = "", fallback_label: str = "") -> str:
         if is_sanskrit:
-            return _sanskrit_outline_label(work, label)
+            if unit_id:
+                source_label = _sanskrit_wikisource_unit_label(work, edition, label, unit_id)
+                if source_label:
+                    return source_label
+            return _sanskrit_outline_label(work, fallback_label or label)
         return _english_outline_label(label, unit=unit)
+
+    def content_heading(parts: tuple[str, ...]) -> str:
+        return " — ".join(part for part in parts if part and part not in {"Contents", "विषयसूची", "अध्यायाः", "सर्गाः", "पादाः"})
 
     page_heading = escape(page_title)
     browser_title = page_title
-    page_language = "sa" if is_sanskrit else "en"
+    page_language = "sa-Deva" if is_sanskrit else "en"
     contents_label = "विषयसूची" if is_sanskrit else "Chapters"
     return_label = "विषयसूची" if is_sanskrit else "Chapters"
     complete_label = "पूर्णपाठः" if is_sanskrit else "Complete text"
 
     source_credit_html = ""
+    if work["id"] == "mahabharata" and is_sanskrit:
+        source_credit_html = (
+            '<p class="library-source-attribution library-source-license" lang="en">'
+            'Critical edition text from <a href="https://indology.info/bombay/mahabharata/welcome.html" '
+            'target="_blank" rel="noopener noreferrer">Bombay Indology</a>; '
+            '© 1999 Bhandarkar Oriental Research Institute.</p>'
+        )
     license_name = str(source_route.get("license", "")).strip().rstrip(". ")
-    if license_name or source_route.get("licenseUrl"):
+    if not source_credit_html and (license_name or source_route.get("licenseUrl")):
         attribution = str(source_route.get("attribution", "")).strip().rstrip(". ")
         license_url = str(source_route.get("licenseUrl", "")).strip()
         source_record = next(
@@ -1077,17 +1148,11 @@ def _text_page(work: dict, edition: dict) -> str:
             + "</div>"
         )
 
-    unit_templates: list[tuple[str, str]] = []
-    sanskrit_source_targets: dict[tuple, str] = {}
+    unit_templates: list[tuple[str, str, str, str]] = []
 
     def template_target(label: str, unit_id: str, proposed_target: str) -> tuple[str, bool]:
-        if not is_sanskrit:
-            return proposed_target, True
-        source_key = _sanskrit_content_key(work, edition, label, unit_id)
-        existing_target = sanskrit_source_targets.get(source_key)
-        if existing_target:
-            return existing_target, False
-        sanskrit_source_targets[source_key] = proposed_target
+        # Keep a distinct anchor for every contents entry. Batched source
+        # pages are split by their printed chapter markers in the reader.
         return proposed_target, True
 
     def division_units(division: dict) -> list[dict]:
@@ -1103,12 +1168,27 @@ def _text_page(work: dict, edition: dict) -> str:
             ]
         return division.get("units") or []
 
-    def unit_template(label: str, unit_id: str) -> str:
+    def unit_template(label: str, unit_id: str, source_label: str, source_section_key: str = "") -> str:
         if is_sanskrit:
             critical_source = work.get("criticalEditionSourceUrl", "") if work["id"] in {"mahabharata", "ramayana"} else ""
-            source_content = _local_sanskrit_content(work, edition, label, unit_id)
-            wikisource_records = _wikisource_records_for_unit(work, edition, label, unit_id)
-            if critical_source and not wikisource_records:
+            source_content = _local_sanskrit_content(work, edition, source_label or label, unit_id)
+            wikisource_records = _cached_wikisource_records(work["id"], edition["id"], source_label or label, unit_id)
+            source_route = _wikisource_manifest().get("routes", {}).get(work["id"] + "/" + edition["id"], {})
+            has_batched_source = not source_route.get("pages") or any(
+                re.search(r"[०-९0-9]+\s*[‌‍]?\s*[-–]\s*[‌‍]?\s*[०-९0-9]+", str(record.get("title", "")))
+                for record in wikisource_records
+            )
+            active_section_key = source_section_key if has_batched_source else ""
+            if work["id"] == "mahabharata" and source_section_key and "." in source_section_key:
+                parva_number, _chapter_number = source_section_key.split(".", 1)
+                critical_text_url = f"https://indology.info/bombay/mahabharata/text/UD/MBh{int(parva_number):02d}.txt"
+                content_html = (
+                    '<div class="library-critical-edition-loader" '
+                    f'data-source-url="{escape(critical_text_url, quote=True)}" '
+                    f'data-chapter-key="{escape(source_section_key, quote=True)}">'
+                    '<p lang="sa-Deva">आलोचनात्मकसंस्करणस्य पाठः लोड्यते…</p></div>'
+                )
+            elif critical_source and not wikisource_records:
                 content_html = (
                     '<div class="library-critical-source"><p class="library-source-attribution" lang="sa">'
                     f'<a href="{escape(critical_source, quote=True)}" target="_blank" '
@@ -1130,6 +1210,7 @@ def _text_page(work: dict, edition: dict) -> str:
                         source_hosts.append(
                             '<div class="library-wikisource-local" '
                             f'data-source-file="{escape(wikisource_record["file"], quote=True)}" '
+                            f'data-source-section-key="{escape(active_section_key, quote=True)}" '
                             f'data-source-title="{escape(str(wikisource_record.get("title", "")), quote=True)}" '
                             f'data-source-url="{escape(source_url, quote=True)}">'
                             '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
@@ -1137,6 +1218,7 @@ def _text_page(work: dict, edition: dict) -> str:
                     else:
                         source_hosts.append(
                             '<div class="library-wikisource-api" '
+                            f'data-source-section-key="{escape(active_section_key, quote=True)}" '
                             f'data-source-title="{escape(str(wikisource_record.get("title", "")), quote=True)}" '
                             f'data-source-url="{escape(source_url, quote=True)}">'
                             '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
@@ -1147,14 +1229,15 @@ def _text_page(work: dict, edition: dict) -> str:
                 commentary_author = str((edition.get("commentary") or {}).get("author", ""))
                 commentary_author_deva = _iast_to_devanagari(commentary_author) if commentary_author else ""
                 edition_source = str((edition.get("commentary") or {}).get("source", ""))
-                full_work_fallback = _sanskrit_content_key(work, edition, label, unit_id)[0] == "single-fallback"
+                full_work_fallback = _sanskrit_content_key(work, edition, source_label or label, unit_id)[0] == "single-fallback"
                 chapter_title = (
                     ""
                     if unit_id.endswith("complete-text") or full_work_fallback
-                    else display_label(label, unit=True)
+                    else display_label(source_label or label, unit=True, unit_id=unit_id, fallback_label=label)
                 )
                 content_html = (
                     '<div class="library-wikisource-loader" '
+                    f'data-source-section-key="{escape(source_section_key, quote=True)}" '
                     f'data-work-title="{escape(work["sanskritTitleDeva"], quote=True)}" '
                     f'data-commentary-title="{escape(commentary_title, quote=True)}" '
                     f'data-commentary-author="{escape(commentary_author_deva, quote=True)}" '
@@ -1171,7 +1254,7 @@ def _text_page(work: dict, edition: dict) -> str:
         )
         return (
             f'<section class="library-template-unit" id="{escape(unit_id, quote=True)}">'
-            f'<h2 class="hp-section-title library-unit-title">{escape(label)}</h2>{content_html}'
+            f'<h2 class="hp-section-title library-unit-title" lang="{page_language}">{escape(label)}</h2>{content_html}'
             f'{return_link}</section>'
         )
 
@@ -1189,16 +1272,17 @@ def _text_page(work: dict, edition: dict) -> str:
         suppress_heading = not parent_labels and label == contents_label
         heading = "" if suppress_heading else escape(label)
         if is_template_unit:
-            full_label = " — ".join(parent_labels + (label,))
+            full_label = content_heading(parent_labels + (label,))
             proposed_target = _slug("-".join((work["id"], *path_ids, "chapter-text")))
-            target_id, should_render = template_target(full_label, proposed_target, proposed_target)
+            lookup_label = content_heading(parent_labels + (label,))
+            target_id, should_render = template_target(lookup_label, proposed_target, proposed_target)
             if should_render:
-                unit_templates.append((full_label, target_id))
+                unit_templates.append((full_label, target_id, lookup_label, _sanskrit_source_section_key(work, lookup_label)))
             heading = (
-                f'<a class="library-unit-link library-division-link" href="#{escape(target_id, quote=True)}">'
+                f'<a class="library-unit-link library-division-link" lang="{page_language}" href="#{escape(target_id, quote=True)}">'
                 f'{escape(label)}</a>'
             )
-        heading_html = f'<h3 class="hp-subsection-title">{heading}</h3>' if heading else ""
+        heading_html = f'<h3 class="hp-subsection-title" lang="{page_language}">{heading}</h3>' if heading else ""
         if division.get("children"):
             content = "".join(
                 render_division(child, parent_labels + (label,), path_ids)
@@ -1217,38 +1301,56 @@ def _text_page(work: dict, edition: dict) -> str:
                     f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
                     f'{heading_html}</section>'
                 )
-            unit_label = display_label(source_label) if is_sanskrit else label
             unit_id = _slug("-".join((work["id"], *path_ids, "entry")))
-            unit_templates.append((" — ".join(parent_labels + (label,)), unit_id))
+            unit_label = display_label(source_label, unit=True) if is_sanskrit else label
+            lookup_label = content_heading(parent_labels + (label, unit_label))
+            if is_sanskrit:
+                unit_label = _sanskrit_wikisource_unit_label(work, edition, lookup_label, unit_id) or unit_label
+            unit_templates.append((content_heading(parent_labels + (unit_label,)), unit_id, lookup_label, _sanskrit_source_section_key(work, lookup_label)))
             return (
                 f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
                 f'{heading_html}'
                 f'<ul class="hp-link-list catalog-grid-list library-unit-list">'
-                f'<li><a class="library-unit-link" href="#{unit_id}">{escape(unit_label)}</a></li></ul>'
+                f'<li><a class="library-unit-link" lang="{page_language}" href="#{unit_id}">{escape(unit_label)}</a></li></ul>'
                 '</section>'
             )
 
         items = []
         for number, unit in enumerate(units, 1):
             source_unit_label = str(unit.get("label") or f'{division.get("unitLabel", "Unit")} {number}')
-            unit_label = display_label(source_unit_label, unit=True)
             unit_id = str(unit.get("id") or f"unit-{number}")
             if unit.get("children") or unit.get("units") or "count" in unit:
+                unit_label = display_label(source_unit_label, unit=True)
                 items.append(
                     '<li class="library-unit-group">'
                     + render_division(unit, parent_labels + (label,), path_ids)
                     + '</li>'
                 )
             else:
-                full_label = " — ".join(parent_labels + (label, unit_label))
                 proposed_target = _slug("-".join((work["id"], *path_ids, unit_id)))
-                target_id, should_render = template_target(full_label, proposed_target, proposed_target)
+                unit_label = display_label(source_unit_label, unit=True)
+                lookup_label = content_heading(parent_labels + (label, unit_label))
+                source_section_key = _sanskrit_source_section_key(work, lookup_label, number)
+                if is_sanskrit and work["id"] == "markandeya-purana":
+                    unit_label = f"अध्यायः {_deva_number(number)}"
+                    lookup_label = unit_label
+                if is_sanskrit and work["id"] == "mahabharata":
+                    parva_number = next((
+                        parva for path_id, parva in _MAHABHARATA_PARVA_NUMBERS.items()
+                        if path_id in path_ids
+                    ), None)
+                    chapter_number = _first_outline_number(source_unit_label)
+                    if parva_number is not None and chapter_number is not None:
+                        source_section_key = f"{parva_number}.{chapter_number}"
+                unit_label = _sanskrit_wikisource_unit_label(work, edition, lookup_label, proposed_target) or unit_label if is_sanskrit else unit_label
+                full_label = unit_label if is_sanskrit and work["id"] == "markandeya-purana" else content_heading(parent_labels + (label, unit_label))
+                target_id, should_render = template_target(lookup_label, proposed_target, proposed_target)
                 items.append(
-                    f'<li><a class="library-unit-link" href="#{escape(target_id, quote=True)}">'
+                    f'<li><a class="library-unit-link" lang="{page_language}" href="#{escape(target_id, quote=True)}">'
                     f'{escape(unit_label)}</a></li>'
                 )
                 if should_render:
-                    unit_templates.append((full_label, target_id))
+                    unit_templates.append((full_label, target_id, lookup_label, source_section_key))
         list_class = "hp-link-list catalog-grid-list library-unit-list"
         return (
             f'<section class="library-outline-group" id="{escape(division_id, quote=True)}">'
@@ -1264,9 +1366,9 @@ def _text_page(work: dict, edition: dict) -> str:
             '<ul class="hp-link-list catalog-grid-list library-unit-list">'
             f'<li><a class="library-unit-link" href="#{unit_id}">{complete_label}</a></li></ul></section>'
         )
-        unit_templates.append((complete_label, unit_id))
+        unit_templates.append((complete_label, unit_id, complete_label, ""))
 
-    template_html = "".join(unit_template(label, unit_id) for label, unit_id in unit_templates)
+    template_html = "".join(unit_template(label, unit_id, source_label, section_key) for label, unit_id, source_label, section_key in unit_templates)
 
     return f'''<!doctype html>
 <html lang="{page_language}" class="home-library-shell">
@@ -1277,18 +1379,18 @@ def _text_page(work: dict, edition: dict) -> str:
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-sanskrit-parity-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-sanskrit-reader-clean-3">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
     <header class="hp-home-header">
       <h1 class="hp-home-title" lang="{'sa-Deva' if is_sanskrit else page_language}">{page_heading}</h1>
     </header>
-    <section class="library-template-targets" aria-label="{'पाठरूपम्' if is_sanskrit else 'Text template'}">{template_html}</section>
     {source_credit_html}
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
       <section class="hp-panel library-edition-contents" id="contents"><h2 class="hp-section-title" lang="{page_language}">{contents_label}</h2>{outline_html}</section>
     </div></div>
+    <section class="library-template-targets" aria-label="{'पाठरूपम्' if is_sanskrit else 'Text template'}">{template_html}</section>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>

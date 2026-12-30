@@ -253,7 +253,11 @@ jobs:
               && ! grep -Fq 'Matsya Purāṇa 53.11–56' /tmp/vd-subject-home.html \
               && ! grep -Fq 'Thirty Sanskrit and English treatises and stotrams.' /tmp/vd-subject-home.html \
               && grep -Fq 'library-catalog-home' /tmp/vd-subject-home.html \
-              && grep -Fq 'home-library.css?v=20261229-library-edition-wide-1' /tmp/vd-subject-home.html \
+              && grep -Fq 'home-library.css?v=' /tmp/vd-subject-home.html \
+              && home_css_version="$(grep -oE 'home-library\.css\?v=[^\" ]+' /tmp/vd-subject-home.html | head -n 1 | sed 's/.*?//')" \
+              && test -n "$home_css_version" \
+              && curl --fail --silent --show-error --location --max-time 20 "${PAGE_URL%/}/assets/css/home-library.css?${home_css_version}" -o /tmp/vd-home-library.css \
+              && grep -Fq 'background: var(--hl-bg) !important' /tmp/vd-home-library.css \
               && grep -Fq '<section class="hp-panel" id="advaita" hidden>' /tmp/vd-subject-home.html \
               && grep -Fq '<section class="hp-panel" id="buddhism" hidden>' /tmp/vd-subject-home.html \
               && grep -Fq '<section class="hp-panel" id="hindu-articles" hidden>' /tmp/vd-subject-home.html \
@@ -263,18 +267,20 @@ jobs:
               && ! grep -Fq 'vd-mobile-library' /tmp/vd-subject-home.html \
               && grep -Fq 'vd-topic-directory' /tmp/vd-subject-home.html; then
               if curl --fail --silent --show-error --location --max-time 20 "${PAGE_URL%/}/articles/hinduism-on-women/?release=${GITHUB_SHA}" -o /tmp/vd-outline-page.html \
-                && grep -Fq 'docs-design.css?v=20261229-library-edition-wide-1' /tmp/vd-outline-page.html \
+                && grep -Fq 'docs-design.css?v=' /tmp/vd-outline-page.html \
                 && grep -Fq 'id="desktop-toc"' /tmp/vd-outline-page.html \
-                && curl --fail --silent --show-error --location --max-time 20 "${PAGE_URL%/}/assets/css/docs-design.css?v=20261229-library-edition-wide-1" -o /tmp/vd-outline.css \
+                && docs_css_version="$(grep -oE 'docs-design\.css\?v=[^\" ]+' /tmp/vd-outline-page.html | head -n 1 | sed 's/.*?//')" \
+                && test -n "$docs_css_version" \
+                && curl --fail --silent --show-error --location --max-time 20 "${PAGE_URL%/}/assets/css/docs-design.css?${docs_css_version}" -o /tmp/vd-outline.css \
                 && ! grep -Fq 'class="vd-docs-sidebar"' /tmp/vd-outline-page.html \
                 && ! grep -Fq 'class="vd-mobile-bar"' /tmp/vd-outline-page.html \
                 && grep -Fq 'Firehymn reading palette' /tmp/vd-outline.css \
                 && grep -Fq 'Firehymn reader shell' /tmp/vd-outline.css \
-                 && grep -Fq 'prefers-color-scheme:dark' /tmp/vd-outline.css \
+                && grep -Fq 'prefers-color-scheme:dark' /tmp/vd-outline.css \
                 && grep -Fq 'mobile-toc' /tmp/vd-outline.css \
                 && curl --fail --silent --show-error --location --max-time 20 "${PAGE_URL%/}/articles/srimad-bhagavatam-canto-01-sridhara-svami/?release=${GITHUB_SHA}" -o /tmp/vd-canto-reader.html \
                 && grep -Fq 'data-bhagavatam-reader' /tmp/vd-canto-reader.html \
-                && grep -Fq 'docs-design.css?v=20261229-library-edition-wide-1' /tmp/vd-canto-reader.html; then
+                && grep -Fq 'docs-design.css?v=' /tmp/vd-canto-reader.html; then
                 echo "The Firehymn palette, document contents, and reader templates are publicly accessible."
                 exit 0
               fi
