@@ -340,3 +340,4 @@ Known source limits: the home page’s requested “every bhāṣya” claim exc
 - This review pass covers the locally pinned Gītā Sanskrit witnesses; the other catalogued commentary options remain in their current source/search routes and have not been treated as transcribed text.
 - Gītā-specific checks confirm identical chapter anchors and 701 distinct root-verse markers on the raw text and the four locally pinned commentary routes.
 - All 36 Gītā edition pages now use the same 18 internal chapter anchors. Clickable source links have been removed from the Gītā contents and Sanskrit chapter bodies; plain-text source/license details sit collapsed after the contents.
+- Sanskrit Gītā contents now render as one अध्यायाः heading with numbered Devanāgarī titles (अध्यायः १ — अर्जुनविषादयोगः through अध्यायः १८ — मोक्षसंन्यासयोगः); every link resolves to the matching chapter heading.

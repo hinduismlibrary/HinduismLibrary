@@ -276,6 +276,30 @@ def verify_gita_reader_rendering() -> list[str]:
         contents_hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"', contents_match.group(1)) if contents_match else []
         if not contents_match or any(not href.startswith("#") for href in contents_hrefs):
             errors.append(f"Gītā {route_id} contents contain a nonlocal source link")
+        if route_id.startswith("sanskrit-") and contents_match:
+            contents_html = contents_match.group(1)
+            contents_labels = re.findall(
+                r'<a class="library-unit-link"[^>]*href="#[^"]+"[^>]*>(.*?)</a>',
+                contents_html,
+                flags=re.DOTALL,
+            )
+            expected_labels = [
+                f"अध्यायः {_deva_number(number)} — {title}"
+                for number, title in _GITA_CHAPTER_TITLES.items()
+            ]
+            if contents_labels != expected_labels:
+                errors.append(f"Gītā {route_id} contents need numbered original Sanskrit chapter titles")
+            if "<h3 class=\"hp-subsection-title\"" in contents_html:
+                errors.append(f"Gītā {route_id} contents has a redundant chapter subheading")
+            unit_headings = dict(re.findall(
+                r'<section class="library-template-unit" id="([^"]+)"><h2[^>]*>(.*?)</h2>',
+                html,
+                flags=re.DOTALL,
+            ))
+            for target, expected_label in zip(english_targets, expected_labels):
+                if unit_headings.get(target) != expected_label:
+                    errors.append(f"Gītā {route_id} chapter target {target} does not match its Sanskrit contents link")
+                    break
         body_match = re.search(r'<body\b[^>]*class="([^"]+)"', html)
         if not body_match or "library-gita-edition" not in body_match.group(1).split():
             errors.append(f"Gītā {route_id} is missing the shared Gītā edition behavior")

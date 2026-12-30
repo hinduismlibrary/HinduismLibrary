@@ -1616,6 +1616,10 @@ def _text_page(work: dict, edition: dict) -> str:
 
     def display_label(label: str, *, unit: bool = False, unit_id: str = "", fallback_label: str = "") -> str:
         if is_sanskrit:
+            if work["id"] == "bhagavad-gita" and unit:
+                chapter = _first_outline_number(label) or _first_outline_number(unit_id)
+                if chapter in _GITA_CHAPTER_TITLES:
+                    return f"अध्यायः {_deva_number(chapter)} — {_GITA_CHAPTER_TITLES[chapter]}"
             if unit_id:
                 source_label = _sanskrit_wikisource_unit_label(work, edition, label, unit_id)
                 if source_label:
@@ -1629,7 +1633,11 @@ def _text_page(work: dict, edition: dict) -> str:
     page_heading = escape(page_title)
     browser_title = page_title
     page_language = "sa-Deva" if is_sanskrit else "en"
-    contents_label = "विषयसूची" if is_sanskrit else "Chapters"
+    contents_label = (
+        "अध्यायाः" if work["id"] == "bhagavad-gita" and is_sanskrit
+        else "विषयसूची" if is_sanskrit
+        else "Chapters"
+    )
     return_label = "विषयसूची" if is_sanskrit else "Chapters"
     complete_label = "पूर्णपाठः" if is_sanskrit else "Complete text"
 
@@ -1973,7 +1981,10 @@ def _text_page(work: dict, edition: dict) -> str:
                     chapter_number = _first_outline_number(source_unit_label)
                     if parva_number is not None and chapter_number is not None:
                         source_section_key = f"{parva_number}.{chapter_number}"
-                unit_label = _sanskrit_wikisource_unit_label(work, edition, lookup_label, proposed_target) or unit_label if is_sanskrit else unit_label
+                if is_sanskrit and work["id"] == "bhagavad-gita":
+                    unit_label = display_label(source_unit_label, unit=True, unit_id=proposed_target)
+                elif is_sanskrit:
+                    unit_label = _sanskrit_wikisource_unit_label(work, edition, lookup_label, proposed_target) or unit_label
                 full_label = unit_label if is_sanskrit and work["id"] == "markandeya-purana" else content_heading(parent_labels + (label, unit_label))
                 target_id, should_render = template_target(lookup_label, proposed_target, proposed_target)
                 items.append(
