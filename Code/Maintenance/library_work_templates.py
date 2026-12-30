@@ -449,6 +449,75 @@ def _sanskrit_block(text: str, *, class_name: str = "library-sanskrit-text") -> 
     return f'<p class="{class_name}" lang="sa-Deva">{escape(text)}</p>'
 
 
+def _commentary_sanskrit_blocks(text: str) -> str:
+    """Display explicit numbered śloka blocks in muted Devanāgarī above prose."""
+    text = str(text or "").strip()
+    if not text:
+        return ""
+    paragraphs = [item.strip() for item in re.split(r"\n\s*\n+", text) if item.strip()]
+    commentary_lead = re.compile(r"^(?:भाष्य(?:म्)?|टीका|ननु|तत्र|अत्र|अतः|कथम्|उच्यते|व्याख्या|ए[.।])(?:\s|$)")
+    number_marker = re.compile(
+        r"(?:॥|।)\s*(?:[^\s॥।]{0,16})?[०-९0-9]+(?:[.,][०-९0-9]+)*\s*(?:॥|।)?\s*$"
+    )
+
+    def is_root_verse(paragraph: str) -> bool:
+        clean = re.sub(r"(?:[ \t]*।){2,}[ \t]*", "॥", paragraph.strip())
+        lines = [line.strip() for line in clean.splitlines() if line.strip()]
+        if not lines or len(clean) > 900 or len(lines) > 14 or not re.search(r"[\u0900-\u097f]", clean):
+            return False
+        if commentary_lead.match(lines[0]):
+            return False
+        last_line = lines[-1]
+        numbered = bool(number_marker.search(last_line))
+        unnumbered = len(lines) >= 2 and last_line.endswith("॥") and clean.count("॥") >= 2
+        return numbered or unnumbered
+
+    def is_verse_pada(paragraph: str) -> bool:
+        clean = paragraph.strip()
+        lines = [line.strip() for line in clean.splitlines() if line.strip()]
+        return (
+            len(clean) <= 180
+            and len(lines) == 1
+            and bool(re.search(r"[\u0900-\u097f]", clean))
+            and bool(re.search(r"[।॥]\s*$", lines[0]))
+            and not commentary_lead.match(lines[0])
+        )
+
+    root_indices: set[int] = set()
+    for index, paragraph in enumerate(paragraphs):
+        if not is_root_verse(paragraph):
+            continue
+        root_indices.add(index)
+        for previous in range(index - 1, max(-1, index - 4), -1):
+            if not is_verse_pada(paragraphs[previous]):
+                break
+            root_indices.add(previous)
+
+    if not root_indices:
+        return _sanskrit_block(text, class_name="library-sanskrit-text library-commentary-prose")
+
+    output = ['<div class="library-sanskrit-commentary" lang="sa-Deva">']
+    index = 0
+    while index < len(paragraphs):
+        if index in root_indices:
+            output.append('<div class="library-commentary-verse">')
+            while index < len(paragraphs) and index in root_indices:
+                output.append(_sanskrit_block(
+                    paragraphs[index],
+                    class_name="library-sanskrit-text library-commentary-root-verse",
+                ))
+                index += 1
+            output.append("</div>")
+            continue
+        output.append(_sanskrit_block(
+            paragraphs[index],
+            class_name="library-sanskrit-text library-commentary-prose",
+        ))
+        index += 1
+    output.append("</div>")
+    return "".join(output)
+
+
 def _gita_normalize_verse(text: str) -> str:
     """Normalize a Gītā verse's printed marker and danda glyphs for display."""
     text = str(text or "").strip().replace("\r", "")
@@ -1566,7 +1635,10 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 source_division = int(source.parent.name)
                 source_chapter = int(re.search(r"chapter-(\d+)", source.name).group(1))
                 data = _read_json(str(source))
-                blocks = "".join(_sanskrit_block(unit.get("sanskrit", "")) for unit in data.get("units", []))
+                blocks = "".join(
+                    _commentary_sanskrit_blocks(unit.get("sanskrit", ""))
+                    for unit in data.get("units", [])
+                )
                 if blocks:
                     heading = (
                         f'<h3 lang="sa">{division_title} {_deva_number(source_division)} — '

@@ -1011,8 +1011,17 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
   box-shadow: none !important;
 }
 
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-commentary-verse {
+  margin: .9rem 0 .58rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-commentary-root-verse {
-  margin: .9rem 0 .42rem !important;
+  margin: 0 !important;
   color: var(--hl-muted) !important;
   font: italic 400 1.28rem/1.8 "Noto Serif Devanagari", "Nirmala UI", Mangal, serif !important;
   white-space: pre-wrap !important;

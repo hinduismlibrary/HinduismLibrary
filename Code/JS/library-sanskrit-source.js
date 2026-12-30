@@ -133,6 +133,14 @@
     return numbered || unnumberedStanza;
   }
 
+  function isRootVersePadaParagraph(paragraph) {
+    const text = String(paragraph || "").trim();
+    if (!text || text.length > 180 || !/[\u0900-\u097f]/u.test(text)) return false;
+    const lines = text.split("\n").map(line => line.trim()).filter(Boolean);
+    if (lines.length !== 1 || !/[।॥]\s*$/.test(lines[0])) return false;
+    return !/^(?:भाष्य(?:म्)?|टीका|ननु|तत्र|अत्र|अतः|कथम्|उच्यते|व्याख्या|ए[.।])(?:\s|$)/u.test(lines[0]);
+  }
+
   function isRootSutraParagraph(paragraph, previous, sourceTitle) {
     if (!/सूत्र/u.test(String(sourceTitle || ""))) return false;
     const text = String(paragraph || "").trim();
@@ -158,18 +166,37 @@
     wrapper.lang = "sa-Deva";
     const paragraphs = String(text || "").trim().split(/\n\s*\n+/).filter(Boolean);
     const sourceTitle = String(host?.dataset?.sourceTitle || "");
-    let pairedVerses = 0;
+    const rootIndices = new Set();
     paragraphs.forEach((paragraph, index) => {
-      const block = document.createElement("p");
       const previous = index ? paragraphs[index - 1] : "";
-      block.className = isRootVerseParagraph(paragraph) || isRootSutraParagraph(paragraph, previous, sourceTitle)
-        ? "library-commentary-root-verse"
-        : "library-commentary-prose";
-      if (block.className === "library-commentary-root-verse") pairedVerses += 1;
-      block.textContent = paragraph.trim();
-      wrapper.append(block);
+      if (!isRootVerseParagraph(paragraph) && !isRootSutraParagraph(paragraph, previous, sourceTitle)) return;
+      rootIndices.add(index);
+      for (let cursor = index - 1, padas = 0; cursor >= 0 && padas < 3; cursor--, padas++) {
+        if (!isRootVersePadaParagraph(paragraphs[cursor])) break;
+        rootIndices.add(cursor);
+      }
     });
-    if (!pairedVerses) return false;
+    if (!rootIndices.size) return false;
+    for (let index = 0; index < paragraphs.length;) {
+      if (rootIndices.has(index)) {
+        const verse = document.createElement("div");
+        verse.className = "library-commentary-verse";
+        while (index < paragraphs.length && rootIndices.has(index)) {
+          const root = document.createElement("p");
+          root.className = "library-commentary-root-verse";
+          root.textContent = paragraphs[index].trim();
+          verse.append(root);
+          index += 1;
+        }
+        wrapper.append(verse);
+        continue;
+      }
+      const prose = document.createElement("p");
+      prose.className = "library-commentary-prose";
+      prose.textContent = paragraphs[index].trim();
+      wrapper.append(prose);
+      index += 1;
+    }
     nodes.push(wrapper);
     host.replaceChildren(...nodes);
     host.dataset.loaded = "true";
