@@ -611,15 +611,18 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
         else:
             # Skanda's Sanskrit index has an Ambikākhaṇḍa range set which is
             # not present in the seven-book English outline. Preserve only
-            # exact source-unit IDs for those extra records; never infer them
-            # from a repeated chapter number.
+            # unique exact source-unit IDs for those extra records; repeated
+            # numeric IDs across divisions must remain unresolved.
+            exact_source_matches = []
             for source_division in route_contents:
                 for source_unit in source_division.get("units", []):
                     source_unit_id = str(source_unit.get("id", ""))
                     if source_unit_id and (unit_id == source_unit_id or unit_id.endswith("-" + source_unit_id)):
                         source_key = str(source_unit.get("page", ""))
                         if source_key in pages:
-                            return pages[source_key]
+                            exact_source_matches.append(pages[source_key])
+            if len(exact_source_matches) == 1:
+                return exact_source_matches[0]
             return None
     if mapped_source_division:
         source_division = next(
