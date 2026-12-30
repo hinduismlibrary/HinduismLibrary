@@ -316,7 +316,7 @@ def main():
                             assert target.is_visible(), (route, "chapter target did not open")
                     report.append({"route":route, "columns":"source threshold", "chapter-links":"pass", "mobile":"pass"})
                 continuous_sanskrit_routes = [
-                    ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "contents-only"),
+                    ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
                     ("pages/library-work/visnu/sanskrit-text/", 100, "local"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "local"),
@@ -345,15 +345,16 @@ def main():
                         return {beforeText: !!firstText && !!(node.compareDocumentPosition(firstText) & 4),
                             blankLinks: links.filter(link => !link.innerText.trim() || link.getClientRects().length === 0).length};
                     }""")
-                    if source_mode == "contents-only":
-                        assert not toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "contents-only Sanskrit page must have no text targets or blank links", toc_state)
-                        assert page.locator("#contents li").count() == expected_units, (route, "contents-only Sanskrit page has the wrong chapter count")
-                        assert page.locator(".library-template-unit, .library-gita-root-verse, .library-gita-bhashya").count() == 0, (route, "contents-only Sanskrit page contains text or commentary")
-                        continue
                     assert toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "contents links must be visible before the full text", toc_state)
                     assert page.locator("#contents .library-unit-link").evaluate_all(
                         "nodes => nodes.every(a => a.getAttribute('href')?.startsWith('#'))"
                     ), (route, "Sanskrit contents must stay on the same full-text page")
+                    if source_mode == "inline":
+                        link_state = page.locator("#contents .library-unit-link").evaluate_all("nodes => nodes.map(a => ({href:a.getAttribute('href'), target:!!document.querySelector(a.getAttribute('href'))}))")
+                        assert len(link_state) == expected_units and all(item["target"] for item in link_state), (route, "every Sanskrit chapter link must have an in-page target", link_state)
+                        first_href = link_state[0]["href"]
+                        page.locator("#contents .library-unit-link").first.click()
+                        assert page.evaluate("location.hash") == first_href, (route, "chapter link did not navigate to its target", first_href)
                     if source_mode != "inline":
                         page.locator("#contents .library-unit-link").first.click()
                     if source_mode == "inline":

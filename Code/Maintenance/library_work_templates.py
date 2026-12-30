@@ -1842,15 +1842,34 @@ def _outline_chapter_count(outline: dict) -> int:
 
 
 def _gita_sanskrit_contents_page(canonical: str) -> str:
-    """Render the shared, contents-only page used by every Sanskrit Gītā link."""
-    chapter_items = "".join(
-        "<li>अध्यायः "
-        + _deva_number(number)
-        + " — "
-        + escape(_gita_sanskrit_chapter_title(number))
-        + "</li>"
-        for number in range(1, 19)
-    )
+    """Render one shared Gītā contents page with working in-page chapters."""
+    chapter_items: list[str] = []
+    chapter_sections: list[str] = []
+    for number in range(1, 19):
+        target_id = f"gita-chapter-{number}"
+        chapter_title = _gita_sanskrit_chapter_title(number)
+        chapter_label = f"अध्यायः {_deva_number(number)} — {chapter_title}"
+        verses = _gita_chapter_verses(number)
+        if not verses:
+            raise RuntimeError(f"Gītā chapter {number} has no Sanskrit verses to render")
+        chapter_items.append(
+            f'<li><a class="library-unit-link" lang="sa-Deva" href="#{target_id}">'
+            f'{escape(chapter_label)}</a></li>'
+        )
+        verse_html = "".join(
+            _sanskrit_block(
+                _gita_normalize_root_verse(verse),
+                class_name="library-sanskrit-text library-gita-verse",
+            )
+            for verse in verses
+        )
+        chapter_sections.append(
+            f'<section class="library-template-unit library-gita-chapter" id="{target_id}" lang="sa-Deva">'
+            f'<h2 class="hp-section-title library-unit-title library-gita-chapter-title" lang="sa-Deva">'
+            f'{escape(chapter_label)}</h2>'
+            f'<div class="library-sanskrit-content">{verse_html}</div>'
+            '</section>'
+        )
     return f'''<!doctype html>
 <html lang="sa-Deva" class="home-library-shell">
 <head>
@@ -1862,15 +1881,16 @@ def _gita_sanskrit_contents_page(canonical: str) -> str:
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-gita-contents-1">
 </head>
-<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18" data-verse-count="701">
   <main class="site-main"><article class="hp-home">
     <header class="hp-home-header">
       <h1 class="hp-home-title" lang="sa-Deva">भगवद्गीता — विषयसूची</h1>
     </header>
     <section class="hp-panel library-edition-contents" id="contents">
       <h2 class="hp-section-title" lang="sa-Deva">अध्यायाः</h2>
-      <ul class="hp-link-list catalog-grid-list library-unit-list">{chapter_items}</ul>
+      <ul class="hp-link-list catalog-grid-list library-unit-list">{"".join(chapter_items)}</ul>
     </section>
+    <section class="library-template-targets" aria-label="पाठः">{"".join(chapter_sections)}</section>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>

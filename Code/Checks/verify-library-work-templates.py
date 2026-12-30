@@ -225,7 +225,7 @@ def verify_gita_verse_inventory() -> list[str]:
 
 
 def verify_gita_reader_rendering() -> list[str]:
-    """Check all Sanskrit Gītā editions show one identical contents-only page."""
+    """Check all Sanskrit Gītā editions share clickable contents and complete text."""
     errors: list[str] = []
     root = SITE / "pages/library-work/bhagavad-gita"
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
@@ -276,12 +276,21 @@ def verify_gita_reader_rendering() -> list[str]:
                 errors.append(f"Gītā {route_id} does not have the shared 18-chapter Sanskrit contents")
             if any(re.search(r"[A-Za-z]", label) for label in labels):
                 errors.append(f"Gītā {route_id} Sanskrit contents contain Latin-script text")
+            chapter_targets = anchor_pattern.findall(contents_html)
+            expected_targets = [f"gita-chapter-{number}" for number in range(1, 19)]
+            rendered_targets = re.findall(
+                r'<section class="library-template-unit library-gita-chapter" id="([^"]+)"',
+                body_html,
+            )
+            verse_blocks = re.findall(r'class="library-sanskrit-text library-gita-verse"', body_html)
+            if chapter_targets != expected_targets or rendered_targets != expected_targets:
+                errors.append(f"Gītā {route_id} chapter links do not resolve to all 18 rendered chapters")
+            if len(verse_blocks) != 701:
+                errors.append(f"Gītā {route_id} should render all 701 Sanskrit verses; found {len(verse_blocks)}")
             if any(marker in html for marker in (
-                "library-template-targets", "library-template-unit",
-                "library-gita-root-verse", "library-gita-bhashya",
-                "library-wikisource-loader", "library-wikisource-local",
+                "library-gita-bhashya", "library-wikisource-loader", "library-wikisource-local",
             )):
-                errors.append(f"Gītā {route_id} contains content beyond the shared contents list")
+                errors.append(f"Gītā {route_id} contains a foreign or commentary content block")
             if 'lang="sa-Deva">भगवद्गीता — विषयसूची</h1>' not in html:
                 errors.append(f"Gītā {route_id} does not use the shared Sanskrit contents title")
             if shared_sanskrit_body and body_html != shared_sanskrit_body:
@@ -780,13 +789,10 @@ def main() -> None:
             page = Page(page_html)
             contents_position = page_html.find('id="contents"')
             text_position = page_html.find('class="library-template-targets"')
-            gita_contents_only = work_id == "bhagavad-gita" and kind == "sanskrit"
-            if contents_position < 0 or (not gita_contents_only and (text_position < 0 or contents_position > text_position)):
+            if contents_position < 0 or text_position < 0 or contents_position > text_position:
                 errors.append(f"{work_id}/{kind}: contents must appear before the text on the same page")
-            if gita_contents_only and text_position >= 0:
-                errors.append("Gītā Sanskrit route must contain only its shared contents page")
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
-            expected_units = 0 if gita_contents_only else outline_unit_count(outline)
+            expected_units = outline_unit_count(outline)
             if kind == "english" and len(page.templates) != expected_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
             if kind == "sanskrit" and len(page.templates) != expected_units:
@@ -812,7 +818,7 @@ def main() -> None:
                 errors.append(f"{work_id}: generated Sanskrit reader refers to an unmanifested local source")
             expected_title = (
                 "भगवद्गीता — विषयसूची"
-                if gita_contents_only
+                if work_id == "bhagavad-gita" and kind == "sanskrit"
                 else _sanskrit_edition_title(work, {"kind": "sanskrit"})
                 if kind == "sanskrit"
                 else work["title"] + " — English translation"
@@ -906,7 +912,7 @@ def main() -> None:
                     {"id": route_id, "kind": "sanskrit-bhashya" if route_id.startswith("sanskrit-") else "bhashya"},
                 )
                 is_sanskrit_route = route_id.startswith("sanskrit-")
-                expected_units = 0 if work_id == "bhagavad-gita" and is_sanskrit_route else outline_unit_count(outline)
+                expected_units = outline_unit_count(outline)
                 if not is_sanskrit_route and len(page.templates) != expected_units:
                     errors.append(f"{work_id}/{route_id}: expected {expected_units} unit templates, found {len(page.templates)}")
                 if is_sanskrit_route and len(page.templates) > expected_units:
