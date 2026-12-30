@@ -524,7 +524,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
 def _local_sanskrit_source(work: dict, edition: dict) -> str:
     if work["id"] == "bhagavad-gita":
         if edition["kind"] == "sanskrit-bhashya" and (edition.get("commentary") or {}).get("id") == "sridhara":
-            return "https://github.com/vishvAsa/mahAbhAratam/tree/8cd4d2bb95c93b9fa056f667a9faa11869cacbc5/vyAsaH/shlokashaH/bhagavad-gItA-parva/TIkA/shrIdhara-vishvanAtha-baladevAH"
+            return "https://github.com/vishvAsa/mahAbhAratam/tree/8cd4d2bb95c93b9fa056f667a9faa11869cacbc5/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH"
         return "https://sa.wikisource.org/wiki/भगवद्गीता"
     purana_index = {
         "bhagavata-purana": ("purANam_vaiShNavam", "dc971cbbfd9be928560eea09ba2a859ddec1f711", "bhAgavatam"),
