@@ -1607,6 +1607,8 @@ def _text_page(work: dict, edition: dict) -> str:
     page_title = _sanskrit_edition_title(work, edition) if is_sanskrit else f"{title} — {edition_label}"
     chapter_count = _outline_chapter_count(outline)
     body_classes = "home-page library-catalog-home vd-chrome-page library-edition-page"
+    if work["id"] == "bhagavad-gita":
+        body_classes += " library-gita-edition"
     if is_sanskrit:
         body_classes += " library-sanskrit-edition"
     if chapter_count > 100:
@@ -1632,6 +1634,7 @@ def _text_page(work: dict, edition: dict) -> str:
     complete_label = "पूर्णपाठः" if is_sanskrit else "Complete text"
 
     source_credit_html = ""
+    source_credit_after_html = ""
     if work["id"] == "mahabharata" and is_sanskrit:
         source_credit_html = (
             '<p class="library-source-attribution library-source-license" lang="en">'
@@ -1697,6 +1700,25 @@ def _text_page(work: dict, edition: dict) -> str:
             '<p class="library-source-attribution library-source-license" lang="en">'
             + ". ".join(credit_parts) + ".</p>"
         )
+
+    # Keep Gītā source and license details available, but out of the visible
+    # chapter contents. Render them as plain text so source links do not look
+    # like chapter navigation or send readers away from the library.
+    if work["id"] == "bhagavad-gita" and source_credit_html:
+        source_credit_text = re.sub(r"<a\b[^>]*>(.*?)</a>", r"\1", source_credit_html, flags=re.DOTALL)
+        plain_license_url = str(source_route.get("licenseUrl", "")).strip()
+        if plain_license_url:
+            source_credit_text = re.sub(
+                r"</p>\s*$",
+                f" License URI: {escape(plain_license_url)}</p>",
+                source_credit_text,
+            )
+        source_credit_after_html = (
+            '<details class="library-source-credit-details"><summary>Source and license</summary>'
+            + source_credit_text
+            + "</details>"
+        )
+        source_credit_html = ""
 
     def field(label: str, slot: str, language: str = "") -> str:
         lang_attr = f' lang="{language}"' if language else ""
@@ -1784,7 +1806,7 @@ def _text_page(work: dict, edition: dict) -> str:
                 source_link = (
                     f'<p class="library-source-attribution" lang="sa"><a href="{escape(source_url, quote=True)}" '
                     'target="_blank" rel="noopener noreferrer">स्रोतः</a></p>'
-                    if source_url else ""
+                    if source_url and work["id"] != "bhagavad-gita" else ""
                 )
                 content_html = f'<div class="library-sanskrit-content">{source_content}{source_link}</div>'
             elif wikisource_records:
@@ -2000,6 +2022,7 @@ def _text_page(work: dict, edition: dict) -> str:
       <section class="hp-panel library-edition-contents" id="contents"><h2 class="hp-section-title" lang="{page_language}">{contents_label}</h2>{outline_html}</section>
     </div></div>
     <section class="library-template-targets" aria-label="{'पाठरूपम्' if is_sanskrit else 'Text template'}">{template_html}</section>
+    {source_credit_after_html}
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>

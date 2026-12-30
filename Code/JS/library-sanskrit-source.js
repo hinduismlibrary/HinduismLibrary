@@ -38,6 +38,10 @@
     host.replaceChildren(p);
   }
 
+  function isGitaEdition(host) {
+    return Boolean(host?.closest("body.library-gita-edition"));
+  }
+
   async function parsePage(title) {
     const url = new URL(API);
     url.search = new URLSearchParams({
@@ -102,15 +106,20 @@
 
   function renderPlainText(host, text, sourceLink) {
     if (!text) throw new Error("Source page has no clean Devanāgarī text");
-    const attribution = document.createElement("p");
-    attribution.className = "library-source-attribution";
-    attribution.lang = "sa-Deva";
-    attribution.append(sourceLink);
+    const nodes = [];
+    if (sourceLink && !isGitaEdition(host)) {
+      const attribution = document.createElement("p");
+      attribution.className = "library-source-attribution";
+      attribution.lang = "sa-Deva";
+      attribution.append(sourceLink);
+      nodes.push(attribution);
+    }
     const pre = document.createElement("pre");
     pre.className = "library-sanskrit-text";
     pre.lang = "sa-Deva";
     pre.textContent = normalizeDandaPairs(text);
-    host.replaceChildren(attribution, pre);
+    nodes.push(pre);
+    host.replaceChildren(...nodes);
     host.dataset.loaded = "true";
   }
 
@@ -278,9 +287,11 @@
       renderPlainText(host, chapters.get(chapter) || "", makeEditionSourceLink(sourceUrl));
     } catch (error) {
       showMessage(host, "आलोचनात्मकसंस्करणस्य पाठः प्राप्तुं न शक्यते। स्रोतं पश्यतु।");
-      const source = document.createElement("p");
-      source.append(makeEditionSourceLink(sourceUrl));
-      host.append(source);
+      if (!isGitaEdition(host)) {
+        const source = document.createElement("p");
+        source.append(makeEditionSourceLink(sourceUrl));
+        host.append(source);
+      }
     } finally {
       delete host.dataset.loading;
     }
@@ -312,12 +323,12 @@
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "स्रोतः";
-      attribution.append(link);
+      if (!isGitaEdition(host)) attribution.append(link);
       const pre = document.createElement("pre");
       pre.className = "library-sanskrit-text";
       pre.lang = "sa-Deva";
       pre.textContent = text;
-      host.replaceChildren(attribution, pre);
+      host.replaceChildren(...(attribution.childNodes.length ? [attribution] : []), pre);
       host.dataset.loaded = "true";
     } catch (error) {
       const title = host.dataset.sourceTitle || "";
@@ -325,14 +336,16 @@
       delete host.dataset.loading;
       if (title) return loadApiWikisource(host);
       showMessage(host, "स्थानीयस्रोतपाठः लोड् न जातः। स्रोतं पश्यतु।");
-      const link = document.createElement("a");
-      link.href = url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = "स्रोतः";
-      const p = document.createElement("p");
-      p.append(link);
-      host.append(p);
+      if (!isGitaEdition(host)) {
+        const link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "स्रोतः";
+        const p = document.createElement("p");
+        p.append(link);
+        host.append(p);
+      }
     } finally {
       delete host.dataset.loading;
     }
@@ -363,14 +376,16 @@
       );
     } catch (error) {
       showMessage(host, "स्रोतपाठं प्राप्तुं न शक्यते।");
-      const link = document.createElement("a");
-      link.href = url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = "स्रोतः";
-      const p = document.createElement("p");
-      p.append(link);
-      host.append(p);
+      if (!isGitaEdition(host)) {
+        const link = document.createElement("a");
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = "स्रोतः";
+        const p = document.createElement("p");
+        p.append(link);
+        host.append(p);
+      }
     } finally {
       delete host.dataset.loading;
     }
@@ -401,9 +416,9 @@
         return title.includes(normalize(work)) && matchesEdition && matchesChapterTitle(result.title, chapter);
       }) : null;
       if (!best) {
-        if (results.length) appendResults(host, results);
+        if (results.length && !isGitaEdition(host)) appendResults(host, results);
         else showMessage(host, "अयं पाठः विकिस्रोतसि न लब्धः।");
-        if (editionSource) {
+        if (editionSource && !isGitaEdition(host)) {
           const p = document.createElement("p");
           p.append(makeEditionSourceLink(editionSource));
           host.append(p);
@@ -424,13 +439,20 @@
         host.dataset.sourceVerseEnd || ""
       );
     } catch (error) {
-      showMessage(host, "स्रोतपाठं प्राप्तुं न शक्यते। विकिस्रोतसि अन्वेषणं पश्यतु।");
-      const link = makeSourceLink(query);
-      link.href = `https://sa.wikisource.org/wiki/Special:Search?search=${encodeURIComponent(query)}`;
-      const p = document.createElement("p");
-      p.append(link);
-      host.append(p);
-      if (editionSource) {
+      showMessage(
+        host,
+        isGitaEdition(host)
+          ? "स्रोतपाठं प्राप्तुं न शक्यते।"
+          : "स्रोतपाठं प्राप्तुं न शक्यते। विकिस्रोतसि अन्वेषणं पश्यतु।"
+      );
+      if (!isGitaEdition(host)) {
+        const link = makeSourceLink(query);
+        link.href = `https://sa.wikisource.org/wiki/Special:Search?search=${encodeURIComponent(query)}`;
+        const p = document.createElement("p");
+        p.append(link);
+        host.append(p);
+      }
+      if (editionSource && !isGitaEdition(host)) {
         const source = document.createElement("p");
         source.append(makeEditionSourceLink(editionSource));
         host.append(source);

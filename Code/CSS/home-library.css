@@ -1006,6 +1006,16 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition pre
   box-shadow: none !important;
 }
 
+html body.library-gita-edition .library-source-credit-details {
+  margin: 1.5rem 0 0 !important;
+  color: var(--hl-muted) !important;
+  font-size: .82rem !important;
+}
+
+html body.library-gita-edition .library-source-credit-details summary {
+  cursor: pointer;
+}
+
 @media (max-width: 740px) {
   body:is(#home-directory.home-page, .library-catalog-home).library-catalog-home .library-template-fields {
     grid-template-columns: minmax(0, 1fr) !important;

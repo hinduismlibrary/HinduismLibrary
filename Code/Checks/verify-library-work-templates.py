@@ -225,16 +225,27 @@ def verify_gita_verse_inventory() -> list[str]:
 
 
 def verify_gita_reader_rendering() -> list[str]:
-    """Check the Gītā review routes share chapter anchors and complete root text."""
+    """Check every Gītā edition shares internal chapter navigation."""
     errors: list[str] = []
     root = SITE / "pages/library-work/bhagavad-gita"
-    route_ids = [
+    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    gita = next(work for work in catalog.get("works", []) if work.get("id") == "bhagavad-gita")
+    commentary_ids = [str(commentary["id"]) for commentary in gita.get("commentaries", [])]
+    english_root = "with-{}-bhashya"
+    sanskrit_root = "sanskrit-with-{}-bhashya"
+    content_routes = {
         "english-translation",
         "sanskrit-text",
         "sanskrit-with-sridhara-bhashya",
         "sanskrit-with-ramanuja-bhashya",
         "sanskrit-with-visvanatha-cakravartin-bhashya",
         "sanskrit-with-baladeva-vidyabhusana-bhashya",
+    }
+    route_ids = [
+        "english-translation",
+        "sanskrit-text",
+        *(english_root.format(commentary_id) for commentary_id in commentary_ids),
+        *(sanskrit_root.format(commentary_id) for commentary_id in commentary_ids),
     ]
     pages: dict[str, str] = {}
     for route_id in route_ids:
@@ -257,7 +268,27 @@ def verify_gita_reader_rendering() -> list[str]:
         targets = anchor_pattern.findall(html)
         if targets != english_targets:
             errors.append(f"Gītā {route_id} contents do not match the English chapter anchors")
+        contents_match = re.search(
+            r'<section class="hp-panel library-edition-contents" id="contents">(.*?)</section>',
+            html,
+            flags=re.DOTALL,
+        )
+        contents_hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"', contents_match.group(1)) if contents_match else []
+        if not contents_match or any(not href.startswith("#") for href in contents_hrefs):
+            errors.append(f"Gītā {route_id} contents contain a nonlocal source link")
+        body_match = re.search(r'<body\b[^>]*class="([^"]+)"', html)
+        if not body_match or "library-gita-edition" not in body_match.group(1).split():
+            errors.append(f"Gītā {route_id} is missing the shared Gītā edition behavior")
+        body_html = html[html.find("<body"):] if "<body" in html else html
+        body_html = body_html[:body_html.find("</body>")] if "</body>" in body_html else body_html
+        if re.search(r'<a\b[^>]*href="https?://', body_html):
+            errors.append(f"Gītā {route_id} body contains a clickable external source link")
+        if route_id != "english-translation" and "library-source-credit-details" in html:
+            if re.search(r'<details class="library-source-credit-details">.*?<a\b', html, flags=re.DOTALL):
+                errors.append(f"Gītā {route_id} source/license details contain a clickable external source")
         if route_id == "english-translation":
+            continue
+        if route_id not in content_routes:
             continue
         for title in _GITA_CHAPTER_TITLES.values():
             if title not in html:
@@ -287,6 +318,21 @@ def verify_gita_reader_rendering() -> list[str]:
             errors.append(f"Gītā {route_id} has no Sanskrit commentary content")
         if any(token in html for token in ("library-wikisource-local", "library-wikisource-loader")):
             errors.append(f"Gītā {route_id} still depends on a runtime text loader")
+        template_match = re.search(
+            r'<section class="library-template-targets"[^>]*>(.*?)</section>',
+            html,
+            flags=re.DOTALL,
+        )
+        if template_match and re.search(r'<a\b[^>]*href="https?://', template_match.group(1)):
+            errors.append(f"Gītā {route_id} Sanskrit text contains a clickable source link")
+    source_loader = (ROOT / "Code/JS/library-sanskrit-source.js").read_text(encoding="utf-8")
+    for requirement in (
+        'function isGitaEdition(host)',
+        'if (sourceLink && !isGitaEdition(host))',
+        'if (editionSource && !isGitaEdition(host))',
+    ):
+        if requirement not in source_loader:
+            errors.append(f"Gītā source-link suppression is missing: {requirement}")
     return errors
 
 

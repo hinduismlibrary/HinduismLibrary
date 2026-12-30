@@ -339,3 +339,4 @@ Known source limits: the home page’s requested “every bhāṣya” claim exc
 - Śrīdhara, Rāmānuja, Viśvanātha Cakravartin, and Baladeva Vidyābhūṣaṇa routes display the root Gītā verses in muted text followed by the pinned Sanskrit commentary. Source-grouped passages stay grouped beneath their verses.
 - This review pass covers the locally pinned Gītā Sanskrit witnesses; the other catalogued commentary options remain in their current source/search routes and have not been treated as transcribed text.
 - Gītā-specific checks confirm identical chapter anchors and 701 distinct root-verse markers on the raw text and the four locally pinned commentary routes.
+- All 36 Gītā edition pages now use the same 18 internal chapter anchors. Clickable source links have been removed from the Gītā contents and Sanskrit chapter bodies; plain-text source/license details sit collapsed after the contents.
