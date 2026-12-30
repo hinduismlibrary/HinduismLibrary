@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -237,6 +237,7 @@ def verify_gita_reader_rendering() -> list[str]:
         "english-translation",
         "sanskrit-text",
         "sanskrit-with-sridhara-bhashya",
+        "sanskrit-with-shankara-bhashya",
         "sanskrit-with-ramanuja-bhashya",
         "sanskrit-with-visvanatha-cakravartin-bhashya",
         "sanskrit-with-baladeva-vidyabhusana-bhashya",
@@ -262,6 +263,34 @@ def verify_gita_reader_rendering() -> list[str]:
         for chapter in range(1, 19)
         for verse in _gita_chapter_verses(chapter)
     ]
+    expected_shankara_markers = [
+        tuple(_deva_number(part) for part in _gita_verse_number(verse).split("."))
+        for chapter in range(1, 18)
+        for verse in _gita_shankara_chapter(chapter)[1]
+    ]
+    chapter_18_source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
+    if chapter_18_source.is_file():
+        chapter_18_units = json.loads(chapter_18_source.read_text(encoding="utf-8")).get("verses", [])
+        expected_shankara_markers.extend(
+            ("१८", _deva_number(unit.get("number", "")))
+            for unit in chapter_18_units
+        )
+    if len(expected_shankara_markers) != 701:
+        errors.append(f"Śaṅkara Gītā edition should contain 701 source-ordered root verses including 13.1; found {len(expected_shankara_markers)}")
+    shankara_one_intro, shankara_one_verses, _ = _gita_shankara_chapter(1)
+    _, shankara_thirteen_verses, _ = _gita_shankara_chapter(13)
+    _, _, shankara_two_groups = _gita_shankara_chapter(2)
+    if len(shankara_one_intro) < 1000 or len(shankara_one_verses) != 47:
+        errors.append("Śaṅkara Gītā chapter 1 must retain its sourced introduction and all 47 root verses")
+    if (
+        len(shankara_thirteen_verses) != 35
+        or not shankara_thirteen_verses[0].startswith("अर्जुन उवाच")
+        or not shankara_thirteen_verses[1].startswith("इदं शरीरं")
+        or _gita_verse_number(shankara_thirteen_verses[-1]) != "13.35"
+    ):
+        errors.append("Śaṅkara Gītā chapter 13 must retain its sourced question and all 35 ordered root verses")
+    if not any(labels == ("2.62", "2.63") for labels, _ in shankara_two_groups):
+        errors.append("Śaṅkara Gītā chapter 2 must keep the grouped 2.62–2.63 commentary with its root verses")
     if len(english_targets) != 18:
         errors.append(f"Gītā English contents should have 18 chapter anchors; found {len(english_targets)}")
     for route_id, html in pages.items():
@@ -325,9 +354,10 @@ def verify_gita_reader_rendering() -> list[str]:
             flags=re.DOTALL,
         )
         verse_markers = re.findall(r"॥([०-९]+)\.([०-९]+)॥", "\n".join(verse_blocks))
-        if verse_markers != expected_verse_markers:
+        expected_markers = expected_shankara_markers if route_id == "sanskrit-with-shankara-bhashya" else expected_verse_markers
+        if verse_markers != expected_markers:
             errors.append(
-                f"Gītā {route_id} root-verse markers differ from the 701 source-ordered Sanskrit verses"
+                f"Gītā {route_id} root-verse markers differ from the source-ordered Sanskrit verses"
             )
         if re.search(r"[A-Za-z]", unescape("\n".join(verse_blocks))):
             errors.append(f"Gītā {route_id} Sanskrit root verses contain Latin-script text")
@@ -363,7 +393,6 @@ def verify_gita_reader_rendering() -> list[str]:
         or shankara_record.get("file") != "bhagavad-gita-shankara/chapter-18.json"
     ):
         errors.append("Śaṅkara Gītā chapter 18 must resolve to its pinned, separate source chapter")
-    chapter_18_source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
     if chapter_18_source.is_file():
         data = json.loads(chapter_18_source.read_text(encoding="utf-8"))
         verses = data.get("verses", [])
@@ -372,8 +401,14 @@ def verify_gita_reader_rendering() -> list[str]:
         if sum(bool(unit.get("commentary")) for unit in verses) != 77 or verses[-1].get("commentary"):
             errors.append("Śaṅkara Gītā chapter 18 must show its 77 sourced bhāṣya blocks without inventing 18.78")
         shankara_html = pages.get("sanskrit-with-shankara-bhashya", "")
-        root_count = shankara_html.count('class="library-sanskrit-text library-gita-root-verse"')
-        bhashya_count = shankara_html.count('class="library-sanskrit-text library-gita-bhashya"')
+        chapter_18_match = re.search(
+            r'<section class="library-template-unit" id="bhagavad-gita-chapters-chapter-18">(.*?)</section>',
+            shankara_html,
+            flags=re.DOTALL,
+        )
+        chapter_18_html = chapter_18_match.group(1) if chapter_18_match else ""
+        root_count = chapter_18_html.count('class="library-sanskrit-text library-gita-root-verse"')
+        bhashya_count = chapter_18_html.count('class="library-sanskrit-text library-gita-bhashya"')
         if root_count != 78 or bhashya_count != 77:
             errors.append(f"Śaṅkara Gītā chapter 18 should render 78 root verses and 77 sourced bhāṣya blocks; found {root_count} and {bhashya_count}")
     else:

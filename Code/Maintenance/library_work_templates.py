@@ -397,6 +397,14 @@ _GITA_CHAPTER_TITLES = {
     18: "मोक्षसंन्यासयोगः",
 }
 
+_GITA_SHANKARA_CHAPTER_HEADINGS = (
+    "प्रथमोऽध्यायः", "द्वितीयोऽध्यायः", "तृतीयोऽध्यायः", "चतुर्थोऽध्यायः",
+    "पञ्चमोऽध्यायः", "षष्ठोऽध्यायः", "सप्तमोऽध्यायः", "अष्टमोऽध्यायः",
+    "नवमोऽध्यायः", "दशमोऽध्यायः", "एकादशोऽध्यायः", "द्वादशोऽध्यायः",
+    "त्रयोदशोऽध्यायः", "चतुर्दशोऽध्यायः", "पञ्चदशोऽध्यायः", "षोडशोऽध्यायः",
+    "सप्तदशोऽध्यायः",
+)
+
 
 def _deva_number(value: int | str) -> str:
     return str(value).translate(_DEVA_DIGITS)
@@ -438,6 +446,12 @@ def _gita_normalize_verse(text: str) -> str:
     return text.translate(_DEVA_DIGITS)
 
 
+def _gita_normalize_root_verse(text: str) -> str:
+    """Keep each Sanskrit pāda on its own line without blank gaps inside a verse."""
+    text = re.sub(r"\n[ \t]*\n+", "\n", str(text or "").replace("\r", ""))
+    return _gita_normalize_verse(text)
+
+
 def _gita_verse_number(text: str) -> str:
     marker = re.search(r"॥\s*([०-९0-9]+)\s*[.-]\s*([०-९0-9]+)\s*॥\s*$", str(text or ""))
     if not marker:
@@ -458,7 +472,7 @@ def _gita_normalize_commentary(text: str) -> str:
 def _gita_commentary_pair(verse: str, commentary: str = "") -> str:
     """Render a root verse in muted text with its Sanskrit commentary below."""
     root = _sanskrit_block(
-        _gita_normalize_verse(verse),
+        _gita_normalize_root_verse(verse),
         class_name="library-sanskrit-text library-gita-root-verse",
     )
     gloss = _sanskrit_block(
@@ -571,6 +585,187 @@ def _gita_gretil_groups(source: str, chapter: int) -> list[tuple[tuple[str, ...]
         if commentary.strip():
             groups.append((labels, commentary))
     return groups
+
+
+def _clean_gita_shankara_source(text: str) -> str:
+    """Remove Wikisource markup while preserving verse and prose line breaks."""
+    text = re.sub(r"\{\{header\b[\s\S]*?\}\}", "", str(text or ""), count=1, flags=re.IGNORECASE)
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
+    text = re.sub(r"<ref\b[^>]*>[\s\S]*?</ref>", "", text, flags=re.IGNORECASE)
+    text = re.sub(r"</?poem\b[^>]*>", "", text, flags=re.IGNORECASE)
+    text = re.sub(r"\[\[([^]|]+)\|([^]]+)\]\]", r"\2", text)
+    text = re.sub(r"\[\[([^]]+)\]\]", r"\1", text)
+    text = re.sub(r"<[^>]*>", "", text)
+    text = re.sub(r"'{2,5}", "", text)
+    text = unescape(text).replace("\r", "")
+    text = re.sub(r"\[\*[^\]\n]*[A-Za-z][^\]\n]*\]", "", text)
+    for source_label, devanagari_label in (
+        ("Cहाऊ", "छान्दोग्योपनिषद्"),
+        ("Kअठू", "कठोपनिषद्"),
+        ("Kएनऊ", "केनोपनिषद्"),
+        ("Vइड़्", "विष्णुपुराणम्"),
+        ("Vइড়्", "विष्णुपुराणम्"),
+        ("टैत्त्.Bहा.", "तैत्तिरीयब्राह्मणम्"),
+        ("टैत्त्Bर्", "तैत्तिरीयब्राह्मणम्"),
+        ("टैत्त्B", "तैत्तिरीयब्राह्मणम्"),
+        ("ंुण्डू", "मुण्डकोपनिषद्"),
+    ):
+        text = text.replace(source_label, devanagari_label)
+    return text
+
+
+@lru_cache(maxsize=17)
+def _gita_shankara_chapter(chapter: int) -> tuple[str, tuple[str, ...], tuple[tuple[tuple[str, ...], str], ...]]:
+    """Extract Śaṅkara's own root verses and sourced commentary for chapters 1–17."""
+    if not 1 <= chapter <= len(_GITA_SHANKARA_CHAPTER_HEADINGS):
+        return "", (), ()
+    route = _wikisource_manifest().get("routes", {}).get("bhagavad-gita/sanskrit-with-shankara-bhashya", {})
+    record = route.get("default") or {}
+    source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+    if not source_path.is_file():
+        return "", (), ()
+
+    source = source_path.read_text(encoding="utf-8")
+    sections = list(re.finditer(r"(?m)^==([^\n=]+)==\s*$", source))
+    heading = _GITA_SHANKARA_CHAPTER_HEADINGS[chapter - 1]
+    section_index = next((index for index, match in enumerate(sections) if match.group(1).strip() == heading), None)
+    if section_index is None:
+        return "", (), ()
+    section_start = sections[section_index].end()
+    section_end = sections[section_index + 1].start() if section_index + 1 < len(sections) else len(source)
+    section = _clean_gita_shankara_source(source[section_start:section_end])
+
+    intro = ""
+    if chapter == 1:
+        intro_start = section.find("उपोद्घातः")
+        intro_end = section.find("भगवद्गीता १", intro_start + 1) if intro_start >= 0 else -1
+        if intro_start >= 0 and intro_end > intro_start:
+            intro = section[intro_start + len("उपोद्घातः"):intro_end].strip()
+
+    marker_re = re.compile(r"॥\s*([०-९0-9]+)\s*[.-]\s*([०-९0-9]+)\s*॥")
+    to_ascii = str.maketrans("०१२३४५६७८९", "0123456789")
+    occurrences: list[tuple[re.Match[str], int, str]] = []
+    roots: dict[str, str] = {}
+    root_ends: dict[str, int] = {}
+    source_root_numbers = [
+        int(match.group(1).translate(to_ascii))
+        for verse in _gita_wikisource_verses(chapter)
+        if (match := re.search(r"॥\s*[०-९0-9]+\s*[.-]\s*([०-९0-9]+)\s*॥", verse))
+    ]
+    maximum_source_number = max(source_root_numbers, default=0) + (1 if chapter == 13 else 0)
+
+    def verse_stanza(marker: re.Match[str]) -> str:
+        line_start = section.rfind("\n", 0, marker.start()) + 1
+        line_end = section.find("\n", marker.end())
+        if line_end < 0:
+            line_end = len(section)
+        lines = [section[line_start:line_end].strip()]
+        cursor = line_start
+        metrical_lines = 1
+        while metrical_lines < 4:
+            previous_end = cursor - 1
+            if previous_end < 0:
+                break
+            previous_start = section.rfind("\n", 0, previous_end) + 1
+            previous = section[previous_start:previous_end].strip()
+            if not previous:
+                speaker_end = previous_start - 1
+                speaker_start = section.rfind("\n", 0, speaker_end) + 1
+                speaker = section[speaker_start:speaker_end].strip()
+                if speaker.endswith("उवाच") and len(speaker) <= 60:
+                    lines.insert(0, speaker)
+                break
+            if marker_re.search(previous):
+                break
+            if previous.endswith("उवाच") and len(previous) <= 60:
+                lines.insert(0, previous)
+                break
+            if len(previous) > 120 or not previous.endswith(("।", "॥")):
+                break
+            lines.insert(0, previous)
+            metrical_lines += 1
+            cursor = previous_start
+        return "\n".join(line for line in lines if line)
+
+    for marker in marker_re.finditer(section):
+        chapter_text = marker.group(1).translate(to_ascii)
+        if chapter_text != str(chapter):
+            continue
+        verse_text = marker.group(2).translate(to_ascii)
+        if int(verse_text) > maximum_source_number:
+            occurrences.append((marker, int(verse_text), verse_text))
+            continue
+        label = f"{chapter}.{int(verse_text)}"
+        occurrences.append((marker, int(verse_text), verse_text))
+        if label not in roots:
+            roots[label] = verse_stanza(marker)
+            root_ends[label] = marker.end()
+
+    valid_labels = set(roots)
+
+    def split_compound(value: str) -> tuple[str, ...]:
+        if not value:
+            return ()
+        choices: list[tuple[str, ...]] = []
+
+        def walk(position: int, labels: tuple[str, ...]) -> None:
+            if position == len(value):
+                if len(labels) > 1:
+                    choices.append(labels)
+                return
+            for label in sorted(valid_labels, key=len, reverse=True):
+                suffix = label.split(".", 1)[1]
+                if value.startswith(suffix, position):
+                    walk(position + len(suffix), (*labels, label))
+
+        walk(0, ())
+        return min(choices, key=lambda labels: (len(labels), labels)) if choices else ()
+
+    groups: list[tuple[tuple[str, ...], str]] = []
+    seen_root_marker: set[str] = set()
+    for marker, _verse, verse_text in occurrences:
+        exact_label = f"{chapter}.{int(verse_text)}"
+        if exact_label in roots and exact_label not in seen_root_marker:
+            seen_root_marker.add(exact_label)
+            continue
+        labels = (exact_label,) if exact_label in roots else split_compound(verse_text)
+        labels = tuple(label for label in labels if label in root_ends and root_ends[label] < marker.start())
+        if not labels:
+            continue
+        start = max(root_ends[label] for label in labels)
+        commentary = section[start:marker.start()].strip()
+        if commentary:
+            groups.append((labels, commentary))
+
+    if chapter == 13:
+        def canonical_chapter_13_number(label: str) -> str:
+            number = int(label.split(".", 1)[1])
+            return f"13.{number + 1 if number <= 32 else number}"
+
+        canonical_roots: dict[str, str] = {}
+        for label, root in roots.items():
+            canonical_label = canonical_chapter_13_number(label)
+            source_number = int(label.split(".", 1)[1])
+            canonical_number = int(canonical_label.split(".", 1)[1])
+            root = re.sub(
+                rf"॥\s*१३\s*[.-]\s*(?:{source_number}|{_deva_number(source_number)})\s*॥\s*$",
+                f"॥१३.{_deva_number(canonical_number)}॥",
+                root,
+            )
+            canonical_roots[canonical_label] = root
+        arjuna_question = next(
+            verse for verse in _gita_chapter_verses(13)
+            if _gita_verse_number(verse) == "13.1"
+        )
+        canonical_roots["13.1"] = arjuna_question
+        groups = [
+            (tuple(canonical_chapter_13_number(label) for label in labels), commentary)
+            for labels, commentary in groups
+        ]
+        roots = canonical_roots
+
+    verses = tuple(roots[label] for label in sorted(roots, key=lambda item: int(item.split(".", 1)[1])))
+    return intro, verses, tuple(groups)
 
 
 @lru_cache(maxsize=32)
@@ -1229,7 +1424,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
             for number in chapters:
                 verses = _gita_chapter_verses(number)
                 blocks = "".join(
-                    _sanskrit_block(verse, class_name="library-sanskrit-text library-gita-verse")
+                    _sanskrit_block(_gita_normalize_root_verse(verse), class_name="library-sanskrit-text library-gita-verse")
                     for verse in verses
                 )
                 if blocks:
@@ -1288,16 +1483,31 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 if blocks:
                     rendered.append(heading + blocks)
             return "".join(rendered)
-        if edition["kind"] == "sanskrit-bhashya" and commentary_id == "shankara" and chapter == 18:
-            source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
-            if source.is_file():
-                data = _read_json(str(source))
-                pairs = "".join(
-                    _gita_commentary_pair(unit.get("root", ""), unit.get("commentary", ""))
-                    for unit in data.get("verses", [])
-                )
-                if pairs:
-                    return pairs
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id == "shankara":
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                if number == 18:
+                    source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
+                    if not source.is_file():
+                        continue
+                    data = _read_json(str(source))
+                    blocks = "".join(
+                        _gita_commentary_pair(unit.get("root", ""), unit.get("commentary", ""))
+                        for unit in data.get("verses", [])
+                    )
+                else:
+                    intro, verses, groups = _gita_shankara_chapter(number)
+                    blocks = _gita_grouped_commentary_html(verses, list(groups))
+                    if intro:
+                        blocks = _sanskrit_block(
+                            intro,
+                            class_name="library-sanskrit-text library-gita-bhashya",
+                        ) + blocks
+                heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_GITA_CHAPTER_TITLES[number]}</h3>' if chapter is None else ""
+                if blocks:
+                    rendered.append(heading + blocks)
+            return "".join(rendered)
 
     purana_index = {
         "bhagavata-purana": ("Bhagavata", "स्कन्धः"),
