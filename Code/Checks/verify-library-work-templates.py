@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record
+from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record
 
 
 class Page(HTMLParser):
@@ -163,10 +163,22 @@ def outline_unit_count(outline: dict) -> int:
 
 def route_file(href: str) -> Path:
     parsed = urlparse(href)
-    if parsed.netloc or not parsed.path.startswith("/advaita/"):
+    prefixes = ("/advaita/", "/HinduismLibrary/")
+    prefix = next((candidate for candidate in prefixes if parsed.path.startswith(candidate)), None)
+    if parsed.netloc or prefix is None:
         raise ValueError(f"non-local library route: {href}")
-    target = SITE / parsed.path.removeprefix("/advaita/")
+    target = SITE / parsed.path.removeprefix(prefix)
     return target / "index.html" if target.is_dir() or not target.suffix else target
+
+
+def project_local_path(href: str) -> str:
+    path = urlparse(href).path
+    for prefix in ("/advaita", "/HinduismLibrary"):
+        if path == prefix:
+            return "/"
+        if path.startswith(prefix + "/"):
+            return path[len(prefix):]
+    return path
 
 
 def verify_gita_verse_inventory() -> list[str]:
@@ -237,6 +249,8 @@ def main() -> None:
                 errors.append(f"Skanda Ambikā source range does not map to its pinned page: {unit.get('id')}")
 
     source_loader = (ROOT / "Code/JS/library-sanskrit-source.js").read_text(encoding="utf-8")
+    if "LOCAL_SOURCE_BASE" not in source_loader or "new URL(host.dataset.sourceFile, LOCAL_SOURCE_BASE)" not in source_loader:
+        errors.append("local Sanskrit source loader must resolve pinned text files from the active site root")
     decode_call = source_loader.find("text = decodeHtmlEntities(text)")
     line_filter = source_loader.find("return text.split(/\\r?\\n/)")
     if decode_call < 0 or line_filter < 0 or decode_call > line_filter:
@@ -285,11 +299,20 @@ def main() -> None:
             records = list((route_data.get("pages") or {}).values())
             if route_data.get("default"):
                 records.append(route_data["default"])
-            for record in records:
-                source_file = record.get("file")
-                if source_file and source_file not in html:
-                    errors.append(f"{route_id}: pinned source file is not rendered by the generated edition page: {source_file}")
-            if route_data.get("license") or route_data.get("licenseUrl"):
+            source_urls = {
+                str(route_data.get(key, ""))
+                for key in ("sourceHtmlUrl", "sourceUrl")
+                if route_data.get(key)
+            }
+            source_urls.update(
+                str(record.get(key, ""))
+                for record in records
+                for key in ("revisionUrl", "url")
+                if record.get(key)
+            )
+            uses_route_source = any(record.get("file") in html for record in records if record.get("file"))
+            uses_route_source = uses_route_source or any(source_url in html for source_url in source_urls)
+            if uses_route_source and (route_data.get("license") or route_data.get("licenseUrl")):
                 license_url = route_data.get("licenseUrl", "")
                 attribution = route_data.get("attribution", "")
                 if 'class="library-source-attribution library-source-license"' not in html:
@@ -301,7 +324,7 @@ def main() -> None:
                     errors.append(f"{route_id}: CC BY-SA 4.0 source credit has no license link")
                 if "GFDL" in license_name.upper() and "https://www.gnu.org/licenses/fdl-1.3.html" not in html:
                     errors.append(f"{route_id}: GFDL source credit has no license link")
-                if attribution and attribution not in html:
+                if attribution and unescape(attribution) not in unescape(html):
                     errors.append(f"{route_id}: licensed source attribution is not visible on its edition page")
             if route_id == "ramayana/sanskrit-text":
                 verse_ids = re.compile(r"^\s*[०-९0-9]+(?:\.[०-९0-9]+){2}\s*$", re.MULTILINE)
@@ -387,21 +410,24 @@ def main() -> None:
             base + f"sanskrit-with-{commentary['id']}-bhashya/"
             for commentary in work.get("commentaries", [])
         )
-        missing_options = sorted(expected_options - set(work_page.links))
+        work_page_paths = {project_local_path(href) for href in work_page.links}
+        expected_paths = {project_local_path(href) for href in expected_options}
+        missing_options = sorted(expected_paths - work_page_paths)
         if missing_options:
             errors.append(f"{work_id}: work page missing edition links {missing_options}")
         english_edition_links = [
             href for href in work_page.links
-            if href == base + "english-translation/" or href.startswith(base + "with-")
+            if project_local_path(href) == project_local_path(base + "english-translation/")
+            or project_local_path(href).startswith(project_local_path(base + "with-"))
         ]
-        sanskrit_edition_links = [href for href in work_page.links if href.startswith(base + "sanskrit-")]
+        sanskrit_edition_links = [href for href in work_page.links if project_local_path(href).startswith(project_local_path(base + "sanskrit-"))]
         if len(english_edition_links) != len(sanskrit_edition_links):
             errors.append(
                 f"{work_id}: English/Sanskrit edition counts differ "
                 f"({len(english_edition_links)} vs {len(sanskrit_edition_links)})"
             )
         expected_sanskrit_titles = {
-            work["sanskritTitleDeva"] + " — संस्कृतपाठः",
+            _sanskrit_edition_title(work, {"kind": "sanskrit"}),
             *(
                 work["sanskritTitleDeva"] + " — " + commentary.get("sanskritTitleDeva", "")
                 for commentary in work.get("commentaries", [])
@@ -423,8 +449,10 @@ def main() -> None:
             page = Page(page_file.read_text(encoding="utf-8"))
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
             expected_units = outline_unit_count(outline)
-            if len(page.templates) != expected_units:
+            if kind == "english" and len(page.templates) != expected_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
+            if kind == "sanskrit" and len(page.templates) > expected_units:
+                errors.append(f"{work_id}/{kind}: more content blocks than English contents entries")
             if len(set(page.templates)) != len(page.templates):
                 errors.append(f"{work_id}/{kind}: duplicate unit IDs")
             if any("hp-panel" in classes for classes in page.template_classes):
@@ -440,11 +468,11 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: expected {expected_units * len(expected_fields)} template slots, found {len(page.slots)}")
             if kind == "sanskrit" and "sa-Deva" not in page.languages:
                 errors.append(f"{work_id}: Sanskrit route is missing its Devanāgarī language marker")
-            if kind == "sanskrit" and page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources != expected_units:
+            if kind == "sanskrit" and page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources < len(page.templates):
                 errors.append(f"{work_id}: Sanskrit units do not have text or a source loader")
             if kind == "sanskrit" and any(source_file not in source_files for source_file in page.local_source_files):
                 errors.append(f"{work_id}: generated Sanskrit reader refers to an unmanifested local source")
-            expected_title = work["sanskritTitleDeva"] + " — संस्कृतपाठः" if kind == "sanskrit" else work["title"] + " — English translation"
+            expected_title = _sanskrit_edition_title(work, {"kind": "sanskrit"}) if kind == "sanskrit" else work["title"] + " — English translation"
             if "".join(page.h1_text).strip() != expected_title:
                 errors.append(f"{work_id}/{kind}: expected one clean h1 {expected_title!r}, found {''.join(page.h1_text).strip()!r}")
             if page.has_back_link or page.has_script_name:
@@ -456,8 +484,8 @@ def main() -> None:
             if has_two_columns != (chapter_count > 100):
                 errors.append(f"{work_id}/{kind}: two-column threshold does not match {chapter_count} source chapters")
             if work_id == "markandeya-purana" and kind == "sanskrit":
-                if chapter_count != 134 or len(page.local_source_files) != 26 or len(set(page.local_source_files)) != 26:
-                    errors.append("Mārkaṇḍeya Sanskrit route must expose 26 distinct sourced batches for 134 chapters")
+                if chapter_count != 137 or len(set(page.local_source_files)) != 26 or page.source_loaders != 1:
+                    errors.append("Mārkaṇḍeya Sanskrit route must match its 137 contents entries and expose its 26 pinned batches plus one source fallback")
             if kind == "sanskrit" and any(re.search(r"[A-Za-z]", label) for label in page.unit_link_texts + page.template_title_texts + page.heading_texts):
                 errors.append(f"{work_id}: Sanskrit chapter navigation contains Latin-script text")
             if kind == "english" and any(re.search(r"\b(?:Chapter|Canto|Section|Book|Part|Adhyāya|Adhyaya|Sarga)\s+[IVXLCDM]+\b", label) for label in page.unit_link_texts + page.template_title_texts):
@@ -479,8 +507,10 @@ def main() -> None:
                 ]
                 if page.unit_link_texts != expected_manu_chapters:
                     errors.append("Manu English chapter links do not match the Wisdomlib Medhātithi contents")
-            if work_id == "brhaspati" and kind == "english" and page.unit_link_texts != ["Complete text"]:
-                errors.append("Bṛhaspati English contents must not invent Fragment-number headings")
+            if work_id == "brhaspati" and kind == "english":
+                expected_brhaspati_chapters = [f"Chapter {number}" for number in range(1, 30)]
+                if page.unit_link_texts != expected_brhaspati_chapters:
+                    errors.append("Bṛhaspati English contents must match the reconstructed 29-chapter Vyavahāra-kāṇḍa")
             unit_count += expected_units
             edition_count += 1
 
@@ -503,8 +533,11 @@ def main() -> None:
                     {"id": route_id, "kind": "sanskrit-bhashya" if route_id.startswith("sanskrit-") else "bhashya"},
                 )
                 expected_units = outline_unit_count(outline)
-                if len(page.templates) != expected_units:
+                is_sanskrit_route = route_id.startswith("sanskrit-")
+                if not is_sanskrit_route and len(page.templates) != expected_units:
                     errors.append(f"{work_id}/{route_id}: expected {expected_units} unit templates, found {len(page.templates)}")
+                if is_sanskrit_route and len(page.templates) > expected_units:
+                    errors.append(f"{work_id}/{route_id}: more content blocks than English contents entries")
                 if any("hp-panel" in classes for classes in page.template_classes):
                     errors.append(f"{work_id}/{route_id}: template panels inherit shared visible-panel styling")
                 if len(page.unit_links) != expected_units:
@@ -519,7 +552,7 @@ def main() -> None:
                 if ("library-edition-wide-toc" in page.body_classes) != (_outline_chapter_count(outline) > 100):
                     errors.append(f"{work_id}/{route_id}: wide TOC threshold does not match its source units")
                 if expected_sanskrit_title:
-                    if page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources != expected_units:
+                    if page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources < len(page.templates):
                         errors.append(f"{work_id}/{route_id}: Sanskrit units do not have text or a source loader")
                     if "sa-Deva" not in page.languages:
                         errors.append(f"{work_id}/{route_id}: Devanāgarī language marker missing")

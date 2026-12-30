@@ -1292,7 +1292,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261229-full-sanskrit-page-1"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-project-root-1"></script>
 </body>
 </html>
 '''
@@ -1436,7 +1436,7 @@ def _replace_home_links(site: Path, works: list[dict]) -> tuple[int, int]:
         if not href_match:
             return match.group(0)
         parsed_href = urlparse(href_match.group(1))
-        template_match = re.fullmatch(r"/advaita/pages/library-work/([^/]+)/?", parsed_href.path)
+        template_match = re.fullmatch(r"/(?:advaita|HinduismLibrary)/pages/library-work/([^/]+)/?", parsed_href.path)
         if template_match:
             work_id = template_match.group(1)
         else:

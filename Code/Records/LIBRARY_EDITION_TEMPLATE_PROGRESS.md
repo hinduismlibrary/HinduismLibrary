@@ -10,7 +10,15 @@ Thirteen source-backed commentary choices were added: five Brahma-sūtra subcomm
 
 Coverage is source-based and varies by work. The newly wired lookup does not establish that every listed work or commentary has a full digital Sanskrit witness. The English translation and English-bhāṣya unit templates remain separate from this Sanskrit reader change.
 
-**Catalog:** 109 texts across seven groups. The homepage routes to 79 non-Advaita works; the 30 Advaita treatises and stotrams route from their existing index. Each work landing page has one Sanskrit counterpart for its English translation and each catalogued commentary. Sanskrit edition titles and navigation labels are fully in Devanāgarī. The generated build contains 167 English edition routes, 167 Sanskrit edition routes, and 38,508 linked unit-template instances. Sanskrit units now contain local text, a direct source loader, a source-search fallback, or a critical-edition source link.
+## Reader parity and local loading
+
+All 168 Sanskrit edition routes use the same contents outline as their English counterpart, and all 19,717 Sanskrit contents links resolve to an on-page source block. Identical pinned source files share one block, so 80 routes have fewer blocks than contents entries; those entries can lead to the same full-work or grouped source. The local-text loader resolves assets relative to its script URL, so project paths such as `/HinduismLibrary/` work after deployment. A later shared `docs-design.css` code-sample rule was tinting Sanskrit `<pre>` blocks; the Sanskrit exception now restores the reader background, and the responsive release check verifies it.
+
+Coverage limits remain visible here: 74 routes use a live Wikisource loader, which depends on the source page being available; the Mahābhārata and Rāmāyaṇa currently show their critical-edition source links without embedding the full text. Bṛhaspati is scoped to the reconstructed Vyavahāra-kāṇḍa and its 29 chapter divisions. Some English editions remain templates and some listed works lack a complete digital Sanskrit witness; this parity update does not claim that every bhāṣya or full text is present.
+
+**Validation:** `python Code/Checks/verify-library-work-templates.py` passes with 109 work pages, 336 edition routes (168 English and 168 Sanskrit), and 39,434 linked contents entries.
+
+**Catalog:** 109 texts across seven groups. The homepage routes to 79 non-Advaita works; the 30 Advaita treatises and stotrams route from their existing index. Each work landing page has one Sanskrit counterpart for its English translation and each catalogued commentary. Sanskrit edition titles and navigation labels are fully in Devanāgarī. The generated build contains 168 English edition routes, 168 Sanskrit edition routes, and 39,434 linked contents entries. Sanskrit units now contain local text, a direct source loader, a source-search fallback, or a critical-edition source link.
 
 | # | Group | Text | Work page | Contents map status | Unit templates | Edition choices |
 |---:|---|---|---|---|---:|---|
@@ -68,7 +76,7 @@ Coverage is source-based and varies by work. The newly wired lookup does not est
 | 52 | Smṛtis | Hārīta | [`harita`](/advaita/pages/library-work/harita/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
 | 53 | Smṛtis | Śaṅkha | [`sankha`](/advaita/pages/library-work/sankha/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
 | 54 | Smṛtis | Kātyāyana | [`katyayana`](/advaita/pages/library-work/katyayana/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
-| 55 | Smṛtis | Bṛhaspati | [`brhaspati`](/advaita/pages/library-work/brhaspati/) | fragment-source | 27 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 55 | Smṛtis | Bṛhaspati | [`brhaspati`](/advaita/pages/library-work/brhaspati/) | reconstructed Vyavahāra-kāṇḍa | 29 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
 | 56 | Smṛtis | Pracetas | [`pracetas`](/advaita/pages/library-work/pracetas/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
 | 57 | Smṛtis | Nārada | [`narada`](/advaita/pages/library-work/narada/) | edition-sourced | 23 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
 | 58 | Smṛtis | Yogī | [`yogi`](/advaita/pages/library-work/yogi/) | scaffold | 1 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
@@ -124,11 +132,11 @@ Coverage is source-based and varies by work. The newly wired lookup does not est
 
 ## Build log
 
-- **Catalog and routes:** complete for all 107 listed works.
-- **Edition templates:** English translation and Sanskrit templates generated for all 107; each Sanskrit route exposes separate Devanāgarī and IAST slots. Named commentary templates are generated from the recorded edition witnesses.
+- **Catalog and routes:** complete for all 109 listed work titles.
+- **Edition templates:** 168 English and 168 Sanskrit routes are generated. English translation and commentary slots remain templates; Sanskrit text is Devanāgarī only, with source-backed content or a source loader where available. Named commentary templates are generated from recorded edition witnesses.
 - **Contents navigation:** generated from source-specific outlines where contents data was verified; the 30 Advaita outlines use existing reader index metadata for unit numbering and section labels. Unresolved texts keep a blank contents scaffold rather than an invented chapter count. Mahābhārata and Rāmāyaṇa outlines use Critical Edition navigation only.
 - **Existing readers:** remain linked for Bhagavad Gītā with Śrīdhara, Bhāgavata Purāṇa with Śrīdhara, Viṣṇu Purāṇa with Śrīdhara, Bhaviṣya Purāṇa, 30 Advaita works, and Mūlamadhyamakakārikā with Candrakīrti.
-- **Coverage by contents status:** `abridged-source` 3, `critical-edition-sourced` 2, `edition-outline-needs-review` 7, `edition-sourced` 21, `existing-reader-sourced` 30, `fragment-source` 1, `local-edition-sourced` 4, `partial-local-edition` 1, `partial-source` 3, `scaffold` 31, `source-range-needs-audit` 4.
+- **Coverage by contents status:** recorded in the catalog per work; statuses identify partial and scaffold entries instead of implying a complete digital witness.
 
 ## Source and structure findings
 
