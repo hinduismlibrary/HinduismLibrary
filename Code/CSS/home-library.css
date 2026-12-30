@@ -833,12 +833,22 @@ body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .
 body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-critical-source {
   max-width: 78rem !important;
   margin: .8rem 0 1rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--hl-fg) !important;
   font-size: 1.08rem !important;
   line-height: 1.85 !important;
 }
 
 body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .library-sanskrit-text {
-  margin: .4rem 0 1rem !important;
+  margin: .15rem 0 .45rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--hl-fg) !important;
   white-space: pre-wrap !important;
   overflow-wrap: anywhere !important;
   font-family: "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif !important;
@@ -875,25 +885,17 @@ body:is(#home-directory.home-page, .library-catalog-home).library-edition-page .
   color: var(--hl-accent) !important;
 }
 
-/* Sanskrit editions open as a continuous, complete text. The contents list is
-   kept in the markup for stable anchors, but the reader needs no chapter clicks. */
-html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-edition-contents {
-  display: none !important;
-}
-
+/* Sanskrit editions keep the same contents list and chapter anchors as their
+   English counterparts while showing the complete text on this single page. */
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-template-unit {
   display: block !important;
   max-width: 76rem !important;
-  margin: 0 0 2.2rem !important;
+  margin: 0 0 1.2rem !important;
   scroll-margin-top: 1.25rem !important;
 }
 
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-unit-title {
-  margin: 1.6rem 0 .65rem !important;
-  padding: .8rem 0 .35rem !important;
-  border-top: 1px solid var(--hl-rule) !important;
-  color: var(--hl-muted) !important;
-  font: 600 1.08rem/1.5 "Noto Serif Devanagari", "Nirmala UI", serif !important;
+  font-family: "Noto Serif Devanagari", "Nirmala UI", serif !important;
 }
 
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-content,
@@ -902,13 +904,18 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-wikisource-api,
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-critical-source {
   max-width: 76rem !important;
-  margin: .25rem 0 1.5rem !important;
+  margin: .25rem 0 .8rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--hl-fg) !important;
   font-size: 1.12rem !important;
   line-height: 1.9 !important;
 }
 
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
-  margin: .25rem 0 0 !important;
+  margin: .15rem 0 .45rem !important;
   padding: 0 !important;
   border: 0 !important;
   background: transparent !important;
@@ -926,10 +933,6 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
 }
 
 @media (max-width: 740px) {
-  html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-unit-title {
-    margin-top: 1.25rem !important;
-  }
-
   html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
     font-size: 1.04rem !important;
     line-height: 1.9 !important;

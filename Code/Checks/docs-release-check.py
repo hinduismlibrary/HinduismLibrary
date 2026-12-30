@@ -269,7 +269,7 @@ def main():
                     report.append({"route":route or "/", "desktop":"pass", "mobile":"pass"})
                 edition_routes = [
                     ("pages/library-work/markandeya-purana/english-translation/", "137", 137, True),
-                    ("pages/library-work/bhagavata-purana/sanskrit-text/", "335", 335, True),
+                    ("pages/library-work/bhagavata-purana/sanskrit-text/", "347", 347, True),
                     ("pages/library-work/narada/english-translation/", "29", 46, False),
                 ]
                 for route, chapter_count, link_count, wide in edition_routes:
@@ -305,12 +305,18 @@ def main():
                     report.append({"route":route, "columns":"source threshold", "chapter-links":"pass", "mobile":"pass"})
                 continuous_sanskrit_routes = [
                     ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
-                    ("pages/library-work/ramayana/sanskrit-text/", 606, "local"),
+                    ("pages/library-work/manu/sanskrit-text/", 12, "local"),
+                    ("pages/library-work/ramayana/sanskrit-text/", 606, "critical"),
+                    ("pages/library-work/mahabharata/sanskrit-text/", 1995, "critical"),
                 ]
                 for route, expected_units, source_mode in continuous_sanskrit_routes:
                     page.set_viewport_size({"width": 1366, "height": 900})
                     response = page.goto(base + route, wait_until="domcontentloaded")
                     assert response and response.ok, route
+                    page.wait_for_function("""() => {
+                        const link = document.querySelector('link[rel~="stylesheet"][href*="docs-design.css"]');
+                        return !!(link && link.sheet && link.sheet.cssRules.length);
+                    }""", timeout=15000)
                     assert page.locator("body.library-sanskrit-edition").count() == 1, route
                     assert page.locator("#contents").is_visible(), (route, "continuous Sanskrit reader is missing its chapter contents")
                     assert page.locator("#contents .library-unit-link").evaluate_all(
@@ -326,6 +332,29 @@ def main():
                         loaded = page.locator(".library-sanskrit-content .library-sanskrit-text").all_text_contents()
                         assert len(loaded) > expected_units, (route, len(loaded), expected_units)
                         assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                        background = page.evaluate("""() => {
+                            const body=getComputedStyle(document.body).backgroundColor;
+                            const text=document.querySelector('.library-sanskrit-text');
+                            const test=document.createElement('pre');
+                            test.className='library-sanskrit-text'; test.textContent='परीक्षा';
+                            document.body.append(test);
+                            const pre=getComputedStyle(test).backgroundColor;
+                            test.remove();
+                            return {body,text:text?getComputedStyle(text).backgroundColor:null,pre};
+                        }""")
+                        transparent = "rgba(0, 0, 0, 0)"
+                        assert background["text"] in {background["body"], transparent} and background["pre"] == background["body"], (route, "Sanskrit text background differs from the page", background)
+                    elif source_mode == "critical":
+                        expected_source = {
+                            "pages/library-work/ramayana/sanskrit-text/": "https://github.com/vishvAsa/rAmAyaNam/tree/96d9ced310ac27fba6d4866e6738a01188e4ac4a/vAlmIkIyam/baroda-pAThaH",
+                            "pages/library-work/mahabharata/sanskrit-text/": "https://indology.info/bombay/mahabharata/welcome.html",
+                        }[route]
+                        source = page.locator(".library-critical-source a")
+                        assert source.count() == 1 and source.get_attribute("href") == expected_source, (route, "critical-edition source link is missing or changed")
+                        assert not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in source.inner_text()), route
+                        source_background = page.locator(".library-critical-source").evaluate("node => getComputedStyle(node).backgroundColor")
+                        page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
+                        assert source_background in {page_background, "rgba(0, 0, 0, 0)"}, (route, source_background, page_background)
                     else:
                         page.wait_for_function("""expected => {
                             const units = [...document.querySelectorAll('.library-template-unit')];
@@ -342,10 +371,18 @@ def main():
                         }""")
                         assert len(loaded) == 8 and all(loaded), (route, "initial Sanskrit source pages did not load")
                         assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                        background = page.evaluate("""() => {
+                            const body=getComputedStyle(document.body).backgroundColor;
+                            const text=document.querySelector('.library-wikisource-local pre.library-sanskrit-text');
+                            return {body,text:text?getComputedStyle(text).backgroundColor:null};
+                        }""")
+                        assert background["text"] == background["body"], (route, "loaded Sanskrit text background differs from the page", background)
                     page.set_viewport_size({"width": 390, "height": 844})
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (route, "mobile overflow")
-                    assert page.locator(".library-template-unit:visible").count() == expected_units, route
-                    report.append({"route": route, "Sanskrit units": expected_units, "one-page": "pass", "mobile": "pass"})
+                    visible_units = page.locator(".library-template-unit:visible").count()
+                    expected_visible_units = 1 if source_mode == "critical" else expected_units
+                    assert visible_units == expected_visible_units, (route, visible_units, expected_visible_units)
+                    report.append({"route": route, "Sanskrit contents entries": expected_units, "source mode": source_mode, "mobile": "pass"})
                 # The dedicated all-reader workflow owns the remaining commentary regressions.
                 browser.close()
         finally:

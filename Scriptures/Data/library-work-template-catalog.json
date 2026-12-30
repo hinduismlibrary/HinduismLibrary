@@ -27153,15 +27153,57 @@
       "homeLabel": "Bṛhaspati",
       "sanskritTitleIast": "Bṛhaspatismṛti",
       "sanskritTitleDeva": "बृहस्पतिस्मृति",
+      "sanskritTextTitleDeva": "व्यवहारकाण्डम्",
       "homepageHref": "https://en.wikipedia.org/w/index.php?search=Brihaspati%20Smriti",
       "outline": {
-        "status": "fragment-source",
-        "divisions": [],
+        "status": "reconstructed-vyavahara-kanda",
+        "divisions": [
+          {
+            "id": "vyavahara-kanda",
+            "label": "Vyavahāra-kāṇḍa",
+            "units": [
+              {"id": "chapter-1", "label": "Chapter 1"},
+              {"id": "chapter-2", "label": "Chapter 2"},
+              {"id": "chapter-3", "label": "Chapter 3"},
+              {"id": "chapter-4", "label": "Chapter 4"},
+              {"id": "chapter-5", "label": "Chapter 5"},
+              {"id": "chapter-6", "label": "Chapter 6"},
+              {"id": "chapter-7", "label": "Chapter 7"},
+              {"id": "chapter-8", "label": "Chapter 8"},
+              {"id": "chapter-9", "label": "Chapter 9"},
+              {"id": "chapter-10", "label": "Chapter 10"},
+              {"id": "chapter-11", "label": "Chapter 11"},
+              {"id": "chapter-12", "label": "Chapter 12"},
+              {"id": "chapter-13", "label": "Chapter 13"},
+              {"id": "chapter-14", "label": "Chapter 14"},
+              {"id": "chapter-15", "label": "Chapter 15"},
+              {"id": "chapter-16", "label": "Chapter 16"},
+              {"id": "chapter-17", "label": "Chapter 17"},
+              {"id": "chapter-18", "label": "Chapter 18"},
+              {"id": "chapter-19", "label": "Chapter 19"},
+              {"id": "chapter-20", "label": "Chapter 20"},
+              {"id": "chapter-21", "label": "Chapter 21"},
+              {"id": "chapter-22", "label": "Chapter 22"},
+              {"id": "chapter-23", "label": "Chapter 23"},
+              {"id": "chapter-24", "label": "Chapter 24"},
+              {"id": "chapter-25", "label": "Chapter 25"},
+              {"id": "chapter-26", "label": "Chapter 26"},
+              {"id": "chapter-27", "label": "Chapter 27"},
+              {"id": "chapter-28", "label": "Chapter 28"},
+              {"id": "chapter-29", "label": "Chapter 29"}
+            ]
+          }
+        ],
         "sources": [
           {
             "name": "Bṛhaspati Smṛti fragments, SBE 33",
             "url": "https://archive.sacred-texts.com/hin/sbe33/index.htm",
-            "locator": "27 fragment headings; GRETIL reconstruction covers the Vyavahāra-kāṇḍa only"
+            "locator": "27 fragment headings"
+          },
+          {
+            "name": "Bṛhaspatismṛti (Reconstructed), Vyavahāra-kāṇḍa",
+            "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bRhaspatismRti-vyavahArakANDa.xml",
+            "locator": "29 chapters"
           }
         ]
       },

@@ -950,3 +950,10 @@ html body.vd-docs-reader.library-edition-page:is(#vd-docs,body):is(#vd-docs,body
     column-gap:0!important;
   }
 }
+
+/* Sanskrit edition text is prose, not a code sample. Keep its page background. */
+html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) pre.library-sanskrit-text {
+  background:var(--vd-reader-bg)!important;
+  border:0!important;
+  box-shadow:none!important;
+}

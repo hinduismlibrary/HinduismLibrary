@@ -1,5 +1,11 @@
 (() => {
   const API = "https://sa.wikisource.org/w/api.php";
+  const LOCAL_SOURCE_BASE = (() => {
+    const scriptUrl = document.currentScript?.src;
+    if (scriptUrl) return new URL("../data/", scriptUrl);
+    const projectRoot = window.location.pathname.match(/^\/[^/]+(?=\/pages\/)/)?.[0] || "";
+    return new URL(`${projectRoot}/assets/data/`, window.location.origin);
+  })();
   const normalize = value => String(value || "")
     .toLocaleLowerCase("sa")
     .replace(/[\s्‌‍ः।॥।.,;:—–-]+/gu, "");
@@ -138,7 +144,7 @@
     if (host.dataset.loaded === "true" || host.dataset.loading === "true") return;
     host.dataset.loading = "true";
     try {
-      const response = await fetch(`/advaita/assets/data/${host.dataset.sourceFile}`);
+      const response = await fetch(new URL(host.dataset.sourceFile, LOCAL_SOURCE_BASE));
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const text = cleanWikitext(await response.text());
       if (!text) throw new Error("Source page contains no Devanāgarī text");
