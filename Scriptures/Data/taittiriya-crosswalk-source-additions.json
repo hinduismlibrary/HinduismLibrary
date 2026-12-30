@@ -1,0 +1,34 @@
+{
+  "routes": {
+    "taittiriya-upanisad/sanskrit-text": {
+      "sourceDivisionByOutlineId": {
+        "vallis": "vallis"
+      },
+      "contents": [
+        {
+          "id": "vallis",
+          "units": [
+            { "id": "shiksha-valli", "label": "शिक्षावल्ली", "page": "1" },
+            { "id": "brahmavalli", "label": "ब्रह्मानन्दवल्ली", "page": "2" },
+            { "id": "bhrguvalli", "label": "भृगुवल्ली", "page": "3" }
+          ]
+        }
+      ]
+    },
+    "taittiriya-upanisad/sanskrit-with-shankara-bhashya": {
+      "sourceDivisionByOutlineId": {
+        "vallis": "vallis"
+      },
+      "contents": [
+        {
+          "id": "vallis",
+          "units": [
+            { "id": "shiksha-valli", "label": "शिक्षावल्ली", "page": "1" },
+            { "id": "brahmavalli", "label": "ब्रह्मानन्दवल्ली", "page": "2" },
+            { "id": "bhrguvalli", "label": "भृगुवल्ली", "page": "3" }
+          ]
+        }
+      ]
+    }
+  }
+}

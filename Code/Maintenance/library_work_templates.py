@@ -463,7 +463,21 @@ def _wikisource_manifest() -> dict:
                 existing["default"] = route["default"]
             for key, value in route.items():
                 if key not in {"pages", "default"}:
-                    existing.setdefault(key, value)
+                    if key in {
+                        "duttChapterMap", "duttChapterRanges", "duttChapterPages",
+                        "duttChapterRecords", "sourceDivisionByOutlineId", "naradiyaVerseRanges",
+                        "sourcePageByOutlineId", "groupedSourceDivisionsByOutlineId",
+                    } and isinstance(value, dict):
+                        mapped = existing.setdefault(key, {})
+                        for english_chapter, sanskrit_key in value.items():
+                            previous = mapped.get(str(english_chapter))
+                            if previous is not None and previous != sanskrit_key:
+                                raise RuntimeError(
+                                    f"Conflicting source crosswalk for {route_id}/{english_chapter}."
+                                )
+                            mapped[str(english_chapter)] = sanskrit_key
+                    else:
+                        existing.setdefault(key, value)
     return manifest
 
 
@@ -473,6 +487,204 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     if not route:
         return None
     pages = route.get("pages", {})
+    for outline_id, source_key in (route.get("sourcePageByOutlineId") or {}).items():
+        outline_slug = _slug(str(outline_id))
+        if outline_slug and (unit_id == outline_slug or unit_id.endswith("-" + outline_slug)):
+            record = pages.get(str(source_key))
+            if record:
+                return record
+    # Bhaviṣya Purāṇa's English outline has two continuous chapter lists,
+    # while the pinned Sanskrit witness numbers chapters independently inside
+    # each parvan and khaṇḍa. Match the named parent division before any
+    # chapter-number or repeated ``chapter-N`` fallback can select the wrong
+    # source (notably Brahmaparvan for every Pratisargaparvan chapter).
+    if work["id"] == "bhavisya-purana":
+        _division, chapter = _chapter_numbers(label)
+        if chapter is None:
+            chapter_match = re.search(r"(?:brahmaparvan|pratisargaparvan)-chapter-(\d+)", unit_id)
+            chapter = int(chapter_match.group(1)) if chapter_match else None
+        if chapter is not None and "brahmaparvan" in unit_id:
+            return pages.get(f"1.{chapter}")
+        if chapter is not None and "pratisargaparvan" in unit_id:
+            if 1 <= chapter <= 7:
+                source_key = f"5.{chapter}"
+            elif chapter <= 42:
+                source_key = f"6.{chapter - 7}"
+            elif chapter <= 74:
+                source_key = f"7.{chapter - 42}"
+            elif chapter <= 93:
+                source_key = f"8.{chapter - 74}"
+            else:
+                return None
+            return pages.get(source_key)
+    # Dutt's English Garuḍa Purāṇa edition diverges from the Wikisource
+    # numbering near its end. These crosswalks are supported by passage
+    # openings and topic checks against the English and Sanskrit witnesses.
+    if work["id"] == "garuda-purana":
+        _division, chapter = _chapter_numbers(label)
+        if chapter is None:
+            chapter_match = re.search(r"doc(\d+)", unit_id)
+            if chapter_match:
+                target_unit = "doc" + chapter_match.group(1)
+                chapter = next(
+                    (
+                        index
+                        for division in (work.get("outline") or {}).get("divisions", [])
+                        for index, unit in enumerate(division.get("units", []), 1)
+                        if str(unit.get("id", "")) == target_unit
+                    ),
+                    None,
+                )
+        dutt_map = route.get("duttChapterMap") or {}
+        mapped_source_key = dutt_map.get(str(chapter)) if chapter is not None else None
+        if mapped_source_key:
+            record = pages.get(str(mapped_source_key))
+            if not record:
+                return None
+            verse_range = (route.get("duttChapterRanges") or {}).get(str(chapter))
+            if isinstance(verse_range, dict):
+                return {
+                    **record,
+                    "sourceSectionKey": str(mapped_source_key),
+                    "sourceVerseStart": verse_range.get("start", ""),
+                    "sourceVerseEnd": verse_range.get("end", ""),
+                }
+            if chapter == 239:
+                return {**record, "sourceSectionKey": "1.230", "sourceVerseStart": 1, "sourceVerseEnd": 36}
+            if chapter == 240:
+                return {**record, "sourceSectionKey": "1.230", "sourceVerseStart": 37}
+            return record
+        if chapter is not None and chapter <= 229:
+            # Do not let repeated `chapter-N` child ids pick a Preta-kāṇḍa
+            # page for a Dutt translation chapter. Unverified chapters require
+            # an explicit contents/opening crosswalk.
+            return None
+        if chapter is not None and 230 <= chapter <= 248:
+            if chapter <= 238:
+                source_chapter = chapter - 9
+            elif chapter <= 240:
+                source_chapter = 230
+            else:
+                source_chapter = chapter - 10
+            record = pages.get(f"1.{source_chapter}")
+            if not record:
+                return None
+            if chapter == 239:
+                return {**record, "sourceSectionKey": "1.230", "sourceVerseStart": 1, "sourceVerseEnd": 36}
+            if chapter == 240:
+                return {**record, "sourceSectionKey": "1.230", "sourceVerseStart": 37}
+            return record
+    if work["id"] == "varaha-purana":
+        # The Sanskrit witness uses one continuous chapter sequence across
+        # its two parts. The visible Sanskrit outline contains both the part
+        # number and chapter number, so key by the final chapter number.
+        _division, chapter = _chapter_numbers(label)
+        record = pages.get(str(chapter)) if chapter is not None else None
+        if record:
+            return record
+        return None
+    if work["id"] == "markandeya-purana":
+        _division, chapter = _chapter_numbers(label)
+        scan_record = (route.get("sourceLinkPages") or {}).get(str(chapter or ""))
+        if scan_record:
+            return scan_record
+    if work["id"] == "yajnavalkya" and edition["id"] == "sanskrit-with-vijnanesvara-bhashya":
+        unit_to_chapter = {"acara": "1", "vyavahara": "2", "prayascitta": "3"}
+        chapter = next((number for unit, number in unit_to_chapter.items() if f"-{unit}" in unit_id), "")
+        if chapter:
+            return pages.get(chapter)
+    # Resolve repeated chapter numbers against their parent division first.
+    # Some source editions restart at chapter 1 in every khaṇḍa or saṃhitā.
+    route_contents = route.get("contents") or []
+    source_division_by_outline_id = route.get("sourceDivisionByOutlineId") or {}
+    outline_divisions = (work.get("outline") or {}).get("divisions", [])
+    mapped_source_division = None
+    if source_division_by_outline_id:
+        matched_outline_ids = [
+            outline_id
+            for outline_id in source_division_by_outline_id
+            if _slug(str(outline_id)) in unit_id
+        ]
+        if matched_outline_ids:
+            outline_id = max(matched_outline_ids, key=len)
+            mapped_source_division = str(source_division_by_outline_id[outline_id])
+        else:
+            # Skanda's Sanskrit index has an Ambikākhaṇḍa range set which is
+            # not present in the seven-book English outline. Preserve only
+            # unique exact source-unit IDs for those extra records; repeated
+            # numeric IDs across divisions must remain unresolved.
+            exact_source_matches = []
+            for source_division in route_contents:
+                for source_unit in source_division.get("units", []):
+                    source_unit_id = str(source_unit.get("id", ""))
+                    if source_unit_id and (unit_id == source_unit_id or unit_id.endswith("-" + source_unit_id)):
+                        source_key = str(source_unit.get("page", ""))
+                        if source_key in pages:
+                            exact_source_matches.append(pages[source_key])
+            if len(exact_source_matches) == 1:
+                return exact_source_matches[0]
+            return None
+    if mapped_source_division:
+        source_division = next(
+            (division for division in route_contents if str(division.get("id", "")) == mapped_source_division),
+            None,
+        )
+        normalized_label = str(label).translate(str.maketrans("०१२३४५६७८९", "0123456789"))
+        if work["id"] == "naradiya-purana":
+            naradiya_subchapter = re.search(
+                r"(?:chapter|adhyāya|adhyaya|अध्यायः?)\s*56\s*[.·]\s*(\d+)",
+                normalized_label,
+                re.IGNORECASE,
+            )
+            if naradiya_subchapter:
+                verse_range = (route.get("naradiyaVerseRanges") or {}).get(naradiya_subchapter.group(1))
+                record = pages.get("1.56")
+                if record and isinstance(verse_range, dict):
+                    return {
+                        **record,
+                        "sourceSectionKey": "1.56",
+                        "sourceVerseStart": verse_range.get("start", ""),
+                        "sourceVerseEnd": verse_range.get("end", ""),
+                    }
+                return None
+        if source_division:
+            for source_unit in source_division.get("units", []):
+                source_unit_id = _slug(str(source_unit.get("id", "")))
+                if source_unit_id and (unit_id == source_unit_id or unit_id.endswith("-" + source_unit_id)):
+                    source_key = str(source_unit.get("page", ""))
+                    if source_key in pages:
+                        return pages[source_key]
+        chapter_markers = re.findall(
+            r"(?:chapter|canto|section|sarga|adhyāya|adhyaya|अध्यायः?|सर्गः?)\s*([0-9]+)(?:\s*[.·]\s*([0-9]+))?",
+            normalized_label,
+            re.IGNORECASE,
+        )
+        chapter_number = int(chapter_markers[-1][0]) if chapter_markers else _chapter_numbers(normalized_label)[1]
+        if source_division and chapter_number is not None:
+            source_units = source_division.get("units", [])
+            numeric_source_units = []
+            for source_unit in source_units:
+                _source_division_number, source_chapter_number = _chapter_numbers(source_unit.get("label", ""))
+                if source_chapter_number is not None:
+                    numeric_source_units.append((source_chapter_number, source_unit))
+                if source_chapter_number != chapter_number:
+                    continue
+                source_key = str(source_unit.get("page", ""))
+                if source_key in pages:
+                    return pages[source_key]
+            # Kūrma Purāṇa's pinned index names each chapter by its ordinal
+            # word (प्रथमोऽध्यायः, द्वितीयोऽध्यायः, ...). Its verified
+            # parent divisions have exact chapter counts, so the one-based
+            # English chapter position is the source unit position.
+            if source_units and not numeric_source_units and 1 <= chapter_number <= len(source_units):
+                source_key = str(source_units[chapter_number - 1].get("page", ""))
+                if source_key in pages:
+                    return pages[source_key]
+        return None
+    if work["id"] == "skanda-purana" and route_contents:
+        # Its English seven-book outline does not align by index with the
+        # Sanskrit witness's 26 named subdivisions. Use only its explicit map.
+        return None
     for record in pages.values():
         source_file = str(record.get("file", ""))
         if source_file:
@@ -517,7 +729,8 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
             division for division in content_divisions
             if re.search(r"(?:^|-)" + re.escape(_slug(str(division.get("id", "")))) + r"-", unit_id)
         ]
-        for division in matching_divisions or content_divisions:
+        content_matches = []
+        for division in matching_divisions:
             for unit in division.get("units", []):
                 # The route's own unit id is the stable key for grouped source
                 # pages (such as Skanda Purāṇa's chapter ranges). Match it
@@ -530,13 +743,33 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
                 if normalize_heading(unit.get("label", "")) == target_heading:
                     source_key = str(unit.get("page", ""))
                     if source_key in pages:
-                        return pages[source_key]
-        for source_key, source_heading in route.get("chapterLabels", {}).items():
-            if route_key_depth is not None and int(route_key_depth) == 2 and route_division_number:
-                if str(source_key).split(".", 1)[0] != route_division_number:
-                    continue
-            if normalize_heading(source_heading) == target_heading and str(source_key) in pages:
-                return pages[str(source_key)]
+                        content_matches.append(pages[source_key])
+        if len(content_matches) == 1:
+            return content_matches[0]
+        if not matching_divisions:
+            # A bare chapter label like “अध्यायः १” is common in many source
+            # divisions. Use it only when the pinned contents index has one
+            # unique match across the whole work.
+            unique_matches = []
+            for division in content_divisions:
+                for unit in division.get("units", []):
+                    if normalize_heading(unit.get("label", "")) != target_heading:
+                        continue
+                    source_key = str(unit.get("page", ""))
+                    if source_key in pages:
+                        unique_matches.append(pages[source_key])
+            if len(unique_matches) == 1:
+                return unique_matches[0]
+        if not content_matches:
+            label_matches = []
+            for source_key, source_heading in route.get("chapterLabels", {}).items():
+                if route_key_depth is not None and int(route_key_depth) == 2 and route_division_number:
+                    if str(source_key).split(".", 1)[0] != route_division_number:
+                        continue
+                if normalize_heading(source_heading) == target_heading and str(source_key) in pages:
+                    label_matches.append(pages[str(source_key)])
+            if len(label_matches) == 1:
+                return label_matches[0]
     if work["id"] == "markandeya-purana":
         _division, chapter = _chapter_numbers(ascii_label)
         if chapter is not None:
@@ -559,21 +792,20 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
                 return max(candidates, key=lambda candidate: (candidate[0], -candidate[1]))[2]
     numbers = re.findall(r"\d+", ascii_label)
     key = numbers[0] if numbers else ""
-    # Some commentary routes contain one complete source file per Adhyāya
-    # while the base text uses Adhyāya/Pāda keys. Prefer an explicit page key
-    # when it exists before applying the route's deeper numbering scheme.
-    if key and key in pages:
-        return pages[key]
     key_depth = route_key_depth
     if key_depth and len(numbers) >= int(key_depth):
-        key = ".".join(numbers[: int(key_depth)])
+        key = ".".join(str(int(part)) for part in numbers[: int(key_depth)])
     elif key_depth is not None and int(key_depth) == 2 and numbers:
         # Sanskrit parent headings are often Devanāgarī-only (for example,
         # बालकाण्डम्), so the division number is not present in the visible
         # label. Recover it from the generated anchor path while retaining
         # the child number from its visible chapter label.
         if route_division_number:
-            key = route_division_number + "." + numbers[-1]
+            key = route_division_number + "." + str(int(numbers[-1]))
+    # A one-level page key such as `1` may exist even when `1.1` is the
+    # chapter-specific key. Check only after applying the route's key depth.
+    if key and key in pages:
+        return pages[key]
     if work["id"] == "taittiriya-upanisad" and not key:
         if "shiksha-valli" in unit_id:
             key = "1"
@@ -584,19 +816,92 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     # Do not silently substitute the default first chapter when a numbered
     # chapter is missing. A whole-work witness is valid only for a complete
     # text unit or for routes without chapter-specific records.
-    if key and key in pages:
-        return pages[key]
     if unit_id.endswith("complete-text"):
         return pages.get("default") or route.get("default")
     if not pages:
         return pages.get("default") or route.get("default")
-    return pages.get("default")
+    return None
 
 
 def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id: str) -> list[dict]:
     """Return pinned source records, grouping Brahma Sūtra pādas by adhyāya."""
     route = _wikisource_manifest().get("routes", {}).get(work["id"] + "/" + edition["id"], {})
     pages = route.get("pages", {})
+    # Some English contents entries correspond to an entire source division
+    # (for example an Adhyāya represented by several named prakaraṇa pages).
+    # Group pages only when the route records that parent-level relationship
+    # explicitly; a missing child mapping must never expand to the whole work.
+    grouped_divisions = route.get("groupedSourceDivisionsByOutlineId") or {}
+    for outline_id, source_division_id in grouped_divisions.items():
+        outline_slug = _slug(str(outline_id))
+        if not outline_slug or not unit_id.endswith("-" + outline_slug):
+            continue
+        source_division = next(
+            (division for division in route.get("contents", []) if str(division.get("id", "")) == str(source_division_id)),
+            None,
+        )
+        if source_division:
+            records = [
+                pages[str(unit.get("page", ""))]
+                for unit in source_division.get("units", [])
+                if str(unit.get("page", "")) in pages
+            ]
+            if records:
+                return records
+    if work["id"] == "bhavisya-purana":
+        parvan_prefixes = {
+            "madhyamaparvan": ("2.", "3.", "4."),
+            "uttaraparvan": ("9.",),
+        }
+        parvan = next((name for name in parvan_prefixes if name in unit_id), "")
+        if parvan:
+            prefixes = parvan_prefixes[parvan]
+            source_keys = sorted(
+                (str(key) for key in pages if str(key).startswith(prefixes)),
+                key=lambda value: tuple(int(part) for part in re.findall(r"\d+", value)),
+            )
+            expected_count = 61 if parvan == "madhyamaparvan" else 208
+            if len(source_keys) == expected_count:
+                return [pages[key] for key in source_keys]
+    if work["id"] == "brahmanda-purana" and "doc362938" in unit_id:
+        # Wisdomlib exposes Lalitā-māhātmya as a single contents entry. The
+        # 1918 printed edition identifies the section as a forty-chapter
+        # Lalitopākhyāna, and the pinned Wikisource Uttarakhaṇḍa begins it at
+        # chapter 5. Keep the existing English contents structure and render
+        # all forty consecutive Sanskrit source chapters under that one entry.
+        records = [pages.get(f"4.{chapter}") for chapter in range(5, 45)]
+        if all(records):
+            return records
+    if work["id"] == "garuda-purana":
+        _division, chapter = _chapter_numbers(label)
+        if chapter is None:
+            chapter_match = re.search(r"doc(\d+)", unit_id)
+            if chapter_match:
+                target_unit = "doc" + chapter_match.group(1)
+                chapter = next(
+                    (
+                        index
+                        for division in (work.get("outline") or {}).get("divisions", [])
+                        for index, unit in enumerate(division.get("units", []), 1)
+                        if str(unit.get("id", "")) == target_unit
+                    ),
+                    None,
+                )
+        grouped_pages = (route.get("duttChapterRecords") or {}).get(str(chapter)) if chapter is not None else None
+        if isinstance(grouped_pages, list):
+            records = []
+            for entry in grouped_pages:
+                source_key = str(entry.get("page", ""))
+                record = pages.get(source_key)
+                if record:
+                    records.append({
+                        **record,
+                        "sourceSectionKey": source_key,
+                        "sourceVerseStart": entry.get("verseStart", ""),
+                        "sourceVerseEnd": entry.get("verseEnd", ""),
+                    })
+            if records:
+                return records
     if work["id"] == "brahma-sutras" and pages:
         chapter = _first_outline_number(label)
         if chapter is not None:
@@ -611,14 +916,41 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
             ]
             if records:
                 return records
+    if work["id"] == "brahmavaivarta-purana" and pages:
+        # The English contents expose the four Khaṇḍas as the navigable units.
+        # Keep those same four anchors and place every chapter from the matching
+        # pinned Wikisource Khaṇḍa below its single contents entry.
+        division_by_unit = {
+            "brahma-khanda": "1.",
+            "prakriti-khanda": "2.",
+            "krishna-khanda": "3.",
+            "ganesha-khanda": "4.",
+        }
+        division_prefix = next(
+            (prefix for unit_key, prefix in division_by_unit.items() if unit_key in unit_id),
+            "",
+        )
+        if division_prefix:
+            records = [
+                pages[key]
+                for key in sorted(
+                    pages,
+                    key=lambda value: tuple(int(part) for part in re.findall(r"\d+", value)),
+                )
+                if str(key).startswith(division_prefix)
+            ]
+            if records:
+                return records
     record = _wikisource_record(work, edition, label, unit_id)
     if record:
         return [record]
-    # Some source editions expose named paṭala/prakaraṇa keys while the
-    # English work outline groups them at a coarser level. Keep the complete
-    # pinned witness available in one linked reader instead of falling back
-    # to an unrelated online search or dropping its text.
-    if pages and not any(re.fullmatch(r"\d+(?:\.\d+)*", str(key)) for key in pages):
+    # A single complete-text anchor may safely contain the complete pinned
+    # witness. Named page keys on a multi-entry outline require an explicit
+    # crosswalk; assigning every page to every unmatched chapter duplicates
+    # unrelated Sanskrit across the entire reader.
+    if pages and unit_id.endswith("complete-text") and not any(
+        re.fullmatch(r"\d+(?:\.\d+)*", str(key)) for key in pages
+    ):
         unique: dict[str, dict] = {}
         for key, source_record in pages.items():
             unique.setdefault(
@@ -631,7 +963,10 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
 
 def _sanskrit_wikisource_unit_label(work: dict, edition: dict, label: str, unit_id: str) -> str:
     """Use a pinned source page's own Devanāgarī heading when it identifies a unit."""
-    if work["id"] in {"brahma-sutras", "markandeya-purana"}:
+    if work["id"] in {
+        "brahma-sutras", "brahmavaivarta-purana", "bhavisya-purana",
+        "garuda-purana", "markandeya-purana", "naradiya-purana",
+    }:
         return ""
     for record in _cached_wikisource_records(work["id"], edition["id"], label, unit_id):
         source_title = str(record.get("title", "")).replace("_", " ").strip()
@@ -856,6 +1191,16 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
     label = str(label).strip()
     if work["id"] == "isa-upanisad" and label.casefold() == "kāṇva recension":
         return "काण्वशाखा"
+    if work["id"] == "bhavisya-purana":
+        bhavisya_parvans = {
+            "brahmaparvan": "ब्रह्मपर्व",
+            "brāhmaparvan": "ब्रह्मपर्व",
+            "pratisargaparvan": "प्रतिसर्गपर्व",
+            "madhyamaparvan": "मध्यमपर्व",
+            "uttaraparvan": "उत्तरपर्व",
+        }
+        if label.casefold() in bhavisya_parvans:
+            return bhavisya_parvans[label.casefold()]
     if re.search(r"[\u0900-\u097f]", label):
         if re.search(r"[A-Za-z]", label):
             runs = re.findall(r"[\u0900-\u097f०-९0-9][\u0900-\u097f०-९0-9\s।॥:;,.·—–-]*", label)
@@ -892,7 +1237,7 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
     english_heading_words = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "the", "to", "with"}
     number_match = re.match(
         r"^(?P<kind>Chapter|Adhyāya|Adhyaya|Sarga|Canto|Praśna|Prasna|Mantra|Book|Part|Section|Pāda|Pada|Adhikaraṇa|Adhikarana|Kāṇḍa|Kanda|Khaṇḍa|Khanda|Skandha|Vallī|Valli|Prapāṭhaka|Prapathaka|Parva|Aṃśa|Amsa)"
-        r"\s+(?P<number>[0-9]+(?:[-–][0-9]+)?[a-z]?|[IVXLCDM]+)\b",
+        r"\s+(?P<number>[0-9]+(?:\.[0-9]+)*(?:[-–][0-9]+)?[a-z]?|[IVXLCDM]+)\b",
         label,
         re.IGNORECASE,
     )
@@ -902,7 +1247,10 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
         suffix_match = re.match(r"^(\d+)([a-z])$", number_source, re.IGNORECASE)
         suffix = _LATIN_LETTER_NAMES_DEVA.get(suffix_match.group(2).casefold(), "") if suffix_match else ""
         number_source = suffix_match.group(1) if suffix_match else number_source
-        number = _devanagari_number(_arabic_number(number_source))
+        if re.fullmatch(r"\d+(?:\.\d+)*", number_source):
+            number = ".".join(_devanagari_number(part) for part in number_source.split("."))
+        else:
+            number = _devanagari_number(_arabic_number(number_source))
         if kind in {"chapter", "adhyāya", "adhyaya", "canto"}:
             term = "स्कन्धः" if kind == "canto" and work["id"] in {"bhagavata-purana", "devibhagavata-purana"} and "-" not in label else "अध्यायः"
         elif kind == "sarga":
@@ -1206,11 +1554,23 @@ def _text_page(work: dict, edition: dict) -> str:
                 source_hosts = []
                 for wikisource_record in wikisource_records:
                     source_url = str(wikisource_record.get("revisionUrl") or wikisource_record.get("url") or "")
-                    if wikisource_record.get("file"):
+                    record_section_key = str(wikisource_record.get("sourceSectionKey") or active_section_key)
+                    verse_start = str(wikisource_record.get("sourceVerseStart", ""))
+                    verse_end = str(wikisource_record.get("sourceVerseEnd", ""))
+                    if wikisource_record.get("sourceLinkOnly") and source_url:
+                        source_title = str(wikisource_record.get("sourceTitle", ""))
+                        source_hosts.append(
+                            '<div class="library-critical-source"><p class="library-source-attribution" lang="sa-Deva">'
+                            f'<a href="{escape(source_url, quote=True)}" title="{escape(source_title, quote=True)}" '
+                            'target="_blank" rel="noopener noreferrer">मुद्रितसंस्करणम्</a></p></div>'
+                        )
+                    elif wikisource_record.get("file"):
                         source_hosts.append(
                             '<div class="library-wikisource-local" '
                             f'data-source-file="{escape(wikisource_record["file"], quote=True)}" '
-                            f'data-source-section-key="{escape(active_section_key, quote=True)}" '
+                            f'data-source-section-key="{escape(record_section_key, quote=True)}" '
+                            f'data-source-verse-start="{escape(verse_start, quote=True)}" '
+                            f'data-source-verse-end="{escape(verse_end, quote=True)}" '
                             f'data-source-title="{escape(str(wikisource_record.get("title", "")), quote=True)}" '
                             f'data-source-url="{escape(source_url, quote=True)}">'
                             '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
@@ -1218,12 +1578,24 @@ def _text_page(work: dict, edition: dict) -> str:
                     else:
                         source_hosts.append(
                             '<div class="library-wikisource-api" '
-                            f'data-source-section-key="{escape(active_section_key, quote=True)}" '
+                            f'data-source-section-key="{escape(record_section_key, quote=True)}" '
+                            f'data-source-verse-start="{escape(verse_start, quote=True)}" '
+                            f'data-source-verse-end="{escape(verse_end, quote=True)}" '
                             f'data-source-title="{escape(str(wikisource_record.get("title", "")), quote=True)}" '
                             f'data-source-url="{escape(source_url, quote=True)}">'
                             '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
                         )
                 content_html = "".join(source_hosts)
+            elif work["id"] == "garuda-purana" and source_route.get("sourceUrl"):
+                # The English Dutt chapter numbering is not a continuous
+                # crosswalk to the available Sanskrit witness. Keep the
+                # contents page and expose its source index without silently
+                # placing an unrelated chapter's verses here.
+                content_html = (
+                    '<div class="library-critical-source"><p class="library-source-attribution" lang="sa-Deva">'
+                    f'<a href="{escape(str(source_route["sourceUrl"]), quote=True)}" target="_blank" '
+                    'rel="noopener noreferrer">स्रोतः</a></p></div>'
+                )
             else:
                 commentary_title = str((edition.get("commentary") or {}).get("sanskritTitleDeva", ""))
                 commentary_author = str((edition.get("commentary") or {}).get("author", ""))
@@ -1394,7 +1766,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-project-root-1"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-marker-slicing-2"></script>
 </body>
 </html>
 '''

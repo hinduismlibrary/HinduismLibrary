@@ -2729,7 +2729,7 @@
       "source": "Sanskrit Wikisource",
       "license": "CC BY-SA 4.0 / GFDL as displayed by the source page",
       "chapterCount": 382,
-      "coverage": "The source index revision 402899 lists chapters 1–383. Chapters 368 and 369 point to identical 7,671-byte Wikitext (SHA-256 3a88a17ef3592912a852d9ca550294a5d99bafd36be0a952415b6710d882b23f); that text contains verses ३६८.१–३६८.२७ and a colophon explicitly naming chapter 368. Chapter 369 therefore has no independent text in this Wikisource witness and is omitted pending a verified replacement. 382 distinct chapter texts are pinned; route coverage is incomplete.",
+      "coverage": "The Sanskrit Wikisource index revision 402899 lists chapters 1–383. Chapters 368 and 369 point to identical 7,671-byte Wikitext (SHA-256 3a88a17ef3592912a852d9ca550294a5d99bafd36be0a952415b6710d882b23f); that text contains verses ३६८.१–३६८.२७ and a colophon explicitly naming chapter 368. Chapter 369 therefore has no independent text in this Wikisource witness and is omitted pending a verified replacement. The English Wisdomlib outline has 382 entries labelled 1–383, with label 163 absent; source chapter 163 is therefore not an English-outline unit. The 1870–79 public-domain Mitra edition uses different numbering: English chapters 220–221 draw from Mitra chapter 220, and English 222–383 map by topic to Mitra 221–382. Thus English chapter 369 corresponds to Mitra chapter 368, but that text has not been transcribed or mapped into this route. 382 distinct Wikisource chapter texts are pinned; route coverage is incomplete.",
       "index": {
         "title": "अग्निपुराणम्",
         "url": "https://sa.wikisource.org/wiki/%E0%A4%85%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D",
@@ -6956,7 +6956,10 @@
           "duplicateOfRevisionUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%85%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%BF%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A4%BE%E0%A4%A3%E0%A4%AE%E0%A5%8D%2F%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%83_%E0%A5%A9%E0%A5%AC%E0%A5%AE&oldid=48041",
           "sha256": "3a88a17ef3592912a852d9ca550294a5d99bafd36be0a952415b6710d882b23f",
           "bytes": 7671,
-          "reason": "The two source records have byte-identical Wikitext. The shared body ends with verse ३६८.२७ and the explicit colophon “नामाष्टषष्ट्यधिकत्रिशततमोऽध्यायः” (chapter 368). The chapter-369 page has only this one revision; no independent open-licensed replacement text was verified."
+          "reason": "The two source records have byte-identical Wikitext. The shared body ends with verse ३६८.२७ and the explicit colophon “नामाष्टषष्ट्यधिकत्रिशततमोऽध्यायः” (chapter 368). The chapter-369 page has only this one revision. A separate public-domain 1879 Mitra Vol. 3 scan contains the likely corresponding text under its own chapter 368 numbering; transcription and mapping are not yet verified.",
+          "alternateSourceTitle": "Agni Purāṇa, Vol. 3, ed. Rajendralala Mitra (1879), chapter 368",
+          "alternateSourceUrl": "https://archive.org/details/in.ernet.dli.2015.486796/page/n360/mode/1up",
+          "alternateSourceMapping": "Likely Wisdomlib/Dutt chapter 369 by title; numbering differs from the current Wikisource witness and has not been locally transcribed."
         }
       ],
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",

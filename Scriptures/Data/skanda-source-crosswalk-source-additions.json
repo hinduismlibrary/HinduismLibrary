@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "source": "Crosswalk of the English Skanda Purāṇa outline divisions to the pinned Sanskrit Wikisource divisions. Mappings are included only where the translated division title and chapter count align exactly; unmatched divisions remain unresolved.",
+  "routes": {
+    "skanda-purana/sanskrit-text": {
+      "sourceDivisionByOutlineId": {
+        "doc365947": "division-20",
+        "doc365986": "division-21",
+        "doc370639": "division-1",
+        "doc370653": "division-2",
+        "doc370679": "division-3",
+        "doc370720": "division-4",
+        "doc371632": "division-5",
+        "doc371641": "division-6",
+        "doc371679": "division-7",
+        "doc371697": "division-8",
+        "doc371702": "division-9",
+        "doc371728": "division-10",
+        "doc371739": "division-11",
+        "doc423568": "division-12",
+        "doc423621": "division-13",
+        "doc423662": "division-14",
+        "doc425644": "division-17",
+        "doc493310": "division-19",
+        "doc626787": "division-24",
+        "doc627155": "division-25",
+        "doc627175": "division-23",
+        "doc627239": "division-22"
+      }
+    }
+  }
+}

@@ -9,6 +9,20 @@
   const normalize = value => String(value || "")
     .toLocaleLowerCase("sa")
     .replace(/[\s्‌‍ः।॥।.,;:—–-]+/gu, "");
+  const asciiDigits = value => String(value || "").replace(/[०-९]/g, digit => String("०१२३४५६७८९".indexOf(digit)));
+  function matchesChapterTitle(sourceTitle, chapterTitle) {
+    const source = asciiDigits(sourceTitle);
+    const chapter = asciiDigits(chapterTitle);
+    const chapterNumbers = chapter.match(/\d+/g) || [];
+    const sourceNumbers = source.match(/\d+/g) || [];
+    if (chapterNumbers.length) {
+      const hasUnitMarker = /अध्याय|adhyaya|chapter|sarga|canto|section|काण्ड|खण्ड|पटल|pada/i.test(source);
+      return hasUnitMarker && sourceNumbers.length > 0
+        && Number(sourceNumbers[sourceNumbers.length - 1]) === Number(chapterNumbers[chapterNumbers.length - 1]);
+    }
+    const wanted = normalize(chapter);
+    return Boolean(wanted && normalize(source).includes(wanted));
+  }
   const localSourceCache = new Map();
   const criticalEditionCache = new Map();
 
@@ -61,6 +75,12 @@
     return textarea.value;
   }
 
+  function normalizeDandaPairs(value) {
+    return String(value || "")
+      .replace(/(?:[ \t]*।){2,}[ \t]*/g, "॥ ")
+      .replace(/(?:[ \t]*॥){2,}[ \t]*/g, "॥ ");
+  }
+
   function cleanRenderedSanskrit(body) {
     const digits = "०१२३४५६७८९";
     return String(body?.innerText || body?.textContent || "")
@@ -69,13 +89,15 @@
       .map(line => line.replace(/[ \t]+/g, " ").trim())
       .map(line => !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
         ? line.replace(/[0-9]/g, digit => digits[Number(digit)]) : "")
+      .map(normalizeDandaPairs)
       .join("\n")
       .replace(/\n{3,}/g, "\n\n")
       .trim();
   }
 
-  function renderSourceText(host, body, sourceLink, sectionKey = "") {
-    renderPlainText(host, extractSourceSection(cleanRenderedSanskrit(body), sectionKey), sourceLink);
+  function renderSourceText(host, body, sourceLink, sectionKey = "", verseStart = "", verseEnd = "") {
+    const section = extractSourceSection(cleanRenderedSanskrit(body), sectionKey);
+    renderPlainText(host, extractVerseRange(section, verseStart, verseEnd), sourceLink);
   }
 
   function renderPlainText(host, text, sourceLink) {
@@ -87,7 +109,7 @@
     const pre = document.createElement("pre");
     pre.className = "library-sanskrit-text";
     pre.lang = "sa-Deva";
-    pre.textContent = text;
+    pre.textContent = normalizeDandaPairs(text);
     host.replaceChildren(attribution, pre);
     host.dataset.loaded = "true";
   }
@@ -143,9 +165,19 @@
       .map(line => line.trim())
       .map(line => !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
         ? line.replace(/[0-9]/g, digit => digits[Number(digit)]) : "")
+      .map(normalizeDandaPairs)
       .join("\n")
       .replace(/\n{3,}/g, "\n\n")
       .trim();
+  }
+
+  function verseMarkerNumbers(line) {
+    const text = String(line || "");
+    const marker = text.match(/(?:^|[\s।॥])([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)\s*$/u)
+      || text.match(/(?:॥|।)\s*([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)/u);
+    return marker
+      ? marker[1].split(/[.,]/).map(part => Number(asciiDigits(part)))
+      : null;
   }
 
   function extractSourceSection(text, sectionKey) {
@@ -156,7 +188,8 @@
       const match = line.match(/^\s*([0-9०-९]+)\s*\(\s*[0-9०-९]+\s*\)\s*$/u);
       return match ? { index, numbers: [match[1].replace(/[०-९]/g, digit => String("०१२३४५६७८९".indexOf(digit)))] } : null;
     }).filter(Boolean);
-    const matchesKey = numbers => key.every((part, index) => numbers[index] === part);
+    const matchesKey = numbers => key.every((part, index) =>
+      numbers[index] !== undefined && String(numbers[index]) === asciiDigits(part));
     let start = -1;
     let end = lines.length;
     if (chapterMarkers.length) {
@@ -168,20 +201,41 @@
     }
     if (start < 0) {
       const refs = lines.map((line, index) => {
-        const match = line.match(/॥\s*([0-9०-९]+(?:\.[0-9०-९]+)*)\s*॥/u);
-        if (!match) return null;
-        const numbers = match[1].split(".").map(part => part.replace(/[०-९]/g, digit => String("०१२३४५६७८९".indexOf(digit))));
+        const numbers = verseMarkerNumbers(line);
+        if (!numbers) return null;
         return { index, numbers };
       }).filter(Boolean);
-      const selected = refs.findIndex(ref => matchesKey(ref.numbers));
+      const selected = refs.findIndex(ref => ref.numbers.length >= key.length && matchesKey(ref.numbers));
       if (selected < 0) return text;
       let next = selected + 1;
-      while (next < refs.length && matchesKey(refs[next].numbers)) next++;
+      while (next < refs.length && (refs[next].numbers.length < key.length || matchesKey(refs[next].numbers))) next++;
       start = selected === 0 ? 0 : refs[selected - 1].index + 1;
       end = refs[next]?.index ?? lines.length;
     }
     const section = lines.slice(start, end).filter(line => !/^\s*[0-9०-९]+\s*\(\s*[0-9०-९]+\s*\)\s*$/u.test(line)).join("\n").trim();
     return section || text;
+  }
+
+  function extractVerseRange(text, startValue, endValue) {
+    const start = Number(startValue);
+    const end = Number(endValue);
+    if (!Number.isInteger(start) || start < 1) return text;
+    const lines = String(text || "").split("\n");
+    const markers = lines.map((line, index) => {
+      const numbers = verseMarkerNumbers(line);
+      if (!numbers) return null;
+      return { index, verse: numbers[numbers.length - 1] };
+    }).filter(Boolean);
+    if (!markers.length) return text;
+    const previous = start > 1 ? markers.find(marker => marker.verse === start - 1) : null;
+    const first = markers.find(marker => marker.verse === start);
+    const last = Number.isInteger(end) && end >= start
+      ? markers.find(marker => marker.verse === end)
+      : null;
+    if ((start > 1 && !previous) || !first || (Number.isInteger(end) && end >= start && !last)) return text;
+    const firstLine = start === 1 ? 0 : previous.index + 1;
+    const lastLine = last ? last.index : lines.length - 1;
+    return lines.slice(firstLine, lastLine + 1).join("\n").trim() || text;
   }
 
   function parseCriticalEditionParva(source) {
@@ -247,7 +301,8 @@
         }));
       }
       const completeText = await localSourceCache.get(sourceUrl);
-      const text = extractSourceSection(completeText, host.dataset.sourceSectionKey);
+      const section = extractSourceSection(completeText, host.dataset.sourceSectionKey);
+      const text = extractVerseRange(section, host.dataset.sourceVerseStart, host.dataset.sourceVerseEnd);
       if (!text) throw new Error("Source page contains no Devanāgarī text");
       const attribution = document.createElement("p");
       attribution.className = "library-source-attribution";
@@ -298,7 +353,14 @@
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "स्रोतः";
-      renderSourceText(host, body, link, host.dataset.sourceSectionKey || "");
+      renderSourceText(
+        host,
+        body,
+        link,
+        host.dataset.sourceSectionKey || "",
+        host.dataset.sourceVerseStart || "",
+        host.dataset.sourceVerseEnd || ""
+      );
     } catch (error) {
       showMessage(host, "स्रोतपाठं प्राप्तुं न शक्यते।");
       const link = document.createElement("a");
@@ -333,12 +395,11 @@
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
       const results = data.query?.search || [];
-      const editionMatch = results.find(result => {
+      const best = chapter ? results.find(result => {
         const title = normalize(result.title);
         const matchesEdition = !commentary || title.includes(normalize(commentary)) || (author && title.includes(normalize(author)));
-        return title.includes(normalize(work)) && matchesEdition;
-      });
-      const best = editionMatch || (!commentary ? results.find(result => normalize(result.title).includes(normalize(work))) : null);
+        return title.includes(normalize(work)) && matchesEdition && matchesChapterTitle(result.title, chapter);
+      }) : null;
       if (!best) {
         if (results.length) appendResults(host, results);
         else showMessage(host, "अयं पाठः विकिस्रोतसि न लब्धः।");
@@ -354,7 +415,14 @@
       const doc = new DOMParser().parseFromString(sourceHtml, "text/html");
       const body = doc.querySelector(".mw-parser-output") || doc.body;
       body.querySelectorAll("script,style,form,iframe,object,.mw-editsection,.navbox,.metadata,.printfooter,.catlinks,.reflist,.toc,nav").forEach(node => node.remove());
-      renderSourceText(host, body, makeSourceLink(best.title), host.dataset.sourceSectionKey || "");
+      renderSourceText(
+        host,
+        body,
+        makeSourceLink(best.title),
+        host.dataset.sourceSectionKey || "",
+        host.dataset.sourceVerseStart || "",
+        host.dataset.sourceVerseEnd || ""
+      );
     } catch (error) {
       showMessage(host, "स्रोतपाठं प्राप्तुं न शक्यते। विकिस्रोतसि अन्वेषणं पश्यतु।");
       const link = makeSourceLink(query);
@@ -388,17 +456,46 @@
     const hosts = Array.from(document.querySelectorAll(
       ".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader"
     ));
-    let next = 0;
-    const workerCount = Math.min(8, hosts.length);
-    await Promise.all(Array.from({ length: workerCount }, async () => {
-      while (next < hosts.length) {
-        const host = hosts[next++];
-        if (host.classList.contains("library-wikisource-local")) await loadLocalWikisource(host);
-        else if (host.classList.contains("library-wikisource-api")) await loadApiWikisource(host);
-        else if (host.classList.contains("library-critical-edition-loader")) await loadCriticalEditionWork(host);
-        else await loadSource(host);
-      }
-    }));
+    const loadHost = host => {
+      if (host.classList.contains("library-wikisource-local")) return loadLocalWikisource(host);
+      if (host.classList.contains("library-wikisource-api")) return loadApiWikisource(host);
+      if (host.classList.contains("library-critical-edition-loader")) return loadCriticalEditionWork(host);
+      return loadSource(host);
+    };
+    const loadPool = async (pool, concurrency) => {
+      let next = 0;
+      await Promise.all(Array.from({ length: Math.min(concurrency, pool.length) }, async () => {
+        while (next < pool.length) await loadHost(pool[next++]);
+      }));
+    };
+    const pinned = hosts.filter(host => !host.classList.contains("library-wikisource-loader"));
+    const search = hosts.filter(host => host.classList.contains("library-wikisource-loader"));
+    if (hosts.length <= 256) {
+      await Promise.all([loadPool(pinned, 24), loadPool(search, 4)]);
+      return;
+    }
+    const startForUnit = unit => {
+      unit?.querySelectorAll(
+        ".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader"
+      ).forEach(host => {
+        observer.unobserve(host);
+        void loadHost(host);
+      });
+    };
+    if (typeof IntersectionObserver !== "function") {
+      await Promise.all([loadPool(pinned, 24), loadPool(search, 4)]);
+      return;
+    }
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        void loadHost(entry.target);
+      });
+    }, { rootMargin: "1400px 0px" });
+    hosts.forEach(host => observer.observe(host));
+    startForUnit(activeUnit());
+    window.addEventListener("hashchange", () => startForUnit(activeUnit()));
   }
 
   if (document.body.classList.contains("library-edition-page")) {

@@ -963,7 +963,7 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
 
 /* Sanskrit verse blocks share the page surface and never look like code panels. */
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
-  background: var(--hl-bg) !important;
+  background: transparent !important;
   border: 0 !important;
   box-shadow: none !important;
 }

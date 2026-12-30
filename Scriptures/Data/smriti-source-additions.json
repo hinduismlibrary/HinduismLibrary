@@ -3198,6 +3198,13 @@
       "source": "Sanskrit Wikisource",
       "license": "CC BY-SA 4.0 / GFDL as displayed by the source page",
       "coverage": "22 source text pages: three Mātṛkā texts and all 19 distinct titled units listed under the Wikisource व्यवहारपदानि index. Page labels and order follow the source index. These are transcriptions, not a critical-edition collation.",
+      "sourceDivisionByOutlineId": {
+        "introduction": "matrika",
+        "other-titles": "vyavaharapadani"
+      },
+      "sourcePageByOutlineId": {
+        "appendix-theft": "vyavaharapadani.18"
+      },
       "contents": [
         {
           "id": "matrika",
@@ -3733,6 +3740,11 @@
       "source": "Sanskrit Wikisource",
       "license": "CC BY-SA 4.0 / GFDL as displayed by the source page",
       "coverage": "43 verified text pages mapped under the three Adhyāyas in the order of their Wikisource contents indices. The Dāna page is excluded because it is corrupt; verses 1.198–1.216 are consequently missing. Every included page has numbered verse markers and exact source-title metadata. This is not a critical-edition collation.",
+      "groupedSourceDivisionsByOutlineId": {
+        "acara": "acara",
+        "vyavahara": "vyavahara",
+        "prayascitta": "prayascitta"
+      },
       "contents": [
         {
           "id": "acara",
@@ -5628,6 +5640,10 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "attribution": "Āṅgirasasmṛti, source edition: A. N. Krishna Aiyangar, Adyar Library Series 84 (1953). GRETIL data entry: Oliver Hellwig; initial normalization: Reinhold Grünendahl; TEI normalization: Maximilian Mehner.",
       "coverage": "Complete GRETIL TEI witness: pūrvāṅgirasam plus uttarāṅgirasam with 12 numbered adhyāyas and the terminal āṅgirasasmṛti colophon. Source XML is preserved locally and SHA-pinned. The Sanskrit body is rendered in Devanāgarī from GRETIL IAST; source `ṁ` is preserved through the distinct Devanāgarī sign ꣳ and the original IAST file remains available for exact comparison.",
+      "groupedSourceDivisionsByOutlineId": {
+        "purva-angirasam": "purva",
+        "uttara-angirasam": "uttara"
+      },
       "sourceSnapshot": {
         "file": "GRETILSanskrit/sa_AGgirasasmRti.xml",
         "sha256": "f77878b3e1c6983c06db2ed87236581eb3faf0f376051d4229738482a6ecb08e",
@@ -6073,7 +6089,7 @@
     {
       "route": "parasara/sanskrit-text-larger-variants",
       "status": "no-additional-complete-witness-verified",
-      "coverage": "The complete Devanāgarī route already staged for Parāśara covers the 12 Wikisource adhyāya pages. No independently pinned larger complete variant or Devanāgarī commentary witness verified; GRETIL lists a transliterated text with Sāyaṇa-Mādhava commentary."
+      "coverage": "The complete Devanāgarī mūla route already staged for Parāśara covers the 12 Wikisource adhyāya pages. The pinned GRETIL TEI body is mūla plus word-split analysis, not Sāyaṇa-Mādhava commentary; its bibliography cites an 1893 commentary edition and excludes the Vyavahārakāṇḍa volumes. A scan of the 1894 Parāśarasmṛti with Sāyaṇamādhavācārya’s ṭīkā is available at https://archive.org/details/parasharasmritiwithwithmadhaviyavrittivamanashastriislampurkar1894_202003_468_t and appears to cover Adhyāyas 1–12 plus a separately headed Vyavahārakāṇḍa, but it has not been transcribed or mapped. No commentary text is imported on this route."
     },
     {
       "route": "brhaspati/sanskrit-text-larger-corpus",
