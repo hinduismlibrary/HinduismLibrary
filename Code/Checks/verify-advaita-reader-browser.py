@@ -6,10 +6,12 @@ from __future__ import annotations
 import json
 import os
 import re
+import shutil
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 from playwright.sync_api import sync_playwright
+from site_seo import base_path_for
 
 
 WORKS = [
@@ -23,13 +25,20 @@ WORKS = [
     "shatpadi-stotram", "yati-panchakam", "dakshinamurti-ashtakam",
     "hastamalaka-stotram",
 ]
-BASE = os.environ.get("READER_TEST_BASE", "http://127.0.0.1:8765/advaita").rstrip("/")
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/home")
+PROJECT_PATH = base_path_for(REPOSITORY)
+BASE = os.environ.get("READER_TEST_BASE", f"http://127.0.0.1:8765{PROJECT_PATH}").rstrip("/")
+PROJECT_PATH = urlparse(BASE).path.rstrip("/")
 OUTPUT = Path(os.environ.get("READER_TEST_OUTPUT", "advaita-reader-browser-output"))
 OUTPUT.mkdir(parents=True, exist_ok=True)
 CONTENTS_PATH = "/books/adi-shankaracharya/book-contents.html"
 READER_PATH = "/books/adi-shankaracharya/book-chapter.html"
 LIBRARY_PATH = "/books/adi-shankaracharya/"
 STOTRAMS_PATH = "/books/adi-shankaracharya/stotrams/"
+
+
+def project_path(path: str) -> str:
+    return f"{PROJECT_PATH}{path}" if PROJECT_PATH else path
 
 
 def require(condition: bool, message: str) -> None:
@@ -63,19 +72,19 @@ def inspect_all_work(page, work: str, errors: list[str]) -> None:
     for directory in (LIBRARY_PATH, STOTRAMS_PATH):
         response = page.goto(BASE + directory, wait_until="domcontentloaded")
         require(response and response.status == 200, f"{work}: directory did not load ({directory})")
-        directory_link = page.locator(f'a[href="/advaita/pages/library-work/{work}/"]').first
+        directory_link = page.locator(f'a[href="{project_path(f"/pages/library-work/{work}/")}"]').first
         if directory_link.count():
             data = page.evaluate(
-                """async work => {
-                  const response=await fetch(`/advaita/assets/data/shankara/${encodeURIComponent(work)}.json`);
+                """async payload => {
+                  const response=await fetch(`${payload.projectPath}/assets/data/shankara/${encodeURIComponent(payload.work)}.json`);
                   if(!response.ok)throw new Error(`Data request failed: ${response.status}`);
                   return await response.json();
                 }""",
-                work,
+                {"work": work, "projectPath": PROJECT_PATH},
             )
             units = data.get("units", [])
             directory_href = directory_link.get_attribute("href") or ""
-            require(directory_href == f"/advaita/pages/library-work/{work}/",
+            require(directory_href == project_path(f"/pages/library-work/{work}/"),
                     f"{work}: directory link must open its library work page")
             directory_link.click()
             found = True
@@ -90,7 +99,7 @@ def inspect_all_work(page, work: str, errors: list[str]) -> None:
     require(page.locator('a[href*="english-translation/"]').count() == 1
             and page.locator('a[href*="sanskrit-text/"]').count() == 1,
             f"{work}: English and Sanskrit templates are missing")
-    existing_reader = page.locator(f'a[href="/advaita/books/adi-shankaracharya/book-contents.html?work={work}"]').first
+    existing_reader = page.locator(f'a[href="{project_path(f"/books/adi-shankaracharya/book-contents.html?work={work}")}"]').first
     require(existing_reader.count() == 1, f"{work}: existing reader link is missing")
     existing_reader.click()
     page.wait_for_function("!!window.AdvaitaReaderNavigation", timeout=30000)
@@ -347,7 +356,8 @@ def inspect_all_work(page, work: str, errors: list[str]) -> None:
 
 def main() -> None:
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch()
+        system_chromium = shutil.which("chromium") or shutil.which("chromium-browser") or shutil.which("google-chrome")
+        browser = playwright.chromium.launch(executable_path=system_chromium) if system_chromium else playwright.chromium.launch()
         page = browser.new_page(viewport={"width": 1440, "height": 900}, device_scale_factor=1)
         page.set_default_timeout(30000)
         errors: list[str] = []

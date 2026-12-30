@@ -437,6 +437,7 @@ function ensureReaderBrand(header){
     label.lang="en";
     label.textContent="Vivekadrishti";
     brand.append(label);
+    brand.classList.add("vd-reader-brand-labeled");
     if(!brand.hasAttribute("aria-label"))brand.setAttribute("aria-label","Vivekadrishti home");
   }
 }

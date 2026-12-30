@@ -10,14 +10,18 @@ import json
 import os
 import sys
 import xml.etree.ElementTree as ET
-from site_seo import base_url_for
+from site_seo import base_path_for, base_url_for
 
 ROOT = Path(__file__).resolve().parents[3]
 SITE = ROOT / "site"
-BASE = base_url_for(os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/advaita")).rstrip("/") + "/"
-PROJECT_PATH = urlparse(BASE).path.rstrip("/")
-PROJECT_PREFIX = PROJECT_PATH + "/" if PROJECT_PATH else "/"
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/home")
+BASE_PATH = base_path_for(REPOSITORY)
+BASE = base_url_for(REPOSITORY).rstrip("/") + "/"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
+
+def project_path(path: str) -> str:
+    return f"{BASE_PATH}{path}" if BASE_PATH else path
 
 
 class Document(HTMLParser):
@@ -126,10 +130,11 @@ def main():
                 parsed = urlparse(urljoin(page_url, raw))
                 if parsed.netloc != urlparse(BASE).netloc:
                     continue
-                if not parsed.path.startswith(PROJECT_PREFIX):
+                project_root = project_path("/")
+                if not parsed.path.startswith(project_root):
                     errors.append(f"{relative}: link outside the project: {raw}")
                     continue
-                dest = SITE / unquote(parsed.path[len(PROJECT_PREFIX):])
+                dest = SITE / unquote(parsed.path[len(project_root):])
                 if dest.is_dir():
                     dest = dest / "index.html"
                 checked_links += 1
@@ -166,7 +171,7 @@ def main():
             if edition_base + work + "/" not in urls or not target.is_file():
                 errors.append(f"{work}: indexable text edition missing")
                 continue
-            if f'{PROJECT_PATH}/books/adi-shankaracharya/editions/{work}/' not in index:
+            if project_path(f'/books/adi-shankaracharya/editions/{work}/') not in index:
                 errors.append(f"{work}: missing directory link")
             edition = target.read_text(encoding="utf-8")
             parsed = documents[target.resolve()]

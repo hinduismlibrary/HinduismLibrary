@@ -1,7 +1,7 @@
 (()=>{
 const hideDevanagariRuns=()=>{
  const devanagari=/[\u0900-\u097f\u200c\u200d]+/u;
- const skipDevanagariText='script,style,noscript,template,textarea,title,svg,[lang$="-Deva"],[lang*="-Deva-"],.devanagari-hidden-text,.bp-sa,.gita-word-dev,.sb-devanagari,.sanskrit-source-only,.book-sanskrit,.sa-text,.sanskrit-text,.fh-devanagari-source';
+ const skipDevanagariText='script,style,noscript,template,textarea,title,svg,[lang$="-Deva"],[lang*="-Deva-"],.devanagari-hidden-text,.bp-sa,.bp-wfw-panel,.gita-word-dev,.sb-devanagari,.sanskrit-source-only,.book-sanskrit,.sa-text,.sanskrit-text,.fh-devanagari-source';
  const hideTextNode=node=>{
   const value=node.nodeValue||'';
   if(!devanagari.test(value)||!node.parentNode)return;

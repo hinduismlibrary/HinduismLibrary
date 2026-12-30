@@ -33,7 +33,7 @@ jobs:
           python3 tools/scripts/site-checks/verify-mmk-chapter-reader.py
           python3 tools/scripts/site-checks/verify-quote-alignment.py
       - name: Prepare site deployment
-        run: python3 tools/scripts/site-checks/prepare-site-deploy.py
+        run: python3 tools/scripts/site-checks/prepare-site-deploy.py --repository "$GITHUB_REPOSITORY"
       - name: Verify prepared shared chrome on every page
         run: VERIFY_PREPARED=1 python3 tools/scripts/site-checks/verify-site-chrome.py
       - name: Validate routes, complete article content, and SEO
@@ -155,9 +155,17 @@ jobs:
               && grep -Fq 'family=Merriweather' <<< "$varna" \
               && ! grep -Fq '@fontsource/merriweather' <<< "$varna"; then
               css_path=$(grep -oE 'href="[^"]*article-standard\.css[^"]*"' <<< "$varna" | head -n 1 | cut -d '"' -f 2)
-              css_url="${PAGE_URL%/}${css_path#/advaita}"
+              repository_name="${GITHUB_REPOSITORY#*/}"
+              repository_owner="${GITHUB_REPOSITORY%%/*}"
+              project_path="/$repository_name"
+              if [ "${repository_name,,}" = "${repository_owner,,}.github.io" ]; then
+                project_path=""
+              fi
+              css_path="${css_path#"$project_path"}"
+              css_url="${PAGE_URL%/}${css_path}"
               font_css_path=$(grep -oE 'href="[^"]*varna-vicara-editorial\.css[^"]*"' <<< "$varna" | head -n 1 | cut -d '"' -f 2)
-              font_css_url="${PAGE_URL%/}${font_css_path#/advaita}"
+              font_css_path="${font_css_path#"$project_path"}"
+              font_css_url="${PAGE_URL%/}${font_css_path}"
               if [ -n "$css_path" ] \
                 && curl --fail --silent --show-error --location --max-time 20 "$css_url" -o /tmp/vd-article-standard.css \
                 && grep -Fq '.scripture-quote-pair > p.manu-original-sanskrit' /tmp/vd-article-standard.css \

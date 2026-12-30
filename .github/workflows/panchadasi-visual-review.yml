@@ -56,25 +56,26 @@ jobs:
       - name: Audit all text data, routes, and publication mirrors
         run: node tools/scripts/site-checks/verify-advaita-reader-standardization.js
       - name: Prepare deployed site
-        run: python3 tools/scripts/site-checks/prepare-site-deploy.py
+        run: python3 tools/scripts/site-checks/prepare-site-deploy.py --repository "$GITHUB_REPOSITORY"
       - name: Install Chromium
         run: |
           python3 -m pip install --quiet playwright
           python3 -m playwright install --with-deps chromium
       - name: Run complete reader and responsive browser audit
         env:
-          READER_TEST_BASE: http://127.0.0.1:8765/advaita
           READER_TEST_OUTPUT: advaita-reader-browser-output
         run: |
+          repository_name="${GITHUB_REPOSITORY#*/}"
           mkdir -p preview-root
-          ln -s "$GITHUB_WORKSPACE/site" preview-root/advaita
+          ln -s "$GITHUB_WORKSPACE/site" "preview-root/$repository_name"
           python3 -m http.server 8765 --bind 127.0.0.1 --directory preview-root >/tmp/advaita-preview-server.log 2>&1 &
           server_pid=$!
           trap 'kill "$server_pid" 2>/dev/null || true' EXIT
           for attempt in $(seq 1 30); do
-            if curl --silent --fail http://127.0.0.1:8765/advaita/books/adi-shankaracharya/ >/dev/null; then break; fi
+            if curl --silent --fail "http://127.0.0.1:8765/$repository_name/books/adi-shankaracharya/" >/dev/null; then break; fi
             sleep 1
           done
+          export READER_TEST_BASE="http://127.0.0.1:8765/$repository_name"
           python3 tools/scripts/site-checks/verify-advaita-reader-browser.py
       - name: Save screenshots and browser audit
         if: always()

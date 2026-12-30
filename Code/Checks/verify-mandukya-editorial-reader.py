@@ -11,10 +11,16 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
+import sys
 
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[3]
+sys.path.insert(0, str(ROOT / "Code" / "Checks"))
+from site_seo import base_path_for
+
+REPOSITORY = os.environ.get("PAGES_REPOSITORY", "hinduismlibrary/home")
+BASE_PATH = base_path_for(REPOSITORY)
 SITE = ROOT / "site"
 OUT = ROOT / "mandukya-reader-review"
 OUT.mkdir(exist_ok=True)
@@ -54,10 +60,15 @@ def no_overflow(page, width: int):
 def check():
     report = {"source_entries": len(UNITS), "chapters": {str(k): len(v) for k, v in CHAPTERS.items()}}
     with tempfile.TemporaryDirectory() as directory:
-        (Path(directory) / "advaita").symlink_to(SITE, target_is_directory=True)
+        project_name = BASE_PATH.lstrip("/")
+        if project_name:
+            (Path(directory) / project_name).symlink_to(SITE, target_is_directory=True)
+        else:
+            for entry in SITE.iterdir():
+                (Path(directory) / entry.name).symlink_to(entry, target_is_directory=entry.is_dir())
         server = ThreadingHTTPServer(("127.0.0.1", 0), partial(QuietHandler, directory=directory))
         threading.Thread(target=server.serve_forever, daemon=True).start()
-        base = f"http://127.0.0.1:{server.server_port}/advaita/books/adi-shankaracharya/"
+        base = f"http://127.0.0.1:{server.server_port}{BASE_PATH}/books/adi-shankaracharya/"
         contents_url = base + "book-contents.html?work=mandukya-karika"
         reader_url = base + "book-chapter.html?work=mandukya-karika"
         legacy_url = base + "mandukya-karika/"
