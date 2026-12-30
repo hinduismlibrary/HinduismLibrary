@@ -188,7 +188,8 @@
       const match = line.match(/^\s*([0-9०-९]+)\s*\(\s*[0-9०-९]+\s*\)\s*$/u);
       return match ? { index, numbers: [match[1].replace(/[०-९]/g, digit => String("०१२३४५६७८९".indexOf(digit)))] } : null;
     }).filter(Boolean);
-    const matchesKey = numbers => key.every((part, index) => numbers[index] === part);
+    const matchesKey = numbers => key.every((part, index) =>
+      numbers[index] !== undefined && String(numbers[index]) === asciiDigits(part));
     let start = -1;
     let end = lines.length;
     if (chapterMarkers.length) {

@@ -42,6 +42,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check marker-only Sanskrit source extraction
+        run: node Code/Checks/test-library-sanskrit-section-extraction.js
       - name: Build local site search index
         run: npx --yes pagefind@1.5.2 --site site
       - name: Verify local search bundle
