@@ -75,6 +75,12 @@
     return textarea.value;
   }
 
+  function normalizeDandaPairs(value) {
+    return String(value || "")
+      .replace(/(?:[ \t]*।){2,}[ \t]*/g, "॥ ")
+      .replace(/(?:[ \t]*॥){2,}[ \t]*/g, "॥ ");
+  }
+
   function cleanRenderedSanskrit(body) {
     const digits = "०१२३४५६७८९";
     return String(body?.innerText || body?.textContent || "")
@@ -83,6 +89,7 @@
       .map(line => line.replace(/[ \t]+/g, " ").trim())
       .map(line => !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
         ? line.replace(/[0-9]/g, digit => digits[Number(digit)]) : "")
+      .map(normalizeDandaPairs)
       .join("\n")
       .replace(/\n{3,}/g, "\n\n")
       .trim();
@@ -102,7 +109,7 @@
     const pre = document.createElement("pre");
     pre.className = "library-sanskrit-text";
     pre.lang = "sa-Deva";
-    pre.textContent = text;
+    pre.textContent = normalizeDandaPairs(text);
     host.replaceChildren(attribution, pre);
     host.dataset.loaded = "true";
   }
@@ -158,6 +165,7 @@
       .map(line => line.trim())
       .map(line => !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
         ? line.replace(/[0-9]/g, digit => digits[Number(digit)]) : "")
+      .map(normalizeDandaPairs)
       .join("\n")
       .replace(/\n{3,}/g, "\n\n")
       .trim();

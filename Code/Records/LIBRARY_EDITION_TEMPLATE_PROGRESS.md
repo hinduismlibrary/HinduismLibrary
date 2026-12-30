@@ -301,7 +301,7 @@ Known source limits: the home page’s requested “every bhāṣya” claim exc
 | `vasistha/sanskrit-text` | 21 | 21 chapters; ends with “Vasiṣṭha-saṃhitā complete”. Reader mapping: 21 chapter sections extracted verbatim at the explicit Devanāgarī cha… |
 | `vayu-purana/sanskrit-text` | 111 | Pūrvārdha chapters 1–61 and Uttarārdha chapters 1–50; all 111 numbered chapters mapped. |
 | `visnu-purana/sanskrit-text` | 126 | Pinned source mapping; no separate coverage note in the manifest. |
-| `visnu/sanskrit-text` | 99 | Devanāgarī source transcription for the Viṣṇusmṛti, chapter pages from Sanskrit Wikisource; this is a source transcription, not a critica… |
+| `visnu/sanskrit-text` | 100 | Devanāgarī mūla from a pinned, licensed GRETIL TEI source; chapter 74 is included. This does not include Nandapaṇḍita's commentary. |
 | `vyasa/sanskrit-text` | 4 | 4 chapters; chapter 4 ends at 4.71 with an explicit Vedavyāsa Dharmaśāstra colophon. Reader mapping: 4 chapter sections extracted verbati… |
 | `yajnavalkya/sanskrit-text` | 43 | 43 verified text pages mapped under the three Adhyāyas in the order of their Wikisource contents indices. The Dāna page is excluded becau… |
 | `yajnavalkya/sanskrit-with-vijnanesvara-bhashya` | 3 | Mitākṣarā commentary, Sadācāra/Ācāra chapter; source begins with invocation and ends with chapter colophon.; Mitākṣarā commentary, Vyavah… |
@@ -309,6 +309,7 @@ Known source limits: the home page’s requested “every bhāṣya” claim exc
 
 ## Current Sanskrit page correction pass
 
+- Reader surface and punctuation cleanup: Sanskrit text blocks now inherit the page background instead of painting a separate panel, on both documentation-style and home-library routes. The shared source cleaner also collapses duplicated spaced daṇḍas, and browser checks accept a transparent text surface while still rejecting a different opaque color.
 - Sanskrit edition pages retain the same one-page contents and chapter anchors as their English edition. A local Chromium check found the Sanskrit `<pre>` and its parent page share the same background color; the reader wrappers are transparent, so no separate text panel is generated.
 - Sanskrit edition pages now start loading all pinned local chapters on the same page, with a larger pool for pinned sources and a small pool for remote search fallbacks. No chapter-opening click is required for a pinned source to appear in the book.
 - Bhaviṣya Purāṇa routing now resolves the English Brāhmaparvan and Pratisargaparvan lists to the matching pinned Sanskrit parvan/khaṇḍa records. The repeated local labels `chapter-1` etc. are no longer allowed to select the first division's record for every division. The two parent-only Madhyamaparvan and Uttaraparvan entries now render all 61 and 208 pinned Sanskrit chapters on the same page, with the parvan names in Devanāgarī.

@@ -5,6 +5,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import os
 import json
+import re
 import shutil
 import tempfile
 import threading
@@ -20,6 +21,10 @@ BASE_PATH = base_path_for(REPOSITORY)
 
 def project_path(path: str) -> str:
     return f"{BASE_PATH}{path}" if BASE_PATH else path
+
+
+def uses_page_surface(actual: str, page: str) -> bool:
+    return actual in {page, "rgba(0, 0, 0, 0)"}
 
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_args):
@@ -313,6 +318,7 @@ def main():
                 continuous_sanskrit_routes = [
                     ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
+                    ("pages/library-work/visnu/sanskrit-text/", 100, "local"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "local"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-with-shankara-bhashya/", 3, "local"),
                     ("pages/library-work/yajnavalkya/sanskrit-with-vijnanesvara-bhashya/", 3, "local"),
@@ -365,8 +371,7 @@ def main():
                             test.remove();
                             return {body,text:text?getComputedStyle(text).backgroundColor:null,pre};
                         }""")
-                        transparent = "rgba(0, 0, 0, 0)"
-                        assert background["text"] in {background["body"], transparent} and background["pre"] == background["body"], (route, "Sanskrit text background differs from the page", background)
+                        assert uses_page_surface(background["text"], background["body"]) and uses_page_surface(background["pre"], background["body"]), (route, "Sanskrit text background differs from the page", background)
                     elif source_mode == "critical":
                         expected_source = {
                             "pages/library-work/ramayana/sanskrit-text/": "https://github.com/vishvAsa/rAmAyaNam/tree/96d9ced310ac27fba6d4866e6738a01188e4ac4a/vAlmIkIyam/baroda-pAThaH",
@@ -383,7 +388,7 @@ def main():
                             assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
                             background = page.locator(".library-wikisource-local pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
                             page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
-                            assert background == page_background, (route, "Sanskrit text background differs from the page", background, page_background)
+                            assert uses_page_surface(background, page_background), (route, "Sanskrit text background differs from the page", background, page_background)
                         elif page.locator(".library-critical-edition-loader").count():
                             critical_sources = page.locator(".library-critical-edition-loader")
                             assert critical_sources.count() == expected_units, (route, "critical-edition chapter sources do not match the contents")
@@ -400,7 +405,7 @@ def main():
                                 assert all(url.endswith("/MBh01.txt") for url in urls), (route, "critical-edition parva source mapping is incorrect", urls)
                             background = page.locator(".library-critical-edition-loader pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
                             page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
-                            assert background == page_background, (route, "Sanskrit text background differs from the page", background, page_background)
+                            assert uses_page_surface(background, page_background), (route, "Sanskrit text background differs from the page", background, page_background)
                         else:
                             source = page.locator(".library-critical-source a")
                             assert source.count() == expected_units, (route, "critical-edition source links do not match the contents")
@@ -434,7 +439,7 @@ def main():
                             return {samples, body: getComputedStyle(document.body).backgroundColor};
                         }""")
                         assert [(sample["start"], sample["end"], sample["first"], sample["last"]) for sample in range_state["samples"]] == [(1, 3, 1, 3), (4, 17, 4, 17), (746, 758, 746, 758)], (route, "Nāradiya Sanskrit chapter ranges do not match the printed source numbering", range_state)
-                        assert all(sample["background"] == range_state["body"] for sample in range_state["samples"]), (route, "Nāradiya Sanskrit text background differs from the page", range_state)
+                        assert all(uses_page_surface(sample["background"], range_state["body"]) for sample in range_state["samples"]), (route, "Nāradiya Sanskrit text background differs from the page", range_state)
                     elif source_mode == "bhavisya-parvans":
                         counts = page.evaluate("""expected => {
                             const units = [...document.querySelectorAll('.library-template-unit')];
@@ -468,7 +473,7 @@ def main():
                         }""")
                         assert all(counts["samples"]), (route, counts)
                         assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in counts["samples"]), route
-                        assert counts["text"] == counts["body"], (route, "Bhaviṣya Sanskrit text background differs from the page", counts)
+                        assert uses_page_surface(counts["text"], counts["body"]), (route, "Bhaviṣya Sanskrit text background differs from the page", counts)
                     elif source_mode == "brahmanda-lalita":
                         page.wait_for_function("""() => {
                             const parent = document.querySelector('#brahmanda-purana-doc362938-entry');
@@ -486,7 +491,7 @@ def main():
                         assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in chapter["text"]) for chapter in chapters), route
                         background = page.locator("#brahmanda-purana-doc362938-entry pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
                         page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
-                        assert background == page_background, (route, "Lalitā-māhātmya Sanskrit text background differs from the page", background, page_background)
+                        assert uses_page_surface(background, page_background), (route, "Lalitā-māhātmya Sanskrit text background differs from the page", background, page_background)
                     elif source_mode == "local-batched":
                         page.wait_for_function("""() => {
                             const units = [...document.querySelectorAll('.library-template-unit')];
@@ -509,7 +514,7 @@ def main():
                             const text=document.querySelector('.library-wikisource-local pre.library-sanskrit-text');
                             return {body,text:text?getComputedStyle(text).backgroundColor:null};
                         }""")
-                        assert background["text"] == background["body"], (route, "Sanskrit text background differs from the page", background)
+                        assert uses_page_surface(background["text"], background["body"]), (route, "Sanskrit text background differs from the page", background)
                     else:
                         sample_count = min(8, expected_units)
                         page.wait_for_function("""expected => {
@@ -528,6 +533,7 @@ def main():
                         }""")
                         assert len(loaded) == sample_count and all(loaded), (route, "initial Sanskrit source pages did not load")
                         assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
+                        assert all(not re.search(r"।[ \t]*।", text) for text in loaded), (route, "repeated spaced daṇḍas remain in the Sanskrit text")
                         if route.endswith("/manu/sanskrit-text/"):
                             assert all("अनुक्रमणिका]]" not in text and "]] द्वितीयोध्यायः]]" not in text for text in loaded), (route, "Wikisource page-navigation markup leaked into Sanskrit verses")
                         background = page.evaluate("""() => {
@@ -535,7 +541,7 @@ def main():
                             const text=document.querySelector('.library-wikisource-local pre.library-sanskrit-text');
                             return {body,text:text?getComputedStyle(text).backgroundColor:null};
                         }""")
-                        assert background["text"] == background["body"], (route, "loaded Sanskrit text background differs from the page", background)
+                        assert uses_page_surface(background["text"], background["body"]), (route, "loaded Sanskrit text background differs from the page", background)
                     page.set_viewport_size({"width": 390, "height": 844})
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (route, "mobile overflow")
                     visible_units = page.locator(".library-template-unit:visible").count()
