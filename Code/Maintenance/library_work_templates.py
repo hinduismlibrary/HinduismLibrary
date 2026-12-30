@@ -1467,6 +1467,11 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
 
 def _sanskrit_wikisource_unit_label(work: dict, edition: dict, label: str, unit_id: str) -> str:
     """Use a pinned source page's own Devanāgarī heading when it identifies a unit."""
+    if work["id"] == "chandogya-upanisad" and (
+        re.match(r"^Section\s+\d+\.\d+", str(label), re.IGNORECASE)
+        or "खण्डः" in str(label)
+    ):
+        return ""
     if work["id"] == "bhagavad-gita":
         chapter = _first_outline_number(label) or _first_outline_number(unit_id)
         source_title = _gita_sanskrit_chapter_title(chapter)
@@ -1794,6 +1799,56 @@ def _devanagari_number(value: str) -> str:
 def _sanskrit_outline_label(work: dict, label: str) -> str:
     """Render a structural label in Devanāgarī, omitting English chapter titles."""
     label = str(label).strip()
+    work_id = work["id"]
+    if work_id == "brahma-sutras":
+        if label.casefold() == "introduction":
+            return "प्रस्तावना"
+        pada = re.fullmatch(r"Section\s+([IVXLCDM]+|[0-9]+)", label, re.IGNORECASE)
+        if pada:
+            number = _roman_number(pada.group(1)) if not pada.group(1).isdigit() else int(pada.group(1))
+            if number is not None:
+                return "पादः " + _devanagari_number(str(number))
+        adhikarana = re.fullmatch(r"Adhikaraṇa\s+([IVXLCDM]+|[0-9]+)", label, re.IGNORECASE)
+        if adhikarana:
+            number = _roman_number(adhikarana.group(1)) if not adhikarana.group(1).isdigit() else int(adhikarana.group(1))
+            if number is not None:
+                return "अधिकरणम् " + _devanagari_number(str(number))
+    if work_id == "mundaka-upanisad":
+        mundaka = re.fullmatch(r"Muṇḍaka\s+([1-3])", label, re.IGNORECASE)
+        if mundaka:
+            return {
+                "1": "प्रथममुण्डकम्",
+                "2": "द्वितीयमुण्डकम्",
+                "3": "तृतीयमुण्डकम्",
+            }[mundaka.group(1)]
+    if work_id == "kena-upanisad":
+        part = re.fullmatch(r"Part\s+(One|Two|Three|Four)", label, re.IGNORECASE)
+        if part:
+            return {
+                "one": "प्रथमः खण्डः", "two": "द्वितीयः खण्डः",
+                "three": "तृतीयः खण्डः", "four": "चतुर्थः खण्डः",
+            }[part.group(1).casefold()]
+        verse = re.fullmatch(r"Verse\s+(\d+)", label, re.IGNORECASE)
+        if verse:
+            return "मन्त्रः " + _devanagari_number(verse.group(1))
+    if work_id == "mandukya-upanisad" and label.casefold() == "upaniṣad mantras":
+        return "मन्त्राः"
+    if work_id == "taittiriya-upanisad" and label.casefold() in {"vallīs", "vallis"}:
+        return "वल्ल्यः"
+    if work_id in {"aitareya-upanisad", "svetasvatara-upanisad", "kausitaki-upanisad"} and label.casefold() == "contents":
+        return "अध्यायाः"
+    if work_id == "maitrayaniya-upanisad" and label.casefold() == "contents":
+        return "प्रपाठकाः"
+    if work_id == "chandogya-upanisad":
+        section = re.fullmatch(r"Section\s+(\d+)\.(\d+)", label, re.IGNORECASE)
+        if section:
+            return "खण्डः " + _devanagari_number(section.group(2))
+    if work_id == "brhadaranyaka-upanisad":
+        section = re.match(r"Section\s+([IVXLCDM]+)(?:\s*[-–—:]|$)", label, re.IGNORECASE)
+        if section:
+            number = _roman_number(section.group(1))
+            if number is not None:
+                return "ब्राह्मणः " + _devanagari_number(number)
     if work["id"] == "isa-upanisad" and label.casefold() == "kāṇva recension":
         return "काण्वशाखा"
     if work["id"] == "bhavisya-purana":
@@ -1841,7 +1896,7 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
 
     english_heading_words = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "the", "to", "with"}
     number_match = re.match(
-        r"^(?P<kind>Chapter|Adhyāya|Adhyaya|Sarga|Canto|Praśna|Prasna|Mantra|Book|Part|Section|Pāda|Pada|Adhikaraṇa|Adhikarana|Kāṇḍa|Kanda|Khaṇḍa|Khanda|Skandha|Vallī|Valli|Prapāṭhaka|Prapathaka|Parva|Aṃśa|Amsa)"
+        r"^(?P<kind>Chapter|Adhyāya|Adhyaya|Sarga|Canto|Praśna|Prasna|Mantra|Book|Part|Section|Pāda|Pada|Adhikaraṇa|Adhikarana|Kāṇḍa|Kanda|Khaṇḍa|Khanda|Skandha|Muṇḍaka|Mundaka|Vallī|Valli|Prapāṭhaka|Prapathaka|Parva|Aṃśa|Amsa)"
         r"\s+(?P<number>[0-9]+(?:\.[0-9]+)*(?:[-–][0-9]+)?[a-z]?|[IVXLCDM]+)\b",
         label,
         re.IGNORECASE,
@@ -1874,6 +1929,8 @@ def _sanskrit_outline_label(work: dict, label: str) -> str:
             term = "काण्डः"
         elif kind in {"khaṇḍa", "khanda"}:
             term = "खण्डः"
+        elif kind in {"muṇḍaka", "mundaka"}:
+            term = "मुण्डकः"
         elif kind == "skandha":
             term = "स्कन्धः"
         elif kind in {"vallī", "valli"}:
@@ -1992,7 +2049,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-commentary-pairs-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -2065,7 +2122,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-commentary-pairs-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -2512,7 +2569,7 @@ def _text_page(work: dict, edition: dict) -> str:
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-commentary-pairs-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -2528,7 +2585,7 @@ def _text_page(work: dict, edition: dict) -> str:
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261230-library-sanskrit-visual-contrast-1"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-sanskrit-commentary-pairs-1"></script>
 </body>
 </html>
 '''
@@ -2612,7 +2669,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-library-sanskrit-visual-contrast-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-commentary-pairs-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page">
   <main class="site-main"><article class="hp-home">

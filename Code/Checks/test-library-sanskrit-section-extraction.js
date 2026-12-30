@@ -6,7 +6,7 @@ const sourcePath = "Code/JS/library-sanskrit-source.js";
 const source = fs.readFileSync(sourcePath, "utf8");
 const instrumented = source.replace(
   /\}\)\(\);\s*$/,
-  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext };\n})();"
+  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, displayRootText };\n})();"
 );
 assert.notEqual(instrumented, source, "could not expose section extractor to the regression fixture");
 
@@ -27,6 +27,8 @@ vm.runInNewContext(instrumented, { window: windowStub, document: documentStub, U
 const extractSourceSection = windowStub.__sanskritSourceTest.extractSourceSection;
 const extractGitaShankaraChapter = windowStub.__sanskritSourceTest.extractGitaShankaraChapter;
 const cleanWikitext = windowStub.__sanskritSourceTest.cleanWikitext;
+const commentaryBlocks = windowStub.__sanskritSourceTest.commentaryBlocks;
+const displayRootText = windowStub.__sanskritSourceTest.displayRootText;
 const markerOnlySource = [
   "पूर्वपीठिका",
   "एकादशोऽध्यायः",
@@ -72,4 +74,31 @@ assert.ok(actualThirteenthChapter.length > 20000, "the real Shankara chapter 13 
 assert.match(actualThirteenthChapter, /॥१३\.३५॥/u);
 assert.equal(extractGitaShankaraChapter(cleanWikitext(monograph), 18), "", "the 17-chapter monograph must not repeat as chapter 18");
 
-console.log("Sanskrit source chapter sections pass.");
+const brahmaSutraText = cleanWikitext(fs.readFileSync("Scriptures/Data/WikisourceSanskrit/08f2f78e0ca9b5df.txt", "utf8"));
+const brahmaSutraTextBlocks = commentaryBlocks(brahmaSutraText, "ब्रह्मसूत्रम्/प्रथमः अध्यायः/प्रथमः पादः");
+const firstBrahmaSutra = brahmaSutraTextBlocks.find(block => block.type === "root");
+assert.match(firstBrahmaSutra.lines.join(" "), /अथातो ब्रह्मजिज्ञासा/u);
+assert.doesNotMatch(displayRootText(firstBrahmaSutra.lines), /ब्रसू-/u, "source locator is not part of the visible sūtra");
+assert.ok(brahmaSutraTextBlocks.some(block => block.type === "prose" && /शाङ्करभाष्यम्/u.test(block.lines.join(" "))));
+
+const brahmaShankara = cleanWikitext(fs.readFileSync("Scriptures/Data/GRETILSanskrit/261b5e73c1fa4618.txt", "utf8"));
+const brahmaShankaraBlocks = commentaryBlocks(brahmaShankara, "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — प्रथमाध्यायः");
+assert.ok(brahmaShankaraBlocks.some(block => block.type === "root" && /अथातो ब्रह्मजिज्ञासा/u.test(block.lines.join(" "))));
+assert.ok(brahmaShankaraBlocks.some(block => block.type === "prose" && /तत्राथाब्द/u.test(block.lines.join(" "))));
+
+const mundakaText = cleanWikitext(fs.readFileSync("Scriptures/Data/WikisourceSanskrit/6005bc44a0825e25.txt", "utf8"));
+const mundakaTextBlocks = commentaryBlocks(extractSourceSection(mundakaText, "1.1"), "मुण्डकोपनिषद्");
+assert.ok(mundakaTextBlocks.some(block => block.type === "root" && /ॐ ब्रह्मा देवानां/u.test(block.lines.join(" "))));
+
+const mundakaShankara = cleanWikitext(fs.readFileSync("Scriptures/Data/WikisourceSanskrit/0a133a02ad803d5f.txt", "utf8"));
+const mundakaShankaraBlocks = commentaryBlocks(extractSourceSection(mundakaShankara, "1.1"), "मुण्डकोपनिषद्भाष्यम्");
+assert.ok(mundakaShankaraBlocks.some(block => block.type === "root" && /ॐ ब्रह्मा देवानां/u.test(block.lines.join(" "))));
+assert.ok(mundakaShankaraBlocks.some(block => block.type === "prose" && /ब्रह्मा परिवृढो/u.test(block.lines.join(" "))));
+
+const chandogyaShankara = cleanWikitext(fs.readFileSync("Scriptures/Data/WikisourceSanskrit/0bd2d1498d218f04.txt", "utf8"));
+const chandogyaShankaraBlocks = commentaryBlocks(extractSourceSection(chandogyaShankara, "1.1"), "छान्दोग्योपनिषद्भाष्यम्");
+assert.ok(chandogyaShankaraBlocks.some(block => block.type === "root" && /ओमित्येतदक्षरमुद्गीथमुपासीत/u.test(block.lines.join(" "))));
+assert.ok(chandogyaShankaraBlocks.some(block => block.type === "prose" && /परमात्मनोऽभिधानं/u.test(block.lines.join(" "))));
+assert.doesNotMatch(displayRootText(["अथातो ब्रह्मजिज्ञासा ( ब्रसू-१,१.१ । )"]), /ब्रसू-/u);
+
+console.log("Sanskrit source sections and root/commentary pairs pass.");

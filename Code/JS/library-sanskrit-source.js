@@ -113,7 +113,7 @@
 
   function isCommentarySource(host) {
     const title = String(host?.dataset?.sourceTitle || "");
-    return /भाष्य|भाष्यम्|टीका|मिताक्षरा|व्याख्या|दीपिका/u.test(title);
+    return /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(title);
   }
 
   function isRootVerseParagraph(paragraph) {
@@ -138,18 +138,94 @@
     if (!text || text.length > 180 || !/[\u0900-\u097f]/u.test(text)) return false;
     const lines = text.split("\n").map(line => line.trim()).filter(Boolean);
     if (lines.length !== 1 || !/[।॥]\s*$/.test(lines[0])) return false;
-    return !/^(?:भाष्य(?:म्)?|टीका|ननु|तत्र|अत्र|अतः|कथम्|उच्यते|व्याख्या|ए[.।])(?:\s|$)/u.test(lines[0]);
+    return !/^(?:भाष्य(?:म्)?|टीका|ननु|तत्र|अत्र|अतः|कथम्|उच्यते|व्याख्या|ए[.।]|स्वयमेव|श्रुतिः)(?:\s|$)/u.test(lines[0])
+      && !/(?:हेतुमाह|इत्यर्थः|उपव्याख्यान|भाष्य(?:म्)?|टीका)/u.test(lines[0]);
   }
 
   function isRootSutraParagraph(paragraph, previous, sourceTitle) {
-    if (!/सूत्र/u.test(String(sourceTitle || ""))) return false;
+    const title = String(sourceTitle || "");
+    if (!/सूत्र|भामती|श्रीभाष्य|भास्करभाष्य|पारिजातसौरभ|अणुभाष्य|मध्वभाष्य|गोविन्दभाष्य|शैवभाष्य|श्रीकरभाष्य|विज्ञानामृत|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(title)) return false;
     const text = String(paragraph || "").trim();
     const lines = text.split("\n").map(line => line.trim()).filter(Boolean);
-    return /सूत्र/u.test(String(previous || ""))
+    const previousText = String(previous || "");
+    const inlineSutraMarker = /ब्रसू[-–.]\s*[०-९0-9]/u.test(text);
+    const precedingSutraCue = /(?:\/\s*सू\.?\s*[०-९0-9]+|सूत्र(?:म्|म)?\s*[-:：]|सूत्रकारः\s*[-:：])\s*$/u.test(previousText);
+    const sutraHeading = /(?:अधिकरण|अध्याय|पाद)(?:म्|ः)?\s*$/u.test(text);
+    return (inlineSutraMarker || precedingSutraCue)
       && lines.length === 1
       && text.length <= 180
       && /[\u0900-\u097f]/u.test(text)
-      && !/[।॥]/u.test(text);
+      && (inlineSutraMarker || !/[।॥]/u.test(text))
+      && !sutraHeading
+      && !/सूत्र(?:म्|म)?\s*[-:：]\s*$/u.test(text)
+      && !/सूत्रकारः\s*[-:：]\s*$/u.test(text)
+      && !/^(?:भाष्य(?:म्)?|टीका|ननु|तत्र|अत्र|अतः|कथम्|उच्यते|व्याख्या)(?:\s|$)/u.test(text);
+  }
+
+  function isSourceLocatorLine(line) {
+    const text = String(line || "").trim();
+    return /^(?:[0-9०-९]+(?:[.,][0-9०-९]+){1,4}|ए\.?\s*[0-9०-९.,_-]+|शा\.?भा\.?\s*[0-9०-९.,_-]*|भाष्य(?:म्)?\s*[0-9०-९.,_-]*|टीका\s*[0-9०-९.,_-]*)$/u.test(text);
+  }
+
+  function commentaryBlocks(text, sourceTitle) {
+    const paragraphs = [];
+    let current = [];
+    for (const rawLine of String(text || "").replace(/\r/g, "").split("\n")) {
+      const line = rawLine.trim();
+      if (!line) {
+        if (current.length) paragraphs.push(current);
+        current = [];
+      } else current.push(line);
+    }
+    if (current.length) paragraphs.push(current);
+
+    const blocks = [];
+    const commentary = /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(String(sourceTitle || ""));
+    paragraphs.forEach((paragraph, paragraphIndex) => {
+      const paragraphText = paragraph.join("\n");
+      if (!commentary && isRootVerseParagraph(paragraphText)) {
+        blocks.push({ type: "root", lines: paragraph });
+        return;
+      }
+      const rootIndices = new Set();
+      paragraph.forEach((line, index) => {
+        const previous = index
+          ? paragraph[index - 1]
+          : paragraphIndex
+            ? paragraphs[paragraphIndex - 1][paragraphs[paragraphIndex - 1].length - 1]
+            : "";
+        if (!isRootVerseParagraph(line) && !isRootSutraParagraph(line, previous, sourceTitle)) return;
+        rootIndices.add(index);
+        const markerParts = verseMarkerNumbers(line)?.length || 0;
+        const padasToCollect = commentary && markerParts < 2 ? 0 : 3;
+        for (let cursor = index - 1, padas = 0; cursor >= 0 && padas < padasToCollect; cursor--, padas++) {
+          if (!isRootVersePadaParagraph(paragraph[cursor])) break;
+          rootIndices.add(cursor);
+        }
+      });
+
+      for (let index = 0; index < paragraph.length;) {
+        if (rootIndices.has(index)) {
+          const root = [];
+          while (index < paragraph.length && rootIndices.has(index)) root.push(paragraph[index++]);
+          blocks.push({ type: "root", lines: root });
+          continue;
+        }
+        const prose = [];
+        while (index < paragraph.length && !rootIndices.has(index)) {
+          if (!isSourceLocatorLine(paragraph[index])) prose.push(paragraph[index]);
+          index += 1;
+        }
+        if (prose.length) blocks.push({ type: "prose", lines: prose });
+      }
+    });
+    return blocks;
+  }
+
+  function displayRootText(lines) {
+    return normalizeDandaPairs(lines.join("\n"))
+      .replace(/\s*\(?\s*ब्रसू[-–.]\s*[०-९0-9][^)]*\)?\s*/u, " ")
+      .trim();
   }
 
   function renderCommentaryText(host, text, sourceLink) {
@@ -164,38 +240,24 @@
     const wrapper = document.createElement("div");
     wrapper.className = "library-sanskrit-commentary";
     wrapper.lang = "sa-Deva";
-    const paragraphs = String(text || "").trim().split(/\n\s*\n+/).filter(Boolean);
     const sourceTitle = String(host?.dataset?.sourceTitle || "");
-    const rootIndices = new Set();
-    paragraphs.forEach((paragraph, index) => {
-      const previous = index ? paragraphs[index - 1] : "";
-      if (!isRootVerseParagraph(paragraph) && !isRootSutraParagraph(paragraph, previous, sourceTitle)) return;
-      rootIndices.add(index);
-      for (let cursor = index - 1, padas = 0; cursor >= 0 && padas < 3; cursor--, padas++) {
-        if (!isRootVersePadaParagraph(paragraphs[cursor])) break;
-        rootIndices.add(cursor);
-      }
-    });
-    if (!rootIndices.size) return false;
-    for (let index = 0; index < paragraphs.length;) {
-      if (rootIndices.has(index)) {
+    for (const block of commentaryBlocks(text, sourceTitle)) {
+      if (block.type === "root") {
         const verse = document.createElement("div");
         verse.className = "library-commentary-verse";
-        while (index < paragraphs.length && rootIndices.has(index)) {
+        for (const line of block.lines) {
           const root = document.createElement("p");
           root.className = "library-commentary-root-verse";
-          root.textContent = paragraphs[index].trim();
+          root.textContent = displayRootText([line]);
           verse.append(root);
-          index += 1;
         }
         wrapper.append(verse);
-        continue;
+      } else {
+        const prose = document.createElement("p");
+        prose.className = "library-commentary-prose";
+        prose.textContent = normalizeDandaPairs(block.lines.join("\n"));
+        wrapper.append(prose);
       }
-      const prose = document.createElement("p");
-      prose.className = "library-commentary-prose";
-      prose.textContent = paragraphs[index].trim();
-      wrapper.append(prose);
-      index += 1;
     }
     nodes.push(wrapper);
     host.replaceChildren(...nodes);
@@ -214,11 +276,29 @@
       attribution.append(sourceLink);
       nodes.push(attribution);
     }
-    const pre = document.createElement("pre");
-    pre.className = "library-sanskrit-text";
-    pre.lang = "sa-Deva";
-    pre.textContent = normalizeDandaPairs(text);
-    nodes.push(pre);
+    const blocks = commentaryBlocks(text, String(host?.dataset?.sourceTitle || ""));
+    const hasRoot = blocks.some(block => block.type === "root");
+    if (!hasRoot) {
+      const pre = document.createElement("pre");
+      pre.className = "library-sanskrit-text";
+      pre.lang = "sa-Deva";
+      pre.textContent = normalizeDandaPairs(text);
+      nodes.push(pre);
+    } else {
+      const wrapper = document.createElement("div");
+      wrapper.className = "library-sanskrit-commentary";
+      wrapper.lang = "sa-Deva";
+      for (const block of blocks) {
+        const paragraph = document.createElement("p");
+        paragraph.className = block.type === "root" ? "library-gita-verse" : "library-sanskrit-prose";
+        paragraph.lang = "sa-Deva";
+        paragraph.textContent = block.type === "root"
+          ? displayRootText(block.lines)
+          : normalizeDandaPairs(block.lines.join("\n"));
+        wrapper.append(paragraph);
+      }
+      nodes.push(wrapper);
+    }
     host.replaceChildren(...nodes);
     host.dataset.loaded = "true";
   }
@@ -281,7 +361,7 @@
   }
 
   function verseMarkerNumbers(line) {
-    const text = String(line || "");
+    const text = String(line || "").replace(/॥\s*बृह\.?\s*(?=[०-९0-9])/gu, "॥ ");
     const marker = text.match(/(?:^|[\s।॥])([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)\s*$/u)
       || text.match(/(?:॥|।)\s*([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)/u);
     return marker
@@ -443,21 +523,12 @@
         : extractSourceSection(completeText, sectionKey);
       const text = extractVerseRange(section, host.dataset.sourceVerseStart, host.dataset.sourceVerseEnd);
       if (!text) throw new Error("Source page contains no Devanāgarī text");
-      const attribution = document.createElement("p");
-      attribution.className = "library-source-attribution";
-      attribution.lang = "sa-Deva";
       const link = document.createElement("a");
       link.href = host.dataset.sourceUrl;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "स्रोतः";
-      if (!isGitaEdition(host)) attribution.append(link);
-      const pre = document.createElement("pre");
-      pre.className = "library-sanskrit-text";
-      pre.lang = "sa-Deva";
-      pre.textContent = text;
-      host.replaceChildren(...(attribution.childNodes.length ? [attribution] : []), pre);
-      host.dataset.loaded = "true";
+      renderPlainText(host, text, link);
     } catch (error) {
       const title = host.dataset.sourceTitle || "";
       const url = host.dataset.sourceUrl || "";
@@ -558,6 +629,7 @@
       const doc = new DOMParser().parseFromString(sourceHtml, "text/html");
       const body = doc.querySelector(".mw-parser-output") || doc.body;
       body.querySelectorAll("script,style,form,iframe,object,.mw-editsection,.navbox,.metadata,.printfooter,.catlinks,.reflist,.toc,nav").forEach(node => node.remove());
+      host.dataset.sourceTitle = best.title;
       renderSourceText(
         host,
         body,

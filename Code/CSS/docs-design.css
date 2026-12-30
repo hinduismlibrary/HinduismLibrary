@@ -975,7 +975,7 @@ html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-do
   white-space:pre-wrap!important;
   overflow-wrap:anywhere!important;
 }
-html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) :is(.library-gita-bhashya,.library-commentary-prose) {
+html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body) :is(.library-gita-bhashya,.library-commentary-prose,.library-sanskrit-prose) {
   display:block!important;
   margin:.45rem 0 1rem!important;
   padding:0!important;
