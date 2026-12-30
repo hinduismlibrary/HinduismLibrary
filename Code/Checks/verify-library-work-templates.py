@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record
+from library_work_templates import _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -365,7 +365,123 @@ def main() -> None:
         errors.append("Sanskrit labels retain only their Devanāgarī titles")
     if _sanskrit_outline_label({"id": "ramayana"}, "Sarga 1") != "सर्गः १":
         errors.append("Rāmāyaṇa Sanskrit contents do not use Devanāgarī sarga labels")
+    if _sanskrit_outline_label({"id": "naradiya-purana"}, "Chapter 56.41 - Description of Utpāta") != "अध्यायः ५६.४१":
+        errors.append("Nāradiya Sanskrit contents must preserve decimal chapter subdivisions in Devanāgarī")
     work_by_id = {work["id"]: work for work in works}
+    # Guard the parent-aware chapter crosswalks against repeated Chapter 1
+    # collisions and known edition numbering offsets. Every expected file is
+    # a pinned source record; this checks routing, not textual fidelity.
+    crosswalk_probes = [
+        ("padma-purana", "Section 2 — Chapter 1", "padma-purana-division-2-chapter-1", "2.1"),
+        ("padma-purana", "Section 3 — Chapter 1", "padma-purana-division-3-chapter-1", "3.1"),
+        ("varaha-purana", "Part I — Chapter 2", "varaha-purana-part-1-chapter-2", "2"),
+        ("naradiya-purana", "Part 5 — Chapter 1", "naradiya-purana-doc1857991-doc1857992", "2.1"),
+        ("kurma-purana", "Part II — Chapter 1", "kurma-purana-part-2-chapter-1", "2.1"),
+        ("linga-purana", "Section 1 — Chapter 1", "linga-purana-doc1195214-doc1195213", "1.1"),
+        ("linga-purana", "Section 2 — Chapter 1", "linga-purana-doc1196089-doc1196090", "2.1"),
+        ("brahmanda-purana", "Section 1 — Chapter 1", "brahmanda-purana-doc243150-doc243151", "2.1"),
+        # English Anuṣaṅga chapters are numbered 6–38; source page keys are 3.1–3.33.
+        ("brahmanda-purana", "Section 2 — Chapter 6", "brahmanda-purana-doc243205-doc243206", "3.1"),
+        ("brahmanda-purana", "Section 3 — Chapter 1", "brahmanda-purana-doc362857-doc362858", "1.1"),
+        ("brahmanda-purana", "Section 4a — Chapter 1", "brahmanda-purana-doc362933-doc362934", "4.1"),
+        ("siva-purana", "Section 2.1 — Chapter 1", "siva-purana-doc225966-doc225544", "rudra-srsti.1"),
+        ("siva-purana", "Section 3 — Chapter 1", "siva-purana-doc226396-doc226397", "satarudra.1"),
+        ("skanda-purana", "Book 1 — Kedāra-khaṇḍa — Chapter 1", "skanda-purana-doc365947-doc365948", "20.1"),
+    ]
+    for work_id, label, unit_id, source_key in crosswalk_probes:
+        route = _wikisource_manifest().get("routes", {}).get(work_id + "/sanskrit-text", {})
+        expected = (route.get("pages") or {}).get(source_key)
+        resolved = _wikisource_record(work_by_id[work_id], {"id": "sanskrit-text"}, label, unit_id)
+        if not expected or not resolved or resolved.get("file") != expected.get("file"):
+            errors.append(f"{work_id}: parent-aware source crosswalk failed for {label} → {source_key}")
+    taittiriya_source_keys = {"shiksha-valli": "1", "brahmavalli": "2", "bhrguvalli": "3"}
+    for edition_id in ("sanskrit-text", "sanskrit-with-shankara-bhashya"):
+        route = _wikisource_manifest().get("routes", {}).get(f"taittiriya-upanisad/{edition_id}", {})
+        for unit_id, source_key in taittiriya_source_keys.items():
+            expected = (route.get("pages") or {}).get(source_key)
+            resolved = _wikisource_record(
+                work_by_id["taittiriya-upanisad"],
+                {"id": edition_id, "kind": "sanskrit-bhashya" if "bhashya" in edition_id else "sanskrit-text"},
+                unit_id,
+                f"taittiriya-upanisad-vallis-{unit_id}",
+            )
+            if not expected or not resolved or resolved.get("file") != expected.get("file"):
+                errors.append(f"Taittirīya {edition_id} {unit_id} does not resolve to its pinned source page")
+    yajnavalkya_commentary_route = _wikisource_manifest().get("routes", {}).get("yajnavalkya/sanskrit-with-vijnanesvara-bhashya", {})
+    for unit, source_key in (("acara", "1"), ("vyavahara", "2"), ("prayascitta", "3")):
+        resolved = _wikisource_record(
+            work_by_id["yajnavalkya"],
+            {"id": "sanskrit-with-vijnanesvara-bhashya", "kind": "sanskrit-bhashya"},
+            unit,
+            f"yajnavalkya-adhyayas-{unit}",
+        )
+        expected = yajnavalkya_commentary_route.get("pages", {}).get(source_key)
+        if not expected or not resolved or resolved.get("file") != expected.get("file"):
+            errors.append(f"Yājñavalkya Mitākṣarā {unit} does not resolve to its pinned source chapter")
+    lalita_records = _wikisource_records_for_unit(
+        work_by_id["brahmanda-purana"],
+        {"id": "sanskrit-text"},
+        "Section 4b — Lalitā-māhātmya",
+        "brahmanda-purana-doc362938-entry",
+    )
+    lalita_pages = _wikisource_manifest().get("routes", {}).get("brahmanda-purana/sanskrit-text", {}).get("pages", {})
+    expected_lalita_files = [lalita_pages.get(f"4.{chapter}", {}).get("file") for chapter in range(5, 45)]
+    if len(lalita_records) != 40 or [record.get("file") for record in lalita_records] != expected_lalita_files:
+        errors.append("Brahmāṇḍa Lalitā-māhātmya must use its 40 pinned Sanskrit chapters under one contents entry")
+    bhavisya_route = _wikisource_manifest().get("routes", {}).get("bhavisya-purana/sanskrit-text", {})
+    for parvan, prefixes, expected_count in (
+        ("madhyamaparvan", ("2.", "3.", "4."), 61),
+        ("uttaraparvan", ("9.",), 208),
+    ):
+        records = _wikisource_records_for_unit(
+            work_by_id["bhavisya-purana"],
+            {"id": "sanskrit-text"},
+            parvan,
+            f"bhavisya-purana-{parvan}-entry",
+        )
+        expected_files = [
+            record.get("file")
+            for key, record in sorted(
+                ((str(key), value) for key, value in bhavisya_route.get("pages", {}).items() if str(key).startswith(prefixes)),
+                key=lambda pair: tuple(int(part) for part in re.findall(r"\d+", pair[0])),
+            )
+        ]
+        if len(records) != expected_count or [record.get("file") for record in records] != expected_files:
+            errors.append(f"Bhaviṣya {parvan} must use all {expected_count} pinned Sanskrit chapters under one contents entry")
+    if _sanskrit_outline_label(work_by_id["bhavisya-purana"], "Madhyamaparvan") != "मध्यमपर्व" or _sanskrit_outline_label(work_by_id["bhavisya-purana"], "Uttaraparvan") != "उत्तरपर्व":
+        errors.append("Bhaviṣya parvan names must use their Devanāgarī titles")
+    naradiya_route = _wikisource_manifest().get("routes", {}).get("naradiya-purana/sanskrit-text", {})
+    for subsection in (1, 2, 41):
+        resolved = _wikisource_record(
+            work_by_id["naradiya-purana"],
+            {"id": "sanskrit-text"},
+            f"Part 2 — Chapter 56.{subsection}",
+            f"naradiya-purana-doc1502006-doc15978{subsection:02d}",
+        )
+        expected_range = _wikisource_manifest().get("routes", {}).get("naradiya-purana/sanskrit-text", {}).get("naradiyaVerseRanges", {}).get(str(subsection), {})
+        if (
+            not resolved
+            or resolved.get("file") != naradiya_route.get("pages", {}).get("1.56", {}).get("file")
+            or resolved.get("sourceSectionKey") != "1.56"
+            or (resolved.get("sourceVerseStart"), resolved.get("sourceVerseEnd"))
+                != (expected_range.get("start"), expected_range.get("end"))
+        ):
+            errors.append(f"Nāradiya Chapter 56.{subsection} must use its pinned 1.56 verse range")
+    naradiya_ranges = naradiya_route.get("naradiyaVerseRanges", {})
+    ordered_ranges = [naradiya_ranges.get(str(number), {}) for number in range(1, 42)]
+    if len(naradiya_ranges) != 41 or not all(
+        ordered_ranges[index].get("end", 0) + 1 == ordered_ranges[index + 1].get("start")
+        for index in range(len(ordered_ranges) - 1)
+    ) or not ordered_ranges or ordered_ranges[0].get("start") != 1 or ordered_ranges[-1].get("end") != 758:
+        errors.append("Nāradiya chapter 56 subsection ranges must cover Sanskrit verses 1–758 once, without gaps or overlaps")
+    linga_chapter_32 = _wikisource_record(
+        work_by_id["linga-purana"],
+        {"id": "sanskrit-text"},
+        "Section 1 — Chapter 32",
+        "linga-purana-doc1195214-doc1195245",
+    )
+    if linga_chapter_32:
+        errors.append("Liṅga Purāṇa chapter 32 must remain unresolved because the pinned Wikisource page duplicates chapter 31")
     for route_id, route in _wikisource_manifest().get("routes", {}).items():
         work_id, separator, edition_id = route_id.partition("/")
         default_record = (route.get("pages") or {}).get("default") or route.get("default")
@@ -391,6 +507,50 @@ def main() -> None:
         )
         if not record or not record.get("file"):
             errors.append(f"{work_id}: expected a pinned Sanskrit source for {label}")
+    garuda_route = _wikisource_manifest().get("routes", {}).get("garuda-purana/sanskrit-text", {})
+    garuda_pages = garuda_route.get("pages", {})
+    dutt_map = garuda_route.get("duttChapterMap", {})
+    if len(dutt_map) < 223:
+        errors.append(f"Garuḍa Dutt crosswalk contains only {len(dutt_map)} of the 223 single-source mappings")
+    for english_chapter, source_key in sorted(dutt_map.items(), key=lambda item: int(item[0])):
+        english_chapter = int(english_chapter)
+        number = str(english_chapter).translate(str.maketrans("0123456789", "०१२३४५६७८९"))
+        record = _wikisource_record(
+            work_by_id["garuda-purana"],
+            {"id": "sanskrit-text"},
+            f"अध्यायः {number}",
+            f"garuda-purana-chapters-chapter-{english_chapter}",
+        )
+        expected = garuda_pages.get(source_key)
+        if not record or not expected or record.get("file") != expected.get("file"):
+            errors.append(f"Garuḍa Dutt chapter {english_chapter} does not resolve to verified Sanskrit source {source_key}")
+        if english_chapter == 239 and record and (record.get("sourceVerseStart"), record.get("sourceVerseEnd")) != (1, 36):
+            errors.append("Garuḍa Dutt chapter 239 must show Sanskrit 1.230 verses 1–36")
+        if english_chapter == 240 and record and (record.get("sourceVerseStart"), record.get("sourceVerseEnd")) != (37, None):
+            errors.append("Garuḍa Dutt chapter 240 must show Sanskrit 1.230 from verse 37 onward")
+    for english_chapter in [168, *range(169, 192)]:
+        number = str(english_chapter).translate(str.maketrans("0123456789", "०१२३४५६७८९"))
+        record = _wikisource_record(
+            work_by_id["garuda-purana"],
+            {"id": "sanskrit-text"},
+            f"अध्यायः {number}",
+            f"garuda-purana-chapters-chapter-{english_chapter}",
+        )
+        if record:
+            errors.append(f"Garuḍa Dutt chapter {english_chapter} must not use an unverified Sanskrit source")
+    grouped = _wikisource_records_for_unit(
+        work_by_id["garuda-purana"],
+        {"id": "sanskrit-text"},
+        "अध्यायः १९२",
+        "garuda-purana-chapters-chapter-192",
+    )
+    if [item.get("file") for item in grouped] != [
+        garuda_pages.get("1.168", {}).get("file"),
+        garuda_pages.get("1.169", {}).get("file"),
+    ]:
+        errors.append("Garuḍa Dutt chapter 192 must group Sanskrit chapters 1.168 and 1.169")
+    if [(item.get("sourceVerseStart"), item.get("sourceVerseEnd")) for item in grouped] != [(1, 54), (1, 65)]:
+        errors.append("Garuḍa Dutt chapter 192 must show verses 1–54 and 1–65 from both source chapters")
     edition_count = 0
     unit_count = 0
     for work in works:
@@ -492,8 +652,15 @@ def main() -> None:
             if has_two_columns != (chapter_count > 100):
                 errors.append(f"{work_id}/{kind}: two-column threshold does not match {chapter_count} source chapters")
             if work_id == "markandeya-purana" and kind == "sanskrit":
-                if chapter_count != 137 or len(set(page.local_source_files)) != 26 or page.local_sources + page.source_loaders != 137:
-                    errors.append("Mārkaṇḍeya Sanskrit route must keep 137 chapter targets across its 26 pinned source batches")
+                if (
+                    chapter_count != 137
+                    or len(set(page.local_source_files)) != 26
+                    or page.local_sources + page.source_loaders + page.critical_sources != 137
+                    or page.critical_sources != 3
+                ):
+                    errors.append(
+                        "Mārkaṇḍeya Sanskrit route must keep 137 chapter targets: 134 pinned text chapters and 3 pinned scan citations"
+                    )
             if kind == "sanskrit" and any(re.search(r"[A-Za-z]", label) for label in page.unit_link_texts + page.template_title_texts + page.heading_texts):
                 errors.append(f"{work_id}: Sanskrit chapter navigation contains Latin-script text")
             if kind == "sanskrit" and any("विषयसूची —" in label for label in page.template_title_texts):

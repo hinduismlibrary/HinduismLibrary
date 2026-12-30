@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "Inclusive Sanskrit verse ranges crosswalked from the printed verse citations on Wisdomlib's English Nārada Purāṇa pages doc1597801–doc1597841 to the pinned Sanskrit Wikisource chapter 1.56 (revision 402478). Where adjacent English pages split one Sanskrit verse into pādas, that whole verse is assigned once to the earlier subsection so the Sanskrit text is neither duplicated nor omitted. Wisdomlib page 56.36 prints an apparent range typo (539b–400a); its source boundary is treated as 539b–540a and the following chapter begins at verse 620.",
+  "routes": {
+    "naradiya-purana/sanskrit-text": {
+      "naradiyaVerseRanges": {
+        "1": {"start": 1, "end": 3, "wisdomlibPageId": "doc1597801"},
+        "2": {"start": 4, "end": 17, "wisdomlibPageId": "doc1597802"},
+        "3": {"start": 18, "end": 27, "wisdomlibPageId": "doc1597803"},
+        "4": {"start": 28, "end": 38, "wisdomlibPageId": "doc1597804"},
+        "5": {"start": 39, "end": 52, "wisdomlibPageId": "doc1597805"},
+        "6": {"start": 53, "end": 64, "wisdomlibPageId": "doc1597806"},
+        "7": {"start": 65, "end": 73, "wisdomlibPageId": "doc1597807"},
+        "8": {"start": 74, "end": 78, "wisdomlibPageId": "doc1597808"},
+        "9": {"start": 79, "end": 92, "wisdomlibPageId": "doc1597809"},
+        "10": {"start": 93, "end": 108, "wisdomlibPageId": "doc1597810"},
+        "11": {"start": 109, "end": 133, "wisdomlibPageId": "doc1597811"},
+        "12": {"start": 134, "end": 156, "wisdomlibPageId": "doc1597812"},
+        "13": {"start": 157, "end": 167, "wisdomlibPageId": "doc1597813"},
+        "14": {"start": 168, "end": 211, "wisdomlibPageId": "doc1597814"},
+        "15": {"start": 212, "end": 219, "wisdomlibPageId": "doc1597815"},
+        "16": {"start": 220, "end": 223, "wisdomlibPageId": "doc1597816"},
+        "17": {"start": 224, "end": 229, "wisdomlibPageId": "doc1597817"},
+        "18": {"start": 230, "end": 250, "wisdomlibPageId": "doc1597818"},
+        "19": {"start": 251, "end": 270, "wisdomlibPageId": "doc1597819"},
+        "20": {"start": 271, "end": 282, "wisdomlibPageId": "doc1597820"},
+        "21": {"start": 283, "end": 289, "wisdomlibPageId": "doc1597821"},
+        "22": {"start": 290, "end": 312, "wisdomlibPageId": "doc1597822"},
+        "23": {"start": 313, "end": 317, "wisdomlibPageId": "doc1597823"},
+        "24": {"start": 318, "end": 319, "wisdomlibPageId": "doc1597824"},
+        "25": {"start": 320, "end": 325, "wisdomlibPageId": "doc1597825"},
+        "26": {"start": 326, "end": 330, "wisdomlibPageId": "doc1597826"},
+        "27": {"start": 331, "end": 334, "wisdomlibPageId": "doc1597827"},
+        "28": {"start": 335, "end": 343, "wisdomlibPageId": "doc1597828"},
+        "29": {"start": 344, "end": 347, "wisdomlibPageId": "doc1597829"},
+        "30": {"start": 348, "end": 379, "wisdomlibPageId": "doc1597830"},
+        "31": {"start": 380, "end": 391, "wisdomlibPageId": "doc1597831"},
+        "32": {"start": 392, "end": 394, "wisdomlibPageId": "doc1597832"},
+        "33": {"start": 395, "end": 414, "wisdomlibPageId": "doc1597833"},
+        "34": {"start": 415, "end": 523, "wisdomlibPageId": "doc1597834"},
+        "35": {"start": 524, "end": 539, "wisdomlibPageId": "doc1597835"},
+        "36": {"start": 540, "end": 619, "wisdomlibPageId": "doc1597836"},
+        "37": {"start": 620, "end": 712, "wisdomlibPageId": "doc1597837"},
+        "38": {"start": 713, "end": 720, "wisdomlibPageId": "doc1597838"},
+        "39": {"start": 721, "end": 739, "wisdomlibPageId": "doc1597839"},
+        "40": {"start": 740, "end": 745, "wisdomlibPageId": "doc1597840"},
+        "41": {"start": 746, "end": 758, "wisdomlibPageId": "doc1597841"}
+      }
+    }
+  }
+}

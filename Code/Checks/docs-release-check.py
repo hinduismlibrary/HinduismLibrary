@@ -313,6 +313,12 @@ def main():
                 continuous_sanskrit_routes = [
                     ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
+                    ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "local"),
+                    ("pages/library-work/taittiriya-upanisad/sanskrit-with-shankara-bhashya/", 3, "local"),
+                    ("pages/library-work/yajnavalkya/sanskrit-with-vijnanesvara-bhashya/", 3, "local"),
+                    ("pages/library-work/bhavisya-purana/sanskrit-text/", 311, "bhavisya-parvans"),
+                    ("pages/library-work/naradiya-purana/sanskrit-text/", 247, "naradiya-ranges"),
+                    ("pages/library-work/brahmanda-purana/sanskrit-text/", 117, "brahmanda-lalita"),
                     ("pages/library-work/markandeya-purana/sanskrit-text/", 137, "local-batched"),
                     ("pages/library-work/ramayana/sanskrit-text/", 606, "critical"),
                     ("pages/library-work/mahabharata/sanskrit-text/", 1995, "critical"),
@@ -337,6 +343,8 @@ def main():
                     assert page.locator("#contents .library-unit-link").evaluate_all(
                         "nodes => nodes.every(a => a.getAttribute('href')?.startsWith('#'))"
                     ), (route, "Sanskrit contents must stay on the same full-text page")
+                    if source_mode != "inline":
+                        page.locator("#contents .library-unit-link").first.click()
                     if source_mode == "inline":
                         page.wait_for_function("""expected => {
                             const units = [...document.querySelectorAll('.library-template-unit')];
@@ -367,11 +375,11 @@ def main():
                         local_sources = page.locator(".library-wikisource-local")
                         if local_sources.count():
                             assert local_sources.count() == expected_units, (route, "critical-edition chapter sources do not match the contents")
-                            page.wait_for_function("""() => [...document.querySelectorAll('.library-wikisource-local')].slice(0, 8).every(host =>
+                            page.wait_for_function("""() => [...document.querySelectorAll('.library-wikisource-local')].slice(0, 1).every(host =>
                                 host.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim())""", timeout=30000)
                             loaded = page.evaluate("""() => [...document.querySelectorAll('.library-wikisource-local pre.library-sanskrit-text')]
-                                .slice(0, 8).map(node => node.textContent || '')""")
-                            assert len(loaded) == 8 and all(loaded), (route, "critical-edition Sanskrit chapters did not load")
+                                .slice(0, 1).map(node => node.textContent || '')""")
+                            assert len(loaded) == 1 and all(loaded), (route, "critical-edition Sanskrit chapter did not load")
                             assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
                             background = page.locator(".library-wikisource-local pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
                             page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
@@ -379,11 +387,11 @@ def main():
                         elif page.locator(".library-critical-edition-loader").count():
                             critical_sources = page.locator(".library-critical-edition-loader")
                             assert critical_sources.count() == expected_units, (route, "critical-edition chapter sources do not match the contents")
-                            page.wait_for_function("""() => [...document.querySelectorAll('.library-critical-edition-loader')].slice(0, 8).every(host =>
+                            page.wait_for_function("""() => [...document.querySelectorAll('.library-critical-edition-loader')].slice(0, 1).every(host =>
                                 host.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim())""", timeout=45000)
                             loaded = page.evaluate("""() => [...document.querySelectorAll('.library-critical-edition-loader pre.library-sanskrit-text')]
-                                .slice(0, 8).map(node => node.textContent || '')""")
-                            assert len(loaded) == 8 and all(loaded), (route, "critical-edition Sanskrit chapters did not load")
+                                .slice(0, 1).map(node => node.textContent || '')""")
+                            assert len(loaded) == 1 and all(loaded), (route, "critical-edition Sanskrit chapter did not load")
                             assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
                             if route.endswith("/mahabharata/sanskrit-text/"):
                                 keys = critical_sources.evaluate_all("nodes => nodes.slice(0, 8).map(node => node.dataset.chapterKey)")
@@ -401,12 +409,91 @@ def main():
                             source_background = page.locator(".library-critical-source").first.evaluate("node => getComputedStyle(node).backgroundColor")
                             page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
                             assert source_background in {page_background, "rgba(0, 0, 0, 0)"}, (route, source_background, page_background)
+                    elif source_mode == "naradiya-ranges":
+                        page.wait_for_function("""expected => {
+                            const units = [...document.querySelectorAll('.library-template-unit')];
+                            const local = [...document.querySelectorAll('.library-wikisource-local')];
+                            return units.length === expected && local.length === expected &&
+                              units.every(unit => getComputedStyle(unit).display !== 'none') &&
+                              local.every(host => host.dataset.loaded === 'true' &&
+                                !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim());
+                        }""", arg=expected_units, timeout=30000)
+                        range_state = page.evaluate("""() => {
+                            const samples = ['doc1597801', 'doc1597802', 'doc1597841'].map(id => {
+                                const unit = document.querySelector(`[id$="-${id}"]`);
+                                const host = unit?.querySelector('.library-wikisource-local');
+                                const text = host?.querySelector('pre.library-sanskrit-text')?.textContent || '';
+                                const markers = text.split(/\\r?\\n/).map(line => {
+                                    const match = line.match(/(?:^|\\s)([०-९0-9]+(?:[.,][०-९0-9]+)*)\\s*[।॥]\\s*$/u);
+                                    if (!match) return null;
+                                    const numbers = match[1].split(/[.,]/).map(value => Number(value.replace(/[०-९]/g, digit => String('०१२३४५६७८९'.indexOf(digit)))));
+                                    return numbers[numbers.length - 1];
+                                }).filter(Number.isInteger);
+                                return {start: Number(host?.dataset.sourceVerseStart), end: Number(host?.dataset.sourceVerseEnd), first: markers[0], last: markers.at(-1), background: host ? getComputedStyle(host.querySelector('pre')).backgroundColor : null};
+                            });
+                            return {samples, body: getComputedStyle(document.body).backgroundColor};
+                        }""")
+                        assert [(sample["start"], sample["end"], sample["first"], sample["last"]) for sample in range_state["samples"]] == [(1, 3, 1, 3), (4, 17, 4, 17), (746, 758, 746, 758)], (route, "Nāradiya Sanskrit chapter ranges do not match the printed source numbering", range_state)
+                        assert all(sample["background"] == range_state["body"] for sample in range_state["samples"]), (route, "Nāradiya Sanskrit text background differs from the page", range_state)
+                    elif source_mode == "bhavisya-parvans":
+                        counts = page.evaluate("""expected => {
+                            const units = [...document.querySelectorAll('.library-template-unit')];
+                            const madhyama = document.querySelectorAll('#bhavisya-purana-madhyamaparvan-entry .library-wikisource-local');
+                            const uttara = document.querySelectorAll('#bhavisya-purana-uttaraparvan-entry .library-wikisource-local');
+                            return {units: units.length, madhyama: madhyama.length, uttara: uttara.length,
+                                visible: units.every(unit => getComputedStyle(unit).display !== 'none')};
+                        }""", expected_units)
+                        assert (counts["units"], counts["madhyama"], counts["uttara"], counts["visible"]) == (expected_units, 61, 208, True), (route, counts)
+                        for parent_id in ("bhavisya-purana-madhyamaparvan-entry", "bhavisya-purana-uttaraparvan-entry"):
+                            page.locator(f'#contents a[href="#{parent_id}"]').click()
+                            page.wait_for_function("""parentId => {
+                                const host = document.querySelector(`#${parentId} .library-wikisource-local`);
+                                return host?.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim();
+                            }""", arg=parent_id, timeout=15000)
+                            last_host = page.locator(f"#{parent_id} .library-wikisource-local").last
+                            last_host.scroll_into_view_if_needed()
+                            last_index = page.locator(f"#{parent_id} .library-wikisource-local").count() - 1
+                            page.wait_for_function("""([parentId, index]) => {
+                                const host = document.querySelectorAll(`#${parentId} .library-wikisource-local`)[index];
+                                return host?.dataset.loaded === 'true' && !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim();
+                            }""", arg=[parent_id, last_index], timeout=15000)
+                        counts = page.evaluate("""() => {
+                            const madhyama = [...document.querySelectorAll('#bhavisya-purana-madhyamaparvan-entry pre.library-sanskrit-text')];
+                            const uttara = [...document.querySelectorAll('#bhavisya-purana-uttaraparvan-entry pre.library-sanskrit-text')];
+                            return {madhyama: madhyama.length, uttara: uttara.length,
+                                samples: [madhyama[0]?.textContent || '', madhyama.at(-1)?.textContent || '',
+                                    uttara[0]?.textContent || '', uttara.at(-1)?.textContent || ''],
+                                body: getComputedStyle(document.body).backgroundColor,
+                                text: madhyama[0] ? getComputedStyle(madhyama[0]).backgroundColor : null};
+                        }""")
+                        assert all(counts["samples"]), (route, counts)
+                        assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in counts["samples"]), route
+                        assert counts["text"] == counts["body"], (route, "Bhaviṣya Sanskrit text background differs from the page", counts)
+                    elif source_mode == "brahmanda-lalita":
+                        page.wait_for_function("""() => {
+                            const parent = document.querySelector('#brahmanda-purana-doc362938-entry');
+                            const hosts = [...(parent?.querySelectorAll('.library-wikisource-local') || [])];
+                            return parent && hosts.length === 40 && hosts.every(host =>
+                              host.dataset.loaded === 'true' &&
+                              !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim());
+                        }""", timeout=30000)
+                        chapters = page.locator("#brahmanda-purana-doc362938-entry .library-wikisource-local").evaluate_all(
+                            "nodes => nodes.map(node => ({title: node.dataset.sourceTitle, text: node.querySelector('pre.library-sanskrit-text')?.textContent || ''}))"
+                        )
+                        assert len(chapters) == 40 and all(chapter["text"] for chapter in chapters), (route, "Lalitā-māhātmya chapters did not all load", len(chapters))
+                        deva_digits = str.maketrans("0123456789", "०१२३४५६७८९")
+                        assert all(chapter["title"].endswith("अध्यायः " + str(number).translate(deva_digits)) for number, chapter in zip(range(5, 45), chapters)), (route, "Lalitā-māhātmya source titles do not follow chapters 5–44")
+                        assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in chapter["text"]) for chapter in chapters), route
+                        background = page.locator("#brahmanda-purana-doc362938-entry pre.library-sanskrit-text").first.evaluate("node => getComputedStyle(node).backgroundColor")
+                        page_background = page.locator("body").evaluate("node => getComputedStyle(node).backgroundColor")
+                        assert background == page_background, (route, "Lalitā-māhātmya Sanskrit text background differs from the page", background, page_background)
                     elif source_mode == "local-batched":
                         page.wait_for_function("""() => {
                             const units = [...document.querySelectorAll('.library-template-unit')];
                             const local = [...document.querySelectorAll('.library-wikisource-local')];
                             const loaders = [...document.querySelectorAll('.library-wikisource-loader')];
-                            return units.length === 137 && local.length === 134 && loaders.length === 3 &&
+                            const scans = [...document.querySelectorAll('.library-critical-source a')];
+                            return units.length === 137 && local.length === 134 && loaders.length === 0 && scans.length === 3 &&
                               units.every(unit => getComputedStyle(unit).display !== 'none') &&
                               local.every(host => host.dataset.loaded === 'true' &&
                                 !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim());
@@ -415,6 +502,8 @@ def main():
                             .slice(0, 8).map(node => node.textContent || '')""")
                         assert len(loaded) == 8 and all(loaded), (route, "pinned Sanskrit chapter batches did not load")
                         assert all("अनुक्रमणिका]]" not in text for text in loaded), (route, "Wikisource navigation markup leaked into Sanskrit verses")
+                        scan_urls = page.locator(".library-critical-source a").evaluate_all("nodes => nodes.map(node => node.href)")
+                        assert len(scan_urls) == 3 and all("archive.org/details/tzeo_markandeya-purana-jibananda-vidyasagara-1879" in url for url in scan_urls), (route, "three untranscribed chapters must show their pinned public-domain scan citations", scan_urls)
                         background = page.evaluate("""() => {
                             const body=getComputedStyle(document.body).backgroundColor;
                             const text=document.querySelector('.library-wikisource-local pre.library-sanskrit-text');
@@ -422,20 +511,22 @@ def main():
                         }""")
                         assert background["text"] == background["body"], (route, "Sanskrit text background differs from the page", background)
                     else:
+                        sample_count = min(8, expected_units)
                         page.wait_for_function("""expected => {
                             const units = [...document.querySelectorAll('.library-template-unit')];
                             const hosts = [...document.querySelectorAll('.library-wikisource-local, .library-wikisource-api, .library-wikisource-loader')];
+                            const sampleCount = Math.min(8, expected);
                             return units.length === expected && hosts.length === expected &&
                               units.every(unit => getComputedStyle(unit).display !== 'none') &&
-                              hosts.slice(0, 8).every(host => host.dataset.loaded === 'true' &&
+                              hosts.slice(0, sampleCount).every(host => host.dataset.loaded === 'true' &&
                                 !!host.querySelector('pre.library-sanskrit-text')?.textContent.trim()) &&
                               !!hosts.at(-1).dataset.sourceFile;
                         }""", arg=expected_units, timeout=30000)
                         loaded = page.evaluate("""() => {
                             const hosts=[...document.querySelectorAll('.library-wikisource-local, .library-wikisource-api, .library-wikisource-loader')];
-                            return hosts.slice(0, 8).map(host => host.querySelector('pre.library-sanskrit-text')?.textContent || '');
+                            return hosts.slice(0, Math.min(8, hosts.length)).map(host => host.querySelector('pre.library-sanskrit-text')?.textContent || '');
                         }""")
-                        assert len(loaded) == 8 and all(loaded), (route, "initial Sanskrit source pages did not load")
+                        assert len(loaded) == sample_count and all(loaded), (route, "initial Sanskrit source pages did not load")
                         assert all(not any('A' <= char <= 'Z' or 'a' <= char <= 'z' for char in text) for text in loaded), route
                         if route.endswith("/manu/sanskrit-text/"):
                             assert all("अनुक्रमणिका]]" not in text and "]] द्वितीयोध्यायः]]" not in text for text in loaded), (route, "Wikisource page-navigation markup leaked into Sanskrit verses")

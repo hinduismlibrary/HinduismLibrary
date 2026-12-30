@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "source": "Parent-aware chapter crosswalks to pinned Sanskrit Wikisource contents. Division mappings were checked against the indexed Sanskrit section names and chapter numbering. Liṅga's English parent labels are reversed relative to the source division names; the chapter-count/order pairing is retained and the Sanskrit source keeps its own names. Nāradiya subdivisions 56.1–56.41 use the pinned chapter 1.56 witness and the numbered ranges cited by the corresponding Wisdomlib English entries; these are range-level mappings, not a full textual collation. Skanda parent mappings with matching names and counts are candidates for ordinal alignment; only spot-checked chapter openings are confirmed individually.",
+  "routes": {
+    "naradiya-purana/sanskrit-text": {
+      "sourceDivisionByOutlineId": {
+        "doc1460983": "division-1",
+        "doc1502006": "division-1",
+        "doc1597849": "division-1",
+        "doc1857955": "division-1",
+        "doc1857991": "division-2"
+      }
+    },
+    "kurma-purana/sanskrit-text": {
+      "sourceDivisionByOutlineId": {
+        "part-1": "division-1",
+        "part-2": "division-2"
+      }
+    },
+    "linga-purana/sanskrit-text": {
+      "sourceDivisionByOutlineId": {
+        "doc1195214": "division-1",
+        "doc1196089": "division-2"
+      }
+    },
+    "brahmanda-purana/sanskrit-text": {
+      "sourceDivisionByOutlineId": {
+        "doc243150": "division-2",
+        "doc243205": "division-3",
+        "doc362857": "division-1",
+        "doc362933": "division-4"
+      }
+    },
+    "siva-purana/sanskrit-text": {
+      "sourceDivisionByOutlineId": {
+        "doc225543": "vidyesvara",
+        "doc225966": "rudra-srsti",
+        "doc226019": "rudra-sati",
+        "doc226064": "rudra-parvati",
+        "doc226120": "rudra-kumara",
+        "doc226141": "rudra-yuddha",
+        "doc226396": "satarudra",
+        "doc226439": "kotirudra",
+        "doc226545": "uma",
+        "doc226612": "kailasa",
+        "doc226636": "vayaviya-purva",
+        "doc226672": "vayaviya-uttara"
+      }
+    }
+  }
+}
