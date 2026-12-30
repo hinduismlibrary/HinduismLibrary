@@ -1842,33 +1842,15 @@ def _outline_chapter_count(outline: dict) -> int:
 
 
 def _gita_sanskrit_contents_page(canonical: str) -> str:
-    """Render one shared Gītā contents page with working in-page chapters."""
+    """Render the same contents-only page for every Sanskrit Gītā edition."""
     chapter_items: list[str] = []
-    chapter_sections: list[str] = []
     for number in range(1, 19):
-        target_id = f"gita-chapter-{number}"
         chapter_title = _gita_sanskrit_chapter_title(number)
         chapter_label = f"अध्यायः {_deva_number(number)} — {chapter_title}"
-        verses = _gita_chapter_verses(number)
-        if not verses:
-            raise RuntimeError(f"Gītā chapter {number} has no Sanskrit verses to render")
+        chapter_href = f"{BASE}/bhagavad-gita/chapters/chapter-{number}/"
         chapter_items.append(
-            f'<li><a class="library-unit-link" lang="sa-Deva" href="#{target_id}">'
+            f'<li><a class="library-unit-link" lang="sa-Deva" href="{chapter_href}">'
             f'{escape(chapter_label)}</a></li>'
-        )
-        verse_html = "".join(
-            _sanskrit_block(
-                _gita_normalize_root_verse(verse),
-                class_name="library-sanskrit-text library-gita-verse",
-            )
-            for verse in verses
-        )
-        chapter_sections.append(
-            f'<section class="library-template-unit library-gita-chapter" id="{target_id}" lang="sa-Deva">'
-            f'<h2 class="hp-section-title library-unit-title library-gita-chapter-title" lang="sa-Deva">'
-            f'{escape(chapter_label)}</h2>'
-            f'<div class="library-sanskrit-content">{verse_html}</div>'
-            '</section>'
         )
     return f'''<!doctype html>
 <html lang="sa-Deva" class="home-library-shell">
@@ -1881,7 +1863,7 @@ def _gita_sanskrit_contents_page(canonical: str) -> str:
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-gita-contents-1">
 </head>
-<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18" data-verse-count="701">
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
     <header class="hp-home-header">
       <h1 class="hp-home-title" lang="sa-Deva">भगवद्गीता — विषयसूची</h1>
@@ -1890,7 +1872,46 @@ def _gita_sanskrit_contents_page(canonical: str) -> str:
       <h2 class="hp-section-title" lang="sa-Deva">अध्यायाः</h2>
       <ul class="hp-link-list catalog-grid-list library-unit-list">{"".join(chapter_items)}</ul>
     </section>
-    <section class="library-template-targets" aria-label="पाठः">{"".join(chapter_sections)}</section>
+  </article></main>
+  <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
+  <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+</body>
+</html>
+'''
+
+
+def _gita_sanskrit_chapter_page(chapter: int, canonical: str) -> str:
+    """Render one complete Sanskrit Gītā chapter in the library page style."""
+    verses = _gita_chapter_verses(chapter)
+    if not verses:
+        raise RuntimeError(f"Gītā chapter {chapter} has no Sanskrit verses to render")
+    chapter_label = f"अध्यायः {_deva_number(chapter)} — {_gita_sanskrit_chapter_title(chapter)}"
+    contents_href = f"{BASE}/bhagavad-gita/sanskrit-text/"
+    verse_html = "".join(
+        _sanskrit_block(
+            _gita_normalize_root_verse(verse),
+            class_name="library-sanskrit-text library-gita-verse",
+        )
+        for verse in verses
+    )
+    return f'''<!doctype html>
+<html lang="sa-Deva" class="home-library-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{escape(chapter_label)} | Viveka Dṛṣṭi</title>
+  <link rel="canonical" href="{escape(canonical, quote=True)}">
+  <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261230-gita-contents-1">
+</head>
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-number="{chapter}">
+  <main class="site-main"><article class="hp-home">
+    <header class="hp-home-header">
+      <p class="library-back"><a href="{escape(contents_href, quote=True)}" lang="sa-Deva">विषयसूची</a></p>
+      <h1 class="hp-home-title" lang="sa-Deva">{escape(chapter_label)}</h1>
+    </header>
+    <section class="library-sanskrit-content" lang="sa-Deva">{verse_html}</section>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
@@ -2604,6 +2625,15 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
         edition_count += len(edition_definitions)
         for edition in edition_definitions:
             unit_count += outline_units(_outline_for_edition(work, edition))
+        if work["id"] == "bhagavad-gita":
+            for chapter in range(1, 19):
+                chapter_route = site / "pages" / "library-work" / "bhagavad-gita" / "chapters" / f"chapter-{chapter}"
+                chapter_route.mkdir(parents=True, exist_ok=True)
+                chapter_url = f"https://hinduismlibrary.github.io{BASE}/bhagavad-gita/chapters/chapter-{chapter}/"
+                (chapter_route / "index.html").write_text(
+                    _gita_sanskrit_chapter_page(chapter, chapter_url),
+                    encoding="utf-8",
+                )
     linked_home, linked_advaita = _replace_home_links(site, works)
     if linked_home + linked_advaita != len(works):
         raise RuntimeError("Not all catalog works received a homepage or Advaita index link.")

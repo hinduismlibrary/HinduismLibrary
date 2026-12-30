@@ -316,7 +316,7 @@ def main():
                             assert target.is_visible(), (route, "chapter target did not open")
                     report.append({"route":route, "columns":"source threshold", "chapter-links":"pass", "mobile":"pass"})
                 continuous_sanskrit_routes = [
-                    ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "inline"),
+                    ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "contents-only"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
                     ("pages/library-work/visnu/sanskrit-text/", 100, "local"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "local"),
@@ -345,6 +345,20 @@ def main():
                         return {beforeText: !!firstText && !!(node.compareDocumentPosition(firstText) & 4),
                             blankLinks: links.filter(link => !link.innerText.trim() || link.getClientRects().length === 0).length};
                     }""")
+                    if source_mode == "contents-only":
+                        assert not toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "Gītā Sanskrit page must show only its contents", toc_state)
+                        assert page.locator("#contents li").count() == expected_units, (route, "Gītā Sanskrit contents has the wrong chapter count")
+                        assert page.locator(".library-template-unit, .library-gita-verse").count() == 0, (route, "Gītā Sanskrit contents page must not render chapter text")
+                        expected_hrefs = [project_path(f"/pages/library-work/bhagavad-gita/chapters/chapter-{number}/") for number in range(1, expected_units + 1)]
+                        chapter_hrefs = page.locator("#contents .library-unit-link").evaluate_all("nodes => nodes.map(node => node.getAttribute('href'))")
+                        assert chapter_hrefs == expected_hrefs, (route, "chapter links do not point to their matching pages", chapter_hrefs)
+                        page.locator("#contents .library-unit-link").first.click()
+                        page.wait_for_url(f"**/pages/library-work/bhagavad-gita/chapters/chapter-1/")
+                        assert page.locator("h1").inner_text().strip() == "अध्यायः १ — अर्जुनविषादयोगः", (route, "chapter link opened the wrong page")
+                        assert page.locator(".library-gita-verse").count() == 47, (route, "chapter 1 Sanskrit verses are missing")
+                        page.locator(".library-back a").click()
+                        page.wait_for_url(f"**/pages/library-work/bhagavad-gita/sanskrit-text/")
+                        continue
                     assert toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "contents links must be visible before the full text", toc_state)
                     assert page.locator("#contents .library-unit-link").evaluate_all(
                         "nodes => nodes.every(a => a.getAttribute('href')?.startsWith('#'))"

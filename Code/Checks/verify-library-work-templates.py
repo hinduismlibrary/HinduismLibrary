@@ -225,7 +225,7 @@ def verify_gita_verse_inventory() -> list[str]:
 
 
 def verify_gita_reader_rendering() -> list[str]:
-    """Check all Sanskrit Gītā editions share clickable contents and complete text."""
+    """Check Sanskrit editions share contents-only pages linked to full chapters."""
     errors: list[str] = []
     root = SITE / "pages/library-work/bhagavad-gita"
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
@@ -246,6 +246,7 @@ def verify_gita_reader_rendering() -> list[str]:
         pages[route_id] = page_path.read_text(encoding="utf-8")
 
     anchor_pattern = re.compile(r'<a class="library-unit-link"[^>]*href="#([^"]+)"')
+    unit_href_pattern = re.compile(r'<a class="library-unit-link"[^>]*href="([^"]+)"')
     english_targets = anchor_pattern.findall(pages.get("english-translation", ""))
     if len(english_targets) != 18:
         errors.append(f"Gītā English contents should have 18 chapter anchors; found {len(english_targets)}")
@@ -276,21 +277,18 @@ def verify_gita_reader_rendering() -> list[str]:
                 errors.append(f"Gītā {route_id} does not have the shared 18-chapter Sanskrit contents")
             if any(re.search(r"[A-Za-z]", label) for label in labels):
                 errors.append(f"Gītā {route_id} Sanskrit contents contain Latin-script text")
-            chapter_targets = anchor_pattern.findall(contents_html)
-            expected_targets = [f"gita-chapter-{number}" for number in range(1, 19)]
-            rendered_targets = re.findall(
-                r'<section class="library-template-unit library-gita-chapter" id="([^"]+)"',
-                body_html,
-            )
-            verse_blocks = re.findall(r'class="library-sanskrit-text library-gita-verse"', body_html)
-            if chapter_targets != expected_targets or rendered_targets != expected_targets:
-                errors.append(f"Gītā {route_id} chapter links do not resolve to all 18 rendered chapters")
-            if len(verse_blocks) != 701:
-                errors.append(f"Gītā {route_id} should render all 701 Sanskrit verses; found {len(verse_blocks)}")
+            chapter_hrefs = unit_href_pattern.findall(contents_html)
+            expected_hrefs = [
+                f"/advaita/pages/library-work/bhagavad-gita/chapters/chapter-{number}/"
+                for number in range(1, 19)
+            ]
+            if chapter_hrefs != expected_hrefs:
+                errors.append(f"Gītā {route_id} chapter links do not point to their matching local chapter pages")
             if any(marker in html for marker in (
+                "library-template-targets", "library-template-unit", "library-gita-verse",
                 "library-gita-bhashya", "library-wikisource-loader", "library-wikisource-local",
             )):
-                errors.append(f"Gītā {route_id} contains a foreign or commentary content block")
+                errors.append(f"Gītā {route_id} contents page contains Sanskrit text below the chapter list")
             if 'lang="sa-Deva">भगवद्गीता — विषयसूची</h1>' not in html:
                 errors.append(f"Gītā {route_id} does not use the shared Sanskrit contents title")
             if shared_sanskrit_body and body_html != shared_sanskrit_body:
@@ -303,6 +301,33 @@ def verify_gita_reader_rendering() -> list[str]:
             hrefs = re.findall(r'<a\b[^>]*href="([^"]+)"', contents_match.group(1))
             if any(not href.startswith("#") for href in hrefs):
                 errors.append(f"Gītā {route_id} contents contain a nonlocal source link")
+
+    chapter_verse_total = 0
+    for number in range(1, 19):
+        chapter_href = f"/advaita/pages/library-work/bhagavad-gita/chapters/chapter-{number}/"
+        chapter_file = route_file(chapter_href)
+        if not chapter_file.is_file():
+            errors.append(f"Gītā Sanskrit chapter page is missing: {number}")
+            continue
+        chapter_html = chapter_file.read_text(encoding="utf-8")
+        expected_heading = f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
+        if f'<h1 class="hp-home-title" lang="sa-Deva">{expected_heading}</h1>' not in chapter_html:
+            errors.append(f"Gītā Sanskrit chapter {number} has the wrong Devanāgarī heading")
+        verse_blocks = re.findall(
+            r'<p class="library-sanskrit-text library-gita-verse" lang="sa-Deva">(.*?)</p>',
+            chapter_html,
+            flags=re.DOTALL,
+        )
+        expected_verses = _gita_chapter_verses(number)
+        chapter_verse_total += len(verse_blocks)
+        if len(verse_blocks) != len(expected_verses):
+            errors.append(f"Gītā Sanskrit chapter {number} has {len(verse_blocks)} verses; expected {len(expected_verses)}")
+        if any(re.search(r"[A-Za-z]", unescape(re.sub(r"<[^>]+>", "", verse))) for verse in verse_blocks):
+            errors.append(f"Gītā Sanskrit chapter {number} contains Latin-script verse text")
+        if f'href="/advaita/pages/library-work/bhagavad-gita/sanskrit-text/"' not in chapter_html:
+            errors.append(f"Gītā Sanskrit chapter {number} has no working contents link")
+    if chapter_verse_total != 701:
+        errors.append(f"Gītā Sanskrit chapter pages should contain all 701 verses; found {chapter_verse_total}")
 
     shankara_one_intro, shankara_one_verses, _ = _gita_shankara_chapter(1)
     _, shankara_thirteen_verses, _ = _gita_shankara_chapter(13)
@@ -789,20 +814,27 @@ def main() -> None:
             page = Page(page_html)
             contents_position = page_html.find('id="contents"')
             text_position = page_html.find('class="library-template-targets"')
-            if contents_position < 0 or text_position < 0 or contents_position > text_position:
+            gita_sanskrit_contents_only = work_id == "bhagavad-gita" and kind == "sanskrit"
+            if contents_position < 0 or (
+                gita_sanskrit_contents_only and text_position >= 0
+            ) or (
+                not gita_sanskrit_contents_only
+                and (text_position < 0 or contents_position > text_position)
+            ):
                 errors.append(f"{work_id}/{kind}: contents must appear before the text on the same page")
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
-            expected_units = outline_unit_count(outline)
+            expected_units = 0 if gita_sanskrit_contents_only else outline_unit_count(outline)
+            expected_links = outline_unit_count(outline)
             if kind == "english" and len(page.templates) != expected_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
             if kind == "sanskrit" and len(page.templates) != expected_units:
-                errors.append(f"{work_id}/{kind}: expected one full-text target per English contents entry ({expected_units}), found {len(page.templates)}")
+                errors.append(f"{work_id}/{kind}: expected {expected_units} text targets on this page, found {len(page.templates)}")
             if len(set(page.templates)) != len(page.templates):
                 errors.append(f"{work_id}/{kind}: duplicate unit IDs")
             if any("hp-panel" in classes for classes in page.template_classes):
                 errors.append(f"{work_id}/{kind}: template panels inherit shared visible-panel styling")
-            if len(page.unit_links) != expected_units:
-                errors.append(f"{work_id}/{kind}: expected {expected_units} blue unit links, found {len(page.unit_links)}")
+            if len(page.unit_links) != expected_links:
+                errors.append(f"{work_id}/{kind}: expected {expected_links} blue unit links, found {len(page.unit_links)}")
             linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
             if linked_targets != set(page.templates):
                 errors.append(f"{work_id}/{kind}: unit links do not exactly match template targets")
