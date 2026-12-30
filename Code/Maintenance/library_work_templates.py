@@ -718,6 +718,23 @@ def _gita_shankara_chapter(chapter: int) -> tuple[str, tuple[str, ...], tuple[tu
             roots[label] = verse_stanza(marker)
             root_ends[label] = marker.end()
 
+    opening_group: tuple[tuple[str, ...], str] | None = None
+    if chapter == 2 and "2.10" in root_ends:
+        next_chapter_marker = next(
+            (
+                marker for marker, verse_number, _ in occurrences
+                if verse_number == 11 and marker.start() > root_ends["2.10"]
+            ),
+            None,
+        )
+        if next_chapter_marker:
+            commentary = section[root_ends["2.10"]:next_chapter_marker.start()].strip()
+            if commentary:
+                opening_group = (
+                    tuple(f"2.{number}" for number in range(1, 11)),
+                    commentary,
+                )
+
     valid_labels = set(roots)
 
     def split_compound(value: str) -> tuple[str, ...]:
@@ -738,7 +755,7 @@ def _gita_shankara_chapter(chapter: int) -> tuple[str, tuple[str, ...], tuple[tu
         walk(0, ())
         return min(choices, key=lambda labels: (len(labels), labels)) if choices else ()
 
-    groups: list[tuple[tuple[str, ...], str]] = []
+    groups: list[tuple[tuple[str, ...], str]] = [opening_group] if opening_group else []
     seen_root_marker: set[str] = set()
     for marker, _verse, verse_text in occurrences:
         exact_label = f"{chapter}.{int(verse_text)}"
