@@ -7,12 +7,16 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlparse, unquote
 import json
+import os
 import sys
 import xml.etree.ElementTree as ET
+from site_seo import base_url_for
 
 ROOT = Path(__file__).resolve().parents[3]
 SITE = ROOT / "site"
-BASE = "https://hinduismlibrary.github.io/advaita/"
+BASE = base_url_for(os.environ.get("GITHUB_REPOSITORY", "hinduismlibrary/advaita")).rstrip("/") + "/"
+PROJECT_PATH = urlparse(BASE).path.rstrip("/")
+PROJECT_PREFIX = PROJECT_PATH + "/" if PROJECT_PATH else "/"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 
 
@@ -122,10 +126,10 @@ def main():
                 parsed = urlparse(urljoin(page_url, raw))
                 if parsed.netloc != urlparse(BASE).netloc:
                     continue
-                if not parsed.path.startswith("/advaita/"):
+                if not parsed.path.startswith(PROJECT_PREFIX):
                     errors.append(f"{relative}: link outside the project: {raw}")
                     continue
-                dest = SITE / unquote(parsed.path[len("/advaita/"):])
+                dest = SITE / unquote(parsed.path[len(PROJECT_PREFIX):])
                 if dest.is_dir():
                     dest = dest / "index.html"
                 checked_links += 1
@@ -162,7 +166,7 @@ def main():
             if edition_base + work + "/" not in urls or not target.is_file():
                 errors.append(f"{work}: indexable text edition missing")
                 continue
-            if f'/advaita/books/adi-shankaracharya/editions/{work}/' not in index:
+            if f'{PROJECT_PATH}/books/adi-shankaracharya/editions/{work}/' not in index:
                 errors.append(f"{work}: missing directory link")
             edition = target.read_text(encoding="utf-8")
             parsed = documents[target.resolve()]

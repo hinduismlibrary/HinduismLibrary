@@ -375,7 +375,9 @@ def rewrite_project_base(site: Path, repository: str) -> int:
             content = path.read_text(encoding="utf-8")
         except UnicodeDecodeError:
             continue
-        updated = content.replace("/advaita", replacement)
+        # Rewrite only the project-root path. A plain string replacement also
+        # corrupts unrelated slugs such as /advaita-makaranda.
+        updated = re.sub(r"/advaita(?=/|[?#]|[\"'\s<>)]|$)", lambda _match: replacement, content)
         if updated != content:
             path.write_text(updated, encoding="utf-8")
             changed_files += 1
