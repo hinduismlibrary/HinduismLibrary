@@ -385,10 +385,10 @@
         const prose = document.createElement("p");
         prose.className = "library-commentary-prose";
         const isBrahmaSutraChapterOne = document.body?.dataset?.workId === "brahma-sutras"
-          && /\\/sanskrit-with-shankara-bhashya\\/chapters\\/chapter-1\\/?$/.test(window.location.pathname);
+          && /\/sanskrit-with-shankara-bhashya\/chapters\/chapter-1\/?$/.test(window.location.pathname);
         prose.textContent = isBrahmaSutraChapterOne
           ? normalizeDandaPairs(cleanBrahmaSutraCommentaryProse(block.lines))
-          : normalizeDandaPairs(block.lines.join("\\n"));
+          : normalizeDandaPairs(block.lines.join("\n"));
         wrapper.append(prose);
       }
     }
