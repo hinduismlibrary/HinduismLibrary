@@ -535,6 +535,22 @@ def verify_gita_reader_rendering() -> list[str]:
     else:
         errors.append("Śaṅkara Gītā chapter 18 source data file is missing")
 
+    shankara_chapter_one_file = (
+        root / "sanskrit-with-shankara-bhashya" / "chapters" / "chapter-1" / "index.html"
+    )
+    if shankara_chapter_one_file.is_file():
+        chapter_one_html = shankara_chapter_one_file.read_text(encoding="utf-8")
+        if 'lang="sa-Deva">उपोद्घातः</h3>' not in chapter_one_html:
+            errors.append("Śaṅkara Gītā chapter 1 must display its sourced उपोद्घातः on the chapter page")
+        if "नारायणः परोऽव्यक्तादण्डमव्यक्तसम्भवम्" not in chapter_one_html:
+            errors.append("Śaṅkara Gītā chapter 1 must retain the sourced prefatory Sanskrit prose")
+        if chapter_one_html.count("library-gita-root-verse") != 47:
+            errors.append("Śaṅkara Gītā chapter 1 must display all 47 root verses")
+        if chapter_one_html.count("library-gita-bhashya") != 1:
+            errors.append("Śaṅkara Gītā chapter 1 must show its prefatory prose once, without invented verse bhāṣya")
+    else:
+        errors.append("Śaṅkara Gītā chapter 1 reader page is missing")
+
     shankara_route = _wikisource_manifest().get("routes", {}).get("bhagavad-gita/sanskrit-with-shankara-bhashya", {})
     shankara_chapter_18 = shankara_route.get("pages", {}).get("18", {})
     shankara_record = _wikisource_record(

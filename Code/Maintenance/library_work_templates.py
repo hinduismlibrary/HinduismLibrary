@@ -2073,13 +2073,18 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                     if not verses:
                         verses = _gita_chapter_verses(number)
                     blocks = _gita_grouped_commentary_html(verses, list(groups))
-                    # Śaṅkara's chapter-one prefatory discussion is not a verse bhāṣya.
-                    # Keep standalone chapter pages in the verse-then-commentary rhythm.
-                    if intro and chapter is None:
-                        blocks = _sanskrit_block(
-                            intro,
-                            class_name="library-sanskrit-text library-gita-bhashya",
-                        ) + blocks
+                    # Chapter 1 has Śaṅkara's prefatory prose but no verse-by-verse
+                    # bhāṣya in this witness. Keep that source text on the Chapter 1
+                    # reader as well as on the continuous edition page.
+                    if intro:
+                        introduction = (
+                            '<h3 class="library-gita-chapter-title" lang="sa-Deva">उपोद्घातः</h3>'
+                            + _sanskrit_block(
+                                intro,
+                                class_name="library-sanskrit-text library-gita-bhashya",
+                            )
+                        )
+                        blocks = introduction + blocks
                 heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 if blocks:
                     rendered.append(heading + blocks)
