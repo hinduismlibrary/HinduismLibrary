@@ -97,6 +97,16 @@
       .replace(/(?:[ \t]*॥){2,}[ \t]*/g, "॥ ");
   }
 
+  function cleanBrahmaSutraCommentaryProse(lines) {
+    return String((Array.isArray(lines) ? lines : []).map(line => String(line || "").trim()).filter(Boolean).join(" "))
+      .replace(/\\s*\\/\\/\\s*/g, " ॥ ")
+      .replace(/\\s*\\/\\s*/g, "। ")
+      .replace(/\\s+/g, " ")
+      .replace(/\\s+([।॥])/g, "$1")
+      .replace(/([।॥])(?=\\S)/g, "$1 ")
+      .trim();
+  }
+
   function cleanRenderedSanskrit(body) {
     const digits = "०१२३४५६७८९";
     return String(body?.innerText || body?.textContent || "")
@@ -363,7 +373,11 @@
       } else {
         const prose = document.createElement("p");
         prose.className = "library-commentary-prose";
-        prose.textContent = normalizeDandaPairs(block.lines.join("\n"));
+        const isBrahmaSutraChapterOne = document.body?.dataset?.workId === "brahma-sutras"
+          && /\\/sanskrit-with-shankara-bhashya\\/chapters\\/chapter-1\\/?$/.test(window.location.pathname);
+        prose.textContent = isBrahmaSutraChapterOne
+          ? normalizeDandaPairs(cleanBrahmaSutraCommentaryProse(block.lines))
+          : normalizeDandaPairs(block.lines.join("\\n"));
         wrapper.append(prose);
       }
     }
