@@ -88,6 +88,9 @@ def assert_site_palette(page, *, allow_sanskrit: bool = False) -> None:
 def run() -> None:
     with tempfile.TemporaryDirectory() as directory:
         public = Path(directory)
+        advaita_mount = public / "advaita"
+        if BASE_PATH != "/advaita":
+            advaita_mount.symlink_to(SITE, target_is_directory=True)
         if BASE_PATH:
             mount = public / BASE_PATH.lstrip("/")
             mount.parent.mkdir(parents=True, exist_ok=True)
@@ -323,8 +326,35 @@ def run() -> None:
                 page.goto(base + "pages/library-work/brahma-purana/english-translation/", wait_until="domcontentloaded")
                 purana_links = page.locator("a.library-unit-link")
                 assert purana_links.count() == 131
-                assert purana_links.first.inner_text() == "Chapter 1 - On the Origin of Devas and Asuras"
+                assert purana_links.first.inner_text() == "Chapter 1 - On the First Creation (Ādisargavarṇanam)"
                 assert purana_links.last.inner_text() == "Chapter 138 - In praise of the (Brahmā-) Purāṇa"
+                chapter_one_href = purana_links.first.get_attribute("href")
+                assert chapter_one_href.endswith("/pages/library-work/brahma-purana/chapter-1/")
+                purana_links.first.click()
+                assert page.locator(".library-brahma-verse[data-verse-number='1.1']").is_visible()
+                assert page.locator(".library-brahma-verse[data-verse-number='1.56']").count() == 1
+                assert page.locator('.library-brahma-verse[data-verse-number^="1."]').count() == 56
+                assert page.locator(".library-brahma-speaker-unit").count() == 2
+                assert page.locator(".library-brahma-word-for-word").count() == 61
+                first_gloss = page.locator(".library-brahma-verse[data-verse-number='1.1'] .library-brahma-word-for-word")
+                first_gloss.locator("summary").click()
+                assert first_gloss.locator(".library-brahma-gloss-list li").count() == 22
+                assert "Wisdomlib" in page.locator(".library-brahma-source-notes").inner_text()
+                page.screenshot(path=str(OUT / "brahma-purana-chapter-one.png"))
+                brahma_desktop = page.evaluate("""() => ({
+                    width: document.documentElement.scrollWidth,
+                    viewport: innerWidth,
+                    verseWidth: document.querySelector('.library-brahma-verse').getBoundingClientRect().width,
+                    font: getComputedStyle(document.querySelector('.library-brahma-deva')).fontFamily
+                })""")
+                assert brahma_desktop["width"] <= brahma_desktop["viewport"] + 2, brahma_desktop
+                assert brahma_desktop["verseWidth"] > 500, brahma_desktop
+                assert "Noto Serif Devanagari" in brahma_desktop["font"], brahma_desktop
+                page.set_viewport_size({"width": 390, "height": 844})
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Brahma Purāṇa chapter 1 overflows horizontally on mobile"
+                assert page.locator(".library-brahma-word-for-word > summary").first.is_visible()
+                assert page.locator(".library-brahma-gloss-list").evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 1
+                report["brahma_purana_chapter_one"] = {"verses": 56, "aligned_units": 61, "desktop_overflow": False, "mobile_overflow": False, "word_for_word": "opens"}
                 report["puranic_navigation"] = {"Brahma Purāṇa named source pages": 131}
 
                 page.set_viewport_size({"width": 390, "height": 844})
