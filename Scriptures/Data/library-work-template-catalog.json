@@ -2326,6 +2326,22 @@
           "sanskritTitleDeva": "सुबोधिनी"
         },
         {
+          "id": "dhanapati",
+          "author": "Dhanapati",
+          "work": "Vyākhyā",
+          "source": "https://sa.wikisource.org/wiki/भगवद्गीता",
+          "status": "chapter-wise Wikisource commentary transcription",
+          "sanskritTitleDeva": "धनपतिव्याख्या"
+        },
+        {
+          "id": "madhusudana",
+          "author": "Madhusūdana Sarasvatī",
+          "work": "Gūḍhārthadīpikā",
+          "source": "https://sa.wikisource.org/wiki/भगवद्गीता",
+          "status": "chapter-wise Wikisource commentary transcription",
+          "sanskritTitleDeva": "गूढार्थदीपिका"
+        },
+        {
           "id": "shankara",
           "author": "Śaṅkara",
           "work": "Gītābhāṣya",
@@ -3163,7 +3179,7 @@
       "sanskritTitleDeva": "ऐतरेयोपनिषत्",
       "homepageHref": "https://en.wikipedia.org/wiki/Aitareya_Upanishad",
       "outline": {
-        "status": "edition-outline-needs-review",
+        "status": "edition-sourced",
         "divisions": [
           {
             "id": "contents",
@@ -3187,13 +3203,22 @@
         ],
         "sources": [
           {
-            "name": "Aitareya Upaniṣad structure, Hume 1921 selection",
-            "url": "https://archive.org/details/in.ernet.dli.2015.536563",
-            "locator": "3 Adhyāya divisions; no complete Sanskrit edition-specific TOC verified"
+            "name": "Sanskrit Wikisource, ऐतरेयोपनिषद्",
+            "url": "https://sa.wikisource.org/wiki/ऐतरेयोपनिषद्",
+            "locator": "Three adhyāyas"
           }
         ]
       },
-      "commentaries": [],
+      "commentaries": [
+        {
+          "id": "shankara",
+          "author": "Śaṅkara",
+          "work": "Bhāṣya",
+          "source": "https://sa.wikisource.org/wiki/ऐतरेयोपनिषद्भाष्यम्",
+          "status": "full Wikisource transcription",
+          "sanskritTitleDeva": "ऐतरेयोपनिषद्भाष्यम्"
+        }
+      ],
       "existingEditions": []
     },
     {

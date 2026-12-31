@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "source": "Sanskrit Wikisource",
+  "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
+  "sourcePageRevisionIds": {
+    "aitareya-upanisad/sanskrit-text": 230282,
+    "aitareya-upanisad/sanskrit-with-shankara-bhashya": 119144
+  },
+  "routes": {
+    "aitareya-upanisad/sanskrit-text": {
+      "source": "Sanskrit Wikisource",
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/aitareya-chapter-1.txt",
+          "title": "ऐतरेयोपनिषद्/अध्यायः १",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%90%E0%A4%A4%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=230282",
+          "revisionId": 230282,
+          "sourceTimestamp": "2020-04-13T10:44:13Z",
+          "sourcePageSha256": "56aec0608a2cf2547e84e89267109318c9a0ed707220d21e87e4c1132b177f24",
+          "sha256": "583846a03b566e01e88b3e736ea252f09dfa2663db0467ffcfc302a8c899e509",
+          "coverage": "अध्यायः १"
+        },
+        "2": {
+          "file": "WikisourceSanskrit/aitareya-chapter-2.txt",
+          "title": "ऐतरेयोपनिषद्/अध्यायः २",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%90%E0%A4%A4%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=230282",
+          "revisionId": 230282,
+          "sourceTimestamp": "2020-04-13T10:44:13Z",
+          "sourcePageSha256": "56aec0608a2cf2547e84e89267109318c9a0ed707220d21e87e4c1132b177f24",
+          "sha256": "c0cda282909abefb949e55c5cfe225c0f5a73e0ec2033c067dc8c9200b6d39a0",
+          "coverage": "अध्यायः २"
+        },
+        "3": {
+          "file": "WikisourceSanskrit/aitareya-chapter-3.txt",
+          "title": "ऐतरेयोपनिषद्/अध्यायः ३",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%90%E0%A4%A4%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=230282",
+          "revisionId": 230282,
+          "sourceTimestamp": "2020-04-13T10:44:13Z",
+          "sourcePageSha256": "56aec0608a2cf2547e84e89267109318c9a0ed707220d21e87e4c1132b177f24",
+          "sha256": "231a948323a3c5dec76c7e79c04b3156a469b645b7602d06a255dcca1b37a5f9",
+          "coverage": "अध्यायः ३"
+        }
+      }
+    },
+    "aitareya-upanisad/sanskrit-with-shankara-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/aitareya-shankara-chapter-1.txt",
+          "title": "ऐतरेयोपनिषद्भाष्यम्/अध्यायः १",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%90%E0%A4%A4%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=119144",
+          "revisionId": 119144,
+          "sourceTimestamp": "2017-09-03T17:01:28Z",
+          "sourcePageSha256": "054b771df87d70c6a9230e72a148877a3fbc265529e8487a12849f127c3b7abc",
+          "sha256": "f995a61adc82a4a5f70bac27b1cd7edde5442d9fadf87911ce8729e9df739653",
+          "coverage": "अध्यायः १"
+        },
+        "2": {
+          "file": "WikisourceSanskrit/aitareya-shankara-chapter-2.txt",
+          "title": "ऐतरेयोपनिषद्भाष्यम्/अध्यायः २",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%90%E0%A4%A4%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=119144",
+          "revisionId": 119144,
+          "sourceTimestamp": "2017-09-03T17:01:28Z",
+          "sourcePageSha256": "054b771df87d70c6a9230e72a148877a3fbc265529e8487a12849f127c3b7abc",
+          "sha256": "6bb1139ecd09d7c7bda1e9658b5ca75105a39a126820e90ef7d3885489261b94",
+          "coverage": "अध्यायः २"
+        },
+        "3": {
+          "file": "WikisourceSanskrit/aitareya-shankara-chapter-3.txt",
+          "title": "ऐतरेयोपनिषद्भाष्यम्/अध्यायः ३",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%90%E0%A4%A4%E0%A4%B0%E0%A5%87%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=119144",
+          "revisionId": 119144,
+          "sourceTimestamp": "2017-09-03T17:01:28Z",
+          "sourcePageSha256": "054b771df87d70c6a9230e72a148877a3fbc265529e8487a12849f127c3b7abc",
+          "sha256": "c798e8d689aed62902f37544592939fdd134f84ca4f284ce781a25c029292ea2",
+          "coverage": "अध्यायः ३"
+        }
+      }
+    }
+  }
+}

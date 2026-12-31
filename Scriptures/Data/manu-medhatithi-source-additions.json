@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "work": "Mānava-dharmaśāstra with Medhātithi's Manubhāṣya",
+  "sourceEdition": "Patrick Olivelle's searchable electronic edition; each source-file header's update date is recorded below.",
+  "sourceRepository": "https://github.com/con-jo-ry/ilx_skt_training",
+  "sourceCommit": "1ea2afd55e0e7a502140c413dfa376479d2808b0",
+  "attribution": "Patrick Olivelle, transcribed and edited, Searchable Electronic Edition of the Manubhāṣya commentary of Medhātithi on the Mānava-dharmaśāstra, South Asia Institute, University of Texas at Austin, last updated May 2021. Licensed CC BY 4.0. The Devanāgarī reader text is a mechanical transliteration of the pinned IAST source.",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "transcriptionMethod": "Mechanical IAST-to-Devanāgarī transliteration through library_work_templates._iast_to_devanagari; no translation or reconstruction.",
+  "readerPolicy": {
+    "citations": "Parenthetical bibliographic citation locators are preserved verbatim in Latin as identifiers, not Sanskrit prose.",
+    "footnoteMarkers": "Inline numeric editorial variant-note markers are omitted from reader text; source snapshots retain all apparatus.",
+    "chapter3": "The English editorial insertion about absent Medhātithi commentary is kept in source metadata; the Sanskrit Vulgate-only verses and their V-prefixed source markers are retained."
+  },
+  "knownSourceLimitations": [
+    "Olivelle's source preface reports that the available Medhātithi manuscripts are corrupt, especially in chapters VIII and IX and at the end of chapter XII; this import preserves the electronic edition and does not fill or emend those places.",
+    "Chapter 3's English source note says commentary is absent for verses 3.57–3.66. The source prints V3.57–V3.65, then unprefixed 3.66, and resumes at 3.57 / V3.67; those labels are preserved as printed."
+  ],
+  "coverage": {
+    "chapterCount": 12,
+    "chapterOrder": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "chapters": {
+      "1": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-01.txt",
+        "readerSha256": "d5b3d7a10bdeaa7551ebe4f5be3735e760fb76967878aad7f002ba50b1e93ada",
+        "sourceTextIastSha256": "3d417262e7299e0f213db89cefe8ece5131de2d9097dd6e691f44df86c975cc2",
+        "charactersDevanagari": 87509,
+        "citationLocatorCount": 80,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/21_Medhātithi on Mānava-dharmaśāstra-Chapter One.txt",
+            "originalFilename": "21_Medhātithi on Mānava-dharmaśāstra-Chapter One.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/21_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20One.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/21_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20One.txt",
+            "sha256": "2b6db1dbd06525b4dae4eefbb449cc58f35eb47693e1d6739c16770970ea395b",
+            "sourceTimestamp": "May 2021",
+            "bytes": 152578,
+            "chapter": 1,
+            "sourceAnchorRange": "1.1–1.119"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "2": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-02.txt",
+        "readerSha256": "35f794a1894641a4e0cd98f58c515be29ecb9b6997272ca2603bfd62b91871be",
+        "sourceTextIastSha256": "5bceda545acac8909025c0ad0015faa46390543b49ae864852464edf3e7004ba",
+        "charactersDevanagari": 257280,
+        "citationLocatorCount": 316,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/22_Medhātithi on Mānava-dharmaśāstra-Chapter Two.txt",
+            "originalFilename": "22_Medhātithi on Mānava-dharmaśāstra-Chapter Two.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/22_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Two.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/22_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Two.txt",
+            "sha256": "38793f274eee95a376fd68c4e8b103ecbb297da6a87131f8b8b17db35fb0bd01",
+            "sourceTimestamp": "May 2021",
+            "bytes": 435554,
+            "chapter": 2,
+            "sourceAnchorRange": "2.1–2.249"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "3": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-03.txt",
+        "readerSha256": "067c507464e75f404122010ec7e75b609efe69d0566f8e61824de5cd657dca25",
+        "sourceTextIastSha256": "075a4b4954be4eccb16f9b58a38b556f5f5ed43d8ce2dc446169ce8c79864fb1",
+        "charactersDevanagari": 203785,
+        "citationLocatorCount": 222,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/23_Medhātithi on Mānava-dharmaśāstra-Chapter Three.txt",
+            "originalFilename": "23_Medhātithi on Mānava-dharmaśāstra-Chapter Three.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/23_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Three.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/23_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Three.txt",
+            "sha256": "daeaaffa375934b728322ba3c6ce8278cf5612f5e3bc591c3087c4d841cb6a61",
+            "sourceTimestamp": "May 2021",
+            "bytes": 349876,
+            "chapter": 3,
+            "medhatithiAnchors": "3.1–3.276",
+            "additionalVulgateOnlyAnchors": "V3.57–V3.65",
+            "note": "The source note says commentary is absent for verses 3.57–3.66. It prints V3.57–V3.65, then an unprefixed 3.66, and resumes at 3.57 / V3.67; these source markers are retained without reindexing."
+          }
+        ],
+        "editorialNotesOmittedFromReader": [
+          "[SEE NOTE 121. The following verses are omitted in Medhātithi. For convenient reference to the standared numbering, both Medhātithi’s numbers and the Vulgate’s are given, the latter with a V preceding]"
+        ],
+        "editorialNotePolicy": "English editorial insertions are recorded here, not rendered as Sanskrit. Chapter 3's V-prefixed and unprefixed verse labels are retained as printed."
+      },
+      "4": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-04.txt",
+        "readerSha256": "e25756455324cc3dfa52c11590fbc717dbcbd983aead41270488446ac13bbc35",
+        "sourceTextIastSha256": "5659d42c2cd37ac9073967dc75288ccaa740a6709969a19331087df92428693f",
+        "charactersDevanagari": 131683,
+        "citationLocatorCount": 141,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/24_Medhātithi on Mānava-dharmaśāstra-Chapter Four.txt",
+            "originalFilename": "24_Medhātithi on Mānava-dharmaśāstra-Chapter Four.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/24_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Four.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/24_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Four.txt",
+            "sha256": "5f10c75d3309c0ce1f49d3fbb03b9407f9430c758a42138854e7efb09d834301",
+            "sourceTimestamp": "18 May 2020",
+            "bytes": 231653,
+            "chapter": 4,
+            "sourceAnchorRange": "4.1–4.260"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "5": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-05.txt",
+        "readerSha256": "9de23f1a780dc1fa6ddec1947c25fda730507eb97f3e23bfc3bdae0e85730e37",
+        "sourceTextIastSha256": "d980e57d327666cbe1b36b39217facdf5098978f8aba254cd6b1be0691bc0a4a",
+        "charactersDevanagari": 125518,
+        "citationLocatorCount": 180,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/25_Medhātithi on Mānava-dharmaśāstra-Chapter Five.txt",
+            "originalFilename": "25_Medhātithi on Mānava-dharmaśāstra-Chapter Five.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/25_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Five.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/25_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Five.txt",
+            "sha256": "2c738f2d8629ce39fbe06dce187c510b4f56189620ad8ba9ef7680d3c0153b9f",
+            "sourceTimestamp": "May 2021",
+            "bytes": 211184,
+            "chapter": 5,
+            "sourceAnchorRange": "5.1–5.167"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "6": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-06.txt",
+        "readerSha256": "7ed3228ff246ddd946d30e3fd792163bfc21c267ab4eb534b44d734676c411cd",
+        "sourceTextIastSha256": "ae624691675304a3e98f79d6b6ea862149ae4e9e6d4827a5afbc0194703ccf8c",
+        "charactersDevanagari": 56554,
+        "citationLocatorCount": 66,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/26_Medhātithi on Mānava-dharmaśāstra-Chapter Six.txt",
+            "originalFilename": "26_Medhātithi on Mānava-dharmaśāstra-Chapter Six.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/26_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Six.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/26_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Six.txt",
+            "sha256": "30c0b58860698346ecdcff038a061728b1c4d02aa233387834ad760df8416e88",
+            "sourceTimestamp": "May 2021",
+            "bytes": 92573,
+            "chapter": 6,
+            "sourceAnchorRange": "6.1–6.97"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "7": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-07.txt",
+        "readerSha256": "073950b8c805d38ec1f6f296a20469098e85a23c8008441b626a2ec58e4dcddd",
+        "sourceTextIastSha256": "4cf8c2cdc438ae398a9622a87b26995175dd29db0c307b78e506e2e611ccb699",
+        "charactersDevanagari": 100512,
+        "citationLocatorCount": 41,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/27_Medhātithi on Mānava-dharmaśāstra-Chapter Seven.txt",
+            "originalFilename": "27_Medhātithi on Mānava-dharmaśāstra-Chapter Seven.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/27_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Seven.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/27_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Seven.txt",
+            "sha256": "2b97618df84e5b32b1fd68b6cb3b692223eef3f78c667d4847f3153c68ac5ea2",
+            "sourceTimestamp": "May 2021",
+            "bytes": 181721,
+            "chapter": 7,
+            "sourceAnchorRange": "7.1–7.226"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "8": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-08.txt",
+        "readerSha256": "752276b0d35677724fba8f7e8b74e13d9587bd8cb6ba7ce3616aedebafc0401c",
+        "sourceTextIastSha256": "509e13b13417108f2a9c0727585e6703f3d922d1aa4206ec75c1467f4da5c0d4",
+        "charactersDevanagari": 293270,
+        "citationLocatorCount": 298,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/28_Part 1,.txt",
+            "originalFilename": "28_Part 1,.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/28_Part%201%2C.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/28_Part%201%2C.txt",
+            "sha256": "138c76b69a1461c32a6695aff510ed32b0dada9b690de18d9368ae5c36450789",
+            "sourceTimestamp": "May 2021",
+            "bytes": 148300,
+            "chapter": 8,
+            "part": [
+              1,
+              100
+            ],
+            "range": "8.1–8.100"
+          },
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/29_Part 2.txt",
+            "originalFilename": "29_Part 2.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/29_Part%202.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/29_Part%202.txt",
+            "sha256": "788cb62b505afaaf6342e4d0a37a5927b1b58c2e6dbf3a3268baaa06995bb4e4",
+            "sourceTimestamp": "May 2021",
+            "bytes": 169781,
+            "chapter": 8,
+            "part": [
+              101,
+              200
+            ],
+            "range": "8.101–8.200"
+          },
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/30_Part 3.txt",
+            "originalFilename": "30_Part 3.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/30_Part%203.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/30_Part%203.txt",
+            "sha256": "3180ced791659edc65aa756a52ba0bee0a1f9399c6aa9bd44cd7ba5a7c3e9d7e",
+            "sourceTimestamp": "May 2021",
+            "bytes": 108796,
+            "chapter": 8,
+            "part": [
+              201,
+              310
+            ],
+            "range": "8.201–8.310"
+          },
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/31_Part 4.txt",
+            "originalFilename": "31_Part 4.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/31_Part%204.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/31_Part%204.txt",
+            "sha256": "b0cee506bde13636c4551b02eba8adba0c7bd9930a95103228ab01f4088fb311",
+            "sourceTimestamp": "May 2021",
+            "bytes": 117837,
+            "chapter": 8,
+            "part": [
+              311,
+              420
+            ],
+            "range": "8.311–8.420"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "9": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-09.txt",
+        "readerSha256": "43193a9c89cc0e764917f2a681852bd81b314c38d2ddd0b811e12e039f1dc98b",
+        "sourceTextIastSha256": "8947ca1a0c6784162228384ac82b2edb705ed1753291ec1185375051914fb093",
+        "charactersDevanagari": 132841,
+        "citationLocatorCount": 173,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/32_Medhātithi on Mānava-dharmaśāstra-Chapter Nine.txt",
+            "originalFilename": "32_Medhātithi on Mānava-dharmaśāstra-Chapter Nine.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/32_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Nine.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/32_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Nine.txt",
+            "sha256": "fe7de71d697118aed9cc3f246b45fa26b3293d0621241b4a906dad24bc227bc0",
+            "sourceTimestamp": "May 2021",
+            "bytes": 250019,
+            "chapter": 9,
+            "sourceAnchorRange": "9.1–9.336"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [
+          "[the commentary on this verse is corrupt, and editors are often guessing at the meaning]"
+        ],
+        "editorialNotePolicy": "English editorial insertions are recorded here, not rendered as Sanskrit. Chapter 3's V-prefixed and unprefixed verse labels are retained as printed."
+      },
+      "10": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-10.txt",
+        "readerSha256": "ce48f4dfcda26a5ce9bf400c88a3ced75967f5aaffb61295ccfee147b0940bd5",
+        "sourceTextIastSha256": "246ebfb4ce50c72a0a267b919312295abb27cc75b20bf77791cdc95eebc594b6",
+        "charactersDevanagari": 58359,
+        "citationLocatorCount": 79,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/33_Medhātithi on Mānava-dharmaśāstra-Chapter Ten.txt",
+            "originalFilename": "33_Medhātithi on Mānava-dharmaśāstra-Chapter Ten.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/33_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Ten.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/33_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Ten.txt",
+            "sha256": "55d6ac630d80de417002da44527b7ea34bbcdb8f8ae1639eca41603e549758ad",
+            "sourceTimestamp": "May 2021",
+            "bytes": 102951,
+            "chapter": 10,
+            "sourceAnchorRange": "10.1–10.155"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "11": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-11.txt",
+        "readerSha256": "105ac1c24279b1b5145a7f1b07ce34495c99365b11bd192d9c5dd0ec5660db09",
+        "sourceTextIastSha256": "7502ab1ecad55ba650ce5e1c1c2414bfc64b6c858ea9519479016017ccbb2f4f",
+        "charactersDevanagari": 120405,
+        "citationLocatorCount": 182,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/34_Medhātithi on Mānava-dharmaśāstra-Chapter Eleven.txt",
+            "originalFilename": "34_Medhātithi on Mānava-dharmaśāstra-Chapter Eleven.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/34_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Eleven.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/34_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Eleven.txt",
+            "sha256": "d16e89badaca3e01057ae3443cbcde62f1c761d360c4c7f39e732fc252f64adf",
+            "sourceTimestamp": "May 2021",
+            "bytes": 206959,
+            "chapter": 11,
+            "sourceAnchorRange": "11.1–11.265"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      },
+      "12": {
+        "readerFile": "Scriptures/Data/MedhatithiOlivelle/deva/chapter-12.txt",
+        "readerSha256": "fd3005fc08b8a64723c1f3f25a404b49bf10b759b3975f3e9afb623024553f40",
+        "sourceTextIastSha256": "bcd435f85ea79b53f504408ac62e4184cd797872309c34e6dfdc4605b3362740",
+        "charactersDevanagari": 61791,
+        "citationLocatorCount": 73,
+        "sourceFiles": [
+          {
+            "filename": "Scriptures/Data/MedhatithiOlivelle/source/35_Medhātithi on Mānava-dharmaśāstra-Chapter Twelve.txt",
+            "originalFilename": "35_Medhātithi on Mānava-dharmaśāstra-Chapter Twelve.txt",
+            "rawUrl": "https://raw.githubusercontent.com/con-jo-ry/ilx_skt_training/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/35_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Twelve.txt",
+            "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/35_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Twelve.txt",
+            "sha256": "e1f82d0cf0c53cfbb19dcd06fc09f18e2d1e84aae5cefc5913951f5e590ad3eb",
+            "sourceTimestamp": "May 2021",
+            "bytes": 116779,
+            "chapter": 12,
+            "sourceAnchorRange": "12.1–12.126"
+          }
+        ],
+        "editorialNotesOmittedFromReader": [],
+        "editorialNotePolicy": null
+      }
+    }
+  },
+  "sourceHashes": {
+    "21_Medhātithi on Mānava-dharmaśāstra-Chapter One.txt": "2b6db1dbd06525b4dae4eefbb449cc58f35eb47693e1d6739c16770970ea395b",
+    "22_Medhātithi on Mānava-dharmaśāstra-Chapter Two.txt": "38793f274eee95a376fd68c4e8b103ecbb297da6a87131f8b8b17db35fb0bd01",
+    "23_Medhātithi on Mānava-dharmaśāstra-Chapter Three.txt": "daeaaffa375934b728322ba3c6ce8278cf5612f5e3bc591c3087c4d841cb6a61",
+    "24_Medhātithi on Mānava-dharmaśāstra-Chapter Four.txt": "5f10c75d3309c0ce1f49d3fbb03b9407f9430c758a42138854e7efb09d834301",
+    "25_Medhātithi on Mānava-dharmaśāstra-Chapter Five.txt": "2c738f2d8629ce39fbe06dce187c510b4f56189620ad8ba9ef7680d3c0153b9f",
+    "26_Medhātithi on Mānava-dharmaśāstra-Chapter Six.txt": "30c0b58860698346ecdcff038a061728b1c4d02aa233387834ad760df8416e88",
+    "27_Medhātithi on Mānava-dharmaśāstra-Chapter Seven.txt": "2b97618df84e5b32b1fd68b6cb3b692223eef3f78c667d4847f3153c68ac5ea2",
+    "28_Part 1,.txt": "138c76b69a1461c32a6695aff510ed32b0dada9b690de18d9368ae5c36450789",
+    "29_Part 2.txt": "788cb62b505afaaf6342e4d0a37a5927b1b58c2e6dbf3a3268baaa06995bb4e4",
+    "30_Part 3.txt": "3180ced791659edc65aa756a52ba0bee0a1f9399c6aa9bd44cd7ba5a7c3e9d7e",
+    "31_Part 4.txt": "b0cee506bde13636c4551b02eba8adba0c7bd9930a95103228ab01f4088fb311",
+    "32_Medhātithi on Mānava-dharmaśāstra-Chapter Nine.txt": "fe7de71d697118aed9cc3f246b45fa26b3293d0621241b4a906dad24bc227bc0",
+    "33_Medhātithi on Mānava-dharmaśāstra-Chapter Ten.txt": "55d6ac630d80de417002da44527b7ea34bbcdb8f8ae1639eca41603e549758ad",
+    "34_Medhātithi on Mānava-dharmaśāstra-Chapter Eleven.txt": "d16e89badaca3e01057ae3443cbcde62f1c761d360c4c7f39e732fc252f64adf",
+    "35_Medhātithi on Mānava-dharmaśāstra-Chapter Twelve.txt": "e1f82d0cf0c53cfbb19dcd06fc09f18e2d1e84aae5cefc5913951f5e590ad3eb"
+  }
+}

@@ -614,6 +614,200 @@ def verify_brahma_chapter_one() -> list[str]:
         errors.append("Brahma Purāṇa pinned chapter 1 source inventory changed from 56 numbered verses")
     return errors
 
+
+def verify_upanishad_source_mappings() -> list[str]:
+    """Check distinct, pinned Upaniṣad chapter files instead of repeated first units."""
+    errors: list[str] = []
+    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    works = {work["id"]: work for work in catalog.get("works", [])}
+    manifest = _wikisource_manifest().get("routes", {})
+
+    aitareya = works.get("aitareya-upanisad", {})
+    aitareya_commentary_ids = {item.get("id") for item in aitareya.get("commentaries", [])}
+    if "shankara" not in aitareya_commentary_ids:
+        errors.append("Aitareya Upaniṣad is missing its pinned Śaṅkara-bhāṣya edition")
+    for edition_id in ("sanskrit-text", "sanskrit-with-shankara-bhashya"):
+        route_id = f"aitareya-upanisad/{edition_id}"
+        route = manifest.get(route_id, {})
+        pages = route.get("pages", {})
+        records = [pages.get(str(chapter), {}) for chapter in range(1, 4)]
+        files = [str(record.get("file", "")) for record in records]
+        if len(set(files)) != 3 or any(not file for file in files):
+            errors.append(f"{route_id} must map its three adhyāyas to three distinct source files")
+            continue
+        for chapter, record in enumerate(records, 1):
+            source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+            if not source_path.is_file():
+                errors.append(f"{route_id} chapter {chapter} source file is missing")
+                continue
+            if hashlib.sha256(source_path.read_bytes()).hexdigest() != record.get("sha256"):
+                errors.append(f"{route_id} chapter {chapter} source hash does not match its pinned record")
+        for chapter, expected_file in enumerate(files, 1):
+            reader = route_file(
+                f"/advaita/pages/library-work/aitareya-upanisad/{edition_id}/chapters/chapter-{chapter}/"
+            )
+            emitted = (
+                re.findall(r'data-source-file="([^"]+)"', reader.read_text(encoding="utf-8"))
+                if reader.is_file() else []
+            )
+            if emitted != [expected_file]:
+                errors.append(f"{route_id} chapter {chapter} reader does not emit its exact pinned source file")
+
+    for edition_id in ("sanskrit-text", "sanskrit-with-shankara-bhashya"):
+        route_id = f"katha-upanisad/{edition_id}"
+        route = manifest.get(route_id, {})
+        pages = route.get("pages", {})
+        for chapter in (1, 2):
+            expected = [str((pages.get(f"{chapter}.{valli}") or {}).get("file", "")) for valli in (1, 2, 3)]
+            reader = route_file(
+                f"/advaita/pages/library-work/katha-upanisad/{edition_id}/chapters/chapter-{chapter}/"
+            )
+            if not reader.is_file():
+                errors.append(f"{route_id} Adhyāya {chapter} reader is missing")
+                continue
+            emitted = re.findall(r'data-source-file="([^"]+)"', reader.read_text(encoding="utf-8"))
+            if len(set(expected)) != 3 or emitted != expected:
+                errors.append(
+                    f"{route_id} Adhyāya {chapter} must map Vallīs 1–3 to their three distinct source files"
+                )
+
+    sveta_pages = manifest.get("svetasvatara-upanisad/sanskrit-text", {}).get("pages", {})
+    for chapter in range(1, 7):
+        reader = route_file(
+            f"/advaita/pages/library-work/svetasvatara-upanisad/sanskrit-text/chapters/chapter-{chapter}/"
+        )
+        expected = str((sveta_pages.get(str(chapter)) or {}).get("file", ""))
+        emitted = (
+            re.findall(r'data-source-file="([^"]+)"', reader.read_text(encoding="utf-8"))
+            if reader.is_file() else []
+        )
+        if not expected or emitted != [expected]:
+            errors.append(f"Śvetāśvatara Upaniṣad chapter {chapter} does not map to its pinned source file")
+
+    for edition_id in ("sanskrit-text", "sanskrit-with-shankara-bhashya"):
+        route_id = f"mundaka-upanisad/{edition_id}"
+        route = manifest.get(route_id, {})
+        default = route.get("default", {})
+        for chapter in (1, 2, 3):
+            reader = route_file(
+                f"/advaita/pages/library-work/mundaka-upanisad/{edition_id}/chapters/chapter-{chapter}/"
+            )
+            if not reader.is_file():
+                errors.append(f"{route_id} Muṇḍaka {chapter} reader is missing")
+                continue
+            source = reader.read_text(encoding="utf-8")
+            files = re.findall(r'data-source-file="([^"]+)"', source)
+            keys = re.findall(r'data-source-section-key="([^"]+)"', source)
+            expected_keys = [f"{chapter}.1", f"{chapter}.2"]
+            if files != [str(default.get("file", ""))] * 2 or keys != expected_keys:
+                errors.append(
+                    f"{route_id} Muṇḍaka {chapter} must load Khaṇḍas 1 and 2 from the matching source sections"
+                )
+
+    prasna_mula = manifest.get("prasna-upanisad/sanskrit-text", {}).get("pages", {})
+    prasna_bhashya = manifest.get("prasna-upanisad/sanskrit-with-shankara-bhashya", {})
+    prasna_default = prasna_bhashya.get("default", {})
+    for question in range(1, 7):
+        root_reader = route_file(
+            f"/advaita/pages/library-work/prasna-upanisad/sanskrit-text/chapters/chapter-{question}/"
+        )
+        bhashya_reader = route_file(
+            f"/advaita/pages/library-work/prasna-upanisad/sanskrit-with-shankara-bhashya/chapters/chapter-{question}/"
+        )
+        if not root_reader.is_file() or not bhashya_reader.is_file():
+            errors.append(f"Praśna Upaniṣad question {question} reader is missing")
+            continue
+        root_sources = re.findall(
+            r'data-source-file="([^"]+)"', root_reader.read_text(encoding="utf-8")
+        )
+        bhashya = bhashya_reader.read_text(encoding="utf-8")
+        bhashya_sources = re.findall(r'data-source-file="([^"]+)"', bhashya)
+        bhashya_keys = re.findall(r'data-source-section-key="([^"]+)"', bhashya)
+        expected_root = str((prasna_mula.get(str(question)) or {}).get("file", ""))
+        if root_sources != [expected_root]:
+            errors.append(f"Praśna Upaniṣad mūla question {question} does not map to its pinned source file")
+        if (
+            bhashya_sources != [str(prasna_default.get("file", ""))]
+            or bhashya_keys != [str(question)]
+        ):
+            errors.append(f"Praśna Upaniṣad Śaṅkara question {question} does not map to its own source section")
+
+    for work_id, chapter_count in (("brhadaranyaka-upanisad", 6), ("chandogya-upanisad", 8)):
+        edition_id = "sanskrit-with-shankara-bhashya"
+        route = manifest.get(f"{work_id}/{edition_id}", {})
+        default_file = str((route.get("default") or {}).get("file", ""))
+        for chapter in range(1, chapter_count + 1):
+            reader = route_file(
+                f"/advaita/pages/library-work/{work_id}/{edition_id}/chapters/chapter-{chapter}/"
+            )
+            if not reader.is_file():
+                errors.append(f"{work_id} Śaṅkara chapter {chapter} reader is missing")
+                continue
+            source = reader.read_text(encoding="utf-8")
+            files = re.findall(r'data-source-file="([^"]+)"', source)
+            keys = re.findall(r'data-source-section-key="([^"]*)"', source)
+            if files != [default_file] or keys != [str(chapter)]:
+                errors.append(
+                    f"{work_id} Śaṅkara chapter {chapter} must load the complete chapter from its whole-work witness"
+                )
+    return errors
+
+
+def verify_bhamati_source_mappings() -> list[str]:
+    """Check all 16 Bhāmatī Pādas resolve to their isolated source files."""
+    errors: list[str] = []
+    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    brahma = next(
+        (work for work in catalog.get("works", []) if work.get("id") == "brahma-sutras"),
+        {},
+    )
+    edition_id = "sanskrit-with-vachaspati-misra-bhashya"
+    route = _wikisource_manifest().get("routes", {}).get(f"brahma-sutras/{edition_id}", {})
+    pages = route.get("pages", {})
+    pada_pages = {key: value for key, value in pages.items() if re.fullmatch(r"[1-4]\.[1-4]", key)}
+    if len(pada_pages) != 16:
+        errors.append(f"Bhāmatī route should contain 16 isolated Pāda sources; found {len(pada_pages)}")
+    for chapter in range(1, 5):
+        reader = route_file(
+            f"/advaita/pages/library-work/brahma-sutras/{edition_id}/chapters/chapter-{chapter}/"
+        )
+        if not reader.is_file():
+            errors.append(f"Bhāmatī chapter {chapter} reader is missing")
+            continue
+        html = reader.read_text(encoding="utf-8")
+        emitted_files = re.findall(r'data-source-file="([^"]+)"', html)
+        emitted_keys = re.findall(r'data-source-section-key="([^"]*)"', html)
+        expected_files: list[str] = []
+        for pada in range(1, 5):
+            key = f"{chapter}.{pada}"
+            record = pada_pages.get(key) or {}
+            source_file = str(record.get("file", ""))
+            expected_files.append(source_file)
+            resolved = _wikisource_record(
+                brahma,
+                {"id": edition_id, "kind": "sanskrit-bhashya"},
+                f"Chapter {chapter} — Section {pada}",
+                f"pada-{pada}",
+            )
+            if not source_file or not resolved or resolved.get("file") != source_file:
+                errors.append(f"Bhāmatī Pāda {key} does not resolve to its isolated pinned source file")
+                continue
+            source_path = ROOT / "Scriptures/Data" / source_file
+            if not source_path.is_file():
+                errors.append(f"Bhāmatī Pāda {key} source file is missing")
+            elif hashlib.sha256(source_path.read_bytes()).hexdigest() != record.get("sha256"):
+                errors.append(f"Bhāmatī Pāda {key} source hash does not match its pinned record")
+            source_text = source_path.read_text(encoding="utf-8") if source_path.is_file() else ""
+            if source_text.count("ब्रसू-") != int(record.get("explicitLocatorOccurrences", -1)):
+                errors.append(f"Bhāmatī Pāda {key} root-sūtra markers differ from the pinned locator count")
+            if "sourceSectionKey" in resolved:
+                errors.append(f"Bhāmatī Pāda {key} must not be re-sliced with the generic numeric section extractor")
+        if emitted_files != expected_files or len(set(emitted_files)) != 4:
+            errors.append(f"Bhāmatī chapter {chapter} does not emit four distinct Pāda source files in order")
+        if emitted_keys != [""] * 4:
+            errors.append(f"Bhāmatī chapter {chapter} unexpectedly applies numeric source-section slicing")
+    return errors
+
 def fail(message: str) -> None:
     print(message, file=sys.stderr)
     raise SystemExit(1)
@@ -1295,6 +1489,8 @@ def main() -> None:
     errors.extend(verify_gita_reader_rendering())
     errors.extend(verify_brahma_sutra_rendering())
     errors.extend(verify_brahma_chapter_one())
+    errors.extend(verify_upanishad_source_mappings())
+    errors.extend(verify_bhamati_source_mappings())
 
     if errors:
         fail("Library work template validation failed:\n" + "\n".join(f" - {item}" for item in errors))
