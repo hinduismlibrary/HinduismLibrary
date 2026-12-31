@@ -337,6 +337,11 @@ def run() -> None:
                 assert page.locator('.library-brahma-verse[data-verse-number^="1."]').count() == 56
                 assert page.locator(".library-brahma-speaker-unit").count() == 2
                 assert page.locator(".library-brahma-word-for-word").count() == 61
+                assert page.locator(".library-brahma-word-for-word > summary").all_text_contents() == ["Word for word"] * 61
+                assert page.locator(".library-brahma-verse-number").count() == 56
+                assert page.get_by_role("heading", name="Invocation").count() == 0
+                assert page.get_by_role("heading", name="Section heading").count() == 0
+                assert page.locator(".library-brahma-source-notes").count() == 0
                 assert page.locator(".library-brahma-script-pair").count() == 61
                 assert page.locator(".library-brahma-deva").count() == 61
                 assert page.locator(".library-brahma-iast").count() == 61
@@ -344,29 +349,34 @@ def run() -> None:
                 first_gloss = page.locator(".library-brahma-verse[data-verse-number='1.1'] .library-brahma-word-for-word")
                 first_gloss.locator("summary").click()
                 assert first_gloss.locator(".library-brahma-gloss-list li").count() == 22
-                assert "Wisdomlib" in page.locator(".library-brahma-source-notes").inner_text()
                 page.screenshot(path=str(OUT / "brahma-purana-chapter-one.png"))
                 brahma_desktop = page.evaluate("""() => ({
                     width: document.documentElement.scrollWidth,
                     viewport: innerWidth,
                     verseWidth: document.querySelector('.library-brahma-verse').getBoundingClientRect().width,
+                    contentLeft: document.querySelector('.library-brahma-content').getBoundingClientRect().left - document.querySelector('.library-brahma-reader > .hp-home-header').getBoundingClientRect().left,
                     font: getComputedStyle(document.querySelector('.library-brahma-deva')).fontFamily,
                     scriptColumns: getComputedStyle(document.querySelector('.library-brahma-script-pair')).gridTemplateColumns.split(' ').length,
+                    scriptOffset: document.querySelector('.library-brahma-iast').getBoundingClientRect().left - document.querySelector('.library-brahma-deva').getBoundingClientRect().left,
                     verseBorder: getComputedStyle(document.querySelector('.library-brahma-verse')).borderTopWidth,
-                    headingBorder: getComputedStyle(document.querySelector('.library-brahma-verse-number')).borderBottomWidth
+                    headingBorder: getComputedStyle(document.querySelector('.library-brahma-verse-number')).borderBottomWidth,
+                    glossButtonBorder: getComputedStyle(document.querySelector('.library-brahma-word-for-word > summary')).borderTopWidth
                 })""")
                 assert brahma_desktop["width"] <= brahma_desktop["viewport"] + 2, brahma_desktop
                 assert brahma_desktop["verseWidth"] > 500, brahma_desktop
+                assert brahma_desktop["contentLeft"] <= 8, brahma_desktop
                 assert brahma_desktop["scriptColumns"] == 2, brahma_desktop
+                assert brahma_desktop["scriptOffset"] <= 320, brahma_desktop
                 assert brahma_desktop["verseBorder"] == "0px", brahma_desktop
                 assert brahma_desktop["headingBorder"] == "0px", brahma_desktop
+                assert brahma_desktop["glossButtonBorder"] == "0px", brahma_desktop
                 assert "Noto Serif Devanagari" in brahma_desktop["font"], brahma_desktop
                 page.set_viewport_size({"width": 390, "height": 844})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Brahma Purāṇa chapter 1 overflows horizontally on mobile"
                 assert page.locator(".library-brahma-script-pair").first.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 2
                 assert page.locator(".library-brahma-word-for-word > summary").first.is_visible()
                 assert page.locator(".library-brahma-gloss-list").evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 1
-                report["brahma_purana_chapter_one"] = {"verses": 56, "paired_script_units": 61, "desktop_overflow": False, "mobile_overflow": False, "word_gloss": "opens"}
+                report["brahma_purana_chapter_one"] = {"verses": 56, "paired_script_units": 61, "desktop_overflow": False, "mobile_overflow": False, "word_for_word": "opens"}
                 report["puranic_navigation"] = {"Brahma Purāṇa named source pages": 131}
 
                 page.set_viewport_size({"width": 390, "height": 844})

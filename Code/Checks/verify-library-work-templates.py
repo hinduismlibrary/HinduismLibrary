@@ -581,18 +581,21 @@ def verify_brahma_chapter_one() -> list[str]:
     if verse_labels != expected_labels:
         errors.append("Brahma Purāṇa chapter 1 reader must render verses 1.1–1.56 in source order")
     if html.count('class="library-brahma-speaker-unit"') != 2:
-        errors.append("Brahma Purāṇa chapter 1 must keep both speaker labels as separate aligned blocks")
+        errors.append("Brahma Purāṇa chapter 1 must keep both speaker text blocks aligned")
     if html.count('class="library-brahma-word-for-word"') != 61:
-        errors.append("Brahma Purāṇa chapter 1 must render one word-gloss disclosure for each verse, heading, invocation, colophon, and speaker")
+        errors.append("Brahma Purāṇa chapter 1 must render one Word for word disclosure for each reading unit")
     for class_name in ("library-brahma-script-pair", "library-brahma-deva", "library-brahma-iast", "library-brahma-translation"):
         if html.count(f'class="{class_name}"') != 61:
             errors.append(f"Brahma Purāṇa chapter 1 must render {class_name} for all aligned reading units")
     if any(f"<h3>{label}</h3>" in html for label in ("Devanāgarī", "IAST", "Translation")):
         errors.append("Brahma Purāṇa chapter 1 must not repeat language labels above each text block")
-    if html.count("<summary>Word gloss</summary>") != 61:
-        errors.append("Brahma Purāṇa chapter 1 must use the compact Word gloss label for all disclosures")
-    if not re.search(r"Uncertain source readings \(\d+\)", html) or "At 1.34" not in html or "At 1.51" not in html:
-        errors.append("Brahma Purāṇa chapter 1 must show source-variant notes")
+    if html.count("<summary>Word for word</summary>") != 61:
+        errors.append("Brahma Purāṇa chapter 1 must use the Word for word label for all disclosures")
+    rendered_headings = re.findall(r'<h2 class="library-brahma-verse-number">([^<]+)</h2>', html)
+    if rendered_headings != expected_labels:
+        errors.append("Brahma Purāṇa chapter 1 must show only numbered verse headings")
+    if "library-brahma-source-notes" in html or "Uncertain source readings" in html or "This reading follows the 56 numbered verses" in html:
+        errors.append("Brahma Purāṇa chapter 1 must omit source notes and explanatory headings")
 
     source = _brahma_purana_chapter_one_source()
     for edition_id in ("english-translation", "sanskrit-text"):
