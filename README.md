@@ -15,7 +15,7 @@
 ## Library at a glance
 
 <p align="center">
-  <img src="README-assets/coverage-dashboard.svg" alt="Hinduism Library catalogue snapshot: 109 works across seven collections, 59 commentary records, and 2,048 URLs in the live XML sitemap. A bar chart shows current catalogue records by collection." width="100%">
+  <img src="README-assets/coverage-dashboard.svg" alt="Hinduism Library snapshot: 109 catalogued works, 59 commentary records, and 2,048 URLs in the live XML sitemap." width="100%">
 </p>
 
 **Snapshot: 31 December 2026.** Work and commentary totals come from the text catalogue; the URL total comes from the live sitemap. Commentary records include hosted editions and identified sources, so the total does not imply that every commentary is available here as a complete text.
