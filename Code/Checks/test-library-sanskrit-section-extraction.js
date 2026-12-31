@@ -6,7 +6,7 @@ const sourcePath = "Code/JS/library-sanskrit-source.js";
 const source = fs.readFileSync(sourcePath, "utf8");
 const instrumented = source.replace(
   /\}\)\(\);\s*$/,
-  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, hasAttachedCommentary, displayRootText, rootOnlyBlocks };\n})();"
+  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, hasAttachedCommentary, displayRootText, rootOnlyBlocks, renderCommentaryText, renderPlainText };\n})();"
 );
 assert.notEqual(instrumented, source, "could not expose section extractor to the regression fixture");
 
@@ -14,13 +14,22 @@ const windowStub = {
   location: { pathname: "/advaita/pages/test/", origin: "https://example.test", hash: "" },
   addEventListener() {}
 };
+function elementStub() {
+  return {
+    value: "",
+    children: [],
+    dataset: {},
+    className: "",
+    textContent: "",
+    set innerHTML(value) { this.value = String(value || ""); },
+    append(child) { this.children.push(child); },
+    replaceChildren(...children) { this.children = children; }
+  };
+}
 const documentStub = {
   currentScript: null,
   body: { classList: { contains: () => false } },
-  createElement: () => ({
-    value: "",
-    set innerHTML(value) { this.value = String(value || ""); }
-  })
+  createElement: elementStub
 };
 vm.runInNewContext(instrumented, { window: windowStub, document: documentStub, URL, URLSearchParams });
 
@@ -31,6 +40,8 @@ const commentaryBlocks = windowStub.__sanskritSourceTest.commentaryBlocks;
 const hasAttachedCommentary = windowStub.__sanskritSourceTest.hasAttachedCommentary;
 const displayRootText = windowStub.__sanskritSourceTest.displayRootText;
 const rootOnlyBlocks = windowStub.__sanskritSourceTest.rootOnlyBlocks;
+const renderCommentaryText = windowStub.__sanskritSourceTest.renderCommentaryText;
+const renderPlainText = windowStub.__sanskritSourceTest.renderPlainText;
 const markerOnlySource = [
   "पूर्वपीठिका",
   "एकादशोऽध्यायः",
@@ -92,13 +103,60 @@ const brahmaShankaraBlocks = commentaryBlocks(brahmaShankara, "ब्रह्�
 const brahmaShankaraRootIndex = brahmaShankaraBlocks.findIndex(block => block.type === "root" && /अथातो ब्रह्मजिज्ञासा/u.test(block.lines.join(" ")));
 assert.ok(brahmaShankaraRootIndex >= 0);
 assert.ok(brahmaShankaraBlocks.some(block => block.type === "prose" && /तत्राथाब्द/u.test(block.lines.join(" "))));
+
+const brahmaShankaraHost = elementStub();
+brahmaShankaraHost.dataset.sourceTitle = "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — प्रथमाध्यायः";
+brahmaShankaraHost.closest = () => null;
+renderCommentaryText(brahmaShankaraHost, brahmaShankara, null);
+const renderedShankaraBlocks = brahmaShankaraHost.children[0].children;
+const renderedShankaraRoots = renderedShankaraBlocks
+  .filter(block => block.className === "library-commentary-verse")
+  .flatMap(block => block.children);
+assert.equal(
+  renderedShankaraRoots.length,
+  brahmaShankaraBlocks.filter(block => block.type === "root").reduce((total, block) => total + block.lines.length, 0),
+  "every parsed Śaṅkara root sūtra remains visible in the grey-bar style"
+);
+assert.ok(renderedShankaraRoots.every(block => block.className === "library-commentary-root-verse"));
+assert.ok(renderedShankaraBlocks.some(block => block.className === "library-commentary-prose"));
 assert.equal(hasAttachedCommentary(brahmaShankaraBlocks, brahmaShankaraRootIndex), true, "a Brahma Sūtra with following bhāṣya is paired");
 const unpairedBrahmaBlocks = commentaryBlocks(
   "अथातो ब्रह्मजिज्ञासा ( ब्रसू-१,१.१ । )",
   "ब्रह्मसूत्राणि — शाङ्करभाष्यम्"
 );
 const unpairedBrahmaRootIndex = unpairedBrahmaBlocks.findIndex(block => block.type === "root");
-assert.equal(hasAttachedCommentary(unpairedBrahmaBlocks, unpairedBrahmaRootIndex), false, "a root sūtra without attached bhāṣya stays normal-colored");
+assert.equal(hasAttachedCommentary(unpairedBrahmaBlocks, unpairedBrahmaRootIndex), false, "fixture contains an unpaired root sūtra");
+
+const unpairedBrahmaHost = elementStub();
+unpairedBrahmaHost.dataset.sourceTitle = "ब्रह्मसूत्राणि — शाङ्करभाष्यम्";
+unpairedBrahmaHost.closest = () => null;
+assert.equal(renderCommentaryText(unpairedBrahmaHost, "अथातो ब्रह्मजिज्ञासा ( ब्रसू-१,१.१ । )", null), true);
+const renderedBrahmaRoot = unpairedBrahmaHost.children[0].children[0].children[0];
+assert.equal(renderedBrahmaRoot.className, "library-commentary-root-verse", "unpaired root sūtra in a bhāṣya edition keeps the grey bar");
+
+const pairedBrahmaHost = elementStub();
+pairedBrahmaHost.dataset.sourceTitle = "ब्रह्मसूत्राणि — शाङ्करभाष्यम्";
+pairedBrahmaHost.closest = () => null;
+renderCommentaryText(
+  pairedBrahmaHost,
+  "अथातो ब्रह्मजिज्ञासा ( ब्रसू-१,१.१ । )\nअत्र अथशब्दः आनन्तर्यार्थः।",
+  null
+);
+const pairedBrahmaBlocks = pairedBrahmaHost.children[0].children;
+assert.equal(pairedBrahmaBlocks[0].children[0].className, "library-commentary-root-verse");
+assert.equal(pairedBrahmaBlocks[1].className, "library-commentary-prose", "actual bhāṣya stays normal-colored below the root");
+
+const pureGitaHost = elementStub();
+pureGitaHost.dataset.sourceTitle = "भगवद्गीता/अर्जुनविषादयोगः";
+pureGitaHost.closest = () => null;
+renderPlainText(pureGitaHost, "धृतराष्ट्र उवाच\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥१.१॥", null);
+assert.equal(pureGitaHost.children[0].children[0].className, "library-sanskrit-plain-verse", "plain Sanskrit Gītā roots stay normal-colored");
+
+const pureBrahmaHost = elementStub();
+pureBrahmaHost.dataset.sourceTitle = "ब्रह्मसूत्रम्/प्रथमः अध्यायः/प्रथमः पादः";
+pureBrahmaHost.closest = selector => selector.includes("data-root-only-text") ? {} : null;
+renderPlainText(pureBrahmaHost, "अथातो ब्रह्मजिज्ञासा ( ब्रसू-१,१.१ । )", null);
+assert.equal(pureBrahmaHost.children[0].children[0].className, "library-sanskrit-plain-verse", "plain Brahma Sūtra roots stay normal-colored");
 
 const mundakaText = cleanWikitext(fs.readFileSync("Scriptures/Data/WikisourceSanskrit/6005bc44a0825e25.txt", "utf8"));
 const mundakaTextBlocks = commentaryBlocks(extractSourceSection(mundakaText, "1.1"), "मुण्डकोपनिषद्");

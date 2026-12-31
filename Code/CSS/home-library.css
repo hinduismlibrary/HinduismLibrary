@@ -1038,7 +1038,7 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
   overflow-wrap: anywhere !important;
 }
 
-/* Mūla text is muted only when a parsed commentary block follows it. */
+/* Keep root sūtras muted in every Bhāṣya edition, including unpaired roots. */
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-commentary {
   margin: 0 !important;
   padding: 0 !important;

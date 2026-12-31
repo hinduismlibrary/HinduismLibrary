@@ -920,12 +920,11 @@ def _gita_normalize_commentary(text: str) -> str:
 
 
 def _gita_commentary_pair(verse: str, commentary: str = "") -> str:
-    """Render muted root text only when sourced commentary follows it."""
+    """Render every root verse in a bhāṣya edition as a muted quote."""
     commentary_text = str(commentary or "").strip()
-    root_class = "library-gita-root-verse" if commentary_text else "library-sanskrit-plain-verse"
     root = _sanskrit_block(
         _gita_normalize_root_verse(verse),
-        class_name=f"library-sanskrit-text {root_class}",
+        class_name="library-sanskrit-text library-gita-root-verse",
     )
     gloss = _sanskrit_block(
         _gita_normalize_commentary(commentary_text),
@@ -1037,6 +1036,84 @@ def _gita_gretil_groups(source: str, chapter: int) -> list[tuple[tuple[str, ...]
         if commentary.strip():
             groups.append((labels, commentary))
     return groups
+
+
+_GITA_WIKISOURCE_COMMENTARY_TITLES = {
+    "ramanuja": ("रामानुजभाष्यम्",),
+    "madhva": ("माध्वभाष्यम्", "श्री मध्वाचार्यव्याख्या"),
+    "vallabha": ("वल्लभाचार्यव्याख्या",),
+    "anandagiri": ("आनन्दगिरिव्याख्या",),
+    "jayatirtha": ("जयतीर्थव्याख्या",),
+    "venkatanatha": ("वेङ्कटनाथव्याख्या",),
+    "purushottama": ("पुरुषोत्तमव्याख्या",),
+    "nilakantha": ("नीलकण्ठव्याख्या",),
+    "abhinavagupta": ("अभिनवगुप्तव्याख्या",),
+}
+
+
+@lru_cache(maxsize=512)
+def _gita_wikisource_commentary_groups(
+    chapter: int,
+    commentary_id: str,
+) -> tuple[tuple[tuple[str, ...], str], ...]:
+    """Extract a named Sanskrit Gītā commentary from the pinned chapter snapshot."""
+    titles = _GITA_WIKISOURCE_COMMENTARY_TITLES.get(commentary_id, ())
+    route = _wikisource_manifest().get("routes", {}).get("bhagavad-gita/sanskrit-text", {})
+    record = (route.get("pages") or {}).get(str(chapter), {})
+    source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+    if not titles or not source_path.is_file():
+        return ()
+
+    source = source_path.read_text(encoding="utf-8")
+    title_pattern = re.compile(r"'''([^'\n]+)'''")
+    title_matches = list(title_pattern.finditer(source))
+    template_endings = [match.start() for match in re.finditer(r"\}\}", source)]
+    marker_pattern = re.compile(
+        r"।।\s*([०-९0-9]+)\s*\.\s*([०-९0-9]+)"
+        r"(?:\s*(?:--|[-–]|\s+)\s*(?:([०-९0-9]+)\s*\.\s*)?([०-९0-9]+))?\s*।।"
+    )
+    to_ascii = str.maketrans("०१२३४५६७८९", "0123456789")
+    groups: list[tuple[tuple[str, ...], str]] = []
+    seen: set[str] = set()
+
+    for title_index, title_match in enumerate(title_matches):
+        if title_match.group(1).strip() not in titles:
+            continue
+        close_index = next((position for position in template_endings if position > title_match.end()), len(source))
+        next_title = next(
+            (item for item in title_matches[title_index + 1:] if item.start() < close_index),
+            None,
+        )
+        body_end = next_title.start() if next_title else close_index
+        body = source[title_match.end():body_end]
+        markers = list(marker_pattern.finditer(body))
+        for marker_index, marker in enumerate(markers):
+            source_chapter = int(marker.group(1).translate(to_ascii))
+            if source_chapter != chapter:
+                continue
+            first_verse = int(marker.group(2).translate(to_ascii))
+            last_verse = int((marker.group(4) or marker.group(2)).translate(to_ascii))
+            if marker.group(3) and int(marker.group(3).translate(to_ascii)) != chapter:
+                continue
+            labels = tuple(f"{chapter}.{number}" for number in range(first_verse, last_verse + 1))
+            labels = tuple(label for label in labels if label not in seen)
+            if not labels:
+                continue
+            prose_end = markers[marker_index + 1].start() if marker_index + 1 < len(markers) else len(body)
+            commentary = body[marker.end():prose_end]
+            commentary = re.sub(r"<ref\b[^>]*>[\s\S]*?</ref>", "", commentary, flags=re.IGNORECASE)
+            commentary = re.sub(r"<br\s*/?>", "\n", commentary, flags=re.IGNORECASE)
+            commentary = re.sub(r"<[^>]*>", "", commentary)
+            commentary = re.sub(r"\[\[([^]|]+)\|([^]]+)\]\]", r"\2", commentary)
+            commentary = re.sub(r"\[\[([^]]+)\]\]", r"\1", commentary)
+            commentary = re.sub(r"'{2,5}", "", commentary)
+            commentary = unescape(commentary).replace("\r", "")
+            commentary = re.sub(r"\s+", " ", commentary).strip()
+            if commentary:
+                groups.append((labels, commentary))
+                seen.update(labels)
+
+    return tuple(groups)
 
 
 def _clean_gita_shankara_source(text: str) -> str:
@@ -1911,9 +1988,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
             rendered = []
             for number in chapters:
                 source = ROOT / "Scriptures/Data/Sridhara/Gita" / f"chapter-{number:02d}.json"
-                if not source.exists():
-                    continue
-                data = _read_json(str(source))
+                data = _read_json(str(source)) if source.exists() else {}
                 commentary_by_verse = {
                     str(verse_label): str(unit.get("sanskrit", ""))
                     for unit in data.get("units", [])
@@ -1934,6 +2009,20 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 rendered.append(heading + "".join(pairs))
             return "".join(rendered)
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                verses = _gita_chapter_verses(number)
+                groups = list(_gita_wikisource_commentary_groups(number, commentary_id))
+                blocks = _gita_grouped_commentary_html(verses, groups)
+                heading = (
+                    f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>'
+                    if chapter is None else ""
+                )
+                if blocks:
+                    rendered.append(heading + blocks)
+            return "".join(rendered)
         if edition["kind"] == "sanskrit-bhashya" and commentary_id in {
             "ramanuja", "visvanatha-cakravartin", "baladeva-vidyabhusana",
         }:
@@ -1944,9 +2033,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 route = _wikisource_manifest().get("routes", {}).get(f"{work_id}/{edition_id}", {})
                 record = (route.get("pages") or {}).get(str(number), {})
                 source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
-                if not source_path.is_file():
-                    continue
-                source = source_path.read_text(encoding="utf-8")
+                source = source_path.read_text(encoding="utf-8") if source_path.is_file() else ""
                 groups = (
                     _gita_ramanuja_groups(source, number)
                     if commentary_id == "ramanuja"
@@ -1964,15 +2051,17 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
             for number in chapters:
                 if number == 18:
                     source = ROOT / "Scriptures/Data/bhagavad-gita-shankara/chapter-18.json"
-                    if not source.is_file():
-                        continue
-                    data = _read_json(str(source))
+                    data = _read_json(str(source)) if source.is_file() else {"verses": []}
                     blocks = "".join(
                         _gita_commentary_pair(unit.get("root", ""), unit.get("commentary", ""))
                         for unit in data.get("verses", [])
                     )
+                    if not blocks:
+                        blocks = "".join(_gita_commentary_pair(verse) for verse in _gita_chapter_verses(number))
                 else:
                     intro, verses, groups = _gita_shankara_chapter(number)
+                    if not verses:
+                        verses = _gita_chapter_verses(number)
                     blocks = _gita_grouped_commentary_html(verses, list(groups))
                     # Śaṅkara's chapter-one prefatory discussion is not a verse bhāṣya.
                     # Keep standalone chapter pages in the verse-then-commentary rhythm.
@@ -1984,6 +2073,20 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 if blocks:
                     rendered.append(heading + blocks)
+            return "".join(rendered)
+
+        if edition["kind"] == "sanskrit-bhashya":
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                verses = _gita_chapter_verses(number)
+                if not verses:
+                    continue
+                heading = (
+                    f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>'
+                    if chapter is None else ""
+                )
+                rendered.append(heading + "".join(_gita_commentary_pair(verse) for verse in verses))
             return "".join(rendered)
 
     purana_index = {
@@ -2037,7 +2140,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
 
 @lru_cache(maxsize=32)
 def _gita_commentary_has_local_chapters(commentary_id: str) -> bool:
-    """Return whether all 18 chapter pages have pinned Sanskrit for this bhāṣya."""
+    """Return whether all 18 Bhāṣya routes render the canonical root verses."""
     catalog = _read_json(str(CATALOG))
     work = next(
         (item for item in catalog.get("works", []) if item.get("id") == "bhagavad-gita"),
@@ -2062,7 +2165,6 @@ def _gita_commentary_has_local_chapters(commentary_id: str) -> bool:
     ]
     return (
         all(content and "library-gita-root-verse" in content for content in chapter_content)
-        and any("library-gita-bhashya" in content for content in chapter_content)
     )
 
 
@@ -2415,7 +2517,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -2488,7 +2590,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -2524,6 +2626,37 @@ _SANSKRIT_CONTENTS_READER_WORKS = {
 }
 
 
+def _brahma_sutra_root_pairs(chapter: int) -> str:
+    """Render the canonical Brahma Sūtras as muted roots for an unpaired bhāṣya route."""
+    route = _wikisource_manifest().get("routes", {}).get("brahma-sutras/sanskrit-text", {})
+    record = (route.get("pages") or {}).get(str(chapter), {})
+    source_file = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+    if not source_file.is_file():
+        return ""
+    source_text = source_file.read_text(encoding="utf-8")
+    root_pattern = re.compile(
+        r"(?m)^'''([^\n]*?)\(\s*ब्रसू[-–.]\s*([०-९0-9]+)\s*,\s*([०-९0-9]+)\.([०-९0-9]+)"
+        r"\s*।?\s*\)",
+    )
+    roots = []
+    current_pada = ""
+    for text, chapter_text, pada_text, _sutra in root_pattern.findall(source_text):
+        if int(chapter_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))) != chapter:
+            continue
+        pada_number = int(pada_text.translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+        if str(pada_number) != current_pada:
+            roots.append(
+                f'<h2 class="hp-section-title library-unit-title" lang="sa-Deva">पादः {_deva_number(pada_number)}</h2>'
+            )
+            current_pada = str(pada_number)
+        root = _sanskrit_block(
+            text.strip(),
+            class_name="library-sanskrit-text library-commentary-root-verse",
+        )
+        roots.append(f'<div class="library-commentary-verse">{root}</div>')
+    return "".join(roots)
+
+
 def _text_page(
     work: dict,
     edition: dict,
@@ -2551,6 +2684,8 @@ def _text_page(
         body_classes += " library-gita-edition"
     if is_sanskrit:
         body_classes += " library-sanskrit-edition"
+    if edition["kind"] == "sanskrit-bhashya":
+        body_classes += " library-sanskrit-bhashya-edition"
     if chapter_count > 100:
         body_classes += " library-edition-wide-toc"
     contents_source_edition = (
@@ -2824,6 +2959,10 @@ def _text_page(
                             '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
                         )
                 content_html = "".join(source_hosts)
+            elif work["id"] == "brahma-sutras" and edition["kind"] == "sanskrit-bhashya":
+                chapter_number = _first_outline_number(source_label or label)
+                root_pairs = _brahma_sutra_root_pairs(chapter_number) if chapter_number is not None else ""
+                content_html = f'<div class="library-sanskrit-content">{root_pairs}</div>'
             elif work["id"] == "garuda-purana" and source_route.get("sourceUrl"):
                 # The English Dutt chapter numbering is not a continuous
                 # crosswalk to the available Sanskrit witness. Keep the
@@ -3049,7 +3188,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true">
   <main class="site-main"><article class="hp-home">
@@ -3084,7 +3223,7 @@ def _text_page(
   <title>{escape(reader_label)} — {escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
 </head>
 <body id="home-directory" class="{body_classes} library-sanskrit-reader-full" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true"{root_only_attr}>
   <main class="site-main"><article class="hp-home">
@@ -3097,7 +3236,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-2"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-3"></script>
 </body>
 </html>
 '''
@@ -3113,7 +3252,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -3129,7 +3268,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-2"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-3"></script>
 </body>
 </html>
 '''
@@ -3213,7 +3352,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page">
   <main class="site-main"><article class="hp-home">

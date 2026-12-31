@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -436,10 +436,9 @@ def verify_gita_reader_rendering() -> list[str]:
             for pair in pairs:
                 muted_root = "library-gita-root-verse" in pair
                 plain_root = "library-sanskrit-plain-verse" in pair
-                has_commentary = "library-gita-bhashya" in pair
-                if muted_root != has_commentary or (plain_root and has_commentary):
+                if not muted_root or plain_root:
                     errors.append(
-                        f"Gītā {edition_id} chapter {number} mutes a root verse without paired bhāṣya"
+                        f"Gītā {edition_id} chapter {number} does not keep each bhāṣya-edition root verse muted"
                     )
             pairs = re.findall(
                 r'<div class="library-gita-commentary-pair">(.*?)</div>',
@@ -460,6 +459,23 @@ def verify_gita_reader_rendering() -> list[str]:
                 if root_position < 0 or (commentary_position >= 0 and commentary_position < root_position):
                     errors.append(f"Gītā {edition_id} chapter {number} has a commentary block out of verse order")
                     break
+            if commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
+                expected_commentaries = len(_gita_wikisource_commentary_groups(number, commentary_id))
+                rendered_commentaries = chapter_html.count("library-gita-bhashya")
+                if rendered_commentaries != expected_commentaries:
+                    errors.append(
+                        f"Gītā {edition_id} chapter {number} renders {rendered_commentaries} sourced bhāṣya blocks; expected {expected_commentaries}"
+                    )
+
+    for commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
+        total_groups = sum(
+            len(_gita_wikisource_commentary_groups(number, commentary_id))
+            for number in range(1, 19)
+        )
+        if total_groups < 100:
+            errors.append(
+                f"Gītā {commentary_id} pinned Sanskrit commentary extraction returned only {total_groups} groups"
+            )
 
     shankara_one_intro, shankara_one_verses, _ = _gita_shankara_chapter(1)
     _, shankara_thirteen_verses, _ = _gita_shankara_chapter(13)
@@ -501,6 +517,54 @@ def verify_gita_reader_rendering() -> list[str]:
         or shankara_record.get("file") != "bhagavad-gita-shankara/chapter-18.json"
     ):
         errors.append("Śaṅkara Gītā chapter 18 must retain its pinned source record")
+    return errors
+
+
+def verify_brahma_sutra_rendering() -> list[str]:
+    """Check Brahma Sūtra contents parity and Bhāṣya root styling on all routes."""
+    errors: list[str] = []
+    root = SITE / "pages/library-work/brahma-sutras"
+    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    brahma = next(work for work in catalog.get("works", []) if work.get("id") == "brahma-sutras")
+    editions = ["sanskrit-text", *(f"sanskrit-with-{item['id']}-bhashya" for item in brahma.get("commentaries", []))]
+    shared_labels: list[str] | None = None
+    for edition_id in editions:
+        index = root / edition_id / "index.html"
+        if not index.is_file():
+            errors.append(f"Brahma Sūtra Sanskrit contents page is missing: {edition_id}")
+            continue
+        index_page = Page(index.read_text(encoding="utf-8"))
+        if len(index_page.unit_link_texts) != 209:
+            errors.append(f"Brahma Sūtra {edition_id} contents has {len(index_page.unit_link_texts)} entries; expected 209")
+        if shared_labels is None:
+            shared_labels = index_page.unit_link_texts
+        elif index_page.unit_link_texts != shared_labels:
+            errors.append(f"Brahma Sūtra {edition_id} contents differ from the shared Sanskrit contents")
+        if "library-sanskrit-bhashya-edition" not in index_page.body_classes and edition_id != "sanskrit-text":
+            errors.append(f"Brahma Sūtra {edition_id} is missing its Bhāṣya edition marker")
+
+        for chapter in range(1, 5):
+            page_path = root / edition_id / "chapters" / f"chapter-{chapter}" / "index.html"
+            if not page_path.is_file():
+                errors.append(f"Brahma Sūtra {edition_id} chapter page is missing: {chapter}")
+                continue
+            page_html = page_path.read_text(encoding="utf-8")
+            if edition_id == "sanskrit-text":
+                if 'data-root-only-text="true"' not in page_html:
+                    errors.append(f"Brahma Sūtra plain Sanskrit chapter {chapter} is not marked root-only")
+                continue
+            if "library-sanskrit-bhashya-edition" not in page_html:
+                errors.append(f"Brahma Sūtra {edition_id} chapter {chapter} is missing its Bhāṣya edition marker")
+            if "library-wikisource-local" in page_html or "library-wikisource-api" in page_html:
+                continue
+            expected_roots = _brahma_sutra_root_pairs(chapter).count("library-commentary-root-verse")
+            visible_roots = page_html.count("library-commentary-root-verse")
+            if expected_roots < 1 or visible_roots != expected_roots:
+                errors.append(
+                    f"Brahma Sūtra {edition_id} chapter {chapter} has {visible_roots} muted root slots; expected {expected_roots}"
+                )
+            if "library-sanskrit-plain-verse" in page_html:
+                errors.append(f"Brahma Sūtra {edition_id} chapter {chapter} styles a Bhāṣya root as plain Sanskrit")
     return errors
 
 
@@ -1224,6 +1288,7 @@ def main() -> None:
 
     errors.extend(verify_gita_verse_inventory())
     errors.extend(verify_gita_reader_rendering())
+    errors.extend(verify_brahma_sutra_rendering())
     errors.extend(verify_brahma_chapter_one())
 
     if errors:
