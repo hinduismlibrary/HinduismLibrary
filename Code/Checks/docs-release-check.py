@@ -325,7 +325,9 @@ def main():
                     ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "contents-only"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
                     ("pages/library-work/visnu/sanskrit-text/", 100, "local"),
-                    ("pages/library-work/brahma-sutras/sanskrit-text/", 20, "chapter-readers"),
+                    # Four chapter links plus the full contents hierarchy: all
+                    # 190 adhikaraṇas and 15 source-listed introductions.
+                    ("pages/library-work/brahma-sutras/sanskrit-text/", 209, "chapter-readers"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "chapter-readers"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-with-shankara-bhashya/", 3, "chapter-readers"),
                     ("pages/library-work/yajnavalkya/sanskrit-with-vijnanesvara-bhashya/", 3, "local"),
