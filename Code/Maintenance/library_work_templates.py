@@ -87,6 +87,11 @@ def _english_outline_from_sources(work: dict) -> dict:
 
 
 def _outline_for_edition(work: dict, edition: dict) -> dict:
+    if work["id"] == "brahma-sutras":
+        # The root Sanskrit witness has 16 pāda source files. They are reader
+        # sources, not a shorter contents outline; every edition uses the full
+        # chapter/section/adhikaraṇa map in the catalog.
+        return work.get("outline") or {}
     edition_outlines = work.get("editionOutlines") or {}
     if edition.get("kind") == "english":
         canonical_outline = edition_outlines.get("english-translation") or work.get("outline") or {}
@@ -911,15 +916,17 @@ def _gita_normalize_commentary(text: str) -> str:
 
 
 def _gita_commentary_pair(verse: str, commentary: str = "") -> str:
-    """Render a root verse in muted text with its Sanskrit commentary below."""
+    """Render muted root text only when sourced commentary follows it."""
+    commentary_text = str(commentary or "").strip()
+    root_class = "library-gita-root-verse" if commentary_text else "library-sanskrit-plain-verse"
     root = _sanskrit_block(
         _gita_normalize_root_verse(verse),
-        class_name="library-sanskrit-text library-gita-root-verse",
+        class_name=f"library-sanskrit-text {root_class}",
     )
     gloss = _sanskrit_block(
-        _gita_normalize_commentary(commentary),
+        _gita_normalize_commentary(commentary_text),
         class_name="library-sanskrit-text library-gita-bhashya",
-    ) if str(commentary or "").strip() else ""
+    ) if commentary_text else ""
     return f'<div class="library-gita-commentary-pair">{root}{gloss}</div>'
 
 
@@ -1888,7 +1895,7 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
             for number in chapters:
                 verses = _gita_chapter_verses(number)
                 blocks = "".join(
-                    _sanskrit_block(_gita_normalize_root_verse(verse), class_name="library-sanskrit-text library-gita-verse")
+                    _sanskrit_block(_gita_normalize_root_verse(verse), class_name="library-sanskrit-text library-sanskrit-plain-verse")
                     for verse in verses
                 )
                 if blocks:
@@ -2404,7 +2411,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-contents-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -2456,7 +2463,7 @@ def _gita_sanskrit_chapter_page(
         verse_html = "".join(
             _sanskrit_block(
                 _gita_normalize_root_verse(verse),
-                class_name="library-sanskrit-text library-gita-verse",
+                class_name="library-sanskrit-text library-sanskrit-plain-verse",
             )
             for verse in verses
         )
@@ -2477,7 +2484,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-contents-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -3038,7 +3045,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-contents-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true">
   <main class="site-main"><article class="hp-home">
@@ -3073,7 +3080,7 @@ def _text_page(
   <title>{escape(reader_label)} — {escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-contents-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="{body_classes} library-sanskrit-reader-full" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true"{root_only_attr}>
   <main class="site-main"><article class="hp-home">
@@ -3086,7 +3093,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-sanskrit-contents-readers-1"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-2"></script>
 </body>
 </html>
 '''
@@ -3102,7 +3109,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-contents-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -3118,7 +3125,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-sanskrit-contents-readers-1"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-2"></script>
 </body>
 </html>
 '''
@@ -3202,7 +3209,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-sanskrit-contents-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page">
   <main class="site-main"><article class="hp-home">
@@ -3336,6 +3343,10 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                 raise RuntimeError(f"Catalog work {work.get('id')} is missing {required}.")
         english_outline = _outline_for_edition(work, {"id": "english-translation", "kind": "english"})
         sanskrit_outline = _outline_for_edition(work, {"id": "sanskrit-text", "kind": "sanskrit"})
+        if work["id"] == "brahma-sutras" and (
+            english_outline != work["outline"] or sanskrit_outline != work["outline"]
+        ):
+            raise RuntimeError("Brahma Sūtra editions must share the full source-backed contents outline.")
         if work["id"] not in _SANSKRIT_CONTENTS_READER_WORKS and english_outline != sanskrit_outline:
             raise RuntimeError(f"{work['id']} Sanskrit contents do not match the English translation contents.")
         for commentary in work.get("commentaries", []):
@@ -3346,7 +3357,15 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                 work,
                 {"id": sanskrit_id, "kind": "sanskrit-bhashya", "commentary": commentary},
             )
-            if work["id"] in _SANSKRIT_CONTENTS_READER_WORKS:
+            if work["id"] == "brahma-sutras":
+                if (
+                    english_commentary_outline != work["outline"]
+                    or sanskrit_commentary_outline != work["outline"]
+                ):
+                    raise RuntimeError(
+                        f"{work['id']}/{commentary['id']} does not use the shared full Brahma Sūtra contents outline."
+                    )
+            elif work["id"] in _SANSKRIT_CONTENTS_READER_WORKS:
                 if sanskrit_outline != sanskrit_commentary_outline:
                     raise RuntimeError(
                         f"{work['id']}/{commentary['id']} Sanskrit contents differ from the shared root-text contents."
