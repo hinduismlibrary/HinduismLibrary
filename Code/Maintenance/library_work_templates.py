@@ -984,6 +984,8 @@ _GITA_WIKISOURCE_COMMENTARY_TITLES = {
     "purushottama": ("पुरुषोत्तमव्याख्या",),
     "nilakantha": ("नीलकण्ठव्याख्या",),
     "abhinavagupta": ("अभिनवगुप्तव्याख्या",),
+    "dhanapati": ("धनपतिव्याख्या",),
+    "madhusudana": ("मधुसूदनसरस्वतीव्याख्या",),
 }
 
 
@@ -1362,6 +1364,59 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     if not route:
         return None
     pages = route.get("pages", {})
+    if (
+        work["id"] == "brahma-sutras"
+        and edition["id"] == "sanskrit-with-vachaspati-misra-bhashya"
+    ):
+        chapter, pada = _chapter_numbers(label)
+        if chapter is None:
+            chapter = _first_outline_number(unit_id)
+        if chapter is not None and pada is not None:
+            # Bhāmatī has already been split at its printed Pāda headings.
+            # Do not pass a numeric section key to the browser extractor:
+            # citations inside the commentary can make that heuristic overlap
+            # the preceding Pāda.
+            return pages.get(f"{chapter}.{pada}")
+    if work["id"] == "katha-upanisad":
+        vallī_match = re.search(r"adhyaya-(\d+)-vall(?:i)?-(\d+)", unit_id)
+        if vallī_match:
+            # The Sanskrit display label spells Vallī ordinals out in words,
+            # so its visible text cannot provide the source's 1.1–2.3 key.
+            # Resolve from the stable outline unit ID to keep each Vallī on
+            # its own pinned source page instead of reusing Vallī 1.
+            source_key = f"{int(vallī_match.group(1))}.{int(vallī_match.group(2))}"
+            return pages.get(source_key)
+    if work["id"] == "mundaka-upanisad":
+        khaṇḍa_match = re.search(r"mundaka-(\d+)-khand-(\d+)", unit_id)
+        default = route.get("default")
+        if khaṇḍa_match and default:
+            # Each of the three Muṇḍakas restarts its Khaṇḍa count at one.
+            # Use both numbers so Khaṇḍa 1 does not repeat across all three.
+            source_key = f"{int(khaṇḍa_match.group(1))}.{int(khaṇḍa_match.group(2))}"
+            return {**default, "sourceSectionKey": source_key}
+    if (
+        work["id"] in {"brhadaranyaka-upanisad", "chandogya-upanisad"}
+        and edition["id"] == "sanskrit-with-shankara-bhashya"
+    ):
+        default = route.get("default")
+        chapter = _first_outline_number(unit_id) or _first_outline_number(label)
+        if default and chapter is not None:
+            # These pinned sources contain the entire commentary in one file.
+            # Select the chapter prefix only; a chapter.chapter key would
+            # incorrectly narrow the reader to just its first Brāhmaṇa.
+            return {**default, "sourceSectionKey": str(chapter)}
+    if work["id"] == "prasna-upanisad":
+        prasna_match = re.search(r"prasna-(\d{3})$", unit_id)
+        chapter_match = re.search(r"chapter-(\d+)", unit_id)
+        question_number = int(prasna_match.group(1)) if prasna_match else int(chapter_match.group(1)) if chapter_match else None
+        if question_number is not None:
+            source_key = str(question_number)
+            record = pages.get(source_key) or route.get("default")
+            if record:
+                # The mūla witness has one pinned file per question; Śaṅkara's
+                # witness is a single page whose numbered mantras restart at
+                # the question boundary.
+                return {**record, "sourceSectionKey": source_key} if route.get("default") else record
     if work["id"] == "bhagavad-gita" and edition["id"] == "sanskrit-with-shankara-bhashya":
         _division, chapter = _chapter_numbers(label)
         chapter = chapter or _first_outline_number(unit_id)
@@ -2183,6 +2238,13 @@ def _iast_to_devanagari(value: str) -> str:
             index += len(token)
             continue
         character = value[index]
+        # A consonant at the end of an IAST word is written with virāma in
+        # Devanāgarī. The previous helper only emitted virāma before another
+        # consonant, silently changing forms such as mantrān to मन्त्रान.
+        # Close the consonant before whitespace and punctuation, and at end
+        # of input, while leaving vocalic diacritics to their own handling.
+        if pending_consonant and (character.isspace() or character in ".,;:!?()[]{}—–-/\\|"):
+            result.append("्")
         if character == "ṃ":
             result.append("ं")
         elif character == "ḥ":
@@ -2193,6 +2255,8 @@ def _iast_to_devanagari(value: str) -> str:
             result.append(character)
         pending_consonant = False
         index += 1
+    if pending_consonant:
+        result.append("्")
     return "".join(result)
 
 
@@ -2822,6 +2886,11 @@ def _text_page(
                 ).get("pages", {})
                 if edition["kind"] == "sanskrit":
                     record = brahma_pages.get(source_section_key)
+                elif edition["id"] == "sanskrit-with-vachaspati-misra-bhashya":
+                    # Bhāmatī source pages are already split at explicit Pāda
+                    # headings. Resolve each one directly by chapter.pāda and
+                    # never fall back to a one-file-per-chapter witness.
+                    record = _wikisource_record(work, edition, source_label or label, unit_id)
                 else:
                     chapter_number = _first_outline_number(source_label or label)
                     record = brahma_pages.get(str(chapter_number)) if chapter_number is not None else None
@@ -2964,7 +3033,7 @@ def _text_page(
 
         if reader_division and work["id"] == "brahma-sutras" and not parent_ids:
             chapter_label = display_label(source_label)
-            if edition["kind"] == "sanskrit":
+            if edition["kind"] == "sanskrit" or edition["id"] == "sanskrit-with-vachaspati-misra-bhashya":
                 padas = division.get("children") or division.get("units") or []
                 for pada_number, pada in enumerate(padas, 1):
                     unit_templates.append((

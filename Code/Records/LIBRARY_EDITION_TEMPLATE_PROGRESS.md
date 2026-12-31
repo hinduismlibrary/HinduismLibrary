@@ -341,3 +341,13 @@ Known source limits: the home page’s requested “every bhāṣya” claim exc
 - Gītā-specific checks confirm identical chapter anchors and 701 distinct root-verse markers on the raw text and the four locally pinned commentary routes.
 - All 36 Gītā edition pages now use the same 18 internal chapter anchors. Clickable source links have been removed from the Gītā contents and Sanskrit chapter bodies; plain-text source/license details sit collapsed after the contents.
 - Sanskrit Gītā contents now render as one अध्यायाः heading with numbered Devanāgarī titles (अध्यायः १ — अर्जुनविषादयोगः through अध्यायः १८ — मोक्षसंन्यासयोगः); every link resolves to the matching chapter heading.
+
+## Verified additions in the current publishing batch
+
+- Corrected Sanskrit source selection for Kaṭha Vallīs, Muṇḍaka Khaṇḍas, Praśna questions, and the complete chapter sections of Bṛhadāraṇyaka and Chāndogya Śaṅkara-bhāṣyas. Aitareya now has three pinned mūla chapters and three matching Śaṅkara chapters; Śvetāśvatara has six pinned mūla chapters.
+- The Brahma Sūtra Bhāmatī route now selects 16 separate, pinned Pāda files. It preserves the source's 550 locator occurrences and 548 distinct locator tuples; this witness is not asserted to cover a canonical 555-sūtra sequence.
+- Manu–Medhātithi now has all 12 chapter texts as Devanāgarī mechanical transliterations of the pinned CC BY 4.0 IAST edition. The four chapter-8 source parts were checked for exact, nonoverlapping coverage of 8.1–8.420. Editorial source notes remain in metadata and are not presented as Sanskrit.
+- Added Gītā source matching for Dhanapati and Madhusūdana chapter-wise commentaries. This expands the locally available commentary routes but does not claim that every named Gītā commentary is transcribed.
+- Fixed final virāma handling in the IAST converter and regenerated Viṣṇusmṛti (100 chapters) and Bṛhaspati (29 chapters) Sanskrit files from their pinned GRETIL source data.
+- The clean build generated 109 work pages, 342 edition templates, and 38,705 linked unit templates. The library-template, Sanskrit section extraction, IAST conversion, Medhātithi source, and Viṣṇusmṛti source checks passed.
+- Still unresolved: five Madhva Upaniṣad commentary routes; several Smṛti commentary routes; Skanda's 414 chapters without exact source crosswalks; Garuḍa's 24 pending chapter transcriptions; Mārkaṇḍeya chapters 135–137 pending transcription; Agni chapter 369; Liṅga chapter 32; and Brahmavaivarta chapter 7. These remain source gaps and are not labeled complete.
