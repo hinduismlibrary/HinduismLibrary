@@ -1,51 +1,74 @@
 # Hinduism Library
 
-**Hindu scripture, Sanskrit books and source texts, English translations, and scholarship—brought together for close reading.**
+**Sanskrit texts, English translations, and Hindu philosophy—organized for close reading.**
 
 <p align="center">
-  <a href="https://hinduismlibrary.github.io/HinduismLibrary/">Explore the live library ↗</a>
+  <a href="https://hinduismlibrary.github.io/HinduismLibrary/">Explore the library ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://hinduismlibrary.github.io/HinduismLibrary/pages/purana-library/">Browse the Puranas</a>
+  <a href="https://hinduismlibrary.github.io/HinduismLibrary/search/">Search texts</a>
   &nbsp;·&nbsp;
-  <a href="https://hinduismlibrary.github.io/HinduismLibrary/sitemap.xml">Open the XML sitemap</a>
+  <a href="https://hinduismlibrary.github.io/HinduismLibrary/articles/">Essays and research</a>
+  &nbsp;·&nbsp;
+  <a href="https://hinduismlibrary.github.io/HinduismLibrary/sitemap.xml">XML sitemap</a>
 </p>
 
-Hinduism Library is a public digital library for readers exploring Hindu scriptures, Sanskrit literature, Vedanta philosophy, and Indological research. Its growing catalogue brings together works from the Vedic tradition, Upanishads, Itihasas, Puranas, Smritis, Agamas, Advaita Vedanta, and related schools of thought.
+Hinduism Library is a public digital library for studying Hindu scripture, classical Sanskrit books, and Indian religious philosophy in context. It brings primary texts, English translations, traditional commentaries, and source references together in one browsable collection.
 
-Text pages can pair Sanskrit source material and IAST transliteration with English translation, word-for-word glosses, commentary, and references. Coverage varies by work: some entries are hosted reading pages, while others are catalogue records or links to external editions.
+Its scope includes works associated with the Vedas and Vedānta, the Upaniṣads, Itihāsas such as the Rāmāyaṇa and Mahābhārata, the Purāṇas, Smṛtis, and Āgamas. The catalogue also includes classical bhāṣya literature, Advaita Vedānta texts, selected Buddhist philosophy, introductions to Hindu thought, and research in history and Indology.
 
-## Collection snapshot
+## Library at a glance
 
 <p align="center">
-  <img src="README-assets/coverage-dashboard.svg" alt="Hinduism Library snapshot for 31 December 2026: 109 indexed books and text works, 59 commentary records, and 2,084 URLs in the live sitemap. Works by collection: 41 Smritis, 30 Advaita texts, 20 Puranas, 13 Upanishads, two Prasthanatrayi works, two Itihasas, and one Buddhist philosophy work." width="100%">
+  <img src="README-assets/coverage-dashboard.svg" alt="Hinduism Library snapshot for 31 December 2026: 109 catalogued works, 59 commentary records, and 2,084 URLs in the live XML sitemap." width="100%">
 </p>
 
-**Snapshot: 31 December 2026.** The work and commentary totals come from the text catalogue; the URL total comes from the live XML sitemap. Commentary records include hosted editions and identified source or edition references, so the count does not mean every commentary is available here as a complete text.
+**Snapshot: 31 December 2026.** The work and commentary totals are counted from the text catalogue; the URL total comes from the live sitemap. Commentary records include hosted editions and identified sources, so the count does not mean every commentary is available here as a complete text.
 
-The catalogue currently spans **41 Smriti entries**, **30 Advaita works**, **20 Purana entries**, **13 Upanishads**, and five works across the Prasthanatrayi, Itihasa, and Buddhist philosophy collections.
+## Reading Hindu texts in context
 
-## What you can explore
+Many pages place Sanskrit source material beside an English translation. Depending on the work, readers may also find Devanāgarī, IAST transliteration, word-for-word glosses, notes, and commentary. This makes it possible to follow a passage across the source text, its translation, and a bhāṣya (traditional commentary).
 
-- **Hindu scriptures and Sanskrit texts:** Vedic and Vedanta literature, Upanishads, Itihasas, Puranas, Smritis, and Agamas.
-- **English translations and bhashyas:** Sanskrit source text, IAST transliteration, verse-level translation, word-for-word glosses, and classical commentary where available.
-- **Hindu philosophy and research:** Vedanta, Advaita Vedanta, Buddhist philosophy, textual study, Hindu history, and Indology.
+Coverage varies by work. Each catalogue entry indicates whether it leads to a hosted reading page, an edition record, or an external source. Readers can see what material is available before relying on a translation or commentary.
 
-## Translation and source notes
+## English translations and source notes
 
-Paid AI language models have assisted with complete English translations for many works for which the project did not find a complete translation in the sources it reviewed. This describes the project's source review, not a claim that no other translation exists. AI-assisted translations can contain errors; readers should compare them with available Sanskrit texts, source editions, and scholarship.
+Paid AI language models have helped prepare full English working translations for many works for which the project could not locate a complete translation in its reviewed sources. This describes the project's search; it does not mean that no other translation exists. AI-assisted translations may contain errors and should be compared with the Sanskrit text, cited editions, and independent scholarship.
+
+## Browse the library
+
+### Hindu scriptures and primary texts
+
+Explore Vedic and Vedānta literature, the Upaniṣads, Itihāsas, Purāṇas, Smṛtis, and Āgamas through text pages, catalogue entries, and dedicated indexes.
+
+### Commentaries and philosophy
+
+Study classical bhāṣyas, Vedānta and Advaita Vedānta treatises, and selected Buddhist philosophical works. Where the source material is available, commentary can be read alongside the text it interprets.
+
+### Hindu studies and Indology
+
+The site's essays and reference pages cover Hindu traditions, Sanskrit, textual history, Purāṇic chronology, philosophy, and Indological research.
 
 ## Site map
 
-| Area | Start here |
+### Scripture collections
+
+| Collection | Browse |
 | --- | --- |
-| Main library and text collections | [Hinduism Library home](https://hinduismlibrary.github.io/HinduismLibrary/) |
-| Vedic literature, Vedanta, and Upanishads | [Prasthanatrayi and Upanishad collection](https://hinduismlibrary.github.io/HinduismLibrary/#prasthanatrayi) |
-| Itihasas | [Ramayana and Mahabharata collection](https://hinduismlibrary.github.io/HinduismLibrary/#itihasa) |
-| Puranas | [Purana Library: texts and study resources](https://hinduismlibrary.github.io/HinduismLibrary/pages/purana-library/) |
-| Smritis | [Smriti catalogue](https://hinduismlibrary.github.io/HinduismLibrary/#smritis) |
-| Agamas | [Study: the scriptural status of the Agamas](https://hinduismlibrary.github.io/HinduismLibrary/articles/a-case-for-the-scriptural-validity-of-the-agamas/) |
-| Bhashyas and Advaita Vedanta | [Advaita treatises and stotrams](https://hinduismlibrary.github.io/HinduismLibrary/pages/advaita-treatises-and-stotrams/) |
+| Library home and all collections | [Hinduism Library home](https://hinduismlibrary.github.io/HinduismLibrary/) |
+| Vedas, Vedānta, and Upanishads | [Prasthānatrayī and Upaniṣad collection](https://hinduismlibrary.github.io/HinduismLibrary/#prasthanatrayi) |
+| Itihasas | [Rāmāyaṇa and Mahābhārata directory](https://hinduismlibrary.github.io/HinduismLibrary/#itihasa) |
+| Puranas | [Purāṇa Library: texts and study resources](https://hinduismlibrary.github.io/HinduismLibrary/pages/purana-library/) |
+| Smritis | [Smṛti catalogue](https://hinduismlibrary.github.io/HinduismLibrary/#smritis) |
+| Agamas | [Study of the scriptural status of the Āgamas](https://hinduismlibrary.github.io/HinduismLibrary/articles/a-case-for-the-scriptural-validity-of-the-agamas/) |
+
+### Commentaries, philosophy, and research
+
+| Area | Browse |
+| --- | --- |
+| Bhagavad Gita and commentaries | [Bhagavad Gītā reader](https://hinduismlibrary.github.io/HinduismLibrary/pages/bhagavad-gita/) |
+| Advaita Vedanta texts | [Advaita treatises and stotrams](https://hinduismlibrary.github.io/HinduismLibrary/pages/advaita-treatises-and-stotrams/) |
+| Buddhist philosophy | [Mūlamadhyamakakārikā with Candrakīrti's commentary](https://hinduismlibrary.github.io/HinduismLibrary/articles/mulamadhyamakakarika-with-chandrakirti/) |
 | Indology and history | [Indology collection](https://hinduismlibrary.github.io/HinduismLibrary/pages/indology/) |
-| Hinduism and philosophy introductions | [Hinduism](https://hinduismlibrary.github.io/HinduismLibrary/pages/introduction-to-hinduism/) · [Eastern philosophy](https://hinduismlibrary.github.io/HinduismLibrary/pages/introduction-to-eastern-philosophy/) |
+| Introductions | [Hinduism](https://hinduismlibrary.github.io/HinduismLibrary/pages/introduction-to-hinduism/) · [Eastern philosophy](https://hinduismlibrary.github.io/HinduismLibrary/pages/introduction-to-eastern-philosophy/) |
 | Essays and research | [All articles](https://hinduismlibrary.github.io/HinduismLibrary/articles/) |
-| Complete crawl map | [XML sitemap](https://hinduismlibrary.github.io/HinduismLibrary/sitemap.xml) |
+| Full site index | [XML sitemap](https://hinduismlibrary.github.io/HinduismLibrary/sitemap.xml) |
