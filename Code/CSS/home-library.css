@@ -1170,26 +1170,27 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-editi
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-content {
-  max-width: 68rem !important;
-  margin: 1.2rem auto 0 !important;
+  width: calc(100% - 1.5rem) !important;
+  max-width: 60rem !important;
+  margin: 1rem auto 0 !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-verse {
   margin: 0 !important;
-  padding: 1.1rem 0 1.25rem !important;
+  padding: .75rem 0 .9rem !important;
   border-top: 1px solid var(--hl-rule) !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-verse-number {
-  margin: 0 0 .65rem !important;
+  margin: 0 0 .45rem !important;
   color: var(--hl-accent) !important;
   font: 650 .92rem/1.4 ui-sans-serif, system-ui, sans-serif !important;
   font-variant-numeric: tabular-nums !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-speaker-unit {
-  margin: 0 0 .15rem !important;
-  padding: .8rem 1rem 1rem !important;
+  margin: 0 0 .1rem !important;
+  padding: .65rem .8rem .75rem !important;
   border-inline-start: 3px solid var(--hl-accent) !important;
   background: var(--hl-hover) !important;
 }
@@ -1203,16 +1204,20 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-speak
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-field {
-  margin: .65rem 0 0 !important;
-  padding-top: .45rem !important;
+  display: grid !important;
+  grid-template-columns: 6.5rem minmax(0, 1fr) !important;
+  align-items: start !important;
+  column-gap: .8rem !important;
+  margin: .35rem 0 0 !important;
+  padding-top: .3rem !important;
   border-top: 1px solid var(--hl-rule) !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-field h3 {
-  margin: 0 0 .25rem !important;
+  margin: .13rem 0 0 !important;
   color: var(--hl-muted) !important;
-  font: 650 .74rem/1.35 ui-sans-serif, system-ui, sans-serif !important;
-  letter-spacing: .04em !important;
+  font: 650 .68rem/1.4 ui-sans-serif, system-ui, sans-serif !important;
+  letter-spacing: .035em !important;
   text-transform: uppercase !important;
 }
 
@@ -1226,22 +1231,22 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-trans
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-deva {
   color: var(--hl-fg) !important;
-  font: 1.18rem/1.9 "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif !important;
+  font: 1.12rem/1.65 "Noto Serif Devanagari", "Nirmala UI", "Kohinoor Devanagari", serif !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-iast {
   color: var(--hl-fg) !important;
-  font: 1rem/1.7 Georgia, "Times New Roman", serif !important;
+  font: .96rem/1.55 Georgia, "Times New Roman", serif !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-translation {
-  max-width: 64rem !important;
+  max-width: 54rem !important;
   color: var(--hl-fg) !important;
-  font: 1rem/1.65 Georgia, "Times New Roman", serif !important;
+  font: .97rem/1.5 Georgia, "Times New Roman", serif !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word {
-  margin: .75rem 0 0 !important;
+  margin: .5rem 0 0 !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary,
@@ -1249,15 +1254,47 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-sourc
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes > summary {
   display: inline-flex !important;
   align-items: center !important;
-  gap: .4rem !important;
-  padding: .4rem .65rem !important;
-  border: 1px solid var(--hl-rule) !important;
-  border-radius: .4rem !important;
-  background: var(--hl-hover) !important;
+  gap: .35rem !important;
+  min-height: 2rem !important;
+  padding: .15rem 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
   color: var(--hl-accent) !important;
   cursor: pointer !important;
-  font: 650 .86rem/1.35 ui-sans-serif, system-ui, sans-serif !important;
-  list-style-position: inside !important;
+  font: 650 .8rem/1.35 ui-sans-serif, system-ui, sans-serif !important;
+  list-style: none !important;
+}
+
+html body.library-catalog-home.library-brahma-chapter-page summary::-webkit-details-marker {
+  display: none !important;
+}
+
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary:hover,
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes > summary:hover,
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes > summary:hover {
+  text-decoration: underline !important;
+  text-underline-offset: .16em !important;
+}
+
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary::before,
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes > summary::before,
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes > summary::before {
+  content: "+" !important;
+  display: inline-block !important;
+  width: .85rem !important;
+  text-align: center !important;
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+}
+
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word[open] > summary::before {
+  content: "−" !important;
+}
+
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes[open] > summary::before,
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes[open] > summary::before {
+  content: "−" !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary:focus-visible,
@@ -1270,18 +1307,19 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-readi
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-list {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 0 1.4rem !important;
-  margin: .65rem 0 0 !important;
+  gap: 0 1rem !important;
+  max-width: 54rem !important;
+  margin: .35rem 0 0 !important;
   padding: 0 !important;
   list-style: none !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-list li {
   display: grid !important;
-  grid-template-columns: minmax(8.5rem, .8fr) minmax(0, 1.2fr) !important;
-  gap: .5rem !important;
+  grid-template-columns: minmax(7rem, .7fr) minmax(0, 1.3fr) !important;
+  gap: .4rem !important;
   min-width: 0 !important;
-  padding: .4rem 0 !important;
+  padding: .25rem 0 !important;
   border-top: 1px solid var(--hl-rule) !important;
 }
 
@@ -1289,25 +1327,25 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss
   display: flex !important;
   flex-direction: column !important;
   min-width: 0 !important;
-  line-height: 1.4 !important;
+  line-height: 1.3 !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-word [lang="sa-Deva"] {
   color: var(--hl-fg) !important;
-  font: 1rem/1.55 "Noto Serif Devanagari", "Nirmala UI", serif !important;
+  font: .94rem/1.4 "Noto Serif Devanagari", "Nirmala UI", serif !important;
   overflow-wrap: anywhere !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-word [lang="sa-Latn"] {
   color: var(--hl-muted) !important;
-  font: .8rem/1.4 Georgia, "Times New Roman", serif !important;
+  font: .77rem/1.3 Georgia, "Times New Roman", serif !important;
   overflow-wrap: anywhere !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-meaning {
-  align-self: center !important;
+  align-self: start !important;
   color: var(--hl-fg) !important;
-  font: .9rem/1.5 Georgia, "Times New Roman", serif !important;
+  font: .85rem/1.4 Georgia, "Times New Roman", serif !important;
   overflow-wrap: anywhere !important;
 }
 
@@ -1356,11 +1394,23 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-uncer
     margin-top: .8rem !important;
   }
 
+  html body.library-catalog-home.library-brahma-chapter-page .library-brahma-field {
+    grid-template-columns: 5.4rem minmax(0, 1fr) !important;
+    column-gap: .6rem !important;
+  }
+
   html body.library-catalog-home.library-brahma-chapter-page .library-brahma-deva {
-    font-size: 1.08rem !important;
+    font-size: 1.04rem !important;
   }
 
   html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-list {
     grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+@media (max-width: 420px) {
+  html body.library-catalog-home.library-brahma-chapter-page .library-brahma-field {
+    grid-template-columns: 4.8rem minmax(0, 1fr) !important;
+    column-gap: .45rem !important;
   }
 }
