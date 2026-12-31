@@ -350,6 +350,7 @@
 
   function renderCommentaryText(host, text, sourceLink) {
     const nodes = [];
+    const isBrahmaSutraEdition = document.body?.dataset?.workId === "brahma-sutras";
     if (sourceLink && !isGitaEdition(host) && !hidesSourceCredit(host)) {
       const attribution = document.createElement("p");
       attribution.className = "library-source-attribution";
@@ -373,7 +374,7 @@
       }
     }
     let blocks = commentaryBlocks(text, sourceTitle, true);
-    if (document.body?.dataset?.workId === "brahma-sutras") {
+    if (isBrahmaSutraEdition) {
       const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
       if (range) {
         blocks = filterBrahmaSutraCommentaryRange(blocks, host, range);
@@ -390,17 +391,26 @@
       if (block.type === "root") {
         const verse = document.createElement("div");
         verse.className = "library-commentary-verse";
+        if (isBrahmaSutraEdition) {
+          verse.style.setProperty("margin", "0", "important");
+          verse.style.setProperty("padding", "0 0 .35rem .9rem", "important");
+        }
         for (const line of block.lines) {
           const root = document.createElement("p");
           root.className = "library-commentary-root-verse";
           root.lang = "sa-Deva";
           root.textContent = displayRootText([line]);
+          if (isBrahmaSutraEdition) root.style.setProperty("margin", "0", "important");
           verse.append(root);
         }
         wrapper.append(verse);
       } else {
         const prose = document.createElement("p");
         prose.className = "library-commentary-prose";
+        if (isBrahmaSutraEdition) {
+          prose.style.setProperty("margin", "0", "important");
+          prose.style.setProperty("white-space", "normal", "important");
+        }
         const isBrahmaSutraChapterOne = document.body?.dataset?.workId === "brahma-sutras"
           && /\/sanskrit-with-shankara-bhashya\/chapters\/chapter-1\/?$/.test(window.location.pathname);
         prose.textContent = isBrahmaSutraChapterOne
