@@ -683,27 +683,6 @@ def _brahma_purana_chapter_one_page(work: dict) -> str:
         "मुनय ऊचुः": [{"deva": "मुनय", "gloss": "the sages"}, {"deva": "ऊचुः", "gloss": "said"}],
         "लोमहर्षण उवाच": [{"deva": "लोमहर्षण", "gloss": "Lomaharṣaṇa"}, {"deva": "उवाच", "gloss": "said"}],
     }
-    opening_records = [
-        {
-            "label": "Invocation",
-            "deva": source["opening"][0],
-            "translation": "Reverence to Śrī Gaṇeśa.",
-            "words": [{"deva": "श्रीगणेशाय", "gloss": "to Śrī Gaṇeśa"}, {"deva": "नमः", "gloss": "reverence"}],
-        },
-        {
-            "label": "Section heading",
-            "deva": source["opening"][1],
-            "translation": "At the outset: description of Naimiṣa Forest.",
-            "words": [
-                {"deva": "तत्रादौ", "gloss": "there, at the outset"},
-                {"deva": "नैमिषारण्य-वर्णनम्", "gloss": "description of Naimiṣa Forest"},
-            ],
-        },
-    ]
-    opening_html = "".join(
-        _brahma_reading_unit(record["label"], record["deva"], record["translation"], record["words"])
-        for record in opening_records
-    )
     verse_html = []
     for source_verse in source["verses"]:
         number = source_verse["number"]
@@ -748,7 +727,7 @@ def _brahma_purana_chapter_one_page(work: dict) -> str:
   <title>Brahma Purāṇa — Chapter 1 | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-7">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-8">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -759,7 +738,6 @@ def _brahma_purana_chapter_one_page(work: dict) -> str:
       <p class="library-brahma-chapter-subtitle" lang="en">Description of the First Creation</p>
     </header>
     <section class="library-brahma-content" aria-label="Chapter 1 text">
-      {opening_html}
       {''.join(verse_html)}
       {colophon_html}
     </section>

@@ -582,20 +582,22 @@ def verify_brahma_chapter_one() -> list[str]:
         errors.append("Brahma Purāṇa chapter 1 reader must render verses 1.1–1.56 in source order")
     if html.count('class="library-brahma-speaker-unit"') != 2:
         errors.append("Brahma Purāṇa chapter 1 must keep both speaker text blocks aligned")
-    if html.count('class="library-brahma-word-for-word"') != 61:
+    if html.count('class="library-brahma-word-for-word"') != 59:
         errors.append("Brahma Purāṇa chapter 1 must render one Word for word disclosure for each reading unit")
     for class_name in ("library-brahma-script-pair", "library-brahma-deva", "library-brahma-iast", "library-brahma-translation"):
-        if html.count(f'class="{class_name}"') != 61:
+        if html.count(f'class="{class_name}"') != 59:
             errors.append(f"Brahma Purāṇa chapter 1 must render {class_name} for all aligned reading units")
     if any(f"<h3>{label}</h3>" in html for label in ("Devanāgarī", "IAST", "Translation")):
         errors.append("Brahma Purāṇa chapter 1 must not repeat language labels above each text block")
-    if html.count("<summary>Word for word</summary>") != 61:
+    if html.count("<summary>Word for word</summary>") != 59:
         errors.append("Brahma Purāṇa chapter 1 must use the Word for word label for all disclosures")
     rendered_headings = re.findall(r'<h2 class="library-brahma-verse-number">([^<]+)</h2>', html)
     if rendered_headings != expected_labels:
         errors.append("Brahma Purāṇa chapter 1 must show only numbered verse headings")
     if "library-brahma-source-notes" in html or "Uncertain source readings" in html or "This reading follows the 56 numbered verses" in html:
         errors.append("Brahma Purāṇa chapter 1 must omit source notes and explanatory headings")
+    if "श्रीगणेशाय नमः" in html or "तत्रादौ नैमिषारण्य-वर्णनम्" in html:
+        errors.append("Brahma Purāṇa chapter 1 must start with numbered verse 1.1")
 
     source = _brahma_purana_chapter_one_source()
     for edition_id in ("english-translation", "sanskrit-text"):
