@@ -346,6 +346,7 @@ Gītā page update: the Śaṅkara Sanskrit Chapter 1 reader now displays the pi
 
 ## Verified additions in the current publishing batch
 
+- Brahma Sūtras: replaced the incomplete mūla mapping with all 555 TEI-located sūtras across the four adhyāyas and explicitly paired each root with the Śaṅkara source stream. Browser checks passed for all eight chapter readers (mūla: 134/157/186/78; Śaṅkara roots: 134/157/186/78), with no loading placeholders or page errors. This confirms root-text rendering and pairing; it does not establish complete witnesses for every other Brahma Sūtra commentary.
 - Corrected Sanskrit source selection for Kaṭha Vallīs, Muṇḍaka Khaṇḍas, Praśna questions, and the complete chapter sections of Bṛhadāraṇyaka and Chāndogya Śaṅkara-bhāṣyas. Aitareya now has three pinned mūla chapters and three matching Śaṅkara chapters; Śvetāśvatara has six pinned mūla chapters.
 - The Brahma Sūtra Bhāmatī route now selects 16 separate, pinned Pāda files. It preserves the source's 550 locator occurrences and 548 distinct locator tuples; this witness is not asserted to cover a canonical 555-sūtra sequence.
 - Manu–Medhātithi now has all 12 chapter texts as Devanāgarī mechanical transliterations of the pinned CC BY 4.0 IAST edition. The four chapter-8 source parts were checked for exact, nonoverlapping coverage of 8.1–8.420. Editorial source notes remain in metadata and are not presented as Sanskrit.

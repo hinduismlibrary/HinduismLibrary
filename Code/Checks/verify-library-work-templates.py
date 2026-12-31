@@ -575,6 +575,38 @@ def verify_brahma_sutra_rendering() -> list[str]:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     brahma = next(work for work in catalog.get("works", []) if work.get("id") == "brahma-sutras")
     editions = ["sanskrit-text", *(f"sanskrit-with-{item['id']}-bhashya" for item in brahma.get("commentaries", []))]
+    expected_root_counts = {1: 134, 2: 157, 3: 186, 4: 78}
+    source_route = _wikisource_manifest().get("routes", {}).get("brahma-sutras/sanskrit-text", {})
+    for chapter, expected_count in expected_root_counts.items():
+        record = (source_route.get("pages") or {}).get(str(chapter), {})
+        source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+        source_text = source_path.read_text(encoding="utf-8") if source_path.is_file() else ""
+        root_count = len(
+            re.findall(
+                r"(?m)^.+\s+ब्रसू[-–.]\s*"
+                + str(chapter)
+                + r"\.[०-९0-9]+\.[०-९0-9]+[a-z]?\s*$",
+                source_text,
+            )
+        )
+        if root_count != expected_count:
+            errors.append(
+                f"Brahma Sūtra plain Sanskrit chapter {chapter} has {root_count} sourced roots; expected {expected_count}"
+            )
+
+    shankara_route = _wikisource_manifest().get("routes", {}).get(
+        "brahma-sutras/sanskrit-with-shankara-bhashya", {}
+    )
+    for chapter, expected_count in expected_root_counts.items():
+        record = (shankara_route.get("pages") or {}).get(str(chapter), {})
+        source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+        source_text = source_path.read_text(encoding="utf-8") if source_path.is_file() else ""
+        root_count = source_text.count("[[ROOT]]")
+        if root_count != expected_count or record.get("rootSutraCount") != expected_count:
+            errors.append(
+                f"Śaṅkara Brahma Sūtra chapter {chapter} has {root_count} explicitly paired roots; expected {expected_count}"
+            )
+
     shared_labels: list[str] | None = None
     for edition_id in editions:
         index = root / edition_id / "index.html"
