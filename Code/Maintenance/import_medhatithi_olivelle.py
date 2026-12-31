@@ -224,6 +224,7 @@ def main() -> None:
     SOURCE_DIR.mkdir(parents=True, exist_ok=True)
     READER_DIR.mkdir(parents=True, exist_ok=True)
     chapter_records: dict[str, object] = {}
+    route_pages: dict[str, object] = {}
     source_hashes: dict[str, str] = {}
     for chapter, names in FILES.items():
         iast_parts: list[str] = []
@@ -263,6 +264,13 @@ def main() -> None:
         out_name = f"chapter-{chapter:02d}.txt"
         out_path = READER_DIR / out_name
         out_path.write_text(joined_deva.rstrip() + "\n", encoding="utf-8")
+        route_pages[str(chapter)] = {
+            "file": out_path.relative_to(ROOT / "Scriptures/Data").as_posix(),
+            "sha256": hashlib.sha256(out_path.read_bytes()).hexdigest(),
+            "title": f"अध्यायः {str(chapter).translate(str.maketrans('0123456789', '०१२३४५६७८९'))}",
+            "revisionUrl": str(source_files[0]["revisionUrl"]),
+            "sourceChapter": chapter,
+        }
         chapter_records[str(chapter)] = {
             "readerFile": out_path.relative_to(ROOT).as_posix(),
             "readerSha256": hashlib.sha256(out_path.read_bytes()).hexdigest(),
@@ -299,6 +307,18 @@ def main() -> None:
         ],
         "coverage": {"chapterCount": 12, "chapterOrder": [str(n) for n in range(1, 13)], "chapters": chapter_records},
         "sourceHashes": source_hashes,
+        "routes": {
+            "manu/sanskrit-with-medhatithi-bhashya": {
+                "source": "Patrick Olivelle's searchable electronic edition",
+                "license": LICENSE,
+                "licenseUrl": LICENSE_URL,
+                "attribution": ATTRIBUTION,
+                "keyDepth": 1,
+                "chapterLabel": "अध्यायः",
+                "chapterNumbering": "Arabic numerals",
+                "pages": route_pages,
+            }
+        },
     }
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Imported {len(chapter_records)} chapters; manifest: {MANIFEST.relative_to(ROOT)}")
