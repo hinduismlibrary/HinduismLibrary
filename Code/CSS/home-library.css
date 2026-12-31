@@ -1244,9 +1244,9 @@ html body.vd-chrome-page.vd-chrome-page.library-catalog-home.library-brahma-chap
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-script-pair {
   display: grid !important;
-  grid-template-columns: minmax(0, 18rem) minmax(0, 24rem) !important;
+  grid-template-columns: fit-content(17rem) fit-content(24rem) !important;
   align-items: start !important;
-  column-gap: .85rem !important;
+  column-gap: .55rem !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-deva,
