@@ -99,11 +99,11 @@
 
   function cleanBrahmaSutraCommentaryProse(lines) {
     return String((Array.isArray(lines) ? lines : []).map(line => String(line || "").trim()).filter(Boolean).join(" "))
-      .replace(/\\s*\\/\\/\\s*/g, " ॥ ")
-      .replace(/\\s*\\/\\s*/g, "। ")
-      .replace(/\\s+/g, " ")
-      .replace(/\\s+([।॥])/g, "$1")
-      .replace(/([।॥])(?=\\S)/g, "$1 ")
+      .replace(/\s*\/\/\s*/g, " ॥ ")
+      .replace(/\s*\/\s*/g, "। ")
+      .replace(/\s+/g, " ")
+      .replace(/\s+([।॥])/g, "$1")
+      .replace(/([।॥])(?=\S)/g, "$1 ")
       .trim();
   }
 
@@ -346,7 +346,7 @@
     wrapper.lang = "sa-Deva";
     const sourceTitle = String(host?.dataset?.sourceTitle || "");
     const isBrahmaSutraChapterOne = document.body?.dataset?.workId === "brahma-sutras"
-      && /\\/sanskrit-with-shankara-bhashya\\/chapters\\/chapter-1\\/?$/.test(window.location.pathname);
+      && /\/sanskrit-with-shankara-bhashya\/chapters\/chapter-1\/?$/.test(window.location.pathname);
     if (isBrahmaSutraChapterOne) {
       document.body.classList.add("brahma-sutra-chapter-one-clean");
       if (!document.getElementById("brahma-sutra-chapter-one-clean-style")) {
