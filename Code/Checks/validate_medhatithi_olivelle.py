@@ -42,6 +42,13 @@ def main() -> None:
         raise AssertionError(f"Expected 12 ordered chapters, got {chapter_keys}.")
     if len(manifest["sourceHashes"]) != 15:
         raise AssertionError("Expected 15 pinned source files, including four chapter-8 parts.")
+    route_id = "manu/sanskrit-with-medhatithi-bhashya"
+    route = manifest.get("routes", {}).get(route_id, {})
+    route_pages = route.get("pages", {})
+    if list(route_pages) != [str(number) for number in range(1, 13)]:
+        raise AssertionError(f"Expected 12 ordered production route pages for {route_id}.")
+    if route.get("licenseUrl") != importer.LICENSE_URL:
+        raise AssertionError("Production route lost its CC BY 4.0 attribution record.")
 
     expected_ch8 = importer.PART_COVERAGE
     actual_ch8: dict[str, set[int]] = {}
@@ -75,6 +82,11 @@ def main() -> None:
             raise AssertionError(f"Generated chapter {chapter} no longer matches pinned source conversion.")
         if hashlib.sha256(output.read_bytes()).hexdigest() != chapter_record["readerSha256"]:
             raise AssertionError(f"Reader file hash mismatch for chapter {chapter}.")
+        route_record = route_pages[str(chapter)]
+        if route_record.get("file") != output.relative_to(ROOT / "Scriptures/Data").as_posix():
+            raise AssertionError(f"Chapter {chapter} is not connected to its local production source file.")
+        if route_record.get("sha256") != chapter_record["readerSha256"]:
+            raise AssertionError(f"Route/source hash mismatch for chapter {chapter}.")
         if chapter_record["citationLocatorCount"] != len(recorded_citations):
             raise AssertionError(f"Citation locator count mismatch for chapter {chapter}.")
         if chapter_record["editorialNotesOmittedFromReader"] != notes:

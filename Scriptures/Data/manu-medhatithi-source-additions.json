@@ -371,5 +371,102 @@
     "33_Medhātithi on Mānava-dharmaśāstra-Chapter Ten.txt": "55d6ac630d80de417002da44527b7ea34bbcdb8f8ae1639eca41603e549758ad",
     "34_Medhātithi on Mānava-dharmaśāstra-Chapter Eleven.txt": "d16e89badaca3e01057ae3443cbcde62f1c761d360c4c7f39e732fc252f64adf",
     "35_Medhātithi on Mānava-dharmaśāstra-Chapter Twelve.txt": "e1f82d0cf0c53cfbb19dcd06fc09f18e2d1e84aae5cefc5913951f5e590ad3eb"
+  },
+  "routes": {
+    "manu/sanskrit-with-medhatithi-bhashya": {
+      "source": "Patrick Olivelle's searchable electronic edition",
+      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Patrick Olivelle, transcribed and edited, Searchable Electronic Edition of the Manubhāṣya commentary of Medhātithi on the Mānava-dharmaśāstra, South Asia Institute, University of Texas at Austin, last updated May 2021. Licensed CC BY 4.0. The Devanāgarī reader text is a mechanical transliteration of the pinned IAST source.",
+      "keyDepth": 1,
+      "chapterLabel": "अध्यायः",
+      "chapterNumbering": "Arabic numerals",
+      "pages": {
+        "1": {
+          "file": "MedhatithiOlivelle/deva/chapter-01.txt",
+          "sha256": "d5b3d7a10bdeaa7551ebe4f5be3735e760fb76967878aad7f002ba50b1e93ada",
+          "title": "अध्यायः १",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/21_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20One.txt",
+          "sourceChapter": 1
+        },
+        "2": {
+          "file": "MedhatithiOlivelle/deva/chapter-02.txt",
+          "sha256": "35f794a1894641a4e0cd98f58c515be29ecb9b6997272ca2603bfd62b91871be",
+          "title": "अध्यायः २",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/22_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Two.txt",
+          "sourceChapter": 2
+        },
+        "3": {
+          "file": "MedhatithiOlivelle/deva/chapter-03.txt",
+          "sha256": "067c507464e75f404122010ec7e75b609efe69d0566f8e61824de5cd657dca25",
+          "title": "अध्यायः ३",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/23_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Three.txt",
+          "sourceChapter": 3
+        },
+        "4": {
+          "file": "MedhatithiOlivelle/deva/chapter-04.txt",
+          "sha256": "e25756455324cc3dfa52c11590fbc717dbcbd983aead41270488446ac13bbc35",
+          "title": "अध्यायः ४",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/24_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Four.txt",
+          "sourceChapter": 4
+        },
+        "5": {
+          "file": "MedhatithiOlivelle/deva/chapter-05.txt",
+          "sha256": "9de23f1a780dc1fa6ddec1947c25fda730507eb97f3e23bfc3bdae0e85730e37",
+          "title": "अध्यायः ५",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/25_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Five.txt",
+          "sourceChapter": 5
+        },
+        "6": {
+          "file": "MedhatithiOlivelle/deva/chapter-06.txt",
+          "sha256": "7ed3228ff246ddd946d30e3fd792163bfc21c267ab4eb534b44d734676c411cd",
+          "title": "अध्यायः ६",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/26_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Six.txt",
+          "sourceChapter": 6
+        },
+        "7": {
+          "file": "MedhatithiOlivelle/deva/chapter-07.txt",
+          "sha256": "073950b8c805d38ec1f6f296a20469098e85a23c8008441b626a2ec58e4dcddd",
+          "title": "अध्यायः ७",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/27_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Seven.txt",
+          "sourceChapter": 7
+        },
+        "8": {
+          "file": "MedhatithiOlivelle/deva/chapter-08.txt",
+          "sha256": "752276b0d35677724fba8f7e8b74e13d9587bd8cb6ba7ce3616aedebafc0401c",
+          "title": "अध्यायः ८",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/28_Part%201%2C.txt",
+          "sourceChapter": 8
+        },
+        "9": {
+          "file": "MedhatithiOlivelle/deva/chapter-09.txt",
+          "sha256": "43193a9c89cc0e764917f2a681852bd81b314c38d2ddd0b811e12e039f1dc98b",
+          "title": "अध्यायः ९",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/32_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Nine.txt",
+          "sourceChapter": 9
+        },
+        "10": {
+          "file": "MedhatithiOlivelle/deva/chapter-10.txt",
+          "sha256": "ce48f4dfcda26a5ce9bf400c88a3ced75967f5aaffb61295ccfee147b0940bd5",
+          "title": "अध्यायः १०",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/33_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Ten.txt",
+          "sourceChapter": 10
+        },
+        "11": {
+          "file": "MedhatithiOlivelle/deva/chapter-11.txt",
+          "sha256": "105ac1c24279b1b5145a7f1b07ce34495c99365b11bd192d9c5dd0ec5660db09",
+          "title": "अध्यायः ११",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/34_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Eleven.txt",
+          "sourceChapter": 11
+        },
+        "12": {
+          "file": "MedhatithiOlivelle/deva/chapter-12.txt",
+          "sha256": "fd3005fc08b8a64723c1f3f25a404b49bf10b759b3975f3e9afb623024553f40",
+          "title": "अध्यायः १२",
+          "revisionUrl": "https://github.com/con-jo-ry/ilx_skt_training/blob/1ea2afd55e0e7a502140c413dfa376479d2808b0/austin/35_Medh%C4%81tithi%20on%20M%C4%81nava-dharma%C5%9B%C4%81stra-Chapter%20Twelve.txt",
+          "sourceChapter": 12
+        }
+      }
+    }
   }
 }
