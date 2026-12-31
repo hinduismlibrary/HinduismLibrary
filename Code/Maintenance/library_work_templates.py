@@ -645,10 +645,12 @@ def _brahma_reading_unit(label: str, deva: str, translation: str, words: list[di
     gloss_html = _brahma_word_gloss(words, source_text=deva, label=label)
     return f'''<article class="library-brahma-verse" data-verse-number="{escape(label, quote=True)}">
       <h2 class="library-brahma-verse-number">{escape(label)}</h2>
-      <section class="library-brahma-field"><h3>Devanāgarī</h3><p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p></section>
-      <section class="library-brahma-field"><h3>IAST</h3><p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p></section>
-      <section class="library-brahma-field"><h3>Translation</h3><p class="library-brahma-translation" lang="en">{escape(translation)}</p></section>
-      <details class="library-brahma-word-for-word"><summary>Word for word</summary>{gloss_html}</details>
+      <div class="library-brahma-script-pair" role="group" aria-label="Sanskrit and transliteration">
+        <p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p>
+        <p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p>
+      </div>
+      <p class="library-brahma-translation" lang="en" aria-label="English translation">{escape(translation)}</p>
+      <details class="library-brahma-word-for-word"><summary>Word gloss</summary>{gloss_html}</details>
     </article>'''
 
 
@@ -657,10 +659,12 @@ def _brahma_speaker_unit(deva: str, translation: str, words: list[dict]) -> str:
     gloss_html = _brahma_word_gloss(words, source_text=deva, label="speaker")
     return f'''<aside class="library-brahma-speaker-unit" aria-label="Speaker">
       <h2>Speaker</h2>
-      <section class="library-brahma-field"><h3>Devanāgarī</h3><p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p></section>
-      <section class="library-brahma-field"><h3>IAST</h3><p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p></section>
-      <section class="library-brahma-field"><h3>Translation</h3><p class="library-brahma-translation" lang="en">{escape(translation)}</p></section>
-      <details class="library-brahma-word-for-word"><summary>Word for word</summary>{gloss_html}</details>
+      <div class="library-brahma-script-pair" role="group" aria-label="Sanskrit and transliteration">
+        <p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p>
+        <p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p>
+      </div>
+      <p class="library-brahma-translation" lang="en" aria-label="English translation">{escape(translation)}</p>
+      <details class="library-brahma-word-for-word"><summary>Word gloss</summary>{gloss_html}</details>
     </aside>'''
 
 
@@ -777,7 +781,7 @@ def _brahma_purana_chapter_one_page(work: dict) -> str:
   <title>Brahma Purāṇa — Chapter 1 | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-2">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-3">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
