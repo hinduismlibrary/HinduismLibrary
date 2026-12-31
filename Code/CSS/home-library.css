@@ -1267,13 +1267,13 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
 
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-deva {
   color: var(--hl-fg) !important;
-  font: 400 1.15rem/1.6 "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", ui-sans-serif, system-ui, sans-serif !important;
+  font: 400 .9rem/1.55 "Noto Sans Devanagari", "Nirmala UI", "Kohinoor Devanagari", ui-sans-serif, system-ui, sans-serif !important;
 }
 
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-iast {
   color: var(--hl-muted) !important;
   margin-top: .12rem !important;
-  font: 400 .94rem/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif !important;
+  font: 400 .9rem/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif !important;
 }
 
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-translation {
@@ -1394,8 +1394,8 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
   }
 
   html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-deva {
-    font-size: 1.1rem !important;
-    line-height: 1.58 !important;
+    font-size: .9rem !important;
+    line-height: 1.55 !important;
   }
 
   html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-iast {
