@@ -11,6 +11,7 @@ from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "Scriptures/Data/library-work-template-catalog.json"
+BRAHMA_SUTRA_ADHIKARANA_RANGES = ROOT / "Scriptures/Data/brahma-sutra-adhikarana-ranges.json"
 BASE = "/advaita/pages/library-work"
 HOME_LABEL_OVERRIDES = {
     "Mūlamadhyamakakārikā with Candrakīrti’s Commentary": "mulamadhyamakakarika",
@@ -366,6 +367,19 @@ def _roman_number(value: str) -> int | None:
         total += -current if current < previous else current
         previous = max(previous, current)
     return total
+
+
+@lru_cache(maxsize=1)
+def _brahma_sutra_adhikarana_ranges() -> dict[str, dict[str, str]]:
+    """Return the source-backed sūtra range for each Brahma Sūtra adhikaraṇa."""
+    if not BRAHMA_SUTRA_ADHIKARANA_RANGES.is_file():
+        return {}
+    try:
+        payload = json.loads(BRAHMA_SUTRA_ADHIKARANA_RANGES.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    ranges = payload.get("ranges") if isinstance(payload, dict) else None
+    return ranges if isinstance(ranges, dict) else {}
 
 
 def _arabic_number(value: str) -> str:
@@ -2552,7 +2566,7 @@ def _gita_yamuna_contents_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition">
   <main class="site-main"><article class="hp-home">
@@ -2589,7 +2603,7 @@ def _gita_yamuna_reader_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-edition="{escape(edition['id'], quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -2637,7 +2651,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -2710,7 +2724,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -3343,16 +3357,33 @@ def _text_page(
                 full_label = unit_label if is_sanskrit and work["id"] == "markandeya-purana" else content_heading(parent_labels + (label, unit_label))
                 target_id, should_render = template_target(lookup_label, proposed_target, proposed_target)
                 if separate_reader:
+                    destination_query = ""
                     if work["id"] == "brahma-sutras":
                         if edition["kind"] == "sanskrit":
-                            section_match = re.fullmatch(r"Section\s+([IVXLCDM]+)", source_label, re.IGNORECASE)
-                            pada_number = _roman_number(section_match.group(1)) if section_match else number
-                            destination_fragment = f"pada-{pada_number or number}"
+                            range_record = _brahma_sutra_adhikarana_ranges().get(unit_id)
+                            if range_record:
+                                start = str(range_record.get("start", ""))
+                                end = str(range_record.get("end", ""))
+                                locator_match = re.fullmatch(r"([1-4])\.([1-4])\.\d+", start)
+                                adhikarana_match = re.fullmatch(r"Adhikaraṇa\s+([IVXLCDM]+)", source_unit_label, re.IGNORECASE)
+                                adhikarana_number = _roman_number(adhikarana_match.group(1)) if adhikarana_match else None
+                                if locator_match and re.fullmatch(r"[1-4]\.[1-4]\.\d+", end) and adhikarana_number:
+                                    pada_number = int(locator_match.group(2))
+                                    destination_query = f"?sutra-range={start}-{end}&adhikarana={adhikarana_number}"
+                                    destination_fragment = f"pada-{pada_number}"
+                                else:
+                                    destination_fragment = ""
+                            else:
+                                destination_fragment = ""
                         else:
                             destination_fragment = ""
                     else:
                         destination_fragment = target_id
-                    target_href = f"{chapter_route(root_number)}#{destination_fragment}" if destination_fragment else chapter_route(root_number)
+                    target_href = (
+                        f"{chapter_route(root_number)}{destination_query}#{destination_fragment}"
+                        if destination_fragment
+                        else chapter_route(root_number)
+                    )
                 elif work["id"] == "brahma-purana" and unit_id == "doc216071":
                     target_href = _url("brahma-purana", "chapter-1")
                 else:
@@ -3392,7 +3423,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true">
   <main class="site-main"><article class="hp-home">
@@ -3427,7 +3458,7 @@ def _text_page(
   <title>{escape(reader_label)} — {escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="{body_classes} library-sanskrit-reader-full" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true"{root_only_attr}>
   <main class="site-main"><article class="hp-home">
@@ -3440,7 +3471,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-source-root-pairs-4"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-1"></script>
 </body>
 </html>
 '''
@@ -3456,7 +3487,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -3472,7 +3503,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-source-root-pairs-4"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-1"></script>
 </body>
 </html>
 '''
@@ -3556,7 +3587,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-4">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page">
   <main class="site-main"><article class="hp-home">

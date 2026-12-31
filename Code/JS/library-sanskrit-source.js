@@ -10,6 +10,7 @@
     .toLocaleLowerCase("sa")
     .replace(/[\s्‌‍ः।॥।.,;:—–-]+/gu, "");
   const asciiDigits = value => String(value || "").replace(/[०-९]/g, digit => String("०१२३४५६७८९".indexOf(digit)));
+  const devanagariDigits = value => String(value || "").replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
   function matchesChapterTitle(sourceTitle, chapterTitle) {
     const source = asciiDigits(sourceTitle);
     const chapter = asciiDigits(chapterTitle);
@@ -250,7 +251,7 @@
     return blocks;
   }
 
-  function rootOnlyBlocks(text, sourceTitle) {
+  function rootOnlyBlocks(text, sourceTitle, rangeStart = "", rangeEnd = "") {
     return String(text || "").replace(/\r/g, "").split("\n")
       .map(line => line.trim())
       .filter(line => /ब्रसू[-–.]\s*[०-९0-9]/u.test(line))
@@ -263,6 +264,20 @@
             : "",
           lines: [line]
         };
+      })
+      .filter(block => {
+        if (!rangeStart || !rangeEnd || !block.locator) return true;
+        const locator = block.locator.split(".").map(Number);
+        const start = asciiDigits(rangeStart).split(".").map(Number);
+        const end = asciiDigits(rangeEnd).split(".").map(Number);
+        if (locator.length !== 3 || start.length !== 3 || end.length !== 3) return false;
+        const compare = (left, right) => {
+          for (let index = 0; index < 3; index += 1) {
+            if (left[index] !== right[index]) return left[index] < right[index] ? -1 : 1;
+          }
+          return 0;
+        };
+        return compare(locator, start) >= 0 && compare(locator, end) <= 0;
       });
   }
 
@@ -320,7 +335,14 @@
   function renderPlainText(host, text, sourceLink) {
     if (!text) throw new Error("Source page has no clean Devanāgarī text");
     if (host?.closest('body[data-root-only-text="true"]')) {
-      const roots = rootOnlyBlocks(text, String(host?.dataset?.sourceTitle || ""));
+      const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
+      const rangeMatch = range.match(/^([1-4]\.[1-4]\.\d+)-([1-4]\.[1-4]\.\d+)$/u);
+      const roots = rootOnlyBlocks(
+        text,
+        String(host?.dataset?.sourceTitle || ""),
+        rangeMatch?.[1] || "",
+        rangeMatch?.[2] || ""
+      );
       if (!roots.length) throw new Error("Source page has no root sūtra text");
       const wrapper = document.createElement("div");
       wrapper.className = "library-sanskrit-plain-text";
@@ -791,6 +813,25 @@
       if (host.classList.contains("library-critical-edition-loader")) return loadCriticalEditionWork(host);
       return loadSource(host);
     };
+    const requestedRange = new URLSearchParams(window.location.search).get("sutra-range") || "";
+    if (document.body.dataset.rootOnlyText === "true" && requestedRange) {
+      const validRange = /^([1-4]\.[1-4]\.\d+)-([1-4]\.[1-4]\.\d+)$/u.test(requestedRange);
+      const selectedUnit = validRange ? activeUnit() : null;
+      const selectedHost = selectedUnit?.querySelector(
+        ".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader"
+      );
+      if (selectedUnit && selectedHost) {
+        document.body.classList.add("library-sanskrit-focused-adhikarana");
+        document.querySelectorAll(".library-template-unit").forEach(unit => {
+          unit.hidden = unit !== selectedUnit;
+        });
+        const number = new URLSearchParams(window.location.search).get("adhikarana") || "";
+        const heading = selectedUnit.querySelector(".library-unit-title");
+        if (heading && /^\d+$/u.test(number)) heading.textContent = `अधिकरणम् ${devanagariDigits(number)}`;
+        await loadHost(selectedHost);
+        return;
+      }
+    }
     const loadPool = async (pool, concurrency) => {
       let next = 0;
       await Promise.all(Array.from({ length: Math.min(concurrency, pool.length) }, async () => {
