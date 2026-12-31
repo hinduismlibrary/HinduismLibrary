@@ -1038,6 +1038,84 @@ def _gita_gretil_groups(source: str, chapter: int) -> list[tuple[tuple[str, ...]
     return groups
 
 
+_GITA_WIKISOURCE_COMMENTARY_TITLES = {
+    "ramanuja": ("रामानुजभाष्यम्",),
+    "madhva": ("माध्वभाष्यम्", "श्री मध्वाचार्यव्याख्या"),
+    "vallabha": ("वल्लभाचार्यव्याख्या",),
+    "anandagiri": ("आनन्दगिरिव्याख्या",),
+    "jayatirtha": ("जयतीर्थव्याख्या",),
+    "venkatanatha": ("वेङ्कटनाथव्याख्या",),
+    "purushottama": ("पुरुषोत्तमव्याख्या",),
+    "nilakantha": ("नीलकण्ठव्याख्या",),
+    "abhinavagupta": ("अभिनवगुप्तव्याख्या",),
+}
+
+
+@lru_cache(maxsize=512)
+def _gita_wikisource_commentary_groups(
+    chapter: int,
+    commentary_id: str,
+) -> tuple[tuple[tuple[str, ...], str], ...]:
+    """Extract a named Sanskrit Gītā commentary from the pinned chapter snapshot."""
+    titles = _GITA_WIKISOURCE_COMMENTARY_TITLES.get(commentary_id, ())
+    route = _wikisource_manifest().get("routes", {}).get("bhagavad-gita/sanskrit-text", {})
+    record = (route.get("pages") or {}).get(str(chapter), {})
+    source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+    if not titles or not source_path.is_file():
+        return ()
+
+    source = source_path.read_text(encoding="utf-8")
+    title_pattern = re.compile(r"'''([^'\n]+)'''")
+    title_matches = list(title_pattern.finditer(source))
+    template_endings = [match.start() for match in re.finditer(r"\}\}", source)]
+    marker_pattern = re.compile(
+        r"।।\s*([०-९0-9]+)\s*\.\s*([०-९0-9]+)"
+        r"(?:\s*(?:--|[-–]|\s+)\s*(?:([०-९0-9]+)\s*\.\s*)?([०-९0-9]+))?\s*।।"
+    )
+    to_ascii = str.maketrans("०१२३४५६७८९", "0123456789")
+    groups: list[tuple[tuple[str, ...], str]] = []
+    seen: set[str] = set()
+
+    for title_index, title_match in enumerate(title_matches):
+        if title_match.group(1).strip() not in titles:
+            continue
+        close_index = next((position for position in template_endings if position > title_match.end()), len(source))
+        next_title = next(
+            (item for item in title_matches[title_index + 1:] if item.start() < close_index),
+            None,
+        )
+        body_end = next_title.start() if next_title else close_index
+        body = source[title_match.end():body_end]
+        markers = list(marker_pattern.finditer(body))
+        for marker_index, marker in enumerate(markers):
+            source_chapter = int(marker.group(1).translate(to_ascii))
+            if source_chapter != chapter:
+                continue
+            first_verse = int(marker.group(2).translate(to_ascii))
+            last_verse = int((marker.group(4) or marker.group(2)).translate(to_ascii))
+            if marker.group(3) and int(marker.group(3).translate(to_ascii)) != chapter:
+                continue
+            labels = tuple(f"{chapter}.{number}" for number in range(first_verse, last_verse + 1))
+            labels = tuple(label for label in labels if label not in seen)
+            if not labels:
+                continue
+            prose_end = markers[marker_index + 1].start() if marker_index + 1 < len(markers) else len(body)
+            commentary = body[marker.end():prose_end]
+            commentary = re.sub(r"<ref\b[^>]*>[\s\S]*?</ref>", "", commentary, flags=re.IGNORECASE)
+            commentary = re.sub(r"<br\s*/?>", "\n", commentary, flags=re.IGNORECASE)
+            commentary = re.sub(r"<[^>]*>", "", commentary)
+            commentary = re.sub(r"\[\[([^]|]+)\|([^]]+)\]\]", r"\2", commentary)
+            commentary = re.sub(r"\[\[([^]]+)\]\]", r"\1", commentary)
+            commentary = re.sub(r"'{2,5}", "", commentary)
+            commentary = unescape(commentary).replace("\r", "")
+            commentary = re.sub(r"\s+", " ", commentary).strip()
+            if commentary:
+                groups.append((labels, commentary))
+                seen.update(labels)
+
+    return tuple(groups)
+
+
 def _clean_gita_shankara_source(text: str) -> str:
     """Remove Wikisource markup while preserving verse and prose line breaks."""
     text = re.sub(r"\{\{header\b[\s\S]*?\}\}", "", str(text or ""), count=1, flags=re.IGNORECASE)
@@ -1930,6 +2008,20 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                     pairs.append(_gita_commentary_pair(verse, commentary_by_verse.get(verse_label, "")))
                 heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 rendered.append(heading + "".join(pairs))
+            return "".join(rendered)
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                verses = _gita_chapter_verses(number)
+                groups = list(_gita_wikisource_commentary_groups(number, commentary_id))
+                blocks = _gita_grouped_commentary_html(verses, groups)
+                heading = (
+                    f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>'
+                    if chapter is None else ""
+                )
+                if blocks:
+                    rendered.append(heading + blocks)
             return "".join(rendered)
         if edition["kind"] == "sanskrit-bhashya" and commentary_id in {
             "ramanuja", "visvanatha-cakravartin", "baladeva-vidyabhusana",

@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -459,6 +459,23 @@ def verify_gita_reader_rendering() -> list[str]:
                 if root_position < 0 or (commentary_position >= 0 and commentary_position < root_position):
                     errors.append(f"Gītā {edition_id} chapter {number} has a commentary block out of verse order")
                     break
+            if commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
+                expected_commentaries = len(_gita_wikisource_commentary_groups(number, commentary_id))
+                rendered_commentaries = chapter_html.count("library-gita-bhashya")
+                if rendered_commentaries != expected_commentaries:
+                    errors.append(
+                        f"Gītā {edition_id} chapter {number} renders {rendered_commentaries} sourced bhāṣya blocks; expected {expected_commentaries}"
+                    )
+
+    for commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
+        total_groups = sum(
+            len(_gita_wikisource_commentary_groups(number, commentary_id))
+            for number in range(1, 19)
+        )
+        if total_groups < 100:
+            errors.append(
+                f"Gītā {commentary_id} pinned Sanskrit commentary extraction returned only {total_groups} groups"
+            )
 
     shankara_one_intro, shankara_one_verses, _ = _gita_shankara_chapter(1)
     _, shankara_thirteen_verses, _ = _gita_shankara_chapter(13)
