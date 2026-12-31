@@ -351,12 +351,14 @@ def run() -> None:
                     verseWidth: document.querySelector('.library-brahma-verse').getBoundingClientRect().width,
                     font: getComputedStyle(document.querySelector('.library-brahma-deva')).fontFamily,
                     scriptColumns: getComputedStyle(document.querySelector('.library-brahma-script-pair')).gridTemplateColumns.split(' ').length,
-                    verseBorder: getComputedStyle(document.querySelector('.library-brahma-verse')).borderTopWidth
+                    verseBorder: getComputedStyle(document.querySelector('.library-brahma-verse')).borderTopWidth,
+                    headingBorder: getComputedStyle(document.querySelector('.library-brahma-verse-number')).borderBottomWidth
                 })""")
                 assert brahma_desktop["width"] <= brahma_desktop["viewport"] + 2, brahma_desktop
                 assert brahma_desktop["verseWidth"] > 500, brahma_desktop
                 assert brahma_desktop["scriptColumns"] == 2, brahma_desktop
                 assert brahma_desktop["verseBorder"] == "0px", brahma_desktop
+                assert brahma_desktop["headingBorder"] == "0px", brahma_desktop
                 assert "Noto Serif Devanagari" in brahma_desktop["font"], brahma_desktop
                 page.set_viewport_size({"width": 390, "height": 844})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Brahma Purāṇa chapter 1 overflows horizontally on mobile"
