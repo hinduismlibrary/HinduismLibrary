@@ -251,6 +251,36 @@
     return blocks;
   }
 
+  function filterBrahmaSutraCommentaryRange(blocks, host, range) {
+    const match = String(range || "").match(/^([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)$/u);
+    if (!match || match[1] !== match[4] || match[2] !== match[5]) return [];
+    const pada = Number(match[2]);
+    const unitId = host?.closest(".library-template-unit")?.id || "";
+    let offset = 0;
+    const padaUnit = unitId.match(/^pada-(\d+)$/u);
+    if (padaUnit) {
+      if (Number(padaUnit[1]) !== pada) return [];
+    } else {
+      const counts = String(document.body?.dataset?.brahmaSutraPadaCounts || "")
+        .split(",").map(value => Number(value) || 0);
+      if (counts.length < 4 || counts.slice(0, pada - 1).some(count => count < 1)) return [];
+      offset = counts.slice(0, pada - 1).reduce((sum, count) => sum + count, 0);
+    }
+    const first = offset + Number(match[3]);
+    const last = offset + Number(match[6]);
+    let rootNumber = 0;
+    let include = false;
+    const selected = [];
+    for (const block of blocks) {
+      if (block.type === "root") {
+        rootNumber += 1;
+        include = rootNumber >= first && rootNumber <= last;
+        if (include) selected.push(block);
+      } else if (include) selected.push(block);
+    }
+    return selected;
+  }
+
   function rootOnlyBlocks(text, sourceTitle, rangeStart = "", rangeEnd = "") {
     return String(text || "").replace(/\r/g, "").split("\n")
       .map(line => line.trim())
@@ -305,7 +335,18 @@
     wrapper.className = "library-sanskrit-commentary";
     wrapper.lang = "sa-Deva";
     const sourceTitle = String(host?.dataset?.sourceTitle || "");
-    const blocks = commentaryBlocks(text, sourceTitle, true);
+    let blocks = commentaryBlocks(text, sourceTitle, true);
+    if (document.body?.dataset?.workId === "brahma-sutras") {
+      const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
+      if (range) {
+        blocks = filterBrahmaSutraCommentaryRange(blocks, host, range);
+        if (!blocks.some(block => block.type === "root")) {
+          showMessage(host, "एतस्य अधिकरणस्य पाठः उपलब्धो नास्ति।");
+          host.dataset.loaded = "true";
+          return true;
+        }
+      }
+    }
     for (let index = 0; index < blocks.length; index += 1) {
       const block = blocks[index];
       if (block.type === "root") {
@@ -814,7 +855,7 @@
       return loadSource(host);
     };
     const requestedRange = new URLSearchParams(window.location.search).get("sutra-range") || "";
-    if (document.body.dataset.rootOnlyText === "true" && requestedRange) {
+    if (document.body.dataset.workId === "brahma-sutras" && requestedRange) {
       const validRange = /^([1-4]\.[1-4]\.\d+)-([1-4]\.[1-4]\.\d+)$/u.test(requestedRange);
       const selectedUnit = validRange ? activeUnit() : null;
       const selectedHost = selectedUnit?.querySelector(
@@ -824,6 +865,9 @@
         document.body.classList.add("library-sanskrit-focused-adhikarana");
         document.querySelectorAll(".library-template-unit").forEach(unit => {
           unit.hidden = unit !== selectedUnit;
+        });
+        document.querySelectorAll(".library-gita-chapter-title").forEach(heading => {
+          heading.hidden = true;
         });
         const number = new URLSearchParams(window.location.search).get("adhikarana") || "";
         const heading = selectedUnit.querySelector(".library-unit-title");

@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -576,6 +576,16 @@ def verify_brahma_sutra_rendering() -> list[str]:
     brahma = next(work for work in catalog.get("works", []) if work.get("id") == "brahma-sutras")
     editions = ["sanskrit-text", *(f"sanskrit-with-{item['id']}-bhashya" for item in brahma.get("commentaries", []))]
     expected_root_counts = {1: 134, 2: 157, 3: 186, 4: 78}
+    ranges = _brahma_sutra_adhikarana_ranges()
+    expected_ranges = {
+        f"{item.get('start', '')}-{item.get('end', '')}"
+        for item in ranges.values()
+    }
+    pada_reader_editions = {
+        "sanskrit-text",
+        "sanskrit-with-vachaspati-misra-bhashya",
+        "sanskrit-with-govindananda-bhashya",
+    }
     source_route = _wikisource_manifest().get("routes", {}).get("brahma-sutras/sanskrit-text", {})
     for chapter, expected_count in expected_root_counts.items():
         record = (source_route.get("pages") or {}).get(str(chapter), {})
@@ -622,6 +632,41 @@ def verify_brahma_sutra_rendering() -> list[str]:
             errors.append(f"Brahma Sūtra {edition_id} contents differ from the shared Sanskrit contents")
         if "library-sanskrit-bhashya-edition" not in index_page.body_classes and edition_id != "sanskrit-text":
             errors.append(f"Brahma Sūtra {edition_id} is missing its Bhāṣya edition marker")
+
+        if edition_id != "sanskrit-text":
+            linked_ranges: set[str] = set()
+            adhikarana_links = 0
+            for href in index_page.unit_links:
+                parsed = urlparse(href)
+                query = parse_qs(parsed.query)
+                range_value = (query.get("sutra-range") or [""])[0]
+                if not range_value:
+                    continue
+                adhikarana_links += 1
+                linked_ranges.add(range_value)
+                match = re.fullmatch(r"([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)", range_value)
+                expected_path = (
+                    f"/advaita/pages/library-work/brahma-sutras/{edition_id}/chapters/chapter-{match.group(1)}/"
+                    if match else ""
+                )
+                expected_fragment = (
+                    f"pada-{match.group(2)}"
+                    if match and edition_id in pada_reader_editions
+                    else "chapter-text"
+                )
+                if (
+                    not match
+                    or parsed.path != expected_path
+                    or parsed.fragment != expected_fragment
+                    or (match.group(1), match.group(2)) != (match.group(4), match.group(5))
+                ):
+                    errors.append(f"Brahma Sūtra {edition_id} adhikaraṇa link does not target its own sūtra range: {href}")
+                    break
+            if len(ranges) != 190 or adhikarana_links != 190 or linked_ranges != expected_ranges:
+                errors.append(
+                    f"Brahma Sūtra {edition_id} Sanskrit links should target all 190 isolated adhikaraṇa ranges; "
+                    f"found {adhikarana_links} links"
+                )
 
         if edition_id == "sanskrit-text":
             ranges = _brahma_sutra_adhikarana_ranges()
@@ -688,6 +733,11 @@ def verify_brahma_sutra_rendering() -> list[str]:
             if not page_path.is_file():
                 errors.append(f"Brahma Sūtra {edition_id} chapter page is missing: {chapter}")
                 continue
+            if edition_id != "sanskrit-text":
+                chapter_page = page_path.read_text(encoding="utf-8")
+                counts = ",".join(str(count) for count in _brahma_sutra_pada_root_counts(chapter))
+                if f'data-brahma-sutra-pada-counts="{counts}"' not in chapter_page:
+                    errors.append(f"Brahma Sūtra {edition_id} chapter {chapter} is missing its four Pāda root counts")
             page_html = page_path.read_text(encoding="utf-8")
             if edition_id == "sanskrit-text":
                 if 'data-root-only-text="true"' not in page_html:
