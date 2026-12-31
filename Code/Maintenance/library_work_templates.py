@@ -2754,6 +2754,31 @@ def _brahma_sutra_root_pairs(chapter: int) -> str:
     if not source_file.is_file():
         return ""
     source_text = source_file.read_text(encoding="utf-8")
+    tagged_root_pattern = re.compile(
+        r"(?m)^(.+?)\s+ब्रसू[-–.]\s*([०-९0-9]+)\.([०-९0-9]+)\.([०-९0-9]+[a-z]?)\s*$"
+    )
+    tagged_roots = tagged_root_pattern.findall(source_text)
+    if tagged_roots:
+        roots = []
+        current_pada = ""
+        for text, chapter_text, pada_text, _sutra in tagged_roots:
+            if int(chapter_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))) != chapter:
+                continue
+            pada_number = int(pada_text.translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+            if str(pada_number) != current_pada:
+                roots.append(
+                    f'<h2 class="hp-section-title library-unit-title" lang="sa-Deva">पादः {_deva_number(pada_number)}</h2>'
+                )
+                current_pada = str(pada_number)
+            root = _sanskrit_block(
+                text.strip(),
+                class_name="library-sanskrit-text library-commentary-root-verse",
+            )
+            roots.append(f'<div class="library-commentary-verse">{root}</div>')
+        return "".join(roots)
+
+    # Compatibility with the earlier Wikisource snapshots, which carry the
+    # chapter, pāda, and sūtra locator inside each bold source line.
     root_pattern = re.compile(
         r"(?m)^'''([^\n]*?)\(\s*ब्रसू[-–.]\s*([०-९0-9]+)\s*,\s*([०-९0-9]+)\.([०-९0-9]+)"
         r"\s*।?\s*\)",
