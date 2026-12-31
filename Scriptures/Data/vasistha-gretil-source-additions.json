@@ -1,0 +1,190 @@
+{
+  "source": "GRETIL Vāsiṣṭhadharmasūtra TEI; chapters 22–30 only",
+  "sourceHtmlUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml",
+  "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+  "sourceTimestamp": "2020-07-31",
+  "sourceSnapshot": {
+    "file": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml",
+    "sha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+    "date": "2020-07-31"
+  },
+  "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+  "license": "CC BY-NC-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "routes": {
+    "vasistha/sanskrit-text": {
+      "source": "GRETIL (chapters 22–30; chapters 1–21 remain Sanskrit Wikisource)",
+      "sourceHtmlUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml",
+      "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+      "sourceTimestamp": "2020-07-31",
+      "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+      "sourceCredits": [
+        {
+          "source": "Sanskrit Wikisource (chapters 1–21)",
+          "sourceHtmlUrl": "https://sa.wikisource.org/w/index.php?title=%E0%A4%B5%E0%A4%B8%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83&oldid=415367",
+          "attribution": "Existing Devanāgarī witness for chapters 1–21.",
+          "license": "CC BY-SA 4.0 / GFDL as displayed by the source page",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+        },
+        {
+          "source": "GRETIL (chapters 22–30)",
+          "sourceHtmlUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      ],
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "pages": {
+        "22": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-22.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २२",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.22.1",
+          "sha256": "08cdf06dca5756d64e091e394708eb5dc6ba428f8e2b649950e3ad3b422bae9f",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "23": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-23.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २३",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.23.1",
+          "sha256": "eeee27d833cf622420aadf5268d9e3030100316cc7f576cad5e7821f422628ff",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "24": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-24.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २४",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.24.1",
+          "sha256": "6514a2bddcab5ed2cdba6def37d40a745485e4c39cf18ecbd37f3e5b406baf02",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "25": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-25.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २५",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.25.1",
+          "sha256": "3ecde0db2813b6083f9f2b53eb4300cf35a509b92491679810cd852ac92fe6b1",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "26": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-26.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २६",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.26.1",
+          "sha256": "515804075ae31f5eb18f97e635746b64649734aa76aede43791b445f8b961571",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "27": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-27.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २७",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.27.1",
+          "sha256": "1079ccfc94435b2f12eba8376997f0eb5b4c02a599dab60ff7d226155d5a48f5",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "28": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-28.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २८",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.28.1",
+          "sha256": "27f3d3e8d50503b382929ec8c08e4262fec52d02ac305ea4daf07f96f74d1316",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "29": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-29.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः २९",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.29.1",
+          "sha256": "6700646979c26322c4be1051a44cfb7be818a71245558f70f573f413c76c78e9",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        },
+        "30": {
+          "file": "GRETILSanskrit/vasistha-dharmasutra-chapter-30.txt",
+          "title": "वसिष्ठधर्मसूत्रम्, अध्यायः ३०",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vAsiSThadharmasUtra.xml#Va.30.1",
+          "sha256": "d374e3dd3f56993df5138f7d0d67496c76d2da74dac19289b5bbb44ec2edc8d1",
+          "sourceSha256": "6b1d87ac44e385831fb0a36a92142173168c141570667b2f658c1eb268c7ee34",
+          "sourceTimestamp": "2020-07-31",
+          "sourceSnapshotFile": "GRETILSanskrit/sa_vAsiSThadharmasUtra.xml",
+          "attribution": "Vāsiṣṭhadharmasūtra, Bombay Sanskrit and Prakrit Series 23; input by M. Fushimi, checked by F. Enomoto; normalization and TEI conversion by GRETIL, SUB Göttingen.",
+          "license": "CC BY-NC-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      }
+    }
+  },
+  "coverage": {
+    "work": "Vāsiṣṭhadharmasūtra",
+    "addedChapters": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "preservedWikisourceChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "displayScript": "Devanāgarī"
+  }
+}

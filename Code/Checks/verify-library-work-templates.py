@@ -323,15 +323,47 @@ def verify_gita_reader_rendering() -> list[str]:
             contents_html = contents_match.group(1)
             raw_labels = re.findall(r"<li>(.*?)</li>", contents_html, flags=re.DOTALL)
             labels = [unescape(re.sub(r"<[^>]+>", "", item)).strip() for item in raw_labels]
+            commentary_id = (
+                route_id.removeprefix("sanskrit-with-").removesuffix("-bhashya")
+                if route_id.startswith("sanskrit-with-") else ""
+            )
+            if commentary_id == "yamuna":
+                expected_yamuna_labels = [f"श्लोकः {_deva_number(number)}" for number in range(1, 33)]
+                expected_reader = (
+                    "/advaita/pages/library-work/bhagavad-gita/"
+                    "sanskrit-with-yamuna-bhashya/chapters/chapter-1/"
+                )
+                expected_yamuna_hrefs = [
+                    f"{expected_reader}#verse-{number}" for number in range(1, 33)
+                ]
+                if labels != expected_yamuna_labels:
+                    errors.append("Gītārthasaṅgraha contents should link its 32 numbered stanzas")
+                if unit_href_pattern.findall(contents_html) != expected_yamuna_hrefs:
+                    errors.append("Gītārthasaṅgraha contents links do not target the single reader page")
+                if any(re.search(r"[A-Za-z]", label) for label in labels):
+                    errors.append("Gītārthasaṅgraha contents contain Latin-script text")
+                reader_file = route_file(expected_reader)
+                if not reader_file.is_file():
+                    errors.append("Gītārthasaṅgraha single-page Sanskrit reader is missing")
+                else:
+                    reader_html = reader_file.read_text(encoding="utf-8")
+                    stanza_ids = re.findall(
+                        r'<p id="verse-(\d+)" class="library-sanskrit-text library-sanskrit-plain-verse"',
+                        reader_html,
+                    )
+                    if stanza_ids != [str(number) for number in range(1, 33)]:
+                        errors.append("Gītārthasaṅgraha reader does not contain all 32 anchored stanzas in order")
+                    if "library-gita-root-verse" in reader_html or "library-gita-bhashya" in reader_html:
+                        errors.append("Standalone Gītārthasaṅgraha should not be rendered as verse-by-verse Gītā bhāṣya")
+                    reader_body = re.search(r"<body\b[^>]*>(.*?)</body>", reader_html, flags=re.DOTALL)
+                    if reader_body and re.search(r"[A-Za-z]", re.sub(r"<[^>]+>", "", reader_body.group(1))):
+                        errors.append("Gītārthasaṅgraha Sanskrit reader contains Latin-script body text")
+                continue
             if labels != expected_labels:
                 errors.append(f"Gītā {route_id} does not have the shared 18-chapter Sanskrit contents")
             if any(re.search(r"[A-Za-z]", label) for label in labels):
                 errors.append(f"Gītā {route_id} Sanskrit contents contain Latin-script text")
             chapter_hrefs = unit_href_pattern.findall(contents_html)
-            commentary_id = (
-                route_id.removeprefix("sanskrit-with-").removesuffix("-bhashya")
-                if route_id.startswith("sanskrit-with-") else ""
-            )
             chapter_prefix = (
                 f"/advaita/pages/library-work/bhagavad-gita/{route_id}/chapters"
                 if commentary_id and _gita_commentary_has_local_chapters(commentary_id)
@@ -555,6 +587,33 @@ def verify_brahma_sutra_rendering() -> list[str]:
                 continue
             if "library-sanskrit-bhashya-edition" not in page_html:
                 errors.append(f"Brahma Sūtra {edition_id} chapter {chapter} is missing its Bhāṣya edition marker")
+            if edition_id == "sanskrit-with-ramanuja-bhashya":
+                record = _wikisource_record(
+                    brahma,
+                    {"id": edition_id, "kind": "sanskrit-bhashya"},
+                    f"Chapter {chapter}",
+                    f"chapter-{chapter}",
+                )
+                expected_file = (
+                    "WikisourceSanskrit/853b1c7d5157a1dd.txt"
+                    if chapter == 1
+                    else "WikisourceSanskrit/1fbb607c6f755c56.txt"
+                )
+                expected_section = "" if chapter == 1 else str(chapter)
+                if not record or record.get("file") != expected_file:
+                    errors.append(
+                        f"Rāmānuja Brahma Sūtra chapter {chapter} does not resolve to its pinned source volume"
+                    )
+                elif str(record.get("sourceSectionKey", "")) != expected_section:
+                    errors.append(
+                        f"Rāmānuja Brahma Sūtra chapter {chapter} does not select its exact source Adhyāya"
+                    )
+                emitted_files = re.findall(r'data-source-file="([^"]+)"', page_html)
+                emitted_sections = re.findall(r'data-source-section-key="([^"]*)"', page_html)
+                if expected_file not in emitted_files or expected_section not in emitted_sections:
+                    errors.append(
+                        f"Rāmānuja Brahma Sūtra chapter {chapter} reader does not emit its pinned volume and Adhyāya locator"
+                    )
             if "library-wikisource-local" in page_html or "library-wikisource-api" in page_html:
                 continue
             expected_roots = _brahma_sutra_root_pairs(chapter).count("library-commentary-root-verse")
@@ -835,6 +894,81 @@ def main() -> None:
             if not expected or not resolved or resolved.get("file") != expected.get("file"):
                 errors.append(f"Skanda Ambikā source range does not map to its pinned page: {unit.get('id')}")
 
+    skanda_work = next((work for work in works if work.get("id") == "skanda-purana"), {})
+    skanda_sections = {
+        section.get("id"): section
+        for book in skanda_work.get("outline", {}).get("divisions", [])
+        for section in book.get("children", [])
+    }
+    skanda_section_pages = {
+        "doc423735": "15.",  # Kāśī-khaṇḍa, Pūrvārdha
+        "doc423789": "15.",  # Kāśī-khaṇḍa, Uttarārdha
+        "doc425571": "16.",  # Avantīkṣetra-māhātmya
+        "doc425729": "18.",  # Revā-khaṇḍa
+    }
+    expected_skanda_pages: dict[str, str] = {}
+    skanda_page_units: dict[str, tuple[str, str, str]] = {}
+    for section_id, source_prefix in skanda_section_pages.items():
+        section = skanda_sections.get(section_id, {})
+        for unit in section.get("units", []):
+            match = re.match(r"^Chapter\s+(\d+)([a-z]?)\b", str(unit.get("label", "")))
+            if not match or match.group(2):
+                # Kāśī 100a–100i and Avantī 53a/53b are translated subdivisions;
+                # the pinned Wikisource witness has no separate chapter pages for them.
+                continue
+            chapter = int(match.group(1))
+            if source_prefix == "15." and not 1 <= chapter <= 100:
+                continue
+            if source_prefix == "16." and not 1 <= chapter <= 71:
+                continue
+            if source_prefix == "18." and not 1 <= chapter <= 232:
+                continue
+            source_key = f"{source_prefix}{chapter}"
+            outline_id = str(unit.get("id", ""))
+            expected_skanda_pages[outline_id] = source_key
+            skanda_page_units[outline_id] = (
+                str(unit.get("label", "")),
+                section_id,
+                source_prefix,
+            )
+
+    actual_skanda_pages = skanda_sources.get("sourcePageByOutlineId", {})
+    if actual_skanda_pages != expected_skanda_pages:
+        errors.append(
+            "Skanda Kāśī/Avantī/Revā chapter page crosswalk differs from the exact numbered-unit map "
+            f"(expected {len(expected_skanda_pages)}, found {len(actual_skanda_pages)})"
+        )
+    deva_digits = str.maketrans("०१२३४५६७८९", "0123456789")
+    section_markers = {
+        "15.": "काशीखण्डः",
+        "16.": "अवन्तीक्षेत्रमाहात्म्यम्",
+        "18.": "रेवा खण्डम्",
+    }
+    for outline_id, source_key in actual_skanda_pages.items():
+        record = skanda_sources.get("pages", {}).get(str(source_key))
+        unit_info = skanda_page_units.get(str(outline_id))
+        if not record or not unit_info:
+            errors.append(f"Skanda source page crosswalk has an unknown unit/page: {outline_id} -> {source_key}")
+            continue
+        label, section_id, source_prefix = unit_info
+        chapter_match = re.match(r"^Chapter\s+(\d+)", label)
+        title_match = re.search(r"अध्याय[:ः ]*([०-९]+)$", str(record.get("title", "")))
+        if not chapter_match or not title_match:
+            errors.append(f"Skanda source page lacks a chapter-number witness: {outline_id} -> {source_key}")
+            continue
+        if int(chapter_match.group(1)) != int(title_match.group(1).translate(deva_digits)):
+            errors.append(f"Skanda English/Sanskrit chapter numbers disagree: {outline_id} -> {source_key}")
+        if not str(record.get("title", "")).startswith("स्कन्दपुराणम्/") or section_markers[source_prefix] not in str(record.get("title", "")):
+            errors.append(f"Skanda source page is from the wrong Sanskrit division: {outline_id} -> {source_key}")
+        resolved = _wikisource_record(
+            {"id": "skanda-purana"},
+            {"id": "sanskrit-text", "kind": "sanskrit"},
+            label,
+            "-".join(("skanda-purana", section_id, str(outline_id))),
+        )
+        if not resolved or resolved.get("file") != record.get("file"):
+            errors.append(f"Skanda source page crosswalk does not resolve to its pinned file: {outline_id} -> {source_key}")
+
     source_loader = (ROOT / "Code/JS/library-sanskrit-source.js").read_text(encoding="utf-8")
     if "LOCAL_SOURCE_BASE" not in source_loader or "new URL(host.dataset.sourceFile, LOCAL_SOURCE_BASE)" not in source_loader:
         errors.append("local Sanskrit source loader must resolve pinned text files from the active site root")
@@ -913,6 +1047,16 @@ def main() -> None:
                     errors.append(f"{route_id}: GFDL source credit has no license link")
                 if attribution and unescape(attribution) not in unescape(html):
                     errors.append(f"{route_id}: licensed source attribution is not visible on its edition page")
+                if route_id == "vasistha/sanskrit-text" and "GRETIL" in str(route_data.get("source", "")):
+                    required_credits = (
+                        "Sanskrit Wikisource (chapters 1–21)",
+                        "GRETIL (chapters 22–30)",
+                        "CC BY-SA 4.0",
+                        "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+                        "https://www.gnu.org/licenses/fdl-1.3.html",
+                    )
+                    if any(value not in html for value in required_credits):
+                        errors.append("Vāsiṣṭha edition page does not show each source's correct attribution and license")
             if route_id == "ramayana/sanskrit-text":
                 verse_ids = re.compile(r"^\s*[०-९0-9]+(?:\.[०-९0-9]+){2}\s*$", re.MULTILINE)
                 verse_markers = re.compile(r"॥\s*[०-९]+\.[०-९]+\.[०-९]+\s*॥")
@@ -1394,7 +1538,9 @@ def main() -> None:
                 errors.append(f"{work_id}/{commentary['id']}: Sanskrit commentary title is missing or contains Latin script")
             edition_id = f"with-{commentary['id']}-bhashya"
             sanskrit_title = (
-                "भगवद्गीता — विषयसूची"
+                "गीतार्थसंग्रहः — विषयसूची"
+                if work_id == "bhagavad-gita" and str(commentary.get("id")) == "yamuna"
+                else "भगवद्गीता — विषयसूची"
                 if work_id == "bhagavad-gita"
                 else work["sanskritTitleDeva"] + " — " + commentary["sanskritTitleDeva"]
             )
@@ -1414,8 +1560,13 @@ def main() -> None:
                 )
                 is_sanskrit_route = route_id.startswith("sanskrit-")
                 separate_reader_route = is_sanskrit_route and work_id in _SANSKRIT_CONTENTS_READER_WORKS
-                expected_units = 0 if separate_reader_route else outline_unit_count(outline)
-                expected_links = outline_unit_count(outline)
+                is_yamuna_digest = work_id == "bhagavad-gita" and route_id == "sanskrit-with-yamuna-bhashya"
+                expected_units = (
+                    0 if separate_reader_route
+                    else 32 if is_yamuna_digest
+                    else outline_unit_count(outline)
+                )
+                expected_links = 32 if is_yamuna_digest else outline_unit_count(outline)
                 if not is_sanskrit_route and len(page.templates) != expected_units:
                     errors.append(f"{work_id}/{route_id}: expected {expected_units} unit templates, found {len(page.templates)}")
                 if is_sanskrit_route and len(page.templates) > expected_units:
@@ -1425,15 +1576,19 @@ def main() -> None:
                 if len(page.unit_links) != expected_links:
                     errors.append(f"{work_id}/{route_id}: expected {expected_links} blue unit links, found {len(page.unit_links)}")
                 if work_id == "bhagavad-gita" and is_sanskrit_route:
-                    expected_gita_contents = [
-                        f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
-                        for number in range(1, 19)
-                    ]
+                    expected_gita_contents = (
+                        [f"श्लोकः {_deva_number(number)}" for number in range(1, 33)]
+                        if is_yamuna_digest else [
+                            f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
+                            for number in range(1, 19)
+                        ]
+                    )
                     route_html = page_file.read_text(encoding="utf-8")
                     raw_labels = re.findall(r"<li>(.*?)</li>", route_html, flags=re.DOTALL)
                     labels = [unescape(re.sub(r"<[^>]+>", "", label)).strip() for label in raw_labels]
                     if labels != expected_gita_contents:
-                        errors.append(f"{work_id}/{route_id}: Sanskrit contents do not match the pinned Wikisource chapter names")
+                        description = "pinned Gītārthasaṅgraha stanza list" if is_yamuna_digest else "pinned Gītā chapter names"
+                        errors.append(f"{work_id}/{route_id}: Sanskrit contents do not match the {description}")
                 linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
                 if linked_targets != set(page.templates):
                     errors.append(f"{work_id}/{route_id}: unit links do not exactly match template targets")

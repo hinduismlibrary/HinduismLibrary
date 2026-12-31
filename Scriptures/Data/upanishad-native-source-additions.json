@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "source": "Sanskrit Wikisource",
+  "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
+  "sourcePageRevisionIds": {
+    "kena-upanisad/sanskrit-text": 407400,
+    "kena-upanisad/sanskrit-with-shankara-bhashya": 334086,
+    "kausitaki-upanisad/sanskrit-text": 417915,
+    "maitrayaniya-upanisad/sanskrit-text": 398073
+  },
+  "routes": {
+    "kena-upanisad/sanskrit-text": {
+      "source": "Sanskrit Wikisource",
+      "chapterLabels": {
+        "1": "अध्यायः १ — प्रथमः खण्डः",
+        "2": "अध्यायः २ — द्वितीयः खण्डः",
+        "3": "अध्यायः ३ — तृतीयः खण्डः",
+        "4": "अध्यायः ४ — चतुर्थः खण्डः"
+      },
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/kena-mula-khanda-1.txt",
+          "title": "अध्यायः १ — प्रथमः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=407400",
+          "revisionId": 407400,
+          "sourceTimestamp": "2025-02-07T12:33:58Z",
+          "sourcePageSha256": "e139d6e2bc2b7d17ee15c5d69cd1a76b6e0bad63742063fa42268a4b1f915af0",
+          "sha256": "6a0a3bad347774728c8a9f1a1065d095f32a636f82c23a163a13374a4c175908",
+          "coverage": "अध्यायः १ — प्रथमः खण्डः"
+        },
+        "2": {
+          "file": "WikisourceSanskrit/kena-mula-khanda-2.txt",
+          "title": "अध्यायः २ — द्वितीयः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=407400",
+          "revisionId": 407400,
+          "sourceTimestamp": "2025-02-07T12:33:58Z",
+          "sourcePageSha256": "e139d6e2bc2b7d17ee15c5d69cd1a76b6e0bad63742063fa42268a4b1f915af0",
+          "sha256": "5f698b1f5ba3d25587901403e4f447260fe6596a0395e2fc05c6752f7332e519",
+          "coverage": "अध्यायः २ — द्वितीयः खण्डः"
+        },
+        "3": {
+          "file": "WikisourceSanskrit/kena-mula-khanda-3.txt",
+          "title": "अध्यायः ३ — तृतीयः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=407400",
+          "revisionId": 407400,
+          "sourceTimestamp": "2025-02-07T12:33:58Z",
+          "sourcePageSha256": "e139d6e2bc2b7d17ee15c5d69cd1a76b6e0bad63742063fa42268a4b1f915af0",
+          "sha256": "ce27a28e49d9f30bf9eaeaaa2c773743036604dfe2af5d2f34e2d791a1d7443d",
+          "coverage": "अध्यायः ३ — तृतीयः खण्डः"
+        },
+        "4": {
+          "file": "WikisourceSanskrit/kena-mula-khanda-4.txt",
+          "title": "अध्यायः ४ — चतुर्थः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=407400",
+          "revisionId": 407400,
+          "sourceTimestamp": "2025-02-07T12:33:58Z",
+          "sourcePageSha256": "e139d6e2bc2b7d17ee15c5d69cd1a76b6e0bad63742063fa42268a4b1f915af0",
+          "sha256": "c9e2160eba31867c9480b65d62324762377a0b6def563491a67ccee9fe28563f",
+          "coverage": "अध्यायः ४ — चतुर्थः खण्डः"
+        }
+      }
+    },
+    "kena-upanisad/sanskrit-with-shankara-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "chapterLabels": {
+        "1": "अध्यायः १ — प्रथमः खण्डः",
+        "2": "अध्यायः २ — द्वितीयः खण्डः",
+        "3": "अध्यायः ३ — तृतीयः खण्डः",
+        "4": "अध्यायः ४ — चतुर्थः खण्डः"
+      },
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/kena-shankara-khanda-1.txt",
+          "title": "अध्यायः १ — प्रथमः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=334086",
+          "revisionId": 334086,
+          "sourceTimestamp": "2022-03-24T05:58:44Z",
+          "sourcePageSha256": "bfa82ac58e539dc1998cb43ea8ea392e9213a841634008edf776e80bf437171d",
+          "sha256": "812534ae222035f6cbe7168d8d63c269483002b3c0c8e6496cb16600717ab381",
+          "coverage": "अध्यायः १ — प्रथमः खण्डः"
+        },
+        "2": {
+          "file": "WikisourceSanskrit/kena-shankara-khanda-2.txt",
+          "title": "अध्यायः २ — द्वितीयः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=334086",
+          "revisionId": 334086,
+          "sourceTimestamp": "2022-03-24T05:58:44Z",
+          "sourcePageSha256": "bfa82ac58e539dc1998cb43ea8ea392e9213a841634008edf776e80bf437171d",
+          "sha256": "2225f029bb38ebaad15440d534acdb3b347bd0388ba9cdb80e50595cfefc83f5",
+          "coverage": "अध्यायः २ — द्वितीयः खण्डः"
+        },
+        "3": {
+          "file": "WikisourceSanskrit/kena-shankara-khanda-3.txt",
+          "title": "अध्यायः ३ — तृतीयः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=334086",
+          "revisionId": 334086,
+          "sourceTimestamp": "2022-03-24T05:58:44Z",
+          "sourcePageSha256": "bfa82ac58e539dc1998cb43ea8ea392e9213a841634008edf776e80bf437171d",
+          "sha256": "f59a157783faa3d836f8062a90733850dc45e8f973fe3280415225c253696e1b",
+          "coverage": "अध्यायः ३ — तृतीयः खण्डः"
+        },
+        "4": {
+          "file": "WikisourceSanskrit/kena-shankara-khanda-4.txt",
+          "title": "अध्यायः ४ — चतुर्थः खण्डः",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=334086",
+          "revisionId": 334086,
+          "sourceTimestamp": "2022-03-24T05:58:44Z",
+          "sourcePageSha256": "bfa82ac58e539dc1998cb43ea8ea392e9213a841634008edf776e80bf437171d",
+          "sha256": "f3d6b994b63711be5e97bc5403cd12c2d6adf482017f9ec0b67afbabd229224c",
+          "coverage": "अध्यायः ४ — चतुर्थः खण्डः"
+        }
+      }
+    },
+    "kausitaki-upanisad/sanskrit-text": {
+      "source": "Sanskrit Wikisource",
+      "chapterLabels": {
+        "1": "अध्यायः १",
+        "2": "अध्यायः २",
+        "3": "अध्यायः ३",
+        "4": "अध्यायः ४"
+      },
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/kausitaki-adhyaya-1.txt",
+          "title": "अध्यायः १",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%8C%E0%A4%B7%E0%A5%80%E0%A4%A4%E0%A4%95%E0%A5%80%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=417915",
+          "revisionId": 417915,
+          "sourceTimestamp": "2026-07-30T11:58:31Z",
+          "sourcePageSha256": "ccecb23a573933ab4c1173b5b97d7fcb5387a4d1c5bad2772cc5bab32a90085c",
+          "sha256": "ce459e433a37e6e9827b7d1bf709f00723f1d99a088f64d7874d9ef5512eed55",
+          "coverage": "अध्यायः १"
+        },
+        "2": {
+          "file": "WikisourceSanskrit/kausitaki-adhyaya-2.txt",
+          "title": "अध्यायः २",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%8C%E0%A4%B7%E0%A5%80%E0%A4%A4%E0%A4%95%E0%A5%80%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=417915",
+          "revisionId": 417915,
+          "sourceTimestamp": "2026-07-30T11:58:31Z",
+          "sourcePageSha256": "ccecb23a573933ab4c1173b5b97d7fcb5387a4d1c5bad2772cc5bab32a90085c",
+          "sha256": "c4499dae5930336b50a7e9b776196f44e652abad76ee755d4c4bc5ca68c389e7",
+          "coverage": "अध्यायः २"
+        },
+        "3": {
+          "file": "WikisourceSanskrit/kausitaki-adhyaya-3.txt",
+          "title": "अध्यायः ३",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%8C%E0%A4%B7%E0%A5%80%E0%A4%A4%E0%A4%95%E0%A5%80%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=417915",
+          "revisionId": 417915,
+          "sourceTimestamp": "2026-07-30T11:58:31Z",
+          "sourcePageSha256": "ccecb23a573933ab4c1173b5b97d7fcb5387a4d1c5bad2772cc5bab32a90085c",
+          "sha256": "1e051a07176683923c6098f12f0ad6c3088c53db2bfae1206c834c7ecbada3ee",
+          "coverage": "अध्यायः ३"
+        },
+        "4": {
+          "file": "WikisourceSanskrit/kausitaki-adhyaya-4.txt",
+          "title": "अध्यायः ४",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%8C%E0%A4%B7%E0%A5%80%E0%A4%A4%E0%A4%95%E0%A5%80%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=417915",
+          "revisionId": 417915,
+          "sourceTimestamp": "2026-07-30T11:58:31Z",
+          "sourcePageSha256": "ccecb23a573933ab4c1173b5b97d7fcb5387a4d1c5bad2772cc5bab32a90085c",
+          "sha256": "fc7eb1aec77738974a827ed8dd4f56e30f1ed6d59b3731c34985d4c01043ee2b",
+          "coverage": "अध्यायः ४"
+        }
+      }
+    },
+    "maitrayaniya-upanisad/sanskrit-text": {
+      "source": "Sanskrit Wikisource",
+      "chapterLabels": {
+        "1": "प्रपाठकः १",
+        "2": "प्रपाठकः २",
+        "3": "प्रपाठकः ३",
+        "4": "प्रपाठकः ४",
+        "5": "प्रपाठकः ५",
+        "6": "प्रपाठकः ६",
+        "7": "प्रपाठकः ७"
+      },
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/maitrayaniya-prapathaka-1.txt",
+          "title": "प्रपाठकः १",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=398073",
+          "revisionId": 398073,
+          "sourceTimestamp": "2023-08-08T03:47:21Z",
+          "sourcePageSha256": "ddfd63b582eb82b0514924b5f23b5ea7f07bd399f067dc39fa55aa12cac83140",
+          "sha256": "4dd94a5fdcfbcc0f29fe1e10564bc044e8b208b39d7439f8465c8ac9a57d3622",
+          "coverage": "प्रपाठकः १"
+        },
+        "2": {
+          "file": "WikisourceSanskrit/maitrayaniya-prapathaka-2.txt",
+          "title": "प्रपाठकः २",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=398073",
+          "revisionId": 398073,
+          "sourceTimestamp": "2023-08-08T03:47:21Z",
+          "sourcePageSha256": "ddfd63b582eb82b0514924b5f23b5ea7f07bd399f067dc39fa55aa12cac83140",
+          "sha256": "65bd527d746fb9651bb9d5be5e575ffbbc30fc6cade149ca51b6c37b73b9afb4",
+          "coverage": "प्रपाठकः २"
+        },
+        "3": {
+          "file": "WikisourceSanskrit/maitrayaniya-prapathaka-3.txt",
+          "title": "प्रपाठकः ३",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=398073",
+          "revisionId": 398073,
+          "sourceTimestamp": "2023-08-08T03:47:21Z",
+          "sourcePageSha256": "ddfd63b582eb82b0514924b5f23b5ea7f07bd399f067dc39fa55aa12cac83140",
+          "sha256": "11cad50fe5a7c85eafca957c93f54cae5ba89e7d58a65dc1f6a0b089704993c0",
+          "coverage": "प्रपाठकः ३"
+        },
+        "4": {
+          "file": "WikisourceSanskrit/maitrayaniya-prapathaka-4.txt",
+          "title": "प्रपाठकः ४",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=398073",
+          "revisionId": 398073,
+          "sourceTimestamp": "2023-08-08T03:47:21Z",
+          "sourcePageSha256": "ddfd63b582eb82b0514924b5f23b5ea7f07bd399f067dc39fa55aa12cac83140",
+          "sha256": "6c15373db83ef141c0dd398d3079e484e5423b6d8d076d8d537cdd7d8980dc39",
+          "coverage": "प्रपाठकः ४"
+        },
+        "5": {
+          "file": "WikisourceSanskrit/maitrayaniya-prapathaka-5.txt",
+          "title": "प्रपाठकः ५",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=398073",
+          "revisionId": 398073,
+          "sourceTimestamp": "2023-08-08T03:47:21Z",
+          "sourcePageSha256": "ddfd63b582eb82b0514924b5f23b5ea7f07bd399f067dc39fa55aa12cac83140",
+          "sha256": "5249f9d33734c55376df833e1a5caa3d12097f7e64c95dd48b7e6d556b878ee3",
+          "coverage": "प्रपाठकः ५"
+        },
+        "6": {
+          "file": "WikisourceSanskrit/maitrayaniya-prapathaka-6.txt",
+          "title": "प्रपाठकः ६",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=398073",
+          "revisionId": 398073,
+          "sourceTimestamp": "2023-08-08T03:47:21Z",
+          "sourcePageSha256": "ddfd63b582eb82b0514924b5f23b5ea7f07bd399f067dc39fa55aa12cac83140",
+          "sha256": "9f855e934d627f2a87184b1ebb15cb7a3213d26cfb7990a3d2b7f42f9f180196",
+          "coverage": "प्रपाठकः ६"
+        },
+        "7": {
+          "file": "WikisourceSanskrit/maitrayaniya-prapathaka-7.txt",
+          "title": "प्रपाठकः ७",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AE%E0%A5%88%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/w/index.php?oldid=398073",
+          "revisionId": 398073,
+          "sourceTimestamp": "2023-08-08T03:47:21Z",
+          "sourcePageSha256": "ddfd63b582eb82b0514924b5f23b5ea7f07bd399f067dc39fa55aa12cac83140",
+          "sha256": "8a918f6ce87c1e94c4e5bf7d6ff3c73821fe141f05c328afc7a134e575f6d039",
+          "coverage": "प्रपाठकः ७"
+        }
+      }
+    }
+  }
+}

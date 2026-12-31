@@ -64,6 +64,33 @@ assert.match(eleventhChapter, /प्रथमः श्लोकः/u);
 assert.match(eleventhChapter, /द्वितीयः श्लोकः/u);
 assert.doesNotMatch(eleventhChapter, /अध्यायद्वादशस्य पाठः/u);
 
+const ramanujaVolumeTwo = cleanWikitext(
+  fs.readFileSync("Scriptures/Data/WikisourceSanskrit/1fbb607c6f755c56.txt", "utf8")
+);
+const toDevanagariDigits = value => String(value).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
+for (const chapter of [2, 3, 4]) {
+  const ramanujaChapter = extractSourceSection(ramanujaVolumeTwo, String(chapter));
+  assert.match(
+    ramanujaChapter,
+    new RegExp("^" + toDevanagariDigits(chapter) + "\\.१\\.१$", "mu"),
+    "Rāmānuja volume 2 contains the start of Adhyāya " + chapter
+  );
+  for (const otherChapter of [2, 3, 4].filter(number => number !== chapter)) {
+    assert.doesNotMatch(
+      ramanujaChapter,
+      new RegExp("^" + toDevanagariDigits(otherChapter) + "\\.१\\.१$", "mu"),
+      "Rāmānuja Adhyāya " + chapter + " must not include Adhyāya " + otherChapter
+    );
+  }
+  const ramanujaBlocks = commentaryBlocks(ramanujaChapter, "श्रीभाष्यम्");
+  assert.ok(ramanujaBlocks.length > 0, "Rāmānuja Adhyāya " + chapter + " renders source text");
+  assert.doesNotMatch(
+    ramanujaBlocks.flatMap(block => block.lines).join(" "),
+    /^[०-९]+(?:\.[०-९]+){1,4}$/mu,
+    "numeric source locators are not visible as commentary"
+  );
+}
+
 const shankaraGita = [
   "त्रयोदशोऽध्यायः",
   "इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते ॥१३.१॥",
@@ -145,6 +172,74 @@ renderCommentaryText(
 const pairedBrahmaBlocks = pairedBrahmaHost.children[0].children;
 assert.equal(pairedBrahmaBlocks[0].children[0].className, "library-commentary-root-verse");
 assert.equal(pairedBrahmaBlocks[1].className, "library-commentary-prose", "actual bhāṣya stays normal-colored below the root");
+
+const explicitlyMarkedCommentary = [
+  "[[ROOT]]",
+  "पराशर उवाच ।",
+  "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ॥१॥",
+  "[[/ROOT]]",
+  "टीकायाम् अस्य श्लोकस्य विवेचनम् । अन्यत्र उद्धृतं वचनम् ॥७।३॥",
+  "अपरं वाक्यम् ।"
+].join("\n");
+const cleanedExplicitlyMarkedCommentary = cleanWikitext(explicitlyMarkedCommentary);
+assert.match(cleanedExplicitlyMarkedCommentary, /^\[\[ROOT\]\]/u);
+assert.match(cleanedExplicitlyMarkedCommentary, /\[\[\/ROOT\]\]/u);
+const explicitlyMarkedBlocks = commentaryBlocks(
+  cleanedExplicitlyMarkedCommentary,
+  "पराशरस्मृतिः — माधवीयटीका"
+);
+assert.equal(explicitlyMarkedBlocks.filter(block => block.type === "root").length, 1);
+assert.equal(explicitlyMarkedBlocks[0].lines.length, 2);
+assert.ok(
+  explicitlyMarkedBlocks.some(block => block.type === "prose" && /॥७।३॥/u.test(block.lines.join(" "))),
+  "numbered citations in commentary stay normal prose when explicit mūla markers are present"
+);
+const markedCommentaryHost = elementStub();
+markedCommentaryHost.dataset.sourceTitle = "पराशरस्मृतिः — माधवीयटीका";
+markedCommentaryHost.closest = () => null;
+assert.equal(renderCommentaryText(markedCommentaryHost, cleanedExplicitlyMarkedCommentary, null), true);
+const markedCommentaryBlocks = markedCommentaryHost.children[0].children;
+assert.equal(markedCommentaryBlocks[0].className, "library-commentary-verse");
+assert.equal(markedCommentaryBlocks[0].children[0].className, "library-commentary-root-verse");
+assert.doesNotMatch(markedCommentaryBlocks[0].children[0].textContent, /\[\[\/?ROOT\]\]/u);
+assert.equal(markedCommentaryBlocks[1].className, "library-commentary-prose");
+assert.doesNotMatch(markedCommentaryBlocks.map(block => block.textContent).join(" "), /\[\[\/?ROOT\]\]/u);
+assert.throws(
+  () => commentaryBlocks("[[ROOT]]\nश्लोकः ॥१॥", "पराशरस्मृतिः माधवीयटीका"),
+  /markers are unbalanced/u
+);
+
+const parasaraMadhaviyaChapter = cleanWikitext(
+  fs.readFileSync("Scriptures/Data/ParasharaMadhaviya/reader/chapter-01.txt", "utf8")
+);
+const parasaraMulaMarkerCount = (parasaraMadhaviyaChapter.match(/\[\[ROOT\]\]/g) || []).length;
+const parasaraMadhaviyaBlocks = commentaryBlocks(
+  parasaraMadhaviyaChapter,
+  "पराशरस्मृतिः — माधवीयटीका — अध्यायः १"
+);
+const parasaraMadhaviyaRoots = parasaraMadhaviyaBlocks.filter(block => block.type === "root");
+assert.ok(parasaraMulaMarkerCount > 0, "the real Parāśara chapter retains explicit source mūla markers");
+assert.equal(
+  parasaraMadhaviyaRoots.length,
+  parasaraMulaMarkerCount,
+  "only source-marked Parāśara mūla blocks become root blocks"
+);
+assert.ok(
+  parasaraMadhaviyaBlocks.some(block => block.type === "prose" && /\[६६\]|॥ ५ ॥/u.test(block.lines.join(" "))),
+  "source-numbered quotations and commentary remain ordinary prose in the actual chapter"
+);
+const parasaraMadhaviyaHost = elementStub();
+parasaraMadhaviyaHost.dataset.sourceTitle = "पराशरस्मृतिः — माधवीयटीका — अध्यायः १";
+parasaraMadhaviyaHost.closest = () => null;
+assert.equal(renderCommentaryText(parasaraMadhaviyaHost, parasaraMadhaviyaChapter, null), true);
+const parasaraRendered = parasaraMadhaviyaHost.children[0].children;
+assert.equal(
+  parasaraRendered.filter(block => block.className === "library-commentary-verse").length,
+  parasaraMulaMarkerCount,
+  "actual source mūla blocks render with the grey-bar root style"
+);
+assert.ok(parasaraRendered.some(block => block.className === "library-commentary-prose"));
+assert.doesNotMatch(parasaraRendered.map(block => block.textContent).join(" "), /\[\[\/?ROOT\]\]/u);
 
 const pureGitaHost = elementStub();
 pureGitaHost.dataset.sourceTitle = "भगवद्गीता/अर्जुनविषादयोगः";
