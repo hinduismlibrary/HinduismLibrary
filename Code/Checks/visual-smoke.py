@@ -331,6 +331,7 @@ def run() -> None:
                 chapter_one_href = purana_links.first.get_attribute("href")
                 assert chapter_one_href.endswith("/pages/library-work/brahma-purana/chapter-1/")
                 purana_links.first.click()
+                page.wait_for_function("() => [...document.styleSheets].some(sheet => sheet.href?.includes('site-chrome.css') && sheet.cssRules.length > 0)")
                 assert page.locator(".library-brahma-verse[data-verse-number='1.1']").is_visible()
                 assert page.locator(".library-brahma-verse[data-verse-number='1.56']").count() == 1
                 assert page.locator('.library-brahma-verse[data-verse-number^="1."]').count() == 56

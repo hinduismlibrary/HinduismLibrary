@@ -1226,6 +1226,22 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-speak
   font: 600 .77rem/1.3 ui-sans-serif, system-ui, sans-serif !important;
 }
 
+/* Override the shared chrome's generic heading rule on this reader only. */
+html body.vd-chrome-page.vd-chrome-page.library-catalog-home.library-brahma-chapter-page main.site-main .library-brahma-verse-number,
+html body.vd-chrome-page.vd-chrome-page.library-catalog-home.library-brahma-chapter-page main.site-main .library-brahma-speaker-unit > h2 {
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+html body.vd-chrome-page.vd-chrome-page.library-catalog-home.library-brahma-chapter-page main.site-main .library-brahma-verse-number {
+  margin: 0 0 .3rem !important;
+}
+
+html body.vd-chrome-page.vd-chrome-page.library-catalog-home.library-brahma-chapter-page main.site-main .library-brahma-speaker-unit > h2 {
+  margin: 0 0 .25rem !important;
+}
+
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-script-pair {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
