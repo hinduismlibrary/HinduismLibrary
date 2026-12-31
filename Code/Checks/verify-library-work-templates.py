@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -43,6 +43,7 @@ class Page(HTMLParser):
         self.heading_texts: list[str] = []
         self.anchor_texts: list[str] = []
         self.body_classes: set[str] = set()
+        self.body_attrs: dict[str, str] = {}
         self.body_chapter_count = ""
         self.has_back_link = False
         self.has_script_name = False
@@ -70,6 +71,7 @@ class Page(HTMLParser):
         if tag == "body":
             self.body_classes = set(values.get("class", "").split())
             self.body_chapter_count = values.get("data-chapter-count", "")
+            self.body_attrs = values
         classes = set(values.get("class", "").split())
         if "library-sanskrit-content" in classes:
             self.sanskrit_content += 1
@@ -182,6 +184,54 @@ def project_local_path(href: str) -> str:
         if path.startswith(prefix + "/"):
             return path[len(prefix):]
     return path
+
+
+def verify_contents_and_reader_routes(
+    work_id: str,
+    edition_id: str,
+    outline: dict,
+    contents_page: Page,
+    base: str,
+    errors: list[str],
+) -> None:
+    edition_route = base + edition_id + "/"
+    for chapter_number, _division in enumerate(outline.get("divisions", []), 1):
+        reader_href = edition_route + f"chapters/chapter-{chapter_number}/"
+        reader_file = route_file(reader_href)
+        if not reader_file.is_file():
+            errors.append(f"{work_id}/{edition_id}: missing reader page {reader_href}")
+            continue
+        reader_html = reader_file.read_text(encoding="utf-8")
+        reader = Page(reader_html)
+        if "library-sanskrit-reader-full" not in reader.body_classes:
+            errors.append(f"{work_id}/{edition_id}: reader page does not show its full text")
+        if reader.body_attrs.get("data-hide-source-credit") != "true":
+            errors.append(f"{work_id}/{edition_id}: reader page exposes source credit")
+        if not reader.templates:
+            errors.append(f"{work_id}/{edition_id}: reader page {reader_href} has no text units")
+        if any(urlparse(href).netloc for href in reader.links):
+            errors.append(f"{work_id}/{edition_id}: reader page exposes an external source link")
+        visible_html = re.sub(r"\s+[A-Za-z_:][-A-Za-z0-9_:.]*=\"[^\"]*\"", "", reader_html)
+        if re.search(r"Wikisource|GRETIL|विकिस्रोतसि|स्रोतग्रन्थः|स्रोतः", visible_html, re.IGNORECASE):
+            errors.append(f"{work_id}/{edition_id}: reader page visibly names or links to a source site")
+
+    for href in contents_page.unit_links:
+        if not href.startswith("/advaita/"):
+            errors.append(f"{work_id}/{edition_id}: contents link is not a reader route: {href}")
+            continue
+        try:
+            target = route_file(href)
+        except ValueError as exc:
+            errors.append(f"{work_id}/{edition_id}: invalid reader link: {exc}")
+            continue
+        if not target.is_file():
+            errors.append(f"{work_id}/{edition_id}: contents link points to a missing reader: {href}")
+            continue
+        fragment = urlparse(href).fragment
+        if fragment:
+            target_page = Page(target.read_text(encoding="utf-8"))
+            if fragment not in target_page.ids:
+                errors.append(f"{work_id}/{edition_id}: contents link target #{fragment} is missing from {href}")
 
 
 def verify_gita_verse_inventory() -> list[str]:
@@ -556,6 +606,9 @@ def main() -> None:
             continue
         if route_id.startswith("bhagavad-gita/sanskrit-"):
             continue
+        route_work_id, _, route_edition_id = route_id.partition("/")
+        if route_work_id in _SANSKRIT_CONTENTS_READER_WORKS and route_edition_id.startswith("sanskrit-"):
+            continue
         target = route_file(f"/advaita/pages/library-work/{route_id}/")
         if not target.is_file():
             continue
@@ -875,16 +928,18 @@ def main() -> None:
             page = Page(page_html)
             contents_position = page_html.find('id="contents"')
             text_position = page_html.find('class="library-template-targets"')
-            gita_sanskrit_contents_only = work_id == "bhagavad-gita" and kind == "sanskrit"
+            contents_only = kind == "sanskrit" and (
+                work_id == "bhagavad-gita" or work_id in _SANSKRIT_CONTENTS_READER_WORKS
+            )
             if contents_position < 0 or (
-                gita_sanskrit_contents_only and text_position >= 0
+                contents_only and text_position >= 0
             ) or (
-                not gita_sanskrit_contents_only
+                not contents_only
                 and (text_position < 0 or contents_position > text_position)
             ):
-                errors.append(f"{work_id}/{kind}: contents must appear before the text on the same page")
+                errors.append(f"{work_id}/{kind}: contents-only routes must not render text below the contents")
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
-            expected_units = 0 if gita_sanskrit_contents_only else outline_unit_count(outline)
+            expected_units = 0 if contents_only else outline_unit_count(outline)
             expected_links = outline_unit_count(outline)
             if kind == "english" and len(page.templates) != expected_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
@@ -955,6 +1010,8 @@ def main() -> None:
                 errors.append("Manu Sanskrit contents must use the pinned Devanāgarī chapter heading")
             if work_id == "mahabharata" and kind == "sanskrit" and page.critical_edition_loaders != expected_units:
                 errors.append("Mahābhārata Sanskrit route must load one critical-edition chapter for every contents entry")
+            if contents_only and work_id in _SANSKRIT_CONTENTS_READER_WORKS:
+                verify_contents_and_reader_routes(work_id, edition_id, outline, page, base, errors)
             if kind == "english" and any(re.search(r"\b(?:Chapter|Canto|Section|Book|Part|Adhyāya|Adhyaya|Sarga)\s+[IVXLCDM]+\b", label) for label in page.unit_link_texts + page.template_title_texts):
                 errors.append(f"{work_id}: English chapter navigation contains a Roman-numeral label")
             if work_id == "manu" and kind == "english":
@@ -1005,15 +1062,17 @@ def main() -> None:
                     {"id": route_id, "kind": "sanskrit-bhashya" if route_id.startswith("sanskrit-") else "bhashya"},
                 )
                 is_sanskrit_route = route_id.startswith("sanskrit-")
-                expected_units = outline_unit_count(outline)
+                separate_reader_route = is_sanskrit_route and work_id in _SANSKRIT_CONTENTS_READER_WORKS
+                expected_units = 0 if separate_reader_route else outline_unit_count(outline)
+                expected_links = outline_unit_count(outline)
                 if not is_sanskrit_route and len(page.templates) != expected_units:
                     errors.append(f"{work_id}/{route_id}: expected {expected_units} unit templates, found {len(page.templates)}")
                 if is_sanskrit_route and len(page.templates) > expected_units:
                     errors.append(f"{work_id}/{route_id}: more content blocks than English contents entries")
                 if any("hp-panel" in classes for classes in page.template_classes):
                     errors.append(f"{work_id}/{route_id}: template panels inherit shared visible-panel styling")
-                if len(page.unit_links) != expected_units:
-                    errors.append(f"{work_id}/{route_id}: expected {expected_units} blue unit links, found {len(page.unit_links)}")
+                if len(page.unit_links) != expected_links:
+                    errors.append(f"{work_id}/{route_id}: expected {expected_links} blue unit links, found {len(page.unit_links)}")
                 if work_id == "bhagavad-gita" and is_sanskrit_route:
                     expected_gita_contents = [
                         f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
@@ -1043,6 +1102,8 @@ def main() -> None:
                         errors.append(f"{work_id}/{route_id}: Sanskrit route contains Latin-script text")
                     if "".join(page.h1_text).strip() != expected_sanskrit_title:
                         errors.append(f"{work_id}/{route_id}: unexpected Sanskrit heading {''.join(page.h1_text).strip()!r}")
+                    if separate_reader_route:
+                        verify_contents_and_reader_routes(work_id, route_id, outline, page, base, errors)
                 elif not {"sa-Deva", "sa-Latn"}.issubset(page.languages):
                     errors.append(f"{work_id}/{route_id}: English commentary Sanskrit language markers missing")
                 if page.has_back_link or page.has_script_name:
@@ -1054,6 +1115,24 @@ def main() -> None:
             target = route_file(existing["href"])
             if not target.is_file():
                 errors.append(f"{work_id}: existing edition route is missing: {existing['href']}")
+
+        if work_id in _SANSKRIT_CONTENTS_READER_WORKS:
+            sanskrit_routes = ["sanskrit-text"] + [
+                "sanskrit-with-" + str(commentary.get("id", "")) + "-bhashya"
+                for commentary in work.get("commentaries", [])
+            ]
+            shared_contents: list[str] | None = None
+            for edition_id in sanskrit_routes:
+                contents_file = route_file(base + edition_id + "/")
+                if not contents_file.is_file():
+                    continue
+                contents_page = Page(contents_file.read_text(encoding="utf-8"))
+                if shared_contents is None:
+                    shared_contents = contents_page.unit_link_texts
+                elif contents_page.unit_link_texts != shared_contents:
+                    errors.append(f"{work_id}/{edition_id}: Sanskrit contents differ from the shared root-text contents")
+                if any(urlparse(href).scheme for href in contents_page.links):
+                    errors.append(f"{work_id}/{edition_id}: Sanskrit contents page contains an external link")
 
     errors.extend(verify_gita_verse_inventory())
     errors.extend(verify_gita_reader_rendering())

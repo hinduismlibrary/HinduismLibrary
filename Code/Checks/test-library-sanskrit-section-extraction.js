@@ -6,7 +6,7 @@ const sourcePath = "Code/JS/library-sanskrit-source.js";
 const source = fs.readFileSync(sourcePath, "utf8");
 const instrumented = source.replace(
   /\}\)\(\);\s*$/,
-  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, displayRootText };\n})();"
+  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, displayRootText, rootOnlyBlocks };\n})();"
 );
 assert.notEqual(instrumented, source, "could not expose section extractor to the regression fixture");
 
@@ -29,6 +29,7 @@ const extractGitaShankaraChapter = windowStub.__sanskritSourceTest.extractGitaSh
 const cleanWikitext = windowStub.__sanskritSourceTest.cleanWikitext;
 const commentaryBlocks = windowStub.__sanskritSourceTest.commentaryBlocks;
 const displayRootText = windowStub.__sanskritSourceTest.displayRootText;
+const rootOnlyBlocks = windowStub.__sanskritSourceTest.rootOnlyBlocks;
 const markerOnlySource = [
   "पूर्वपीठिका",
   "एकादशोऽध्यायः",
@@ -80,6 +81,10 @@ const firstBrahmaSutra = brahmaSutraTextBlocks.find(block => block.type === "roo
 assert.match(firstBrahmaSutra.lines.join(" "), /अथातो ब्रह्मजिज्ञासा/u);
 assert.doesNotMatch(displayRootText(firstBrahmaSutra.lines), /ब्रसू-/u, "source locator is not part of the visible sūtra");
 assert.ok(brahmaSutraTextBlocks.some(block => block.type === "prose" && /शाङ्करभाष्यम्/u.test(block.lines.join(" "))));
+const pureBrahmaSutras = rootOnlyBlocks(brahmaSutraText, "ब्रह्मसूत्रम्/प्रथमः अध्यायः/प्रथमः पादः");
+assert.ok(pureBrahmaSutras.length > 0, "the pure Brahma Sūtra route must retain root sūtras");
+assert.ok(pureBrahmaSutras.every(block => block.type === "root"), "the pure Brahma Sūtra route must discard bhāṣya prose");
+assert.doesNotMatch(pureBrahmaSutras.flatMap(block => block.lines).join(" "), /शाङ्करभाष्यम्|अत्र अथशब्दः/u, "the pure Brahma Sūtra route must not include Śaṅkara's commentary");
 
 const brahmaShankara = cleanWikitext(fs.readFileSync("Scriptures/Data/GRETILSanskrit/261b5e73c1fa4618.txt", "utf8"));
 const brahmaShankaraBlocks = commentaryBlocks(brahmaShankara, "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — प्रथमाध्यायः");

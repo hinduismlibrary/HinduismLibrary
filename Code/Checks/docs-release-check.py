@@ -325,8 +325,9 @@ def main():
                     ("pages/library-work/bhagavad-gita/sanskrit-text/", 18, "contents-only"),
                     ("pages/library-work/manu/sanskrit-text/", 12, "local"),
                     ("pages/library-work/visnu/sanskrit-text/", 100, "local"),
-                    ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "local"),
-                    ("pages/library-work/taittiriya-upanisad/sanskrit-with-shankara-bhashya/", 3, "local"),
+                    ("pages/library-work/brahma-sutras/sanskrit-text/", 20, "chapter-readers"),
+                    ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "chapter-readers"),
+                    ("pages/library-work/taittiriya-upanisad/sanskrit-with-shankara-bhashya/", 3, "chapter-readers"),
                     ("pages/library-work/yajnavalkya/sanskrit-with-vijnanesvara-bhashya/", 3, "local"),
                     ("pages/library-work/bhavisya-purana/sanskrit-text/", 311, "bhavisya-parvans"),
                     ("pages/library-work/naradiya-purana/sanskrit-text/", 247, "naradiya-ranges"),
@@ -351,6 +352,33 @@ def main():
                         return {beforeText: !!firstText && !!(node.compareDocumentPosition(firstText) & 4),
                             blankLinks: links.filter(link => !link.innerText.trim() || link.getClientRects().length === 0).length};
                     }""")
+                    if source_mode == "chapter-readers":
+                        assert not toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "Sanskrit index should show only its contents", toc_state)
+                        assert page.locator(".library-template-unit, .library-wikisource-local, .library-wikisource-api").count() == 0, (route, "Sanskrit index contains a text host")
+                        links = page.locator("#contents .library-unit-link")
+                        assert links.count() == expected_units, (route, "Sanskrit contents has the wrong entry count")
+                        first_href = links.first.get_attribute("href")
+                        assert first_href and "/chapters/chapter-1/" in first_href, (route, "first contents link does not open chapter one", first_href)
+                        links.first.click()
+                        route_parts = route.strip("/").split("/")
+                        work_route = route_parts[2]
+                        edition_route = route_parts[3]
+                        page.wait_for_function(
+                            "suffix => location.pathname.endsWith(suffix)",
+                            arg=f"/pages/library-work/{work_route}/{edition_route}/chapters/chapter-1/",
+                            timeout=15000,
+                        )
+                        assert page.locator("body.library-sanskrit-reader-full").count() == 1, (route, "chapter reader did not use the shared page layout")
+                        if work_route == "brahma-sutras":
+                            page.wait_for_selector(".library-gita-verse", timeout=30000)
+                        elif edition_route == "sanskrit-with-shankara-bhashya":
+                            page.wait_for_selector(".library-commentary-root-verse", timeout=30000)
+                        else:
+                            page.wait_for_function(
+                                "() => document.querySelector('.library-sanskrit-text, .library-gita-verse, .library-sanskrit-prose')",
+                                timeout=30000,
+                            )
+                        continue
                     if source_mode == "contents-only":
                         assert not toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "Gītā Sanskrit page must show only its contents", toc_state)
                         assert page.locator("#contents li").count() == expected_units, (route, "Gītā Sanskrit contents has the wrong chapter count")

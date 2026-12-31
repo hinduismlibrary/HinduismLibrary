@@ -275,7 +275,6 @@ def run() -> None:
                 for work_slug, work_title, first_text in [
                     ("markandeya-purana", "मार्कण्डेयपुराणम् — संस्कृतपाठः", "आरम्भमङ्गलम्"),
                     ("manu", "मनुस्मृति — संस्कृतपाठः", "मनुं एकाग्रं"),
-                    ("brahma-sutras", "ब्रह्मसूत्राणि — संस्कृतपाठः", "अथातो ब्रह्मजिज्ञासा"),
                     ("bhagavata-purana", "श्रीमद्भागवतम् — संस्कृतपाठः", "जन्माद्यस्य"),
                     ("visnu-purana", "विष्णुपुराणम् — संस्कृतपाठः", "पराशरं"),
                 ]:
@@ -284,10 +283,19 @@ def run() -> None:
                     text = page.locator(".library-template-unit pre.library-sanskrit-text").first
                     expect(text).to_be_visible(timeout=10000)
                     assert first_text in text.inner_text()
+                page.goto(base + "pages/library-work/brahma-sutras/sanskrit-text/", wait_until="domcontentloaded")
+                assert page.locator("h1").inner_text() == "ब्रह्मसूत्राणि — संस्कृतपाठः"
+                assert page.locator(".library-template-unit, .library-wikisource-local").count() == 0
+                first_pada = page.locator("#contents .library-unit-list .library-unit-link").first
+                assert first_pada.inner_text() == "प्रथमः पादः"
+                first_pada.click()
+                page.wait_for_url("**/pages/library-work/brahma-sutras/sanskrit-text/chapters/chapter-1/**")
+                page.wait_for_selector(".library-gita-verse", timeout=10000)
+                assert "अथातो ब्रह्मजिज्ञासा" in page.locator(".library-gita-verse").first.inner_text()
                 report["purana_smriti_and_sutra_sanskrit"] = {
                     "Mārkaṇḍeya": "chapter source loaded",
                     "Manu": "chapter source loaded",
-                    "Brahma Sūtra": "pāda source loaded",
+                    "Brahma Sūtra": "contents link opened its Sanskrit pāda reader",
                 }
 
                 page.goto(base + "pages/library-work/chandogya-upanisad/english-translation/", wait_until="domcontentloaded")

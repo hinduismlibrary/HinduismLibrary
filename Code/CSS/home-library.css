@@ -790,6 +790,10 @@ body:is(#home-directory.home-page, .library-catalog-home).library-catalog-home .
   scroll-margin-top: 1rem !important;
 }
 
+body:is(#home-directory.home-page, .library-catalog-home).library-catalog-home.library-sanskrit-reader-full .library-template-unit {
+  display: block !important;
+}
+
 body:is(#home-directory.home-page, .library-catalog-home).library-catalog-home .library-template-unit:target {
   display: block !important;
 }
