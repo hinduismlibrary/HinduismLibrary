@@ -250,8 +250,12 @@ assert.equal(pureGitaHost.children[0].children[0].className, "library-sanskrit-p
 const pureBrahmaHost = elementStub();
 pureBrahmaHost.dataset.sourceTitle = "ब्रह्मसूत्रम्/प्रथमः अध्यायः/प्रथमः पादः";
 pureBrahmaHost.closest = selector => selector.includes("data-root-only-text") ? {} : null;
-renderPlainText(pureBrahmaHost, "अथातो ब्रह्मजिज्ञासा ( ब्रसू-१,१.१ । )", null);
-assert.equal(pureBrahmaHost.children[0].children[0].className, "library-sanskrit-plain-verse", "plain Brahma Sūtra roots stay normal-colored");
+renderPlainText(pureBrahmaHost, "अथातो ब्रह्मजिज्ञासा । ब्रसू-१.१.१", null);
+const pureBrahmaSutra = pureBrahmaHost.children[0].children[0];
+assert.equal(pureBrahmaSutra.className, "library-sanskrit-plain-sutra");
+assert.equal(pureBrahmaSutra.children[0].className, "library-sanskrit-sutra-number");
+assert.equal(pureBrahmaSutra.children[0].textContent, "1.1.1", "the pure mūla route exposes a bold editorial locator");
+assert.equal(pureBrahmaSutra.children[1].className, "library-sanskrit-plain-verse", "plain Brahma Sūtra roots stay normal-colored");
 
 const mundakaText = cleanWikitext(fs.readFileSync("Scriptures/Data/WikisourceSanskrit/6005bc44a0825e25.txt", "utf8"));
 const mundakaTextBlocks = commentaryBlocks(extractSourceSection(mundakaText, "1.1"), "मुण्डकोपनिषद्");
