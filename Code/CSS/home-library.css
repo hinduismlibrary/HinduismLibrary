@@ -974,13 +974,34 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
 
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-verse {
   margin: 0 0 1rem !important;
-  padding: .35rem 0 .35rem .9rem !important;
+  padding: 0 !important;
   border: 0 !important;
-  border-left: 3px solid var(--hl-muted) !important;
   background: transparent !important;
   box-shadow: none !important;
-  color: var(--hl-muted) !important;
-  font: 500 1.2rem/1.65 "Noto Serif Devanagari", "Nirmala UI", Mangal, serif !important;
+  color: var(--hl-fg) !important;
+  font: 400 1.12rem/1.85 "Noto Serif Devanagari", "Nirmala UI", Mangal, serif !important;
+  text-align: left !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* Plain Sanskrit stays in the normal text color; muted verses belong to bhāṣya pairs. */
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-plain-text {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-plain-verse {
+  margin: 0 0 1rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--hl-fg) !important;
+  font: 400 1.12rem/1.85 "Noto Serif Devanagari", "Nirmala UI", Mangal, serif !important;
   text-align: left !important;
   white-space: pre-wrap !important;
   overflow-wrap: anywhere !important;
@@ -1017,7 +1038,7 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
   overflow-wrap: anywhere !important;
 }
 
-/* Source-backed bhāṣya pages use a muted mūla verse above regular commentary. */
+/* Mūla text is muted only when a parsed commentary block follows it. */
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-commentary {
   margin: 0 !important;
   padding: 0 !important;

@@ -149,7 +149,7 @@ def main():
                 )
                 page = context.new_page()
                 page.add_init_script("""(() => {
-                    const selector = 'pre.library-sanskrit-text, .library-gita-verse, .library-gita-root-verse, .library-commentary-root-verse, .library-commentary-prose, .library-sanskrit-prose';
+                    const selector = 'pre.library-sanskrit-text, .library-sanskrit-plain-verse, .library-gita-verse, .library-gita-root-verse, .library-commentary-root-verse, .library-commentary-prose, .library-sanskrit-prose';
                     window.__librarySourceText = host => [...(host?.querySelectorAll(selector) || [])]
                       .map(node => node.textContent || '').join('\\n').trim();
                     window.__librarySourceNode = host => host?.querySelector(selector) || null;
@@ -370,26 +370,26 @@ def main():
                         )
                         assert page.locator("body.library-sanskrit-reader-full").count() == 1, (route, "chapter reader did not use the shared page layout")
                         if work_route == "brahma-sutras":
-                            page.wait_for_selector(".library-gita-verse", timeout=30000)
+                            page.wait_for_selector(".library-sanskrit-plain-verse", timeout=30000)
                         elif edition_route == "sanskrit-with-shankara-bhashya":
                             page.wait_for_selector(".library-commentary-root-verse", timeout=30000)
                         else:
                             page.wait_for_function(
-                                "() => document.querySelector('.library-sanskrit-text, .library-gita-verse, .library-sanskrit-prose')",
+                                "() => document.querySelector('.library-sanskrit-text, .library-sanskrit-plain-verse, .library-sanskrit-prose')",
                                 timeout=30000,
                             )
                         continue
                     if source_mode == "contents-only":
                         assert not toc_state["beforeText"] and toc_state["blankLinks"] == 0, (route, "Gītā Sanskrit page must show only its contents", toc_state)
                         assert page.locator("#contents li").count() == expected_units, (route, "Gītā Sanskrit contents has the wrong chapter count")
-                        assert page.locator(".library-template-unit, .library-gita-verse").count() == 0, (route, "Gītā Sanskrit contents page must not render chapter text")
+                        assert page.locator(".library-template-unit, .library-sanskrit-plain-verse, .library-gita-verse").count() == 0, (route, "Gītā Sanskrit contents page must not render chapter text")
                         expected_hrefs = [project_path(f"/pages/library-work/bhagavad-gita/chapters/chapter-{number}/") for number in range(1, expected_units + 1)]
                         chapter_hrefs = page.locator("#contents .library-unit-link").evaluate_all("nodes => nodes.map(node => node.getAttribute('href'))")
                         assert chapter_hrefs == expected_hrefs, (route, "chapter links do not point to their matching pages", chapter_hrefs)
                         page.locator("#contents .library-unit-link").first.click()
                         page.wait_for_url(f"**/pages/library-work/bhagavad-gita/chapters/chapter-1/")
                         assert page.locator("h1").inner_text().strip() == "अध्यायः १ — अर्जुनविषादयोगः", (route, "chapter link opened the wrong page")
-                        assert page.locator(".library-gita-verse").count() == 47, (route, "chapter 1 Sanskrit verses are missing")
+                        assert page.locator(".library-sanskrit-plain-verse").count() == 47, (route, "chapter 1 Sanskrit verses are missing")
                         page.locator(".library-back a").click()
                         page.wait_for_url(f"**/pages/library-work/bhagavad-gita/sanskrit-text/")
                         continue

@@ -233,6 +233,10 @@
       .map(line => ({ type: "root", lines: [line] }));
   }
 
+  function hasAttachedCommentary(blocks, index) {
+    return blocks[index]?.type === "root" && blocks[index + 1]?.type === "prose";
+  }
+
   function displayRootText(lines) {
     return normalizeDandaPairs(lines.join("\n"))
       .replace(/\s*\(?\s*ब्रसू[-–.]\s*[०-९0-9][^)]*\)?\s*/u, " ")
@@ -252,17 +256,29 @@
     wrapper.className = "library-sanskrit-commentary";
     wrapper.lang = "sa-Deva";
     const sourceTitle = String(host?.dataset?.sourceTitle || "");
-    for (const block of commentaryBlocks(text, sourceTitle)) {
+    const blocks = commentaryBlocks(text, sourceTitle);
+    for (let index = 0; index < blocks.length; index += 1) {
+      const block = blocks[index];
       if (block.type === "root") {
-        const verse = document.createElement("div");
-        verse.className = "library-commentary-verse";
-        for (const line of block.lines) {
-          const root = document.createElement("p");
-          root.className = "library-commentary-root-verse";
-          root.textContent = displayRootText([line]);
-          verse.append(root);
+        if (hasAttachedCommentary(blocks, index)) {
+          const verse = document.createElement("div");
+          verse.className = "library-commentary-verse";
+          for (const line of block.lines) {
+            const root = document.createElement("p");
+            root.className = "library-commentary-root-verse";
+            root.textContent = displayRootText([line]);
+            verse.append(root);
+          }
+          wrapper.append(verse);
+        } else {
+          for (const line of block.lines) {
+            const root = document.createElement("p");
+            root.className = "library-sanskrit-plain-verse";
+            root.lang = "sa-Deva";
+            root.textContent = displayRootText([line]);
+            wrapper.append(root);
+          }
         }
-        wrapper.append(verse);
       } else {
         const prose = document.createElement("p");
         prose.className = "library-commentary-prose";
@@ -282,11 +298,11 @@
       const roots = rootOnlyBlocks(text, String(host?.dataset?.sourceTitle || ""));
       if (!roots.length) throw new Error("Source page has no root sūtra text");
       const wrapper = document.createElement("div");
-      wrapper.className = "library-sanskrit-commentary";
+      wrapper.className = "library-sanskrit-plain-text";
       wrapper.lang = "sa-Deva";
       for (const block of roots) {
         const paragraph = document.createElement("p");
-        paragraph.className = "library-gita-verse";
+        paragraph.className = "library-sanskrit-plain-verse";
         paragraph.lang = "sa-Deva";
         paragraph.textContent = displayRootText(block.lines);
         wrapper.append(paragraph);
@@ -295,7 +311,8 @@
       host.dataset.loaded = "true";
       return;
     }
-    if (isCommentarySource(host) && renderCommentaryText(host, text, sourceLink)) return;
+    const commentaryEdition = isCommentarySource(host);
+    if (commentaryEdition && renderCommentaryText(host, text, sourceLink)) return;
     const nodes = [];
     if (sourceLink && !isGitaEdition(host) && !hidesSourceCredit(host)) {
       const attribution = document.createElement("p");
@@ -314,11 +331,13 @@
       nodes.push(pre);
     } else {
       const wrapper = document.createElement("div");
-      wrapper.className = "library-sanskrit-commentary";
+      wrapper.className = commentaryEdition ? "library-sanskrit-commentary" : "library-sanskrit-plain-text";
       wrapper.lang = "sa-Deva";
       for (const block of blocks) {
         const paragraph = document.createElement("p");
-        paragraph.className = block.type === "root" ? "library-gita-verse" : "library-sanskrit-prose";
+        paragraph.className = block.type === "root"
+          ? (commentaryEdition ? "library-commentary-root-verse" : "library-sanskrit-plain-verse")
+          : "library-sanskrit-prose";
         paragraph.lang = "sa-Deva";
         paragraph.textContent = block.type === "root"
           ? displayRootText(block.lines)

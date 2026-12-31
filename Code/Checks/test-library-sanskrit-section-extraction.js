@@ -6,7 +6,7 @@ const sourcePath = "Code/JS/library-sanskrit-source.js";
 const source = fs.readFileSync(sourcePath, "utf8");
 const instrumented = source.replace(
   /\}\)\(\);\s*$/,
-  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, displayRootText, rootOnlyBlocks };\n})();"
+  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, hasAttachedCommentary, displayRootText, rootOnlyBlocks };\n})();"
 );
 assert.notEqual(instrumented, source, "could not expose section extractor to the regression fixture");
 
@@ -28,6 +28,7 @@ const extractSourceSection = windowStub.__sanskritSourceTest.extractSourceSectio
 const extractGitaShankaraChapter = windowStub.__sanskritSourceTest.extractGitaShankaraChapter;
 const cleanWikitext = windowStub.__sanskritSourceTest.cleanWikitext;
 const commentaryBlocks = windowStub.__sanskritSourceTest.commentaryBlocks;
+const hasAttachedCommentary = windowStub.__sanskritSourceTest.hasAttachedCommentary;
 const displayRootText = windowStub.__sanskritSourceTest.displayRootText;
 const rootOnlyBlocks = windowStub.__sanskritSourceTest.rootOnlyBlocks;
 const markerOnlySource = [
@@ -88,8 +89,16 @@ assert.doesNotMatch(pureBrahmaSutras.flatMap(block => block.lines).join(" "), /�
 
 const brahmaShankara = cleanWikitext(fs.readFileSync("Scriptures/Data/GRETILSanskrit/261b5e73c1fa4618.txt", "utf8"));
 const brahmaShankaraBlocks = commentaryBlocks(brahmaShankara, "ब्रह्मसूत्राणि — शाङ्करभाष्यम् — प्रथमाध्यायः");
-assert.ok(brahmaShankaraBlocks.some(block => block.type === "root" && /अथातो ब्रह्मजिज्ञासा/u.test(block.lines.join(" "))));
+const brahmaShankaraRootIndex = brahmaShankaraBlocks.findIndex(block => block.type === "root" && /अथातो ब्रह्मजिज्ञासा/u.test(block.lines.join(" ")));
+assert.ok(brahmaShankaraRootIndex >= 0);
 assert.ok(brahmaShankaraBlocks.some(block => block.type === "prose" && /तत्राथाब्द/u.test(block.lines.join(" "))));
+assert.equal(hasAttachedCommentary(brahmaShankaraBlocks, brahmaShankaraRootIndex), true, "a Brahma Sūtra with following bhāṣya is paired");
+const unpairedBrahmaBlocks = commentaryBlocks(
+  "अथातो ब्रह्मजिज्ञासा ( ब्रसू-१,१.१ । )",
+  "ब्रह्मसूत्राणि — शाङ्करभाष्यम्"
+);
+const unpairedBrahmaRootIndex = unpairedBrahmaBlocks.findIndex(block => block.type === "root");
+assert.equal(hasAttachedCommentary(unpairedBrahmaBlocks, unpairedBrahmaRootIndex), false, "a root sūtra without attached bhāṣya stays normal-colored");
 
 const mundakaText = cleanWikitext(fs.readFileSync("Scriptures/Data/WikisourceSanskrit/6005bc44a0825e25.txt", "utf8"));
 const mundakaTextBlocks = commentaryBlocks(extractSourceSection(mundakaText, "1.1"), "मुण्डकोपनिषद्");

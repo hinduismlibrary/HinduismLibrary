@@ -341,7 +341,7 @@ def verify_gita_reader_rendering() -> list[str]:
             if chapter_hrefs != expected_hrefs:
                 errors.append(f"Gītā {route_id} chapter links do not point to their matching local chapter pages")
             if any(marker in html for marker in (
-                "library-template-targets", "library-template-unit", "library-gita-verse",
+                "library-template-targets", "library-template-unit", "library-gita-verse", "library-sanskrit-plain-verse",
                 "library-gita-bhashya", "library-wikisource-loader", "library-wikisource-local",
             )):
                 errors.append(f"Gītā {route_id} contents page contains Sanskrit text below the chapter list")
@@ -371,7 +371,7 @@ def verify_gita_reader_rendering() -> list[str]:
         if f'<h1 class="hp-home-title" lang="sa-Deva">{expected_heading}</h1>' not in chapter_html:
             errors.append(f"Gītā Sanskrit chapter {number} has the wrong Devanāgarī heading")
         verse_blocks = re.findall(
-            r'<p class="library-sanskrit-text library-gita-verse" lang="sa-Deva">(.*?)</p>',
+            r'<p class="library-sanskrit-text library-sanskrit-plain-verse" lang="sa-Deva">(.*?)</p>',
             chapter_html,
             flags=re.DOTALL,
         )
@@ -414,7 +414,7 @@ def verify_gita_reader_rendering() -> list[str]:
             if f'href="/advaita/pages/library-work/bhagavad-gita/{edition_id}/"' not in chapter_html:
                 errors.append(f"Gītā {edition_id} chapter {number} has no edition-specific contents link")
             root_blocks = re.findall(
-                r'<p class="library-sanskrit-text library-gita-root-verse" lang="sa-Deva">(.*?)</p>',
+                r'<p class="library-sanskrit-text (?:library-gita-root-verse|library-sanskrit-plain-verse)" lang="sa-Deva">(.*?)</p>',
                 chapter_html,
                 flags=re.DOTALL,
             )
@@ -434,7 +434,28 @@ def verify_gita_reader_rendering() -> list[str]:
                 flags=re.DOTALL,
             )
             for pair in pairs:
-                root_position = pair.find("library-gita-root-verse")
+                muted_root = "library-gita-root-verse" in pair
+                plain_root = "library-sanskrit-plain-verse" in pair
+                has_commentary = "library-gita-bhashya" in pair
+                if muted_root != has_commentary or (plain_root and has_commentary):
+                    errors.append(
+                        f"Gītā {edition_id} chapter {number} mutes a root verse without paired bhāṣya"
+                    )
+            pairs = re.findall(
+                r'<div class="library-gita-commentary-pair">(.*?)</div>',
+                chapter_html,
+                flags=re.DOTALL,
+            )
+            for pair in pairs:
+                root_positions = [
+                    position
+                    for position in (
+                        pair.find("library-gita-root-verse"),
+                        pair.find("library-sanskrit-plain-verse"),
+                    )
+                    if position >= 0
+                ]
+                root_position = min(root_positions) if root_positions else -1
                 commentary_position = pair.find("library-gita-bhashya")
                 if root_position < 0 or (commentary_position >= 0 and commentary_position < root_position):
                     errors.append(f"Gītā {edition_id} chapter {number} has a commentary block out of verse order")
@@ -631,6 +652,30 @@ def main() -> None:
     if _sanskrit_outline_label({"id": "naradiya-purana"}, "Chapter 56.41 - Description of Utpāta") != "अध्यायः ५६.४१":
         errors.append("Nāradiya Sanskrit contents must preserve decimal chapter subdivisions in Devanāgarī")
     work_by_id = {work["id"]: work for work in works}
+    brahma = work_by_id["brahma-sutras"]
+    brahma_chapters = brahma["outline"].get("divisions", [])
+    brahma_sections = [section for chapter in brahma_chapters for section in chapter.get("children", [])]
+    brahma_leaves = [unit for section in brahma_sections for unit in section.get("units", [])]
+    brahma_adhikaranas = sum(
+        str(unit.get("label", "")).startswith("Adhikaraṇa ") for unit in brahma_leaves
+    )
+    brahma_introductions = sum(
+        str(unit.get("label", "")).casefold() == "introduction" for unit in brahma_leaves
+    )
+    if (len(brahma_chapters), len(brahma_sections), brahma_adhikaranas, brahma_introductions) != (4, 16, 190, 15):
+        errors.append(
+            "Brahma Sūtra contents must contain 4 chapters, 16 sections, 190 Adhikaraṇas, and 15 Introduction entries"
+        )
+    brahma_editions = [("english-translation", "english"), ("sanskrit-text", "sanskrit")]
+    for commentary in brahma.get("commentaries", []):
+        slug = re.sub(r"[^a-z0-9-]+", "-", str(commentary.get("id", "")).lower()).strip("-")
+        brahma_editions.extend([
+            (f"with-{slug}-bhashya", "bhashya"),
+            (f"sanskrit-with-{slug}-bhashya", "sanskrit-bhashya"),
+        ])
+    for edition_id, kind in brahma_editions:
+        if _outline_for_edition(brahma, {"id": edition_id, "kind": kind}) != brahma["outline"]:
+            errors.append(f"Brahma Sūtras {edition_id} does not use the shared full contents outline")
     # Guard the parent-aware chapter crosswalks against repeated Chapter 1
     # collisions and known edition numbering offsets. Every expected file is
     # a pinned source record; this checks routing, not textual fidelity.

@@ -290,8 +290,8 @@ def run() -> None:
                 assert first_pada.inner_text() == "प्रथमः पादः"
                 first_pada.click()
                 page.wait_for_url("**/pages/library-work/brahma-sutras/sanskrit-text/chapters/chapter-1/**")
-                page.wait_for_selector(".library-gita-verse", timeout=10000)
-                assert "अथातो ब्रह्मजिज्ञासा" in page.locator(".library-gita-verse").first.inner_text()
+                page.wait_for_selector(".library-sanskrit-plain-verse", timeout=10000)
+                assert "अथातो ब्रह्मजिज्ञासा" in page.locator(".library-sanskrit-plain-verse").first.inner_text()
                 report["purana_smriti_and_sutra_sanskrit"] = {
                     "Mārkaṇḍeya": "chapter source loaded",
                     "Manu": "chapter source loaded",
