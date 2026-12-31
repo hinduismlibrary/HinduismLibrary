@@ -913,6 +913,10 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
   display: none !important;
 }
 
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition.library-sanskrit-focused-adhikarana .library-gita-chapter-title {
+  display: none !important;
+}
+
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-unit-title {
   font-family: "Noto Serif Devanagari", "Nirmala UI", serif !important;
 }
