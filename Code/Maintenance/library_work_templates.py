@@ -471,6 +471,339 @@ def _sanskrit_block(text: str, *, class_name: str = "library-sanskrit-text") -> 
     return f'<p class="{class_name}" lang="sa-Deva">{escape(text)}</p>'
 
 
+_DEVANAGARI_VOWELS = {
+    "अ": "a", "आ": "ā", "इ": "i", "ई": "ī", "उ": "u", "ऊ": "ū",
+    "ऋ": "ṛ", "ॠ": "ṝ", "ऌ": "ḷ", "ॡ": "ḹ", "ए": "e", "ऐ": "ai",
+    "ओ": "o", "औ": "au",
+}
+_DEVANAGARI_MATRAS = {
+    "ा": "ā", "ि": "i", "ी": "ī", "ु": "u", "ू": "ū", "ृ": "ṛ",
+    "ॄ": "ṝ", "ॢ": "ḷ", "ॣ": "ḹ", "े": "e", "ै": "ai", "ो": "o",
+    "ौ": "au",
+}
+_DEVANAGARI_CONSONANTS = {
+    "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "ṅ",
+    "च": "c", "छ": "ch", "ज": "j", "झ": "jh", "ञ": "ñ",
+    "ट": "ṭ", "ठ": "ṭh", "ड": "ḍ", "ढ": "ḍh", "ण": "ṇ",
+    "त": "t", "थ": "th", "द": "d", "ध": "dh", "न": "n",
+    "प": "p", "फ": "ph", "ब": "b", "भ": "bh", "म": "m",
+    "य": "y", "र": "r", "ल": "l", "व": "v", "श": "ś", "ष": "ṣ",
+    "स": "s", "ह": "h", "ळ": "ḷ",
+}
+_DEVANAGARI_MARKS = {"ं": "ṃ", "ः": "ḥ", "ँ": "m̐", "ऽ": "’", "ॐ": "oṃ"}
+_DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+
+
+def _devanagari_to_iast(text: str) -> str:
+    """Mechanically transliterate Devanāgarī without changing source spelling."""
+    output: list[str] = []
+    inherent_a = False
+    for character in str(text or ""):
+        if character in _DEVANAGARI_CONSONANTS:
+            output.append(_DEVANAGARI_CONSONANTS[character])
+            output.append("a")
+            inherent_a = True
+        elif character in _DEVANAGARI_VOWELS:
+            if inherent_a and output:
+                output[-1] = _DEVANAGARI_VOWELS[character]
+            else:
+                output.append(_DEVANAGARI_VOWELS[character])
+            inherent_a = False
+        elif character in _DEVANAGARI_MATRAS:
+            if inherent_a and output:
+                output[-1] = _DEVANAGARI_MATRAS[character]
+            else:
+                output.append(_DEVANAGARI_MATRAS[character])
+            inherent_a = False
+        elif character == "्":
+            if inherent_a and output and output[-1] == "a":
+                output.pop()
+            inherent_a = False
+        elif character in _DEVANAGARI_MARKS:
+            output.append(_DEVANAGARI_MARKS[character])
+            inherent_a = False
+        else:
+            output.append(character.translate(_DEVANAGARI_DIGITS))
+            inherent_a = False
+    return "".join(output)
+
+
+@lru_cache(maxsize=1)
+def _brahma_purana_chapter_one_source() -> dict:
+    """Read the exact locally pinned Wikisource chapter and retain its boundaries."""
+    route = _wikisource_manifest().get("routes", {}).get("brahma-purana/sanskrit-text", {})
+    record = (route.get("pages") or {}).get("1") or {}
+    source_path = ROOT / "Scriptures/Data" / str(record.get("file", ""))
+    if not source_path.is_file():
+        raise RuntimeError("Brahma Purāṇa chapter 1 has no local pinned Sanskrit source.")
+    source = source_path.read_text(encoding="utf-8")
+    poem_match = re.search(r"<poem\b[^>]*>([\s\S]*?)</poem>", source, flags=re.IGNORECASE)
+    if not poem_match:
+        raise RuntimeError("Brahma Purāṇa chapter 1 source has no poem block.")
+
+    marker = re.compile(
+        r"(?P<open>(?:॥|।)+)\s*(?P<chapter>[०-९0-9]+)\s*\.\s*"
+        r"(?P<verse>[०-९0-9]+)\s*(?P<close>(?:॥|।)+)"
+    )
+    opening: list[str] = []
+    pending: list[str] = []
+    verses: list[dict] = []
+    after_verses: list[str] = []
+    seen_first = False
+    to_ascii = str.maketrans("०१२३४५६७८९", "0123456789")
+
+    for raw_line in poem_match.group(1).splitlines():
+        line = re.sub(r"<[^>]*>", "", raw_line)
+        line = re.sub(r"\[\[([^]|]+)\|([^]]+)\]\]", r"\2", line)
+        line = re.sub(r"\[\[([^]]+)\]\]", r"\1", line)
+        is_bold = "'''" in line
+        line = re.sub(r"'{2,5}", "", line)
+        line = unescape(line).strip()
+        if not line:
+            continue
+        match = marker.search(line)
+        if match:
+            body_part = line[:match.start()].strip()
+            if body_part:
+                pending.append(body_part)
+            chapter = int(match.group("chapter").translate(to_ascii))
+            number = int(match.group("verse").translate(to_ascii))
+            if chapter == 1:
+                lines = [item for item in pending if item and not item.startswith(("वर्गः:", "Category:"))]
+                speaker = ""
+                body_lines: list[str] = []
+                for item in lines:
+                    if not speaker and re.search(r"(?:उवाच|ऊचुः)\s*(?:॥|।)*$", item):
+                        speaker = re.sub(r"(?:॥|।)+$", "", item).strip()
+                    else:
+                        body_lines.append(item)
+                if not body_lines:
+                    raise RuntimeError(f"Brahma Purāṇa 1.{number} has no Sanskrit verse text.")
+                body_lines[-1] = body_lines[-1].rstrip() + match.group("open")
+                verses.append({
+                    "number": f"1.{number}",
+                    "deva": "\n".join(body_lines),
+                    "speaker": speaker,
+                })
+            pending = []
+            seen_first = True
+            continue
+        if is_bold and not seen_first:
+            opening.append(line.strip(" ।॥"))
+        elif seen_first:
+            pending.append(line)
+        else:
+            pending.append(line)
+
+    after_verses = [item for item in pending if item and not item.startswith(("वर्गः:", "Category:"))]
+    expected_numbers = [f"1.{number}" for number in range(1, 57)]
+    actual_numbers = [verse["number"] for verse in verses]
+    if actual_numbers != expected_numbers:
+        raise RuntimeError(
+            f"Brahma Purāṇa chapter 1 source units differ from 1.1–1.56: {actual_numbers[:3]}…{actual_numbers[-3:]}"
+        )
+    if len(opening) != 2 or not after_verses:
+        raise RuntimeError("Brahma Purāṇa chapter 1 opening or colophon is incomplete.")
+    return {"opening": opening, "verses": verses, "colophon": "\n".join(after_verses), "record": record}
+
+
+def _brahma_word_gloss(words: list[dict], *, source_text: str, label: str) -> str:
+    """Validate every surface token before emitting its corresponding literal gloss."""
+    expected = [
+        token.strip(".,;:।॥")
+        for token in re.sub(r"[।॥]", " ", source_text).split()
+        if token.strip(".,;:।॥")
+    ]
+    actual = [str(word.get("deva", "")).strip() for word in words]
+    if actual != expected:
+        raise RuntimeError(
+            f"Brahma Purāṇa {label} word gloss does not cover source tokens in order; "
+            f"expected {len(expected)}, received {len(actual)}."
+        )
+    rows = []
+    for word in words:
+        deva = str(word["deva"])
+        gloss = str(word.get("gloss", "")).strip()
+        if not gloss:
+            raise RuntimeError(f"Brahma Purāṇa {label} has an empty gloss for {deva}.")
+        rows.append(
+            '<li><span class="library-brahma-gloss-word">'
+            f'<span lang="sa-Deva">{escape(deva)}</span>'
+            f'<span lang="sa-Latn">{escape(_devanagari_to_iast(deva))}</span>'
+            f'</span><span class="library-brahma-gloss-meaning" lang="en">{escape(gloss)}</span></li>'
+        )
+    return '<ol class="library-brahma-gloss-list">' + "".join(rows) + "</ol>"
+
+
+def _brahma_reading_unit(label: str, deva: str, translation: str, words: list[dict]) -> str:
+    iast = _devanagari_to_iast(deva)
+    gloss_html = _brahma_word_gloss(words, source_text=deva, label=label)
+    return f'''<article class="library-brahma-verse" data-verse-number="{escape(label, quote=True)}">
+      <h2 class="library-brahma-verse-number">{escape(label)}</h2>
+      <section class="library-brahma-field"><h3>Devanāgarī</h3><p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p></section>
+      <section class="library-brahma-field"><h3>IAST</h3><p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p></section>
+      <section class="library-brahma-field"><h3>Translation</h3><p class="library-brahma-translation" lang="en">{escape(translation)}</p></section>
+      <details class="library-brahma-word-for-word"><summary>Word for word</summary>{gloss_html}</details>
+    </article>'''
+
+
+def _brahma_speaker_unit(deva: str, translation: str, words: list[dict]) -> str:
+    iast = _devanagari_to_iast(deva)
+    gloss_html = _brahma_word_gloss(words, source_text=deva, label="speaker")
+    return f'''<aside class="library-brahma-speaker-unit" aria-label="Speaker">
+      <h2>Speaker</h2>
+      <section class="library-brahma-field"><h3>Devanāgarī</h3><p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p></section>
+      <section class="library-brahma-field"><h3>IAST</h3><p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p></section>
+      <section class="library-brahma-field"><h3>Translation</h3><p class="library-brahma-translation" lang="en">{escape(translation)}</p></section>
+      <details class="library-brahma-word-for-word"><summary>Word for word</summary>{gloss_html}</details>
+    </aside>'''
+
+
+def _brahma_purana_chapter_one_page(work: dict) -> str:
+    """Render the requested chapter as aligned Devanāgarī, IAST, and English units."""
+    source = _brahma_purana_chapter_one_source()
+    data_path = ROOT / "Scriptures/Data/brahma-purana-chapter-1-reading.json"
+    data = _read_json(str(data_path))
+    records = data.get("verses") or []
+    by_number = {str(record.get("number", "")): record for record in records}
+    if len(records) != 56 or len(by_number) != 56:
+        raise RuntimeError("Brahma Purāṇa chapter 1 needs exactly 56 unique translation records.")
+
+    speaker_translations = {"मुनय ऊचुः": "The sages said", "लोमहर्षण उवाच": "Lomaharṣaṇa said"}
+    speaker_glosses = {
+        "मुनय ऊचुः": [{"deva": "मुनय", "gloss": "the sages"}, {"deva": "ऊचुः", "gloss": "said"}],
+        "लोमहर्षण उवाच": [{"deva": "लोमहर्षण", "gloss": "Lomaharṣaṇa"}, {"deva": "उवाच", "gloss": "said"}],
+    }
+    opening_records = [
+        {
+            "label": "Invocation",
+            "deva": source["opening"][0],
+            "translation": "Reverence to Śrī Gaṇeśa.",
+            "words": [{"deva": "श्रीगणेशाय", "gloss": "to Śrī Gaṇeśa"}, {"deva": "नमः", "gloss": "reverence"}],
+        },
+        {
+            "label": "Section heading",
+            "deva": source["opening"][1],
+            "translation": "At the outset: description of Naimiṣa Forest.",
+            "words": [
+                {"deva": "तत्रादौ", "gloss": "there, at the outset"},
+                {"deva": "नैमिषारण्य-वर्णनम्", "gloss": "description of Naimiṣa Forest"},
+            ],
+        },
+    ]
+    opening_html = "".join(
+        _brahma_reading_unit(record["label"], record["deva"], record["translation"], record["words"])
+        for record in opening_records
+    )
+    verse_html = []
+    for source_verse in source["verses"]:
+        number = source_verse["number"]
+        record = by_number.get(number)
+        if not record or not str(record.get("translation", "")).strip():
+            raise RuntimeError(f"Brahma Purāṇa {number} has no English translation.")
+        speaker = source_verse.get("speaker", "")
+        speaker_html = ""
+        if speaker:
+            if speaker not in speaker_translations:
+                raise RuntimeError(f"Brahma Purāṇa {number} has an unreviewed speaker label: {speaker}.")
+            speaker_html = _brahma_speaker_unit(speaker, speaker_translations[speaker], speaker_glosses[speaker])
+        verse_html.append(
+            speaker_html + _brahma_reading_unit(
+                number, source_verse["deva"], str(record["translation"]), list(record.get("words") or [])
+            )
+        )
+
+    colophon_words = [
+        {"deva": "इति", "gloss": "thus"},
+        {"deva": "श्रीब्राह्मे", "gloss": "in the revered Brahma"},
+        {"deva": "महापुराणे", "gloss": "in the Great Purāṇa"},
+        {"deva": "आदिसर्गवर्णनं", "gloss": "description of the first creation"},
+        {"deva": "नाम", "gloss": "named"},
+        {"deva": "प्रथमोऽध्यायः", "gloss": "the first chapter"},
+        {"deva": "१", "gloss": "one"},
+    ]
+    colophon_html = _brahma_reading_unit(
+        "Colophon",
+        source["colophon"],
+        "Thus, in the revered Great Brahma Purāṇa, the first chapter is named ‘Description of the First Creation.’",
+        colophon_words,
+    )
+    record = source["record"]
+    source_url = str(record.get("revisionUrl") or record.get("url") or "")
+    source_link = (
+        f'<a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+        "Sanskrit Wikisource, revision 145538</a>"
+        if source_url else "Sanskrit Wikisource, revision 145538"
+    )
+    wisdomlib_url = "https://www.wisdomlib.org/hinduism/book/brahma-purana-english/d/doc216071.html"
+    wisdomlib_link = (
+        f'<a href="{wisdomlib_url}" target="_blank" rel="noopener noreferrer">Wisdomlib chapter 1</a>'
+    )
+    parallel_sanskrit_url = (
+        "https://archive.org/details/oyaa_brahma-puranam-part-1-ed-by-s.-n.-khandelval-1967-"
+        "varanasi-chowkhamba-krishna-das-academy"
+    )
+    parallel_sanskrit_link = (
+        f'<a href="{parallel_sanskrit_url}" target="_blank" rel="noopener noreferrer">'
+        "scanned Chowkhamba Sanskrit Series edition</a>"
+    )
+    canonical = "https://hinduismlibrary.github.io" + _url("brahma-purana", "chapter-1")
+    uncertainty_html = ""
+    uncertainty_items = data.get("uncertainties") or []
+    if uncertainty_items:
+        uncertainty_rows = "".join(
+            '<li><span class="library-brahma-uncertainty-locator">'
+            f'{escape(str(item.get("verse", "")))} — <span lang="sa-Deva">{escape(str(item.get("token", "")))}</span>'
+            f'</span><span>{escape(str(item.get("note", "")))}</span></li>'
+            for item in uncertainty_items
+        )
+        uncertainty_html = (
+            '<details class="library-brahma-reading-notes">'
+            f'<summary>Uncertain source readings ({len(uncertainty_items)})</summary>'
+            f'<ul>{uncertainty_rows}</ul></details>'
+        )
+    deva_title = escape(work["sanskritTitleDeva"])
+    return f'''<!doctype html>
+<html lang="en" class="home-library-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Brahma Purāṇa — Chapter 1 | Viveka Dṛṣṭi</title>
+  <link rel="canonical" href="{escape(canonical, quote=True)}">
+  <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-1">
+</head>
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page">
+  <main class="site-main"><article class="hp-home library-brahma-reader">
+    <header class="hp-home-header">
+      <p class="library-back"><a href="{escape(_url('brahma-purana', 'english-translation'), quote=True)}">Brahma Purāṇa contents</a></p>
+      <h1 class="hp-home-title">{deva_title} — Chapter 1</h1>
+      <p class="library-brahma-chapter-title" lang="sa-Deva">आदिसर्गवर्णनम्</p>
+      <p class="library-brahma-chapter-subtitle" lang="en">Description of the First Creation</p>
+      <p class="library-brahma-edition-note">This reading follows the 56 numbered verses in the site’s Sanskrit source.</p>
+    </header>
+    <section class="library-brahma-content" aria-label="Chapter 1 text">
+      {opening_html}
+      {''.join(verse_html)}
+      {colophon_html}
+    </section>
+    <details class="library-brahma-source-notes">
+      <summary>Sources and text notes</summary>
+      <p>The Devanāgarī text follows {source_link}, with its displayed CC BY-SA 4.0 / GFDL licensing. The IAST is a mechanical transliteration of that text. The English translation and word glosses were prepared from those same 56 verses.</p>
+      <p>{wisdomlib_link} is used as an English comparison. Its Chapter 1 has a different extent and an additional opening stanza, so its numbering is not used here.</p>
+      <p>At 1.34, the pinned Sanskrit text repeats the preceding verse’s second pāda. The {parallel_sanskrit_link} prints “स्रष्टारं सर्व्वभूतानां नारायणपरायणम्” there. This page keeps and translates the site’s reading.</p>
+      <p>At 1.51, the site text reads “प्रजासग”; the same scanned edition reads “प्रजासर्ग.” Its Devanāgarī and IAST here preserve the site spelling, while the English follows the contextually supported sense “creation of progeny.”</p>
+      {uncertainty_html}
+    </details>
+  </article></main>
+  <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
+  <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+</body>
+</html>
+'''
+
+
 def _commentary_sanskrit_blocks(text: str) -> str:
     """Display explicit numbered śloka blocks in muted Devanāgarī above prose."""
     text = str(text or "").strip()
@@ -2666,13 +2999,15 @@ def _text_page(
                     else:
                         destination_fragment = target_id
                     target_href = f"{chapter_route(root_number)}#{destination_fragment}" if destination_fragment else chapter_route(root_number)
+                elif work["id"] == "brahma-purana" and unit_id == "doc216071":
+                    target_href = _url("brahma-purana", "chapter-1")
                 else:
                     target_href = f"#{escape(target_id, quote=True)}"
                 items.append(
                     f'<li><a class="library-unit-link" lang="{page_language}" href="{escape(target_href, quote=True)}">'
                     f'{escape(unit_label)}</a></li>'
                 )
-                if should_render and (not separate_reader or reader_division is not None):
+                if should_render and not (work["id"] == "brahma-purana" and unit_id == "doc216071") and (not separate_reader or reader_division is not None):
                     unit_templates.append((full_label, target_id, lookup_label, source_section_key))
         list_class = "hp-link-list catalog-grid-list library-unit-list"
         return (
@@ -3064,6 +3399,13 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                         _text_page(work, edition, (chapter_number, division)),
                         encoding="utf-8",
                     )
+        if work["id"] == "brahma-purana":
+            chapter_route = site / "pages" / "library-work" / "brahma-purana" / "chapter-1"
+            chapter_route.mkdir(parents=True, exist_ok=True)
+            (chapter_route / "index.html").write_text(
+                _brahma_purana_chapter_one_page(work),
+                encoding="utf-8",
+            )
         if work["id"] == "bhagavad-gita":
             for chapter in range(1, 19):
                 chapter_route = site / "pages" / "library-work" / "bhagavad-gita" / "chapters" / f"chapter-{chapter}"

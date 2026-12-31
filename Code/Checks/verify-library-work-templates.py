@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _GITA_CHAPTER_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -482,6 +482,44 @@ def verify_gita_reader_rendering() -> list[str]:
         errors.append("Śaṅkara Gītā chapter 18 must retain its pinned source record")
     return errors
 
+
+def verify_brahma_chapter_one() -> list[str]:
+    """Check that the dedicated reader keeps all 56 source verses and both edition links."""
+    errors: list[str] = []
+    route = "/advaita/pages/library-work/brahma-purana/chapter-1/"
+    route_file_path = route_file(route)
+    if not route_file_path.is_file():
+        return ["Brahma Purāṇa chapter 1 combined reader is missing"]
+    html = route_file_path.read_text(encoding="utf-8")
+    verse_labels = re.findall(r'<article class="library-brahma-verse" data-verse-number="(1\.\d+)">', html)
+    expected_labels = [f"1.{number}" for number in range(1, 57)]
+    if verse_labels != expected_labels:
+        errors.append("Brahma Purāṇa chapter 1 reader must render verses 1.1–1.56 in source order")
+    if html.count('class="library-brahma-speaker-unit"') != 2:
+        errors.append("Brahma Purāṇa chapter 1 must keep both speaker labels as separate aligned blocks")
+    if html.count('class="library-brahma-word-for-word"') != 61:
+        errors.append("Brahma Purāṇa chapter 1 must render one word-for-word disclosure for each verse, heading, invocation, colophon, and speaker")
+    for label in ("Devanāgarī", "IAST", "Translation"):
+        if html.count(f"<h3>{label}</h3>") != 61:
+            errors.append(f"Brahma Purāṇa chapter 1 must render {label} for all aligned reading units")
+    if not re.search(r"Uncertain source readings \(\d+\)", html) or "At 1.34" not in html or "At 1.51" not in html:
+        errors.append("Brahma Purāṇa chapter 1 must show source-variant notes")
+
+    source = _brahma_purana_chapter_one_source()
+    for edition_id in ("english-translation", "sanskrit-text"):
+        edition_path = route_file(f"/advaita/pages/library-work/brahma-purana/{edition_id}/")
+        if not edition_path.is_file():
+            errors.append(f"Brahma Purāṇa {edition_id} index is missing")
+            continue
+        edition_html = edition_path.read_text(encoding="utf-8")
+        if "/advaita/pages/library-work/brahma-purana/chapter-1/" not in edition_html:
+            errors.append(f"Brahma Purāṇa {edition_id} chapter 1 link does not open the aligned reader")
+        if 'id="brahma-purana-english-translation-doc216071"' in edition_html or 'id="brahma-purana-sanskrit-text-doc216071"' in edition_html:
+            errors.append(f"Brahma Purāṇa {edition_id} still contains a duplicate blank chapter 1 target")
+    if [verse["number"] for verse in source["verses"]] != expected_labels:
+        errors.append("Brahma Purāṇa pinned chapter 1 source inventory changed from 56 numbered verses")
+    return errors
+
 def fail(message: str) -> None:
     print(message, file=sys.stderr)
     raise SystemExit(1)
@@ -940,11 +978,12 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: contents-only routes must not render text below the contents")
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
             expected_units = 0 if contents_only else outline_unit_count(outline)
+            expected_template_units = expected_units - (1 if work_id == "brahma-purana" else 0)
             expected_links = outline_unit_count(outline)
-            if kind == "english" and len(page.templates) != expected_units:
-                errors.append(f"{work_id}/{kind}: expected {expected_units} unit templates, found {len(page.templates)}")
-            if kind == "sanskrit" and len(page.templates) != expected_units:
-                errors.append(f"{work_id}/{kind}: expected {expected_units} text targets on this page, found {len(page.templates)}")
+            if kind == "english" and len(page.templates) != expected_template_units:
+                errors.append(f"{work_id}/{kind}: expected {expected_template_units} unit templates, found {len(page.templates)}")
+            if kind == "sanskrit" and len(page.templates) != expected_template_units:
+                errors.append(f"{work_id}/{kind}: expected {expected_template_units} text targets on this page, found {len(page.templates)}")
             if len(set(page.templates)) != len(page.templates):
                 errors.append(f"{work_id}/{kind}: duplicate unit IDs")
             if any("hp-panel" in classes for classes in page.template_classes):
@@ -956,8 +995,8 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: unit links do not exactly match template targets")
             if set(page.slots) != expected_fields:
                 errors.append(f"{work_id}/{kind}: text slots differ from {sorted(expected_fields)}")
-            if len(page.slots) != expected_units * len(expected_fields):
-                errors.append(f"{work_id}/{kind}: expected {expected_units * len(expected_fields)} template slots, found {len(page.slots)}")
+            if len(page.slots) != expected_template_units * len(expected_fields):
+                errors.append(f"{work_id}/{kind}: expected {expected_template_units * len(expected_fields)} template slots, found {len(page.slots)}")
             if kind == "sanskrit" and "sa-Deva" not in page.languages:
                 errors.append(f"{work_id}: Sanskrit route is missing its Devanāgarī language marker")
             if kind == "sanskrit" and page.sanskrit_content + page.source_loaders + page.local_sources + page.api_sources + page.critical_sources + page.critical_edition_loaders < len(page.templates):
@@ -1136,6 +1175,7 @@ def main() -> None:
 
     errors.extend(verify_gita_verse_inventory())
     errors.extend(verify_gita_reader_rendering())
+    errors.extend(verify_brahma_chapter_one())
 
     if errors:
         fail("Library work template validation failed:\n" + "\n".join(f" - {item}" for item in errors))
