@@ -994,6 +994,23 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
   box-shadow: none !important;
 }
 
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-plain-sutra {
+  margin: 0 0 1rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-sutra-number {
+  display: block !important;
+  margin: 0 0 0.12rem !important;
+  color: var(--hl-fg) !important;
+  font-size: 0.9rem !important;
+  font-weight: 700 !important;
+  line-height: 1.4 !important;
+}
+
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-plain-verse {
   margin: 0 0 1rem !important;
   padding: 0 !important;
@@ -1005,6 +1022,10 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
   text-align: left !important;
   white-space: pre-wrap !important;
   overflow-wrap: anywhere !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-sanskrit-plain-sutra > .library-sanskrit-plain-verse {
+  margin-bottom: 0 !important;
 }
 
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition .library-gita-commentary-pair {

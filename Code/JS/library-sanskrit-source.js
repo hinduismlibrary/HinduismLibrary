@@ -254,7 +254,16 @@
     return String(text || "").replace(/\r/g, "").split("\n")
       .map(line => line.trim())
       .filter(line => /ब्रसू[-–.]\s*[०-९0-9]/u.test(line))
-      .map(line => ({ type: "root", lines: [line] }));
+      .map(line => {
+        const locator = line.match(/ब्रसू[-–.]\s*([०-९0-9]+)\.([०-९0-9]+)\.([०-९0-9]+[a-z]?)/u);
+        return {
+          type: "root",
+          locator: locator
+            ? `${asciiDigits(locator[1])}.${asciiDigits(locator[2])}.${asciiDigits(locator[3])}`
+            : "",
+          lines: [line]
+        };
+      });
   }
 
   function hasAttachedCommentary(blocks, index) {
@@ -317,11 +326,20 @@
       wrapper.className = "library-sanskrit-plain-text";
       wrapper.lang = "sa-Deva";
       for (const block of roots) {
+        const sutra = document.createElement("div");
+        sutra.className = "library-sanskrit-plain-sutra";
+        if (block.locator) {
+          const number = document.createElement("strong");
+          number.className = "library-sanskrit-sutra-number";
+          number.textContent = block.locator;
+          sutra.append(number);
+        }
         const paragraph = document.createElement("p");
         paragraph.className = "library-sanskrit-plain-verse";
         paragraph.lang = "sa-Deva";
         paragraph.textContent = displayRootText(block.lines);
-        wrapper.append(paragraph);
+        sutra.append(paragraph);
+        wrapper.append(sutra);
       }
       host.replaceChildren(wrapper);
       host.dataset.loaded = "true";
