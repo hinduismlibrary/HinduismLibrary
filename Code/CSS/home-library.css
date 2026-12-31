@@ -1192,13 +1192,13 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-editi
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-content {
   width: calc(100% - 1.5rem) !important;
-  max-width: 60rem !important;
-  margin: 1rem auto 0 !important;
+  max-width: 54rem !important;
+  margin: .65rem 0 0 !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-verse {
   margin: 0 !important;
-  padding: .65rem 0 .8rem !important;
+  padding: .35rem 0 .45rem !important;
   border: 0 !important;
 }
 
@@ -1244,9 +1244,9 @@ html body.vd-chrome-page.vd-chrome-page.library-catalog-home.library-brahma-chap
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-script-pair {
   display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-columns: minmax(0, 18rem) minmax(0, 24rem) !important;
   align-items: start !important;
-  column-gap: 1rem !important;
+  column-gap: .85rem !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-deva,
@@ -1278,14 +1278,12 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-
   margin: .5rem 0 0 !important;
 }
 
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes > summary,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes > summary {
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary {
   display: inline-flex !important;
   align-items: center !important;
   gap: .35rem !important;
-  min-height: 2rem !important;
-  padding: .15rem 0 !important;
+  min-height: 1.35rem !important;
+  padding: 0 !important;
   border: 0 !important;
   border-radius: 0 !important;
   background: transparent !important;
@@ -1299,16 +1297,12 @@ html body.library-catalog-home.library-brahma-chapter-page summary::-webkit-deta
   display: none !important;
 }
 
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary:hover,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes > summary:hover,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes > summary:hover {
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary:hover {
   text-decoration: underline !important;
   text-underline-offset: .16em !important;
 }
 
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary::before,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes > summary::before,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes > summary::before {
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary::before {
   content: "+" !important;
   display: inline-block !important;
   width: .85rem !important;
@@ -1321,16 +1315,18 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-
   content: "−" !important;
 }
 
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes[open] > summary::before,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes[open] > summary::before {
-  content: "−" !important;
-}
-
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary:focus-visible,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes > summary:focus-visible,
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes > summary:focus-visible {
+html body.library-catalog-home.library-brahma-chapter-page .library-brahma-word-for-word > summary:focus-visible {
   outline: 3px solid var(--hl-accent) !important;
   outline-offset: 3px !important;
+}
+
+html body.vd-chrome-page.vd-chrome-page.library-catalog-home.library-brahma-chapter-page main.site-main .library-brahma-word-for-word > summary {
+  min-height: 1.35rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 
 html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-list {
@@ -1378,52 +1374,13 @@ html body.library-catalog-home.library-brahma-chapter-page .library-brahma-gloss
   overflow-wrap: anywhere !important;
 }
 
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes {
-  max-width: 68rem !important;
-  margin: .8rem auto 0 !important;
-  padding-top: .2rem !important;
-  border: 0 !important;
-}
-
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes p {
-  max-width: 68rem !important;
-  color: var(--hl-muted) !important;
-  font-size: .88rem !important;
-  line-height: 1.6 !important;
-}
-
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-source-notes a {
-  color: var(--hl-accent) !important;
-}
-
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes {
-  margin-top: .8rem !important;
-}
-
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes ul {
-  margin: .7rem 0 0 !important;
-  padding-inline-start: 1.25rem !important;
-}
-
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-reading-notes li {
-  margin: .55rem 0 !important;
-  color: var(--hl-muted) !important;
-  font-size: .88rem !important;
-  line-height: 1.55 !important;
-}
-
-html body.library-catalog-home.library-brahma-chapter-page .library-brahma-uncertainty-locator {
-  display: block !important;
-  color: var(--hl-fg) !important;
-  font-weight: 650 !important;
-}
-
 @media (max-width: 740px) {
   html body.library-catalog-home.library-brahma-chapter-page .library-brahma-content {
     margin-top: .8rem !important;
   }
 
   html body.library-catalog-home.library-brahma-chapter-page .library-brahma-script-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     column-gap: .65rem !important;
   }
 

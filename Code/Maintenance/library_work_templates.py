@@ -643,14 +643,15 @@ def _brahma_word_gloss(words: list[dict], *, source_text: str, label: str) -> st
 def _brahma_reading_unit(label: str, deva: str, translation: str, words: list[dict]) -> str:
     iast = _devanagari_to_iast(deva)
     gloss_html = _brahma_word_gloss(words, source_text=deva, label=label)
+    heading = f'<h2 class="library-brahma-verse-number">{escape(label)}</h2>' if re.fullmatch(r"1\.\d+", label) else ""
     return f'''<article class="library-brahma-verse" data-verse-number="{escape(label, quote=True)}">
-      <h2 class="library-brahma-verse-number">{escape(label)}</h2>
+      {heading}
       <div class="library-brahma-script-pair" role="group" aria-label="Sanskrit and transliteration">
         <p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p>
         <p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p>
       </div>
       <p class="library-brahma-translation" lang="en" aria-label="English translation">{escape(translation)}</p>
-      <details class="library-brahma-word-for-word"><summary>Word gloss</summary>{gloss_html}</details>
+      <details class="library-brahma-word-for-word"><summary>Word for word</summary>{gloss_html}</details>
     </article>'''
 
 
@@ -658,13 +659,12 @@ def _brahma_speaker_unit(deva: str, translation: str, words: list[dict]) -> str:
     iast = _devanagari_to_iast(deva)
     gloss_html = _brahma_word_gloss(words, source_text=deva, label="speaker")
     return f'''<aside class="library-brahma-speaker-unit" aria-label="Speaker">
-      <h2>Speaker</h2>
       <div class="library-brahma-script-pair" role="group" aria-label="Sanskrit and transliteration">
         <p class="library-brahma-deva" lang="sa-Deva">{escape(deva)}</p>
         <p class="library-brahma-iast" lang="sa-Latn">{escape(iast)}</p>
       </div>
       <p class="library-brahma-translation" lang="en" aria-label="English translation">{escape(translation)}</p>
-      <details class="library-brahma-word-for-word"><summary>Word gloss</summary>{gloss_html}</details>
+      <details class="library-brahma-word-for-word"><summary>Word for word</summary>{gloss_html}</details>
     </aside>'''
 
 
@@ -737,40 +737,7 @@ def _brahma_purana_chapter_one_page(work: dict) -> str:
         "Thus, in the revered Great Brahma Purāṇa, the first chapter is named ‘Description of the First Creation.’",
         colophon_words,
     )
-    record = source["record"]
-    source_url = str(record.get("revisionUrl") or record.get("url") or "")
-    source_link = (
-        f'<a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
-        "Sanskrit Wikisource, revision 145538</a>"
-        if source_url else "Sanskrit Wikisource, revision 145538"
-    )
-    wisdomlib_url = "https://www.wisdomlib.org/hinduism/book/brahma-purana-english/d/doc216071.html"
-    wisdomlib_link = (
-        f'<a href="{wisdomlib_url}" target="_blank" rel="noopener noreferrer">Wisdomlib chapter 1</a>'
-    )
-    parallel_sanskrit_url = (
-        "https://archive.org/details/oyaa_brahma-puranam-part-1-ed-by-s.-n.-khandelval-1967-"
-        "varanasi-chowkhamba-krishna-das-academy"
-    )
-    parallel_sanskrit_link = (
-        f'<a href="{parallel_sanskrit_url}" target="_blank" rel="noopener noreferrer">'
-        "scanned Chowkhamba Sanskrit Series edition</a>"
-    )
     canonical = "https://hinduismlibrary.github.io" + _url("brahma-purana", "chapter-1")
-    uncertainty_html = ""
-    uncertainty_items = data.get("uncertainties") or []
-    if uncertainty_items:
-        uncertainty_rows = "".join(
-            '<li><span class="library-brahma-uncertainty-locator">'
-            f'{escape(str(item.get("verse", "")))} — <span lang="sa-Deva">{escape(str(item.get("token", "")))}</span>'
-            f'</span><span>{escape(str(item.get("note", "")))}</span></li>'
-            for item in uncertainty_items
-        )
-        uncertainty_html = (
-            '<details class="library-brahma-reading-notes">'
-            f'<summary>Uncertain source readings ({len(uncertainty_items)})</summary>'
-            f'<ul>{uncertainty_rows}</ul></details>'
-        )
     deva_title = escape(work["sanskritTitleDeva"])
     return f'''<!doctype html>
 <html lang="en" class="home-library-shell">
@@ -781,7 +748,7 @@ def _brahma_purana_chapter_one_page(work: dict) -> str:
   <title>Brahma Purāṇa — Chapter 1 | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-5">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-6">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -790,21 +757,12 @@ def _brahma_purana_chapter_one_page(work: dict) -> str:
       <h1 class="hp-home-title">{deva_title} — Chapter 1</h1>
       <p class="library-brahma-chapter-title" lang="sa-Deva">आदिसर्गवर्णनम्</p>
       <p class="library-brahma-chapter-subtitle" lang="en">Description of the First Creation</p>
-      <p class="library-brahma-edition-note">This reading follows the 56 numbered verses in the site’s Sanskrit source.</p>
     </header>
     <section class="library-brahma-content" aria-label="Chapter 1 text">
       {opening_html}
       {''.join(verse_html)}
       {colophon_html}
     </section>
-    <details class="library-brahma-source-notes">
-      <summary>Sources and text notes</summary>
-      <p>The Devanāgarī text follows {source_link}, with its displayed CC BY-SA 4.0 / GFDL licensing. The IAST is a mechanical transliteration of that text. The English translation and word glosses were prepared from those same 56 verses.</p>
-      <p>{wisdomlib_link} is used as an English comparison. Its Chapter 1 has a different extent and an additional opening stanza, so its numbering is not used here.</p>
-      <p>At 1.34, the pinned Sanskrit text repeats the preceding verse’s second pāda. The {parallel_sanskrit_link} prints “स्रष्टारं सर्व्वभूतानां नारायणपरायणम्” there. This page keeps and translates the site’s reading.</p>
-      <p>At 1.51, the site text reads “प्रजासग”; the same scanned edition reads “प्रजासर्ग.” Its Devanāgarī and IAST here preserve the site spelling, while the English follows the contextually supported sense “creation of progeny.”</p>
-      {uncertainty_html}
-    </details>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
