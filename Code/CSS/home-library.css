@@ -909,6 +909,10 @@ html body:is(#home-directory, body).library-catalog-home.library-edition-page.li
   scroll-margin-top: 1.25rem !important;
 }
 
+html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition.library-sanskrit-focused-adhikarana .library-template-unit[hidden] {
+  display: none !important;
+}
+
 html body:is(#home-directory, body).library-catalog-home.library-edition-page.library-sanskrit-edition .library-unit-title {
   font-family: "Noto Serif Devanagari", "Nirmala UI", serif !important;
 }
