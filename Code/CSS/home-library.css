@@ -1106,6 +1106,16 @@ html body.library-catalog-home.library-edition-page.library-sanskrit-edition .li
   overflow-wrap: anywhere !important;
 }
 
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition[data-work-id="brahma-sutras"] .library-commentary-verse {
+  margin: 0 !important;
+  padding: .1rem 0 0 .9rem !important;
+}
+
+html body.library-catalog-home.library-edition-page.library-sanskrit-edition[data-work-id="brahma-sutras"] .library-commentary-prose {
+  margin: 0 !important;
+  white-space: normal !important;
+}
+
 /* Sanskrit verse blocks share the page surface and never look like code panels. */
 html body.library-catalog-home.library-edition-page.library-sanskrit-edition pre.library-sanskrit-text {
   background: transparent !important;

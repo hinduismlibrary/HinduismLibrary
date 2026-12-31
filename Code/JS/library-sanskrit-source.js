@@ -291,6 +291,22 @@
     return selected;
   }
 
+  function compactBrahmaSutraCommentaryBlocks(blocks) {
+    const compact = [];
+    for (const block of blocks) {
+      if (block.type === "root") {
+        compact.push(block);
+        continue;
+      }
+      const text = (block.lines || []).map(line => String(line || "").trim()).filter(Boolean).join(" ");
+      if (!text) continue;
+      const previous = compact[compact.length - 1];
+      if (previous?.type === "prose") previous.lines[0] += ` ${text}`;
+      else compact.push({ type: "prose", lines: [text] });
+    }
+    return compact;
+  }
+
   function rootOnlyBlocks(text, sourceTitle, rangeStart = "", rangeEnd = "") {
     return String(text || "").replace(/\r/g, "").split("\n")
       .map(line => line.trim())
@@ -367,6 +383,7 @@
           return true;
         }
       }
+      blocks = compactBrahmaSutraCommentaryBlocks(blocks);
     }
     for (let index = 0; index < blocks.length; index += 1) {
       const block = blocks[index];
