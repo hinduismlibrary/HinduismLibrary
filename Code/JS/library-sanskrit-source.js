@@ -173,9 +173,24 @@
   }
 
   function commentaryBlocks(text, sourceTitle, forceCommentary = false) {
+    const sourceText = String(text || "").replace(/\r/g, "");
+    const openRootCount = (sourceText.match(/\[\[ROOT\]\]/g) || []).length;
+    const closeRootCount = (sourceText.match(/\[\[\/ROOT\]\]/g) || []).length;
+    if (openRootCount !== closeRootCount) {
+      throw new Error("Explicit Sanskrit root-verse markers are unbalanced");
+    }
+    const explicitRootBodies = new Map();
+    const hasExplicitRootMarkers = openRootCount > 0;
+    const textWithRootTokens = hasExplicitRootMarkers
+      ? sourceText.replace(/\[\[ROOT\]\]([\s\S]*?)\[\[\/ROOT\]\]/g, (_match, body) => {
+        const token = `\uE000ROOT${explicitRootBodies.size}\uE001`;
+        explicitRootBodies.set(token, String(body).trim());
+        return `\n\n${token}\n\n`;
+      })
+      : sourceText;
     const paragraphs = [];
     let current = [];
-    for (const rawLine of String(text || "").replace(/\r/g, "").split("\n")) {
+    for (const rawLine of textWithRootTokens.split("\n")) {
       const line = rawLine.trim();
       if (!line) {
         if (current.length) paragraphs.push(current);
@@ -189,26 +204,33 @@
       || /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(String(sourceTitle || ""));
     paragraphs.forEach((paragraph, paragraphIndex) => {
       const paragraphText = paragraph.join("\n");
+      if (paragraph.length === 1 && explicitRootBodies.has(paragraph[0])) {
+        const lines = explicitRootBodies.get(paragraph[0]).split("\n").map(line => line.trim()).filter(Boolean);
+        if (lines.length) blocks.push({ type: "root", lines });
+        return;
+      }
       if (!commentary && isRootVerseParagraph(paragraphText)) {
         blocks.push({ type: "root", lines: paragraph });
         return;
       }
       const rootIndices = new Set();
-      paragraph.forEach((line, index) => {
-        const previous = index
-          ? paragraph[index - 1]
-          : paragraphIndex
-            ? paragraphs[paragraphIndex - 1][paragraphs[paragraphIndex - 1].length - 1]
-            : "";
-        if (!isRootVerseParagraph(line) && !isRootSutraParagraph(line, previous, sourceTitle)) return;
-        rootIndices.add(index);
-        const markerParts = verseMarkerNumbers(line)?.length || 0;
-        const padasToCollect = commentary && markerParts < 2 ? 0 : 3;
-        for (let cursor = index - 1, padas = 0; cursor >= 0 && padas < padasToCollect; cursor--, padas++) {
-          if (!isRootVersePadaParagraph(paragraph[cursor])) break;
-          rootIndices.add(cursor);
-        }
-      });
+      if (!hasExplicitRootMarkers) {
+        paragraph.forEach((line, index) => {
+          const previous = index
+            ? paragraph[index - 1]
+            : paragraphIndex
+              ? paragraphs[paragraphIndex - 1][paragraphs[paragraphIndex - 1].length - 1]
+              : "";
+          if (!isRootVerseParagraph(line) && !isRootSutraParagraph(line, previous, sourceTitle)) return;
+          rootIndices.add(index);
+          const markerParts = verseMarkerNumbers(line)?.length || 0;
+          const padasToCollect = commentary && markerParts < 2 ? 0 : 3;
+          for (let cursor = index - 1, padas = 0; cursor >= 0 && padas < padasToCollect; cursor--, padas++) {
+            if (!isRootVersePadaParagraph(paragraph[cursor])) break;
+            rootIndices.add(cursor);
+          }
+        });
+      }
 
       for (let index = 0; index < paragraph.length;) {
         if (rootIndices.has(index)) {
@@ -241,6 +263,7 @@
 
   function displayRootText(lines) {
     return normalizeDandaPairs(lines.join("\n"))
+      .replace(/\[\[\/?ROOT\]\]/gu, "")
       .replace(/\s*\(?\s*ब्रसू[-–.]\s*[०-९0-9][^)]*\)?\s*/u, " ")
       .trim();
   }
@@ -357,7 +380,12 @@
   }
 
   function cleanWikitext(source) {
-    let text = String(source || "").replace(/<!--[\s\S]*?-->/g, "");
+    const openRootSentinel = "\uE000ROOTOPEN\uE001";
+    const closeRootSentinel = "\uE000ROOTCLOSE\uE001";
+    let text = String(source || "")
+      .replace(/\[\[ROOT\]\]/g, openRootSentinel)
+      .replace(/\[\[\/ROOT\]\]/g, closeRootSentinel)
+      .replace(/<!--[\s\S]*?-->/g, "");
     // Wikisource's header template contains page navigation and source
     // metadata only. Keep previous/next links out of the verse text.
     text = text.replace(/\{\{header\b[\s\S]*?\}\}/gi, "");
@@ -392,7 +420,13 @@
     const digits = "०१२३४५६७८९";
     return text.split(/\r?\n/)
       .map(line => line.trim())
-      .map(line => !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
+      .map(line => line === openRootSentinel
+        ? "[[ROOT]]"
+        : line === closeRootSentinel
+          ? "[[/ROOT]]"
+        : /^\d+(?:[.,]\d+){1,4}$/u.test(line)
+          ? line.replace(/[0-9]/g, digit => digits[Number(digit)])
+        : !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
         ? line.replace(/[0-9]/g, digit => digits[Number(digit)]) : "")
       .map(normalizeDandaPairs)
       .join("\n")
@@ -402,6 +436,10 @@
 
   function verseMarkerNumbers(line) {
     const text = String(line || "").replace(/॥\s*बृह\.?\s*(?=[०-९0-9])/gu, "॥ ");
+    const sourceLocator = text.match(/^\s*([0-9०-९]+(?:[.,][0-9०-९]+){1,4})\s*$/u);
+    if (sourceLocator) {
+      return sourceLocator[1].split(/[.,]/).map(part => Number(asciiDigits(part)));
+    }
     const marker = text.match(/(?:^|[\s।॥])([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)\s*$/u)
       || text.match(/(?:॥|।)\s*([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)/u);
     return marker
@@ -457,12 +495,23 @@
         if (!numbers) return null;
         return { index, numbers };
       }).filter(Boolean);
-      const selected = refs.findIndex(ref => ref.numbers.length >= key.length && matchesKey(ref.numbers));
+      const hasThreePartChapterLocators = key.length === 1
+        && refs.some(ref => ref.numbers.length >= 3 && matchesKey(ref.numbers));
+      const sectionRefs = hasThreePartChapterLocators
+        ? refs.filter(ref => ref.numbers.length >= 3)
+        : refs;
+      const selected = sectionRefs.findIndex(ref => ref.numbers.length >= key.length && matchesKey(ref.numbers));
       if (selected < 0) return text;
       let next = selected + 1;
-      while (next < refs.length && (refs[next].numbers.length < key.length || matchesKey(refs[next].numbers))) next++;
-      start = selected === 0 ? 0 : refs[selected - 1].index + 1;
-      end = refs[next]?.index ?? lines.length;
+      while (next < sectionRefs.length && (sectionRefs[next].numbers.length < key.length || matchesKey(sectionRefs[next].numbers))) next++;
+      const selectedLine = lines[sectionRefs[selected].index] || "";
+      const startsWithLocator = /^\s*[0-9०-९]+(?:[.,][0-9०-९]+){1,4}\s*$/u.test(selectedLine);
+      start = selected === 0
+        ? 0
+        : startsWithLocator
+          ? sectionRefs[selected].index
+          : sectionRefs[selected - 1].index + 1;
+      end = sectionRefs[next]?.index ?? lines.length;
     }
     const section = lines.slice(start, end).filter(line => !/^\s*[0-9०-९]+\s*\(\s*[0-9०-९]+\s*\)\s*$/u.test(line)).join("\n").trim();
     return section || text;

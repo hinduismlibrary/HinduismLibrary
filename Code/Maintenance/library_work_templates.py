@@ -1366,13 +1366,32 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
     pages = route.get("pages", {})
     if (
         work["id"] == "brahma-sutras"
-        and edition["id"] == "sanskrit-with-vachaspati-misra-bhashya"
+        and edition["id"] == "sanskrit-with-ramanuja-bhashya"
+    ):
+        _division, chapter = _chapter_numbers(label)
+        if chapter is None:
+            chapter = _first_outline_number(unit_id)
+        if chapter == 1:
+            return pages.get("1")
+        if chapter in {2, 3, 4} and pages.get("2"):
+            # The pinned Śrībhāṣya source is split into two volumes: volume 1
+            # contains Adhyāya 1, while volume 2 contains Adhyāyas 2–4. Keep
+            # the shared contents and select the exact Adhyāya inside volume
+            # 2 using its root-sūtra locators instead of repeating the entire
+            # second volume for chapter 2 or leaving chapters 3–4 empty.
+            return {**pages["2"], "sourceSectionKey": str(chapter)}
+    if (
+        work["id"] == "brahma-sutras"
+        and edition["id"] in {
+            "sanskrit-with-vachaspati-misra-bhashya",
+            "sanskrit-with-govindananda-bhashya",
+        }
     ):
         chapter, pada = _chapter_numbers(label)
         if chapter is None:
             chapter = _first_outline_number(unit_id)
         if chapter is not None and pada is not None:
-            # Bhāmatī has already been split at its printed Pāda headings.
+            # These witnesses are already isolated at their Pāda boundaries.
             # Do not pass a numeric section key to the browser extractor:
             # citations inside the commentary can make that heuristic overlap
             # the preceding Pāda.
@@ -2132,6 +2151,10 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
 @lru_cache(maxsize=32)
 def _gita_commentary_has_local_chapters(commentary_id: str) -> bool:
     """Return whether all 18 Bhāṣya routes render the canonical root verses."""
+    # The catalog item named Yāmuna is the standalone 32-stanza
+    # Gītārthasaṅgraha, not a verse-by-verse commentary on the Gītā.
+    if commentary_id == "yamuna":
+        return False
     catalog = _read_json(str(CATALOG))
     work = next(
         (item for item in catalog.get("works", []) if item.get("id") == "bhagavad-gita"),
@@ -2488,10 +2511,102 @@ def _outline_chapter_count(outline: dict) -> int:
     return sum(division_count(division) for division in outline.get("divisions", []))
 
 
+def _gita_yamuna_stanzas() -> tuple[tuple[int, str], ...]:
+    """Read the pinned 32-stanza Gītārthasaṅgraha witness."""
+    source = ROOT / "Scriptures/Data/WikisourceSanskrit/78a7d8ed5c44b416.txt"
+    if not source.is_file():
+        raise RuntimeError("The pinned Gītārthasaṅgraha Sanskrit witness is missing.")
+    blocks = [block.strip() for block in re.split(r"\n\s*\n", source.read_text(encoding="utf-8")) if block.strip()]
+    stanzas: list[tuple[int, str]] = []
+    for block in blocks:
+        match = re.search(r"॥\s*([०-९0-9]+)\s*॥\s*$", block)
+        if not match:
+            continue
+        number = int(match.group(1).translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+        stanzas.append((number, block))
+    if [number for number, _ in stanzas] != list(range(1, 33)):
+        raise RuntimeError("The pinned Gītārthasaṅgraha witness must contain numbered stanzas 1–32 in order.")
+    if any(re.search(r"[A-Za-z]", stanza) for _, stanza in stanzas):
+        raise RuntimeError("The pinned Gītārthasaṅgraha witness contains non-Devanāgarī stanza text.")
+    return tuple(stanzas)
+
+
+def _gita_yamuna_contents_page(canonical: str, edition: dict) -> str:
+    """Link each digest stanza to the single complete reader page."""
+    reader_href = f"{BASE}/bhagavad-gita/{edition['id']}/chapters/chapter-1/"
+    items = "".join(
+        f'<li><a class="library-unit-link" lang="sa-Deva" href="{reader_href}#verse-{number}">श्लोकः {_deva_number(number)}</a></li>'
+        for number, _ in _gita_yamuna_stanzas()
+    )
+    return f'''<!doctype html>
+<html lang="sa-Deva" class="home-library-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>गीतार्थसंग्रहः — विषयसूची | Viveka Dṛṣṭi</title>
+  <link rel="canonical" href="{escape(canonical, quote=True)}">
+  <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+</head>
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition">
+  <main class="site-main"><article class="hp-home">
+    <header class="hp-home-header">
+      <h1 class="hp-home-title" lang="sa-Deva">गीतार्थसंग्रहः — विषयसूची</h1>
+    </header>
+    <section class="hp-panel library-edition-contents" id="contents">
+      <h2 class="hp-section-title" lang="sa-Deva">श्लोकाः</h2>
+      <ul class="hp-link-list catalog-grid-list library-unit-list">{items}</ul>
+    </section>
+  </article></main>
+  <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
+  <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+</body>
+</html>
+'''
+
+
+def _gita_yamuna_reader_page(canonical: str, edition: dict) -> str:
+    """Render the full standalone Gītārthasaṅgraha as one clean reader page."""
+    verse_blocks: list[str] = []
+    for number, stanza in _gita_yamuna_stanzas():
+        block = _sanskrit_block(
+            stanza,
+            class_name="library-sanskrit-text library-sanskrit-plain-verse",
+        )
+        verse_blocks.append(block.replace('<p class="', f'<p id="verse-{number}" class="', 1))
+    return f'''<!doctype html>
+<html lang="sa-Deva" class="home-library-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>गीतार्थसंग्रहः | Viveka Dṛṣṭi</title>
+  <link rel="canonical" href="{escape(canonical, quote=True)}">
+  <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+</head>
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-edition="{escape(edition['id'], quote=True)}">
+  <main class="site-main"><article class="hp-home">
+    <header class="hp-home-header">
+      <p class="library-back"><a href="{BASE}/bhagavad-gita/{edition['id']}/" lang="sa-Deva">विषयसूची</a></p>
+      <h1 class="hp-home-title" lang="sa-Deva">गीतार्थसंग्रहः</h1>
+    </header>
+    <section class="library-sanskrit-content" lang="sa-Deva">{"".join(verse_blocks)}</section>
+  </article></main>
+  <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
+  <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+</body>
+</html>
+'''
+
+
 def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
     """Render the same contents list, routed to each sourced edition's chapters."""
     chapter_items: list[str] = []
     commentary_id = (edition.get("commentary") or {}).get("id", "")
+    if commentary_id == "yamuna":
+        return _gita_yamuna_contents_page(canonical, edition)
     has_commentary_chapters = (
         edition.get("kind") == "sanskrit-bhashya"
         and _gita_commentary_has_local_chapters(commentary_id)
@@ -2729,6 +2844,50 @@ def _text_page(
 
     source_credit_html = ""
     source_credit_after_html = ""
+    source_credits = source_route.get("sourceCredits", [])
+    if not separate_reader and source_credits:
+        credit_rows: list[str] = []
+        for credit in source_credits:
+            credit = credit if isinstance(credit, dict) else {}
+            credit_url = str(credit.get("sourceHtmlUrl") or credit.get("sourceUrl") or "").strip()
+            credit_name = str(credit.get("source") or "Source edition").strip()
+            credit_source = (
+                f'<a href="{escape(credit_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+                f'{escape(credit_name)}</a>'
+                if credit_url else escape(credit_name)
+            )
+            credit_parts = [credit_source]
+            credit_attribution = str(credit.get("attribution") or "").strip().rstrip(". ")
+            if credit_attribution:
+                credit_parts.append(escape(credit_attribution))
+            credit_license = str(credit.get("license") or "").strip().rstrip(". ")
+            credit_license_url = str(credit.get("licenseUrl") or "").strip()
+            if credit_license and "GFDL" in credit_license.upper():
+                share_url = credit_license_url or "https://creativecommons.org/licenses/by-sa/4.0/deed.en"
+                license_parts = [
+                    f'<a href="{escape(share_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
+                    "CC BY-SA 4.0</a>",
+                    '<a href="https://www.gnu.org/licenses/fdl-1.3.html" target="_blank" '
+                    'rel="noopener noreferrer">GFDL 1.3</a>',
+                ]
+                if "displayed" in credit_license.casefold():
+                    license_parts.append("as displayed by the source page")
+                credit_parts.append("License: " + " / ".join(license_parts))
+            elif credit_license and credit_license_url:
+                credit_parts.append(
+                    "License: "
+                    f'<a href="{escape(credit_license_url, quote=True)}" target="_blank" '
+                    f'rel="noopener noreferrer">{escape(credit_license)}</a>'
+                )
+            elif credit_license:
+                credit_parts.append("License: " + escape(credit_license))
+            credit_rows.append(". ".join(credit_parts) + ".")
+        if credit_rows:
+            source_credit_html = (
+                '<p class="library-source-attribution library-source-license" lang="en">'
+                + "<br>".join(credit_rows)
+                + "</p>"
+            )
     if not separate_reader and work["id"] == "mahabharata" and is_sanskrit:
         source_credit_html = (
             '<p class="library-source-attribution library-source-license" lang="en">'
@@ -2886,10 +3045,17 @@ def _text_page(
                 ).get("pages", {})
                 if edition["kind"] == "sanskrit":
                     record = brahma_pages.get(source_section_key)
-                elif edition["id"] == "sanskrit-with-vachaspati-misra-bhashya":
-                    # Bhāmatī source pages are already split at explicit Pāda
-                    # headings. Resolve each one directly by chapter.pāda and
-                    # never fall back to a one-file-per-chapter witness.
+                elif edition["id"] in {
+                    "sanskrit-with-vachaspati-misra-bhashya",
+                    "sanskrit-with-govindananda-bhashya",
+                    "sanskrit-with-ramanuja-bhashya",
+                }:
+                    # Bhāmatī and Ratnaprabhā source files are isolated by
+                    # explicit Pāda boundaries. Śrībhāṣya uses two volumes,
+                    # with Adhyāya locators inside volume 2. Resolve through
+                    # the edition-specific mapper rather than selecting a
+                    # raw page key that can repeat an entire volume or miss
+                    # Adhyāyas 3–4.
                     record = _wikisource_record(work, edition, source_label or label, unit_id)
                 else:
                     chapter_number = _first_outline_number(source_label or label)
@@ -3033,7 +3199,10 @@ def _text_page(
 
         if reader_division and work["id"] == "brahma-sutras" and not parent_ids:
             chapter_label = display_label(source_label)
-            if edition["kind"] == "sanskrit" or edition["id"] == "sanskrit-with-vachaspati-misra-bhashya":
+            if edition["kind"] == "sanskrit" or edition["id"] in {
+                "sanskrit-with-vachaspati-misra-bhashya",
+                "sanskrit-with-govindananda-bhashya",
+            }:
                 padas = division.get("children") or division.get("units") or []
                 for pada_number, pada in enumerate(padas, 1):
                     unit_templates.append((
@@ -3241,7 +3410,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-3"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-source-root-pairs-4"></script>
 </body>
 </html>
 '''
@@ -3273,7 +3442,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-brahma-parity-3"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-source-root-pairs-4"></script>
 </body>
 </html>
 '''
@@ -3584,6 +3753,21 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                 )
             for edition in edition_definitions:
                 commentary_id = (edition.get("commentary") or {}).get("id", "")
+                if edition.get("kind") == "sanskrit-bhashya" and commentary_id == "yamuna":
+                    reader_route = (
+                        site / "pages" / "library-work" / "bhagavad-gita"
+                        / edition["id"] / "chapters" / "chapter-1"
+                    )
+                    reader_route.mkdir(parents=True, exist_ok=True)
+                    reader_url = (
+                        f"https://hinduismlibrary.github.io{BASE}/bhagavad-gita/"
+                        f"{edition['id']}/chapters/chapter-1/"
+                    )
+                    (reader_route / "index.html").write_text(
+                        _gita_yamuna_reader_page(reader_url, edition),
+                        encoding="utf-8",
+                    )
+                    continue
                 if edition.get("kind") != "sanskrit-bhashya" or not _gita_commentary_has_local_chapters(commentary_id):
                     continue
                 for chapter in range(1, 19):
