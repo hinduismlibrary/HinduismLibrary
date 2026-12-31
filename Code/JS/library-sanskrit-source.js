@@ -345,6 +345,17 @@
     wrapper.className = "library-sanskrit-commentary";
     wrapper.lang = "sa-Deva";
     const sourceTitle = String(host?.dataset?.sourceTitle || "");
+    const isBrahmaSutraChapterOne = document.body?.dataset?.workId === "brahma-sutras"
+      && /\\/sanskrit-with-shankara-bhashya\\/chapters\\/chapter-1\\/?$/.test(window.location.pathname);
+    if (isBrahmaSutraChapterOne) {
+      document.body.classList.add("brahma-sutra-chapter-one-clean");
+      if (!document.getElementById("brahma-sutra-chapter-one-clean-style")) {
+        const style = document.createElement("style");
+        style.id = "brahma-sutra-chapter-one-clean-style";
+        style.textContent = "body.brahma-sutra-chapter-one-clean .library-commentary-prose, body.brahma-sutra-chapter-one-clean .library-commentary-root-verse { max-width: 78ch !important; white-space: normal !important; overflow-wrap: normal !important; }";
+        document.head.append(style);
+      }
+    }
     let blocks = commentaryBlocks(text, sourceTitle, true);
     if (document.body?.dataset?.workId === "brahma-sutras") {
       const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
