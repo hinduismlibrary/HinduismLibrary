@@ -3495,7 +3495,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-4"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-5"></script>
 </body>
 </html>
 '''
@@ -3527,7 +3527,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-4"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-5"></script>
 </body>
 </html>
 '''

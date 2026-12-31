@@ -896,6 +896,88 @@
     else if (remote) loadSource(remote);
   }
 
+  function filterPreRenderedBrahmaSutraRange(range) {
+    const match = String(range || "").match(/^([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)$/u);
+    if (!match || match[1] !== match[4] || match[2] !== match[5]) return false;
+    const chapterInPath = window.location.pathname.match(/\/chapters\/chapter-([1-4])\//u)?.[1];
+    if (chapterInPath && chapterInPath !== match[1]) return false;
+
+    const selectedPada = Number(match[2]);
+    const firstSutra = Number(match[3]);
+    const lastSutra = Number(match[6]);
+    const unit = activeUnit();
+    if (!unit) return false;
+    if (unit.querySelector(".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader")) return false;
+    const rootSelector = ".library-commentary-verse, .library-sanskrit-plain-sutra, p.library-commentary-root-verse, p.library-sanskrit-plain-verse";
+    const allRoots = Array.from(unit.querySelectorAll(rootSelector));
+    const roots = allRoots.filter(root => {
+      let ancestor = root.parentElement;
+      while (ancestor && ancestor !== unit) {
+        if (ancestor.matches?.(rootSelector)) return false;
+        ancestor = ancestor.parentElement;
+      }
+      return true;
+    });
+    if (!roots.length) return false;
+
+    const padaUnit = unit.id.match(/^pada-(\d+)$/u)?.[1];
+    let offset = 0;
+    if (padaUnit) {
+      if (Number(padaUnit) !== selectedPada) return false;
+    } else {
+      const counts = String(document.body?.dataset?.brahmaSutraPadaCounts || "")
+        .split(",").map(value => Number(value) || 0);
+      if (counts.length < 4 || counts.slice(0, selectedPada - 1).some(count => count < 1)) return false;
+      offset = counts.slice(0, selectedPada - 1).reduce((sum, count) => sum + count, 0);
+    }
+    const first = offset + firstSutra;
+    const last = offset + lastSutra;
+    const groupKept = new Map();
+    roots.forEach((root, index) => {
+      const keep = index + 1 >= first && index + 1 <= last;
+      root.hidden = !keep;
+      const group = root.closest(".library-sanskrit-content");
+      if (group) groupKept.set(group, Boolean(groupKept.get(group) || keep));
+      if (keep) {
+        if (root.classList.contains("library-commentary-verse")) {
+          root.style.setProperty("margin", "0", "important");
+          root.style.setProperty("padding", "0 0 .35rem .9rem", "important");
+        }
+        root.querySelectorAll(".library-commentary-root-verse, .library-sanskrit-plain-verse").forEach(line => {
+          line.style.setProperty("margin", "0", "important");
+        });
+      }
+    });
+    // Keep prose until the next root, then drop prose attached to unselected roots.
+    for (const group of new Set(roots.map(root => root.closest(".library-sanskrit-content")).filter(Boolean))) {
+      let keepCommentary = false;
+      for (const child of Array.from(group.children)) {
+        if (child.matches?.(rootSelector)) keepCommentary = !child.hidden;
+        else if (child.matches?.(".library-commentary-prose, .library-sanskrit-prose")) {
+          child.hidden = !keepCommentary;
+          if (keepCommentary) {
+            child.style.setProperty("margin", "0", "important");
+            child.style.setProperty("white-space", "normal", "important");
+          }
+        }
+      }
+    }
+    for (const [group, keep] of groupKept) {
+      group.hidden = !keep;
+    }
+    unit.querySelectorAll(".library-unit-title").forEach(heading => { heading.hidden = true; });
+    const selectedGroup = roots[first - 1]?.closest(".library-sanskrit-content");
+    const selectedHeading = selectedGroup && Array.from(selectedGroup.children)
+      .find(child => child.matches?.(".library-unit-title"));
+    if (selectedHeading) {
+      selectedHeading.textContent = `पादः ${devanagariDigits(String(selectedPada))}`;
+      selectedHeading.hidden = false;
+    }
+    document.querySelectorAll(".library-gita-chapter-title").forEach(heading => { heading.hidden = true; });
+    document.body.classList.add("library-sanskrit-focused-adhikarana");
+    return true;
+  }
+
   async function loadCompleteSanskritWork() {
     const hosts = Array.from(document.querySelectorAll(
       ".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader"
@@ -908,6 +990,7 @@
     };
     const requestedRange = new URLSearchParams(window.location.search).get("sutra-range") || "";
     if (document.body.dataset.workId === "brahma-sutras" && requestedRange) {
+      if (filterPreRenderedBrahmaSutraRange(requestedRange)) return;
       const validRange = /^([1-4]\.[1-4]\.\d+)-([1-4]\.[1-4]\.\d+)$/u.test(requestedRange);
       const selectedUnit = validRange ? activeUnit() : null;
       const selectedHost = selectedUnit?.querySelector(
