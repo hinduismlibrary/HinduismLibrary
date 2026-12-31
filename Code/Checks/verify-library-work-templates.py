@@ -519,10 +519,14 @@ def verify_brahma_chapter_one() -> list[str]:
     if html.count('class="library-brahma-speaker-unit"') != 2:
         errors.append("Brahma Purāṇa chapter 1 must keep both speaker labels as separate aligned blocks")
     if html.count('class="library-brahma-word-for-word"') != 61:
-        errors.append("Brahma Purāṇa chapter 1 must render one word-for-word disclosure for each verse, heading, invocation, colophon, and speaker")
-    for label in ("Devanāgarī", "IAST", "Translation"):
-        if html.count(f"<h3>{label}</h3>") != 61:
-            errors.append(f"Brahma Purāṇa chapter 1 must render {label} for all aligned reading units")
+        errors.append("Brahma Purāṇa chapter 1 must render one word-gloss disclosure for each verse, heading, invocation, colophon, and speaker")
+    for class_name in ("library-brahma-script-pair", "library-brahma-deva", "library-brahma-iast", "library-brahma-translation"):
+        if html.count(f'class="{class_name}"') != 61:
+            errors.append(f"Brahma Purāṇa chapter 1 must render {class_name} for all aligned reading units")
+    if any(f"<h3>{label}</h3>" in html for label in ("Devanāgarī", "IAST", "Translation")):
+        errors.append("Brahma Purāṇa chapter 1 must not repeat language labels above each text block")
+    if html.count("<summary>Word gloss</summary>") != 61:
+        errors.append("Brahma Purāṇa chapter 1 must use the compact Word gloss label for all disclosures")
     if not re.search(r"Uncertain source readings \(\d+\)", html) or "At 1.34" not in html or "At 1.51" not in html:
         errors.append("Brahma Purāṇa chapter 1 must show source-variant notes")
 
