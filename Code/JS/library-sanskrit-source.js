@@ -352,7 +352,7 @@
       if (!document.getElementById("brahma-sutra-chapter-one-clean-style")) {
         const style = document.createElement("style");
         style.id = "brahma-sutra-chapter-one-clean-style";
-        style.textContent = "body.brahma-sutra-chapter-one-clean .library-commentary-prose, body.brahma-sutra-chapter-one-clean .library-commentary-root-verse { max-width: 78ch !important; white-space: normal !important; overflow-wrap: normal !important; } body.brahma-sutra-chapter-one-clean .library-commentary-prose { margin-bottom: .55rem !important; }";
+        style.textContent = "body.brahma-sutra-chapter-one-clean .library-commentary-prose, body.brahma-sutra-chapter-one-clean .library-commentary-root-verse { max-width: 78ch !important; white-space: normal !important; overflow-wrap: normal !important; } body.brahma-sutra-chapter-one-clean .library-commentary-prose { margin: 0 !important; }";
         document.head.append(style);
       }
     }
