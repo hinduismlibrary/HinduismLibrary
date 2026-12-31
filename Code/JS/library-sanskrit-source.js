@@ -117,7 +117,8 @@
 
   function isCommentarySource(host) {
     const title = String(host?.dataset?.sourceTitle || "");
-    return /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(title);
+    return Boolean(host?.closest("body.library-sanskrit-bhashya-edition"))
+      || /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(title);
   }
 
   function isRootVerseParagraph(paragraph) {
@@ -171,7 +172,7 @@
     return /^(?:[0-9०-९]+(?:[.,][0-9०-९]+){1,4}|ए\.?\s*[0-9०-९.,_-]+|शा\.?भा\.?\s*[0-9०-९.,_-]*|भाष्य(?:म्)?\s*[0-9०-९.,_-]*|टीका\s*[0-9०-९.,_-]*)$/u.test(text);
   }
 
-  function commentaryBlocks(text, sourceTitle) {
+  function commentaryBlocks(text, sourceTitle, forceCommentary = false) {
     const paragraphs = [];
     let current = [];
     for (const rawLine of String(text || "").replace(/\r/g, "").split("\n")) {
@@ -184,7 +185,8 @@
     if (current.length) paragraphs.push(current);
 
     const blocks = [];
-    const commentary = /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(String(sourceTitle || ""));
+    const commentary = Boolean(forceCommentary)
+      || /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(String(sourceTitle || ""));
     paragraphs.forEach((paragraph, paragraphIndex) => {
       const paragraphText = paragraph.join("\n");
       if (!commentary && isRootVerseParagraph(paragraphText)) {
@@ -256,29 +258,20 @@
     wrapper.className = "library-sanskrit-commentary";
     wrapper.lang = "sa-Deva";
     const sourceTitle = String(host?.dataset?.sourceTitle || "");
-    const blocks = commentaryBlocks(text, sourceTitle);
+    const blocks = commentaryBlocks(text, sourceTitle, true);
     for (let index = 0; index < blocks.length; index += 1) {
       const block = blocks[index];
       if (block.type === "root") {
-        if (hasAttachedCommentary(blocks, index)) {
-          const verse = document.createElement("div");
-          verse.className = "library-commentary-verse";
-          for (const line of block.lines) {
-            const root = document.createElement("p");
-            root.className = "library-commentary-root-verse";
-            root.textContent = displayRootText([line]);
-            verse.append(root);
-          }
-          wrapper.append(verse);
-        } else {
-          for (const line of block.lines) {
-            const root = document.createElement("p");
-            root.className = "library-sanskrit-plain-verse";
-            root.lang = "sa-Deva";
-            root.textContent = displayRootText([line]);
-            wrapper.append(root);
-          }
+        const verse = document.createElement("div");
+        verse.className = "library-commentary-verse";
+        for (const line of block.lines) {
+          const root = document.createElement("p");
+          root.className = "library-commentary-root-verse";
+          root.lang = "sa-Deva";
+          root.textContent = displayRootText([line]);
+          verse.append(root);
         }
+        wrapper.append(verse);
       } else {
         const prose = document.createElement("p");
         prose.className = "library-commentary-prose";
@@ -321,7 +314,7 @@
       attribution.append(sourceLink);
       nodes.push(attribution);
     }
-    const blocks = commentaryBlocks(text, String(host?.dataset?.sourceTitle || ""));
+    const blocks = commentaryBlocks(text, String(host?.dataset?.sourceTitle || ""), commentaryEdition);
     const hasRoot = blocks.some(block => block.type === "root");
     if (!hasRoot) {
       const pre = document.createElement("pre");
