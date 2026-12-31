@@ -232,6 +232,8 @@ Release checks passed: the source/template validator (109 works / 336 editions /
 
 Known source limits: the home page’s requested “every bhāṣya” claim exceeds current verified coverage. The 41-name Smṛti catalog has 18 Sanskrit source routes, several of which are short or partial witnesses. The two newly indexed Gītā commentaries preserve only commentary blocks present in the GRETIL source. Agni chapter 369 is omitted because both available Wikisource revisions duplicate chapter 368; Brahmavaivarta chapter 7 has a blank source page (275/276 substantive chapters); Liṅga chapter 32 duplicates chapter 31 (162/163); the Mahābhārata Critical Edition remains link-only because no open reuse grant was verified. The Rāmāyaṇa route uses the Baroda Critical Edition transcription (606 sargas).
 
+Gītā page update: the Śaṅkara Sanskrit Chapter 1 reader now displays the pinned source’s उपोद्घातः before its 47 root verses. The source witness has no verse-by-verse Śaṅkara bhāṣya in Chapter 1, so the page does not invent commentary there. Other Gītā commentary routes retain the same chapter contents and show the root verses in the muted style with only the commentary blocks present in their named witnesses.
+
 | Sanskrit edition route | Pinned records | Recorded source coverage |
 |---|---:|---|
 | `agni-purana/sanskrit-text` | 382 | The source index revision 402899 lists chapters 1–383. Chapters 368 and 369 point to identical 7,671-byte Wikitext (SHA-256 3a88a17ef3592… |
