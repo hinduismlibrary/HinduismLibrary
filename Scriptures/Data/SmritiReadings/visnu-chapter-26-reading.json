@@ -1,0 +1,331 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 26",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_26.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-026.txt",
+    "sha256": "514566919e5c6a094c965e24d91e1c76548fb772d16379d806e80f4ce9f256ad",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 26; direct mūla p/lg elements with IDs ViS_26.1–ViS_26.7 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "26.1",
+      "translation": "When there are several wives of the same class, he should perform religious duties with the eldest.",
+      "words": [
+        {
+          "deva": "सवर्णासु",
+          "gloss": "among same-class [wives]"
+        },
+        {
+          "deva": "बहुभार्यासु",
+          "gloss": "when there are many wives"
+        },
+        {
+          "deva": "विद्यमानासु",
+          "gloss": "being present"
+        },
+        {
+          "deva": "ज्येष्ठया",
+          "gloss": "with the eldest"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "धर्मकार्यं",
+          "gloss": "religious duty"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "२६.१",
+          "gloss": "26.1"
+        }
+      ]
+    },
+    {
+      "number": "26.2",
+      "translation": "And when the wives are of mixed classes, with even the youngest, provided she is of the same class.",
+      "words": [
+        {
+          "deva": "मिश्रासु",
+          "gloss": "among mixed [wives]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कनिष्ठयापि",
+          "gloss": "even with the youngest (kaniṣṭhayā + api)"
+        },
+        {
+          "deva": "समानवर्णया",
+          "gloss": "of the same class"
+        },
+        {
+          "deva": "२६.२",
+          "gloss": "26.2"
+        }
+      ]
+    },
+    {
+      "number": "26.3",
+      "translation": "And in the absence of one of the same class, with the next one indeed too.",
+      "words": [
+        {
+          "deva": "समानवर्णाया",
+          "gloss": "of one of the same class"
+        },
+        {
+          "deva": "अभावे",
+          "gloss": "in the absence"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अनन्तरयैवाप्दि",
+          "gloss": "with the next one too (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२६.३",
+          "gloss": "26.3"
+        }
+      ]
+    },
+    {
+      "number": "26.4",
+      "translation": "But a twice-born man should not [do so] with a Śūdra woman.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born man"
+        },
+        {
+          "deva": "शूद्रया",
+          "gloss": "with a Śūdra woman"
+        },
+        {
+          "deva": "२६.४",
+          "gloss": "26.4"
+        }
+      ]
+    },
+    {
+      "number": "26.5",
+      "translation": "But a Śūdra wife of a twice-born man should never be for dharma; she is declared to be for the sexual pleasure only of him who is blinded by passion.",
+      "words": [
+        {
+          "deva": "द्विजस्य",
+          "gloss": "of a twice-born man"
+        },
+        {
+          "deva": "भार्या",
+          "gloss": "wife"
+        },
+        {
+          "deva": "शूद्रा",
+          "gloss": "a Śūdra woman"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "धर्मार्थं",
+          "gloss": "for dharma"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "क्वचिद्",
+          "gloss": "ever"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "रत्यर्थम्",
+          "gloss": "for sexual pleasure"
+        },
+        {
+          "deva": "एव",
+          "gloss": "only"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "रागान्धस्य",
+          "gloss": "blinded by passion"
+        },
+        {
+          "deva": "प्रकीर्तिता",
+          "gloss": "is declared"
+        },
+        {
+          "deva": "२६.५",
+          "gloss": "26.5"
+        }
+      ]
+    },
+    {
+      "number": "26.6",
+      "translation": "Twice-born men who out of delusion marry a woman of inferior caste quickly lead their families, with their offspring, to Śūdrahood.",
+      "words": [
+        {
+          "deva": "हीनजातिं",
+          "gloss": "of inferior caste"
+        },
+        {
+          "deva": "स्त्रियं",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "मोहाद्",
+          "gloss": "out of delusion"
+        },
+        {
+          "deva": "उद्वहन्तो",
+          "gloss": "marrying"
+        },
+        {
+          "deva": "द्विजातयः",
+          "gloss": "twice-born men"
+        },
+        {
+          "deva": "कुलान्य्",
+          "gloss": "families"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "नयन्त्य्",
+          "gloss": "lead"
+        },
+        {
+          "deva": "आशु",
+          "gloss": "quickly"
+        },
+        {
+          "deva": "ससंतानानि",
+          "gloss": "with their offspring"
+        },
+        {
+          "deva": "शूद्रतां",
+          "gloss": "to Śūdrahood"
+        },
+        {
+          "deva": "२६.६",
+          "gloss": "26.6"
+        }
+      ]
+    },
+    {
+      "number": "26.7",
+      "translation": "But he whose offerings to gods, ancestors, and guests have her as their chief—the ancestors and gods do not eat them, and he does not go to heaven.",
+      "words": [
+        {
+          "deva": "दैवपित्र्याथितेयानि",
+          "gloss": "offerings to gods, ancestors, and guests"
+        },
+        {
+          "deva": "तत्प्रधानानि",
+          "gloss": "having her as their chief"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "नाश्नन्ति",
+          "gloss": "do not eat"
+        },
+        {
+          "deva": "पितृदेवास्",
+          "gloss": "the ancestors and gods"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्वर्गं",
+          "gloss": "to heaven"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "२६.७",
+          "gloss": "26.7"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "26.3",
+      "reading": "अनन्तरयैवाप्दि",
+      "note": "Irregular or corrupt printed form. It appears to intend अनन्तरयैवापि (anantarayā eva api, 'with the next one also'), or possibly अनन्तरयैवादि ('with the next one and so on'); the source token is retained and glossed provisionally."
+    }
+  ]
+}

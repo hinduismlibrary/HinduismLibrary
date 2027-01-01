@@ -1,0 +1,321 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 100",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_100.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-100.txt",
+    "sha256": "f0bfb27f969d14b7f6b23dd0775f489f38e3ddb5d3e5921e374a6783d6391792",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 100; direct mūla p/lg elements with IDs ViS_100.1–ViS_100.5 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "100.1",
+      "translation": "This excellent dharma-śāstra was spoken by the Lord himself. Those twice-born who will uphold it shall have a supreme course in heaven.",
+      "words": [
+        {
+          "deva": "धर्मशास्त्रम्",
+          "gloss": "dharma-śāstra"
+        },
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "श्रेष्ठं",
+          "gloss": "excellent"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "देवेन",
+          "gloss": "by the god"
+        },
+        {
+          "deva": "भाषितम्",
+          "gloss": "spoken"
+        },
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "द्विजा",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "धारयिष्यन्ति",
+          "gloss": "will uphold"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "स्वर्गे",
+          "gloss": "in heaven"
+        },
+        {
+          "deva": "गतिः",
+          "gloss": "course"
+        },
+        {
+          "deva": "परा",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "१००.१",
+          "gloss": "100.1"
+        }
+      ]
+    },
+    {
+      "number": "100.2",
+      "translation": "This is purifying, auspicious, heavenly, and life-giving; it is knowledge itself, conferring fame and increasing wealth and good fortune.",
+      "words": [
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "पवित्रं",
+          "gloss": "purifying"
+        },
+        {
+          "deva": "मङ्गल्यं",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "स्वर्ग्यम्",
+          "gloss": "heavenly"
+        },
+        {
+          "deva": "आयुष्यम्",
+          "gloss": "promoting long life"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "यशस्यं",
+          "gloss": "conferring fame"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धनसौभाग्यवर्धनम्",
+          "gloss": "increasing wealth and good fortune"
+        },
+        {
+          "deva": "१००.२",
+          "gloss": "100.2"
+        }
+      ]
+    },
+    {
+      "number": "100.3",
+      "translation": "It is to be studied, retained, recited, and heard; and at śrāddhas it is always to be recited by men desiring prosperity.",
+      "words": [
+        {
+          "deva": "अध्येतव्यं",
+          "gloss": "to be studied"
+        },
+        {
+          "deva": "धारणीयं",
+          "gloss": "to be retained"
+        },
+        {
+          "deva": "श्राव्यं",
+          "gloss": "to be recited"
+        },
+        {
+          "deva": "श्रोतव्यम्",
+          "gloss": "to be heard"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "श्राद्धेषु",
+          "gloss": "at śrāddha rites"
+        },
+        {
+          "deva": "श्रावणीयं",
+          "gloss": "to be recited"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भूतिकामैर्",
+          "gloss": "by those desiring prosperity"
+        },
+        {
+          "deva": "नरैः",
+          "gloss": "by men"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "१००.३",
+          "gloss": "100.3"
+        }
+      ]
+    },
+    {
+      "number": "100.4",
+      "translation": "The man who, desiring prosperity, always recites this — this supreme secret has been declared to you, O Earth.",
+      "words": [
+        {
+          "deva": "य",
+          "gloss": "who"
+        },
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "पठते",
+          "gloss": "recites"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "constantly"
+        },
+        {
+          "deva": "भूतिकामो",
+          "gloss": "desiring prosperity"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "man"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "रहस्यं",
+          "gloss": "secret"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "कथितं",
+          "gloss": "declared"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धरे",
+          "gloss": "O Earth"
+        },
+        {
+          "deva": "तव",
+          "gloss": "to you"
+        },
+        {
+          "deva": "१००.४",
+          "gloss": "100.4"
+        }
+      ]
+    },
+    {
+      "number": "100.5",
+      "translation": "By me, well pleased, this supreme auspicious [scripture], conferring fame, destroying evil dreams, endowed with great merit, an abode of welfare, the eternal dharma-śāstra, has been [declared] for the welfare of the world.",
+      "words": [
+        {
+          "deva": "मया",
+          "gloss": "by me"
+        },
+        {
+          "deva": "प्रसन्नेन",
+          "gloss": "pleased"
+        },
+        {
+          "deva": "जगद्धितार्थं",
+          "gloss": "for the welfare of the world"
+        },
+        {
+          "deva": "सौभाग्यम्",
+          "gloss": "auspiciousness"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "यशस्यम्",
+          "gloss": "conferring fame"
+        },
+        {
+          "deva": "दुःस्वप्ननाशं",
+          "gloss": "destroying evil dreams"
+        },
+        {
+          "deva": "बहुपुण्ययुक्तं",
+          "gloss": "possessed of great merit"
+        },
+        {
+          "deva": "शिवालयं",
+          "gloss": "abode of welfare"
+        },
+        {
+          "deva": "शाश्वतधर्मशास्त्रम्",
+          "gloss": "eternal dharma-śāstra"
+        },
+        {
+          "deva": "१००.५",
+          "gloss": "100.5"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

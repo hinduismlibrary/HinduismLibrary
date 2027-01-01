@@ -1,0 +1,1369 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 30",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_30.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-030.txt",
+    "sha256": "75d2382d761fb275e005fa41a0397cdf329d44ec6489a5ce12e1dd27abbeacd6",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 30; direct mūla p/lg elements with IDs ViS_30.1–ViS_30.47 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "30.1",
+      "translation": "On the Śrāvaṇī or the Prauṣṭhapadī (full-moon day), having performed the upākarma of the Vedic hymns, one should study for four and a half months.",
+      "words": [
+        {
+          "deva": "श्रावण्यां",
+          "gloss": "on the Śrāvaṇī (full-moon day of Śrāvaṇa)"
+        },
+        {
+          "deva": "प्रौष्ठपद्यां",
+          "gloss": "on the Prauṣṭhapadī (full-moon day of Prauṣṭhapada)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "छन्दांस्य्",
+          "gloss": "the Vedic hymns (chandas)"
+        },
+        {
+          "deva": "उपाकृत्यार्धपञ्चमान्",
+          "gloss": "having performed upākarma, (for) four and a half"
+        },
+        {
+          "deva": "मासान्",
+          "gloss": "months"
+        },
+        {
+          "deva": "अधीयीत",
+          "gloss": "one should study"
+        },
+        {
+          "deva": "३०.१",
+          "gloss": "30.1"
+        }
+      ]
+    },
+    {
+      "number": "30.2",
+      "translation": "Then one should perform their utsarga outside (the village).",
+      "words": [
+        {
+          "deva": "ततस्",
+          "gloss": "then"
+        },
+        {
+          "deva": "तेषाम्",
+          "gloss": "of them (the hymns)"
+        },
+        {
+          "deva": "उत्सर्गं",
+          "gloss": "the utsarga (dismissal)"
+        },
+        {
+          "deva": "बहिः",
+          "gloss": "outside"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should perform"
+        },
+        {
+          "deva": "३०.२",
+          "gloss": "30.2"
+        }
+      ]
+    },
+    {
+      "number": "30.3",
+      "translation": "In the interval between the utsarjana and the upākarma, one should study the Vedāṅgas.",
+      "words": [
+        {
+          "deva": "उत्सर्जनोपाकर्मणोर्",
+          "gloss": "of the utsarjana and upākarma"
+        },
+        {
+          "deva": "मध्ये",
+          "gloss": "in the interval"
+        },
+        {
+          "deva": "वेदाङ्गाध्ययनं",
+          "gloss": "the study of the Vedāṅgas"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should perform"
+        },
+        {
+          "deva": "३०.३",
+          "gloss": "30.3"
+        }
+      ]
+    },
+    {
+      "number": "30.4",
+      "translation": "One should not study for a day and night on the fourteenth and eighth (lunar days).",
+      "words": [
+        {
+          "deva": "नाधीयीताहोरात्रं",
+          "gloss": "one should not study for a day and night"
+        },
+        {
+          "deva": "चतुर्दश्यष्टमीषु",
+          "gloss": "on the fourteenth and eighth (lunar days)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३०.४",
+          "gloss": "30.4"
+        }
+      ]
+    },
+    {
+      "number": "30.5",
+      "translation": "Nor during the interval between seasons, an eclipse (graha), or a birth-impurity (sūtaka).",
+      "words": [
+        {
+          "deva": "न+ऋत्वन्तरग्रहसूतके",
+          "gloss": "not during the interval of seasons, an eclipse (graha), or a birth-impurity (sūtaka) (uncertain)"
+        },
+        {
+          "deva": "३०.५",
+          "gloss": "30.5"
+        }
+      ]
+    },
+    {
+      "number": "30.6",
+      "translation": "Not at the Indra procession (indraprayāṇa).",
+      "words": [
+        {
+          "deva": "नेन्द्रप्रयाणे",
+          "gloss": "not at the Indra procession (indraprayāṇa)"
+        },
+        {
+          "deva": "३०.६",
+          "gloss": "30.6"
+        }
+      ]
+    },
+    {
+      "number": "30.7",
+      "translation": "Not when a fierce wind blows.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वाति",
+          "gloss": "blows"
+        },
+        {
+          "deva": "चण्डपवने",
+          "gloss": "when the fierce wind"
+        },
+        {
+          "deva": "३०.७",
+          "gloss": "30.7"
+        }
+      ]
+    },
+    {
+      "number": "30.8",
+      "translation": "Not during untimely rain, lightning, or thunder.",
+      "words": [
+        {
+          "deva": "नाकालवर्षविद्युत्स्तनितेषु",
+          "gloss": "not during untimely rain, lightning, or thunder"
+        },
+        {
+          "deva": "३०.८",
+          "gloss": "30.8"
+        }
+      ]
+    },
+    {
+      "number": "30.9",
+      "translation": "Not during earthquakes, meteor-falls, or fiery burning of the quarters.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भूकंपोल्कापातदिग्दाहेषु",
+          "gloss": "during earthquakes, meteor-falls, or conflagrations of the quarters"
+        },
+        {
+          "deva": "३०.९",
+          "gloss": "30.9"
+        }
+      ]
+    },
+    {
+      "number": "30.10",
+      "translation": "Not in a village that has a corpse within it.",
+      "words": [
+        {
+          "deva": "नान्तःशवे",
+          "gloss": "not in (a village) with a corpse inside"
+        },
+        {
+          "deva": "ग्रामे",
+          "gloss": "in a village"
+        },
+        {
+          "deva": "३०.१०",
+          "gloss": "30.10"
+        }
+      ]
+    },
+    {
+      "number": "30.11",
+      "translation": "Not at an assembly of śāstras (learned men).",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शास्त्रसंपाते",
+          "gloss": "at an assemblage of śāstras (learned men)"
+        },
+        {
+          "deva": "३०.११",
+          "gloss": "30.11"
+        }
+      ]
+    },
+    {
+      "number": "30.12",
+      "translation": "Not during the cries of dogs, jackals, and donkeys.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "श्वसृगालगर्दभनिर्ह्रादेषु",
+          "gloss": "during the cries of dogs, jackals, and donkeys"
+        },
+        {
+          "deva": "३०.१२",
+          "gloss": "30.12"
+        }
+      ]
+    },
+    {
+      "number": "30.13",
+      "translation": "Not at the sound of musical instruments.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वादित्रशब्दे",
+          "gloss": "at the sound of musical instruments"
+        },
+        {
+          "deva": "३०.१३",
+          "gloss": "30.13"
+        }
+      ]
+    },
+    {
+      "number": "30.14",
+      "translation": "Not near a Śūdra or a fallen one (patita).",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शूद्रपतितयोः",
+          "gloss": "of a Śūdra and a fallen one (patita)"
+        },
+        {
+          "deva": "समीपे",
+          "gloss": "in the vicinity"
+        },
+        {
+          "deva": "३०.१४",
+          "gloss": "30.14"
+        }
+      ]
+    },
+    {
+      "number": "30.15",
+      "translation": "Not in temples, cremation grounds, crossroads, or streets.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "देवतायतनश्मशानचतुष्पथरथ्यासु",
+          "gloss": "in temples, cremation grounds, crossroads, or streets"
+        },
+        {
+          "deva": "३०.१५",
+          "gloss": "30.15"
+        }
+      ]
+    },
+    {
+      "number": "30.16",
+      "translation": "Not at the edge of water.",
+      "words": [
+        {
+          "deva": "नोदकान्तः",
+          "gloss": "not at the edge of water"
+        },
+        {
+          "deva": "३०.१६",
+          "gloss": "30.16"
+        }
+      ]
+    },
+    {
+      "number": "30.17",
+      "translation": "Not with one's foot placed on a seat (pīṭha).",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पीठोपहितपादः",
+          "gloss": "with the foot placed on a seat"
+        },
+        {
+          "deva": "३०.१७",
+          "gloss": "30.17"
+        }
+      ]
+    },
+    {
+      "number": "30.18",
+      "translation": "Not in elephant-, horse-, camel-, boat-, or ox-conveyances.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हस्त्यश्वोष्ट्रनौगोयानेषु",
+          "gloss": "in conveyances (yāna) (using) elephants, horses, camels, boats, or oxen"
+        },
+        {
+          "deva": "३०.१८",
+          "gloss": "30.18"
+        }
+      ]
+    },
+    {
+      "number": "30.19",
+      "translation": "Not one who has vomited.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वान्तः",
+          "gloss": "one who has vomited"
+        },
+        {
+          "deva": "३०.१९",
+          "gloss": "30.19"
+        }
+      ]
+    },
+    {
+      "number": "30.20",
+      "translation": "Not one who has purged.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विरिक्तः",
+          "gloss": "one who has purged"
+        },
+        {
+          "deva": "३०.२०",
+          "gloss": "30.20"
+        }
+      ]
+    },
+    {
+      "number": "30.21",
+      "translation": "Not one suffering from indigestion.",
+      "words": [
+        {
+          "deva": "नाजीर्णी",
+          "gloss": "not one suffering from indigestion"
+        },
+        {
+          "deva": "३०.२१",
+          "gloss": "30.21"
+        }
+      ]
+    },
+    {
+      "number": "30.22",
+      "translation": "Not at the intrusion of a five-nailed animal.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पञ्चनखान्तरागमने",
+          "gloss": "at the intrusion of a five-nailed animal"
+        },
+        {
+          "deva": "३०.२२",
+          "gloss": "30.22"
+        }
+      ]
+    },
+    {
+      "number": "30.23",
+      "translation": "Not during a calamity affecting the king, a śrotriya, cattle, or Brahmins.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "राजश्रोत्रियगोब्राह्मणव्यसने",
+          "gloss": "during a calamity affecting the king, a śrotriya, cattle, or Brahmins"
+        },
+        {
+          "deva": "३०.२३",
+          "gloss": "30.23"
+        }
+      ]
+    },
+    {
+      "number": "30.24",
+      "translation": "Not at the upākarma.",
+      "words": [
+        {
+          "deva": "नोपाकर्मणि",
+          "gloss": "not at the upākarma"
+        },
+        {
+          "deva": "३०.२४",
+          "gloss": "30.24"
+        }
+      ]
+    },
+    {
+      "number": "30.25",
+      "translation": "Not at the utsarga.",
+      "words": [
+        {
+          "deva": "नोत्सर्गे",
+          "gloss": "not at the utsarga"
+        },
+        {
+          "deva": "३०.२५",
+          "gloss": "30.25"
+        }
+      ]
+    },
+    {
+      "number": "30.26",
+      "translation": "When the sound of Sāman arises, the Ṛg and Yajus (are) not (to be studied).",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सामध्वनाव्",
+          "gloss": "when the sound of Sāman (is heard)"
+        },
+        {
+          "deva": "ऋग्यजुषी",
+          "gloss": "the Ṛg and Yajus (Vedas)"
+        },
+        {
+          "deva": "३०.२६",
+          "gloss": "30.26"
+        }
+      ]
+    },
+    {
+      "number": "30.27",
+      "translation": "Having studied in the latter part of the night, one should not lie down.",
+      "words": [
+        {
+          "deva": "नापररात्रम्",
+          "gloss": "not (to lie down) in the latter part of the night"
+        },
+        {
+          "deva": "अधीत्य",
+          "gloss": "having studied"
+        },
+        {
+          "deva": "शयीत",
+          "gloss": "one should lie down"
+        },
+        {
+          "deva": "३०.२७",
+          "gloss": "30.27"
+        }
+      ]
+    },
+    {
+      "number": "30.28",
+      "translation": "Even if eager, one should avoid study on the forbidden days (anadhyāya).",
+      "words": [
+        {
+          "deva": "अभियुक्तो",
+          "gloss": "eager (engaged)"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "even"
+        },
+        {
+          "deva": "अनध्यायेष्व्",
+          "gloss": "on the forbidden-study days"
+        },
+        {
+          "deva": "अध्ययनं",
+          "gloss": "study"
+        },
+        {
+          "deva": "परिहरेत्",
+          "gloss": "one should avoid"
+        },
+        {
+          "deva": "३०.२८",
+          "gloss": "30.28"
+        }
+      ]
+    },
+    {
+      "number": "30.29",
+      "translation": "Since what is studied on a forbidden day is not productive of fruit here or in the next world.",
+      "words": [
+        {
+          "deva": "यस्माद्",
+          "gloss": "since"
+        },
+        {
+          "deva": "अनध्यायाधीतं",
+          "gloss": "what is studied on a forbidden day"
+        },
+        {
+          "deva": "नेहामुत्र",
+          "gloss": "not here or in the other world"
+        },
+        {
+          "deva": "फलप्रदम्",
+          "gloss": "fruit-producing"
+        },
+        {
+          "deva": "३०.२९",
+          "gloss": "30.29"
+        }
+      ]
+    },
+    {
+      "number": "30.30",
+      "translation": "By that study there is loss of lifespan for the teacher and the pupil.",
+      "words": [
+        {
+          "deva": "तदध्ययनेनायुषः",
+          "gloss": "by that study, of lifespan"
+        },
+        {
+          "deva": "क्षयो",
+          "gloss": "loss"
+        },
+        {
+          "deva": "गुरुशिष्ययोश्",
+          "gloss": "of the teacher and pupil"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३०.३०",
+          "gloss": "30.30"
+        }
+      ]
+    },
+    {
+      "number": "30.31",
+      "translation": "Therefore, a teacher desirous of the world of Brahman should, excluding the forbidden days, sow knowledge in the fields of good pupils.",
+      "words": [
+        {
+          "deva": "तस्माद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "अनध्यायवर्जं",
+          "gloss": "excluding the forbidden days"
+        },
+        {
+          "deva": "गुरुणा",
+          "gloss": "by the teacher"
+        },
+        {
+          "deva": "ब्रह्मलोककामेन",
+          "gloss": "by one desiring the world of Brahman"
+        },
+        {
+          "deva": "विद्या",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "सत्शिष्यक्षेत्रेषु",
+          "gloss": "in fields (that are) good pupils"
+        },
+        {
+          "deva": "वप्तव्या",
+          "gloss": "is to be sown"
+        },
+        {
+          "deva": "३०.३१",
+          "gloss": "30.31"
+        }
+      ]
+    },
+    {
+      "number": "30.32",
+      "translation": "The pupil should take hold of the teacher's feet at the beginning and at the end of the study of Brahman (the Veda).",
+      "words": [
+        {
+          "deva": "शिष्येण",
+          "gloss": "by the pupil"
+        },
+        {
+          "deva": "ब्रह्मारम्भावसानयोर्",
+          "gloss": "at the beginning and end of (the recitation of) Brahman (the Veda)"
+        },
+        {
+          "deva": "गुरोः",
+          "gloss": "of the teacher"
+        },
+        {
+          "deva": "पादोपसंग्रहणं",
+          "gloss": "the taking of the feet"
+        },
+        {
+          "deva": "कार्यम्",
+          "gloss": "is to be done"
+        },
+        {
+          "deva": "३०.३२",
+          "gloss": "30.32"
+        }
+      ]
+    },
+    {
+      "number": "30.33",
+      "translation": "And the Praṇava (Oṃ) is to be uttered.",
+      "words": [
+        {
+          "deva": "प्रणवश्",
+          "gloss": "the Praṇava (Oṃ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "व्याहर्तव्यः",
+          "gloss": "is to be uttered"
+        },
+        {
+          "deva": "३०.३३",
+          "gloss": "30.33"
+        }
+      ]
+    },
+    {
+      "number": "30.34",
+      "translation": "And whatever Ṛc verses he studies therein, by that ghee of his the ancestors become satisfied.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "therein"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "ऋचो",
+          "gloss": "Ṛc verses"
+        },
+        {
+          "deva": "ऽधीते",
+          "gloss": "he studies"
+        },
+        {
+          "deva": "तेनास्याज्येन",
+          "gloss": "by that ghee of his"
+        },
+        {
+          "deva": "पितॄणां",
+          "gloss": "of the ancestors"
+        },
+        {
+          "deva": "तृप्तिर्",
+          "gloss": "satisfaction"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "३०.३४",
+          "gloss": "30.34"
+        }
+      ]
+    },
+    {
+      "number": "30.35",
+      "translation": "Whatever Yajus verses (he studies), by that honey (they are satisfied).",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "यजूंषि",
+          "gloss": "Yajus verses"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "मधुना",
+          "gloss": "honey"
+        },
+        {
+          "deva": "३०.३५",
+          "gloss": "30.35"
+        }
+      ]
+    },
+    {
+      "number": "30.36",
+      "translation": "Whatever Sāman verses (he studies), by that milk (they are satisfied).",
+      "words": [
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "सामानि",
+          "gloss": "Sāman verses"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "milk"
+        },
+        {
+          "deva": "३०.३६",
+          "gloss": "30.36"
+        }
+      ]
+    },
+    {
+      "number": "30.37",
+      "translation": "Whatever Ātharvaṇa (hymns he studies), by that meat (they are satisfied).",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "आथर्वणं",
+          "gloss": "the Ātharvaṇa (Atharva Veda)"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "मांसेन",
+          "gloss": "meat"
+        },
+        {
+          "deva": "३०.३७",
+          "gloss": "30.37"
+        }
+      ]
+    },
+    {
+      "number": "30.38",
+      "translation": "Whatever Purāṇas, Itihāsa, Vedāṅgas, and Dharmaśāstras he studies, by that food of his (they are satisfied).",
+      "words": [
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "पुराणेतिहासवेदाङ्गधर्मशास्त्राण्य्",
+          "gloss": "the Purāṇas, Itihāsa, Vedāṅgas, and Dharmaśāstras"
+        },
+        {
+          "deva": "अधीते",
+          "gloss": "he studies"
+        },
+        {
+          "deva": "तेनास्यान्नेन",
+          "gloss": "by that food of his"
+        },
+        {
+          "deva": "३०.३८",
+          "gloss": "30.38"
+        }
+      ]
+    },
+    {
+      "number": "30.39",
+      "translation": "And he who, having acquired knowledge, lives by it in this world — that does not become productive of fruit for him in the next world.",
+      "words": [
+        {
+          "deva": "यश्",
+          "gloss": "who"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विद्याम्",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "आसाद्यास्मिन्",
+          "gloss": "having acquired, in this"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "world"
+        },
+        {
+          "deva": "तया",
+          "gloss": "by it"
+        },
+        {
+          "deva": "जीवेत्",
+          "gloss": "he lives"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सा",
+          "gloss": "that"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "for him"
+        },
+        {
+          "deva": "परलोके",
+          "gloss": "in the next world"
+        },
+        {
+          "deva": "फलप्रदा",
+          "gloss": "fruit-giving"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "३०.३९",
+          "gloss": "30.39"
+        }
+      ]
+    },
+    {
+      "number": "30.40",
+      "translation": "And he who by his knowledge destroys the fame of others.",
+      "words": [
+        {
+          "deva": "यश्",
+          "gloss": "who"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विद्यया",
+          "gloss": "by knowledge"
+        },
+        {
+          "deva": "यशः",
+          "gloss": "fame"
+        },
+        {
+          "deva": "परेषां",
+          "gloss": "of others"
+        },
+        {
+          "deva": "हन्ति",
+          "gloss": "destroys"
+        },
+        {
+          "deva": "३०.४०",
+          "gloss": "30.40"
+        }
+      ]
+    },
+    {
+      "number": "30.41",
+      "translation": "And without permission, one should not take knowledge from others who are studying.",
+      "words": [
+        {
+          "deva": "अननुज्ञातश्",
+          "gloss": "not permitted"
+        },
+        {
+          "deva": "चान्यस्माद्",
+          "gloss": "and"
+        },
+        {
+          "deva": "अधीयानान्",
+          "gloss": "from another"
+        },
+        {
+          "deva": "न",
+          "gloss": "those studying (uncertain)"
+        },
+        {
+          "deva": "विद्याम्",
+          "gloss": "not"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "३०.४१",
+          "gloss": "30.41"
+        }
+      ]
+    },
+    {
+      "number": "30.42",
+      "translation": "That taking is for him theft of Brahman (brahmastema) and leads to hell.",
+      "words": [
+        {
+          "deva": "तदादानम्",
+          "gloss": "that taking"
+        },
+        {
+          "deva": "अस्य",
+          "gloss": "for him"
+        },
+        {
+          "deva": "ब्रह्मस्तेयं",
+          "gloss": "theft of Brahman (brahmastema)"
+        },
+        {
+          "deva": "नरकाय",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "३०.४२",
+          "gloss": "30.42"
+        }
+      ]
+    },
+    {
+      "number": "30.43",
+      "translation": "One should take knowledge that is worldly, Vedic, or spiritual from wherever (one may get it), but one should never be hostile toward that (teacher).",
+      "words": [
+        {
+          "deva": "लौकिकं",
+          "gloss": "worldly"
+        },
+        {
+          "deva": "वैदिकं",
+          "gloss": "Vedic"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or also"
+        },
+        {
+          "deva": "तथाध्यात्मिकम्",
+          "gloss": "as well as spiritual"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "आददीत",
+          "gloss": "one should take"
+        },
+        {
+          "deva": "यतो",
+          "gloss": "from wherever"
+        },
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तं",
+          "gloss": "toward him"
+        },
+        {
+          "deva": "द्रुह्येत्",
+          "gloss": "should be hostile"
+        },
+        {
+          "deva": "कदाचन",
+          "gloss": "ever"
+        },
+        {
+          "deva": "३०.४३",
+          "gloss": "30.43"
+        }
+      ]
+    },
+    {
+      "number": "30.44",
+      "translation": "Of the begetter and the giver of Brahman, the giver of Brahman is the greater father; for a Brahmin's Brahman-birth is eternal both after death and here.",
+      "words": [
+        {
+          "deva": "उत्पादकब्रह्मदात्रोर्",
+          "gloss": "of the begetter and the giver of Brahman"
+        },
+        {
+          "deva": "गरीयान्",
+          "gloss": "greater"
+        },
+        {
+          "deva": "ब्रह्मदः",
+          "gloss": "the giver of Brahman"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "the father"
+        },
+        {
+          "deva": "ब्रह्मजन्म",
+          "gloss": "Brahman-birth"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "विप्रस्य",
+          "gloss": "of the Brahmin"
+        },
+        {
+          "deva": "प्रेत्य",
+          "gloss": "after death"
+        },
+        {
+          "deva": "चेह",
+          "gloss": "and here"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शाश्वतम्",
+          "gloss": "eternal"
+        },
+        {
+          "deva": "३०.४४",
+          "gloss": "30.44"
+        }
+      ]
+    },
+    {
+      "number": "30.45",
+      "translation": "When mother and father mutually beget him for (their) desires, one should know that as mere coming-into-being, since he is born here from the womb.",
+      "words": [
+        {
+          "deva": "कामान्",
+          "gloss": "for desires (uncertain)"
+        },
+        {
+          "deva": "माता",
+          "gloss": "mother"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "चैनं",
+          "gloss": "and him"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "when"
+        },
+        {
+          "deva": "उत्पादयतो",
+          "gloss": "the two beget"
+        },
+        {
+          "deva": "मिथः",
+          "gloss": "mutually"
+        },
+        {
+          "deva": "संभूतिं",
+          "gloss": "coming-into-being (saṃbhūti)"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "तां",
+          "gloss": "that"
+        },
+        {
+          "deva": "विद्याद्",
+          "gloss": "one should know"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "since"
+        },
+        {
+          "deva": "योनाव्",
+          "gloss": "in the womb"
+        },
+        {
+          "deva": "इह",
+          "gloss": "here"
+        },
+        {
+          "deva": "जायते",
+          "gloss": "he is born"
+        },
+        {
+          "deva": "३०.४५",
+          "gloss": "30.45"
+        }
+      ]
+    },
+    {
+      "number": "30.46",
+      "translation": "But the birth that his teacher, a master of the Veda, duly produces for him through the Sāvitrī — that is true, that is free from old age and death.",
+      "words": [
+        {
+          "deva": "आचार्यस्",
+          "gloss": "the teacher"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "यां",
+          "gloss": "which"
+        },
+        {
+          "deva": "जातिं",
+          "gloss": "birth"
+        },
+        {
+          "deva": "विधिवद्",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "वेदपारगः",
+          "gloss": "a master of the Veda"
+        },
+        {
+          "deva": "उत्पादयति",
+          "gloss": "produces"
+        },
+        {
+          "deva": "सावित्र्या",
+          "gloss": "by the Sāvitrī (mantra)"
+        },
+        {
+          "deva": "सा",
+          "gloss": "that"
+        },
+        {
+          "deva": "सत्या",
+          "gloss": "true"
+        },
+        {
+          "deva": "साजरामरा",
+          "gloss": "free from old age and death (sā ajarāmarā)"
+        },
+        {
+          "deva": "३०.४६",
+          "gloss": "30.46"
+        }
+      ]
+    },
+    {
+      "number": "30.47",
+      "translation": "He who fills the ears with truth, causing no pain, imparting immortality — him one should regard as father and mother; one should not be hostile toward him, knowing what he has done.",
+      "words": [
+        {
+          "deva": "य",
+          "gloss": "who"
+        },
+        {
+          "deva": "आवृणोत्य्",
+          "gloss": "fills (covers)"
+        },
+        {
+          "deva": "अवितथेन",
+          "gloss": "with truth (not falsehood)"
+        },
+        {
+          "deva": "कर्णाव्",
+          "gloss": "the ears"
+        },
+        {
+          "deva": "अदुःखं",
+          "gloss": "without pain"
+        },
+        {
+          "deva": "कुर्वन्न्",
+          "gloss": "causing"
+        },
+        {
+          "deva": "अमृतं",
+          "gloss": "immortality"
+        },
+        {
+          "deva": "संप्रयच्छन्",
+          "gloss": "imparting"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "मन्येत",
+          "gloss": "one should regard"
+        },
+        {
+          "deva": "पितरं",
+          "gloss": "father"
+        },
+        {
+          "deva": "मातरं",
+          "gloss": "mother"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तस्मै",
+          "gloss": "toward him"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "द्रुह्येत्",
+          "gloss": "should be hostile"
+        },
+        {
+          "deva": "कृतम्",
+          "gloss": "what has been done"
+        },
+        {
+          "deva": "अस्य",
+          "gloss": "by him"
+        },
+        {
+          "deva": "जानन्",
+          "gloss": "knowing"
+        },
+        {
+          "deva": "३०.४७",
+          "gloss": "30.47"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "30.5",
+      "reading": "न+ऋत्वन्तरग्रहसूतके",
+      "note": "The printed token contains a literal '+' and fuses na with the compound; ṛtv-antara is taken as the interval between seasons, with graha as eclipse and sūtaka as birth-impurity."
+    },
+    {
+      "unit": "30.41",
+      "reading": "अन्यस्माद् अधीयानान्",
+      "note": "adhīyānān is accusative plural ('those studying') while anyasmāt is singular/ablative; glossed loosely as 'from others who are studying'."
+    },
+    {
+      "unit": "30.45",
+      "reading": "कामान्",
+      "note": "The printed accusative plural kāmān is taken adverbially as 'for/out of desires'; the parallel sense might suggest kāmāt ('from desire'), and the form is irregular."
+    }
+  ]
+}

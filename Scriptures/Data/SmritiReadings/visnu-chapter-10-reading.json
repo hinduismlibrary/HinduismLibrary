@@ -1,0 +1,547 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 10",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_10.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-010.txt",
+    "sha256": "ee2e64193cd9f5d9c1b840946fc8908dd20fc0fa298e34eb961fd72d44e8be5e",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 10; direct mūla p/lg elements with IDs ViS_10.1–ViS_10.13 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "10.1",
+      "translation": "Now, the balance [ordeal].",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "धटः",
+          "gloss": "the balance (ordeal)"
+        },
+        {
+          "deva": "१०.१",
+          "gloss": "10.1"
+        }
+      ]
+    },
+    {
+      "number": "10.2",
+      "translation": "It is four cubits high and two cubits in extent.",
+      "words": [
+        {
+          "deva": "चतुर्हस्तोच्छ्रितो",
+          "gloss": "four cubits high/raised"
+        },
+        {
+          "deva": "द्विहस्तायतः",
+          "gloss": "two cubits in extent"
+        },
+        {
+          "deva": "१०.२",
+          "gloss": "10.2"
+        }
+      ]
+    },
+    {
+      "number": "10.3",
+      "translation": "There, a balance made of sāra wood, five cubits in extent, with a pan on either side.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there/in it"
+        },
+        {
+          "deva": "सारवृक्षोद्भवा",
+          "gloss": "made of sāra wood (a strong tree; species uncertain)"
+        },
+        {
+          "deva": "पञ्चहस्तायतोभयतःशिक्या",
+          "gloss": "five cubits in extent, with a pan on both sides"
+        },
+        {
+          "deva": "तुला",
+          "gloss": "the balance"
+        },
+        {
+          "deva": "१०.३",
+          "gloss": "10.3"
+        }
+      ]
+    },
+    {
+      "number": "10.4",
+      "translation": "And one of the goldsmiths or bronzesmiths should hold it.",
+      "words": [
+        {
+          "deva": "तां",
+          "gloss": "it"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुवर्णकारकांस्यकाराणाम्",
+          "gloss": "of goldsmiths and bronzesmiths"
+        },
+        {
+          "deva": "अन्यतमो",
+          "gloss": "one of them"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "should hold/bear"
+        },
+        {
+          "deva": "१०.४",
+          "gloss": "10.4"
+        }
+      ]
+    },
+    {
+      "number": "10.5",
+      "translation": "There he should place in one pan the man undergoing the ordeal, and in the second a counterweight—stone or the like.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "चैकस्मिन्",
+          "gloss": "and in one (ca + ekasmin)"
+        },
+        {
+          "deva": "शिक्ये",
+          "gloss": "pan"
+        },
+        {
+          "deva": "पुरुषं",
+          "gloss": "the man"
+        },
+        {
+          "deva": "दिव्यकारिणम्",
+          "gloss": "undergoing the ordeal (divyakārin)"
+        },
+        {
+          "deva": "आरोपयेत्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "द्वितीये",
+          "gloss": "in the second"
+        },
+        {
+          "deva": "प्रतिमानं",
+          "gloss": "the counterweight/equal weight"
+        },
+        {
+          "deva": "शिलादि",
+          "gloss": "stone etc."
+        },
+        {
+          "deva": "१०.५",
+          "gloss": "10.5"
+        }
+      ]
+    },
+    {
+      "number": "10.6",
+      "translation": "Having made the counterweight and the man equal in weight and well-marked, he should lower the man.",
+      "words": [
+        {
+          "deva": "प्रतिमानपुरुषौ",
+          "gloss": "the counterweight and the man"
+        },
+        {
+          "deva": "समधृतौ",
+          "gloss": "equal in weight"
+        },
+        {
+          "deva": "सुचिह्नितौ",
+          "gloss": "well-marked"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "पुरुषम्",
+          "gloss": "the man"
+        },
+        {
+          "deva": "अवतारयेत्",
+          "gloss": "he should take down/lower"
+        },
+        {
+          "deva": "१०.६",
+          "gloss": "10.6"
+        }
+      ]
+    },
+    {
+      "number": "10.7",
+      "translation": "And he should take up the balance according to the agreement.",
+      "words": [
+        {
+          "deva": "धटं",
+          "gloss": "the balance"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "समयेन",
+          "gloss": "according to the agreement/condition"
+        },
+        {
+          "deva": "गृह्णीयात्",
+          "gloss": "he should take"
+        },
+        {
+          "deva": "१०.७",
+          "gloss": "10.7"
+        }
+      ]
+    },
+    {
+      "number": "10.8",
+      "translation": "And the balance-holder [too].",
+      "words": [
+        {
+          "deva": "तुलाधारं",
+          "gloss": "the balance-holder"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१०.८",
+          "gloss": "10.8"
+        }
+      ]
+    },
+    {
+      "number": "10.9",
+      "translation": "The worlds declared for the killers of Brahmins, and the worlds of false witnesses—those are the worlds of the balance-holder who holds the balance falsely.",
+      "words": [
+        {
+          "deva": "ब्रह्मघ्नां",
+          "gloss": "of the killers of Brahmins (brahmaghna)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "which"
+        },
+        {
+          "deva": "स्मृता",
+          "gloss": "declared/remembered"
+        },
+        {
+          "deva": "लोका",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "ये",
+          "gloss": "which"
+        },
+        {
+          "deva": "लोकाः",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "कूटसाक्षिणाम्",
+          "gloss": "of false witnesses"
+        },
+        {
+          "deva": "तुलाधारस्य",
+          "gloss": "of the balance-holder"
+        },
+        {
+          "deva": "ते",
+          "gloss": "those"
+        },
+        {
+          "deva": "लोकास्",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "तुलां",
+          "gloss": "the balance"
+        },
+        {
+          "deva": "धारयतो",
+          "gloss": "of one holding/bearing"
+        },
+        {
+          "deva": "मृषा",
+          "gloss": "falsely"
+        },
+        {
+          "deva": "१०.९",
+          "gloss": "10.9"
+        }
+      ]
+    },
+    {
+      "number": "10.10",
+      "translation": "By words synonymous with dharma you are called 'dhata'; you alone, O dhata, know those things which humans do not know.",
+      "words": [
+        {
+          "deva": "धर्मपर्यायवचनैर्",
+          "gloss": "by words synonymous with dharma"
+        },
+        {
+          "deva": "धट",
+          "gloss": "O balance (dhaṭa)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (iti)"
+        },
+        {
+          "deva": "अभिधीयसे",
+          "gloss": "you are called"
+        },
+        {
+          "deva": "त्वम्",
+          "gloss": "you"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone/indeed"
+        },
+        {
+          "deva": "धट",
+          "gloss": "O balance"
+        },
+        {
+          "deva": "जानीषे",
+          "gloss": "know"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विदुर्",
+          "gloss": "they know"
+        },
+        {
+          "deva": "यानि",
+          "gloss": "which"
+        },
+        {
+          "deva": "मानुषाः",
+          "gloss": "humans"
+        },
+        {
+          "deva": "१०.१०",
+          "gloss": "10.10"
+        }
+      ]
+    },
+    {
+      "number": "10.11",
+      "translation": "This man charged in a legal proceeding is being weighed on you; therefore you ought to protect him from this doubt according to dharma.",
+      "words": [
+        {
+          "deva": "व्यवहाराभिशस्तो",
+          "gloss": "charged in a legal proceeding"
+        },
+        {
+          "deva": "ऽयं",
+          "gloss": "this"
+        },
+        {
+          "deva": "मानुषस्",
+          "gloss": "man"
+        },
+        {
+          "deva": "तोल्यते",
+          "gloss": "is being weighed"
+        },
+        {
+          "deva": "त्वयि",
+          "gloss": "on/in you"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "therefore (tad)"
+        },
+        {
+          "deva": "एनं",
+          "gloss": "him"
+        },
+        {
+          "deva": "संशयाद्",
+          "gloss": "from doubt"
+        },
+        {
+          "deva": "अस्माद्",
+          "gloss": "from this"
+        },
+        {
+          "deva": "धर्मतस्",
+          "gloss": "according to dharma"
+        },
+        {
+          "deva": "त्रातुम्",
+          "gloss": "to protect/save"
+        },
+        {
+          "deva": "अर्हसि",
+          "gloss": "you ought"
+        },
+        {
+          "deva": "१०.११",
+          "gloss": "10.11"
+        }
+      ]
+    },
+    {
+      "number": "10.12",
+      "translation": "Then he should place that man again in the pan; if, when weighed, he increases [in weight], then he is purified according to dharma.",
+      "words": [
+        {
+          "deva": "ततस्",
+          "gloss": "then"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but/and (tu)"
+        },
+        {
+          "deva": "आरोपयेच्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "छिक्ये",
+          "gloss": "in the pan"
+        },
+        {
+          "deva": "भूय",
+          "gloss": "again"
+        },
+        {
+          "deva": "एवाथ",
+          "gloss": "indeed then (eva + atha)"
+        },
+        {
+          "deva": "तं",
+          "gloss": "that"
+        },
+        {
+          "deva": "नरम्",
+          "gloss": "man"
+        },
+        {
+          "deva": "तुलितो",
+          "gloss": "when weighed"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "वर्धेत",
+          "gloss": "he should increase/become heavier"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "शुद्धः",
+          "gloss": "purified"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "धर्मतः",
+          "gloss": "according to dharma"
+        },
+        {
+          "deva": "१०.१२",
+          "gloss": "10.12"
+        }
+      ]
+    },
+    {
+      "number": "10.13",
+      "translation": "And in case of the pan breaking or the axle breaking, he should place the man [in it] again; thus knowledge becomes free from doubt, since a decision arises.",
+      "words": [
+        {
+          "deva": "शिक्यच्छेदाक्षभङ्गेषु",
+          "gloss": "when the pan breaks or the axle breaks"
+        },
+        {
+          "deva": "भूयस्",
+          "gloss": "again"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but/and (tu)"
+        },
+        {
+          "deva": "आरोपयेन्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "नरम्",
+          "gloss": "the man"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "निःसंशयं",
+          "gloss": "free from doubt"
+        },
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "यतो",
+          "gloss": "since/whence"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "निर्णयः",
+          "gloss": "decision/determination"
+        },
+        {
+          "deva": "१०.१३",
+          "gloss": "10.13"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "10.3",
+      "reading": "सारवृक्षोद्भवा",
+      "note": "सारवृक्ष may denote a specific sāra tree (e.g. sal) or simply a strong/hard-wood tree; the exact species is uncertain."
+    }
+  ]
+}

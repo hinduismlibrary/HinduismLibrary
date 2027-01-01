@@ -1,0 +1,555 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 11",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_11.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-011.txt",
+    "sha256": "8fc31174a49a86a6572dfe8eda45230c1fc8adc2e9b6c9c80df00e1aef12d135",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 11; direct mūla p/lg elements with IDs ViS_11.1–ViS_11.12 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "11.1",
+      "translation": "Now, the fire [ordeal].",
+      "words": [
+        {
+          "deva": "अथाग्निः",
+          "gloss": "now, the fire (ordeal)"
+        },
+        {
+          "deva": "११.१",
+          "gloss": "11.1"
+        }
+      ]
+    },
+    {
+      "number": "11.2",
+      "translation": "He should make a set of seven circles with an interval of sixteen finger-widths between them.",
+      "words": [
+        {
+          "deva": "षोडशाङ्गुलं",
+          "gloss": "sixteen finger-widths"
+        },
+        {
+          "deva": "तावद्",
+          "gloss": "so much (i.e., of that measure)"
+        },
+        {
+          "deva": "अन्तरं",
+          "gloss": "interval"
+        },
+        {
+          "deva": "मण्डलसप्तकं",
+          "gloss": "set of seven circles"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "११.२",
+          "gloss": "11.2"
+        }
+      ]
+    },
+    {
+      "number": "11.3",
+      "translation": "Then, on the two hands of one facing east whose arms are extended, he should place seven aśvattha leaves.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "प्राङ्मुखस्य",
+          "gloss": "of one facing east"
+        },
+        {
+          "deva": "प्रसारितभुजद्वयस्य",
+          "gloss": "of one whose two arms are extended"
+        },
+        {
+          "deva": "सप्ताश्वत्थपत्राणि",
+          "gloss": "seven aśvattha leaves"
+        },
+        {
+          "deva": "करयोर्",
+          "gloss": "on the two hands"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "११.३",
+          "gloss": "11.3"
+        }
+      ]
+    },
+    {
+      "number": "11.4",
+      "translation": "And he should bind those [leaves], together with the two hands, with a thread.",
+      "words": [
+        {
+          "deva": "तानि",
+          "gloss": "those [leaves]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "करद्वयसहितानि",
+          "gloss": "together with the two hands"
+        },
+        {
+          "deva": "सूत्रेण",
+          "gloss": "with a thread"
+        },
+        {
+          "deva": "वेष्टयेत्",
+          "gloss": "he should bind/wrap"
+        },
+        {
+          "deva": "११.४",
+          "gloss": "11.4"
+        }
+      ]
+    },
+    {
+      "number": "11.5",
+      "translation": "Then he should place there a fire-colored, smooth iron ball weighing fifty palas.",
+      "words": [
+        {
+          "deva": "ततस्",
+          "gloss": "then"
+        },
+        {
+          "deva": "तत्राग्निवर्णं",
+          "gloss": "there, fire-colored (fused)"
+        },
+        {
+          "deva": "लोहपिण्डं",
+          "gloss": "iron ball"
+        },
+        {
+          "deva": "पञ्चाशत्पलिकं",
+          "gloss": "of fifty palas"
+        },
+        {
+          "deva": "समं",
+          "gloss": "smooth/even"
+        },
+        {
+          "deva": "न्यसेत्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "११.५",
+          "gloss": "11.5"
+        }
+      ]
+    },
+    {
+      "number": "11.6",
+      "translation": "Having taken it, he should walk over the circles, placing his feet [on them], neither too quickly nor too slowly.",
+      "words": [
+        {
+          "deva": "तम्",
+          "gloss": "it"
+        },
+        {
+          "deva": "आदाय",
+          "gloss": "having taken"
+        },
+        {
+          "deva": "नातिद्रुतं",
+          "gloss": "not too quickly"
+        },
+        {
+          "deva": "नातिविलम्बितं",
+          "gloss": "not too slowly"
+        },
+        {
+          "deva": "मण्डलेषु",
+          "gloss": "on the circles"
+        },
+        {
+          "deva": "पादन्यासं",
+          "gloss": "placing of the feet"
+        },
+        {
+          "deva": "कुर्वन्",
+          "gloss": "making/doing"
+        },
+        {
+          "deva": "व्रजेत्",
+          "gloss": "he should walk"
+        },
+        {
+          "deva": "११.६",
+          "gloss": "11.6"
+        }
+      ]
+    },
+    {
+      "number": "11.7",
+      "translation": "Then, having passed beyond the seventh circle, he should drop the iron ball on the ground.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "सप्तमं",
+          "gloss": "seventh"
+        },
+        {
+          "deva": "मण्डलम्",
+          "gloss": "circle"
+        },
+        {
+          "deva": "अतीत्य",
+          "gloss": "having passed beyond"
+        },
+        {
+          "deva": "भूमौ",
+          "gloss": "on the ground"
+        },
+        {
+          "deva": "लोहपिण्डं",
+          "gloss": "iron ball"
+        },
+        {
+          "deva": "जह्यात्",
+          "gloss": "he should drop/abandon"
+        },
+        {
+          "deva": "११.७",
+          "gloss": "11.7"
+        }
+      ]
+    },
+    {
+      "number": "11.8",
+      "translation": "Whoever is burnt anywhere on the hands, him he should declare impure; but the man who is not burnt at all should be pure.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "हस्तयोः",
+          "gloss": "on the two hands"
+        },
+        {
+          "deva": "क्वचिद्",
+          "gloss": "anywhere"
+        },
+        {
+          "deva": "दग्धस्",
+          "gloss": "burnt"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "अशुद्धं",
+          "gloss": "impure"
+        },
+        {
+          "deva": "विनिर्दिषेत्",
+          "gloss": "he should declare"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दग्धः",
+          "gloss": "burnt"
+        },
+        {
+          "deva": "सर्वथा",
+          "gloss": "at all"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "विशुद्धो",
+          "gloss": "pure"
+        },
+        {
+          "deva": "भवेन्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "man"
+        },
+        {
+          "deva": "११.८",
+          "gloss": "11.8"
+        }
+      ]
+    },
+    {
+      "number": "11.9",
+      "translation": "But whoever lets it fall from fear, or is not seen to be burnt, him one should make repeat the iron [ordeal], since the ordeal is not cleared.",
+      "words": [
+        {
+          "deva": "भयाद्",
+          "gloss": "from fear"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पातयेद्",
+          "gloss": "he should let fall"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "दग्धो",
+          "gloss": "burnt"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विभाव्यते",
+          "gloss": "is perceived/discerned"
+        },
+        {
+          "deva": "पुनस्",
+          "gloss": "again"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "हारयेल्",
+          "gloss": "one should cause to take/repeat"
+        },
+        {
+          "deva": "लोहं",
+          "gloss": "the iron [ordeal]"
+        },
+        {
+          "deva": "समयस्याविशोधनात्",
+          "gloss": "because of the non-clearing of the ordeal"
+        },
+        {
+          "deva": "११.९",
+          "gloss": "11.9"
+        }
+      ]
+    },
+    {
+      "number": "11.10",
+      "translation": "He should first inspect the hands of him who has rubbed barley; then, having consecrated [it] with a spell, he should place the iron ball on his two hands.",
+      "words": [
+        {
+          "deva": "करौ",
+          "gloss": "the two hands"
+        },
+        {
+          "deva": "विमृदितव्रीहेस्",
+          "gloss": "of him who has rubbed barley"
+        },
+        {
+          "deva": "तस्यादाव्",
+          "gloss": "his, at first (fused)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just (emphatic)"
+        },
+        {
+          "deva": "लक्षयेत्",
+          "gloss": "he should inspect/mark"
+        },
+        {
+          "deva": "अभिमन्त्र्यास्य",
+          "gloss": "having consecrated [it], on his (fused)"
+        },
+        {
+          "deva": "करयोर्",
+          "gloss": "on the two hands"
+        },
+        {
+          "deva": "लोहपिण्डं",
+          "gloss": "iron ball"
+        },
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "न्यसेत्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "११.१०",
+          "gloss": "11.10"
+        }
+      ]
+    },
+    {
+      "number": "11.11",
+      "translation": "O Agni, you move within all beings like a witness; O Agni, you alone know those things which humans do not know.",
+      "words": [
+        {
+          "deva": "त्वम्",
+          "gloss": "you"
+        },
+        {
+          "deva": "अग्ने",
+          "gloss": "O Agni"
+        },
+        {
+          "deva": "सर्वभूतानाम्",
+          "gloss": "of all beings"
+        },
+        {
+          "deva": "अन्तश्",
+          "gloss": "within"
+        },
+        {
+          "deva": "चरसि",
+          "gloss": "you move"
+        },
+        {
+          "deva": "साक्षिवत्",
+          "gloss": "like a witness"
+        },
+        {
+          "deva": "त्वम्",
+          "gloss": "you"
+        },
+        {
+          "deva": "एवाग्ने",
+          "gloss": "O Agni, indeed (fused)"
+        },
+        {
+          "deva": "विजानीषे",
+          "gloss": "you know/discern"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विदुर्",
+          "gloss": "they know"
+        },
+        {
+          "deva": "यानि",
+          "gloss": "which"
+        },
+        {
+          "deva": "मानवाः",
+          "gloss": "humans"
+        },
+        {
+          "deva": "११.११",
+          "gloss": "11.11"
+        }
+      ]
+    },
+    {
+      "number": "11.12",
+      "translation": "This man, accused in a legal proceeding, wishes purity; therefore you ought to rescue him from this doubt according to dharma.",
+      "words": [
+        {
+          "deva": "व्यवहाराभिशस्तो",
+          "gloss": "accused in a legal proceeding"
+        },
+        {
+          "deva": "ऽयं",
+          "gloss": "this"
+        },
+        {
+          "deva": "मानुषः",
+          "gloss": "man"
+        },
+        {
+          "deva": "शुद्धिम्",
+          "gloss": "purity"
+        },
+        {
+          "deva": "इच्छति",
+          "gloss": "wishes"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "एनं",
+          "gloss": "him"
+        },
+        {
+          "deva": "संशयाद्",
+          "gloss": "from doubt"
+        },
+        {
+          "deva": "अस्माद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "धर्मतस्",
+          "gloss": "according to dharma"
+        },
+        {
+          "deva": "त्रातुम्",
+          "gloss": "to rescue"
+        },
+        {
+          "deva": "अर्हसि",
+          "gloss": "you ought"
+        },
+        {
+          "deva": "११.१२",
+          "gloss": "11.12"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

@@ -1,0 +1,1112 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 63",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_63.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-063.txt",
+    "sha256": "29eeb0eb451878eb353b2e6da831cfc8d1bc313fbe3a2b4e50aabcd8e626c863",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 63; direct mūla p/lg elements with IDs ViS_63.1–ViS_63.50 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "63.1",
+      "translation": "Then, for the sake of yoga and kṣema, one should approach a lord.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "योगक्षेमार्थम्",
+          "gloss": "for the sake of yoga and kṣema (security and well-being)"
+        },
+        {
+          "deva": "ईश्वरम्",
+          "gloss": "a lord/ruler"
+        },
+        {
+          "deva": "अभिगच्छेत्",
+          "gloss": "one should approach"
+        },
+        {
+          "deva": "६३.१",
+          "gloss": "63.1"
+        }
+      ]
+    },
+    {
+      "number": "63.2",
+      "translation": "One should not set out on a journey alone.",
+      "words": [
+        {
+          "deva": "नैको",
+          "gloss": "not alone (fused न + एकः)"
+        },
+        {
+          "deva": "ऽध्वानं",
+          "gloss": "a road/journey"
+        },
+        {
+          "deva": "प्रपद्येत",
+          "gloss": "should set out on/undertake"
+        },
+        {
+          "deva": "६३.२",
+          "gloss": "63.2"
+        }
+      ]
+    },
+    {
+      "number": "63.3",
+      "translation": "Nor together with the unrighteous.",
+      "words": [
+        {
+          "deva": "नाधार्मिकैः",
+          "gloss": "not with the unrighteous (fused न + अधार्मिकैः)"
+        },
+        {
+          "deva": "सार्धम्",
+          "gloss": "together with"
+        },
+        {
+          "deva": "६३.३",
+          "gloss": "63.3"
+        }
+      ]
+    },
+    {
+      "number": "63.4",
+      "translation": "Nor with vṛṣalas.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वृषलैः",
+          "gloss": "with vṛṣalas (low-born/outcast men)"
+        },
+        {
+          "deva": "६३.४",
+          "gloss": "63.4"
+        }
+      ]
+    },
+    {
+      "number": "63.5",
+      "translation": "Nor with enemies.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "द्विषद्भिः",
+          "gloss": "with enemies/hostile persons"
+        },
+        {
+          "deva": "६३.५",
+          "gloss": "63.5"
+        }
+      ]
+    },
+    {
+      "number": "63.6",
+      "translation": "Nor too early at dawn.",
+      "words": [
+        {
+          "deva": "नातिप्रत्यूषसि",
+          "gloss": "not too early at dawn (fused न + अति-प्रत्यूषसि)"
+        },
+        {
+          "deva": "६३.६",
+          "gloss": "63.6"
+        }
+      ]
+    },
+    {
+      "number": "63.7",
+      "translation": "Nor too late in the evening.",
+      "words": [
+        {
+          "deva": "नातिसायम्",
+          "gloss": "not too late in the evening (fused न + अति-सायम्)"
+        },
+        {
+          "deva": "६३.७",
+          "gloss": "63.7"
+        }
+      ]
+    },
+    {
+      "number": "63.8",
+      "translation": "Nor at the twilights.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संध्ययोः",
+          "gloss": "at the two twilights"
+        },
+        {
+          "deva": "६३.८",
+          "gloss": "63.8"
+        }
+      ]
+    },
+    {
+      "number": "63.9",
+      "translation": "Nor at midday.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मध्याह्ने",
+          "gloss": "at midday"
+        },
+        {
+          "deva": "६३.९",
+          "gloss": "63.9"
+        }
+      ]
+    },
+    {
+      "number": "63.10",
+      "translation": "Nor [a journey] with drinking water close at hand.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संनिहितपानीयम्",
+          "gloss": "with drinking water nearby (uncertain)"
+        },
+        {
+          "deva": "६३.१०",
+          "gloss": "63.10"
+        }
+      ]
+    },
+    {
+      "number": "63.11",
+      "translation": "Nor too hurriedly.",
+      "words": [
+        {
+          "deva": "नातितूर्णम्",
+          "gloss": "not too hurriedly (fused न + अति-तूर्णम्)"
+        },
+        {
+          "deva": "६३.११",
+          "gloss": "63.11"
+        }
+      ]
+    },
+    {
+      "number": "63.12",
+      "translation": "Nor constantly with vehicles carrying children, the sick, or the afflicted.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सततं",
+          "gloss": "constantly/always"
+        },
+        {
+          "deva": "बालव्याधितार्तैर्",
+          "gloss": "with children, the sick, and the afflicted (uncertain; or young, sick, or injured animals)"
+        },
+        {
+          "deva": "वाहनैः",
+          "gloss": "with vehicles/mounts"
+        },
+        {
+          "deva": "६३.१२",
+          "gloss": "63.12"
+        }
+      ]
+    },
+    {
+      "number": "63.13",
+      "translation": "Nor with those deficient in limbs.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हीनाङ्गैः",
+          "gloss": "with those deficient in limbs (crippled)"
+        },
+        {
+          "deva": "६३.१३",
+          "gloss": "63.13"
+        }
+      ]
+    },
+    {
+      "number": "63.14",
+      "translation": "Nor with the wretched.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दीनैः",
+          "gloss": "with the wretched/miserable"
+        },
+        {
+          "deva": "६३.१४",
+          "gloss": "63.14"
+        }
+      ]
+    },
+    {
+      "number": "63.15",
+      "translation": "Nor with cattle.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गोभिः",
+          "gloss": "with cattle/cows"
+        },
+        {
+          "deva": "६३.१५",
+          "gloss": "63.15"
+        }
+      ]
+    },
+    {
+      "number": "63.16",
+      "translation": "Nor with untamed [cattle].",
+      "words": [
+        {
+          "deva": "नादान्तैः",
+          "gloss": "not with untamed ones (fused न + अदान्तैः)"
+        },
+        {
+          "deva": "६३.१६",
+          "gloss": "63.16"
+        }
+      ]
+    },
+    {
+      "number": "63.17",
+      "translation": "Not having given fodder and water to the draught animals, he should not satisfy his own hunger and thirst.",
+      "words": [
+        {
+          "deva": "यवसोदके",
+          "gloss": "fodder and water"
+        },
+        {
+          "deva": "वाहनानाम्",
+          "gloss": "of the vehicles/draught animals"
+        },
+        {
+          "deva": "अदत्त्वा",
+          "gloss": "not having given"
+        },
+        {
+          "deva": "आत्मनः",
+          "gloss": "one's own"
+        },
+        {
+          "deva": "क्षुत्तृष्णापनोदनं",
+          "gloss": "removal of hunger and thirst"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should do"
+        },
+        {
+          "deva": "६३.१७",
+          "gloss": "63.17"
+        }
+      ]
+    },
+    {
+      "number": "63.18",
+      "translation": "Nor should he stand on a crossroads.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चतुष्पथम्",
+          "gloss": "a crossroads"
+        },
+        {
+          "deva": "अधितिष्ठेत्",
+          "gloss": "should stand on"
+        },
+        {
+          "deva": "६३.१८",
+          "gloss": "63.18"
+        }
+      ]
+    },
+    {
+      "number": "63.19",
+      "translation": "Nor at night at the foot of a tree.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रात्रौ",
+          "gloss": "at night"
+        },
+        {
+          "deva": "वृक्षमूले",
+          "gloss": "at the root/foot of a tree"
+        },
+        {
+          "deva": "६३.१९",
+          "gloss": "63.19"
+        }
+      ]
+    },
+    {
+      "number": "63.20",
+      "translation": "Nor [stand in] an empty house.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शून्यालयम्",
+          "gloss": "an empty/deserted house"
+        },
+        {
+          "deva": "६३.२०",
+          "gloss": "63.20"
+        }
+      ]
+    },
+    {
+      "number": "63.21",
+      "translation": "Nor [stand on] grass.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तृणम्",
+          "gloss": "grass"
+        },
+        {
+          "deva": "६३.२१",
+          "gloss": "63.21"
+        }
+      ]
+    },
+    {
+      "number": "63.22",
+      "translation": "Nor [stand in] the cattle pen.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पशूनां",
+          "gloss": "of cattle"
+        },
+        {
+          "deva": "बन्धनागारम्",
+          "gloss": "the binding-house/cattle pen"
+        },
+        {
+          "deva": "६३.२२",
+          "gloss": "63.22"
+        }
+      ]
+    },
+    {
+      "number": "63.23",
+      "translation": "Nor [stand on] hair, husks, potsherds, bones, ashes, and embers.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "केशतुषकपालास्थिभस्माङ्गारान्",
+          "gloss": "hair, husks, potsherds/skulls, bones, ashes, and embers"
+        },
+        {
+          "deva": "६३.२३",
+          "gloss": "63.23"
+        }
+      ]
+    },
+    {
+      "number": "63.24",
+      "translation": "Nor [stand on] cotton stalks.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कार्पासास्थि",
+          "gloss": "cotton stalks"
+        },
+        {
+          "deva": "६३.२४",
+          "gloss": "63.24"
+        }
+      ]
+    },
+    {
+      "number": "63.25",
+      "translation": "He should circumambulate a crossroads.",
+      "words": [
+        {
+          "deva": "चतुष्पथं",
+          "gloss": "a crossroads"
+        },
+        {
+          "deva": "प्रकक्षिणीकुर्यात्",
+          "gloss": "should circumambulate (irregular प्रकक्षिणीकुर्यात्, likely for प्रदक्षिणीकुर्यात्) (uncertain)"
+        },
+        {
+          "deva": "६३.२५",
+          "gloss": "63.25"
+        }
+      ]
+    },
+    {
+      "number": "63.26",
+      "translation": "And [circumambulate] a deity's image.",
+      "words": [
+        {
+          "deva": "देवतार्चां",
+          "gloss": "the image/shrine of a deity"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.२६",
+          "gloss": "63.26"
+        }
+      ]
+    },
+    {
+      "number": "63.27",
+      "translation": "And well-known trees.",
+      "words": [
+        {
+          "deva": "प्रज्ञातांश्",
+          "gloss": "well-known/distinguished"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वनस्प्तीन्",
+          "gloss": "trees (printed वनस्प्तीन् for वनस्पतीन्)"
+        },
+        {
+          "deva": "६३.२७",
+          "gloss": "63.27"
+        }
+      ]
+    },
+    {
+      "number": "63.28",
+      "translation": "And fire, a brahmin, a courtesan, a full pot, a mirror, an umbrella, a flag, a banner, a sacred tree, a vardhamāna vessel, and a nandyāvarta.",
+      "words": [
+        {
+          "deva": "अग्निब्राह्मणगणिकापूर्णकुम्भादर्शच्छत्रध्वजपताकाश्रीवृक्षवर्धमाननन्द्यावर्तांश्",
+          "gloss": "fire, a brāhmaṇa, a courtesan, a full pot, a mirror, an umbrella, a flag, a banner, a sacred tree, a vardhamāna vessel, and a nandyāvarta (technical terms uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.२८",
+          "gloss": "63.28"
+        }
+      ]
+    },
+    {
+      "number": "63.29",
+      "translation": "And palm-leaf fans, chowries, a horse, an elephant, a goat, a cow, curds, milk, honey, and white mustard.",
+      "words": [
+        {
+          "deva": "तालवृन्तचामराश्वगजाजगोदधिक्षीरमधुसिद्धार्थकांश्",
+          "gloss": "palm-leaf fans, chowries/yak-tail fans, a horse, an elephant, a goat, a cow, curds, milk, honey, and white mustard"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.२९",
+          "gloss": "63.29"
+        }
+      ]
+    },
+    {
+      "number": "63.30",
+      "translation": "And a lute, sandalwood, a weapon, fresh cow-dung, fruit, flowers, fresh greens, gorocanā, and dūrvā shoots.",
+      "words": [
+        {
+          "deva": "वीणाचन्दनायुधार्द्रगोमयफलपुष्पार्द्रशाकगोरोचनादूर्वाप्ररोहांश्",
+          "gloss": "a lute, sandalwood, a weapon, fresh cow-dung, fruit, flowers, fresh greens, gorocanā, and dūrvā shoots"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.३०",
+          "gloss": "63.30"
+        }
+      ]
+    },
+    {
+      "number": "63.31",
+      "translation": "And a turban, an ornament, a jewel, gold, silver, cloth, a seat, a vehicle, and meat.",
+      "words": [
+        {
+          "deva": "उष्णीषालंकारमणिकनकरजतवस्त्रासनयानामिषांश्",
+          "gloss": "a turban, an ornament, a jewel, gold, silver, cloth, a seat, a vehicle, and meat/flesh"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.३१",
+          "gloss": "63.31"
+        }
+      ]
+    },
+    {
+      "number": "63.32",
+      "translation": "Having seen a golden pitcher, freshly turned soil, a single tethered animal, a maiden, and a fish, he should set out—so it is stated.",
+      "words": [
+        {
+          "deva": "भृङ्गारोद्धृतोर्वराबद्धैकपशुकुमारीमीनांश्",
+          "gloss": "a golden pitcher, freshly turned soil, a single tethered animal, a maiden, and a fish (segmentation and sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "प्रयायाद्",
+          "gloss": "should set out"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (end of statement)"
+        },
+        {
+          "deva": "६३.३२",
+          "gloss": "63.32"
+        }
+      ]
+    },
+    {
+      "number": "63.33",
+      "translation": "Then, having seen the intoxicated, the insane, or the deformed, he should turn back.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "मत्तोन्मत्तव्यङ्गान्",
+          "gloss": "the intoxicated, the insane, and the deformed"
+        },
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "निवर्तेत",
+          "gloss": "should turn back"
+        },
+        {
+          "deva": "६३.३३",
+          "gloss": "63.33"
+        }
+      ]
+    },
+    {
+      "number": "63.34",
+      "translation": "And [seeing] those who have vomited or been purged, the shaven-headed, the matted-haired, and dwarfs.",
+      "words": [
+        {
+          "deva": "वान्तविरिक्तमुण्डजटिलवामनांश्",
+          "gloss": "those who have vomited or been purged, the shaven-headed, the matted-haired, and dwarfs"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.३४",
+          "gloss": "63.34"
+        }
+      ]
+    },
+    {
+      "number": "63.35",
+      "translation": "And [seeing] ochre-robed wandering ascetics and the unclean.",
+      "words": [
+        {
+          "deva": "काषायिप्रव्रजितमलिनांश्",
+          "gloss": "ochre-robed wandering ascetics and the unclean/impure"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.३५",
+          "gloss": "63.35"
+        }
+      ]
+    },
+    {
+      "number": "63.36",
+      "translation": "And [seeing] oil, jaggery, dry cow-dung, fuel, grass, leaves, ashes, and embers.",
+      "words": [
+        {
+          "deva": "तैलगुडशुष्कगोमयेन्धनतृणपलाशभस्माङ्गारांश्",
+          "gloss": "oil, jaggery, dry cow-dung, fuel, grass, leaves, ashes, and embers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.३६",
+          "gloss": "63.36"
+        }
+      ]
+    },
+    {
+      "number": "63.37",
+      "translation": "And [seeing] salt, an impotent man, liquor, a eunuch, cotton, rope, fetters, and those with dishevelled hair.",
+      "words": [
+        {
+          "deva": "लवणक्लीबासवनपुंसककार्पासरज्जुनिगडमुक्तकेशांश्",
+          "gloss": "salt, an impotent man (klība), liquor, a neuter/eunuch, cotton, rope, fetters, and the dishevelled-haired"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.३७",
+          "gloss": "63.37"
+        }
+      ]
+    },
+    {
+      "number": "63.38",
+      "translation": "But at the time of departure he should welcome a lute, sandalwood, fresh greens, a turban, ornaments, and maidens—so it is stated.",
+      "words": [
+        {
+          "deva": "वीनाचन्दनार्द्रशाकोष्णीषालंकरणकुमारीस्",
+          "gloss": "a lute (printed वीना for वीणा), sandalwood, fresh greens, a turban, ornaments, and maidens"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/however"
+        },
+        {
+          "deva": "प्रस्थानकाले",
+          "gloss": "at the time of departure"
+        },
+        {
+          "deva": "अभिनन्दयेद्",
+          "gloss": "he should welcome/rejoice at"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (end of statement)"
+        },
+        {
+          "deva": "६३.३८",
+          "gloss": "63.38"
+        }
+      ]
+    },
+    {
+      "number": "63.39",
+      "translation": "One should not step on the shadow of gods, brāhmaṇas, gurus, a babhru (brown creature), or initiated persons.",
+      "words": [
+        {
+          "deva": "देवब्राह्मणगुरुबभ्रुदीक्षितानां",
+          "gloss": "of gods, brāhmaṇas, gurus, a babhru (brown/mongoose-colored creature), and initiated persons"
+        },
+        {
+          "deva": "छायां",
+          "gloss": "shadow"
+        },
+        {
+          "deva": "नाक्रामेत्",
+          "gloss": "should not step on/tread (fused न + आक्रामेत्)"
+        },
+        {
+          "deva": "६३.३९",
+          "gloss": "63.39"
+        }
+      ]
+    },
+    {
+      "number": "63.40",
+      "translation": "Nor [should he tread upon] what is spat out, vomit, blood, feces, urine, or bath water.",
+      "words": [
+        {
+          "deva": "निष्ठ्यूतवान्तरुधिरविण्मूत्रस्नानोदकानि",
+          "gloss": "spittle/spat-out matter, vomit, blood, feces and urine, and bathing water"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६३.४०",
+          "gloss": "63.40"
+        }
+      ]
+    },
+    {
+      "number": "63.41",
+      "translation": "He should not step over a calf's tether.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वत्सतन्त्रीं",
+          "gloss": "the calf-tether"
+        },
+        {
+          "deva": "लङ्घयेत्",
+          "gloss": "should step/leap over"
+        },
+        {
+          "deva": "६३.४१",
+          "gloss": "63.41"
+        }
+      ]
+    },
+    {
+      "number": "63.42",
+      "translation": "When it rains, he should not run.",
+      "words": [
+        {
+          "deva": "प्रवर्षति",
+          "gloss": "when it rains"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "धावेत्",
+          "gloss": "should run"
+        },
+        {
+          "deva": "६३.४२",
+          "gloss": "63.42"
+        }
+      ]
+    },
+    {
+      "number": "63.43",
+      "translation": "He should not cross a river without purpose.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वृथा",
+          "gloss": "without purpose/in vain"
+        },
+        {
+          "deva": "नदीं",
+          "gloss": "a river"
+        },
+        {
+          "deva": "तरेत्",
+          "gloss": "should cross"
+        },
+        {
+          "deva": "६३.४३",
+          "gloss": "63.43"
+        }
+      ]
+    },
+    {
+      "number": "63.44",
+      "translation": "Nor, without having offered water to the gods and ancestors, [should he cross].",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "देवताभ्यः",
+          "gloss": "to the gods"
+        },
+        {
+          "deva": "पितृभ्यश्",
+          "gloss": "to the ancestors"
+        },
+        {
+          "deva": "चोदकम्",
+          "gloss": "and water (fused च + उदकम्)"
+        },
+        {
+          "deva": "अप्रदाय",
+          "gloss": "without having offered"
+        },
+        {
+          "deva": "६३.४४",
+          "gloss": "63.44"
+        }
+      ]
+    },
+    {
+      "number": "63.45",
+      "translation": "Nor by the arms.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "बाहुभ्याम्",
+          "gloss": "with/by the arms"
+        },
+        {
+          "deva": "६३.४५",
+          "gloss": "63.45"
+        }
+      ]
+    },
+    {
+      "number": "63.46",
+      "translation": "Nor in a broken boat.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भिन्नया",
+          "gloss": "with/by a broken"
+        },
+        {
+          "deva": "नावा",
+          "gloss": "boat"
+        },
+        {
+          "deva": "६३.४६",
+          "gloss": "63.46"
+        }
+      ]
+    },
+    {
+      "number": "63.47",
+      "translation": "Nor should he stand on the bank.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कूलम्",
+          "gloss": "the bank/shore"
+        },
+        {
+          "deva": "अधितिष्ठेत्",
+          "gloss": "should stand on"
+        },
+        {
+          "deva": "६३.४७",
+          "gloss": "63.47"
+        }
+      ]
+    },
+    {
+      "number": "63.48",
+      "translation": "Nor should he look into a well.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कूपम्",
+          "gloss": "a well"
+        },
+        {
+          "deva": "अवलोकयेत्",
+          "gloss": "should look into/at"
+        },
+        {
+          "deva": "६३.४८",
+          "gloss": "63.48"
+        }
+      ]
+    },
+    {
+      "number": "63.49",
+      "translation": "Nor should he leap across.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "लङ्घयेत्",
+          "gloss": "should leap over/across"
+        },
+        {
+          "deva": "६३.४९",
+          "gloss": "63.49"
+        }
+      ]
+    },
+    {
+      "number": "63.50",
+      "translation": "The path should be given to the aged, burden-bearers, kings, snātakas, women, the sick, suitors, and carters; but among these the king is to be honored, and a snātaka is to be honored by the king.",
+      "words": [
+        {
+          "deva": "वृद्धभारिनृपस्नातस्त्रीरोगिवरचक्रिणाम्",
+          "gloss": "of the aged, burden-bearers, kings, snātakas, women, the sick, suitors, and carters"
+        },
+        {
+          "deva": "पन्था",
+          "gloss": "the path"
+        },
+        {
+          "deva": "देया",
+          "gloss": "should be given (printed देया, uncertain for देयः/देयो)"
+        },
+        {
+          "deva": "नृपस्",
+          "gloss": "the king (fused नृपः)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but/however (fused तु)"
+        },
+        {
+          "deva": "एषां",
+          "gloss": "of/among these"
+        },
+        {
+          "deva": "मान्यः",
+          "gloss": "to be honored"
+        },
+        {
+          "deva": "स्नातश्",
+          "gloss": "and a snātaka (fused स्नातः)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भूपतेः",
+          "gloss": "of/by the king"
+        },
+        {
+          "deva": "६३.५०",
+          "gloss": "63.50"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "63.10",
+      "reading": "न संनिहितपानीयम्",
+      "note": "The elliptical prohibition is ambiguous; it has been taken as 'not [a journey/place] with drinking water close at hand'."
+    },
+    {
+      "unit": "63.12",
+      "reading": "बालव्याधितार्तैर् वाहनैः",
+      "note": "The compound may describe vehicles carrying children, the sick, and the afflicted, or draught animals that are young, sick, or injured."
+    },
+    {
+      "unit": "63.25",
+      "reading": "प्रकक्षिणीकुर्यात्",
+      "note": "Printed प्रकक्षिणीकुर्यात् appears irregular for प्रदक्षिणीकुर्यात् ('he should circumambulate'), as in the parallel Smriti text."
+    },
+    {
+      "unit": "63.27",
+      "reading": "वनस्प्तीन्",
+      "note": "Printed वनस्प्तीन् is irregular for वनस्पतीन् (accusative plural of वनस्पति, 'trees')."
+    },
+    {
+      "unit": "63.28",
+      "reading": "श्रीवृक्षवर्धमाननन्द्यावर्तान्",
+      "note": "वर्धमान and नन्द्यावर्त are technical auspicious terms whose precise referents are uncertain; वर्धमान is rendered provisionally as a kind of vessel."
+    },
+    {
+      "unit": "63.32",
+      "reading": "भृङ्गारोद्धृतोर्वराबद्धैकपशुकुमारीमीनान्",
+      "note": "The long compound is difficult to segment; it has been provisionally rendered as a list of a golden pitcher, freshly turned soil, a single tethered animal, a maiden, and a fish."
+    },
+    {
+      "unit": "63.38",
+      "reading": "वीनाचन्दनार्द्रशाकोष्णीषालंकरणकुमारीः",
+      "note": "Printed वीना is an irregular spelling for वीणा ('lute')."
+    },
+    {
+      "unit": "63.50",
+      "reading": "पन्था देया",
+      "note": "Printed देया is irregular for देयः/देयो ('should be given') agreeing with पन्थाः; the reading may reflect a variant or textual corruption."
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 46",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_46.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-046.txt",
+    "sha256": "7ab411025db73db21c1c9a8bebcf12a27514c54a088e8393c1fdffbf34ccc4c3",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 46; direct mūla p/lg elements with IDs ViS_46.1–ViS_46.25 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "46.1",
+      "translation": "Now come the kṛcchra penances.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "कृच्छ्राणि",
+          "gloss": "the kṛcchra penances"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "occur / come"
+        },
+        {
+          "deva": "४६.१",
+          "gloss": "46.1"
+        }
+      ]
+    },
+    {
+      "number": "46.2",
+      "translation": "For three days he should not eat.",
+      "words": [
+        {
+          "deva": "त्र्यहं",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "नाश्नीयात्",
+          "gloss": "he should not eat"
+        },
+        {
+          "deva": "४६.२",
+          "gloss": "46.2"
+        }
+      ]
+    },
+    {
+      "number": "46.3",
+      "translation": "And every day he should perform bathing at the three savanas (three times a day).",
+      "words": [
+        {
+          "deva": "प्रत्यहं",
+          "gloss": "every day"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "त्रिषवणं",
+          "gloss": "at the three savanas (three times a day)"
+        },
+        {
+          "deva": "स्नानम्",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "४६.३",
+          "gloss": "46.3"
+        }
+      ]
+    },
+    {
+      "number": "46.4",
+      "translation": "Three times an immersion in water after bathing.",
+      "words": [
+        {
+          "deva": "त्रिः",
+          "gloss": "three times"
+        },
+        {
+          "deva": "प्रतिस्नानम्",
+          "gloss": "bathing again (subsequent bath)"
+        },
+        {
+          "deva": "अप्सु",
+          "gloss": "in water"
+        },
+        {
+          "deva": "मज्जनम्",
+          "gloss": "immersion"
+        },
+        {
+          "deva": "४६.४",
+          "gloss": "46.4"
+        }
+      ]
+    },
+    {
+      "number": "46.5",
+      "translation": "Having immersed himself, he should mutter the Aghamarṣaṇa three times.",
+      "words": [
+        {
+          "deva": "मग्नस्",
+          "gloss": "having immersed"
+        },
+        {
+          "deva": "त्रिर्",
+          "gloss": "three times"
+        },
+        {
+          "deva": "अघमर्षणं",
+          "gloss": "the Aghamarṣaṇa (hymn)"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should mutter"
+        },
+        {
+          "deva": "४६.५",
+          "gloss": "46.5"
+        }
+      ]
+    },
+    {
+      "number": "46.6",
+      "translation": "By day he should remain standing.",
+      "words": [
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "स्थितस्",
+          "gloss": "standing"
+        },
+        {
+          "deva": "तिष्ठेत्",
+          "gloss": "he should remain"
+        },
+        {
+          "deva": "४६.६",
+          "gloss": "46.6"
+        }
+      ]
+    },
+    {
+      "number": "46.7",
+      "translation": "By night, seated.",
+      "words": [
+        {
+          "deva": "रात्राव्",
+          "gloss": "at night"
+        },
+        {
+          "deva": "आसीनः",
+          "gloss": "seated"
+        },
+        {
+          "deva": "४६.७",
+          "gloss": "46.7"
+        }
+      ]
+    },
+    {
+      "number": "46.8",
+      "translation": "At the end of the rite he should give a milk-yielding cow.",
+      "words": [
+        {
+          "deva": "कर्मणो",
+          "gloss": "of the rite"
+        },
+        {
+          "deva": "ऽन्ते",
+          "gloss": "at the end (fused with avagraha)"
+        },
+        {
+          "deva": "पयस्विनीं",
+          "gloss": "a milk-yielding (cow)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "४६.८",
+          "gloss": "46.8"
+        }
+      ]
+    },
+    {
+      "number": "46.9",
+      "translation": "Thus (is) the Aghamarṣaṇa (rite).",
+      "words": [
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "अघ्मर्षणम्",
+          "gloss": "the Aghamarṣaṇa (uncertain: printed अघ्मर्षणम्)"
+        },
+        {
+          "deva": "४६.९",
+          "gloss": "46.9"
+        }
+      ]
+    },
+    {
+      "number": "46.10",
+      "translation": "For three days in the evening, for three days in the morning, for three days unasked-for (food) he should eat; this is the Prājāpatya.",
+      "words": [
+        {
+          "deva": "त्र्यहं",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "त्र्यहं",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "प्रातस्",
+          "gloss": "in the morning"
+        },
+        {
+          "deva": "त्र्यहम्",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "अयाचितम्",
+          "gloss": "unasked-for (food)"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "एष",
+          "gloss": "this"
+        },
+        {
+          "deva": "प्राजापत्यः",
+          "gloss": "the Prājāpatya (penance)"
+        },
+        {
+          "deva": "४६.१०",
+          "gloss": "46.10"
+        }
+      ]
+    },
+    {
+      "number": "46.11",
+      "translation": "For three days he should drink hot water, for three days hot ghee, for three days hot milk, and for three days he should not eat; this is the Taptakṛcchra.",
+      "words": [
+        {
+          "deva": "त्र्यहम्",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "उष्णाः",
+          "gloss": "hot (waters)"
+        },
+        {
+          "deva": "पिबेद्",
+          "gloss": "he should drink"
+        },
+        {
+          "deva": "अपस्",
+          "gloss": "waters"
+        },
+        {
+          "deva": "त्र्यहम्",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "उष्णं",
+          "gloss": "hot"
+        },
+        {
+          "deva": "घृतं",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "त्र्यहम्",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "उष्णं",
+          "gloss": "hot"
+        },
+        {
+          "deva": "पयस्",
+          "gloss": "milk"
+        },
+        {
+          "deva": "त्र्यहं",
+          "gloss": "for three days"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नाश्नीयाद्",
+          "gloss": "he should not eat"
+        },
+        {
+          "deva": "एष",
+          "gloss": "this"
+        },
+        {
+          "deva": "तप्तकृच्छ्रः",
+          "gloss": "the Taptakṛcchra"
+        },
+        {
+          "deva": "४६.११",
+          "gloss": "46.11"
+        }
+      ]
+    },
+    {
+      "number": "46.12",
+      "translation": "With these same (things) cold, it is the Śītakṛcchra.",
+      "words": [
+        {
+          "deva": "एतैर्",
+          "gloss": "with these"
+        },
+        {
+          "deva": "एव",
+          "gloss": "same / indeed"
+        },
+        {
+          "deva": "शीतैः",
+          "gloss": "cold"
+        },
+        {
+          "deva": "शीतकृच्छ्रः",
+          "gloss": "the Śītakṛcchra"
+        },
+        {
+          "deva": "४६.१२",
+          "gloss": "46.12"
+        }
+      ]
+    },
+    {
+      "number": "46.13",
+      "translation": "The Kṛcchrātikṛcchra is the passing of twenty-one days on milk.",
+      "words": [
+        {
+          "deva": "कृच्छ्रातिकृच्छ्रः",
+          "gloss": "the Kṛcchrātikṛcchra"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "with milk"
+        },
+        {
+          "deva": "दिवसैकविंशतिक्षपणम्",
+          "gloss": "the passing / spending of twenty-one days"
+        },
+        {
+          "deva": "४६.१३",
+          "gloss": "46.13"
+        }
+      ]
+    },
+    {
+      "number": "46.14",
+      "translation": "The Udakakṛcchra is (performed) by consuming water and barley groats for a month.",
+      "words": [
+        {
+          "deva": "उदकसक्तूनां",
+          "gloss": "of water and barley groats"
+        },
+        {
+          "deva": "मासाभ्यवहारेणोदककृच्छ्रः",
+          "gloss": "by consuming for a month—the Udakakṛcchra (fused)"
+        },
+        {
+          "deva": "४६.१४",
+          "gloss": "46.14"
+        }
+      ]
+    },
+    {
+      "number": "46.15",
+      "translation": "The Mūlakṛcchra is (performed) by consuming lotus fibres (bisa).",
+      "words": [
+        {
+          "deva": "बिसाभ्यवहारेण",
+          "gloss": "by consuming lotus fibres (bisa)"
+        },
+        {
+          "deva": "मूलकृच्छ्रः",
+          "gloss": "the Mūlakṛcchra"
+        },
+        {
+          "deva": "४६.१५",
+          "gloss": "46.15"
+        }
+      ]
+    },
+    {
+      "number": "46.16",
+      "translation": "The Śrīphalakṛcchra is (performed) by consuming bilva (wood-apple) fruit.",
+      "words": [
+        {
+          "deva": "बिल्वाभ्यवहारेण",
+          "gloss": "by consuming bilva fruit"
+        },
+        {
+          "deva": "श्रीफलकृच्छ्रः",
+          "gloss": "the Śrīphalakṛcchra"
+        },
+        {
+          "deva": "४६.१६",
+          "gloss": "46.16"
+        }
+      ]
+    },
+    {
+      "number": "46.17",
+      "translation": "Or with lotus seeds (padmākṣa).",
+      "words": [
+        {
+          "deva": "पद्माक्षैर्",
+          "gloss": "with lotus seeds (padmākṣa)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "४६.१७",
+          "gloss": "46.17"
+        }
+      ]
+    },
+    {
+      "number": "46.18",
+      "translation": "The Parāka is (a fast) of twelve days for one without food.",
+      "words": [
+        {
+          "deva": "निराहारस्य",
+          "gloss": "of one without food (fasting)"
+        },
+        {
+          "deva": "द्वादशाहेन",
+          "gloss": "by twelve days"
+        },
+        {
+          "deva": "पराकः",
+          "gloss": "the Parāka"
+        },
+        {
+          "deva": "४६.१८",
+          "gloss": "46.18"
+        }
+      ]
+    },
+    {
+      "number": "46.19",
+      "translation": "He should consume cow's urine, cow dung, milk, curds, ghee, and kuśa water for one day; on the second (day) he should fast. This is the Sāṃtapana.",
+      "words": [
+        {
+          "deva": "गोमूत्रं",
+          "gloss": "cow's urine"
+        },
+        {
+          "deva": "गोमयं",
+          "gloss": "cow dung"
+        },
+        {
+          "deva": "क्षीरं",
+          "gloss": "milk"
+        },
+        {
+          "deva": "दधि",
+          "gloss": "curds"
+        },
+        {
+          "deva": "सर्पिः",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "कुशोदकान्य्",
+          "gloss": "kuśa water"
+        },
+        {
+          "deva": "एकदिवसम्",
+          "gloss": "for one day"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "द्वितीयम्",
+          "gloss": "on the second (day)"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "सांतपनम्",
+          "gloss": "the Sāṃtapana"
+        },
+        {
+          "deva": "४६.१९",
+          "gloss": "46.19"
+        }
+      ]
+    },
+    {
+      "number": "46.20",
+      "translation": "The Mahāsāṃtapana is (performed) with cow's urine and the rest, practised daily.",
+      "words": [
+        {
+          "deva": "गोमूत्रादिभिः",
+          "gloss": "with cow's urine and the rest"
+        },
+        {
+          "deva": "प्रत्यहम्",
+          "gloss": "daily"
+        },
+        {
+          "deva": "अभ्यस्तैर्",
+          "gloss": "practised / repeated"
+        },
+        {
+          "deva": "महासांतपनम्",
+          "gloss": "the Mahāsāṃtapana"
+        },
+        {
+          "deva": "४६.२०",
+          "gloss": "46.20"
+        }
+      ]
+    },
+    {
+      "number": "46.21",
+      "translation": "And the Atisāṃtapana is (performed) with those practised for three days.",
+      "words": [
+        {
+          "deva": "त्र्यहाभ्यस्तैश्",
+          "gloss": "with those practised for three days (fused with च)"
+        },
+        {
+          "deva": "चातिसांतपनम्",
+          "gloss": "the Atisāṃtapana"
+        },
+        {
+          "deva": "४६.२१",
+          "gloss": "46.21"
+        }
+      ]
+    },
+    {
+      "number": "46.22",
+      "translation": "The Tulāpuruṣa is the consuming of oil-cake, rice-wash, buttermilk, water, and barley groats, interrupted by fasting.",
+      "words": [
+        {
+          "deva": "पिण्याकाचामतक्रोदकसक्तूनाम्",
+          "gloss": "of oil-cake, rice-wash, buttermilk, water, and barley groats"
+        },
+        {
+          "deva": "उपवासान्तरितो",
+          "gloss": "interspersed with fasting"
+        },
+        {
+          "deva": "ऽभ्यवहारस्",
+          "gloss": "consumption (fused with avagraha)"
+        },
+        {
+          "deva": "तुलापुरुषः",
+          "gloss": "the Tulāpuruṣa"
+        },
+        {
+          "deva": "४६.२२",
+          "gloss": "46.22"
+        }
+      ]
+    },
+    {
+      "number": "46.23",
+      "translation": "The Parṇakṛcchra is (performed) by drinking, one by one, the water boiled with the leaves of kuśa, palāśa, udumbara, lotus, śaṅkhapuṣpī, vaṭa, brāhmī, and suvarcalā.",
+      "words": [
+        {
+          "deva": "कुशपलाशोदुम्बरपद्मशङ्खपुष्पीवटब्राह्मीसुवर्चलापत्रैः",
+          "gloss": "with the leaves of kuśa, palāśa, udumbara, lotus, śaṅkhapuṣpī, vaṭa, brāhmī, and suvarcalā"
+        },
+        {
+          "deva": "क्वथितस्याम्भसः",
+          "gloss": "of water boiled (with them)"
+        },
+        {
+          "deva": "प्रत्येकं",
+          "gloss": "one by one / separately"
+        },
+        {
+          "deva": "पानेन",
+          "gloss": "by drinking"
+        },
+        {
+          "deva": "पर्णकृच्छ्रः",
+          "gloss": "the Parṇakṛcchra"
+        },
+        {
+          "deva": "४६.२३",
+          "gloss": "46.23"
+        }
+      ]
+    },
+    {
+      "number": "46.24",
+      "translation": "One who has shaved his head should perform all these penances, bathing three times a day, sleeping on the ground, and having mastered his senses.",
+      "words": [
+        {
+          "deva": "कृच्छ्राण्य्",
+          "gloss": "the kṛcchras"
+        },
+        {
+          "deva": "एतानि",
+          "gloss": "these"
+        },
+        {
+          "deva": "सर्वाणि",
+          "gloss": "all"
+        },
+        {
+          "deva": "कुर्वीत",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "कृतवापनः",
+          "gloss": "one who has had the head shaved"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "त्रिषवणस्नायी",
+          "gloss": "bathing at the three savanas"
+        },
+        {
+          "deva": "अधःशायी",
+          "gloss": "sleeping on the ground"
+        },
+        {
+          "deva": "जितेन्द्रियः",
+          "gloss": "one who has conquered his senses"
+        },
+        {
+          "deva": "४६.२४",
+          "gloss": "46.24"
+        }
+      ]
+    },
+    {
+      "number": "46.25",
+      "translation": "And he should avoid women, śūdras, and fallen men, and excessive conversation; he should daily mutter purifying (mantras) and, according to his ability, offer oblations.",
+      "words": [
+        {
+          "deva": "स्त्रीशूद्रपतितानां",
+          "gloss": "of women, śūdras, and fallen men"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वर्जयेच्",
+          "gloss": "he should avoid"
+        },
+        {
+          "deva": "चातिभाषणम्",
+          "gloss": "and excessive speech (fused)"
+        },
+        {
+          "deva": "पवित्राणि",
+          "gloss": "purifying (things/mantras)"
+        },
+        {
+          "deva": "जपेन्",
+          "gloss": "he should mutter"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "जुहुयाच्",
+          "gloss": "he should offer oblations"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "शक्तितः",
+          "gloss": "according to ability"
+        },
+        {
+          "deva": "४६.२५",
+          "gloss": "46.25"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "46.9",
+      "reading": "अघ्मर्षणम्",
+      "note": "Printed without the medial अ of the expected अघमर्षणम् (cf. 46.5 अघमर्षणं); glossed as the Aghamarṣaṇa."
+    }
+  ]
+}

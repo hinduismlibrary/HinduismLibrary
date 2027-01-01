@@ -1,0 +1,699 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 17",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_17.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-017.txt",
+    "sha256": "b3375fec3061d14ac95fcbced3f1f1c02b8562e6e5fe81692dff676c414bf8dc",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 17; direct mūla p/lg elements with IDs ViS_17.1–ViS_17.23 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "17.1",
+      "translation": "If a father divides [his property] among his sons, his own will [governs] in the wealth he himself acquired.",
+      "words": [
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "पुत्रान्",
+          "gloss": "sons (accusative plural)"
+        },
+        {
+          "deva": "विभजेत्",
+          "gloss": "should divide / divides"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him / his"
+        },
+        {
+          "deva": "स्वेच्छा",
+          "gloss": "own will / pleasure (fused स्व + इच्छा)"
+        },
+        {
+          "deva": "स्वयम्",
+          "gloss": "himself"
+        },
+        {
+          "deva": "उपार्जिते",
+          "gloss": "in the self-acquired"
+        },
+        {
+          "deva": "ऽर्थे",
+          "gloss": "in wealth / property (अर्थे)"
+        },
+        {
+          "deva": "१७.१",
+          "gloss": "17.1"
+        }
+      ]
+    },
+    {
+      "number": "17.2",
+      "translation": "But in the paternal grandfather’s property, father and son have equal ownership.",
+      "words": [
+        {
+          "deva": "पैतामहे",
+          "gloss": "in the paternal grandfather’s"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (तु)"
+        },
+        {
+          "deva": "अर्थे",
+          "gloss": "property / wealth"
+        },
+        {
+          "deva": "पितृपुत्रयोस्",
+          "gloss": "of father and son (पितृपुत्रयोः)"
+        },
+        {
+          "deva": "तुल्यं",
+          "gloss": "equal"
+        },
+        {
+          "deva": "स्वामित्वम्",
+          "gloss": "ownership"
+        },
+        {
+          "deva": "१७.२",
+          "gloss": "17.2"
+        }
+      ]
+    },
+    {
+      "number": "17.3",
+      "translation": "Those already separated from their father should give a share to one born after the division.",
+      "words": [
+        {
+          "deva": "पितृविभक्ता",
+          "gloss": "those divided / separated from the father"
+        },
+        {
+          "deva": "विभागानन्तरोत्पन्नस्य",
+          "gloss": "of one born after the division (fused विभाग + अनन्तर + उत्पन्नस्य)"
+        },
+        {
+          "deva": "भागं",
+          "gloss": "share"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "they should give"
+        },
+        {
+          "deva": "१७.३",
+          "gloss": "17.3"
+        }
+      ]
+    },
+    {
+      "number": "17.4",
+      "translation": "The property of a sonless [man] goes to the wife.",
+      "words": [
+        {
+          "deva": "अपुत्रधनं",
+          "gloss": "the property of one without a son (fused अपुत्र + धनम्)"
+        },
+        {
+          "deva": "पत्न्यभिगामि",
+          "gloss": "going to the wife (fused पत्नी + अभिगामि)"
+        },
+        {
+          "deva": "१७.४",
+          "gloss": "17.4"
+        }
+      ]
+    },
+    {
+      "number": "17.5",
+      "translation": "In her absence, [it goes] to the daughter.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that (fused तत् + अभावे)"
+        },
+        {
+          "deva": "दुहितृगामि",
+          "gloss": "going to the daughter"
+        },
+        {
+          "deva": "१७.५",
+          "gloss": "17.5"
+        }
+      ]
+    },
+    {
+      "number": "17.6",
+      "translation": "In her absence, [it goes] to the father.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that"
+        },
+        {
+          "deva": "पितृगामि",
+          "gloss": "going to the father"
+        },
+        {
+          "deva": "१७.६",
+          "gloss": "17.6"
+        }
+      ]
+    },
+    {
+      "number": "17.7",
+      "translation": "In her absence, [it goes] to the mother.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that"
+        },
+        {
+          "deva": "मातृगामि",
+          "gloss": "going to the mother"
+        },
+        {
+          "deva": "१७.७",
+          "gloss": "17.7"
+        }
+      ]
+    },
+    {
+      "number": "17.8",
+      "translation": "In her absence, [it goes] to the brother.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that"
+        },
+        {
+          "deva": "भ्रातृगामि",
+          "gloss": "going to the brother"
+        },
+        {
+          "deva": "१७.८",
+          "gloss": "17.8"
+        }
+      ]
+    },
+    {
+      "number": "17.9",
+      "translation": "In her absence, [it goes] to the brother’s son.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that"
+        },
+        {
+          "deva": "भ्रातृपुत्रगामि",
+          "gloss": "going to the brother’s son (fused भ्रातृ + पुत्र + गामि)"
+        },
+        {
+          "deva": "१७.९",
+          "gloss": "17.9"
+        }
+      ]
+    },
+    {
+      "number": "17.10",
+      "translation": "In her absence, [it goes] to the kinsman.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that"
+        },
+        {
+          "deva": "बन्धुगामि",
+          "gloss": "going to the kinsman (bandhu)"
+        },
+        {
+          "deva": "१७.१०",
+          "gloss": "17.10"
+        }
+      ]
+    },
+    {
+      "number": "17.11",
+      "translation": "In her absence, [it goes] to the sakulya (kinsman of the same family).",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that"
+        },
+        {
+          "deva": "सकुल्यगामि",
+          "gloss": "going to the sakulya (member of the same family)"
+        },
+        {
+          "deva": "१७.११",
+          "gloss": "17.11"
+        }
+      ]
+    },
+    {
+      "number": "17.12",
+      "translation": "In her absence, [it goes] to the fellow student.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of her / that"
+        },
+        {
+          "deva": "सहाध्यायिगामि",
+          "gloss": "going to the fellow student (sahādhyāyin)"
+        },
+        {
+          "deva": "१७.१२",
+          "gloss": "17.12"
+        }
+      ]
+    },
+    {
+      "number": "17.13",
+      "translation": "In their absence, [it goes] to the king, except for a brāhmaṇa’s property.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of that / her"
+        },
+        {
+          "deva": "ब्राह्मणधनवर्जं",
+          "gloss": "excluding a brāhmaṇa’s property (fused ब्राह्मण + धन + वर्जम्)"
+        },
+        {
+          "deva": "राजगामि",
+          "gloss": "going to the king"
+        },
+        {
+          "deva": "१७.१३",
+          "gloss": "17.13"
+        }
+      ]
+    },
+    {
+      "number": "17.14",
+      "translation": "A brāhmaṇa’s property [goes] to brāhmaṇas.",
+      "words": [
+        {
+          "deva": "ब्राह्मणार्थो",
+          "gloss": "a brāhmaṇa’s property (fused ब्राह्मण + अर्थः)"
+        },
+        {
+          "deva": "ब्राह्मणानाम्",
+          "gloss": "of / to brāhmaṇas"
+        },
+        {
+          "deva": "१७.१४",
+          "gloss": "17.14"
+        }
+      ]
+    },
+    {
+      "number": "17.15",
+      "translation": "The preceptor should take the property of a vānaprastha.",
+      "words": [
+        {
+          "deva": "वानप्रस्थधनम्",
+          "gloss": "the property of a forest-dweller / vānaprastha (fused)"
+        },
+        {
+          "deva": "आचार्यो",
+          "gloss": "the preceptor / teacher (आचार्यः)"
+        },
+        {
+          "deva": "गृह्णीयात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१७.१५",
+          "gloss": "17.15"
+        }
+      ]
+    },
+    {
+      "number": "17.16",
+      "translation": "Or the disciple [should take it].",
+      "words": [
+        {
+          "deva": "शिष्यो",
+          "gloss": "the disciple"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "१७.१६",
+          "gloss": "17.16"
+        }
+      ]
+    },
+    {
+      "number": "17.17",
+      "translation": "But the coparcener [inherits] the coparcener; the full brother [inherits] the full brother. He should give and may take away the share of one born and of one deceased.",
+      "words": [
+        {
+          "deva": "संसृष्टिनस्",
+          "gloss": "of a coparcener / partner (संसृष्टिनः)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "संसृष्टी",
+          "gloss": "the coparcener (संसृष्टी)"
+        },
+        {
+          "deva": "सोदरस्य",
+          "gloss": "of a full brother (one of the same womb)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सोदरः",
+          "gloss": "the full brother"
+        },
+        {
+          "deva": "दद्याद्",
+          "gloss": "he should give (दद्यात्)"
+        },
+        {
+          "deva": "अपहरेच्",
+          "gloss": "he may take away (अपहरेत्; uncertain scope)"
+        },
+        {
+          "deva": "चांशं",
+          "gloss": "and the share (fused च + अंशम्)"
+        },
+        {
+          "deva": "जातस्य",
+          "gloss": "of one born"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मृतस्य",
+          "gloss": "of one deceased"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१७.१७",
+          "gloss": "17.17"
+        }
+      ]
+    },
+    {
+      "number": "17.18",
+      "translation": "Gifts given by father, mother, son, or brother; gifts brought at the marriage fire; the ādhivedanika gift; gifts from kinsmen; the bride-price; and the subsequent gift—these are strīdhana.",
+      "words": [
+        {
+          "deva": "पितृमातृसुतभ्रातृदत्तम्",
+          "gloss": "given by father, mother, son, or brother (fused compound)"
+        },
+        {
+          "deva": "अध्यग्न्युपागतम्",
+          "gloss": "brought / received at the marriage fire (adhyagni-upāgatam; fused)"
+        },
+        {
+          "deva": "आधिवेदनिकं",
+          "gloss": "the ādhivedanika (gift on second marriage / supersession)"
+        },
+        {
+          "deva": "बन्धुदत्तं",
+          "gloss": "given by kinsmen (fused बन्धु + दत्तम्)"
+        },
+        {
+          "deva": "शुल्कम्",
+          "gloss": "bride-price / nuptial fee"
+        },
+        {
+          "deva": "अन्वाधेयकम्",
+          "gloss": "the subsequent gift (anvādheyaka)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus / these"
+        },
+        {
+          "deva": "स्त्रीधनम्",
+          "gloss": "strīdhana (woman’s property)"
+        },
+        {
+          "deva": "१७.१८",
+          "gloss": "17.18"
+        }
+      ]
+    },
+    {
+      "number": "17.19",
+      "translation": "In the four marriages beginning with the Brāhma, when she has passed away without offspring, [it belongs] to her husband.",
+      "words": [
+        {
+          "deva": "ब्राह्मादिषु",
+          "gloss": "in those beginning with the Brāhma (fused ब्राह्म + आदिषु)"
+        },
+        {
+          "deva": "चतुर्षु",
+          "gloss": "in the four"
+        },
+        {
+          "deva": "विवाहेष्व्",
+          "gloss": "marriages (विवाहेषु)"
+        },
+        {
+          "deva": "अप्रजायाम्",
+          "gloss": "when without offspring"
+        },
+        {
+          "deva": "अतीतायां",
+          "gloss": "when deceased / passed away"
+        },
+        {
+          "deva": "तद्भर्तुः",
+          "gloss": "of her husband (fused तत् + भर्तुः)"
+        },
+        {
+          "deva": "१७.१९",
+          "gloss": "17.19"
+        }
+      ]
+    },
+    {
+      "number": "17.20",
+      "translation": "And in the remaining ones the father shall take [it].",
+      "words": [
+        {
+          "deva": "शेषेषु",
+          "gloss": "in the remaining"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "the father"
+        },
+        {
+          "deva": "हरेत्",
+          "gloss": "shall take"
+        },
+        {
+          "deva": "१७.२०",
+          "gloss": "17.20"
+        }
+      ]
+    },
+    {
+      "number": "17.21",
+      "translation": "In all [marriages] indeed, when she has given birth, whatever property [there is] goes to the daughter.",
+      "words": [
+        {
+          "deva": "सर्वेष्व्",
+          "gloss": "in all (सर्वेषु)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "प्रसूतायां",
+          "gloss": "when she has given birth"
+        },
+        {
+          "deva": "यद्धनं",
+          "gloss": "whatever wealth (fused यत् + धनम्)"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "दुहितृगामि",
+          "gloss": "going to the daughter (fused दुहितृ + गामि)"
+        },
+        {
+          "deva": "१७.२१",
+          "gloss": "17.21"
+        }
+      ]
+    },
+    {
+      "number": "17.22",
+      "translation": "While the husband is alive, whatever ornament the women may have worn, the heirs should not claim it; those who claim it fall.",
+      "words": [
+        {
+          "deva": "पत्यौ",
+          "gloss": "while the husband (locative absolute)"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "lives"
+        },
+        {
+          "deva": "यः",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "स्त्रीभिर्",
+          "gloss": "by the women (स्त्रीभिः)"
+        },
+        {
+          "deva": "अलंकारो",
+          "gloss": "ornament (अलंकारः)"
+        },
+        {
+          "deva": "धृतो",
+          "gloss": "worn / held (धृतः)"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "may be / is"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तं",
+          "gloss": "that"
+        },
+        {
+          "deva": "भजेरन्",
+          "gloss": "should claim / share / enjoy"
+        },
+        {
+          "deva": "दायादा",
+          "gloss": "the heirs (दायादाः)"
+        },
+        {
+          "deva": "भजमानाः",
+          "gloss": "those claiming / enjoying"
+        },
+        {
+          "deva": "पतन्ति",
+          "gloss": "fall"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "१७.२२",
+          "gloss": "17.22"
+        }
+      ]
+    },
+    {
+      "number": "17.23",
+      "translation": "But for those who have several fathers, the allotment of shares is according to the father: whatever paternal estate belongs to each, let him take that, not the other.",
+      "words": [
+        {
+          "deva": "अनेकपितृकाणां",
+          "gloss": "of those having several / different fathers (fused अनेक + पितृकाणाम्)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पितृतो",
+          "gloss": "from / by the father (पितृतः)"
+        },
+        {
+          "deva": "ऽंशप्रकल्पना",
+          "gloss": "allocation of shares (अंशप्रकल्पना)"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whoever"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "पैतृकं",
+          "gloss": "paternal"
+        },
+        {
+          "deva": "रिक्थं",
+          "gloss": "inheritance / estate"
+        },
+        {
+          "deva": "स",
+          "gloss": "he (सः)"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that (तत्)"
+        },
+        {
+          "deva": "गृह्णीत",
+          "gloss": "should take"
+        },
+        {
+          "deva": "नेतरः",
+          "gloss": "not the other (fused न + इतरः)"
+        },
+        {
+          "deva": "१७.२३",
+          "gloss": "17.23"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "17.17",
+      "reading": "दद्याद् अपहरेच् चांशं जातस्य च मृतस्य च",
+      "note": "Compressed legal rule: dadyāt ('he should give') and apaharet ('he should take away') govern the share of one born (jātasya) and one deceased (mṛtasya). The exact procedure and whether 'born' means born after partition or posthumously is left implicit in the source; the translation keeps the literal verbs."
+    }
+  ]
+}

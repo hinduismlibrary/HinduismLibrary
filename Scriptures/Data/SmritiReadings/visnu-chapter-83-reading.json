@@ -1,0 +1,421 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 83",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_83.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-083.txt",
+    "sha256": "1e8770b0579f1f4e9f092a61908dbaafc4a39b87528da9690ad7cdaa5b57f88f",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 83; direct mūla p/lg elements with IDs ViS_83.1–ViS_83.21 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "83.1",
+      "translation": "Now the purifiers of the row.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now/then"
+        },
+        {
+          "deva": "पङ्क्तिपावनाः",
+          "gloss": "purifiers of the row"
+        },
+        {
+          "deva": "८३.१",
+          "gloss": "83.1"
+        }
+      ]
+    },
+    {
+      "number": "83.2",
+      "translation": "One versed in the Triṇāciketa.",
+      "words": [
+        {
+          "deva": "त्रिणाचिकेतः",
+          "gloss": "one versed in the Triṇāciketa (three Nāciketa hymns)"
+        },
+        {
+          "deva": "८३.२",
+          "gloss": "83.2"
+        }
+      ]
+    },
+    {
+      "number": "83.3",
+      "translation": "One maintaining the five fires.",
+      "words": [
+        {
+          "deva": "पञ्चाग्निः",
+          "gloss": "one maintaining five fires (pañcāgni)"
+        },
+        {
+          "deva": "८३.३",
+          "gloss": "83.3"
+        }
+      ]
+    },
+    {
+      "number": "83.4",
+      "translation": "A chanter of the Jyeṣṭha Sāman.",
+      "words": [
+        {
+          "deva": "ज्येष्ठसामगः",
+          "gloss": "chanter of the Jyeṣṭha Sāman"
+        },
+        {
+          "deva": "८३.४",
+          "gloss": "83.4"
+        }
+      ]
+    },
+    {
+      "number": "83.5",
+      "translation": "One who has mastered the Veda.",
+      "words": [
+        {
+          "deva": "वेदपारगः",
+          "gloss": "one gone to the far shore of the Veda (master of the Veda)"
+        },
+        {
+          "deva": "८३.५",
+          "gloss": "83.5"
+        }
+      ]
+    },
+    {
+      "number": "83.6",
+      "translation": "One who has mastered even one auxiliary of the Veda.",
+      "words": [
+        {
+          "deva": "वेदाङ्गस्याप्य्",
+          "gloss": "of even a Veda limb (vedāṅga + api)"
+        },
+        {
+          "deva": "एकस्य",
+          "gloss": "of one"
+        },
+        {
+          "deva": "पारगः",
+          "gloss": "one who has mastered (pāraga)"
+        },
+        {
+          "deva": "८३.६",
+          "gloss": "83.6"
+        }
+      ]
+    },
+    {
+      "number": "83.7",
+      "translation": "One who has mastered the Purāṇas, Itihāsas, and grammar.",
+      "words": [
+        {
+          "deva": "पुराणेतिहासव्याकरणपारगः",
+          "gloss": "one who has mastered the Purāṇas, Itihāsas, and grammar (vyākaraṇa)"
+        },
+        {
+          "deva": "८३.७",
+          "gloss": "83.7"
+        }
+      ]
+    },
+    {
+      "number": "83.8",
+      "translation": "One who has mastered even one Dharmaśāstra.",
+      "words": [
+        {
+          "deva": "धर्मशास्त्रस्याप्य्",
+          "gloss": "of even a Dharmaśāstra (dharmaśāstra + api)"
+        },
+        {
+          "deva": "एकस्य",
+          "gloss": "of one"
+        },
+        {
+          "deva": "पारगः",
+          "gloss": "one who has mastered (pāraga)"
+        },
+        {
+          "deva": "८३.८",
+          "gloss": "83.8"
+        }
+      ]
+    },
+    {
+      "number": "83.9",
+      "translation": "One purified by holy fords.",
+      "words": [
+        {
+          "deva": "तीर्थपूतः",
+          "gloss": "purified by holy fords (tīrtha)"
+        },
+        {
+          "deva": "८३.९",
+          "gloss": "83.9"
+        }
+      ]
+    },
+    {
+      "number": "83.10",
+      "translation": "One purified by sacrifice.",
+      "words": [
+        {
+          "deva": "यज्ञपूतः",
+          "gloss": "purified by sacrifice (yajña)"
+        },
+        {
+          "deva": "८३.१०",
+          "gloss": "83.10"
+        }
+      ]
+    },
+    {
+      "number": "83.11",
+      "translation": "One purified by austerity.",
+      "words": [
+        {
+          "deva": "तपःपूतः",
+          "gloss": "purified by austerity (tapas)"
+        },
+        {
+          "deva": "८३.११",
+          "gloss": "83.11"
+        }
+      ]
+    },
+    {
+      "number": "83.12",
+      "translation": "One purified by truth.",
+      "words": [
+        {
+          "deva": "सत्यपूतः",
+          "gloss": "purified by truth (satya)"
+        },
+        {
+          "deva": "८३.१२",
+          "gloss": "83.12"
+        }
+      ]
+    },
+    {
+      "number": "83.13",
+      "translation": "One purified by mantras.",
+      "words": [
+        {
+          "deva": "मन्त्रपूतः",
+          "gloss": "purified by mantras"
+        },
+        {
+          "deva": "८३.१३",
+          "gloss": "83.13"
+        }
+      ]
+    },
+    {
+      "number": "83.14",
+      "translation": "One devoted to muttering the Gāyatrī.",
+      "words": [
+        {
+          "deva": "गायत्रीजपनिरतः",
+          "gloss": "one devoted to Gāyatrī recitation (gāyatrī-japa-nirata)"
+        },
+        {
+          "deva": "८३.१४",
+          "gloss": "83.14"
+        }
+      ]
+    },
+    {
+      "number": "83.15",
+      "translation": "One whose offspring are from a brahmadeya.",
+      "words": [
+        {
+          "deva": "ब्रह्मदेयानुसंतानः",
+          "gloss": "whose offspring are from a brahmadeya (brahmadeya-anusaṃtāna)"
+        },
+        {
+          "deva": "८३.१५",
+          "gloss": "83.15"
+        }
+      ]
+    },
+    {
+      "number": "83.16",
+      "translation": "One versed in the Trisuparṇa.",
+      "words": [
+        {
+          "deva": "त्रिसुपर्णः",
+          "gloss": "one versed in the Trisuparṇa (three Suparṇa hymns)"
+        },
+        {
+          "deva": "८३.१६",
+          "gloss": "83.16"
+        }
+      ]
+    },
+    {
+      "number": "83.17",
+      "translation": "A son-in-law.",
+      "words": [
+        {
+          "deva": "जामाता",
+          "gloss": "son-in-law (daughter's husband)"
+        },
+        {
+          "deva": "८३.१७",
+          "gloss": "83.17"
+        }
+      ]
+    },
+    {
+      "number": "83.18",
+      "translation": "And a daughter's son is likewise a fit recipient.",
+      "words": [
+        {
+          "deva": "दौहित्रश्",
+          "gloss": "a daughter's son"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and thus (ca + iti)"
+        },
+        {
+          "deva": "पात्रम्",
+          "gloss": "a fit recipient (pātra)"
+        },
+        {
+          "deva": "८३.१८",
+          "gloss": "83.18"
+        }
+      ]
+    },
+    {
+      "number": "83.19",
+      "translation": "And especially yogins (ascetics).",
+      "words": [
+        {
+          "deva": "विशेषेण",
+          "gloss": "especially"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "योगिनः",
+          "gloss": "yogins (ascetics)"
+        },
+        {
+          "deva": "८३.१९",
+          "gloss": "83.19"
+        }
+      ]
+    },
+    {
+      "number": "83.20",
+      "translation": "Here the verse sung by the ancestors occurs.",
+      "words": [
+        {
+          "deva": "अत्र",
+          "gloss": "here"
+        },
+        {
+          "deva": "पितृगीता",
+          "gloss": "sung by the ancestors"
+        },
+        {
+          "deva": "गाथा",
+          "gloss": "verse"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "occurs"
+        },
+        {
+          "deva": "८३.२०",
+          "gloss": "83.20"
+        }
+      ]
+    },
+    {
+      "number": "83.21",
+      "translation": "May he be in our family—whoever with care feeds a brahmin devoted to yoga at the śrāddha, by whom we may be satisfied.",
+      "words": [
+        {
+          "deva": "अपि",
+          "gloss": "indeed/also"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "may be"
+        },
+        {
+          "deva": "कुले",
+          "gloss": "in the family"
+        },
+        {
+          "deva": "ऽस्माकं",
+          "gloss": "our (asmākam, with avagraha)"
+        },
+        {
+          "deva": "भोजयेद्",
+          "gloss": "should feed"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "योगिनम्",
+          "gloss": "a yogin (yoga-practicing)"
+        },
+        {
+          "deva": "विप्रं",
+          "gloss": "brahmin"
+        },
+        {
+          "deva": "श्राद्धे",
+          "gloss": "at the śrāddha"
+        },
+        {
+          "deva": "प्रयत्नेन",
+          "gloss": "with care/effort"
+        },
+        {
+          "deva": "येन",
+          "gloss": "by whom"
+        },
+        {
+          "deva": "तृप्यामहे",
+          "gloss": "we are satisfied / may we be satisfied"
+        },
+        {
+          "deva": "वयम्",
+          "gloss": "we"
+        },
+        {
+          "deva": "८३.२१",
+          "gloss": "83.21"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

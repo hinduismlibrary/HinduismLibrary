@@ -1,0 +1,362 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 12",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_12.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-012.txt",
+    "sha256": "b6da898ab4bcf8821d3044451e4a8e3b0fc344da419a0bf7f7172513904e4ee6",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 12; direct mūla p/lg elements with IDs ViS_12.1–ViS_12.8 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "12.1",
+      "translation": "Now, the water [ordeal].",
+      "words": [
+        {
+          "deva": "अथोदकम्",
+          "gloss": "now, the water (ordeal)"
+        },
+        {
+          "deva": "१२.१",
+          "gloss": "12.1"
+        }
+      ]
+    },
+    {
+      "number": "12.2",
+      "translation": "in water free from mud, moss, vicious crocodiles, fish, leeches, and the like.",
+      "words": [
+        {
+          "deva": "पङ्कशैवालदुष्टग्राहमत्स्यजलौकादिवर्जिते",
+          "gloss": "free from mud, moss, vicious crocodiles, fish, leeches, and the like"
+        },
+        {
+          "deva": "ऽम्भसि",
+          "gloss": "in water"
+        },
+        {
+          "deva": "१२.२",
+          "gloss": "12.2"
+        }
+      ]
+    },
+    {
+      "number": "12.3",
+      "translation": "There, having grasped the knees of another man immersed up to the navel and free from disease and enmity, he should enter the consecrated water.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there (uncertain)"
+        },
+        {
+          "deva": "नाभिमग्नस्यारोगद्वेषिणः",
+          "gloss": "of one immersed up to the navel and free from disease and enmity (fused; uncertain)"
+        },
+        {
+          "deva": "पुरुषस्यान्यस्य",
+          "gloss": "of another man (fused)"
+        },
+        {
+          "deva": "जानुनी",
+          "gloss": "the two knees"
+        },
+        {
+          "deva": "गृहीत्वाभिमन्त्रितम्",
+          "gloss": "having grasped, consecrated (fused)"
+        },
+        {
+          "deva": "अम्भः",
+          "gloss": "water"
+        },
+        {
+          "deva": "प्रविशेत्",
+          "gloss": "he should enter"
+        },
+        {
+          "deva": "१२.३",
+          "gloss": "12.3"
+        }
+      ]
+    },
+    {
+      "number": "12.4",
+      "translation": "And at that same time another man should shoot an arrow with a bow that is neither too stiff nor too soft.",
+      "words": [
+        {
+          "deva": "तत्समकालं",
+          "gloss": "at that same time (fused)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नातिक्रूरमृदुना",
+          "gloss": "neither too stiff nor too soft"
+        },
+        {
+          "deva": "धनुषा",
+          "gloss": "with a bow"
+        },
+        {
+          "deva": "पुरुषो",
+          "gloss": "a man"
+        },
+        {
+          "deva": "ऽपरः",
+          "gloss": "another"
+        },
+        {
+          "deva": "शरक्षेपं",
+          "gloss": "shooting of an arrow"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "१२.४",
+          "gloss": "12.4"
+        }
+      ]
+    },
+    {
+      "number": "12.5",
+      "translation": "And another man should bring that arrow quickly.",
+      "words": [
+        {
+          "deva": "तं",
+          "gloss": "that"
+        },
+        {
+          "deva": "चापरः",
+          "gloss": "and another (fused)"
+        },
+        {
+          "deva": "पुरुषो",
+          "gloss": "man"
+        },
+        {
+          "deva": "जवेन",
+          "gloss": "quickly"
+        },
+        {
+          "deva": "शरम्",
+          "gloss": "arrow"
+        },
+        {
+          "deva": "आनयेत्",
+          "gloss": "he should bring"
+        },
+        {
+          "deva": "१२.५",
+          "gloss": "12.5"
+        }
+      ]
+    },
+    {
+      "number": "12.6",
+      "translation": "He who is not seen in the midst of that [water] is declared pure; otherwise he would be impure on the appearance of even a single limb.",
+      "words": [
+        {
+          "deva": "तन्मध्ये",
+          "gloss": "in the midst of that"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दृश्येत",
+          "gloss": "is seen"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "शुद्धः",
+          "gloss": "pure"
+        },
+        {
+          "deva": "परिकीर्तितः",
+          "gloss": "declared"
+        },
+        {
+          "deva": "अन्यथा",
+          "gloss": "otherwise"
+        },
+        {
+          "deva": "ह्य्",
+          "gloss": "for (fused हि)"
+        },
+        {
+          "deva": "अविशुद्धः",
+          "gloss": "impure"
+        },
+        {
+          "deva": "स्याद्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "एकाङ्गस्यापि",
+          "gloss": "of even one limb (fused)"
+        },
+        {
+          "deva": "दर्शने",
+          "gloss": "on being seen / at the sight"
+        },
+        {
+          "deva": "१२.६",
+          "gloss": "12.6"
+        }
+      ]
+    },
+    {
+      "number": "12.7",
+      "translation": "O Water, you move within all beings like a witness; O Water, you alone know those things which humans do not know.",
+      "words": [
+        {
+          "deva": "त्वम्",
+          "gloss": "you"
+        },
+        {
+          "deva": "अम्भः",
+          "gloss": "O Water"
+        },
+        {
+          "deva": "सर्वभूतानाम्",
+          "gloss": "of all beings"
+        },
+        {
+          "deva": "अन्तश्",
+          "gloss": "within"
+        },
+        {
+          "deva": "चरसि",
+          "gloss": "you move"
+        },
+        {
+          "deva": "साक्षिवत्",
+          "gloss": "like a witness"
+        },
+        {
+          "deva": "त्वम्",
+          "gloss": "you"
+        },
+        {
+          "deva": "एवाम्भो",
+          "gloss": "O Water, indeed (fused)"
+        },
+        {
+          "deva": "विजानीषे",
+          "gloss": "you know/discern"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विदुर्",
+          "gloss": "they know"
+        },
+        {
+          "deva": "यानि",
+          "gloss": "which"
+        },
+        {
+          "deva": "मानुषाः",
+          "gloss": "humans"
+        },
+        {
+          "deva": "१२.७",
+          "gloss": "12.7"
+        }
+      ]
+    },
+    {
+      "number": "12.8",
+      "translation": "This man, accused in a legal proceeding, sinks into you; therefore you ought to rescue him from this doubt according to dharma.",
+      "words": [
+        {
+          "deva": "व्यवहाराभिशतो",
+          "gloss": "accused in a legal proceeding (printed व्यवहाराभिशतो; uncertain)"
+        },
+        {
+          "deva": "ऽयं",
+          "gloss": "this"
+        },
+        {
+          "deva": "मानुषस्",
+          "gloss": "man"
+        },
+        {
+          "deva": "त्वयि",
+          "gloss": "in you"
+        },
+        {
+          "deva": "मज्जति",
+          "gloss": "sinks/immerses himself"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "एनं",
+          "gloss": "him"
+        },
+        {
+          "deva": "संशयाद्",
+          "gloss": "from doubt"
+        },
+        {
+          "deva": "अस्माद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "धर्मतस्",
+          "gloss": "according to dharma"
+        },
+        {
+          "deva": "त्रातुम्",
+          "gloss": "to rescue"
+        },
+        {
+          "deva": "अर्हसि",
+          "gloss": "you ought"
+        },
+        {
+          "deva": "१२.८",
+          "gloss": "12.8"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "12.3",
+      "reading": "तत्र ...नाभिमग्नस्यारोगद्वेषिणः पुरुषस्यान्यस्य",
+      "note": "The pinned source prints an ellipsis after तत्र, and the compound आरोगद्वेषिणः is irregular (perhaps for अरोगद्वेषिणः or अरागद्वेषिणः, 'free from disease and enmity/passion'); the translation renders the visible text provisionally, taking the genitives with the other man whose knees are grasped (cf. the parallel water-ordeal procedure)."
+    },
+    {
+      "unit": "12.8",
+      "reading": "व्यवहाराभिशतो",
+      "note": "The source omits the syllable श्/स of the expected व्यवहाराभिशस्तो ('accused in a legal proceeding', as in 11.12 and 13.7); the visible form is retained and the sense is inferred from context."
+    }
+  ]
+}

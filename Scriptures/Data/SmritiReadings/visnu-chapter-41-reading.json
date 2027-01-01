@@ -1,0 +1,151 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 41",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_41.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-041.txt",
+    "sha256": "46575f280d27bf20003a75453287321c75c6e6df436fc85819f3d3e9dec9b3d2",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 41; direct mūla p/lg elements with IDs ViS_41.1–ViS_41.5 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "41.1",
+      "translation": "Killing birds, aquatic creatures, and water-born creatures,",
+      "words": [
+        {
+          "deva": "पक्षिणां",
+          "gloss": "of birds"
+        },
+        {
+          "deva": "जलचराणां",
+          "gloss": "of water-going/aquatic creatures"
+        },
+        {
+          "deva": "जलजानां",
+          "gloss": "of water-born creatures"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "घातनम्",
+          "gloss": "killing"
+        },
+        {
+          "deva": "४१.१",
+          "gloss": "41.1"
+        }
+      ]
+    },
+    {
+      "number": "41.2",
+      "translation": "and of worms and insects,",
+      "words": [
+        {
+          "deva": "क्रिमिकीटानां",
+          "gloss": "of worms and insects (क्रिमि-कीटानाम्)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४१.२",
+          "gloss": "41.2"
+        }
+      ]
+    },
+    {
+      "number": "41.3",
+      "translation": "eating accompanied by liquor (uncertain; printed मध्य- for मद्य-),",
+      "words": [
+        {
+          "deva": "मध्यानुगतभोजनम्",
+          "gloss": "eating accompanied by liquor (printed मध्य- for expected मद्य-; uncertain) (uncertain)"
+        },
+        {
+          "deva": "४१.३",
+          "gloss": "41.3"
+        }
+      ]
+    },
+    {
+      "number": "41.4",
+      "translation": "these are the defilement-bringing (malāvaha) sins.",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "these are/thus"
+        },
+        {
+          "deva": "मलावहानि",
+          "gloss": "bringing defilement (मल-आवह)"
+        },
+        {
+          "deva": "४१.४",
+          "gloss": "41.4"
+        }
+      ]
+    },
+    {
+      "number": "41.5",
+      "translation": "For defiling acts, the Taptakṛcchra is the purifier; or else the Kṛcchrātikṛcchra is the purifying expiation.",
+      "words": [
+        {
+          "deva": "मलिनीकरणीयेषु",
+          "gloss": "in defiling [acts] (those requiring purification)"
+        },
+        {
+          "deva": "तप्तकृच्छ्रं",
+          "gloss": "the Taptakṛcchra penance"
+        },
+        {
+          "deva": "विशोधनम्",
+          "gloss": "purifier/purification"
+        },
+        {
+          "deva": "कृच्छ्रातिकृच्छ्रम्",
+          "gloss": "the Kṛcchrātikṛcchra penance"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "or else"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "विशोधनम्",
+          "gloss": "purifying"
+        },
+        {
+          "deva": "४१.५",
+          "gloss": "41.5"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "41.3",
+      "reading": "मध्यानुगतभोजनम्",
+      "note": "Printed मध्य- is likely for मद्य- 'liquor'; the parallel reads मद्यानुगतभोजनम्, 'eating accompanied by liquor'."
+    }
+  ]
+}

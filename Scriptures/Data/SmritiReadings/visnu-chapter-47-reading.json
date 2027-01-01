@@ -1,0 +1,369 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 47",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_47.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-047.txt",
+    "sha256": "7ae3cb8211d626bf6a68abfde42e94c2c0f36157d2c76f31d8afdff55baee50b",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 47; direct mūla p/lg elements with IDs ViS_47.1–ViS_47.10 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "47.1",
+      "translation": "Now the Cāndrāyaṇa.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "चान्द्रायणम्",
+          "gloss": "the Cāndrāyaṇa (vow)"
+        },
+        {
+          "deva": "४७.१",
+          "gloss": "47.1"
+        }
+      ]
+    },
+    {
+      "number": "47.2",
+      "translation": "He should eat morsels that are unmodified (plain).",
+      "words": [
+        {
+          "deva": "ग्रासान्",
+          "gloss": "morsels"
+        },
+        {
+          "deva": "अविकारान्",
+          "gloss": "unmodified / plain"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "४७.२",
+          "gloss": "47.2"
+        }
+      ]
+    },
+    {
+      "number": "47.3",
+      "translation": "He should increase those (morsels) as the lunar digit waxes and decrease them as it wanes; on the new-moon day he should not eat. This is the Yavamadhya Cāndrāyaṇa.",
+      "words": [
+        {
+          "deva": "तांश्",
+          "gloss": "those"
+        },
+        {
+          "deva": "चन्द्रकलाभिवृद्धौ",
+          "gloss": "in the waxing of the lunar digit"
+        },
+        {
+          "deva": "वर्धयेत्",
+          "gloss": "he should increase"
+        },
+        {
+          "deva": "हानौ",
+          "gloss": "in the waning"
+        },
+        {
+          "deva": "ह्रासयेत्",
+          "gloss": "he should decrease"
+        },
+        {
+          "deva": "अमावास्यायां",
+          "gloss": "on the new-moon day"
+        },
+        {
+          "deva": "नाश्नीयात्",
+          "gloss": "he should not eat"
+        },
+        {
+          "deva": "एष",
+          "gloss": "this"
+        },
+        {
+          "deva": "चान्द्रायणो",
+          "gloss": "the Cāndrāyaṇa"
+        },
+        {
+          "deva": "यवमध्यः",
+          "gloss": "the Yavamadhya (barley-middled)"
+        },
+        {
+          "deva": "४७.३",
+          "gloss": "47.3"
+        }
+      ]
+    },
+    {
+      "number": "47.4",
+      "translation": "Or the Pipīlikāmadhya (ant-middled).",
+      "words": [
+        {
+          "deva": "पिपीलिकामध्यो",
+          "gloss": "the Pipīlikāmadhya (ant-middled)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "४७.४",
+          "gloss": "47.4"
+        }
+      ]
+    },
+    {
+      "number": "47.5",
+      "translation": "He for whom the new-moon day falls in the middle is the Pipīlikāmadhya.",
+      "words": [
+        {
+          "deva": "यस्यामावास्या",
+          "gloss": "whose new-moon day (fused यस्य + अमावास्या)"
+        },
+        {
+          "deva": "मध्ये",
+          "gloss": "in the middle"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "falls / is"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "पिपीलिकामध्यः",
+          "gloss": "the Pipīlikāmadhya"
+        },
+        {
+          "deva": "४७.५",
+          "gloss": "47.5"
+        }
+      ]
+    },
+    {
+      "number": "47.6",
+      "translation": "He for whom the full-moon day (falls in the middle) is the Yavamadhya.",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "whose / for whom"
+        },
+        {
+          "deva": "पौर्णमासी",
+          "gloss": "the full-moon day"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "यवमध्यः",
+          "gloss": "the Yavamadhya"
+        },
+        {
+          "deva": "४७.६",
+          "gloss": "47.6"
+        }
+      ]
+    },
+    {
+      "number": "47.7",
+      "translation": "He should eat eight morsels daily for a month; that is the Yaticāndrāyaṇa.",
+      "words": [
+        {
+          "deva": "अष्टौ",
+          "gloss": "eight"
+        },
+        {
+          "deva": "ग्रासान्",
+          "gloss": "morsels"
+        },
+        {
+          "deva": "प्रतिदिवसं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "मासम्",
+          "gloss": "for a month"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "यतिचान्द्रायणः",
+          "gloss": "the Yaticāndrāyaṇa"
+        },
+        {
+          "deva": "४७.७",
+          "gloss": "47.7"
+        }
+      ]
+    },
+    {
+      "number": "47.8",
+      "translation": "Four (morsels) in the evening and four in the morning; that is the Śiśucāndrāyaṇa.",
+      "words": [
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "प्रातश्",
+          "gloss": "in the morning"
+        },
+        {
+          "deva": "चतुरश्",
+          "gloss": "four"
+        },
+        {
+          "deva": "चतुरः",
+          "gloss": "four"
+        },
+        {
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "शिशुचान्द्रायणः",
+          "gloss": "the Śiśucāndrāyaṇa"
+        },
+        {
+          "deva": "४७.८",
+          "gloss": "47.8"
+        }
+      ]
+    },
+    {
+      "number": "47.9",
+      "translation": "In any manner whatsoever he should eat three hundred less sixty (240 morsels) in a month; that is the Sāmānyacāndrāyaṇa.",
+      "words": [
+        {
+          "deva": "यथा",
+          "gloss": "in whatever way"
+        },
+        {
+          "deva": "कथंचित्",
+          "gloss": "somehow / anyhow"
+        },
+        {
+          "deva": "षष्ट्योनां",
+          "gloss": "less sixty"
+        },
+        {
+          "deva": "त्रिशतीं",
+          "gloss": "three hundred"
+        },
+        {
+          "deva": "मासेनाश्नीयात्",
+          "gloss": "in a month he should eat (fused)"
+        },
+        {
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "सामान्यचान्द्रायणः",
+          "gloss": "the Sāmānyacāndrāyaṇa"
+        },
+        {
+          "deva": "४७.९",
+          "gloss": "47.9"
+        }
+      ]
+    },
+    {
+      "number": "47.10",
+      "translation": "Having performed this vow on earth in ancient times, the spotless seven sages attained the supreme abode, and Brahmā and Rudra likewise.",
+      "words": [
+        {
+          "deva": "व्रतम्",
+          "gloss": "vow"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "पुरा",
+          "gloss": "formerly"
+        },
+        {
+          "deva": "भूमि",
+          "gloss": "on earth (uncertain: irregular/archaic form)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "सप्तर्षयो",
+          "gloss": "the seven sages"
+        },
+        {
+          "deva": "ऽमलाः",
+          "gloss": "spotless (fused with avagraha)"
+        },
+        {
+          "deva": "प्राप्तवन्तः",
+          "gloss": "attained"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "स्थानं",
+          "gloss": "abode / place"
+        },
+        {
+          "deva": "ब्रह्मा",
+          "gloss": "Brahmā"
+        },
+        {
+          "deva": "रुद्रस्",
+          "gloss": "Rudra"
+        },
+        {
+          "deva": "तथैव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४७.१०",
+          "gloss": "47.10"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "47.10",
+      "reading": "भूमि",
+      "note": "Printed uninflected भूमि where classical भूमौ (locative, 'on earth') or भूमिम् (accusative) might be expected; taken adverbially as 'on earth' (possibly an archaic locative)."
+    }
+  ]
+}

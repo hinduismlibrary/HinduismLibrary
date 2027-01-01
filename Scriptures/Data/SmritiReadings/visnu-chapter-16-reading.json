@@ -1,0 +1,483 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 16",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_16.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-016.txt",
+    "sha256": "f7f091199b976d4bb62fbd80b6739c3c8c8cc2184a10e3185b471c8434342928",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 16; direct mūla p/lg elements with IDs ViS_16.1–ViS_16.18 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "16.1",
+      "translation": "In women of the same varṇa, the sons are of the same varṇa.",
+      "words": [
+        {
+          "deva": "समानवर्णासु",
+          "gloss": "in women of equal varṇa"
+        },
+        {
+          "deva": "पुत्राः",
+          "gloss": "sons"
+        },
+        {
+          "deva": "सवर्णा",
+          "gloss": "of the same varṇa (savarṇa)"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are / become"
+        },
+        {
+          "deva": "१६.१",
+          "gloss": "16.1"
+        }
+      ]
+    },
+    {
+      "number": "16.2",
+      "translation": "In anuloma (forward-order) unions, they are of the mother’s varṇa.",
+      "words": [
+        {
+          "deva": "अनुलोमासु",
+          "gloss": "in / from forward-order (anuloma) women"
+        },
+        {
+          "deva": "मातृसवर्णाः",
+          "gloss": "of the mother’s varṇa (fused मातृ + सवर्णाः)"
+        },
+        {
+          "deva": "१६.२",
+          "gloss": "16.2"
+        }
+      ]
+    },
+    {
+      "number": "16.3",
+      "translation": "In pratiloma (reverse-order) unions, they are condemned by the noble.",
+      "words": [
+        {
+          "deva": "प्रतिलोमास्व्",
+          "gloss": "in / from reverse-order (pratiloma) women (प्रतिलोमासु)"
+        },
+        {
+          "deva": "आर्यविगर्हिताः",
+          "gloss": "condemned by the noble (fused आर्य + विगर्हिताः)"
+        },
+        {
+          "deva": "१६.३",
+          "gloss": "16.3"
+        }
+      ]
+    },
+    {
+      "number": "16.4",
+      "translation": "Among them, the son of a vaiśya woman by a śūdra is an āyogava.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "among them / there"
+        },
+        {
+          "deva": "वैश्यापुत्रः",
+          "gloss": "the son of a vaiśya woman (fused वैश्या + पुत्रः)"
+        },
+        {
+          "deva": "शूद्रेणायोगवः",
+          "gloss": "by a śūdra, an āyogava (fused शूद्रेण + आयोगवः)"
+        },
+        {
+          "deva": "१६.४",
+          "gloss": "16.4"
+        }
+      ]
+    },
+    {
+      "number": "16.5",
+      "translation": "The pulkasa and the māgadha are the two sons of a kṣatriya woman by a vaiśya and a śūdra.",
+      "words": [
+        {
+          "deva": "पुल्कसमागधौ",
+          "gloss": "the pulkasa and māgadha (dual)"
+        },
+        {
+          "deva": "क्षत्रियापुत्रौ",
+          "gloss": "the two sons of a kṣatriya woman (fused क्षत्रिया + पुत्रौ)"
+        },
+        {
+          "deva": "वैश्यशूद्राभ्याम्",
+          "gloss": "by a vaiśya and a śūdra (dual)"
+        },
+        {
+          "deva": "१६.५",
+          "gloss": "16.5"
+        }
+      ]
+    },
+    {
+      "number": "16.6",
+      "translation": "And the caṇḍāla, vaidehaka, and sūta are the sons of a brāhmaṇa woman by a śūdra, a vaiśya, and a kṣatriya.",
+      "words": [
+        {
+          "deva": "चण्डालवैदेहकसूताश्",
+          "gloss": "the caṇḍāla, vaidehaka, and sūta (चण्डालवैदेहकसूताः)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ब्राह्मणीपुत्राः",
+          "gloss": "sons of a brāhmaṇa woman (fused ब्राह्मणी + पुत्राः)"
+        },
+        {
+          "deva": "शूद्रविट्क्षत्रियैः",
+          "gloss": "by a śūdra, a vaiśya (viṭ), and a kṣatriya (fused)"
+        },
+        {
+          "deva": "१६.६",
+          "gloss": "16.6"
+        }
+      ]
+    },
+    {
+      "number": "16.7",
+      "translation": "And the offspring of further mixed unions are innumerable.",
+      "words": [
+        {
+          "deva": "संकरसंकराश्",
+          "gloss": "mixed-union upon mixed-union (descendants of further intermixture) (संकरसंकराः)"
+        },
+        {
+          "deva": "चासंख्येयाः",
+          "gloss": "and innumerable (fused च + असंख्येयाः)"
+        },
+        {
+          "deva": "१६.७",
+          "gloss": "16.7"
+        }
+      ]
+    },
+    {
+      "number": "16.8",
+      "translation": "Stage performance is [the occupation] of the āyogavas.",
+      "words": [
+        {
+          "deva": "रङ्गावतरणम्",
+          "gloss": "ascending / performance on the stage (raṅga)"
+        },
+        {
+          "deva": "आयोगवानाम्",
+          "gloss": "of the āyogavas"
+        },
+        {
+          "deva": "१६.८",
+          "gloss": "16.8"
+        }
+      ]
+    },
+    {
+      "number": "16.9",
+      "translation": "Hunting is [the occupation] of the pulkasas.",
+      "words": [
+        {
+          "deva": "व्याधता",
+          "gloss": "hunting / hunter’s calling"
+        },
+        {
+          "deva": "पुल्कसानाम्",
+          "gloss": "of the pulkasas"
+        },
+        {
+          "deva": "१६.९",
+          "gloss": "16.9"
+        }
+      ]
+    },
+    {
+      "number": "16.10",
+      "translation": "Eulogy is [the occupation] of the māgadhas.",
+      "words": [
+        {
+          "deva": "स्तुतिक्रिया",
+          "gloss": "eulogy / praising"
+        },
+        {
+          "deva": "मागधानाम्",
+          "gloss": "of the māgadhas"
+        },
+        {
+          "deva": "१६.१०",
+          "gloss": "16.10"
+        }
+      ]
+    },
+    {
+      "number": "16.11",
+      "translation": "Killing those condemned to death is [the occupation] of the caṇḍālas.",
+      "words": [
+        {
+          "deva": "वध्यघातित्वं",
+          "gloss": "the killing of the condemned / executioner’s work"
+        },
+        {
+          "deva": "चण्डालानाम्",
+          "gloss": "of the caṇḍālas"
+        },
+        {
+          "deva": "१६.११",
+          "gloss": "16.11"
+        }
+      ]
+    },
+    {
+      "number": "16.12",
+      "translation": "Guarding women, and living by that, is [the occupation] of the vaidehakas.",
+      "words": [
+        {
+          "deva": "स्त्रीरक्सा",
+          "gloss": "protection of women (printed स्त्रीरक्सा, irregular for स्त्रीरक्षा; uncertain)"
+        },
+        {
+          "deva": "तज्जीवनं",
+          "gloss": "living by that (fused तत् + जीवनम्)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वैदेहकानाम्",
+          "gloss": "of the vaidehakas"
+        },
+        {
+          "deva": "१६.१२",
+          "gloss": "16.12"
+        }
+      ]
+    },
+    {
+      "number": "16.13",
+      "translation": "Charioteering is [the occupation] of the sūtas.",
+      "words": [
+        {
+          "deva": "अश्वसारथ्यं",
+          "gloss": "charioteering / driving horses"
+        },
+        {
+          "deva": "सूतानाम्",
+          "gloss": "of the sūtas"
+        },
+        {
+          "deva": "१६.१३",
+          "gloss": "16.13"
+        }
+      ]
+    },
+    {
+      "number": "16.14",
+      "translation": "The distinguishing feature of the caṇḍālas is dwelling outside the village and wearing the garments of the dead.",
+      "words": [
+        {
+          "deva": "चण्डालानां",
+          "gloss": "of the caṇḍālas"
+        },
+        {
+          "deva": "बहिर्",
+          "gloss": "outside"
+        },
+        {
+          "deva": "ग्रामनिवसनं",
+          "gloss": "village dwelling (with बहिः: dwelling outside the village)"
+        },
+        {
+          "deva": "मृतचैलधारणम्",
+          "gloss": "wearing the garments of the dead (fused मृत + चैल + धारणम्)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus / this is"
+        },
+        {
+          "deva": "विशेषः",
+          "gloss": "the distinctive rule / feature"
+        },
+        {
+          "deva": "१६.१४",
+          "gloss": "16.14"
+        }
+      ]
+    },
+    {
+      "number": "16.15",
+      "translation": "And marriage for all of them is with those of the same jāti.",
+      "words": [
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "समानजातिभिर्",
+          "gloss": "with those of the same jāti (समानजातिभिः)"
+        },
+        {
+          "deva": "विवाहः",
+          "gloss": "marriage"
+        },
+        {
+          "deva": "१६.१५",
+          "gloss": "16.15"
+        }
+      ]
+    },
+    {
+      "number": "16.16",
+      "translation": "And [they take up] the calling of their own fathers.",
+      "words": [
+        {
+          "deva": "स्वपितृवित्तानुहरणं",
+          "gloss": "the following / imitation of one’s own father’s wealth or livelihood (uncertain; fused स्वपितृ + वित्त + अनुहरणम्)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१६.१६",
+          "gloss": "16.16"
+        }
+      ]
+    },
+    {
+      "number": "16.17",
+      "translation": "But these jātis in mixed unions, indicated by father and mother, whether concealed or open, are to be known by their own deeds.",
+      "words": [
+        {
+          "deva": "संकरे",
+          "gloss": "in a mixed union / mixture"
+        },
+        {
+          "deva": "जातयस्",
+          "gloss": "the jātis / births (जातयः)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (तु)"
+        },
+        {
+          "deva": "एताः",
+          "gloss": "these"
+        },
+        {
+          "deva": "पितृमातृप्रदर्शिताः",
+          "gloss": "indicated by father and mother (fused पितृ + मातृ + प्रदर्शिताः)"
+        },
+        {
+          "deva": "प्रच्छन्ना",
+          "gloss": "concealed"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "प्रकाशा",
+          "gloss": "manifest / open"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "वेदितव्याः",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "स्वकर्मभिः",
+          "gloss": "by their own deeds / occupations (fused स्व + कर्मभिः)"
+        },
+        {
+          "deva": "१६.१७",
+          "gloss": "16.17"
+        }
+      ]
+    },
+    {
+      "number": "16.18",
+      "translation": "Renouncing the body without taking wealth, for the sake of a brāhmaṇa or a cow, and in the distress of a woman, a child, or the like, is a cause of success for those outside.",
+      "words": [
+        {
+          "deva": "ब्राह्मणार्थे",
+          "gloss": "for the sake of a brāhmaṇa (fused ब्राह्मण + अर्थे)"
+        },
+        {
+          "deva": "गवार्थे",
+          "gloss": "for the sake of a cow (fused गव + अर्थे)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "देहत्यागो",
+          "gloss": "abandonment of the body / self-sacrifice (देहत्यागः)"
+        },
+        {
+          "deva": "ऽनुपस्कृतः",
+          "gloss": "without taking wealth / reward (अनुपस्कृतः; uncertain)"
+        },
+        {
+          "deva": "स्त्रीबालाद्यवपत्तौ",
+          "gloss": "in the distress / calamity of a woman, child, or the like (fused स्त्री + बाल + आदि + अवपत्तौ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बाह्यानां",
+          "gloss": "of those outside (the caste order)"
+        },
+        {
+          "deva": "सिद्धिकारणम्",
+          "gloss": "cause of success / fulfilment (fused सिद्धि + कारणम्)"
+        },
+        {
+          "deva": "१६.१८",
+          "gloss": "16.18"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "16.12",
+      "reading": "स्त्रीरक्सा",
+      "note": "Printed with क्स (-ks-) rather than क्ष (-kṣ-), apparently irregular for स्त्रीरक्षा (strīrakṣā), 'protection of women'; the token is preserved without normalization."
+    },
+    {
+      "unit": "16.16",
+      "reading": "स्वपितृवित्तानुहरणम्",
+      "note": "Rare and compressed compound; वित्त can denote wealth or livelihood/means, and अनुहरण 'following/imitating'. The translation takes it as following the father's occupation or mode of living; the exact legal sense is uncertain."
+    },
+    {
+      "unit": "16.18",
+      "reading": "देहत्यागोऽनुपस्कृतः ... स्त्रीबालाद्यवपत्तौ",
+      "note": "अनुपस्कृत literally means 'unadorned/unfinished'; the parallel Manu 10.62 commentary takes it as 'without receiving wealth/reward'. अवपत्ति is taken as calamity/distress (parallel अभ्यवपत्ति, 'assistance'). Both glosses are provisional."
+    }
+  ]
+}

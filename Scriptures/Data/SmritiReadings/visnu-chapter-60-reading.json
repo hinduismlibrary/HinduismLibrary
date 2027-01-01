@@ -1,0 +1,609 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 60",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_60.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-060.txt",
+    "sha256": "d9648718a571e59d7dea48ca893ced4e23e3295b1f2dd7cbc16ec625e7010f41",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 60; direct mūla p/lg elements with IDs ViS_60.1–ViS_60.26 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "60.1",
+      "translation": "Rising in the brāhma muhūrta, he should discharge urine and feces.",
+      "words": [
+        {
+          "deva": "ब्राह्मे",
+          "gloss": "in the brāhma"
+        },
+        {
+          "deva": "मुहूर्ते",
+          "gloss": "muhūrta"
+        },
+        {
+          "deva": "उत्थाय",
+          "gloss": "having risen"
+        },
+        {
+          "deva": "मूत्रपुरीषोत्सर्गं",
+          "gloss": "discharge of urine and feces"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "६०.१",
+          "gloss": "60.1"
+        }
+      ]
+    },
+    {
+      "number": "60.2",
+      "translation": "Facing south at night, and facing north by day and at the twilights.",
+      "words": [
+        {
+          "deva": "दक्षिणाभिमुखो",
+          "gloss": "facing south"
+        },
+        {
+          "deva": "रात्रौ",
+          "gloss": "at night"
+        },
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "चोदङ्मुखः",
+          "gloss": "and facing north (fused: ca + udaṅmukhaḥ)"
+        },
+        {
+          "deva": "संध्ययोश्",
+          "gloss": "at the twilights"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६०.२",
+          "gloss": "60.2"
+        }
+      ]
+    },
+    {
+      "number": "60.3",
+      "translation": "Not on uncovered ground.",
+      "words": [
+        {
+          "deva": "नाप्रच्छादितायां",
+          "gloss": "not on uncovered (fused: na + apracchāditāyām)"
+        },
+        {
+          "deva": "भूमौ",
+          "gloss": "ground"
+        },
+        {
+          "deva": "६०.३",
+          "gloss": "60.3"
+        }
+      ]
+    },
+    {
+      "number": "60.4",
+      "translation": "Not on ploughed [ground].",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "फालकृष्टायाम्",
+          "gloss": "on ploughed"
+        },
+        {
+          "deva": "६०.४",
+          "gloss": "60.4"
+        }
+      ]
+    },
+    {
+      "number": "60.5",
+      "translation": "Not in the shade.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "छायायाम्",
+          "gloss": "in the shade"
+        },
+        {
+          "deva": "६०.५",
+          "gloss": "60.5"
+        }
+      ]
+    },
+    {
+      "number": "60.6",
+      "translation": "Nor on saline ground.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चोषरे",
+          "gloss": "and on saline ground (fused: ca + ūṣare)"
+        },
+        {
+          "deva": "६०.६",
+          "gloss": "60.6"
+        }
+      ]
+    },
+    {
+      "number": "60.7",
+      "translation": "Not on grassland.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शाद्वले",
+          "gloss": "on grassland"
+        },
+        {
+          "deva": "६०.७",
+          "gloss": "60.7"
+        }
+      ]
+    },
+    {
+      "number": "60.8",
+      "translation": "Not where there are living beings.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ससत्त्वे",
+          "gloss": "in a place with living beings"
+        },
+        {
+          "deva": "६०.८",
+          "gloss": "60.8"
+        }
+      ]
+    },
+    {
+      "number": "60.9",
+      "translation": "Not in a pit.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गर्ते",
+          "gloss": "in a pit"
+        },
+        {
+          "deva": "६०.९",
+          "gloss": "60.9"
+        }
+      ]
+    },
+    {
+      "number": "60.10",
+      "translation": "Not on an anthill.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वल्मीके",
+          "gloss": "on an anthill"
+        },
+        {
+          "deva": "६०.१०",
+          "gloss": "60.10"
+        }
+      ]
+    },
+    {
+      "number": "60.11",
+      "translation": "Not on a path.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पथि",
+          "gloss": "on a path"
+        },
+        {
+          "deva": "६०.११",
+          "gloss": "60.11"
+        }
+      ]
+    },
+    {
+      "number": "60.12",
+      "translation": "Not on a carriage road.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रथ्यायाम्",
+          "gloss": "on a carriage road"
+        },
+        {
+          "deva": "६०.१२",
+          "gloss": "60.12"
+        }
+      ]
+    },
+    {
+      "number": "60.13",
+      "translation": "Not on ground defiled by another.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पराशुचौ",
+          "gloss": "on ground defiled by another"
+        },
+        {
+          "deva": "६०.१३",
+          "gloss": "60.13"
+        }
+      ]
+    },
+    {
+      "number": "60.14",
+      "translation": "Not in a garden.",
+      "words": [
+        {
+          "deva": "नोद्याने",
+          "gloss": "not in a garden (fused: na + udyāne)"
+        },
+        {
+          "deva": "६०.१४",
+          "gloss": "60.14"
+        }
+      ]
+    },
+    {
+      "number": "60.15",
+      "translation": "Not in a garden or near water.",
+      "words": [
+        {
+          "deva": "नोद्यानोद्कसमीपयोः",
+          "gloss": "not in a garden or near water (uncertain: printed उद्क for उदक)"
+        },
+        {
+          "deva": "६०.१५",
+          "gloss": "60.15"
+        }
+      ]
+    },
+    {
+      "number": "60.16",
+      "translation": "Not on ashes.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भस्मनि",
+          "gloss": "on ashes"
+        },
+        {
+          "deva": "६०.१६",
+          "gloss": "60.16"
+        }
+      ]
+    },
+    {
+      "number": "60.17",
+      "translation": "Not on embers.",
+      "words": [
+        {
+          "deva": "नाङ्गारे",
+          "gloss": "not on embers (fused: na + aṅgāre)"
+        },
+        {
+          "deva": "६०.१७",
+          "gloss": "60.17"
+        }
+      ]
+    },
+    {
+      "number": "60.18",
+      "translation": "Not on cow dung.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गोमये",
+          "gloss": "on cow dung"
+        },
+        {
+          "deva": "६०.१८",
+          "gloss": "60.18"
+        }
+      ]
+    },
+    {
+      "number": "60.19",
+      "translation": "Not in a cow-pen.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गोव्रजे",
+          "gloss": "in a cow-pen"
+        },
+        {
+          "deva": "६०.१९",
+          "gloss": "60.19"
+        }
+      ]
+    },
+    {
+      "number": "60.20",
+      "translation": "Not in the open air.",
+      "words": [
+        {
+          "deva": "नाकाशे",
+          "gloss": "not in the open air/sky (fused: na + ākāśe)"
+        },
+        {
+          "deva": "६०.२०",
+          "gloss": "60.20"
+        }
+      ]
+    },
+    {
+      "number": "60.21",
+      "translation": "Not in water.",
+      "words": [
+        {
+          "deva": "नोदके",
+          "gloss": "not in water (fused: na + udake)"
+        },
+        {
+          "deva": "६०.२१",
+          "gloss": "60.21"
+        }
+      ]
+    },
+    {
+      "number": "60.22",
+      "translation": "Not toward wind, fire, moon, sun, women, gurus, and brāhmaṇas.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "प्रत्यनिलानलेन्द्वर्कस्त्रीगुरुब्राह्मणानाम्",
+          "gloss": "toward wind, fire, moon, sun, women, gurus, and brāhmaṇas"
+        },
+        {
+          "deva": "६०.२२",
+          "gloss": "60.22"
+        }
+      ]
+    },
+    {
+      "number": "60.23",
+      "translation": "Nor indeed with the head uncovered.",
+      "words": [
+        {
+          "deva": "नैवानवगुण्ठितशिराः",
+          "gloss": "nor indeed with uncovered head (fused: na + eva + anavaguṇṭhita-śirāḥ)"
+        },
+        {
+          "deva": "६०.२३",
+          "gloss": "60.23"
+        }
+      ]
+    },
+    {
+      "number": "60.24",
+      "translation": "Having wiped his anus with a clod or brick, held his penis, and risen, he should perform purification with waters and clods taken up, removing smell and coating.",
+      "words": [
+        {
+          "deva": "लोष्टेष्टकापरिमृष्टगुदो",
+          "gloss": "whose anus is wiped with a clod or brick"
+        },
+        {
+          "deva": "गृहीतशिश्नश्",
+          "gloss": "having held the penis"
+        },
+        {
+          "deva": "चोत्थायाद्भिर्",
+          "gloss": "and, having risen, with waters (fused: ca + utthāya + adbhiḥ)"
+        },
+        {
+          "deva": "मृद्भिश्",
+          "gloss": "with clods"
+        },
+        {
+          "deva": "चोद्धृताभिर्",
+          "gloss": "and with those taken up (fused: ca + uddhṛtābhiḥ)"
+        },
+        {
+          "deva": "गन्धलेपक्षयकरं",
+          "gloss": "removing smell and coating"
+        },
+        {
+          "deva": "शौचं",
+          "gloss": "purification"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "६०.२४",
+          "gloss": "60.24"
+        }
+      ]
+    },
+    {
+      "number": "60.25",
+      "translation": "One clod for the penis, three for the anus, ten for one hand, seven for both, and three for the feet are to be given.",
+      "words": [
+        {
+          "deva": "एका",
+          "gloss": "one"
+        },
+        {
+          "deva": "लिङ्गे",
+          "gloss": "for the penis"
+        },
+        {
+          "deva": "गुदे",
+          "gloss": "for the anus"
+        },
+        {
+          "deva": "तिस्रस्",
+          "gloss": "three"
+        },
+        {
+          "deva": "तथैकत्र",
+          "gloss": "and thus in one"
+        },
+        {
+          "deva": "करे",
+          "gloss": "hand"
+        },
+        {
+          "deva": "दश",
+          "gloss": "ten"
+        },
+        {
+          "deva": "उभयोः",
+          "gloss": "for both"
+        },
+        {
+          "deva": "सप्त",
+          "gloss": "seven"
+        },
+        {
+          "deva": "दातव्या",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "मृदस्",
+          "gloss": "clods of earth"
+        },
+        {
+          "deva": "तिस्रस्",
+          "gloss": "three"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पादयोः",
+          "gloss": "for the feet"
+        },
+        {
+          "deva": "६०.२५",
+          "gloss": "60.25"
+        }
+      ]
+    },
+    {
+      "number": "60.26",
+      "translation": "This purification is for householders; double for brahmacārins; triple for forest-dwellers; and fourfold for ascetics.",
+      "words": [
+        {
+          "deva": "एतच्",
+          "gloss": "this"
+        },
+        {
+          "deva": "छौचं",
+          "gloss": "purification"
+        },
+        {
+          "deva": "गृहस्थानां",
+          "gloss": "for householders"
+        },
+        {
+          "deva": "द्विगुणं",
+          "gloss": "double"
+        },
+        {
+          "deva": "ब्रह्मचारिणाम्",
+          "gloss": "for brahmacārins"
+        },
+        {
+          "deva": "त्रिगुणं",
+          "gloss": "triple"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "वनस्थानां",
+          "gloss": "for forest-dwellers"
+        },
+        {
+          "deva": "यतीनां",
+          "gloss": "for ascetics"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "चतुर्गुणम्",
+          "gloss": "fourfold"
+        },
+        {
+          "deva": "६०.२६",
+          "gloss": "60.26"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "60.15",
+      "reading": "नोद्यानोद्कसमीपयोः",
+      "note": "Printed उद्क appears to stand for उदक ('water'); understood as न + उद्यान + उदक + समीपयोः, 'not in a garden or near water'. Spelling preserved and glossed provisionally."
+    }
+  ]
+}

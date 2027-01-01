@@ -1,0 +1,979 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 97",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_97.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-097.txt",
+    "sha256": "3c95326e0a9eb665fdd789960b1a5c880f89c9239943558fa76f9295f2044a4b",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 97; direct mūla p/lg elements with IDs ViS_97.1–ViS_97.21 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "97.1",
+      "translation": "With feet placed upright on the thighs, placing the other hand on the left hand, tongue motionless on the palate, not touching the teeth with the teeth, looking at the tip of his own nose, not gazing at the directions, free from fear, with a tranquil self, let him contemplate [the Puruṣa] who has transcended the twenty-four principles.",
+      "words": [
+        {
+          "deva": "ऊरुस्थोत्तानचरणः",
+          "gloss": "whose feet are set upright on the thighs"
+        },
+        {
+          "deva": "सव्ये",
+          "gloss": "on the left"
+        },
+        {
+          "deva": "करे",
+          "gloss": "hand"
+        },
+        {
+          "deva": "करम्",
+          "gloss": "hand"
+        },
+        {
+          "deva": "इतरं",
+          "gloss": "the other"
+        },
+        {
+          "deva": "न्यस्य",
+          "gloss": "having placed"
+        },
+        {
+          "deva": "तालुस्थाचलजिह्वो",
+          "gloss": "whose tongue is motionless and fixed on the palate"
+        },
+        {
+          "deva": "दन्तैर्",
+          "gloss": "with the teeth"
+        },
+        {
+          "deva": "दन्तान्",
+          "gloss": "the teeth"
+        },
+        {
+          "deva": "असंस्पृशन्",
+          "gloss": "not touching"
+        },
+        {
+          "deva": "स्वं",
+          "gloss": "one's own"
+        },
+        {
+          "deva": "नासिकाग्रं",
+          "gloss": "tip of the nose"
+        },
+        {
+          "deva": "पश्यन्",
+          "gloss": "looking at"
+        },
+        {
+          "deva": "दिशश्",
+          "gloss": "the directions"
+        },
+        {
+          "deva": "चानवलोकयन्",
+          "gloss": "and not looking around"
+        },
+        {
+          "deva": "विभीः",
+          "gloss": "free from fear"
+        },
+        {
+          "deva": "प्रशान्तात्मा",
+          "gloss": "with a tranquil self"
+        },
+        {
+          "deva": "चतुर्विंशत्या",
+          "gloss": "by the twenty-four"
+        },
+        {
+          "deva": "तत्त्वैर्",
+          "gloss": "principles (tattvas)"
+        },
+        {
+          "deva": "व्यतीतं",
+          "gloss": "gone beyond"
+        },
+        {
+          "deva": "चिन्तयेत्",
+          "gloss": "let him contemplate"
+        },
+        {
+          "deva": "९७.१",
+          "gloss": "97.1"
+        }
+      ]
+    },
+    {
+      "number": "97.2",
+      "translation": "The eternal, beyond the senses, without qualities, transcending sound, touch, form, taste, and smell, omniscient, exceedingly gross,",
+      "words": [
+        {
+          "deva": "नित्यम्",
+          "gloss": "eternal"
+        },
+        {
+          "deva": "अतीन्द्रियम्",
+          "gloss": "beyond the senses"
+        },
+        {
+          "deva": "अगुणं",
+          "gloss": "without qualities"
+        },
+        {
+          "deva": "शब्दस्पर्शरूपरसगन्धातीतं",
+          "gloss": "beyond sound, touch, form, taste, and smell"
+        },
+        {
+          "deva": "सर्वज्ञम्",
+          "gloss": "omniscient"
+        },
+        {
+          "deva": "अतिस्थूलम्",
+          "gloss": "exceedingly gross"
+        },
+        {
+          "deva": "९७.२",
+          "gloss": "97.2"
+        }
+      ]
+    },
+    {
+      "number": "97.3",
+      "translation": "all-pervading, exceedingly subtle,",
+      "words": [
+        {
+          "deva": "सर्वगम्",
+          "gloss": "all-pervading"
+        },
+        {
+          "deva": "अतिसूक्ष्मम्",
+          "gloss": "exceedingly subtle"
+        },
+        {
+          "deva": "९७.३",
+          "gloss": "97.3"
+        }
+      ]
+    },
+    {
+      "number": "97.4",
+      "translation": "having hands and feet everywhere, eyes, heads, and mouths everywhere, and everywhere the power of all the senses,",
+      "words": [
+        {
+          "deva": "सर्वतःपाणिपादं",
+          "gloss": "having hands and feet everywhere"
+        },
+        {
+          "deva": "सर्वतो",
+          "gloss": "everywhere"
+        },
+        {
+          "deva": "ऽक्षिशिरोमुखं",
+          "gloss": "eyes, heads, and mouths (with elided initial a)"
+        },
+        {
+          "deva": "सर्वतः",
+          "gloss": "everywhere"
+        },
+        {
+          "deva": "सर्वेन्द्रियशक्तिम्",
+          "gloss": "having all the powers of the senses"
+        },
+        {
+          "deva": "९७.४",
+          "gloss": "97.4"
+        }
+      ]
+    },
+    {
+      "number": "97.5",
+      "translation": "Thus let him meditate.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ध्यायेत्",
+          "gloss": "let him meditate"
+        },
+        {
+          "deva": "९७.५",
+          "gloss": "97.5"
+        }
+      ]
+    },
+    {
+      "number": "97.6",
+      "translation": "And for one devoted to meditation, the manifestation of yoga occurs after a year.",
+      "words": [
+        {
+          "deva": "ध्याननिरतस्य",
+          "gloss": "of one devoted to meditation"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "संवत्सरेण",
+          "gloss": "after a year"
+        },
+        {
+          "deva": "योगाविर्भावो",
+          "gloss": "the manifestation of yoga"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "occurs"
+        },
+        {
+          "deva": "९७.६",
+          "gloss": "97.6"
+        }
+      ]
+    },
+    {
+      "number": "97.7",
+      "translation": "Now, if he is unable to fix his attention on the formless, then, having meditated first on each in turn of earth, water, fire, air, ether, mind, intellect, self, the unmanifest, and Puruṣa, and having gained the mark in that, abandoning it, let him meditate on the next.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "निराकारे",
+          "gloss": "on the formless"
+        },
+        {
+          "deva": "लक्षबन्धं",
+          "gloss": "fixing the aim/attention"
+        },
+        {
+          "deva": "कर्तुं",
+          "gloss": "to do"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शक्नोति",
+          "gloss": "is able"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "पृथिव्यप्तेजोवाय्वाकाशमनोबुद्ध्यात्माव्यक्तपुरुषाणां",
+          "gloss": "of earth, water, fire, air, ether, mind, intellect, self, the unmanifest, and Puruṣa"
+        },
+        {
+          "deva": "पूर्वं",
+          "gloss": "each preceding one"
+        },
+        {
+          "deva": "पूर्वं",
+          "gloss": "each preceding one"
+        },
+        {
+          "deva": "ध्यात्वा",
+          "gloss": "having meditated"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "लब्धलक्षः",
+          "gloss": "having gained the mark"
+        },
+        {
+          "deva": "तत्परित्यज्यापरम्",
+          "gloss": "abandoning that, the next"
+        },
+        {
+          "deva": "अपरं",
+          "gloss": "the next"
+        },
+        {
+          "deva": "ध्यायेत्",
+          "gloss": "let him meditate"
+        },
+        {
+          "deva": "९७.७",
+          "gloss": "97.7"
+        }
+      ]
+    },
+    {
+      "number": "97.8",
+      "translation": "Thus let him begin the meditation on Puruṣa.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "पुरुषध्यानम्",
+          "gloss": "the meditation on Puruṣa"
+        },
+        {
+          "deva": "आरभेत",
+          "gloss": "let him begin"
+        },
+        {
+          "deva": "९७.८",
+          "gloss": "97.8"
+        }
+      ]
+    },
+    {
+      "number": "97.9",
+      "translation": "If he is unable even in that, let him meditate on Puruṣa like a lamp in the middle of his own downward-facing heart-lotus.",
+      "words": [
+        {
+          "deva": "तत्राप्य्",
+          "gloss": "even there"
+        },
+        {
+          "deva": "असमर्थः",
+          "gloss": "unable"
+        },
+        {
+          "deva": "स्वहृदयपद्मस्य",
+          "gloss": "of one's own heart-lotus"
+        },
+        {
+          "deva": "अवाङ्मुखस्य",
+          "gloss": "downward-facing"
+        },
+        {
+          "deva": "मध्ये",
+          "gloss": "in the middle"
+        },
+        {
+          "deva": "दीपवत्",
+          "gloss": "like a lamp"
+        },
+        {
+          "deva": "पुरुषं",
+          "gloss": "Puruṣa"
+        },
+        {
+          "deva": "ध्यायेत्",
+          "gloss": "let him meditate"
+        },
+        {
+          "deva": "९७.९",
+          "gloss": "97.9"
+        }
+      ]
+    },
+    {
+      "number": "97.10",
+      "translation": "If he is unable even in that, let him meditate on the Blessed Vāsudeva, wearing a diadem, earrings, and armlets, marked with Śrīvatsa, whose chest is adorned with a forest garland, of gentle form, four-armed, holding conch, discus, mace, and lotus, with the earth situated in the midst of his feet.",
+      "words": [
+        {
+          "deva": "तत्राप्य्",
+          "gloss": "even there"
+        },
+        {
+          "deva": "असमर्थो",
+          "gloss": "unable"
+        },
+        {
+          "deva": "भगवन्तं",
+          "gloss": "the Blessed One"
+        },
+        {
+          "deva": "वासुदेवं",
+          "gloss": "Vāsudeva"
+        },
+        {
+          "deva": "किरीटिनं",
+          "gloss": "wearing a diadem"
+        },
+        {
+          "deva": "कुण्डलिनम्",
+          "gloss": "wearing earrings"
+        },
+        {
+          "deva": "अङ्गदिनं",
+          "gloss": "wearing armlets"
+        },
+        {
+          "deva": "श्रीवत्साङ्कं",
+          "gloss": "marked with Śrīvatsa"
+        },
+        {
+          "deva": "वनमालाविभूषितोरस्कं",
+          "gloss": "whose chest is adorned with a forest garland"
+        },
+        {
+          "deva": "सौम्यरूपं",
+          "gloss": "of gentle form"
+        },
+        {
+          "deva": "चतुर्भुजं",
+          "gloss": "four-armed"
+        },
+        {
+          "deva": "शङ्खचक्रगदापद्मधरं",
+          "gloss": "holding conch, discus, mace, and lotus"
+        },
+        {
+          "deva": "चरणमध्यगतभुवं",
+          "gloss": "with the earth situated in the midst of his feet"
+        },
+        {
+          "deva": "ध्यायेत्",
+          "gloss": "let him meditate"
+        },
+        {
+          "deva": "९७.१०",
+          "gloss": "97.10"
+        }
+      ]
+    },
+    {
+      "number": "97.11",
+      "translation": "Whatever one meditates upon, one attains—this is the secret of meditation.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "ध्यायति",
+          "gloss": "one meditates upon"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "आप्नोतीति",
+          "gloss": "one attains—thus"
+        },
+        {
+          "deva": "ध्यानगुह्यम्",
+          "gloss": "the secret of meditation"
+        },
+        {
+          "deva": "९७.११",
+          "gloss": "97.11"
+        }
+      ]
+    },
+    {
+      "number": "97.12",
+      "translation": "Therefore, abandoning all that is perishable, let him meditate only on the imperishable.",
+      "words": [
+        {
+          "deva": "तस्मात्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "क्षरं",
+          "gloss": "perishable"
+        },
+        {
+          "deva": "त्यक्त्वा",
+          "gloss": "having abandoned"
+        },
+        {
+          "deva": "अक्षरम्",
+          "gloss": "the imperishable"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone"
+        },
+        {
+          "deva": "ध्यायेत्",
+          "gloss": "let him meditate"
+        },
+        {
+          "deva": "९७.१२",
+          "gloss": "97.12"
+        }
+      ]
+    },
+    {
+      "number": "97.13",
+      "translation": "And apart from Puruṣa there is nothing imperishable whatsoever.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुरुषं",
+          "gloss": "Puruṣa"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "किंचिद्",
+          "gloss": "anything"
+        },
+        {
+          "deva": "अप्य्",
+          "gloss": "even"
+        },
+        {
+          "deva": "अक्षरम्",
+          "gloss": "imperishable"
+        },
+        {
+          "deva": "अस्ति",
+          "gloss": "is"
+        },
+        {
+          "deva": "९७.१३",
+          "gloss": "97.13"
+        }
+      ]
+    },
+    {
+      "number": "97.14",
+      "translation": "Having attained him, one becomes liberated.",
+      "words": [
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "प्राप्य",
+          "gloss": "having attained"
+        },
+        {
+          "deva": "मुक्तो",
+          "gloss": "liberated"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "९७.१४",
+          "gloss": "97.14"
+        }
+      ]
+    },
+    {
+      "number": "97.15",
+      "translation": "Because the great Lord, having entered the city, rests in it wholly, therefore he is called Puruṣa by those who contemplate the principles.",
+      "words": [
+        {
+          "deva": "पुरम्",
+          "gloss": "city"
+        },
+        {
+          "deva": "आक्रम्य",
+          "gloss": "having entered"
+        },
+        {
+          "deva": "सकलं",
+          "gloss": "entire"
+        },
+        {
+          "deva": "शेते",
+          "gloss": "lies/rests"
+        },
+        {
+          "deva": "यस्मान्",
+          "gloss": "because"
+        },
+        {
+          "deva": "महाप्रभुः",
+          "gloss": "the great Lord"
+        },
+        {
+          "deva": "तस्मात्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "पुरुष",
+          "gloss": "Puruṣa"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "in this way"
+        },
+        {
+          "deva": "प्रोच्यते",
+          "gloss": "is called"
+        },
+        {
+          "deva": "तत्त्वचिन्तकैः",
+          "gloss": "by those who contemplate the principles"
+        },
+        {
+          "deva": "९७.१५",
+          "gloss": "97.15"
+        }
+      ]
+    },
+    {
+      "number": "97.16",
+      "translation": "In the first watch of the night and the later watches, the yogin, ever unwearied, should meditate on Puruṣa, Viṣṇu, without qualities, the twenty-fifth.",
+      "words": [
+        {
+          "deva": "प्राग्रात्रापररात्रेषु",
+          "gloss": "in the first watch of the night and the later watches"
+        },
+        {
+          "deva": "योगी",
+          "gloss": "the yogin"
+        },
+        {
+          "deva": "नित्यम्",
+          "gloss": "constantly"
+        },
+        {
+          "deva": "अतन्द्रितः",
+          "gloss": "unwearied"
+        },
+        {
+          "deva": "ध्यायेत",
+          "gloss": "let him meditate"
+        },
+        {
+          "deva": "पुरुषं",
+          "gloss": "Puruṣa"
+        },
+        {
+          "deva": "विष्णुं",
+          "gloss": "Viṣṇu"
+        },
+        {
+          "deva": "निर्गुणं",
+          "gloss": "without qualities"
+        },
+        {
+          "deva": "पञ्चविंशकम्",
+          "gloss": "the twenty-fifth"
+        },
+        {
+          "deva": "९७.१६",
+          "gloss": "97.16"
+        }
+      ]
+    },
+    {
+      "number": "97.17",
+      "translation": "the self of the principles, incomprehensible, devoid of all principles, powerless, yet the supporter of all, without qualities, and the enjoyer of qualities.",
+      "words": [
+        {
+          "deva": "तत्त्वात्मानम्",
+          "gloss": "the self of the principles"
+        },
+        {
+          "deva": "अगम्यं",
+          "gloss": "incomprehensible"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वतत्त्वविवर्जितम्",
+          "gloss": "devoid of all principles"
+        },
+        {
+          "deva": "अशक्तं",
+          "gloss": "powerless / incapable (uncertain)"
+        },
+        {
+          "deva": "सर्वभृच्",
+          "gloss": "supporting all"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "निर्गुणं",
+          "gloss": "without qualities"
+        },
+        {
+          "deva": "गुणभोक्तृ",
+          "gloss": "enjoyer of qualities"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९७.१७",
+          "gloss": "97.17"
+        }
+      ]
+    },
+    {
+      "number": "97.18",
+      "translation": "It is outside and inside beings, both unmoving and moving; because of its subtlety it is unknowable; it is far and also near.",
+      "words": [
+        {
+          "deva": "बहिर्",
+          "gloss": "outside"
+        },
+        {
+          "deva": "अन्तश्",
+          "gloss": "inside"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भूतानाम्",
+          "gloss": "of beings"
+        },
+        {
+          "deva": "अचरं",
+          "gloss": "unmoving"
+        },
+        {
+          "deva": "चरम्",
+          "gloss": "moving"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सूक्ष्मत्वात्",
+          "gloss": "because of subtlety"
+        },
+        {
+          "deva": "तदविज्ञेयं",
+          "gloss": "that is unknowable"
+        },
+        {
+          "deva": "दूरस्थं",
+          "gloss": "situated far"
+        },
+        {
+          "deva": "चान्तिके",
+          "gloss": "and near"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "९७.१८",
+          "gloss": "97.18"
+        }
+      ]
+    },
+    {
+      "number": "97.19",
+      "translation": "Undivided, it abides as if divided among beings; having the form of beings past, future, and present, it is devouring and also originating.",
+      "words": [
+        {
+          "deva": "अविभक्तं",
+          "gloss": "undivided"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भूतेन",
+          "gloss": "by/among beings (instrumental singular)"
+        },
+        {
+          "deva": "विभक्तम्",
+          "gloss": "divided"
+        },
+        {
+          "deva": "इव",
+          "gloss": "as if"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्थितम्",
+          "gloss": "situated"
+        },
+        {
+          "deva": "भूतभव्यभवद्रूपं",
+          "gloss": "having the form of past, future, and present beings"
+        },
+        {
+          "deva": "ग्रसिष्णु",
+          "gloss": "devouring"
+        },
+        {
+          "deva": "प्रभविष्णु",
+          "gloss": "originating"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९७.१९",
+          "gloss": "97.19"
+        }
+      ]
+    },
+    {
+      "number": "97.20",
+      "translation": "Even of lights, that is the light; it is said to be beyond darkness: knowledge, the knowable, attainable by knowledge, situated in the heart of all.",
+      "words": [
+        {
+          "deva": "ज्योतिषाम्",
+          "gloss": "of lights"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "तज्ज्योतिस्",
+          "gloss": "that light"
+        },
+        {
+          "deva": "तमसः",
+          "gloss": "than darkness"
+        },
+        {
+          "deva": "परम्",
+          "gloss": "beyond"
+        },
+        {
+          "deva": "उच्यते",
+          "gloss": "is said"
+        },
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "ज्ञेयं",
+          "gloss": "the object of knowledge"
+        },
+        {
+          "deva": "ज्ञानगम्यं",
+          "gloss": "attainable by knowledge"
+        },
+        {
+          "deva": "हृदि",
+          "gloss": "in the heart"
+        },
+        {
+          "deva": "सर्वस्य",
+          "gloss": "of all"
+        },
+        {
+          "deva": "धिष्ठितम्",
+          "gloss": "situated"
+        },
+        {
+          "deva": "९७.२०",
+          "gloss": "97.20"
+        }
+      ]
+    },
+    {
+      "number": "97.21",
+      "translation": "Thus the field, and likewise knowledge and the object of knowledge, have been stated in brief; my devotee, understanding this, becomes fit for my state.",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "क्षेत्रं",
+          "gloss": "the field"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "ज्ञेयं",
+          "gloss": "the object of knowledge"
+        },
+        {
+          "deva": "चोक्तं",
+          "gloss": "and stated"
+        },
+        {
+          "deva": "समासतः",
+          "gloss": "in brief"
+        },
+        {
+          "deva": "मद्भक्त",
+          "gloss": "my devotee"
+        },
+        {
+          "deva": "एतद्विज्ञाय",
+          "gloss": "having understood this"
+        },
+        {
+          "deva": "मद्भावायोपपद्यते",
+          "gloss": "becomes fit for my state"
+        },
+        {
+          "deva": "९७.२१",
+          "gloss": "97.21"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "97.17",
+      "reading": "अशक्तं",
+      "note": "Literally 'incapable/powerless'; paradoxical amid the divine attributes, translated literally."
+    }
+  ]
+}

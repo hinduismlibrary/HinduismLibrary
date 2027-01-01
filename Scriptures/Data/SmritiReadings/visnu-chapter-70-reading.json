@@ -1,0 +1,388 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 70",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_70.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-070.txt",
+    "sha256": "dd8f29342d880383475f3d33df8567cfc90b0ef7032b4e7d092afb9fc808ff1f",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 70; direct mūla p/lg elements with IDs ViS_70.1–ViS_70.17 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "70.1",
+      "translation": "He should not sleep with wet feet.",
+      "words": [
+        {
+          "deva": "नार्द्रपादः",
+          "gloss": "not one with wet feet"
+        },
+        {
+          "deva": "सुप्यात्",
+          "gloss": "one should sleep"
+        },
+        {
+          "deva": "७०.१",
+          "gloss": "70.1"
+        }
+      ]
+    },
+    {
+      "number": "70.2",
+      "translation": "Nor with his head to the north or west.",
+      "words": [
+        {
+          "deva": "नोत्तरापरशिराः",
+          "gloss": "not one whose head is to the north or west"
+        },
+        {
+          "deva": "७०.२",
+          "gloss": "70.2"
+        }
+      ]
+    },
+    {
+      "number": "70.3",
+      "translation": "Nor naked.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नग्नः",
+          "gloss": "naked"
+        },
+        {
+          "deva": "७०.३",
+          "gloss": "70.3"
+        }
+      ]
+    },
+    {
+      "number": "70.4",
+      "translation": "Nor on wet (fresh) bamboo.",
+      "words": [
+        {
+          "deva": "नानुवंशम्",
+          "gloss": "not on wet/fresh bamboo (uncertain: printed नानुवंशम्)"
+        },
+        {
+          "deva": "७०.४",
+          "gloss": "70.4"
+        }
+      ]
+    },
+    {
+      "number": "70.5",
+      "translation": "Nor in the open air.",
+      "words": [
+        {
+          "deva": "नाकाशे",
+          "gloss": "not in the open air"
+        },
+        {
+          "deva": "७०.५",
+          "gloss": "70.5"
+        }
+      ]
+    },
+    {
+      "number": "70.6",
+      "translation": "Nor on a bed of palāśa wood.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पालाशे",
+          "gloss": "of palāśa (Butea frondosa) wood"
+        },
+        {
+          "deva": "शयने",
+          "gloss": "on a bed/couch"
+        },
+        {
+          "deva": "७०.६",
+          "gloss": "70.6"
+        }
+      ]
+    },
+    {
+      "number": "70.7",
+      "translation": "Nor on one made of five pieces of wood.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पञ्चदारुकृते",
+          "gloss": "made of five pieces of wood"
+        },
+        {
+          "deva": "७०.७",
+          "gloss": "70.7"
+        }
+      ]
+    },
+    {
+      "number": "70.8",
+      "translation": "Nor on one made from wood broken by an elephant.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गजभग्नकृते",
+          "gloss": "made from [wood] broken by an elephant"
+        },
+        {
+          "deva": "७०.८",
+          "gloss": "70.8"
+        }
+      ]
+    },
+    {
+      "number": "70.9",
+      "translation": "Nor on one made from wood burnt by lightning.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्युद्दग्धकृते",
+          "gloss": "made from [wood] burnt by lightning"
+        },
+        {
+          "deva": "७०.९",
+          "gloss": "70.9"
+        }
+      ]
+    },
+    {
+      "number": "70.10",
+      "translation": "Nor on a broken one.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भिन्ने",
+          "gloss": "on a broken one"
+        },
+        {
+          "deva": "७०.१०",
+          "gloss": "70.10"
+        }
+      ]
+    },
+    {
+      "number": "70.11",
+      "translation": "Nor on one made of fire-scorched wood.",
+      "words": [
+        {
+          "deva": "नाग्निपृष्ठे",
+          "gloss": "not on a fire-scorched (bed/wood) (uncertain)"
+        },
+        {
+          "deva": "७०.११",
+          "gloss": "70.11"
+        }
+      ]
+    },
+    {
+      "number": "70.12",
+      "translation": "Nor on one made from the wood of a tree watered from a pot.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "घटासिक्तद्रुमजे",
+          "gloss": "born of a tree watered from a pot"
+        },
+        {
+          "deva": "७०.१२",
+          "gloss": "70.12"
+        }
+      ]
+    },
+    {
+      "number": "70.13",
+      "translation": "Nor in cremation grounds, empty houses, or temples.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "श्मशानशून्यालयदेवतायतनेषु",
+          "gloss": "in cremation grounds, empty houses, or temples"
+        },
+        {
+          "deva": "७०.१३",
+          "gloss": "70.13"
+        }
+      ]
+    },
+    {
+      "number": "70.14",
+      "translation": "Nor among restless/fickle people.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चपलमध्ये",
+          "gloss": "in the midst of restless/fickle people"
+        },
+        {
+          "deva": "७०.१४",
+          "gloss": "70.14"
+        }
+      ]
+    },
+    {
+      "number": "70.15",
+      "translation": "Nor among women.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नारीमध्ये",
+          "gloss": "in the midst of women"
+        },
+        {
+          "deva": "७०.१५",
+          "gloss": "70.15"
+        }
+      ]
+    },
+    {
+      "number": "70.16",
+      "translation": "Nor above grain, cows, teachers, fire, or gods.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "धान्यगोगुरुहुताशनसुराणाम्",
+          "gloss": "of grain, cows, teachers, fire, and gods"
+        },
+        {
+          "deva": "उपरि",
+          "gloss": "above/over"
+        },
+        {
+          "deva": "७०.१६",
+          "gloss": "70.16"
+        }
+      ]
+    },
+    {
+      "number": "70.17",
+      "translation": "And being unclean, he should not sleep by day, nor at the two twilights, nor on an ash-covered place, nor in an impure place, nor in a wet place, nor on a mountain top.",
+      "words": [
+        {
+          "deva": "नोच्छिष्टो",
+          "gloss": "and not one who is ucchiṣṭa (unclean from eating)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "सुप्यात्",
+          "gloss": "one should sleep"
+        },
+        {
+          "deva": "संध्ययोर्",
+          "gloss": "at the two twilights"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भस्मनि",
+          "gloss": "on ash"
+        },
+        {
+          "deva": "देशे",
+          "gloss": "in a place"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अशुचौ",
+          "gloss": "in an impure (place)"
+        },
+        {
+          "deva": "नार्द्रे",
+          "gloss": "not in a wet (place)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पर्वतमस्तके",
+          "gloss": "on a mountain top"
+        },
+        {
+          "deva": "७०.१७",
+          "gloss": "70.17"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "70.4",
+      "reading": "नानुवंशम्",
+      "note": "The printed reading is obscure; following the traditional interpretation it is taken as 'wet/fresh bamboo' (the gloss is marked uncertain)."
+    },
+    {
+      "unit": "70.11",
+      "reading": "नाग्निपृष्ठे",
+      "note": "अग्निपृष्ठ is obscure in this list of beds; rendered provisionally as a bed or piece of wood scorched by fire."
+    }
+  ]
+}

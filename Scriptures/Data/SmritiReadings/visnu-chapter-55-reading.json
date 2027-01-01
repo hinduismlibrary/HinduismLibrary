@@ -1,0 +1,1053 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 55",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_55.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-055.txt",
+    "sha256": "505b7445b7c01dbc8f42cfc00fb403f6dd5de3ce1473763d4a5acee52c5e57fb",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 55; direct mūla p/lg elements with IDs ViS_55.1–ViS_55.21 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "55.1",
+      "translation": "Now the secret penances (are stated).",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "रहस्यप्रायश्चित्तानि",
+          "gloss": "the secret penances"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are (stated)"
+        },
+        {
+          "deva": "५५.१",
+          "gloss": "55.1"
+        }
+      ]
+    },
+    {
+      "number": "55.2",
+      "translation": "Having reached a flowing stream and bathed, daily performing sixteen breath-controls with their prescribed characteristics, eating sacrificial fare once a day, in a month a Brahmin-slayer becomes purified.",
+      "words": [
+        {
+          "deva": "स्रवन्तीम्",
+          "gloss": "a flowing stream (or a river named Sravantī) (uncertain)"
+        },
+        {
+          "deva": "आसाद्य",
+          "gloss": "having reached"
+        },
+        {
+          "deva": "स्नातः",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "प्रत्यहं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "षोडश",
+          "gloss": "sixteen"
+        },
+        {
+          "deva": "प्राणायामान्",
+          "gloss": "breath-controls"
+        },
+        {
+          "deva": "सलक्षणान्",
+          "gloss": "with their prescribed characteristics"
+        },
+        {
+          "deva": "कृत्वैककालं",
+          "gloss": "having done (them) at one time (of day)"
+        },
+        {
+          "deva": "हविष्याशी",
+          "gloss": "eating sacrificial (haviṣya) fare"
+        },
+        {
+          "deva": "मासेन",
+          "gloss": "in a month"
+        },
+        {
+          "deva": "ब्रह्महा",
+          "gloss": "a Brahmin-slayer"
+        },
+        {
+          "deva": "पूतो",
+          "gloss": "purified"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "५५.२",
+          "gloss": "55.2"
+        }
+      ]
+    },
+    {
+      "number": "55.3",
+      "translation": "At the end of the rite he should give a milk-yielding cow.",
+      "words": [
+        {
+          "deva": "कर्मणो",
+          "gloss": "of the rite"
+        },
+        {
+          "deva": "ऽन्ते",
+          "gloss": "at the end (ante)"
+        },
+        {
+          "deva": "पयस्विनीं",
+          "gloss": "milk-yielding"
+        },
+        {
+          "deva": "गां",
+          "gloss": "cow"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५५.३",
+          "gloss": "55.3"
+        }
+      ]
+    },
+    {
+      "number": "55.4",
+      "translation": "And by the Aghamarṣaṇa vow a liquor-drinker becomes purified.",
+      "words": [
+        {
+          "deva": "व्रतेनाघमर्षणेन",
+          "gloss": "by the Aghamarṣaṇa vow"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुरापः",
+          "gloss": "a liquor-drinker"
+        },
+        {
+          "deva": "पूतो",
+          "gloss": "purified"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "५५.४",
+          "gloss": "55.4"
+        }
+      ]
+    },
+    {
+      "number": "55.5",
+      "translation": "By reciting the Gāyatrī ten thousand times, a gold-thief (becomes purified).",
+      "words": [
+        {
+          "deva": "गायत्रीदशसाहस्रजपेन",
+          "gloss": "by reciting the Gāyatrī ten thousand times"
+        },
+        {
+          "deva": "सुवर्णस्तेयकृत्",
+          "gloss": "a gold-thief"
+        },
+        {
+          "deva": "५५.५",
+          "gloss": "55.5"
+        }
+      ]
+    },
+    {
+      "number": "55.6",
+      "translation": "Having fasted three nights, by recitation and fire-offering of the Puruṣa-sūkta, a violator of his guru's bed (becomes purified).",
+      "words": [
+        {
+          "deva": "त्रिरात्रोपोषितः",
+          "gloss": "having fasted for three nights"
+        },
+        {
+          "deva": "पुरुषसूक्तजपहोमाभ्यां",
+          "gloss": "by recitation and fire-offering of the Puruṣa-sūkta"
+        },
+        {
+          "deva": "गुरुतल्पगः",
+          "gloss": "one who violates his guru's bed"
+        },
+        {
+          "deva": "५५.६",
+          "gloss": "55.6"
+        }
+      ]
+    },
+    {
+      "number": "55.7",
+      "translation": "As the Aśvamedha, the king of sacrifices, removes all sins, so the Aghamarṣaṇa hymn removes all sins.",
+      "words": [
+        {
+          "deva": "यथाश्वमेधः",
+          "gloss": "as the Aśvamedha"
+        },
+        {
+          "deva": "क्रतुराट्",
+          "gloss": "king of sacrifices"
+        },
+        {
+          "deva": "सर्वपापापनोदकः",
+          "gloss": "removing all sins"
+        },
+        {
+          "deva": "तथाघमर्षणं",
+          "gloss": "so the Aghamarṣaṇa"
+        },
+        {
+          "deva": "सूक्तं",
+          "gloss": "hymn"
+        },
+        {
+          "deva": "सर्वपापापनोदकम्",
+          "gloss": "removing all sins"
+        },
+        {
+          "deva": "५५.७",
+          "gloss": "55.7"
+        }
+      ]
+    },
+    {
+      "number": "55.8",
+      "translation": "A twice-born should perform prāṇāyāma for the removal of all sins; all the sins of the twice-born are burned away by prāṇāyāmas.",
+      "words": [
+        {
+          "deva": "प्राणायामं",
+          "gloss": "breath-control (prāṇāyāma)"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "सर्वपापापनुत्तये",
+          "gloss": "for the removal of all sins"
+        },
+        {
+          "deva": "दह्यन्ते",
+          "gloss": "are burned"
+        },
+        {
+          "deva": "सर्वपापानि",
+          "gloss": "all sins"
+        },
+        {
+          "deva": "प्राणायामैर्",
+          "gloss": "by breath-controls"
+        },
+        {
+          "deva": "द्विजस्य",
+          "gloss": "of the twice-born"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "५५.८",
+          "gloss": "55.8"
+        }
+      ]
+    },
+    {
+      "number": "55.9",
+      "translation": "With the vyāhṛtis and with Om, the Gāyatrī together with its head (verse), he should recite three times with lengthened breath; that is called prāṇāyāma.",
+      "words": [
+        {
+          "deva": "सव्याहृतिं",
+          "gloss": "with the vyāhṛtis"
+        },
+        {
+          "deva": "सप्रणवां",
+          "gloss": "with the praṇava (Om)"
+        },
+        {
+          "deva": "गायत्रीं",
+          "gloss": "the Gāyatrī"
+        },
+        {
+          "deva": "शिरसा",
+          "gloss": "with the head (verse)"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "त्रिः",
+          "gloss": "three times"
+        },
+        {
+          "deva": "पठेद्",
+          "gloss": "should recite"
+        },
+        {
+          "deva": "आयतप्राणः",
+          "gloss": "with lengthened breath"
+        },
+        {
+          "deva": "प्राणायामः",
+          "gloss": "breath-control"
+        },
+        {
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "उच्यते",
+          "gloss": "is called"
+        },
+        {
+          "deva": "५५.९",
+          "gloss": "55.9"
+        }
+      ]
+    },
+    {
+      "number": "55.10",
+      "translation": "Prajāpati milked forth the three Vedas as the letter a, and u, and m, and 'bhūr, bhuvaḥ, svar'.",
+      "words": [
+        {
+          "deva": "अकारं",
+          "gloss": "the letter a"
+        },
+        {
+          "deva": "चाप्य्",
+          "gloss": "and also (ca + api)"
+        },
+        {
+          "deva": "उकारं",
+          "gloss": "the letter u"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मकारं",
+          "gloss": "the letter m"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रजापतिः",
+          "gloss": "Prajāpati"
+        },
+        {
+          "deva": "वेदत्रयान्",
+          "gloss": "the three Vedas"
+        },
+        {
+          "deva": "निरदुहद्",
+          "gloss": "milked forth"
+        },
+        {
+          "deva": "भूर्",
+          "gloss": "bhūr"
+        },
+        {
+          "deva": "भुवः",
+          "gloss": "bhuvaḥ"
+        },
+        {
+          "deva": "स्वर्",
+          "gloss": "svar"
+        },
+        {
+          "deva": "इतीति",
+          "gloss": "iti iti (printed repetition; uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५५.१०",
+          "gloss": "55.10"
+        }
+      ]
+    },
+    {
+      "number": "55.11",
+      "translation": "But from those three Vedas Parameṣṭhin Prajāpati milked forth quarter by quarter; that is thus the ṛc verses of this Sāvitrī.",
+      "words": [
+        {
+          "deva": "त्रिभ्य",
+          "gloss": "from the three"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "वेदेभ्यः",
+          "gloss": "Vedas"
+        },
+        {
+          "deva": "पादं",
+          "gloss": "quarter"
+        },
+        {
+          "deva": "पादम्",
+          "gloss": "quarter (distributive)"
+        },
+        {
+          "deva": "अदूदुहत्",
+          "gloss": "he milked forth"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (iti)"
+        },
+        {
+          "deva": "ऋचो",
+          "gloss": "the ṛc verses"
+        },
+        {
+          "deva": "ऽस्याः",
+          "gloss": "of this"
+        },
+        {
+          "deva": "सावित्र्याः",
+          "gloss": "Sāvitrī"
+        },
+        {
+          "deva": "परमेष्ठी",
+          "gloss": "Parameṣṭhin"
+        },
+        {
+          "deva": "प्रजापतिः",
+          "gloss": "Prajāpati"
+        },
+        {
+          "deva": "५५.११",
+          "gloss": "55.11"
+        }
+      ]
+    },
+    {
+      "number": "55.12",
+      "translation": "Reciting this syllable and this (Gāyatrī) preceded by the vyāhṛtis at the two twilights, a Veda-knowing Brahmin is joined to the merit of the Veda.",
+      "words": [
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "अक्षरम्",
+          "gloss": "syllable"
+        },
+        {
+          "deva": "एतां",
+          "gloss": "this (Gāyatrī)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जपन्",
+          "gloss": "reciting"
+        },
+        {
+          "deva": "व्याहृतिपूर्विकाम्",
+          "gloss": "preceded by the vyāhṛtis"
+        },
+        {
+          "deva": "संध्ययोर्",
+          "gloss": "at the two twilights"
+        },
+        {
+          "deva": "वेदविद्",
+          "gloss": "Veda-knowing"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "Brahmin"
+        },
+        {
+          "deva": "वेदपुण्येन",
+          "gloss": "with the merit of the Veda"
+        },
+        {
+          "deva": "युज्यते",
+          "gloss": "is joined"
+        },
+        {
+          "deva": "५५.१२",
+          "gloss": "55.12"
+        }
+      ]
+    },
+    {
+      "number": "55.13",
+      "translation": "But a twice-born who recites this triad a thousand times outside is freed after a month from even a great sin, as a snake from its skin.",
+      "words": [
+        {
+          "deva": "सहस्रकृत्वस्",
+          "gloss": "a thousand times"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "अभ्यस्य",
+          "gloss": "having practiced (recited)"
+        },
+        {
+          "deva": "बहिर्",
+          "gloss": "outside"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "त्रिकं",
+          "gloss": "triad"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "महतो",
+          "gloss": "great"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "even (api)"
+        },
+        {
+          "deva": "एनसो",
+          "gloss": "from sin"
+        },
+        {
+          "deva": "मासात्",
+          "gloss": "after a month"
+        },
+        {
+          "deva": "त्वचेवाहिर्",
+          "gloss": "as a snake from its skin"
+        },
+        {
+          "deva": "विमुच्यते",
+          "gloss": "is freed"
+        },
+        {
+          "deva": "५५.१३",
+          "gloss": "55.13"
+        }
+      ]
+    },
+    {
+      "number": "55.14",
+      "translation": "One of Brahmin, Kṣatriya, or Vaiśya birth who is devoid of this triad and of his own rite at the (proper) time incurs reproach among the virtuous.",
+      "words": [
+        {
+          "deva": "एतत्त्रयविसंयुक्तः",
+          "gloss": "devoid of this triad"
+        },
+        {
+          "deva": "काले",
+          "gloss": "at the (proper) time"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "क्रियया",
+          "gloss": "by (his) rite"
+        },
+        {
+          "deva": "स्वया",
+          "gloss": "his own"
+        },
+        {
+          "deva": "विप्रक्षत्रियविड्जातिर्",
+          "gloss": "one of Brahmin, Kṣatriya, or Vaiśya birth"
+        },
+        {
+          "deva": "गर्हणां",
+          "gloss": "reproach"
+        },
+        {
+          "deva": "याति",
+          "gloss": "incurs"
+        },
+        {
+          "deva": "साधुषु",
+          "gloss": "among the virtuous"
+        },
+        {
+          "deva": "५५.१४",
+          "gloss": "55.14"
+        }
+      ]
+    },
+    {
+      "number": "55.15",
+      "translation": "The three great vyāhṛtis preceded by Om are imperishable, and the three-footed Gāyatrī is to be known; the Brahmin is the mouth.",
+      "words": [
+        {
+          "deva": "ओंकारपूर्विकास्",
+          "gloss": "preceded by Om"
+        },
+        {
+          "deva": "तिस्रो",
+          "gloss": "the three"
+        },
+        {
+          "deva": "महाव्याहृतयो",
+          "gloss": "great vyāhṛtis"
+        },
+        {
+          "deva": "ऽव्ययाः",
+          "gloss": "imperishable"
+        },
+        {
+          "deva": "त्रिपदा",
+          "gloss": "three-footed"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed (ca + eva)"
+        },
+        {
+          "deva": "गायत्री",
+          "gloss": "Gāyatrī"
+        },
+        {
+          "deva": "विज्ञेया",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "the Brahmin (nom.; uncertain syntax)"
+        },
+        {
+          "deva": "मुखम्",
+          "gloss": "mouth (uncertain: 'the Brahmin is the mouth' or 'the mouth of the Brahmin')"
+        },
+        {
+          "deva": "५५.१५",
+          "gloss": "55.15"
+        }
+      ]
+    },
+    {
+      "number": "55.16",
+      "translation": "Whoever recites this day after day for three years, untiring, he reaches the supreme Brahman, becoming wind and having space as his form.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "ऽधीते",
+          "gloss": "recites (studies)"
+        },
+        {
+          "deva": "ऽहन्य्",
+          "gloss": "day"
+        },
+        {
+          "deva": "अहन्य्",
+          "gloss": "day (distributive)"
+        },
+        {
+          "deva": "एतां",
+          "gloss": "this"
+        },
+        {
+          "deva": "त्रीणि",
+          "gloss": "three"
+        },
+        {
+          "deva": "वर्षाण्य्",
+          "gloss": "years"
+        },
+        {
+          "deva": "अतन्द्रितः",
+          "gloss": "untiring"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "ब्रह्म",
+          "gloss": "Brahman"
+        },
+        {
+          "deva": "परम्",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "अभ्येति",
+          "gloss": "goes to"
+        },
+        {
+          "deva": "वायुभूतः",
+          "gloss": "having become wind"
+        },
+        {
+          "deva": "खमूर्तिमान्",
+          "gloss": "having space as form"
+        },
+        {
+          "deva": "५५.१६",
+          "gloss": "55.16"
+        }
+      ]
+    },
+    {
+      "number": "55.17",
+      "translation": "The one-syllable (Om) is the supreme Brahman; the breath-controls are the supreme austerity; nothing is higher than the Sāvitrī; truth is superior to silence.",
+      "words": [
+        {
+          "deva": "एकाक्षरं",
+          "gloss": "the one-syllable (Om)"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "ब्रह्म",
+          "gloss": "Brahman"
+        },
+        {
+          "deva": "प्राणायामाः",
+          "gloss": "the breath-controls"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "तपः",
+          "gloss": "austerity"
+        },
+        {
+          "deva": "सावित्र्यास्",
+          "gloss": "than the Sāvitrī"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "परं",
+          "gloss": "higher"
+        },
+        {
+          "deva": "नान्यन्",
+          "gloss": "nothing else (na + anyat)"
+        },
+        {
+          "deva": "मौनात्",
+          "gloss": "than silence"
+        },
+        {
+          "deva": "सत्यं",
+          "gloss": "truth"
+        },
+        {
+          "deva": "विशिष्यते",
+          "gloss": "excels (is distinguished)"
+        },
+        {
+          "deva": "५५.१७",
+          "gloss": "55.17"
+        }
+      ]
+    },
+    {
+      "number": "55.18",
+      "translation": "All Vedic acts of offering and sacrificing perish; but the imperishable is to be known as the imperishable, Brahmā and Prajāpati.",
+      "words": [
+        {
+          "deva": "क्षरन्ति",
+          "gloss": "perish"
+        },
+        {
+          "deva": "सर्वा",
+          "gloss": "all"
+        },
+        {
+          "deva": "वैदिक्यो",
+          "gloss": "Vedic"
+        },
+        {
+          "deva": "जुहोतियजतिक्रियाः",
+          "gloss": "acts of offering and sacrificing"
+        },
+        {
+          "deva": "अक्षरं",
+          "gloss": "the imperishable"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "अक्षरं",
+          "gloss": "as the imperishable"
+        },
+        {
+          "deva": "ज्ञेयं",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "ब्रह्मा",
+          "gloss": "Brahmā"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed (ca + eva)"
+        },
+        {
+          "deva": "प्रजापतिः",
+          "gloss": "Prajāpati"
+        },
+        {
+          "deva": "५५.१८",
+          "gloss": "55.18"
+        }
+      ]
+    },
+    {
+      "number": "55.19",
+      "translation": "The japa sacrifice is superior to the ritual sacrifice by ten qualities; the whispered (japa) is a hundredfold, and the mental is declared a thousandfold.",
+      "words": [
+        {
+          "deva": "विधियज्ञाज्",
+          "gloss": "than the ritual sacrifice"
+        },
+        {
+          "deva": "जपयज्ञो",
+          "gloss": "the japa sacrifice"
+        },
+        {
+          "deva": "विशिष्टो",
+          "gloss": "superior"
+        },
+        {
+          "deva": "दशभिर्",
+          "gloss": "by ten"
+        },
+        {
+          "deva": "गुणैः",
+          "gloss": "qualities"
+        },
+        {
+          "deva": "उपांशुः",
+          "gloss": "whispered"
+        },
+        {
+          "deva": "स्याच्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "छतगुणः",
+          "gloss": "hundredfold"
+        },
+        {
+          "deva": "सहस्रो",
+          "gloss": "thousandfold"
+        },
+        {
+          "deva": "मानसः",
+          "gloss": "mental"
+        },
+        {
+          "deva": "स्मृतः",
+          "gloss": "remembered (declared)"
+        },
+        {
+          "deva": "५५.१९",
+          "gloss": "55.19"
+        }
+      ]
+    },
+    {
+      "number": "55.20",
+      "translation": "Those four pāka sacrifices, together with the ritual sacrifice, all of them do not merit a sixteenth part of the japa sacrifice.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "those which"
+        },
+        {
+          "deva": "पाकयज्ञाश्",
+          "gloss": "pāka sacrifices"
+        },
+        {
+          "deva": "चत्वारो",
+          "gloss": "four"
+        },
+        {
+          "deva": "विधियज्ञसमन्विताः",
+          "gloss": "together with the ritual sacrifice"
+        },
+        {
+          "deva": "ते",
+          "gloss": "those"
+        },
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "जपयज्ञस्य",
+          "gloss": "of the japa sacrifice"
+        },
+        {
+          "deva": "कलां",
+          "gloss": "a part"
+        },
+        {
+          "deva": "नार्हन्ति",
+          "gloss": "do not merit"
+        },
+        {
+          "deva": "षोडशीम्",
+          "gloss": "sixteenth"
+        },
+        {
+          "deva": "५५.२०",
+          "gloss": "55.20"
+        }
+      ]
+    },
+    {
+      "number": "55.21",
+      "translation": "A Brahmin should attain perfection by japa alone; there is no doubt here. He may perform another (rite) or he may not; he is called a friendly Brahmin.",
+      "words": [
+        {
+          "deva": "जप्येनैव",
+          "gloss": "by japa alone (japyena + eva)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "संसिध्येद्",
+          "gloss": "should attain perfection"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "a Brahmin"
+        },
+        {
+          "deva": "नात्र",
+          "gloss": "not here (na + atra)"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "he may perform"
+        },
+        {
+          "deva": "अन्यन्",
+          "gloss": "another"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कुर्यान्",
+          "gloss": "he may perform"
+        },
+        {
+          "deva": "मैत्रो",
+          "gloss": "friendly"
+        },
+        {
+          "deva": "ब्राह्मण",
+          "gloss": "a Brahmin"
+        },
+        {
+          "deva": "उच्यते",
+          "gloss": "is called"
+        },
+        {
+          "deva": "५५.२१",
+          "gloss": "55.21"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "55.2",
+      "reading": "स्रवन्तीम्",
+      "note": "May denote any flowing stream or river, or a river named Sravantī; glossed provisionally as 'a flowing stream'."
+    },
+    {
+      "unit": "55.10",
+      "reading": "इतीति",
+      "note": "Printed with repeated iti (itīti); retained as printed and glossed 'iti iti'."
+    },
+    {
+      "unit": "55.15",
+      "reading": "ब्राह्मणो मुखम्",
+      "note": "Syntactically ambiguous: brāhmaṇaḥ can be read as nominative 'the Brahmin is the mouth' or the phrase can be understood as 'the mouth of the Brahmin'."
+    }
+  ]
+}

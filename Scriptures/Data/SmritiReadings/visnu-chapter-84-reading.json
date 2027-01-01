@@ -1,0 +1,155 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 84",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_84.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-084.txt",
+    "sha256": "55b73841e48fcd8457d1933137ce03ba0604b1953ee54225ee8456bb41b354b0",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 84; direct mūla p/lg elements with IDs ViS_84.1–ViS_84.4 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "84.1",
+      "translation": "He should not perform a śrāddha in a mleccha region.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "म्लेच्छविषये",
+          "gloss": "in a mleccha region"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "the śrāddha"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "८४.१",
+          "gloss": "84.1"
+        }
+      ]
+    },
+    {
+      "number": "84.2",
+      "translation": "He should not go to a mleccha region.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गच्छेन्",
+          "gloss": "he should go"
+        },
+        {
+          "deva": "म्लेच्छविषयम्",
+          "gloss": "to a mleccha region"
+        },
+        {
+          "deva": "८४.२",
+          "gloss": "84.2"
+        }
+      ]
+    },
+    {
+      "number": "84.3",
+      "translation": "Having drunk water at others' watering places, he attains equality with them, it is said.",
+      "words": [
+        {
+          "deva": "परनिपानेष्व्",
+          "gloss": "at others' watering places (paranipāna)"
+        },
+        {
+          "deva": "अपः",
+          "gloss": "water"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "तत्साम्यम्",
+          "gloss": "equality with them (tat-sāmya)"
+        },
+        {
+          "deva": "उपगच्छतीति",
+          "gloss": "he attains, it is said (upagacchati + iti)"
+        },
+        {
+          "deva": "८४.३",
+          "gloss": "84.3"
+        }
+      ]
+    },
+    {
+      "number": "84.4",
+      "translation": "That country in which the four-varṇa order does not exist is to be known as a mleccha country; Āryāvarta is other than that.",
+      "words": [
+        {
+          "deva": "चातुर्वर्ण्यव्यवस्थानं",
+          "gloss": "the establishment of the four varṇas (cāturvarṇya)"
+        },
+        {
+          "deva": "यस्मिन्",
+          "gloss": "in which"
+        },
+        {
+          "deva": "देशे",
+          "gloss": "country"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists"
+        },
+        {
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "म्लेच्छदेशो",
+          "gloss": "mleccha country (mleccha-deśa)"
+        },
+        {
+          "deva": "जिज्ञेय",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "आर्यावर्तस्",
+          "gloss": "Āryāvarta"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "from that/than that"
+        },
+        {
+          "deva": "परः",
+          "gloss": "other/beyond"
+        },
+        {
+          "deva": "८४.४",
+          "gloss": "84.4"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

@@ -1,0 +1,103 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 39",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_39.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-039.txt",
+    "sha256": "4874917f7bfce066e206033889e8ba4cd43ca741b2259e40f744a6760d5c12c7",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 39; direct mūla p/lg elements with IDs ViS_39.1–ViS_39.2 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "39.1",
+      "translation": "Killing domestic and wild animals is saṅkarīkaraṇa (causing mixture of castes).",
+      "words": [
+        {
+          "deva": "ग्राम्यारण्यानां",
+          "gloss": "of domestic and wild"
+        },
+        {
+          "deva": "पशूनां",
+          "gloss": "animals"
+        },
+        {
+          "deva": "हिंसा",
+          "gloss": "killing/injury"
+        },
+        {
+          "deva": "संकरीकरणम्",
+          "gloss": "saṅkarīkaraṇa (causing mixture of castes)"
+        },
+        {
+          "deva": "३९.१",
+          "gloss": "39.1"
+        }
+      ]
+    },
+    {
+      "number": "39.2",
+      "translation": "Having committed saṅkarīkaraṇa, he should eat barley-gruel for a month, or else he should perform the Kṛcchrātikṛcchra expiation.",
+      "words": [
+        {
+          "deva": "संकरीकरणं",
+          "gloss": "saṅkarīkaraṇa"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "मासम्",
+          "gloss": "for a month"
+        },
+        {
+          "deva": "अश्नीत",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "यावकम्",
+          "gloss": "barley-gruel (yāvaka)"
+        },
+        {
+          "deva": "कृच्छ्रातिकृच्छ्रम्",
+          "gloss": "the Kṛcchrātikṛcchra penance"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "or else"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed/but"
+        },
+        {
+          "deva": "कारयेत्",
+          "gloss": "he should perform / cause to be performed"
+        },
+        {
+          "deva": "३९.२",
+          "gloss": "39.2"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

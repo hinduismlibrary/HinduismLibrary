@@ -1,0 +1,2799 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 3",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_3.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-003.txt",
+    "sha256": "6c2bfc24b688cff9bd7c381e049fc1ac9badea251dda397490cbad74a0a33bb7",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 3; direct mūla p/lg elements with IDs ViS_3.1–ViS_3.98 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "3.1",
+      "translation": "Now the dharmas of kings.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "राजधर्माः",
+          "gloss": "dharmas of kings"
+        },
+        {
+          "deva": "३.१",
+          "gloss": "3.1"
+        }
+      ]
+    },
+    {
+      "number": "3.2",
+      "translation": "Protection of subjects.",
+      "words": [
+        {
+          "deva": "प्रजापरिपालनम्",
+          "gloss": "protection of subjects"
+        },
+        {
+          "deva": "३.२",
+          "gloss": "3.2"
+        }
+      ]
+    },
+    {
+      "number": "3.3",
+      "translation": "Establishing the varṇas and āśramas each in their own dharma.",
+      "words": [
+        {
+          "deva": "वर्णाश्रमाणां",
+          "gloss": "of varṇas and āśramas"
+        },
+        {
+          "deva": "स्वे",
+          "gloss": "in their own"
+        },
+        {
+          "deva": "स्वे",
+          "gloss": "in their own"
+        },
+        {
+          "deva": "धर्मे",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "व्यवस्थापनम्",
+          "gloss": "establishing"
+        },
+        {
+          "deva": "३.३",
+          "gloss": "3.3"
+        }
+      ]
+    },
+    {
+      "number": "3.4",
+      "translation": "And the king should take up a country that is dry land, suitable for cattle, and rich in grain.",
+      "words": [
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जाङ्गलं",
+          "gloss": "dry land (jāṅgala)"
+        },
+        {
+          "deva": "पशव्यं",
+          "gloss": "suitable for cattle"
+        },
+        {
+          "deva": "सस्योपेतं",
+          "gloss": "abounding in grain"
+        },
+        {
+          "deva": "देशम्",
+          "gloss": "country"
+        },
+        {
+          "deva": "आश्रयेत्",
+          "gloss": "should take up"
+        },
+        {
+          "deva": "३.४",
+          "gloss": "3.4"
+        }
+      ]
+    },
+    {
+      "number": "3.5",
+      "translation": "and predominantly (inhabited by) vaiśyas and śūdras.",
+      "words": [
+        {
+          "deva": "वैश्यशूद्रप्रायं",
+          "gloss": "predominantly vaiśyas and śūdras"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.५",
+          "gloss": "3.5"
+        }
+      ]
+    },
+    {
+      "number": "3.6",
+      "translation": "There he should take up as a fortress one of the fortresses consisting of desert, human, earthen, water, tree, or mountain.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "धन्वनृमहीवारिवृक्षगिरिदुर्गाणाम्",
+          "gloss": "of desert, human, earthen, water, tree, and mountain fortresses"
+        },
+        {
+          "deva": "अन्यतमं",
+          "gloss": "one of them"
+        },
+        {
+          "deva": "दुर्गम्",
+          "gloss": "fortress"
+        },
+        {
+          "deva": "आश्रयेत्",
+          "gloss": "should take up"
+        },
+        {
+          "deva": "३.६",
+          "gloss": "3.6"
+        }
+      ]
+    },
+    {
+      "number": "3.7",
+      "translation": "And established there, he should appoint heads, each over his own village:",
+      "words": [
+        {
+          "deva": "तत्रस्थश्",
+          "gloss": "established there"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्वस्वग्रामाधिपान्",
+          "gloss": "lords of their respective villages"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should appoint"
+        },
+        {
+          "deva": "३.७",
+          "gloss": "3.7"
+        }
+      ]
+    },
+    {
+      "number": "3.8",
+      "translation": "overseers of ten,",
+      "words": [
+        {
+          "deva": "दशाध्यक्षान्",
+          "gloss": "overseers of ten"
+        },
+        {
+          "deva": "३.८",
+          "gloss": "3.8"
+        }
+      ]
+    },
+    {
+      "number": "3.9",
+      "translation": "overseers of a hundred,",
+      "words": [
+        {
+          "deva": "शताध्यक्षान्",
+          "gloss": "overseers of a hundred"
+        },
+        {
+          "deva": "३.९",
+          "gloss": "3.9"
+        }
+      ]
+    },
+    {
+      "number": "3.10",
+      "translation": "and district overseers.",
+      "words": [
+        {
+          "deva": "देशाध्यक्षांश्",
+          "gloss": "district overseers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.१०",
+          "gloss": "3.10"
+        }
+      ]
+    },
+    {
+      "number": "3.11",
+      "translation": "The village head should remove the faults of the villages.",
+      "words": [
+        {
+          "deva": "ग्रामदोषाणां",
+          "gloss": "of village faults"
+        },
+        {
+          "deva": "ग्रामाध्यक्षः",
+          "gloss": "village head"
+        },
+        {
+          "deva": "परिहारं",
+          "gloss": "removal"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should make"
+        },
+        {
+          "deva": "३.११",
+          "gloss": "3.11"
+        }
+      ]
+    },
+    {
+      "number": "3.12",
+      "translation": "If unable, he should report to the overseer of ten villages.",
+      "words": [
+        {
+          "deva": "अशक्तो",
+          "gloss": "unable"
+        },
+        {
+          "deva": "दशग्रामाध्यक्षाय",
+          "gloss": "to the overseer of ten villages"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "should report"
+        },
+        {
+          "deva": "३.१२",
+          "gloss": "3.12"
+        }
+      ]
+    },
+    {
+      "number": "3.13",
+      "translation": "He too, if unable, (should report) to the overseer of a hundred.",
+      "words": [
+        {
+          "deva": "सो",
+          "gloss": "he"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "too"
+        },
+        {
+          "deva": "अशक्तः",
+          "gloss": "unable"
+        },
+        {
+          "deva": "शताध्यक्षाय",
+          "gloss": "to the overseer of a hundred"
+        },
+        {
+          "deva": "३.१३",
+          "gloss": "3.13"
+        }
+      ]
+    },
+    {
+      "number": "3.14",
+      "translation": "He too, if unable, (should report) to the district overseer.",
+      "words": [
+        {
+          "deva": "सो",
+          "gloss": "he"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "too"
+        },
+        {
+          "deva": "अशक्तो",
+          "gloss": "unable"
+        },
+        {
+          "deva": "देशाध्यक्षाय",
+          "gloss": "to the district overseer"
+        },
+        {
+          "deva": "३.१४",
+          "gloss": "3.14"
+        }
+      ]
+    },
+    {
+      "number": "3.15",
+      "translation": "The district overseer too should eradicate the fault by every means.",
+      "words": [
+        {
+          "deva": "देशाध्यक्षो",
+          "gloss": "district overseer"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "too"
+        },
+        {
+          "deva": "सर्वात्मना",
+          "gloss": "by all means"
+        },
+        {
+          "deva": "दोषम्",
+          "gloss": "fault"
+        },
+        {
+          "deva": "उच्छिन्द्यात्",
+          "gloss": "should eradicate"
+        },
+        {
+          "deva": "३.१५",
+          "gloss": "3.15"
+        }
+      ]
+    },
+    {
+      "number": "3.16",
+      "translation": "He should employ trustworthy men in mines, toll posts, ferries, elephants, and forests (uncertain).",
+      "words": [
+        {
+          "deva": "आकरशुल्कतरनागवनेश्व्",
+          "gloss": "in mines, tolls, ferries, elephants, and forests (uncertain)"
+        },
+        {
+          "deva": "आप्तान्",
+          "gloss": "trustworthy men"
+        },
+        {
+          "deva": "नियुञ्जीत",
+          "gloss": "should employ"
+        },
+        {
+          "deva": "३.१६",
+          "gloss": "3.16"
+        }
+      ]
+    },
+    {
+      "number": "3.17",
+      "translation": "Righteous men in matters of dharma,",
+      "words": [
+        {
+          "deva": "धर्मिष्ठान्",
+          "gloss": "the most righteous"
+        },
+        {
+          "deva": "धर्मकार्येषु",
+          "gloss": "in dharma matters"
+        },
+        {
+          "deva": "३.१७",
+          "gloss": "3.17"
+        }
+      ]
+    },
+    {
+      "number": "3.18",
+      "translation": "skilled men in matters of wealth,",
+      "words": [
+        {
+          "deva": "निपुणान्",
+          "gloss": "skilled"
+        },
+        {
+          "deva": "अर्थकार्येषु",
+          "gloss": "in wealth matters"
+        },
+        {
+          "deva": "३.१८",
+          "gloss": "3.18"
+        }
+      ]
+    },
+    {
+      "number": "3.19",
+      "translation": "brave men in battle operations,",
+      "words": [
+        {
+          "deva": "शूरान्",
+          "gloss": "brave"
+        },
+        {
+          "deva": "संग्रामकर्मसु",
+          "gloss": "in battle operations"
+        },
+        {
+          "deva": "३.१९",
+          "gloss": "3.19"
+        }
+      ]
+    },
+    {
+      "number": "3.20",
+      "translation": "fierce men in fierce tasks,",
+      "words": [
+        {
+          "deva": "उग्रान्",
+          "gloss": "fierce"
+        },
+        {
+          "deva": "उग्रेषु",
+          "gloss": "in fierce tasks"
+        },
+        {
+          "deva": "३.२०",
+          "gloss": "3.20"
+        }
+      ]
+    },
+    {
+      "number": "3.21",
+      "translation": "eunuchs in matters concerning women.",
+      "words": [
+        {
+          "deva": "षण्ढान्",
+          "gloss": "eunuchs"
+        },
+        {
+          "deva": "स्त्रीषु",
+          "gloss": "in women's matters"
+        },
+        {
+          "deva": "३.२१",
+          "gloss": "3.21"
+        }
+      ]
+    },
+    {
+      "number": "3.22",
+      "translation": "From his subjects, for the purpose of the bali tax, he should take a sixth share of grain each year,",
+      "words": [
+        {
+          "deva": "प्रजाभ्यो",
+          "gloss": "from subjects"
+        },
+        {
+          "deva": "बल्यर्थं",
+          "gloss": "for the purpose of bali tax"
+        },
+        {
+          "deva": "संवत्सरेण",
+          "gloss": "by the year"
+        },
+        {
+          "deva": "धान्यतः",
+          "gloss": "from grain"
+        },
+        {
+          "deva": "षष्ठम्",
+          "gloss": "sixth"
+        },
+        {
+          "deva": "अंशम्",
+          "gloss": "share"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "३.२२",
+          "gloss": "3.22"
+        }
+      ]
+    },
+    {
+      "number": "3.23",
+      "translation": "and from all crops.",
+      "words": [
+        {
+          "deva": "सर्वसस्येभ्यश्",
+          "gloss": "from all crops"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.२३",
+          "gloss": "3.23"
+        }
+      ]
+    },
+    {
+      "number": "3.24",
+      "translation": "Two per hundred from cattle, gold, and clothes,",
+      "words": [
+        {
+          "deva": "द्विकं",
+          "gloss": "two (per)"
+        },
+        {
+          "deva": "शतं",
+          "gloss": "hundred"
+        },
+        {
+          "deva": "पशुहिरण्येभ्यो",
+          "gloss": "from cattle and gold"
+        },
+        {
+          "deva": "वस्त्रेभ्यश्",
+          "gloss": "from clothes"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.२४",
+          "gloss": "3.24"
+        }
+      ]
+    },
+    {
+      "number": "3.25",
+      "translation": "from meat, honey, ghee, medicines, perfumes, flowers, roots, fruits, juices, wood, leaves, hides, earthen vessels, stone vessels, and bamboo articles the king (takes) a sixth share.",
+      "words": [
+        {
+          "deva": "मांसमधुघृतौषधिगन्धपुष्पमूलफलरसदारुपत्राजिनमृद्भाण्डाश्मभाण्डवैदलेभ्यः",
+          "gloss": "from meat, honey, ghee, medicines, perfumes, flowers, roots, fruits, juices, wood, leaves, hides, earthen vessels, stone vessels, and bamboo articles"
+        },
+        {
+          "deva": "षाष्ठभागं",
+          "gloss": "sixth share"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "३.२५",
+          "gloss": "3.25"
+        }
+      ]
+    },
+    {
+      "number": "3.26",
+      "translation": "He should not take a tax from brāhmaṇas.",
+      "words": [
+        {
+          "deva": "ब्राह्मणेभ्यः",
+          "gloss": "from brāhmaṇas"
+        },
+        {
+          "deva": "करादानं",
+          "gloss": "taking of tax"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should make"
+        },
+        {
+          "deva": "३.२६",
+          "gloss": "3.26"
+        }
+      ]
+    },
+    {
+      "number": "3.27",
+      "translation": "For they are the king's dharma-makers (uncertain).",
+      "words": [
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "राज्ञो",
+          "gloss": "of the king"
+        },
+        {
+          "deva": "धर्मकराः",
+          "gloss": "dharma-makers (uncertain)"
+        },
+        {
+          "deva": "३.२७",
+          "gloss": "3.27"
+        }
+      ]
+    },
+    {
+      "number": "3.28",
+      "translation": "And the king is a sharer of a sixth part in the good and evil deeds of his subjects.",
+      "words": [
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रजाभ्यः",
+          "gloss": "from subjects"
+        },
+        {
+          "deva": "सुकृतदुष्कृतेभ्यः",
+          "gloss": "in good and evil deeds"
+        },
+        {
+          "deva": "षष्ठांशभाक्",
+          "gloss": "sixth-share partaker"
+        },
+        {
+          "deva": "३.२८",
+          "gloss": "3.28"
+        }
+      ]
+    },
+    {
+      "number": "3.29",
+      "translation": "And from goods of his own country he should take a tenth part as toll,",
+      "words": [
+        {
+          "deva": "स्वदेशपण्याच्",
+          "gloss": "from own-country goods"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शुल्कांशं",
+          "gloss": "toll share"
+        },
+        {
+          "deva": "दशमम्",
+          "gloss": "tenth"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "३.२९",
+          "gloss": "3.29"
+        }
+      ]
+    },
+    {
+      "number": "3.30",
+      "translation": "and from goods of another country the twentieth part.",
+      "words": [
+        {
+          "deva": "परदेशपण्याच्",
+          "gloss": "from foreign-country goods"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विंशतितमम्",
+          "gloss": "twentieth"
+        },
+        {
+          "deva": "३.३०",
+          "gloss": "3.30"
+        }
+      ]
+    },
+    {
+      "number": "3.31",
+      "translation": "Leaving the toll post, he should incur confiscation of all (his goods).",
+      "words": [
+        {
+          "deva": "शुल्कस्थानाद्",
+          "gloss": "from the toll post"
+        },
+        {
+          "deva": "अपाक्रामन्",
+          "gloss": "departing"
+        },
+        {
+          "deva": "सर्वापहारम्",
+          "gloss": "confiscation of all"
+        },
+        {
+          "deva": "आप्नुयात्",
+          "gloss": "should incur"
+        },
+        {
+          "deva": "३.३१",
+          "gloss": "3.31"
+        }
+      ]
+    },
+    {
+      "number": "3.32",
+      "translation": "Artisans and those living by work should perform one (day's) service for the king each month.",
+      "words": [
+        {
+          "deva": "शिल्पिनः",
+          "gloss": "artisans"
+        },
+        {
+          "deva": "कर्मजीविनश्",
+          "gloss": "those living by work"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मासेनैकं",
+          "gloss": "one per month"
+        },
+        {
+          "deva": "राज्ञः",
+          "gloss": "of the king"
+        },
+        {
+          "deva": "कर्म",
+          "gloss": "work"
+        },
+        {
+          "deva": "कुर्युः",
+          "gloss": "should do"
+        },
+        {
+          "deva": "३.३२",
+          "gloss": "3.32"
+        }
+      ]
+    },
+    {
+      "number": "3.33",
+      "translation": "The constituents are the lord, ministers, fortress, treasury, force, realm, and allies.",
+      "words": [
+        {
+          "deva": "स्वाम्यमात्यदुर्गकोशदण्डराष्ट्रमित्राणि",
+          "gloss": "lord, ministers, fortress, treasury, force, realm, and allies"
+        },
+        {
+          "deva": "प्रकृतयः",
+          "gloss": "constituents"
+        },
+        {
+          "deva": "३.३३",
+          "gloss": "3.33"
+        }
+      ]
+    },
+    {
+      "number": "3.34",
+      "translation": "And he should destroy those who corrupt them.",
+      "words": [
+        {
+          "deva": "तद्दूषकांश्",
+          "gloss": "those corrupting them"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हन्यात्",
+          "gloss": "should destroy"
+        },
+        {
+          "deva": "३.३४",
+          "gloss": "3.34"
+        }
+      ]
+    },
+    {
+      "number": "3.35",
+      "translation": "And he should have spies as his eyes in his own and in other realms.",
+      "words": [
+        {
+          "deva": "स्वराष्ट्रपरराष्ट्रयोश्",
+          "gloss": "of own realm and other realm"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "चारचक्षुः",
+          "gloss": "spy-eyed"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "३.३५",
+          "gloss": "3.35"
+        }
+      ]
+    },
+    {
+      "number": "3.36",
+      "translation": "He should honour the virtuous.",
+      "words": [
+        {
+          "deva": "साधूनां",
+          "gloss": "of the virtuous"
+        },
+        {
+          "deva": "पूजनं",
+          "gloss": "honouring"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "३.३६",
+          "gloss": "3.36"
+        }
+      ]
+    },
+    {
+      "number": "3.37",
+      "translation": "And he should destroy the wicked.",
+      "words": [
+        {
+          "deva": "दुष्टांश्",
+          "gloss": "the wicked"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हन्यात्",
+          "gloss": "should destroy"
+        },
+        {
+          "deva": "३.३७",
+          "gloss": "3.37"
+        }
+      ]
+    },
+    {
+      "number": "3.38",
+      "translation": "Toward enemies, friends, neutrals, and middling powers, he should apply conciliation, dissension, gifts, and punishment according to fitness and time.",
+      "words": [
+        {
+          "deva": "शत्रुमित्रोदासीनमध्यमेषु",
+          "gloss": "among enemies, friends, neutrals, and middling"
+        },
+        {
+          "deva": "सामभेददानदण्डान्",
+          "gloss": "conciliation, dissension, gifts, and punishment"
+        },
+        {
+          "deva": "यथार्हं",
+          "gloss": "according to fitness"
+        },
+        {
+          "deva": "यथाकालं",
+          "gloss": "according to time"
+        },
+        {
+          "deva": "प्रयुञ्जीत",
+          "gloss": "should apply"
+        },
+        {
+          "deva": "३.३८",
+          "gloss": "3.38"
+        }
+      ]
+    },
+    {
+      "number": "3.39",
+      "translation": "And he should resort to peace, war, marching, encamping, seeking refuge, and duplicity according to time.",
+      "words": [
+        {
+          "deva": "संधिविग्रहयानासनसंश्रयद्वैधीभावांश्",
+          "gloss": "peace, war, marching, sitting, refuge, and duplicity"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यथाकालम्",
+          "gloss": "according to time"
+        },
+        {
+          "deva": "आश्रयेत्",
+          "gloss": "should resort to"
+        },
+        {
+          "deva": "३.३९",
+          "gloss": "3.39"
+        }
+      ]
+    },
+    {
+      "number": "3.40",
+      "translation": "He should set out on expedition in Caitra or Mārgaśīrṣa,",
+      "words": [
+        {
+          "deva": "चैत्रे",
+          "gloss": "in Caitra"
+        },
+        {
+          "deva": "मार्गशीर्षे",
+          "gloss": "in Mārgaśīrṣa"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "यात्रां",
+          "gloss": "expedition"
+        },
+        {
+          "deva": "यायात्",
+          "gloss": "should go"
+        },
+        {
+          "deva": "३.४०",
+          "gloss": "3.40"
+        }
+      ]
+    },
+    {
+      "number": "3.41",
+      "translation": "or when the enemy is in calamity.",
+      "words": [
+        {
+          "deva": "परस्य",
+          "gloss": "of the enemy"
+        },
+        {
+          "deva": "व्यसने",
+          "gloss": "in calamity"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "३.४१",
+          "gloss": "3.41"
+        }
+      ]
+    },
+    {
+      "number": "3.42",
+      "translation": "On acquiring another country, he should not destroy the dharmas of that country.",
+      "words": [
+        {
+          "deva": "परदेशावाप्तौ",
+          "gloss": "in acquiring another country"
+        },
+        {
+          "deva": "तद्देशधर्मान्",
+          "gloss": "the dharmas of that country"
+        },
+        {
+          "deva": "नोच्छिन्द्यात्",
+          "gloss": "should not destroy"
+        },
+        {
+          "deva": "३.४२",
+          "gloss": "3.42"
+        }
+      ]
+    },
+    {
+      "number": "3.43",
+      "translation": "And when attacked by another, he should protect his own realm with all his means.",
+      "words": [
+        {
+          "deva": "परेणाभियुक्तश्",
+          "gloss": "attacked by another"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वात्मना",
+          "gloss": "with all means"
+        },
+        {
+          "deva": "स्वराष्ट्रं",
+          "gloss": "own realm"
+        },
+        {
+          "deva": "गोपायेत्",
+          "gloss": "should protect"
+        },
+        {
+          "deva": "३.४३",
+          "gloss": "3.43"
+        }
+      ]
+    },
+    {
+      "number": "3.44",
+      "translation": "For kings there is no dharma equal to the abandoning of the body in battle.",
+      "words": [
+        {
+          "deva": "नास्ति",
+          "gloss": "there is not"
+        },
+        {
+          "deva": "राज्ञां",
+          "gloss": "for kings"
+        },
+        {
+          "deva": "समरे",
+          "gloss": "in battle"
+        },
+        {
+          "deva": "तनुत्यागसदृशो",
+          "gloss": "equal to abandoning the body"
+        },
+        {
+          "deva": "धर्मः",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "३.४४",
+          "gloss": "3.44"
+        }
+      ]
+    },
+    {
+      "number": "3.45",
+      "translation": "Those who are slain in protecting cows, brāhmaṇas, kings, friends, wealth, wives, and life are partakers of the heavenly world.",
+      "words": [
+        {
+          "deva": "गोब्राह्मणनृपमित्रधनदारजीवितरक्षणात्",
+          "gloss": "from protecting cows, brāhmaṇas, kings, friends, wealth, wives, and life"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "हतास्",
+          "gloss": "slain"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "स्वर्गलोकभाजः",
+          "gloss": "partakers of the heavenly world"
+        },
+        {
+          "deva": "३.४५",
+          "gloss": "3.45"
+        }
+      ]
+    },
+    {
+      "number": "3.46",
+      "translation": "and for protection against the confusion of varṇas.",
+      "words": [
+        {
+          "deva": "वर्णसंकररक्षणार्थं",
+          "gloss": "for protection against confusion of varṇas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.४६",
+          "gloss": "3.46"
+        }
+      ]
+    },
+    {
+      "number": "3.47",
+      "translation": "The king, on gaining an enemy city, should anoint there one of that family.",
+      "words": [
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "परपुरावाप्तौ",
+          "gloss": "on gaining an enemy city"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "तत्कुलीनम्",
+          "gloss": "one of that family"
+        },
+        {
+          "deva": "अभिषिञ्चेत्",
+          "gloss": "should anoint"
+        },
+        {
+          "deva": "३.४७",
+          "gloss": "3.47"
+        }
+      ]
+    },
+    {
+      "number": "3.48",
+      "translation": "He should not uproot the royal family,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "राजकुलम्",
+          "gloss": "royal family"
+        },
+        {
+          "deva": "उच्छिन्द्यात्",
+          "gloss": "should uproot"
+        },
+        {
+          "deva": "३.४८",
+          "gloss": "3.48"
+        }
+      ]
+    },
+    {
+      "number": "3.49",
+      "translation": "except in the case of an ignoble royal family.",
+      "words": [
+        {
+          "deva": "अन्यत्राकुलीनराजकुलात्",
+          "gloss": "except"
+        },
+        {
+          "deva": "३.४९",
+          "gloss": "3.49"
+        }
+      ]
+    },
+    {
+      "number": "3.50",
+      "translation": "He should avoid attachment to hunting, gambling, women, and drinking,",
+      "words": [
+        {
+          "deva": "मृगयाक्षस्त्रीपानाभिरतिं",
+          "gloss": "attachment to hunting, gambling, women, and drinking"
+        },
+        {
+          "deva": "परिहरेत्",
+          "gloss": "should avoid"
+        },
+        {
+          "deva": "३.५०",
+          "gloss": "3.50"
+        }
+      ]
+    },
+    {
+      "number": "3.51",
+      "translation": "and harshness of speech and of punishment.",
+      "words": [
+        {
+          "deva": "वाक्पारुष्यदण्डपारुष्ये",
+          "gloss": "harshness of speech and harshness of punishment"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.५१",
+          "gloss": "3.51"
+        }
+      ]
+    },
+    {
+      "number": "3.52",
+      "translation": "He should not cause damage to (state) wealth.",
+      "words": [
+        {
+          "deva": "नार्थदूषणं",
+          "gloss": "damage to wealth/treasury"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should do"
+        },
+        {
+          "deva": "३.५२",
+          "gloss": "3.52"
+        }
+      ]
+    },
+    {
+      "number": "3.53",
+      "translation": "He should not cut off the principal sources (of revenue) (uncertain).",
+      "words": [
+        {
+          "deva": "आद्यद्वाराणि",
+          "gloss": "the primary sources (of revenue) (uncertain)"
+        },
+        {
+          "deva": "नोच्छिन्द्यात्",
+          "gloss": "should not cut off"
+        },
+        {
+          "deva": "३.५३",
+          "gloss": "3.53"
+        }
+      ]
+    },
+    {
+      "number": "3.54",
+      "translation": "He should not bestow gifts on the unworthy.",
+      "words": [
+        {
+          "deva": "नापात्रवर्षी",
+          "gloss": "one raining on the unworthy"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "३.५४",
+          "gloss": "3.54"
+        }
+      ]
+    },
+    {
+      "number": "3.55",
+      "translation": "He should take everything from mines.",
+      "words": [
+        {
+          "deva": "आकरेभ्यः",
+          "gloss": "from mines"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "३.५५",
+          "gloss": "3.55"
+        }
+      ]
+    },
+    {
+      "number": "3.56",
+      "translation": "Having found a treasure, he should give half of it to brāhmaṇas.",
+      "words": [
+        {
+          "deva": "निधिं",
+          "gloss": "treasure"
+        },
+        {
+          "deva": "लब्ध्वा",
+          "gloss": "having obtained"
+        },
+        {
+          "deva": "तदर्धं",
+          "gloss": "half of it"
+        },
+        {
+          "deva": "ब्राह्मणेभ्यो",
+          "gloss": "to brāhmaṇas"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "३.५६",
+          "gloss": "3.56"
+        }
+      ]
+    },
+    {
+      "number": "3.57",
+      "translation": "He should place the second half into the treasury.",
+      "words": [
+        {
+          "deva": "द्वितीय्म्",
+          "gloss": "second (uncertain)"
+        },
+        {
+          "deva": "अर्धं",
+          "gloss": "half"
+        },
+        {
+          "deva": "कोशे",
+          "gloss": "into treasury"
+        },
+        {
+          "deva": "प्रवेशयेत्",
+          "gloss": "should place"
+        },
+        {
+          "deva": "३.५७",
+          "gloss": "3.57"
+        }
+      ]
+    },
+    {
+      "number": "3.58",
+      "translation": "A brāhmaṇa, having found a treasure, should take all of it.",
+      "words": [
+        {
+          "deva": "निधिं",
+          "gloss": "treasure"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "लब्ध्वा",
+          "gloss": "having obtained"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "३.५८",
+          "gloss": "3.58"
+        }
+      ]
+    },
+    {
+      "number": "3.59",
+      "translation": "A kṣatriya should give a fourth share to the king, a fourth share to brāhmaṇas, and take half.",
+      "words": [
+        {
+          "deva": "क्षत्रियश्",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "चतुर्थम्",
+          "gloss": "fourth"
+        },
+        {
+          "deva": "अंशं",
+          "gloss": "share"
+        },
+        {
+          "deva": "राज्ञे",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "चतुर्थम्",
+          "gloss": "fourth"
+        },
+        {
+          "deva": "अंशं",
+          "gloss": "share"
+        },
+        {
+          "deva": "ब्राह्मणेभ्यः",
+          "gloss": "to brāhmaṇas"
+        },
+        {
+          "deva": "अर्धम्",
+          "gloss": "half"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "३.५९",
+          "gloss": "3.59"
+        }
+      ]
+    },
+    {
+      "number": "3.60",
+      "translation": "A vaiśya, however, should give a fourth share to the king, half to brāhmaṇas, and take a fourth share.",
+      "words": [
+        {
+          "deva": "वैष्यस्",
+          "gloss": "a vaiśya (uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "however"
+        },
+        {
+          "deva": "चतुर्थम्",
+          "gloss": "fourth"
+        },
+        {
+          "deva": "अंशं",
+          "gloss": "share"
+        },
+        {
+          "deva": "राज्ञे",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "ब्राह्मणेभ्यो",
+          "gloss": "to brāhmaṇas"
+        },
+        {
+          "deva": "ऽर्धं",
+          "gloss": "half"
+        },
+        {
+          "deva": "चतुर्थम्",
+          "gloss": "fourth"
+        },
+        {
+          "deva": "अंशम्",
+          "gloss": "share"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "३.६०",
+          "gloss": "3.60"
+        }
+      ]
+    },
+    {
+      "number": "3.61",
+      "translation": "And a śūdra, dividing what is obtained into twelve parts, should give five parts to the king, five parts to brāhmaṇas, and take two parts.",
+      "words": [
+        {
+          "deva": "शूद्रश्",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "चावाप्तं",
+          "gloss": "and what is obtained"
+        },
+        {
+          "deva": "द्वादशधा",
+          "gloss": "twelvefold"
+        },
+        {
+          "deva": "विभज्य",
+          "gloss": "having divided"
+        },
+        {
+          "deva": "पञ्चांशान्",
+          "gloss": "five parts"
+        },
+        {
+          "deva": "राज्ञे",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "पञ्चांशान्",
+          "gloss": "five parts"
+        },
+        {
+          "deva": "ब्राह्मणेभ्यः",
+          "gloss": "to brāhmaṇas"
+        },
+        {
+          "deva": "अंशद्वयम्",
+          "gloss": "two parts"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "३.६१",
+          "gloss": "3.61"
+        }
+      ]
+    },
+    {
+      "number": "3.62",
+      "translation": "He should confiscate everything from one who knew of it without reporting it.",
+      "words": [
+        {
+          "deva": "अनिवेदितविज्ञातस्य",
+          "gloss": "of one who knew without reporting"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "अपहरेत्",
+          "gloss": "should confiscate"
+        },
+        {
+          "deva": "३.६२",
+          "gloss": "3.62"
+        }
+      ]
+    },
+    {
+      "number": "3.63",
+      "translation": "From their own deposited property they should give a twelfth share to the king, excluding brāhmaṇas.",
+      "words": [
+        {
+          "deva": "स्वनिहिताद्",
+          "gloss": "from own deposited property"
+        },
+        {
+          "deva": "राज्ञे",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "ब्राह्मणवर्जं",
+          "gloss": "excluding brāhmaṇas"
+        },
+        {
+          "deva": "द्वादशम्",
+          "gloss": "twelfth"
+        },
+        {
+          "deva": "अंशं",
+          "gloss": "share"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "they should give"
+        },
+        {
+          "deva": "३.६३",
+          "gloss": "3.63"
+        }
+      ]
+    },
+    {
+      "number": "3.64",
+      "translation": "Saying 'another's deposit is my own', he should incur a penalty equal to that.",
+      "words": [
+        {
+          "deva": "परनिहितं",
+          "gloss": "another's deposit"
+        },
+        {
+          "deva": "स्वनिहितम्",
+          "gloss": "one's own deposit"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ब्रुवंस्",
+          "gloss": "saying"
+        },
+        {
+          "deva": "तत्समं",
+          "gloss": "equal to that"
+        },
+        {
+          "deva": "दण्डम्",
+          "gloss": "penalty"
+        },
+        {
+          "deva": "आवहेत्",
+          "gloss": "should incur"
+        },
+        {
+          "deva": "३.६४",
+          "gloss": "3.64"
+        }
+      ]
+    },
+    {
+      "number": "3.65",
+      "translation": "The king should protect the property of minors, the protectorless, and women.",
+      "words": [
+        {
+          "deva": "बालानाथस्त्रीधनानि",
+          "gloss": "property of minors, the protectorless, and women"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "परिपालयेत्",
+          "gloss": "should protect"
+        },
+        {
+          "deva": "३.६५",
+          "gloss": "3.65"
+        }
+      ]
+    },
+    {
+      "number": "3.66",
+      "translation": "Having recovered wealth stolen by thieves, he should give all of it to (the owners of) all varṇas.",
+      "words": [
+        {
+          "deva": "चौरहृतं",
+          "gloss": "stolen by thieves"
+        },
+        {
+          "deva": "धनम्",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "अवाप्य",
+          "gloss": "having recovered"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "सर्ववर्णेभ्यो",
+          "gloss": "to all varṇas"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "३.६६",
+          "gloss": "3.66"
+        }
+      ]
+    },
+    {
+      "number": "3.67",
+      "translation": "And if unable to recover it, he should give from his own treasury.",
+      "words": [
+        {
+          "deva": "अनवाप्य",
+          "gloss": "not having recovered"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्वकोशाद्",
+          "gloss": "from own treasury"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "३.६७",
+          "gloss": "3.67"
+        }
+      ]
+    },
+    {
+      "number": "3.68",
+      "translation": "He should ward off calamities of divine origin by means of pacificatory and welfare rites,",
+      "words": [
+        {
+          "deva": "शान्तिस्वस्त्ययनोपायैर्",
+          "gloss": "by means of pacificatory and auspicious rites"
+        },
+        {
+          "deva": "दैवोपघातान्",
+          "gloss": "divine calamities"
+        },
+        {
+          "deva": "प्रशमयेत्",
+          "gloss": "should appease"
+        },
+        {
+          "deva": "३.६८",
+          "gloss": "3.68"
+        }
+      ]
+    },
+    {
+      "number": "3.69",
+      "translation": "and (calamities) from enemy armies by constant preparedness in arms.",
+      "words": [
+        {
+          "deva": "परचक्रोपघातांश्",
+          "gloss": "enemy-army calamities"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शस्त्रनित्यतया",
+          "gloss": "by constant bearing of weapons"
+        },
+        {
+          "deva": "३.६९",
+          "gloss": "3.69"
+        }
+      ]
+    },
+    {
+      "number": "3.70",
+      "translation": "He should choose as purohita one skilled in the meaning of the Veda, itihāsa, and dharmaśāstra, of noble family, free from bodily defect, and of ascetic discipline.",
+      "words": [
+        {
+          "deva": "वेदेतिहासधर्मशास्त्रार्थकुशलं",
+          "gloss": "skilled in the meaning of Veda, itihāsa, and dharmaśāstra"
+        },
+        {
+          "deva": "कुलीनम्",
+          "gloss": "of noble family"
+        },
+        {
+          "deva": "अव्यङ्गं",
+          "gloss": "free from defect"
+        },
+        {
+          "deva": "तपस्विनं",
+          "gloss": "ascetic"
+        },
+        {
+          "deva": "पुरोहितं",
+          "gloss": "purohita"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वरयेत्",
+          "gloss": "should choose"
+        },
+        {
+          "deva": "३.७०",
+          "gloss": "3.70"
+        }
+      ]
+    },
+    {
+      "number": "3.71",
+      "translation": "Pure, free from greed, attentive, capable, and helpers in all matters.",
+      "words": [
+        {
+          "deva": "शुचीन्",
+          "gloss": "pure"
+        },
+        {
+          "deva": "अलुब्धान्",
+          "gloss": "not greedy"
+        },
+        {
+          "deva": "अवहितान्",
+          "gloss": "attentive"
+        },
+        {
+          "deva": "शक्तिसंपन्नान्",
+          "gloss": "endowed with ability"
+        },
+        {
+          "deva": "सर्वार्थेषु",
+          "gloss": "in all matters"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सहायान्",
+          "gloss": "helpers"
+        },
+        {
+          "deva": "३.७१",
+          "gloss": "3.71"
+        }
+      ]
+    },
+    {
+      "number": "3.72",
+      "translation": "He should himself examine legal cases together with learned brāhmaṇas.",
+      "words": [
+        {
+          "deva": "स्वयम्",
+          "gloss": "himself"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "व्यवहारान्",
+          "gloss": "legal cases"
+        },
+        {
+          "deva": "पश्येद्",
+          "gloss": "should examine"
+        },
+        {
+          "deva": "विद्वद्भिर्",
+          "gloss": "with learned"
+        },
+        {
+          "deva": "ब्राह्मणैः",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "सार्धम्",
+          "gloss": "together"
+        },
+        {
+          "deva": "३.७२",
+          "gloss": "3.72"
+        }
+      ]
+    },
+    {
+      "number": "3.73",
+      "translation": "Or he should appoint a brāhmaṇa to examine legal cases.",
+      "words": [
+        {
+          "deva": "व्यवहारदर्शने",
+          "gloss": "in examining legal cases"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "नियुञ्ज्यात्",
+          "gloss": "should appoint"
+        },
+        {
+          "deva": "३.७३",
+          "gloss": "3.73"
+        }
+      ]
+    },
+    {
+      "number": "3.74",
+      "translation": "And court assessors should be appointed by the king, endowed with birth, conduct, and vows, who are impartial toward enemy and friend, and who cannot be deflected by desire, anger, fear, greed, and the like, or by self-interested motives.",
+      "words": [
+        {
+          "deva": "जन्मकर्मव्रतोपेताश्",
+          "gloss": "endowed with birth, deeds, and vows"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "राज्ञा",
+          "gloss": "by the king"
+        },
+        {
+          "deva": "सभासदः",
+          "gloss": "court assessors"
+        },
+        {
+          "deva": "कार्याः",
+          "gloss": "should be appointed"
+        },
+        {
+          "deva": "रिपौ",
+          "gloss": "toward enemy"
+        },
+        {
+          "deva": "मित्रे",
+          "gloss": "toward friend"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "समाः",
+          "gloss": "impartial"
+        },
+        {
+          "deva": "कामक्रोधभयलोभादिभिः",
+          "gloss": "by desire, anger, fear, greed, and the like"
+        },
+        {
+          "deva": "कार्यार्थभिर्",
+          "gloss": "by business/self-interest purposes"
+        },
+        {
+          "deva": "अनाहार्याः",
+          "gloss": "not to be deflected"
+        },
+        {
+          "deva": "३.७४",
+          "gloss": "3.74"
+        }
+      ]
+    },
+    {
+      "number": "3.75",
+      "translation": "And the king should be dependent on the astrologer in all matters.",
+      "words": [
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वकार्येषु",
+          "gloss": "in all matters"
+        },
+        {
+          "deva": "सांवत्सराधीनः",
+          "gloss": "dependent on the astrologer"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "३.७५",
+          "gloss": "3.75"
+        }
+      ]
+    },
+    {
+      "number": "3.76",
+      "translation": "He should constantly worship the gods and brāhmaṇas.",
+      "words": [
+        {
+          "deva": "देवब्राह्मणान्",
+          "gloss": "gods and brāhmaṇas"
+        },
+        {
+          "deva": "सततम्",
+          "gloss": "constantly"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "पूजयेत्",
+          "gloss": "should worship"
+        },
+        {
+          "deva": "३.७६",
+          "gloss": "3.76"
+        }
+      ]
+    },
+    {
+      "number": "3.77",
+      "translation": "He should be a servant of elders,",
+      "words": [
+        {
+          "deva": "वृद्धसेवी",
+          "gloss": "servant of elders"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "३.७७",
+          "gloss": "3.77"
+        }
+      ]
+    },
+    {
+      "number": "3.78",
+      "translation": "and one who offers sacrifices.",
+      "words": [
+        {
+          "deva": "यज्ञयाजी",
+          "gloss": "offering sacrifices"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.७८",
+          "gloss": "3.78"
+        }
+      ]
+    },
+    {
+      "number": "3.79",
+      "translation": "And no brāhmaṇa stricken with hunger should languish in his realm,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चास्य",
+          "gloss": "and of him"
+        },
+        {
+          "deva": "विषये",
+          "gloss": "in realm"
+        },
+        {
+          "deva": "ब्राह्मणः",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "क्षुधार्तो",
+          "gloss": "afflicted by hunger"
+        },
+        {
+          "deva": "ऽवसीदेत्",
+          "gloss": "should languish"
+        },
+        {
+          "deva": "३.७९",
+          "gloss": "3.79"
+        }
+      ]
+    },
+    {
+      "number": "3.80",
+      "translation": "nor any other person devoted to good works.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चान्यो",
+          "gloss": "and other"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "सत्कर्मनिरतः",
+          "gloss": "devoted to good works"
+        },
+        {
+          "deva": "३.८०",
+          "gloss": "3.80"
+        }
+      ]
+    },
+    {
+      "number": "3.81",
+      "translation": "And he should assign land to brāhmaṇas.",
+      "words": [
+        {
+          "deva": "ब्राह्मणेभ्यश्",
+          "gloss": "to brāhmaṇas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भुवं",
+          "gloss": "land"
+        },
+        {
+          "deva": "प्रतिपादयेत्",
+          "gloss": "should assign"
+        },
+        {
+          "deva": "३.८१",
+          "gloss": "3.81"
+        }
+      ]
+    },
+    {
+      "number": "3.82",
+      "translation": "And to those to whom he assigns land, he should give a document written on cloth or a copper plate, sealed with his own seal, for informing future kings, (recording) his own descendants (uncertain), the measure of the land, and the description of the gift and its boundaries.",
+      "words": [
+        {
+          "deva": "येषां",
+          "gloss": "to those whom"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रतिपादयेत्",
+          "gloss": "he assigns"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "to them"
+        },
+        {
+          "deva": "स्ववंश्यान्",
+          "gloss": "his own descendants (uncertain)"
+        },
+        {
+          "deva": "भुवः",
+          "gloss": "of the land"
+        },
+        {
+          "deva": "परिमाणं",
+          "gloss": "measure"
+        },
+        {
+          "deva": "दानच्छेदोपवर्णनं",
+          "gloss": "description of the gift and its boundaries"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पटे",
+          "gloss": "on cloth"
+        },
+        {
+          "deva": "ताम्रपट्टे",
+          "gloss": "on a copper plate"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "लिखितं",
+          "gloss": "written"
+        },
+        {
+          "deva": "स्वमुद्राङ्कितं",
+          "gloss": "sealed with his own seal"
+        },
+        {
+          "deva": "चागामिनृपतिविज्ञापनार्थं",
+          "gloss": "and for informing future kings"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "३.८२",
+          "gloss": "3.82"
+        }
+      ]
+    },
+    {
+      "number": "3.83",
+      "translation": "And he should not take away land given by another.",
+      "words": [
+        {
+          "deva": "परदत्तां",
+          "gloss": "given by another"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भुवं",
+          "gloss": "land"
+        },
+        {
+          "deva": "नापहरेत्",
+          "gloss": "should not take away"
+        },
+        {
+          "deva": "३.८३",
+          "gloss": "3.83"
+        }
+      ]
+    },
+    {
+      "number": "3.84",
+      "translation": "He should grant all gifts to brāhmaṇas.",
+      "words": [
+        {
+          "deva": "ब्राह्मणेभ्यः",
+          "gloss": "to brāhmaṇas"
+        },
+        {
+          "deva": "सर्वदायान्",
+          "gloss": "all gifts"
+        },
+        {
+          "deva": "प्रयच्छेत्",
+          "gloss": "should grant"
+        },
+        {
+          "deva": "३.८४",
+          "gloss": "3.84"
+        }
+      ]
+    },
+    {
+      "number": "3.85",
+      "translation": "But he should protect himself on every side.",
+      "words": [
+        {
+          "deva": "सर्वतस्",
+          "gloss": "from all sides"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "आत्मानं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "गोपायेत्",
+          "gloss": "should protect"
+        },
+        {
+          "deva": "३.८५",
+          "gloss": "3.85"
+        }
+      ]
+    },
+    {
+      "number": "3.86",
+      "translation": "And he should be of pleasant appearance,",
+      "words": [
+        {
+          "deva": "सुदर्शनश्",
+          "gloss": "of good appearance"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "३.८६",
+          "gloss": "3.86"
+        }
+      ]
+    },
+    {
+      "number": "3.87",
+      "translation": "and a bearer of poison-destroying antidotes and mantras.",
+      "words": [
+        {
+          "deva": "विषघ्नागदमन्त्रधारी",
+          "gloss": "bearer of poison-slaying antidote and mantra"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३.८७",
+          "gloss": "3.87"
+        }
+      ]
+    },
+    {
+      "number": "3.88",
+      "translation": "He should not use anything untested,",
+      "words": [
+        {
+          "deva": "नापरीक्षितम्",
+          "gloss": "not untested"
+        },
+        {
+          "deva": "उपयुञ्ज्यात्",
+          "gloss": "should use"
+        },
+        {
+          "deva": "३.८८",
+          "gloss": "3.88"
+        }
+      ]
+    },
+    {
+      "number": "3.89",
+      "translation": "he should be one who speaks first with a smile,",
+      "words": [
+        {
+          "deva": "स्मितपूर्वाभिभाषी",
+          "gloss": "one who speaks first with a smile"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "३.८९",
+          "gloss": "3.89"
+        }
+      ]
+    },
+    {
+      "number": "3.90",
+      "translation": "even toward those to be executed he should not show a frown.",
+      "words": [
+        {
+          "deva": "वध्येष्व्",
+          "gloss": "among those to be executed"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भ्रुंकुटीम्",
+          "gloss": "frown (knitting of brows)"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "should practice"
+        },
+        {
+          "deva": "३.९०",
+          "gloss": "3.90"
+        }
+      ]
+    },
+    {
+      "number": "3.91",
+      "translation": "And he should have punishment inflicted on offenders in proportion to their offence.",
+      "words": [
+        {
+          "deva": "अपराधानुरूपं",
+          "gloss": "proportionate to the offence"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दण्डं",
+          "gloss": "punishment"
+        },
+        {
+          "deva": "दण्ड्येषु",
+          "gloss": "among the punishable"
+        },
+        {
+          "deva": "दापयेत्",
+          "gloss": "should cause to be given"
+        },
+        {
+          "deva": "३.९१",
+          "gloss": "3.91"
+        }
+      ]
+    },
+    {
+      "number": "3.92",
+      "translation": "He should make a proper imposition of punishment.",
+      "words": [
+        {
+          "deva": "सम्यग्दण्डप्रणयनं",
+          "gloss": "proper imposition of punishment"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should make"
+        },
+        {
+          "deva": "३.९२",
+          "gloss": "3.92"
+        }
+      ]
+    },
+    {
+      "number": "3.93",
+      "translation": "He should not forgive a second offence to anyone.",
+      "words": [
+        {
+          "deva": "द्वितीयम्",
+          "gloss": "second"
+        },
+        {
+          "deva": "अपराधं",
+          "gloss": "offence"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "कस्यचित्",
+          "gloss": "to anyone"
+        },
+        {
+          "deva": "क्षमेत",
+          "gloss": "should forgive"
+        },
+        {
+          "deva": "३.९३",
+          "gloss": "3.93"
+        }
+      ]
+    },
+    {
+      "number": "3.94",
+      "translation": "There is no one among kings who, not observing his own dharma, is unpunishable.",
+      "words": [
+        {
+          "deva": "स्वधर्मम्",
+          "gloss": "own dharma"
+        },
+        {
+          "deva": "अपालयन्",
+          "gloss": "not observing"
+        },
+        {
+          "deva": "नादण्ड्यो",
+          "gloss": "not punishable"
+        },
+        {
+          "deva": "नामास्ति",
+          "gloss": "indeed is not"
+        },
+        {
+          "deva": "राज्ञाम्",
+          "gloss": "of kings"
+        },
+        {
+          "deva": "३.९४",
+          "gloss": "3.94"
+        }
+      ]
+    },
+    {
+      "number": "3.95",
+      "translation": "Where the dark, red-eyed punishment roams fearlessly, the subjects prosper there, if the leader sees rightly.",
+      "words": [
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "श्यामो",
+          "gloss": "dark"
+        },
+        {
+          "deva": "लोहिताक्षो",
+          "gloss": "red-eyed"
+        },
+        {
+          "deva": "दण्डश्",
+          "gloss": "punishment"
+        },
+        {
+          "deva": "चरति",
+          "gloss": "moves"
+        },
+        {
+          "deva": "निर्भयः",
+          "gloss": "fearless"
+        },
+        {
+          "deva": "प्रजास्",
+          "gloss": "subjects"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "विवर्धन्ते",
+          "gloss": "prosper"
+        },
+        {
+          "deva": "नेता",
+          "gloss": "leader"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "साधु",
+          "gloss": "rightly"
+        },
+        {
+          "deva": "पश्यति",
+          "gloss": "sees"
+        },
+        {
+          "deva": "३.९५",
+          "gloss": "3.95"
+        }
+      ]
+    },
+    {
+      "number": "3.96",
+      "translation": "His punishment should be just in his own realm (uncertain), severe toward enemies, straightforward toward friends, and endowed with forbearance toward kindly brāhmaṇas.",
+      "words": [
+        {
+          "deva": "स्वराष्ट्रो",
+          "gloss": "in own realm (uncertain)"
+        },
+        {
+          "deva": "न्यायदण्डः",
+          "gloss": "just punishment"
+        },
+        {
+          "deva": "स्याद्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "भृशदण्डश्",
+          "gloss": "severe punishment"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शत्रुषु",
+          "gloss": "toward enemies"
+        },
+        {
+          "deva": "सुहृत्स्व्",
+          "gloss": "toward friends"
+        },
+        {
+          "deva": "अजिह्मः",
+          "gloss": "straightforward"
+        },
+        {
+          "deva": "स्निग्धेषु",
+          "gloss": "toward kindly"
+        },
+        {
+          "deva": "ब्राह्मणेषु",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "क्षमान्वितः",
+          "gloss": "endowed with forbearance"
+        },
+        {
+          "deva": "३.९६",
+          "gloss": "3.96"
+        }
+      ]
+    },
+    {
+      "number": "3.97",
+      "translation": "Of a king who acts thus, even living by gleaning, his fame spreads in the world like a drop of oil on water.",
+      "words": [
+        {
+          "deva": "एवंवृत्तस्य",
+          "gloss": "of one acting thus"
+        },
+        {
+          "deva": "नृपतेः",
+          "gloss": "of the king"
+        },
+        {
+          "deva": "शिलोञ्छेनापि",
+          "gloss": "even by gleaning"
+        },
+        {
+          "deva": "जीवतः",
+          "gloss": "living"
+        },
+        {
+          "deva": "विस्तीर्यते",
+          "gloss": "is spread"
+        },
+        {
+          "deva": "यशो",
+          "gloss": "fame"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "तैलबिन्दुर्",
+          "gloss": "like a drop of oil"
+        },
+        {
+          "deva": "इवाम्भसि",
+          "gloss": "on water"
+        },
+        {
+          "deva": "३.९७",
+          "gloss": "3.97"
+        }
+      ]
+    },
+    {
+      "number": "3.98",
+      "translation": "The king is happy in the happiness of his subjects and pained in their pain; he, endowed with fame, having departed this world, is exalted in heaven.",
+      "words": [
+        {
+          "deva": "प्रजासुखे",
+          "gloss": "in subjects' happiness"
+        },
+        {
+          "deva": "सुखी",
+          "gloss": "happy"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "तद्दुःखे",
+          "gloss": "in their pain"
+        },
+        {
+          "deva": "यश्",
+          "gloss": "who"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दुःखितः",
+          "gloss": "pained"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "कीर्तियुक्तो",
+          "gloss": "endowed with fame"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "ऽस्मिन्",
+          "gloss": "this"
+        },
+        {
+          "deva": "प्रेत्य",
+          "gloss": "having departed"
+        },
+        {
+          "deva": "स्वर्गे",
+          "gloss": "in heaven"
+        },
+        {
+          "deva": "महीयते",
+          "gloss": "is exalted"
+        },
+        {
+          "deva": "३.९८",
+          "gloss": "3.98"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "3.16",
+      "reading": "आकरशुल्कतरनागवनेश्व्",
+      "note": "Printed आकरशुल्कतरनागवनेश्व् is irregular (presumably a locative plural ending -वनेषु), and the segmentation and sense of तर and नाग are uncertain; the gloss is provisional."
+    },
+    {
+      "unit": "3.27",
+      "reading": "धर्मकराः",
+      "note": "धर्मकराः can be read as 'makers of dharma/merit' (धर्म + कर) or 'lawful taxes' (धर्म + कर 'tax'); the rendering 'dharma-makers' is provisional."
+    },
+    {
+      "unit": "3.53",
+      "reading": "आद्यद्वाराणि",
+      "note": "The exact reference of आद्यद्वाराणि ('primary doors/sources') is uncertain; 'principal sources (of revenue)' is a contextual interpretation."
+    },
+    {
+      "unit": "3.57",
+      "reading": "द्वितीय्म्",
+      "note": "Printed द्वितीय्म् is irregular for द्वितीयम् ('second'); the abbreviated spelling is retained in the token."
+    },
+    {
+      "unit": "3.60",
+      "reading": "वैष्यस्",
+      "note": "Printed वैष्यस् is an irregular spelling of वैश्यस् ('a vaiśya'); the gloss follows the evident sense."
+    },
+    {
+      "unit": "3.82",
+      "reading": "स्ववंश्यान् ... दानच्छेदोपवर्णनं",
+      "note": "स्ववंश्यान् is ambiguous as to referent (the king's or the donee's descendants), and दानच्छेदोपवर्णन may mean 'description of the gift and its boundaries' or 'of the gift and its interruption'; the rendering is provisional."
+    },
+    {
+      "unit": "3.96",
+      "reading": "स्वराष्ट्रो",
+      "note": "Printed स्वराष्ट्रो appears irregular for locative स्वराष्ट्रे ('in his own realm'); the translation takes it as locative."
+    }
+  ]
+}

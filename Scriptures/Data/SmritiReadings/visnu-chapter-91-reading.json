@@ -1,0 +1,535 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 91",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_91.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-091.txt",
+    "sha256": "cb9a7fbce4d9820619251df0e251b0f6d275440e5450d13d1f4ef7d986ffe707",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 91; direct mūla p/lg elements with IDs ViS_91.1–ViS_91.19 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "91.1",
+      "translation": "Next, for the maker of a well, when water has begun to flow in it, half of his evil deed perishes.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "next"
+        },
+        {
+          "deva": "कूपकर्तुस्",
+          "gloss": "of the maker of a well"
+        },
+        {
+          "deva": "तत्प्रवृत्ते",
+          "gloss": "when that has begun"
+        },
+        {
+          "deva": "पानीये",
+          "gloss": "water"
+        },
+        {
+          "deva": "दुष्कृतस्यार्धं",
+          "gloss": "half of the evil deed"
+        },
+        {
+          "deva": "विनश्यति",
+          "gloss": "perishes"
+        },
+        {
+          "deva": "९१.१",
+          "gloss": "91.1"
+        }
+      ]
+    },
+    {
+      "number": "91.2",
+      "translation": "The maker of a tank, eternally satisfied, attains the world of Varuṇa.",
+      "words": [
+        {
+          "deva": "तडागकृन्",
+          "gloss": "maker of a tank"
+        },
+        {
+          "deva": "नित्यतृप्तो",
+          "gloss": "eternally satisfied"
+        },
+        {
+          "deva": "वारुणं",
+          "gloss": "of Varuṇa"
+        },
+        {
+          "deva": "लोकम्",
+          "gloss": "world"
+        },
+        {
+          "deva": "अश्नुते",
+          "gloss": "attains"
+        },
+        {
+          "deva": "९१.२",
+          "gloss": "91.2"
+        }
+      ]
+    },
+    {
+      "number": "91.3",
+      "translation": "The giver of water becomes always satisfied.",
+      "words": [
+        {
+          "deva": "जलप्रदः",
+          "gloss": "giver of water"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "तृप्तो",
+          "gloss": "satisfied"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "९१.३",
+          "gloss": "91.3"
+        }
+      ]
+    },
+    {
+      "number": "91.4",
+      "translation": "For the planter of trees, the trees become sons in the other world.",
+      "words": [
+        {
+          "deva": "वृक्षारोपयितुर्",
+          "gloss": "of the planter of trees"
+        },
+        {
+          "deva": "वृक्षाः",
+          "gloss": "trees"
+        },
+        {
+          "deva": "परलोके",
+          "gloss": "in the other world"
+        },
+        {
+          "deva": "पुत्रा",
+          "gloss": "sons"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "become"
+        },
+        {
+          "deva": "९१.४",
+          "gloss": "91.4"
+        }
+      ]
+    },
+    {
+      "number": "91.5",
+      "translation": "The giver of trees pleases the gods with tree-flowers.",
+      "words": [
+        {
+          "deva": "वृक्षप्रदो",
+          "gloss": "giver of trees"
+        },
+        {
+          "deva": "वृक्षप्रसूनैर्",
+          "gloss": "with tree-flowers"
+        },
+        {
+          "deva": "देवान्",
+          "gloss": "the gods"
+        },
+        {
+          "deva": "प्रीणयति",
+          "gloss": "pleases"
+        },
+        {
+          "deva": "९१.५",
+          "gloss": "91.5"
+        }
+      ]
+    },
+    {
+      "number": "91.6",
+      "translation": "And he pleases the guests with fruits.",
+      "words": [
+        {
+          "deva": "फलैश्",
+          "gloss": "with fruits"
+        },
+        {
+          "deva": "चातिथीन्",
+          "gloss": "and the guests"
+        },
+        {
+          "deva": "९१.६",
+          "gloss": "91.6"
+        }
+      ]
+    },
+    {
+      "number": "91.7",
+      "translation": "And he pleases those who have arrived with shade.",
+      "words": [
+        {
+          "deva": "छायया",
+          "gloss": "with shade"
+        },
+        {
+          "deva": "चाभ्यागतान्",
+          "gloss": "and those who have come"
+        },
+        {
+          "deva": "९१.७",
+          "gloss": "91.7"
+        }
+      ]
+    },
+    {
+      "number": "91.8",
+      "translation": "And when the god rains, he pleases the ancestors with water.",
+      "words": [
+        {
+          "deva": "देवे",
+          "gloss": "when the god"
+        },
+        {
+          "deva": "वर्षत्य्",
+          "gloss": "rains"
+        },
+        {
+          "deva": "उदकेन",
+          "gloss": "with water"
+        },
+        {
+          "deva": "पितॄन्",
+          "gloss": "the ancestors"
+        },
+        {
+          "deva": "९१.८",
+          "gloss": "91.8"
+        }
+      ]
+    },
+    {
+      "number": "91.9",
+      "translation": "The maker of a causeway attains heaven.",
+      "words": [
+        {
+          "deva": "सेतुकृत्",
+          "gloss": "maker of a causeway"
+        },
+        {
+          "deva": "स्वर्गम्",
+          "gloss": "heaven"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "attains"
+        },
+        {
+          "deva": "९१.९",
+          "gloss": "91.9"
+        }
+      ]
+    },
+    {
+      "number": "91.10",
+      "translation": "The maker of a temple attains the very world of whatever deity whose shrine he makes.",
+      "words": [
+        {
+          "deva": "देवायतनकारी",
+          "gloss": "maker of a temple"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whichever"
+        },
+        {
+          "deva": "देवस्यायतनं",
+          "gloss": "the deity's shrine"
+        },
+        {
+          "deva": "करोति",
+          "gloss": "he makes"
+        },
+        {
+          "deva": "तस्यैव",
+          "gloss": "of that very [deity]"
+        },
+        {
+          "deva": "लोकम्",
+          "gloss": "world"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he attains"
+        },
+        {
+          "deva": "९१.१०",
+          "gloss": "91.10"
+        }
+      ]
+    },
+    {
+      "number": "91.11",
+      "translation": "Having made [it] sprinkled with whitewash, he shines with glory.",
+      "words": [
+        {
+          "deva": "सुधासिक्तं",
+          "gloss": "sprinkled with whitewash (sudhā)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "यशसा",
+          "gloss": "with glory"
+        },
+        {
+          "deva": "विराजते",
+          "gloss": "he shines"
+        },
+        {
+          "deva": "९१.११",
+          "gloss": "91.11"
+        }
+      ]
+    },
+    {
+      "number": "91.12",
+      "translation": "Having made [it] variegated, he attains the world of the Gandharvas.",
+      "words": [
+        {
+          "deva": "विचित्रं",
+          "gloss": "variegated"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "गन्धर्वलोकम्",
+          "gloss": "the world of the Gandharvas"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he attains"
+        },
+        {
+          "deva": "९१.१२",
+          "gloss": "91.12"
+        }
+      ]
+    },
+    {
+      "number": "91.13",
+      "translation": "By giving flowers, he becomes glorious.",
+      "words": [
+        {
+          "deva": "पुष्पप्रदानेन",
+          "gloss": "by giving flowers"
+        },
+        {
+          "deva": "श्रीमान्",
+          "gloss": "glorious"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "९१.१३",
+          "gloss": "91.13"
+        }
+      ]
+    },
+    {
+      "number": "91.14",
+      "translation": "By giving unguent, he becomes renowned.",
+      "words": [
+        {
+          "deva": "अनुलेपनप्रदानेन",
+          "gloss": "by giving unguent"
+        },
+        {
+          "deva": "कीर्तिमान्",
+          "gloss": "renowned"
+        },
+        {
+          "deva": "९१.१४",
+          "gloss": "91.14"
+        }
+      ]
+    },
+    {
+      "number": "91.15",
+      "translation": "By giving lamps, he becomes possessed of sight and radiant everywhere.",
+      "words": [
+        {
+          "deva": "दीपप्रदानेन",
+          "gloss": "by giving lamps"
+        },
+        {
+          "deva": "चक्षुष्मान्",
+          "gloss": "possessing sight"
+        },
+        {
+          "deva": "सर्वत्रोज्ज्वलश्",
+          "gloss": "radiant everywhere"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९१.१५",
+          "gloss": "91.15"
+        }
+      ]
+    },
+    {
+      "number": "91.16",
+      "translation": "By giving food, he becomes strong.",
+      "words": [
+        {
+          "deva": "अन्नप्रदानेन",
+          "gloss": "by giving food"
+        },
+        {
+          "deva": "बलवान्",
+          "gloss": "strong"
+        },
+        {
+          "deva": "९१.१६",
+          "gloss": "91.16"
+        }
+      ]
+    },
+    {
+      "number": "91.17",
+      "translation": "By removing the deity's nirmālya (remnants), he obtains the fruit of giving a cow.",
+      "words": [
+        {
+          "deva": "देवनिर्माल्यापनयनात्",
+          "gloss": "by removing the deity's nirmālya (remnants)"
+        },
+        {
+          "deva": "गोदानफलम्",
+          "gloss": "the fruit of giving a cow"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "९१.१७",
+          "gloss": "91.17"
+        }
+      ]
+    },
+    {
+      "number": "91.18",
+      "translation": "From cleaning the deity's house, smearing it, cleaning a brāhmaṇa's leavings, washing the feet, and attending on the sick.",
+      "words": [
+        {
+          "deva": "देवगृहमार्जनात्",
+          "gloss": "from cleaning the deity's house"
+        },
+        {
+          "deva": "तदुपलेपनात्",
+          "gloss": "from smearing it"
+        },
+        {
+          "deva": "ब्राह्मणोच्छिष्टमार्जनात्",
+          "gloss": "from cleaning a brāhmaṇa's leavings"
+        },
+        {
+          "deva": "पादशौचाद्",
+          "gloss": "from washing the feet"
+        },
+        {
+          "deva": "अकल्यपरिचरणाच्",
+          "gloss": "from attending on the sick"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (uncertain)"
+        },
+        {
+          "deva": "९१.१८",
+          "gloss": "91.18"
+        }
+      ]
+    },
+    {
+      "number": "91.19",
+      "translation": "And one who performs restoration again in wells, gardens, tanks, and temples of deities obtains the original fruit.",
+      "words": [
+        {
+          "deva": "कूपारामतडागेषु",
+          "gloss": "in wells, gardens, and tanks"
+        },
+        {
+          "deva": "देवतायतनेषु",
+          "gloss": "in temples of deities"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "संस्कारकर्ता",
+          "gloss": "one who performs restoration"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "लभते",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "मौलिकं",
+          "gloss": "original"
+        },
+        {
+          "deva": "फलम्",
+          "gloss": "fruit"
+        },
+        {
+          "deva": "९१.१९",
+          "gloss": "91.19"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "91.18",
+      "reading": "देवगृहमार्जनात् ... अकल्यपरिचरणाच् च",
+      "note": "This unit is a string of ablatives with no expressed verb or result; its syntactic connection with the preceding or following unit is uncertain, and the translation is left as a faithful fragment."
+    }
+  ]
+}

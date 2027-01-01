@@ -1,0 +1,529 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 82",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_82.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-082.txt",
+    "sha256": "40d452f96b769ddabde2ae03950b92d097cf21fea80e4b176c60dfc391a5c2d6",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 82; direct mūla p/lg elements with IDs ViS_82.1–ViS_82.30 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "82.1",
+      "translation": "In a rite for the gods he should not test a brahmin.",
+      "words": [
+        {
+          "deva": "दैवे",
+          "gloss": "in a divine (deva) rite"
+        },
+        {
+          "deva": "कर्मणि",
+          "gloss": "in the rite/action"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brahmin"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "परीक्षेत",
+          "gloss": "he should examine/test"
+        },
+        {
+          "deva": "८२.१",
+          "gloss": "82.1"
+        }
+      ]
+    },
+    {
+      "number": "82.2",
+      "translation": "In the paternal rite he should carefully test him.",
+      "words": [
+        {
+          "deva": "प्रयत्नात्",
+          "gloss": "with care/effort"
+        },
+        {
+          "deva": "पित्र्ये",
+          "gloss": "in the paternal (rite)"
+        },
+        {
+          "deva": "परीक्षेत",
+          "gloss": "he should test"
+        },
+        {
+          "deva": "८२.२",
+          "gloss": "82.2"
+        }
+      ]
+    },
+    {
+      "number": "82.3",
+      "translation": "He should avoid those deficient or excessive in limbs.",
+      "words": [
+        {
+          "deva": "हीनाधिकाङ्गान्",
+          "gloss": "those deficient or excessive in limbs"
+        },
+        {
+          "deva": "विवर्जयेत्",
+          "gloss": "he should exclude/avoid"
+        },
+        {
+          "deva": "८२.३",
+          "gloss": "82.3"
+        }
+      ]
+    },
+    {
+      "number": "82.4",
+      "translation": "And those engaged in forbidden acts.",
+      "words": [
+        {
+          "deva": "विकर्मस्थांश्",
+          "gloss": "those engaged in improper acts (vikarma)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८२.४",
+          "gloss": "82.4"
+        }
+      ]
+    },
+    {
+      "number": "82.5",
+      "translation": "Cat-vow observers (hypocrites).",
+      "words": [
+        {
+          "deva": "बैडालव्रतिकान्",
+          "gloss": "cat-vow observers (baiḍāla-vrata)"
+        },
+        {
+          "deva": "८२.५",
+          "gloss": "82.5"
+        }
+      ]
+    },
+    {
+      "number": "82.6",
+      "translation": "Those wearing the ascetic mark in vain.",
+      "words": [
+        {
+          "deva": "वृथालिङ्गिनः",
+          "gloss": "those wearing the mark in vain (vṛthāliṅgin)"
+        },
+        {
+          "deva": "८२.६",
+          "gloss": "82.6"
+        }
+      ]
+    },
+    {
+      "number": "82.7",
+      "translation": "Those living by astrology.",
+      "words": [
+        {
+          "deva": "नक्षत्रजीविनः",
+          "gloss": "those living by astrology (nakṣatra-jīvin)"
+        },
+        {
+          "deva": "८२.७",
+          "gloss": "82.7"
+        }
+      ]
+    },
+    {
+      "number": "82.8",
+      "translation": "And temple-priests (devalaka).",
+      "words": [
+        {
+          "deva": "देवलकांश्",
+          "gloss": "temple-priests (devalaka)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८२.८",
+          "gloss": "82.8"
+        }
+      ]
+    },
+    {
+      "number": "82.9",
+      "translation": "Physicians.",
+      "words": [
+        {
+          "deva": "चिकित्सकान्",
+          "gloss": "physicians"
+        },
+        {
+          "deva": "८२.९",
+          "gloss": "82.9"
+        }
+      ]
+    },
+    {
+      "number": "82.10",
+      "translation": "Sons of an unmarried woman.",
+      "words": [
+        {
+          "deva": "अनूढापुत्रान्",
+          "gloss": "sons of an unmarried woman (anūḍhā-putra)"
+        },
+        {
+          "deva": "८२.१०",
+          "gloss": "82.10"
+        }
+      ]
+    },
+    {
+      "number": "82.11",
+      "translation": "Their sons.",
+      "words": [
+        {
+          "deva": "तत्पुत्रान्",
+          "gloss": "their sons"
+        },
+        {
+          "deva": "८२.११",
+          "gloss": "82.11"
+        }
+      ]
+    },
+    {
+      "number": "82.12",
+      "translation": "Those officiating for many.",
+      "words": [
+        {
+          "deva": "बहुयाजिनः",
+          "gloss": "those officiating for many (bahuyājin)"
+        },
+        {
+          "deva": "८२.१२",
+          "gloss": "82.12"
+        }
+      ]
+    },
+    {
+      "number": "82.13",
+      "translation": "Those officiating for a village.",
+      "words": [
+        {
+          "deva": "ग्रामयाजिनः",
+          "gloss": "those officiating for a village (grāma-yājin)"
+        },
+        {
+          "deva": "८२.१३",
+          "gloss": "82.13"
+        }
+      ]
+    },
+    {
+      "number": "82.14",
+      "translation": "Those officiating for śūdras.",
+      "words": [
+        {
+          "deva": "शूद्रयाजिनः",
+          "gloss": "those officiating for śūdras"
+        },
+        {
+          "deva": "८२.१४",
+          "gloss": "82.14"
+        }
+      ]
+    },
+    {
+      "number": "82.15",
+      "translation": "Those officiating for the unworthy (ayājya).",
+      "words": [
+        {
+          "deva": "अयाज्ययाजिनः",
+          "gloss": "those officiating for the unworthy (ayājya)"
+        },
+        {
+          "deva": "८२.१५",
+          "gloss": "82.15"
+        }
+      ]
+    },
+    {
+      "number": "82.16",
+      "translation": "Vrātyas (those outside caste).",
+      "words": [
+        {
+          "deva": "व्रात्यान्",
+          "gloss": "vrātyas (uninitiated/outcast)"
+        },
+        {
+          "deva": "८२.१६",
+          "gloss": "82.16"
+        }
+      ]
+    },
+    {
+      "number": "82.17",
+      "translation": "Those officiating for them (the vrātyas).",
+      "words": [
+        {
+          "deva": "तद्याजिनः",
+          "gloss": "those officiating for them (the vrātyas)"
+        },
+        {
+          "deva": "८२.१७",
+          "gloss": "82.17"
+        }
+      ]
+    },
+    {
+      "number": "82.18",
+      "translation": "Those performing rites on non-festival days for gain (parvakāra, uncertain).",
+      "words": [
+        {
+          "deva": "पर्वकारान्",
+          "gloss": "those performing rites on non-festival days for gain (uncertain)"
+        },
+        {
+          "deva": "८२.१८",
+          "gloss": "82.18"
+        }
+      ]
+    },
+    {
+      "number": "82.19",
+      "translation": "Informers.",
+      "words": [
+        {
+          "deva": "सूचकान्",
+          "gloss": "informers/spies (sūcaka)"
+        },
+        {
+          "deva": "८२.१९",
+          "gloss": "82.19"
+        }
+      ]
+    },
+    {
+      "number": "82.20",
+      "translation": "Those who teach for hire.",
+      "words": [
+        {
+          "deva": "भृतकाध्यापकान्",
+          "gloss": "those who teach for hire (bhṛtaka-ādhyāpaka)"
+        },
+        {
+          "deva": "८२.२०",
+          "gloss": "82.20"
+        }
+      ]
+    },
+    {
+      "number": "82.21",
+      "translation": "Those taught by hired teachers.",
+      "words": [
+        {
+          "deva": "भृतकाध्यापितान्",
+          "gloss": "those taught by hired teachers (bhṛtaka-ādhyāpita)"
+        },
+        {
+          "deva": "८२.२१",
+          "gloss": "82.21"
+        }
+      ]
+    },
+    {
+      "number": "82.22",
+      "translation": "Those nourished by śūdra food.",
+      "words": [
+        {
+          "deva": "शूद्रान्नपुष्टान्",
+          "gloss": "those nourished by śūdra food"
+        },
+        {
+          "deva": "८२.२२",
+          "gloss": "82.22"
+        }
+      ]
+    },
+    {
+      "number": "82.23",
+      "translation": "Those associating with the fallen.",
+      "words": [
+        {
+          "deva": "पतितसंसर्गान्",
+          "gloss": "those in contact with the fallen (patita)"
+        },
+        {
+          "deva": "८२.२३",
+          "gloss": "82.23"
+        }
+      ]
+    },
+    {
+      "number": "82.24",
+      "translation": "Those not studying the Veda.",
+      "words": [
+        {
+          "deva": "अनधीयानान्",
+          "gloss": "those not studying (the Veda)"
+        },
+        {
+          "deva": "८२.२४",
+          "gloss": "82.24"
+        }
+      ]
+    },
+    {
+      "number": "82.25",
+      "translation": "Those fallen away from twilight worship.",
+      "words": [
+        {
+          "deva": "संध्योपासनभ्रष्टान्",
+          "gloss": "those fallen from twilight worship (saṃdhyā-upāsana)"
+        },
+        {
+          "deva": "८२.२५",
+          "gloss": "82.25"
+        }
+      ]
+    },
+    {
+      "number": "82.26",
+      "translation": "Servants of the king.",
+      "words": [
+        {
+          "deva": "राजसेवकान्",
+          "gloss": "royal servants"
+        },
+        {
+          "deva": "८२.२६",
+          "gloss": "82.26"
+        }
+      ]
+    },
+    {
+      "number": "82.27",
+      "translation": "The naked.",
+      "words": [
+        {
+          "deva": "नग्नान्",
+          "gloss": "the naked"
+        },
+        {
+          "deva": "८२.२७",
+          "gloss": "82.27"
+        }
+      ]
+    },
+    {
+      "number": "82.28",
+      "translation": "Those quarrelling with their father.",
+      "words": [
+        {
+          "deva": "पित्रा",
+          "gloss": "with the father"
+        },
+        {
+          "deva": "विवदमानान्",
+          "gloss": "those disputing/quarrelling"
+        },
+        {
+          "deva": "८२.२८",
+          "gloss": "82.28"
+        }
+      ]
+    },
+    {
+      "number": "82.29",
+      "translation": "And those abandoning father, mother, guru, fire, and Vedic recitation.",
+      "words": [
+        {
+          "deva": "पितृमातृगुर्वग्निस्वाध्यायत्यागिनश्",
+          "gloss": "those abandoning father, mother, guru, the sacred fire, and Vedic recitation"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८२.२९",
+          "gloss": "82.29"
+        }
+      ]
+    },
+    {
+      "number": "82.30",
+      "translation": "For these are declared to be brahmin reprobates, defilers of the row; a wise man should carefully avoid them in the śrāddha rite.",
+      "words": [
+        {
+          "deva": "ब्राह्मणापशदा",
+          "gloss": "brahmin reprobates (brāhmaṇa-apasada)"
+        },
+        {
+          "deva": "ह्य्",
+          "gloss": "for (hi, sandhi form)"
+        },
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "कथिताः",
+          "gloss": "declared"
+        },
+        {
+          "deva": "पङ्क्तिदूषकाः",
+          "gloss": "defilers of the row"
+        },
+        {
+          "deva": "एतान्",
+          "gloss": "them"
+        },
+        {
+          "deva": "विवर्जयेद्",
+          "gloss": "one should avoid"
+        },
+        {
+          "deva": "यत्नाच्",
+          "gloss": "with care (sandhi of yatnāt)"
+        },
+        {
+          "deva": "छ्राद्धकर्मणि",
+          "gloss": "in the śrāddha rite (sandhi of śrāddha-karmaṇi)"
+        },
+        {
+          "deva": "पण्डितः",
+          "gloss": "a learned man"
+        },
+        {
+          "deva": "८२.३०",
+          "gloss": "82.30"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "82.18",
+      "reading": "पर्वकारान्",
+      "note": "The rare term पर्वकार (parvakāra) is uncertain; commentarial tradition explains it as one who performs rites on non-festival days out of greed for gain."
+    }
+  ]
+}

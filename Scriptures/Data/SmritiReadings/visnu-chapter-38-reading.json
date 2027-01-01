@@ -1,0 +1,177 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 38",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_38.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-038.txt",
+    "sha256": "60b333741493dddb8b2ca0a27fb953858eb8f509060d009783f8da8b46b5d484",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 38; direct mūla p/lg elements with IDs ViS_38.1–ViS_38.7 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "38.1",
+      "translation": "Causing injury to a Brahmin,",
+      "words": [
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of/to a Brahmin"
+        },
+        {
+          "deva": "रुजः",
+          "gloss": "pain/injury"
+        },
+        {
+          "deva": "करणम्",
+          "gloss": "causing"
+        },
+        {
+          "deva": "३८.१",
+          "gloss": "38.1"
+        }
+      ]
+    },
+    {
+      "number": "38.2",
+      "translation": "smelling what should not be smelled or liquor,",
+      "words": [
+        {
+          "deva": "अघ्रेयमद्ययोर्",
+          "gloss": "of what should not be smelled and of liquor (अघ्रेय-मद्ययोः)"
+        },
+        {
+          "deva": "घ्रातिः",
+          "gloss": "smelling"
+        },
+        {
+          "deva": "३८.२",
+          "gloss": "38.2"
+        }
+      ]
+    },
+    {
+      "number": "38.3",
+      "translation": "duplicity (deceit),",
+      "words": [
+        {
+          "deva": "जैह्म्यम्",
+          "gloss": "duplicity/treachery (jaihmya)"
+        },
+        {
+          "deva": "३८.३",
+          "gloss": "38.3"
+        }
+      ]
+    },
+    {
+      "number": "38.4",
+      "translation": "engaging in sexual intercourse with animals,",
+      "words": [
+        {
+          "deva": "पशुषु",
+          "gloss": "with/among animals"
+        },
+        {
+          "deva": "मैथुनाचरणम्",
+          "gloss": "practice of sexual intercourse (मैथुन-आचरण)"
+        },
+        {
+          "deva": "३८.४",
+          "gloss": "38.4"
+        }
+      ]
+    },
+    {
+      "number": "38.5",
+      "translation": "and with a male —",
+      "words": [
+        {
+          "deva": "पुंसि",
+          "gloss": "with a male"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३८.५",
+          "gloss": "38.5"
+        }
+      ]
+    },
+    {
+      "number": "38.6",
+      "translation": "these are the causes of loss of caste.",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "these are/thus"
+        },
+        {
+          "deva": "जातिभ्रंशकराणि",
+          "gloss": "causes of loss of caste (जाति-भ्रंशकर)"
+        },
+        {
+          "deva": "३८.६",
+          "gloss": "38.6"
+        }
+      ]
+    },
+    {
+      "number": "38.7",
+      "translation": "Having done any one act causing loss of caste, one should, if intentionally, perform the Sāntapana or Kṛcchra penance; if unintentionally, the Prājāpatya.",
+      "words": [
+        {
+          "deva": "जातिभ्रंशकरं",
+          "gloss": "causing loss of caste"
+        },
+        {
+          "deva": "कर्म",
+          "gloss": "act/deed"
+        },
+        {
+          "deva": "कृत्वान्यतमम्",
+          "gloss": "having done any one (कृत्वा + अन्यतमम्)"
+        },
+        {
+          "deva": "इच्छया",
+          "gloss": "intentionally/from desire"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "one should perform"
+        },
+        {
+          "deva": "सांतपनं",
+          "gloss": "the Sāntapana penance"
+        },
+        {
+          "deva": "कृच्छ्रं",
+          "gloss": "the Kṛcchra penance"
+        },
+        {
+          "deva": "प्राजापत्यम्",
+          "gloss": "the Prājāpatya penance"
+        },
+        {
+          "deva": "अनिच्छया",
+          "gloss": "unintentionally/without desire"
+        },
+        {
+          "deva": "३८.७",
+          "gloss": "38.7"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

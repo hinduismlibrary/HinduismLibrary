@@ -1,0 +1,3085 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 22",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_22.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-022.txt",
+    "sha256": "7f7dae4090da068c1cb9666409c8cfa0b2f9050ebad4bc198b9b63316185c1cb",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 22; direct mūla p/lg elements with IDs ViS_22.1–ViS_22.93 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "22.1",
+      "translation": "For a brāhmaṇa, on the birth or death of his sapindas, impurity lasts ten days.",
+      "words": [
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "सपिण्डानां",
+          "gloss": "of his sapindas (kinsmen)"
+        },
+        {
+          "deva": "जननमरणयोर्",
+          "gloss": "on birth or death"
+        },
+        {
+          "deva": "दशाहम्",
+          "gloss": "ten days"
+        },
+        {
+          "deva": "आशौचम्",
+          "gloss": "impurity"
+        },
+        {
+          "deva": "२२.१",
+          "gloss": "22.1"
+        }
+      ]
+    },
+    {
+      "number": "22.2",
+      "translation": "Twelve days for a kṣatriya (rājanya).",
+      "words": [
+        {
+          "deva": "द्वादशाहं",
+          "gloss": "twelve days"
+        },
+        {
+          "deva": "राजन्यस्य",
+          "gloss": "of a kṣatriya (rājanya)"
+        },
+        {
+          "deva": "२२.२",
+          "gloss": "22.2"
+        }
+      ]
+    },
+    {
+      "number": "22.3",
+      "translation": "Fifteen days for a vaiśya.",
+      "words": [
+        {
+          "deva": "पञ्चदशाहं",
+          "gloss": "fifteen days"
+        },
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "of a vaiśya"
+        },
+        {
+          "deva": "२२.३",
+          "gloss": "22.3"
+        }
+      ]
+    },
+    {
+      "number": "22.4",
+      "translation": "A month for a śūdra.",
+      "words": [
+        {
+          "deva": "मासं",
+          "gloss": "a month"
+        },
+        {
+          "deva": "शूद्रस्य",
+          "gloss": "of a śūdra"
+        },
+        {
+          "deva": "२२.४",
+          "gloss": "22.4"
+        }
+      ]
+    },
+    {
+      "number": "22.5",
+      "translation": "And sapinda relationship ceases at the seventh man.",
+      "words": [
+        {
+          "deva": "सपिण्डता",
+          "gloss": "sapinda relationship"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुरुषे",
+          "gloss": "in the man (generation)"
+        },
+        {
+          "deva": "सप्तमे",
+          "gloss": "seventh"
+        },
+        {
+          "deva": "विनिवर्तते",
+          "gloss": "ceases"
+        },
+        {
+          "deva": "२२.५",
+          "gloss": "22.5"
+        }
+      ]
+    },
+    {
+      "number": "22.6",
+      "translation": "During impurity, fire offerings, giving, receiving gifts, and Vedic recitation cease.",
+      "words": [
+        {
+          "deva": "आशौचे",
+          "gloss": "during impurity"
+        },
+        {
+          "deva": "होमदानप्रतिग्रहस्वाध्याया",
+          "gloss": "fire offering, giving, receiving gifts, and Vedic recitation"
+        },
+        {
+          "deva": "निवर्तन्ते",
+          "gloss": "cease"
+        },
+        {
+          "deva": "२२.६",
+          "gloss": "22.6"
+        }
+      ]
+    },
+    {
+      "number": "22.7",
+      "translation": "During impurity, one should not eat anyone's food.",
+      "words": [
+        {
+          "deva": "नाशौचे",
+          "gloss": "not in impurity (fused: na + āśauce)"
+        },
+        {
+          "deva": "कस्यचिद्",
+          "gloss": "of anyone"
+        },
+        {
+          "deva": "अन्नम्",
+          "gloss": "food"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "one should eat"
+        },
+        {
+          "deva": "२२.७",
+          "gloss": "22.7"
+        }
+      ]
+    },
+    {
+      "number": "22.8",
+      "translation": "During the impurity of brāhmaṇas and the rest, whoever eats their food even once has impurity for as long as theirs lasts.",
+      "words": [
+        {
+          "deva": "ब्राह्मणादीनाम्",
+          "gloss": "of brāhmaṇas and the rest"
+        },
+        {
+          "deva": "अशौचे",
+          "gloss": "during impurity"
+        },
+        {
+          "deva": "यः",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "सकृद्",
+          "gloss": "once"
+        },
+        {
+          "deva": "एवान्नम्",
+          "gloss": "even food (fused: eva + annam)"
+        },
+        {
+          "deva": "अत्ति",
+          "gloss": "eats"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "तावद्",
+          "gloss": "for that duration"
+        },
+        {
+          "deva": "आशौचं",
+          "gloss": "impurity"
+        },
+        {
+          "deva": "यावत्",
+          "gloss": "as long as"
+        },
+        {
+          "deva": "तेषाम्",
+          "gloss": "of them"
+        },
+        {
+          "deva": "२२.८",
+          "gloss": "22.8"
+        }
+      ]
+    },
+    {
+      "number": "22.9",
+      "translation": "When the impurity has passed, he should perform expiation.",
+      "words": [
+        {
+          "deva": "आशौशापगमे",
+          "gloss": "at the passing away of impurity (uncertain: printed आशौशापगमे for expected आशौचापगमे)"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "२२.९",
+          "gloss": "22.9"
+        }
+      ]
+    },
+    {
+      "number": "22.10",
+      "translation": "During the impurity of one of his own caste, a twice-born, having eaten, should go to a flowing river, immerse himself in it, recite the Aghamarṣaṇa three times, emerge, and recite the Gāyatrī eight thousand times.",
+      "words": [
+        {
+          "deva": "सवर्णस्याशौचे",
+          "gloss": "during the impurity of one of his own caste (fused: savarṇasya + āśauce)"
+        },
+        {
+          "deva": "द्विजो",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "स्रवन्तीम्",
+          "gloss": "to a flowing [river]"
+        },
+        {
+          "deva": "आसाद्य",
+          "gloss": "reaching"
+        },
+        {
+          "deva": "तन्निमग्नस्",
+          "gloss": "immersed in it (fused: tat-nimagnaḥ)"
+        },
+        {
+          "deva": "त्रिरघमर्षणं",
+          "gloss": "the Aghamarṣaṇa three times (fused: tris + aghamarṣaṇam)"
+        },
+        {
+          "deva": "जप्त्वोत्तीर्य",
+          "gloss": "having recited and emerged (fused: japtvā + uttīrya)"
+        },
+        {
+          "deva": "गायत्र्यष्टसहस्रं",
+          "gloss": "the Gāyatrī eight thousand times"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should recite"
+        },
+        {
+          "deva": "२२.१०",
+          "gloss": "22.10"
+        }
+      ]
+    },
+    {
+      "number": "22.11",
+      "translation": "But a brāhmaṇa, during the impurity of a kṣatriya, having fasted, becomes pure by performing this same rite.",
+      "words": [
+        {
+          "deva": "क्षत्रियाशौचे",
+          "gloss": "during the impurity of a kṣatriya"
+        },
+        {
+          "deva": "ब्राह्मणस्",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "एवोपोषितः",
+          "gloss": "same, having fasted (fused: eva + upoṣitaḥ)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२२.११",
+          "gloss": "22.11"
+        }
+      ]
+    },
+    {
+      "number": "22.12",
+      "translation": "And a kṣatriya during the impurity of a vaiśya.",
+      "words": [
+        {
+          "deva": "वैश्याशौचे",
+          "gloss": "during the impurity of a vaiśya"
+        },
+        {
+          "deva": "राजन्यश्",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.१२",
+          "gloss": "22.12"
+        }
+      ]
+    },
+    {
+      "number": "22.13",
+      "translation": "And a brāhmaṇa during the impurity of a vaiśya, having fasted three nights.",
+      "words": [
+        {
+          "deva": "वैश्याशौचे",
+          "gloss": "during the impurity of a vaiśya"
+        },
+        {
+          "deva": "ब्राह्मणस्",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "त्रिरात्रोपोषितश्",
+          "gloss": "having fasted three nights (fused: trirātra-upoṣitaḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.१३",
+          "gloss": "22.13"
+        }
+      ]
+    },
+    {
+      "number": "22.14",
+      "translation": "A kṣatriya during the impurity of a brāhmaṇa, and a vaiśya during the impurity of a kṣatriya, should reach a flowing river and recite the Gāyatrī five hundred times.",
+      "words": [
+        {
+          "deva": "ब्राह्मणाशौचे",
+          "gloss": "during the impurity of a brāhmaṇa"
+        },
+        {
+          "deva": "राजन्यः",
+          "gloss": "a kṣatriya (rājanya)"
+        },
+        {
+          "deva": "क्षत्रियाशौचे",
+          "gloss": "during the impurity of a kṣatriya"
+        },
+        {
+          "deva": "वैश्यश्",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्रवन्तीम्",
+          "gloss": "to a flowing [river]"
+        },
+        {
+          "deva": "आसाद्य",
+          "gloss": "reaching"
+        },
+        {
+          "deva": "गायत्रीशतपञ्चकं",
+          "gloss": "five hundred Gāyatrīs"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "should recite"
+        },
+        {
+          "deva": "२२.१४",
+          "gloss": "22.14"
+        }
+      ]
+    },
+    {
+      "number": "22.15",
+      "translation": "And a vaiśya during the impurity of a brāhmaṇa should recite the Gāyatrī eight hundred times.",
+      "words": [
+        {
+          "deva": "वैश्यश्",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ब्राह्मणाशौचे",
+          "gloss": "during the impurity of a brāhmaṇa"
+        },
+        {
+          "deva": "गायत्र्यष्टशतं",
+          "gloss": "eight hundred Gāyatrīs"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "should recite"
+        },
+        {
+          "deva": "२२.१५",
+          "gloss": "22.15"
+        }
+      ]
+    },
+    {
+      "number": "22.16",
+      "translation": "During the impurity of a śūdra, a twice-born, having eaten, should perform the Prājāpatya penance.",
+      "words": [
+        {
+          "deva": "शूद्राशौचे",
+          "gloss": "during the impurity of a śūdra"
+        },
+        {
+          "deva": "द्विजो",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "प्राजापत्यं",
+          "gloss": "the Prājāpatya [penance]"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "२२.१६",
+          "gloss": "22.16"
+        }
+      ]
+    },
+    {
+      "number": "22.17",
+      "translation": "And a śūdra during the impurity of a twice-born should perform bathing.",
+      "words": [
+        {
+          "deva": "शूद्रश्",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "द्विजाशौचे",
+          "gloss": "during the impurity of a twice-born"
+        },
+        {
+          "deva": "स्नानम्",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "२२.१७",
+          "gloss": "22.17"
+        }
+      ]
+    },
+    {
+      "number": "22.18",
+      "translation": "A śūdra, during the impurity of a śūdra, having bathed, should drink the five cow-products (pañcagavya).",
+      "words": [
+        {
+          "deva": "शूद्रः",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "शूद्राशौचे",
+          "gloss": "during the impurity of a śūdra"
+        },
+        {
+          "deva": "स्नातः",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "पञ्चगव्यं",
+          "gloss": "the five cow-products (pañcagavya)"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "should drink"
+        },
+        {
+          "deva": "२२.१८",
+          "gloss": "22.18"
+        }
+      ]
+    },
+    {
+      "number": "22.19",
+      "translation": "For wives and slaves, in due order, impurity is equal to that of the master.",
+      "words": [
+        {
+          "deva": "पत्नीनां",
+          "gloss": "of wives"
+        },
+        {
+          "deva": "दासानाम्",
+          "gloss": "of slaves"
+        },
+        {
+          "deva": "आनुलोम्येन",
+          "gloss": "in due order (by caste order)"
+        },
+        {
+          "deva": "स्वामिनस्",
+          "gloss": "of the master"
+        },
+        {
+          "deva": "तुल्यम्",
+          "gloss": "equal"
+        },
+        {
+          "deva": "आशौचम्",
+          "gloss": "impurity"
+        },
+        {
+          "deva": "२२.१९",
+          "gloss": "22.19"
+        }
+      ]
+    },
+    {
+      "number": "22.20",
+      "translation": "When the master is dead, [the impurity is] according to their own [caste].",
+      "words": [
+        {
+          "deva": "मृते",
+          "gloss": "when [he is] dead"
+        },
+        {
+          "deva": "स्वामिन्य्",
+          "gloss": "master (locative: svāmini)"
+        },
+        {
+          "deva": "आत्मीयम्",
+          "gloss": "their own"
+        },
+        {
+          "deva": "२२.२०",
+          "gloss": "22.20"
+        }
+      ]
+    },
+    {
+      "number": "22.21",
+      "translation": "For those of lower caste whose sapindas are of higher caste, purification comes when that impurity has passed.",
+      "words": [
+        {
+          "deva": "हीनवर्णानाम्",
+          "gloss": "of lower castes"
+        },
+        {
+          "deva": "अधिकवर्णेषु",
+          "gloss": "when [sapindas] are of higher caste"
+        },
+        {
+          "deva": "सपिण्डेषु",
+          "gloss": "among sapindas"
+        },
+        {
+          "deva": "तदशौचव्यपगमे",
+          "gloss": "at the passing away of that impurity"
+        },
+        {
+          "deva": "शुद्धिः",
+          "gloss": "purification"
+        },
+        {
+          "deva": "२२.२१",
+          "gloss": "22.21"
+        }
+      ]
+    },
+    {
+      "number": "22.22",
+      "translation": "For a brāhmaṇa, when his sapindas are kṣatriyas, vaiśyas, or śūdras, by six nights, three nights, and one night respectively.",
+      "words": [
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "क्षत्रिविट्शूद्रेषु",
+          "gloss": "among kṣatriyas, vaiśyas, and śūdras (fused: kṣatri + viṭ + śūdreṣu)"
+        },
+        {
+          "deva": "सपिण्डेषु",
+          "gloss": "among sapindas"
+        },
+        {
+          "deva": "षड्रात्रत्रिरात्रैकरात्रैः",
+          "gloss": "by six nights, three nights, and one night (fused: ṣaḍrātra + trirātra + ekarātraiḥ)"
+        },
+        {
+          "deva": "२२.२२",
+          "gloss": "22.22"
+        }
+      ]
+    },
+    {
+      "number": "22.23",
+      "translation": "For a kṣatriya, when his sapindas are vaiśyas and śūdras, by six nights and three nights.",
+      "words": [
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "विट्शूद्रयोः",
+          "gloss": "of vaiśya and śūdra"
+        },
+        {
+          "deva": "षड्रात्रत्रिरात्राभ्याम्",
+          "gloss": "by six nights and three nights"
+        },
+        {
+          "deva": "२२.२३",
+          "gloss": "22.23"
+        }
+      ]
+    },
+    {
+      "number": "22.24",
+      "translation": "For a vaiśya, when his sapindas are śūdras, by six nights.",
+      "words": [
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "of a vaiśya"
+        },
+        {
+          "deva": "शूद्रेषु",
+          "gloss": "among śūdras"
+        },
+        {
+          "deva": "षड्रात्रेण",
+          "gloss": "by six nights"
+        },
+        {
+          "deva": "२२.२४",
+          "gloss": "22.24"
+        }
+      ]
+    },
+    {
+      "number": "22.25",
+      "translation": "In a miscarriage, by days and nights equal to the months.",
+      "words": [
+        {
+          "deva": "मासतुल्यैर्",
+          "gloss": "equal to the months"
+        },
+        {
+          "deva": "अहोरात्रैर्",
+          "gloss": "by days and nights"
+        },
+        {
+          "deva": "गर्भस्रावे",
+          "gloss": "in a miscarriage"
+        },
+        {
+          "deva": "२२.२५",
+          "gloss": "22.25"
+        }
+      ]
+    },
+    {
+      "number": "22.26",
+      "translation": "When one is born dead or stillborn, the family's purification is immediate.",
+      "words": [
+        {
+          "deva": "जातमृते",
+          "gloss": "born dead"
+        },
+        {
+          "deva": "मृतजाते",
+          "gloss": "stillborn (dead at birth)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कुलस्य",
+          "gloss": "of the family"
+        },
+        {
+          "deva": "सद्यः",
+          "gloss": "immediate"
+        },
+        {
+          "deva": "शौचम्",
+          "gloss": "purification"
+        },
+        {
+          "deva": "२२.२६",
+          "gloss": "22.26"
+        }
+      ]
+    },
+    {
+      "number": "22.27",
+      "translation": "When a child dies before its teeth have come, purification is immediate indeed.",
+      "words": [
+        {
+          "deva": "अदन्तजाते",
+          "gloss": "when born without teeth"
+        },
+        {
+          "deva": "बाले",
+          "gloss": "child"
+        },
+        {
+          "deva": "प्रेते",
+          "gloss": "when dead"
+        },
+        {
+          "deva": "सद्य",
+          "gloss": "immediate"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "२२.२७",
+          "gloss": "22.27"
+        }
+      ]
+    },
+    {
+      "number": "22.28",
+      "translation": "There is no fire-sacrament for him, nor a water-rite.",
+      "words": [
+        {
+          "deva": "नास्याग्निसंस्कारो",
+          "gloss": "no fire-sacrament for him (fused: na + asya + agnisaṃskāraḥ)"
+        },
+        {
+          "deva": "नोदकक्रिया",
+          "gloss": "nor the water-rite (fused: na + udakakriyā)"
+        },
+        {
+          "deva": "२२.२८",
+          "gloss": "22.28"
+        }
+      ]
+    },
+    {
+      "number": "22.29",
+      "translation": "But when the teeth have come, and the tonsure is not performed, by a day and night.",
+      "words": [
+        {
+          "deva": "दन्तजाते",
+          "gloss": "when the teeth have come"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अकृतचूडे",
+          "gloss": "when the tonsure is not performed"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "and"
+        },
+        {
+          "deva": "अहोरात्रेण",
+          "gloss": "by a day and night"
+        },
+        {
+          "deva": "२२.२९",
+          "gloss": "22.29"
+        }
+      ]
+    },
+    {
+      "number": "22.30",
+      "translation": "But when the tonsure has been performed, while he is not yet initiated, by three nights.",
+      "words": [
+        {
+          "deva": "कृतचूडे",
+          "gloss": "when the tonsure is performed"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "असंस्कृते",
+          "gloss": "when not initiated (asaṃskṛta)"
+        },
+        {
+          "deva": "त्रिरात्रेण",
+          "gloss": "by three nights"
+        },
+        {
+          "deva": "२२.३०",
+          "gloss": "22.30"
+        }
+      ]
+    },
+    {
+      "number": "22.31",
+      "translation": "Thereafter, by the declared period.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "after that"
+        },
+        {
+          "deva": "परं",
+          "gloss": "beyond"
+        },
+        {
+          "deva": "यथोक्तकालेन",
+          "gloss": "by the declared time"
+        },
+        {
+          "deva": "२२.३१",
+          "gloss": "22.31"
+        }
+      ]
+    },
+    {
+      "number": "22.32",
+      "translation": "For women, marriage is the sacrament.",
+      "words": [
+        {
+          "deva": "स्त्रीणां",
+          "gloss": "of women"
+        },
+        {
+          "deva": "विवाहः",
+          "gloss": "marriage"
+        },
+        {
+          "deva": "संस्कारः",
+          "gloss": "sacrament"
+        },
+        {
+          "deva": "२२.३२",
+          "gloss": "22.32"
+        }
+      ]
+    },
+    {
+      "number": "22.33",
+      "translation": "For married women there is no impurity on the paternal side.",
+      "words": [
+        {
+          "deva": "संस्कृतासु",
+          "gloss": "among married (consecrated) women"
+        },
+        {
+          "deva": "स्त्रीषु",
+          "gloss": "women"
+        },
+        {
+          "deva": "नाशौचं",
+          "gloss": "no impurity (fused: na + āśaucam)"
+        },
+        {
+          "deva": "पितृपक्षे",
+          "gloss": "on the paternal side"
+        },
+        {
+          "deva": "२२.३३",
+          "gloss": "22.33"
+        }
+      ]
+    },
+    {
+      "number": "22.34",
+      "translation": "If her delivery or death should occur in her father's house, then one night and three nights respectively.",
+      "words": [
+        {
+          "deva": "तत्प्रसवमरणे",
+          "gloss": "when her delivery or death"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "पितृगृहे",
+          "gloss": "in the father's house"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "the two should occur (dual)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "एकरात्रं",
+          "gloss": "one night"
+        },
+        {
+          "deva": "त्रिरात्रं",
+          "gloss": "three nights"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.३४",
+          "gloss": "22.34"
+        }
+      ]
+    },
+    {
+      "number": "22.35",
+      "translation": "If during the impurity of childbirth another childbed impurity should occur, then purification is at the passing away of the earlier impurity.",
+      "words": [
+        {
+          "deva": "जननाशौचमध्ये",
+          "gloss": "during the impurity of childbirth"
+        },
+        {
+          "deva": "यद्य्",
+          "gloss": "if"
+        },
+        {
+          "deva": "अपरं",
+          "gloss": "another"
+        },
+        {
+          "deva": "जननाशौचं",
+          "gloss": "childbed impurity"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should occur"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "पूर्वाशौचव्यपगमे",
+          "gloss": "at the passing away of the earlier impurity"
+        },
+        {
+          "deva": "शुद्धिः",
+          "gloss": "purification"
+        },
+        {
+          "deva": "२२.३५",
+          "gloss": "22.35"
+        }
+      ]
+    },
+    {
+      "number": "22.36",
+      "translation": "In the remainder of the night, by two days.",
+      "words": [
+        {
+          "deva": "रात्रिशेषे",
+          "gloss": "in the remainder of the night"
+        },
+        {
+          "deva": "दिनद्वयेन",
+          "gloss": "by two days"
+        },
+        {
+          "deva": "२२.३६",
+          "gloss": "22.36"
+        }
+      ]
+    },
+    {
+      "number": "22.37",
+      "translation": "At dawn, by three days.",
+      "words": [
+        {
+          "deva": "प्रभाते",
+          "gloss": "at dawn"
+        },
+        {
+          "deva": "दिनत्रयेण",
+          "gloss": "by three days"
+        },
+        {
+          "deva": "२२.३७",
+          "gloss": "22.37"
+        }
+      ]
+    },
+    {
+      "number": "22.38",
+      "translation": "During the impurity of death, when a kinsman dies, likewise.",
+      "words": [
+        {
+          "deva": "मरणाशौचमध्ये",
+          "gloss": "during the impurity of death"
+        },
+        {
+          "deva": "ज्ञातिमरणे",
+          "gloss": "on the death of a kinsman"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "also (fused: api)"
+        },
+        {
+          "deva": "एवम्",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "२२.३८",
+          "gloss": "22.38"
+        }
+      ]
+    },
+    {
+      "number": "22.39",
+      "translation": "One who is in another land, having heard of a birth or death, should purify himself by the remainder of the impurity.",
+      "words": [
+        {
+          "deva": "श्रुत्वा",
+          "gloss": "having heard"
+        },
+        {
+          "deva": "देशान्तरस्थो",
+          "gloss": "one in another land (fused: deśāntara-sthaḥ)"
+        },
+        {
+          "deva": "जननमरणे",
+          "gloss": "birth or death"
+        },
+        {
+          "deva": "आशौचशेषेण",
+          "gloss": "by the remainder of the impurity"
+        },
+        {
+          "deva": "शुध्येत्",
+          "gloss": "should become pure"
+        },
+        {
+          "deva": "२२.३९",
+          "gloss": "22.39"
+        }
+      ]
+    },
+    {
+      "number": "22.40",
+      "translation": "When the impurity has passed and the year has ended, by one night.",
+      "words": [
+        {
+          "deva": "व्यतीते",
+          "gloss": "when passed"
+        },
+        {
+          "deva": "ऽशौचे",
+          "gloss": "impurity"
+        },
+        {
+          "deva": "संवत्सरान्तस्",
+          "gloss": "when the year has ended"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एकरात्रेण",
+          "gloss": "by one night"
+        },
+        {
+          "deva": "२२.४०",
+          "gloss": "22.40"
+        }
+      ]
+    },
+    {
+      "number": "22.41",
+      "translation": "Beyond that, by bathing.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "after that"
+        },
+        {
+          "deva": "परं",
+          "gloss": "beyond"
+        },
+        {
+          "deva": "स्नानेन",
+          "gloss": "by bathing"
+        },
+        {
+          "deva": "२२.४१",
+          "gloss": "22.41"
+        }
+      ]
+    },
+    {
+      "number": "22.42",
+      "translation": "When the teacher or the maternal grandfather has died, by three nights.",
+      "words": [
+        {
+          "deva": "आचार्ये",
+          "gloss": "when the teacher (ācārya)"
+        },
+        {
+          "deva": "मातामहे",
+          "gloss": "maternal grandfather"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "व्यतीते",
+          "gloss": "has passed away"
+        },
+        {
+          "deva": "त्रिरात्रेण",
+          "gloss": "by three nights"
+        },
+        {
+          "deva": "२२.४२",
+          "gloss": "22.42"
+        }
+      ]
+    },
+    {
+      "number": "22.43",
+      "translation": "For illegitimate sons, when born or dead, and for wives previously married to another, when delivered or dead.",
+      "words": [
+        {
+          "deva": "अनौरसेषु",
+          "gloss": "among illegitimate"
+        },
+        {
+          "deva": "पुत्रेषु",
+          "gloss": "sons"
+        },
+        {
+          "deva": "जातेषु",
+          "gloss": "when born"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मृतेषु",
+          "gloss": "when dead"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "परपूर्वासु",
+          "gloss": "for those previously married to another"
+        },
+        {
+          "deva": "भार्यासु",
+          "gloss": "wives"
+        },
+        {
+          "deva": "प्रसूतासु",
+          "gloss": "when delivered"
+        },
+        {
+          "deva": "मृतासु",
+          "gloss": "when dead"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.४३",
+          "gloss": "22.43"
+        }
+      ]
+    },
+    {
+      "number": "22.44",
+      "translation": "For the ācārya's wife, son, the upādhyāya, maternal uncle, father-in-law, husband's younger brother, fellow students, and pupils, when they have died, by one night.",
+      "words": [
+        {
+          "deva": "आचार्यपत्नीपुत्रोपाध्यायमातुलश्वशुरश्वशुर्यसहाध्यायिशिष्येष्व्",
+          "gloss": "among the ācārya's wife, son, upādhyāya, maternal uncle, father-in-law, husband's younger brother, fellow students, and pupils"
+        },
+        {
+          "deva": "अतीतेष्व्",
+          "gloss": "when deceased"
+        },
+        {
+          "deva": "एकरात्रेण",
+          "gloss": "by one night"
+        },
+        {
+          "deva": "२२.४४",
+          "gloss": "22.44"
+        }
+      ]
+    },
+    {
+      "number": "22.45",
+      "translation": "And for the king of one's own land.",
+      "words": [
+        {
+          "deva": "स्वदेशराजनि",
+          "gloss": "when the king of one's own country (fused: sva-deśa-rājani)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.४५",
+          "gloss": "22.45"
+        }
+      ]
+    },
+    {
+      "number": "22.46",
+      "translation": "And when a non-sapinda dies in one's own house.",
+      "words": [
+        {
+          "deva": "असपिण्डे",
+          "gloss": "a non-sapinda"
+        },
+        {
+          "deva": "स्ववेश्मनि",
+          "gloss": "in one's own house"
+        },
+        {
+          "deva": "मृते",
+          "gloss": "when dead"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.४६",
+          "gloss": "22.46"
+        }
+      ]
+    },
+    {
+      "number": "22.47",
+      "translation": "For those killed by a fall from a cliff, fire, starvation, water, battle, lightning, or the king, there is no impurity.",
+      "words": [
+        {
+          "deva": "भृग्वग्न्यनाशकाम्बुसंग्रामविद्युन्नृपहतानां",
+          "gloss": "of those killed by a fall from a cliff, fire, starvation, water, battle, lightning, or the king (fused: bhṛgu + agni + anāśaka + ambu + saṃgrāma + vidyut + nṛpa + hatānām)"
+        },
+        {
+          "deva": "नाशौचम्",
+          "gloss": "no impurity (fused: na + āśaucam)"
+        },
+        {
+          "deva": "२२.४७",
+          "gloss": "22.47"
+        }
+      ]
+    },
+    {
+      "number": "22.48",
+      "translation": "Nor for kings in the discharge of royal duty.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "राज्ञां",
+          "gloss": "of kings"
+        },
+        {
+          "deva": "रजकर्मणि",
+          "gloss": "in royal duty (uncertain: printed रजकर्मणि for expected राजकर्मणि)"
+        },
+        {
+          "deva": "२२.४८",
+          "gloss": "22.48"
+        }
+      ]
+    },
+    {
+      "number": "22.49",
+      "translation": "Nor for those under a vow, during their vow.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "व्रतिनां",
+          "gloss": "of those under a vow"
+        },
+        {
+          "deva": "व्रते",
+          "gloss": "in the vow"
+        },
+        {
+          "deva": "२२.४९",
+          "gloss": "22.49"
+        }
+      ]
+    },
+    {
+      "number": "22.50",
+      "translation": "Nor for sattra performers, during their sattra.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सत्रिणां",
+          "gloss": "of sattra performers"
+        },
+        {
+          "deva": "सत्रे",
+          "gloss": "in the sattra"
+        },
+        {
+          "deva": "२२.५०",
+          "gloss": "22.50"
+        }
+      ]
+    },
+    {
+      "number": "22.51",
+      "translation": "Nor for artisans in their craft.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कारूणां",
+          "gloss": "of artisans"
+        },
+        {
+          "deva": "कारुकर्मणि",
+          "gloss": "in an artisan's work"
+        },
+        {
+          "deva": "२२.५१",
+          "gloss": "22.51"
+        }
+      ]
+    },
+    {
+      "number": "22.52",
+      "translation": "Nor for those carrying out the king's command, by his will.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "राजाज्ञाकारिणां",
+          "gloss": "of those carrying out the king's command (fused: rāja-ājñā-kāriṇām)"
+        },
+        {
+          "deva": "तदिच्छया",
+          "gloss": "by his will"
+        },
+        {
+          "deva": "२२.५२",
+          "gloss": "22.52"
+        }
+      ]
+    },
+    {
+      "number": "22.53",
+      "translation": "Nor for the installation of a deity or a wedding previously undertaken.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "देवप्रतिष्ठाविवाहयोः",
+          "gloss": "for the installation of a deity and a wedding"
+        },
+        {
+          "deva": "पूर्वसंभृतयोः",
+          "gloss": "previously undertaken"
+        },
+        {
+          "deva": "२२.५३",
+          "gloss": "22.53"
+        }
+      ]
+    },
+    {
+      "number": "22.54",
+      "translation": "Nor during a disturbance in the country.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "देशविभ्रमे",
+          "gloss": "in a disturbance of the country"
+        },
+        {
+          "deva": "२२.५४",
+          "gloss": "22.54"
+        }
+      ]
+    },
+    {
+      "number": "22.55",
+      "translation": "And even in a grievous calamity.",
+      "words": [
+        {
+          "deva": "आपद्य्",
+          "gloss": "in calamity (fused: āpadi + api)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कष्टायाम्",
+          "gloss": "in a difficult [calamity]"
+        },
+        {
+          "deva": "२२.५५",
+          "gloss": "22.55"
+        }
+      ]
+    },
+    {
+      "number": "22.56",
+      "translation": "Those who abandon themselves and the fallen are not entitled to impurity or water rites.",
+      "words": [
+        {
+          "deva": "आत्मत्यागिनः",
+          "gloss": "of those who abandon themselves (suicides)"
+        },
+        {
+          "deva": "पतिताश्",
+          "gloss": "the fallen"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नाशौचोदकभाजः",
+          "gloss": "not partakers of impurity and water offerings (fused: na + āśauca-udaka-bhājaḥ)"
+        },
+        {
+          "deva": "२२.५६",
+          "gloss": "22.56"
+        }
+      ]
+    },
+    {
+      "number": "22.57",
+      "translation": "On the death of a fallen man, his female slave should on that day kick away a pot of water.",
+      "words": [
+        {
+          "deva": "पतितस्य",
+          "gloss": "of a fallen man"
+        },
+        {
+          "deva": "दासी",
+          "gloss": "female slave"
+        },
+        {
+          "deva": "मृते",
+          "gloss": "when [he is] dead"
+        },
+        {
+          "deva": "ऽह्नि",
+          "gloss": "on the day (fused: ahni)"
+        },
+        {
+          "deva": "पदा",
+          "gloss": "with her foot"
+        },
+        {
+          "deva": "अपां",
+          "gloss": "of water"
+        },
+        {
+          "deva": "घटम्",
+          "gloss": "the pot"
+        },
+        {
+          "deva": "अपवर्जयेत्",
+          "gloss": "should cast away"
+        },
+        {
+          "deva": "२२.५७",
+          "gloss": "22.57"
+        }
+      ]
+    },
+    {
+      "number": "22.58",
+      "translation": "Whoever cuts the noose of one who has died by hanging becomes pure by the Taptakṛcchra penance.",
+      "words": [
+        {
+          "deva": "उद्बन्धनमृतस्य",
+          "gloss": "of one dead by hanging"
+        },
+        {
+          "deva": "यः",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "पाशं",
+          "gloss": "the noose"
+        },
+        {
+          "deva": "छिन्द्यात्",
+          "gloss": "would cut"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "तप्तकृच्छ्रेण",
+          "gloss": "by the Taptakṛcchra [penance]"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२२.५८",
+          "gloss": "22.58"
+        }
+      ]
+    },
+    {
+      "number": "22.59",
+      "translation": "And the performer of funeral rites for those who abandon themselves.",
+      "words": [
+        {
+          "deva": "आत्मत्यागिनां",
+          "gloss": "of those who abandon themselves"
+        },
+        {
+          "deva": "संस्कर्ता",
+          "gloss": "the performer of funeral rites"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.५९",
+          "gloss": "22.59"
+        }
+      ]
+    },
+    {
+      "number": "22.60",
+      "translation": "And one who causes tears to fall for them.",
+      "words": [
+        {
+          "deva": "तदश्रुपातकारी",
+          "gloss": "one who causes tears to fall for them (i.e. mourns them)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.६०",
+          "gloss": "22.60"
+        }
+      ]
+    },
+    {
+      "number": "22.61",
+      "translation": "For every deceased person, having shed tears together with the kinsmen, purification is by bathing.",
+      "words": [
+        {
+          "deva": "सर्वस्यैव",
+          "gloss": "of every (fused: sarvasya + eva)"
+        },
+        {
+          "deva": "प्रेतस्य",
+          "gloss": "deceased person"
+        },
+        {
+          "deva": "बान्धवैः",
+          "gloss": "with the kinsmen"
+        },
+        {
+          "deva": "सहाश्रुपातं",
+          "gloss": "the shedding of tears together (fused: saha + aśrupātam)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "स्नानेन",
+          "gloss": "by bathing"
+        },
+        {
+          "deva": "२२.६१",
+          "gloss": "22.61"
+        }
+      ]
+    },
+    {
+      "number": "22.62",
+      "translation": "When the collection of bones has not been performed, by bathing with clothes on.",
+      "words": [
+        {
+          "deva": "अकृते",
+          "gloss": "when not performed"
+        },
+        {
+          "deva": "ऽस्थिसंचये",
+          "gloss": "the collection of bones"
+        },
+        {
+          "deva": "सचैलस्नानेन",
+          "gloss": "by bathing with clothes on (fused: sa-caila-snāna)"
+        },
+        {
+          "deva": "२२.६२",
+          "gloss": "22.62"
+        }
+      ]
+    },
+    {
+      "number": "22.63",
+      "translation": "A twice-born, having followed a dead śūdra, should reach a flowing river, immerse himself in it, recite the Aghamarṣaṇa three times, emerge, and recite the Gāyatrī eight thousand times.",
+      "words": [
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "शूद्रप्रेतानुगमनं",
+          "gloss": "following a dead śūdra"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "स्रवन्तीम्",
+          "gloss": "to a flowing [river]"
+        },
+        {
+          "deva": "आसाद्य",
+          "gloss": "reaching"
+        },
+        {
+          "deva": "तन्निमग्नः",
+          "gloss": "immersed in it (fused: tat-nimagnaḥ)"
+        },
+        {
+          "deva": "त्रिरघमर्षणं",
+          "gloss": "the Aghamarṣaṇa three times (fused: tris + aghamarṣaṇam)"
+        },
+        {
+          "deva": "जप्त्वोत्तीर्य",
+          "gloss": "having recited and emerged (fused: japtvā + uttīrya)"
+        },
+        {
+          "deva": "गायत्र्यष्टसहस्रं",
+          "gloss": "the Gāyatrī eight thousand times"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should recite"
+        },
+        {
+          "deva": "२२.६३",
+          "gloss": "22.63"
+        }
+      ]
+    },
+    {
+      "number": "22.64",
+      "translation": "For a dead twice-born, eight hundred [Gāyatrīs].",
+      "words": [
+        {
+          "deva": "द्विजप्रेतस्याष्टशतम्",
+          "gloss": "for a dead twice-born, eight hundred (fused: dvija-pretasya + aṣṭaśatam)"
+        },
+        {
+          "deva": "२२.६४",
+          "gloss": "22.64"
+        }
+      ]
+    },
+    {
+      "number": "22.65",
+      "translation": "A śūdra, having followed the dead, should perform bathing.",
+      "words": [
+        {
+          "deva": "शूद्रः",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "प्रेतानुगमनं",
+          "gloss": "following the dead"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "स्नानम्",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "२२.६५",
+          "gloss": "22.65"
+        }
+      ]
+    },
+    {
+      "number": "22.66",
+      "translation": "At exposure to the smoke of the funeral pyre, all varṇas should bathe.",
+      "words": [
+        {
+          "deva": "चिताधूमसेवने",
+          "gloss": "at attendance on the smoke of the funeral pyre"
+        },
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "वर्णाः",
+          "gloss": "varṇas"
+        },
+        {
+          "deva": "स्नानम्",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "आचरेयुः",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "२२.६६",
+          "gloss": "22.66"
+        }
+      ]
+    },
+    {
+      "number": "22.67",
+      "translation": "After sexual intercourse, a bad dream, a throat filled with blood, and vomiting and purging.",
+      "words": [
+        {
+          "deva": "मैथुने",
+          "gloss": "in sexual intercourse"
+        },
+        {
+          "deva": "दुःस्वप्ने",
+          "gloss": "in a bad dream"
+        },
+        {
+          "deva": "रुधिरोपगतकण्ठे",
+          "gloss": "when the throat has blood in it (fused: rudhira-upagata-kaṇṭhe)"
+        },
+        {
+          "deva": "वमनविरेकयोश्",
+          "gloss": "in vomiting and purging"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.६७",
+          "gloss": "22.67"
+        }
+      ]
+    },
+    {
+      "number": "22.68",
+      "translation": "And when the shaving of the beard is done.",
+      "words": [
+        {
+          "deva": "श्मश्रुकर्मणि",
+          "gloss": "in the shaving of the beard (śmaśru-karmaṇi)"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when done"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.६८",
+          "gloss": "22.68"
+        }
+      ]
+    },
+    {
+      "number": "22.69",
+      "translation": "And having touched one who has touched a corpse, a menstruating woman, a cāṇḍāla, and a sacrificial post.",
+      "words": [
+        {
+          "deva": "शवस्पृशं",
+          "gloss": "one who has touched a corpse (śava-spṛśam)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्पृष्ट्वा",
+          "gloss": "having touched"
+        },
+        {
+          "deva": "रजस्वलाचण्डालयूपांश्",
+          "gloss": "a menstruating woman, a cāṇḍāla, and a sacrificial post (uncertain: printed यूपान्)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.६९",
+          "gloss": "22.69"
+        }
+      ]
+    },
+    {
+      "number": "22.70",
+      "translation": "Excepting the edible, the corpse of a five-nailed animal and its bone-marrow.",
+      "words": [
+        {
+          "deva": "भक्ष्यवर्जं",
+          "gloss": "excepting what is eatable (bhakṣya-varjam)"
+        },
+        {
+          "deva": "पञ्चनखशवं",
+          "gloss": "the corpse of a five-nailed animal"
+        },
+        {
+          "deva": "तदस्थिस्नेहं",
+          "gloss": "its bone-marrow (or bone-fat; fused: tad-asthi-sneham)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.७०",
+          "gloss": "22.70"
+        }
+      ]
+    },
+    {
+      "number": "22.71",
+      "translation": "At all these bathings, one should not wear an unwashed garment.",
+      "words": [
+        {
+          "deva": "सर्वेष्व्",
+          "gloss": "at all"
+        },
+        {
+          "deva": "एतेषु",
+          "gloss": "these"
+        },
+        {
+          "deva": "स्नानेषु",
+          "gloss": "bathings"
+        },
+        {
+          "deva": "वस्त्रं",
+          "gloss": "garment"
+        },
+        {
+          "deva": "नाप्रक्षालितं",
+          "gloss": "not unwashed (fused: na + aprakṣālitam)"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "one should wear"
+        },
+        {
+          "deva": "२२.७१",
+          "gloss": "22.71"
+        }
+      ]
+    },
+    {
+      "number": "22.72",
+      "translation": "A menstruating woman becomes pure on the fourth day after bathing.",
+      "words": [
+        {
+          "deva": "रजस्वला",
+          "gloss": "a menstruating woman"
+        },
+        {
+          "deva": "चतुर्थे",
+          "gloss": "on the fourth"
+        },
+        {
+          "deva": "ऽह्नि",
+          "gloss": "day (fused: ahni)"
+        },
+        {
+          "deva": "स्नानाच्",
+          "gloss": "after bathing (ablative)"
+        },
+        {
+          "deva": "छुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२२.७२",
+          "gloss": "22.72"
+        }
+      ]
+    },
+    {
+      "number": "22.73",
+      "translation": "A menstruating woman, having touched a menstruating woman of lower caste, should not eat until she is pure.",
+      "words": [
+        {
+          "deva": "रजस्वला",
+          "gloss": "a menstruating woman"
+        },
+        {
+          "deva": "हीनवर्णां",
+          "gloss": "of lower caste"
+        },
+        {
+          "deva": "रजस्वलां",
+          "gloss": "a menstruating woman"
+        },
+        {
+          "deva": "स्पृष्ट्वा",
+          "gloss": "having touched"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तावद्",
+          "gloss": "so long"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "should eat"
+        },
+        {
+          "deva": "यावन्",
+          "gloss": "until"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शुद्धा",
+          "gloss": "pure"
+        },
+        {
+          "deva": "२२.७३",
+          "gloss": "22.73"
+        }
+      ]
+    },
+    {
+      "number": "22.74",
+      "translation": "Having touched one of her own or of higher caste, she becomes pure immediately after bathing.",
+      "words": [
+        {
+          "deva": "सवर्णाम्",
+          "gloss": "one of her own caste"
+        },
+        {
+          "deva": "अधिकवर्णां",
+          "gloss": "one of higher caste"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "स्पृष्ट्वा",
+          "gloss": "having touched"
+        },
+        {
+          "deva": "सद्यः",
+          "gloss": "immediately"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२२.७४",
+          "gloss": "22.74"
+        }
+      ]
+    },
+    {
+      "number": "22.75",
+      "translation": "Desirous of eating or studying, he should sip water after sneezing, sleeping, eating, drinking, bathing, spitting, putting on clothes, stepping on a road, passing urine or faeces, or touching a marrowless bone of a five-nailed animal.",
+      "words": [
+        {
+          "deva": "क्षुत्वा",
+          "gloss": "having sneezed"
+        },
+        {
+          "deva": "सुप्त्वा",
+          "gloss": "having slept"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "भोजनाध्ययनेप्सुः",
+          "gloss": "desiring to eat or study (fused: bhojana-adhyayana-ipsuḥ)"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "निष्ठीव्य",
+          "gloss": "having spat"
+        },
+        {
+          "deva": "वासः",
+          "gloss": "garment"
+        },
+        {
+          "deva": "परिधाय",
+          "gloss": "having put on"
+        },
+        {
+          "deva": "रथ्याम्",
+          "gloss": "on a road"
+        },
+        {
+          "deva": "आक्रम्य",
+          "gloss": "having stepped"
+        },
+        {
+          "deva": "मूत्रपुरीषं",
+          "gloss": "urine and excrement"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "पञ्चनखास्थ्य्",
+          "gloss": "bone of a five-nailed animal (fused: pañcanakha-asthi)"
+        },
+        {
+          "deva": "अस्नेहं",
+          "gloss": "without marrow (a-sneha)"
+        },
+        {
+          "deva": "स्पृष्ट्वा",
+          "gloss": "having touched"
+        },
+        {
+          "deva": "चाचमेत्",
+          "gloss": "and he should sip water (fused: ca + ācamet)"
+        },
+        {
+          "deva": "२२.७५",
+          "gloss": "22.75"
+        }
+      ]
+    },
+    {
+      "number": "22.76",
+      "translation": "And on conversing with a cāṇḍāla or a mleccha.",
+      "words": [
+        {
+          "deva": "चण्डालम्लेच्छसंभाषणे",
+          "gloss": "in conversation with a cāṇḍāla or mleccha"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.७६",
+          "gloss": "22.76"
+        }
+      ]
+    },
+    {
+      "number": "22.77",
+      "translation": "One defiled by bodily impurities below the navel or on the forearms, or by spirituous liquor or wine, should wash that limb with earth and water and become pure.",
+      "words": [
+        {
+          "deva": "नाभेर्",
+          "gloss": "of the navel"
+        },
+        {
+          "deva": "अधस्तात्",
+          "gloss": "below"
+        },
+        {
+          "deva": "प्रबाहुषु",
+          "gloss": "on the forearms (prabāhuṣu)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कायिकैर्",
+          "gloss": "by bodily"
+        },
+        {
+          "deva": "मलैः",
+          "gloss": "impurities"
+        },
+        {
+          "deva": "सुराभिर्",
+          "gloss": "by spirituous liquors"
+        },
+        {
+          "deva": "मद्यैश्",
+          "gloss": "by wines"
+        },
+        {
+          "deva": "चोपहतो",
+          "gloss": "and defiled (fused: ca + upahataḥ)"
+        },
+        {
+          "deva": "मृत्तोयैस्",
+          "gloss": "with earth and water"
+        },
+        {
+          "deva": "तदङ्गं",
+          "gloss": "that limb (fused: tad-aṅgam)"
+        },
+        {
+          "deva": "प्रक्षाल्य",
+          "gloss": "having washed"
+        },
+        {
+          "deva": "शुध्येत्",
+          "gloss": "should become pure"
+        },
+        {
+          "deva": "२२.७७",
+          "gloss": "22.77"
+        }
+      ]
+    },
+    {
+      "number": "22.78",
+      "translation": "Defiled elsewhere, having washed that limb with earth and water, [he becomes pure] by bathing.",
+      "words": [
+        {
+          "deva": "अन्यत्रोपहतो",
+          "gloss": "defiled elsewhere (fused: anyatra + upahataḥ)"
+        },
+        {
+          "deva": "मृत्तोयैस्",
+          "gloss": "with earth and water"
+        },
+        {
+          "deva": "तदङ्गं",
+          "gloss": "that limb"
+        },
+        {
+          "deva": "प्रक्षाल्य",
+          "gloss": "having washed"
+        },
+        {
+          "deva": "स्नानेन",
+          "gloss": "by bathing"
+        },
+        {
+          "deva": "२२.७८",
+          "gloss": "22.78"
+        }
+      ]
+    },
+    {
+      "number": "22.79",
+      "translation": "But one defiled in the mouth, having fasted and bathed, [is purified] by the five cow-products.",
+      "words": [
+        {
+          "deva": "वक्त्रोपहतस्",
+          "gloss": "one defiled in the mouth (fused: vaktra-upahataḥ)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "उपोष्य",
+          "gloss": "having fasted"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "पञ्चगव्येन",
+          "gloss": "by the five cow-products (pañcagavya)"
+        },
+        {
+          "deva": "२२.७९",
+          "gloss": "22.79"
+        }
+      ]
+    },
+    {
+      "number": "22.80",
+      "translation": "And one defiled on the lips.",
+      "words": [
+        {
+          "deva": "दशनच्छदोपहतश्",
+          "gloss": "one defiled on the lips (fused: daśana-cchada-upahataḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२२.८०",
+          "gloss": "22.80"
+        }
+      ]
+    },
+    {
+      "number": "22.81",
+      "translation": "Fat, semen, blood, marrow, urine, faeces, ear-wax, nails, phlegm, tears, eye-discharge, and sweat—these twelve are the impurities of men.",
+      "words": [
+        {
+          "deva": "वसा",
+          "gloss": "fat"
+        },
+        {
+          "deva": "शुक्रम्",
+          "gloss": "semen"
+        },
+        {
+          "deva": "असृङ्",
+          "gloss": "blood"
+        },
+        {
+          "deva": "मज्जा",
+          "gloss": "marrow"
+        },
+        {
+          "deva": "मूत्रं",
+          "gloss": "urine"
+        },
+        {
+          "deva": "विट्",
+          "gloss": "faeces"
+        },
+        {
+          "deva": "कर्णविण्नखाः",
+          "gloss": "ear-wax and nails (fused: karṇa-viṇ + nakhāḥ)"
+        },
+        {
+          "deva": "श्लेष्माश्रु",
+          "gloss": "phlegm and tears (fused: śleṣma + aśru)"
+        },
+        {
+          "deva": "दूषिका",
+          "gloss": "eye-discharge (dūṣikā)"
+        },
+        {
+          "deva": "स्वेदो",
+          "gloss": "sweat"
+        },
+        {
+          "deva": "द्वादशैते",
+          "gloss": "these twelve (fused: dvādaśa + ete)"
+        },
+        {
+          "deva": "नृणां",
+          "gloss": "of men"
+        },
+        {
+          "deva": "मलाः",
+          "gloss": "impurities"
+        },
+        {
+          "deva": "२२.८१",
+          "gloss": "22.81"
+        }
+      ]
+    },
+    {
+      "number": "22.82",
+      "translation": "Gauḍī, Mādhvī, and Paiṣṭī are to be known as the three kinds of surā; just as one is not to be drunk, so all are not to be drunk by the twice-born.",
+      "words": [
+        {
+          "deva": "गौडी",
+          "gloss": "Gauḍī"
+        },
+        {
+          "deva": "माध्वी",
+          "gloss": "Mādhvī"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पैष्टी",
+          "gloss": "Paiṣṭī"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विज्ञेया",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "त्रिविधा",
+          "gloss": "of three kinds"
+        },
+        {
+          "deva": "सुरा",
+          "gloss": "surā (spirituous liquor)"
+        },
+        {
+          "deva": "यथैवैका",
+          "gloss": "just as one (fused: yathā + eva + ekā)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so"
+        },
+        {
+          "deva": "सर्वा",
+          "gloss": "all"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पातव्या",
+          "gloss": "to be drunk"
+        },
+        {
+          "deva": "द्विजातिभिः",
+          "gloss": "by the twice-born"
+        },
+        {
+          "deva": "२२.८२",
+          "gloss": "22.82"
+        }
+      ]
+    },
+    {
+      "number": "22.83",
+      "translation": "Mādhūka, Aikṣava, Ṭāṅka, Kaula, Khārjūra and Pānasa, Mṛdvīkārasa and Mādhvīka, Maireya, and Nārikelaja.",
+      "words": [
+        {
+          "deva": "माधूकम्",
+          "gloss": "Mādhūka"
+        },
+        {
+          "deva": "ऐक्षवं",
+          "gloss": "Aikṣava (sugarcane liquor)"
+        },
+        {
+          "deva": "टाङ्कं",
+          "gloss": "Ṭāṅka"
+        },
+        {
+          "deva": "कौलं",
+          "gloss": "Kaula"
+        },
+        {
+          "deva": "खार्जूरपानसे",
+          "gloss": "Khārjūra and Pānasa (dual)"
+        },
+        {
+          "deva": "मृद्वीकारसमाध्वीके",
+          "gloss": "Mṛdvīkārasa and Mādhvīka (dual)"
+        },
+        {
+          "deva": "मैरेयं",
+          "gloss": "Maireya"
+        },
+        {
+          "deva": "नारिकेलजम्",
+          "gloss": "Nārikelaja (coconut liquor)"
+        },
+        {
+          "deva": "२२.८३",
+          "gloss": "22.83"
+        }
+      ]
+    },
+    {
+      "number": "22.84",
+      "translation": "These ten liquors are impure for a brāhmaṇa; but a kṣatriya and a vaiśya do not become defiled by touching them.",
+      "words": [
+        {
+          "deva": "अमेध्यानि",
+          "gloss": "impure"
+        },
+        {
+          "deva": "दशैतानि",
+          "gloss": "these ten (fused: daśa + etāni)"
+        },
+        {
+          "deva": "मद्यानि",
+          "gloss": "liquors"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "for a brāhmaṇa"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "राजन्यश्",
+          "gloss": "a kṣatriya (rājanya)"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and likewise (fused: ca + eva)"
+        },
+        {
+          "deva": "वैश्यश्",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्पृष्ट्वैतानि",
+          "gloss": "having touched these (fused: spṛṣṭvā + etāni)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दुष्यतः",
+          "gloss": "the two become defiled (dual)"
+        },
+        {
+          "deva": "२२.८४",
+          "gloss": "22.84"
+        }
+      ]
+    },
+    {
+      "number": "22.85",
+      "translation": "But a pupil performing the funeral rites of his deceased guru becomes pure in ten nights along with the corpse-bearers there.",
+      "words": [
+        {
+          "deva": "गुरोः",
+          "gloss": "of the guru"
+        },
+        {
+          "deva": "प्रेतस्य",
+          "gloss": "deceased"
+        },
+        {
+          "deva": "शिष्यस्",
+          "gloss": "a pupil"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पितृमेधं",
+          "gloss": "the funeral rite (pitṛmedha)"
+        },
+        {
+          "deva": "समाचरन्",
+          "gloss": "performing"
+        },
+        {
+          "deva": "प्रेताहारैः",
+          "gloss": "with the corpse-bearers"
+        },
+        {
+          "deva": "समं",
+          "gloss": "together"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "दशरात्रेण",
+          "gloss": "by ten nights"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२२.८५",
+          "gloss": "22.85"
+        }
+      ]
+    },
+    {
+      "number": "22.86",
+      "translation": "But a vowed man, having carried out his own ācārya, upādhyāya, father, mother, or guru as dead, is not separated from his vow.",
+      "words": [
+        {
+          "deva": "आचार्यं",
+          "gloss": "the ācārya"
+        },
+        {
+          "deva": "स्वम्",
+          "gloss": "his own"
+        },
+        {
+          "deva": "उपाध्यायं",
+          "gloss": "the upādhyāya"
+        },
+        {
+          "deva": "पितरं",
+          "gloss": "father"
+        },
+        {
+          "deva": "मातरं",
+          "gloss": "mother"
+        },
+        {
+          "deva": "गुरुम्",
+          "gloss": "guru"
+        },
+        {
+          "deva": "निर्हृत्य",
+          "gloss": "having carried out"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "व्रती",
+          "gloss": "a vowed man (vratin)"
+        },
+        {
+          "deva": "प्रेतान्",
+          "gloss": "the dead"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "व्रतेन",
+          "gloss": "from the vow"
+        },
+        {
+          "deva": "वियुज्यते",
+          "gloss": "is separated"
+        },
+        {
+          "deva": "२२.८६",
+          "gloss": "22.86"
+        }
+      ]
+    },
+    {
+      "number": "22.87",
+      "translation": "One who has been ordered should not perform the water-rite until the completion of his vow; when it is completed, having performed the water-rite, he becomes pure after three nights.",
+      "words": [
+        {
+          "deva": "आदिष्टी",
+          "gloss": "one who has been ordered"
+        },
+        {
+          "deva": "नोदकं",
+          "gloss": "not the water-rite (fused: na + udakam)"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "आ",
+          "gloss": "until"
+        },
+        {
+          "deva": "व्रतस्य",
+          "gloss": "of the vow"
+        },
+        {
+          "deva": "समापनात्",
+          "gloss": "completion"
+        },
+        {
+          "deva": "समाप्ते",
+          "gloss": "when completed"
+        },
+        {
+          "deva": "तूदकं",
+          "gloss": "but the water-rite (fused: tu + udakam)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "त्रिरात्रेणैव",
+          "gloss": "by three nights indeed (fused: trirātreṇa + eva)"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२२.८७",
+          "gloss": "22.87"
+        }
+      ]
+    },
+    {
+      "number": "22.88",
+      "translation": "Knowledge, austerity, fire, food, earth, mind, water, ointment, wind, action, sun, and time are the purifiers of embodied beings.",
+      "words": [
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "तपो",
+          "gloss": "austerity"
+        },
+        {
+          "deva": "ऽग्निर्",
+          "gloss": "fire"
+        },
+        {
+          "deva": "आहारो",
+          "gloss": "food"
+        },
+        {
+          "deva": "मृन्मनो",
+          "gloss": "earth and mind (fused: mṛt + manaḥ)"
+        },
+        {
+          "deva": "वार्युपाञ्जनम्",
+          "gloss": "water and ointment (fused: vāri + upāñjanam)"
+        },
+        {
+          "deva": "वायुः",
+          "gloss": "wind"
+        },
+        {
+          "deva": "कर्मार्ककालौ",
+          "gloss": "action, the sun, and time (fused: karma + arka + kālau)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शुद्धिकर्तॄणि",
+          "gloss": "purifiers"
+        },
+        {
+          "deva": "देहिनाम्",
+          "gloss": "of embodied beings"
+        },
+        {
+          "deva": "२२.८८",
+          "gloss": "22.88"
+        }
+      ]
+    },
+    {
+      "number": "22.89",
+      "translation": "Of all purifications, purity in food is declared supreme; for he who is pure in food is indeed pure, not one purified by earth and water.",
+      "words": [
+        {
+          "deva": "सर्वेषाम्",
+          "gloss": "of all"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "शौचानाम्",
+          "gloss": "purifications"
+        },
+        {
+          "deva": "अन्नशौचं",
+          "gloss": "purity in food"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "स्मृतम्",
+          "gloss": "is declared"
+        },
+        {
+          "deva": "यो",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "ऽन्ने",
+          "gloss": "in food"
+        },
+        {
+          "deva": "शुचिः",
+          "gloss": "pure"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "शुचिर्",
+          "gloss": "pure"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मृद्वारिशुचिः",
+          "gloss": "purified by earth and water (fused: mṛt-vāri-śuciḥ)"
+        },
+        {
+          "deva": "शुचिः",
+          "gloss": "pure"
+        },
+        {
+          "deva": "२२.८९",
+          "gloss": "22.89"
+        }
+      ]
+    },
+    {
+      "number": "22.90",
+      "translation": "The learned become pure by patience; those who do wrong by giving; those with hidden sins by muttering prayers; the foremost knowers of the Veda by austerity.",
+      "words": [
+        {
+          "deva": "क्षान्त्या",
+          "gloss": "by patience"
+        },
+        {
+          "deva": "शुध्यन्ति",
+          "gloss": "become pure"
+        },
+        {
+          "deva": "विद्वांसो",
+          "gloss": "the learned"
+        },
+        {
+          "deva": "दानेनाकार्यकारिणः",
+          "gloss": "those doing wrong, by giving (fused: dānena + akāryakāriṇaḥ)"
+        },
+        {
+          "deva": "प्रच्छन्नपापा",
+          "gloss": "those with hidden sins"
+        },
+        {
+          "deva": "जप्येन",
+          "gloss": "by muttering prayers"
+        },
+        {
+          "deva": "तपसा",
+          "gloss": "by austerity"
+        },
+        {
+          "deva": "वेदवित्तमाः",
+          "gloss": "the foremost knowers of the Veda"
+        },
+        {
+          "deva": "२२.९०",
+          "gloss": "22.90"
+        }
+      ]
+    },
+    {
+      "number": "22.91",
+      "translation": "What is to be purified is purified by earth and water; a river by its speed; a woman by menstrual discharge; one whose mind is defiled, by renunciation, O best of the twice-born.",
+      "words": [
+        {
+          "deva": "मृत्तोयैः",
+          "gloss": "by earth and water"
+        },
+        {
+          "deva": "शुध्यते",
+          "gloss": "is purified"
+        },
+        {
+          "deva": "शोध्यं",
+          "gloss": "what is to be purified"
+        },
+        {
+          "deva": "नदी",
+          "gloss": "a river"
+        },
+        {
+          "deva": "वेगेन",
+          "gloss": "by speed"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "is purified"
+        },
+        {
+          "deva": "रजसा",
+          "gloss": "by menstrual discharge"
+        },
+        {
+          "deva": "स्त्री",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "मनोदुष्टा",
+          "gloss": "one whose mind is defiled"
+        },
+        {
+          "deva": "संन्यासेन",
+          "gloss": "by renunciation"
+        },
+        {
+          "deva": "द्विजोत्तमाः",
+          "gloss": "O best of the twice-born (vocative plural)"
+        },
+        {
+          "deva": "२२.९१",
+          "gloss": "22.91"
+        }
+      ]
+    },
+    {
+      "number": "22.92",
+      "translation": "The limbs are purified by water; the mind is purified by truth; the embodied self by learning and austerity; the intellect is purified by knowledge.",
+      "words": [
+        {
+          "deva": "अद्भिर्",
+          "gloss": "by water"
+        },
+        {
+          "deva": "गात्राणि",
+          "gloss": "limbs"
+        },
+        {
+          "deva": "शुध्यन्ति",
+          "gloss": "are purified"
+        },
+        {
+          "deva": "मनः",
+          "gloss": "mind"
+        },
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "is purified"
+        },
+        {
+          "deva": "विद्यातपोभ्यां",
+          "gloss": "by learning and austerity"
+        },
+        {
+          "deva": "भूतात्मा",
+          "gloss": "the embodied self (bhūta-ātmā)"
+        },
+        {
+          "deva": "बुद्धिर्",
+          "gloss": "intellect"
+        },
+        {
+          "deva": "ज्ञानेन",
+          "gloss": "by knowledge"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "is purified"
+        },
+        {
+          "deva": "२२.९२",
+          "gloss": "22.92"
+        }
+      ]
+    },
+    {
+      "number": "22.93",
+      "translation": "This decision on the purity of the body has been declared to you; now hear the decision on the purification of various kinds of substances.",
+      "words": [
+        {
+          "deva": "एष",
+          "gloss": "this"
+        },
+        {
+          "deva": "शौचस्य",
+          "gloss": "of purity"
+        },
+        {
+          "deva": "ते",
+          "gloss": "to you"
+        },
+        {
+          "deva": "प्रोक्तः",
+          "gloss": "declared"
+        },
+        {
+          "deva": "शारीरस्य",
+          "gloss": "of the body"
+        },
+        {
+          "deva": "विनिर्णयः",
+          "gloss": "decision"
+        },
+        {
+          "deva": "नानाविधानां",
+          "gloss": "of various kinds"
+        },
+        {
+          "deva": "द्रव्याणां",
+          "gloss": "of substances"
+        },
+        {
+          "deva": "शुद्धेः",
+          "gloss": "of the purification"
+        },
+        {
+          "deva": "शृणु",
+          "gloss": "hear"
+        },
+        {
+          "deva": "विनिर्णयम्",
+          "gloss": "decision"
+        },
+        {
+          "deva": "२२.९३",
+          "gloss": "22.93"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "22.9",
+      "reading": "आशौशापगमे",
+      "note": "Printed आशौशापगमे where the context requires आशौचापगमे ('at the passing away of impurity'). The gloss follows that evident sense without altering the token."
+    },
+    {
+      "unit": "22.48",
+      "reading": "रजकर्मणि",
+      "note": "Printed with short initial vowel where राजकर्मणि (rāja-karmaṇi, 'in royal duty/office') is expected. The gloss follows the evident sense without altering the token."
+    },
+    {
+      "unit": "22.69",
+      "reading": "रजस्वलाचण्डालयूपांश्",
+      "note": "The final member यूपांश् is taken as accusative plural यूपान् ('sacrificial posts'), but its place in this list of things requiring bathing is unclear and the reading may be corrupt; glossed provisionally as printed."
+    }
+  ]
+}

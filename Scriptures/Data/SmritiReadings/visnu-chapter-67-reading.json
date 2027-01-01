@@ -1,0 +1,1805 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 67",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_67.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-067.txt",
+    "sha256": "28cce20796e793f1fed2ebb21f79d3505a196bbf035098638277d20da5dc16e4",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 67; direct mūla p/lg elements with IDs ViS_67.1–ViS_67.46 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "67.1",
+      "translation": "Then, having swept around the fire, sprinkled around it, strewn [grass] around it, and sprinkled it on all sides, he should offer oblations after taking out the first portion from the cooked food.",
+      "words": [
+        {
+          "deva": "अथाग्निं",
+          "gloss": "then the fire"
+        },
+        {
+          "deva": "परिसमुह्य",
+          "gloss": "having swept around"
+        },
+        {
+          "deva": "पर्युक्ष्य",
+          "gloss": "having sprinkled around"
+        },
+        {
+          "deva": "परिस्तीर्य",
+          "gloss": "having strewn around"
+        },
+        {
+          "deva": "परिषिच्य",
+          "gloss": "having sprinkled around"
+        },
+        {
+          "deva": "सर्वतः",
+          "gloss": "on all sides"
+        },
+        {
+          "deva": "पाकाद्",
+          "gloss": "from the cooked food"
+        },
+        {
+          "deva": "अग्रम्",
+          "gloss": "the first portion"
+        },
+        {
+          "deva": "उद्धृत्य",
+          "gloss": "having taken out"
+        },
+        {
+          "deva": "जुहुयात्",
+          "gloss": "he should offer oblations"
+        },
+        {
+          "deva": "६७.१",
+          "gloss": "67.1"
+        }
+      ]
+    },
+    {
+      "number": "67.2",
+      "translation": "To Vāsudeva, to Saṃkarṣaṇa, to Pradyumna and Aniruddha, to Puruṣa, to Satya and Acyuta, to Vāsudeva.",
+      "words": [
+        {
+          "deva": "वासुदेवाय",
+          "gloss": "to Vāsudeva"
+        },
+        {
+          "deva": "संकर्षणाय",
+          "gloss": "to Saṃkarṣaṇa"
+        },
+        {
+          "deva": "प्रद्युम्नायानिरुद्धाय",
+          "gloss": "to Pradyumna and Aniruddha"
+        },
+        {
+          "deva": "पुरुषाय",
+          "gloss": "to Puruṣa"
+        },
+        {
+          "deva": "सत्यायाच्युताय",
+          "gloss": "to Satya and Acyuta"
+        },
+        {
+          "deva": "वासुदेवाय",
+          "gloss": "to Vāsudeva"
+        },
+        {
+          "deva": "६७.२",
+          "gloss": "67.2"
+        }
+      ]
+    },
+    {
+      "number": "67.3",
+      "translation": "Then to Agni, Soma, Mitra, Varuṇa, Indra, Indrāgni, the All-Gods, Prajāpati, Anumatī, Dhanvantari, Vāstoṣpati, and Agni Sviṣṭakṛt.",
+      "words": [
+        {
+          "deva": "अथाग्नये",
+          "gloss": "then to Agni"
+        },
+        {
+          "deva": "सोमाय",
+          "gloss": "to Soma"
+        },
+        {
+          "deva": "मित्राय",
+          "gloss": "to Mitra"
+        },
+        {
+          "deva": "वरुणाय",
+          "gloss": "to Varuṇa"
+        },
+        {
+          "deva": "इन्द्राय",
+          "gloss": "to Indra"
+        },
+        {
+          "deva": "इन्द्राग्निभ्यां",
+          "gloss": "to Indrāgni (dual)"
+        },
+        {
+          "deva": "विश्वेभ्यो",
+          "gloss": "to all"
+        },
+        {
+          "deva": "देवेभ्यः",
+          "gloss": "to the gods"
+        },
+        {
+          "deva": "प्रजापतये",
+          "gloss": "to Prajāpati"
+        },
+        {
+          "deva": "अनुमत्यै",
+          "gloss": "to Anumatī"
+        },
+        {
+          "deva": "धन्वन्तरये",
+          "gloss": "to Dhanvantari"
+        },
+        {
+          "deva": "वास्तोष्पतये",
+          "gloss": "to Vāstoṣpati"
+        },
+        {
+          "deva": "अग्नये",
+          "gloss": "to Agni"
+        },
+        {
+          "deva": "स्विष्टकृते",
+          "gloss": "to Sviṣṭakṛt"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६७.३",
+          "gloss": "67.3"
+        }
+      ]
+    },
+    {
+      "number": "67.4",
+      "translation": "Then he should present a bali offering with the remnant of the food.",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "ऽन्नशेषेण",
+          "gloss": "with the remnant of the food"
+        },
+        {
+          "deva": "बलिम्",
+          "gloss": "a bali offering"
+        },
+        {
+          "deva": "उपहरेत्",
+          "gloss": "he should present"
+        },
+        {
+          "deva": "६७.४",
+          "gloss": "67.4"
+        }
+      ]
+    },
+    {
+      "number": "67.5",
+      "translation": "With the bhakṣa and upabhakṣa portions.",
+      "words": [
+        {
+          "deva": "भक्षोपभक्षाभ्याम्",
+          "gloss": "with the bhakṣa and upabhakṣa portions"
+        },
+        {
+          "deva": "६७.५",
+          "gloss": "67.5"
+        }
+      ]
+    },
+    {
+      "number": "67.6",
+      "translation": "Round about, to the east of the fire.",
+      "words": [
+        {
+          "deva": "अभितः",
+          "gloss": "on both sides, round about"
+        },
+        {
+          "deva": "पूर्वेणाग्निम्",
+          "gloss": "to the east of the fire"
+        },
+        {
+          "deva": "६७.६",
+          "gloss": "67.6"
+        }
+      ]
+    },
+    {
+      "number": "67.7",
+      "translation": "‘You are named Ambā,’ ‘you are named Dulā,’ ‘you are named Nitantī,’ ‘you are named Cupuṇīkā’—of all of them.",
+      "words": [
+        {
+          "deva": "अम्बा",
+          "gloss": "Ambā"
+        },
+        {
+          "deva": "नामासीति",
+          "gloss": "‘you are named’, thus"
+        },
+        {
+          "deva": "दुला",
+          "gloss": "Dulā"
+        },
+        {
+          "deva": "नामासीति",
+          "gloss": "‘you are named’, thus"
+        },
+        {
+          "deva": "नितन्ती",
+          "gloss": "Nitantī"
+        },
+        {
+          "deva": "नामासीति",
+          "gloss": "‘you are named’, thus"
+        },
+        {
+          "deva": "चुपुणीका",
+          "gloss": "Cupuṇīkā"
+        },
+        {
+          "deva": "नामासीति",
+          "gloss": "‘you are named’, thus"
+        },
+        {
+          "deva": "सर्वासाम्",
+          "gloss": "of all of them"
+        },
+        {
+          "deva": "६७.७",
+          "gloss": "67.7"
+        }
+      ]
+    },
+    {
+      "number": "67.8",
+      "translation": "‘O Nandinī, O auspicious one, O most auspicious one, O Bhadraṃkarī!’—with clockwise circumambulation at the hearths (uncertain).",
+      "words": [
+        {
+          "deva": "नन्दिनि",
+          "gloss": "O Nandinī"
+        },
+        {
+          "deva": "सुभगे",
+          "gloss": "O auspicious one"
+        },
+        {
+          "deva": "सुमङ्गलि",
+          "gloss": "O most auspicious one"
+        },
+        {
+          "deva": "भद्रंकरीति",
+          "gloss": "‘Bhadraṃkarī’, thus"
+        },
+        {
+          "deva": "स्वश्रिष्व्",
+          "gloss": "at the hearths (uncertain)"
+        },
+        {
+          "deva": "अभिप्रदक्षिणम्",
+          "gloss": "clockwise, circumambulating"
+        },
+        {
+          "deva": "६७.८",
+          "gloss": "67.8"
+        }
+      ]
+    },
+    {
+      "number": "67.9",
+      "translation": "On the firm post, to Śrī, to Hiraṇyakeśī, and to the trees.",
+      "words": [
+        {
+          "deva": "स्थूणायां",
+          "gloss": "on the post"
+        },
+        {
+          "deva": "ध्रुवायां",
+          "gloss": "on the firm [post]"
+        },
+        {
+          "deva": "श्रियै",
+          "gloss": "to Śrī"
+        },
+        {
+          "deva": "हिरण्यकेश्यै",
+          "gloss": "to Hiraṇyakeśī"
+        },
+        {
+          "deva": "वनस्पतिभ्यश्",
+          "gloss": "to the trees"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६७.९",
+          "gloss": "67.9"
+        }
+      ]
+    },
+    {
+      "number": "67.10",
+      "translation": "At the door of Dharma and Adharma, and to Death.",
+      "words": [
+        {
+          "deva": "धर्माधर्मयोर्",
+          "gloss": "of Dharma and Adharma"
+        },
+        {
+          "deva": "द्वारे",
+          "gloss": "at the door"
+        },
+        {
+          "deva": "मृत्यवे",
+          "gloss": "to Death"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६७.१०",
+          "gloss": "67.10"
+        }
+      ]
+    },
+    {
+      "number": "67.11",
+      "translation": "In the water vessel, to Varuṇa.",
+      "words": [
+        {
+          "deva": "उदधाने",
+          "gloss": "in the water vessel"
+        },
+        {
+          "deva": "वरुणाय",
+          "gloss": "to Varuṇa"
+        },
+        {
+          "deva": "६७.११",
+          "gloss": "67.11"
+        }
+      ]
+    },
+    {
+      "number": "67.12",
+      "translation": "‘To Viṣṇu’—in the mortar.",
+      "words": [
+        {
+          "deva": "विष्णव",
+          "gloss": "to Viṣṇu"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "उलूखले",
+          "gloss": "in the mortar"
+        },
+        {
+          "deva": "६७.१२",
+          "gloss": "67.12"
+        }
+      ]
+    },
+    {
+      "number": "67.13",
+      "translation": "‘To the Maruts’—on the grinding stone.",
+      "words": [
+        {
+          "deva": "मरुद्भ्य",
+          "gloss": "to the Maruts"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "दृषदि",
+          "gloss": "on the grinding stone"
+        },
+        {
+          "deva": "६७.१३",
+          "gloss": "67.13"
+        }
+      ]
+    },
+    {
+      "number": "67.14",
+      "translation": "Above, on the shelter, to Vaiśravaṇa the king, and to the beings.",
+      "words": [
+        {
+          "deva": "उपरि",
+          "gloss": "above, on top"
+        },
+        {
+          "deva": "शरणे",
+          "gloss": "on the shelter/roof"
+        },
+        {
+          "deva": "वैश्रवणाय",
+          "gloss": "to Vaiśravaṇa"
+        },
+        {
+          "deva": "राज्ञे",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "भूतेभ्यश्",
+          "gloss": "to the beings"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६७.१४",
+          "gloss": "67.14"
+        }
+      ]
+    },
+    {
+      "number": "67.15",
+      "translation": "‘To Indra and Indra's men’—in the eastern half.",
+      "words": [
+        {
+          "deva": "इन्द्रायेन्द्रपुरुषेभ्यश्",
+          "gloss": "to Indra and Indra's men"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and thus"
+        },
+        {
+          "deva": "पूर्वार्धे",
+          "gloss": "in the eastern half"
+        },
+        {
+          "deva": "६७.१५",
+          "gloss": "67.15"
+        }
+      ]
+    },
+    {
+      "number": "67.16",
+      "translation": "‘To Yama and Yama's men’—in the southern half.",
+      "words": [
+        {
+          "deva": "यमाय",
+          "gloss": "to Yama"
+        },
+        {
+          "deva": "यमपुरुषेभ्य",
+          "gloss": "to Yama's men"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "दक्षिनार्धे",
+          "gloss": "in the southern half (printed दक्षिनार्धे for dakṣiṇārdhe; uncertain)"
+        },
+        {
+          "deva": "६७.१६",
+          "gloss": "67.16"
+        }
+      ]
+    },
+    {
+      "number": "67.17",
+      "translation": "‘To Varuṇa and Varuṇa's men’—in the western half.",
+      "words": [
+        {
+          "deva": "वरुणाय",
+          "gloss": "to Varuṇa"
+        },
+        {
+          "deva": "वरुणपुरुषेभ्य",
+          "gloss": "to Varuṇa's men"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "पश्चार्धे",
+          "gloss": "in the western half"
+        },
+        {
+          "deva": "६७.१७",
+          "gloss": "67.17"
+        }
+      ]
+    },
+    {
+      "number": "67.18",
+      "translation": "‘To Soma and Soma's men’—in the northern half.",
+      "words": [
+        {
+          "deva": "सोमाय",
+          "gloss": "to Soma"
+        },
+        {
+          "deva": "सोमपुरुषेभ्य",
+          "gloss": "to Soma's men"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "उत्तरार्धे",
+          "gloss": "in the northern half"
+        },
+        {
+          "deva": "६७.१८",
+          "gloss": "67.18"
+        }
+      ]
+    },
+    {
+      "number": "67.19",
+      "translation": "‘To Brahma and Brahma's men’—in the middle.",
+      "words": [
+        {
+          "deva": "ब्रह्मणे",
+          "gloss": "to Brahma"
+        },
+        {
+          "deva": "ब्रह्मपुरुषेभ्य",
+          "gloss": "to Brahma's men"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "मध्ये",
+          "gloss": "in the middle"
+        },
+        {
+          "deva": "६७.१९",
+          "gloss": "67.19"
+        }
+      ]
+    },
+    {
+      "number": "67.20",
+      "translation": "Upwards, to Ākāśa (the sky).",
+      "words": [
+        {
+          "deva": "ऊर्ध्वम्",
+          "gloss": "upwards"
+        },
+        {
+          "deva": "आकाशाय",
+          "gloss": "to Ākāśa (the sky)"
+        },
+        {
+          "deva": "६७.२०",
+          "gloss": "67.20"
+        }
+      ]
+    },
+    {
+      "number": "67.21",
+      "translation": "‘To the beings that move by day’—on the sthaṇḍila, by day.",
+      "words": [
+        {
+          "deva": "स्थण्डिले",
+          "gloss": "on the sthaṇḍila (sacred plot)"
+        },
+        {
+          "deva": "दिवाचरेभ्यो",
+          "gloss": "to those that move by day"
+        },
+        {
+          "deva": "भूतेभ्य",
+          "gloss": "to the beings"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "६७.२१",
+          "gloss": "67.21"
+        }
+      ]
+    },
+    {
+      "number": "67.22",
+      "translation": "‘To those that move by night’—at night.",
+      "words": [
+        {
+          "deva": "नक्तंचरेभ्य",
+          "gloss": "to those that move by night"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "नक्तम्",
+          "gloss": "at night"
+        },
+        {
+          "deva": "६७.२२",
+          "gloss": "67.22"
+        }
+      ]
+    },
+    {
+      "number": "67.23",
+      "translation": "Then, on darbha grasses with tips pointing south, he should make the pinda offering to the father, grandfather, and great-grandfather, to the mother, grandmother, and great-grandmother, with their name and lineage.",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "दक्षिणाग्रेषु",
+          "gloss": "with tips pointing south"
+        },
+        {
+          "deva": "दर्भेषु",
+          "gloss": "on the darbha grasses"
+        },
+        {
+          "deva": "पित्रे",
+          "gloss": "to the father"
+        },
+        {
+          "deva": "पितामहाय",
+          "gloss": "to the grandfather"
+        },
+        {
+          "deva": "प्रपितामहाय",
+          "gloss": "to the great-grandfather"
+        },
+        {
+          "deva": "मात्रे",
+          "gloss": "to the mother"
+        },
+        {
+          "deva": "पितामह्यै",
+          "gloss": "to the grandmother"
+        },
+        {
+          "deva": "प्रपितामह्यै",
+          "gloss": "to the great-grandmother"
+        },
+        {
+          "deva": "नामगोत्राभ्यां",
+          "gloss": "with name and lineage"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पिण्डनिर्वापणं",
+          "gloss": "the offering of pindas"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "६७.२३",
+          "gloss": "67.23"
+        }
+      ]
+    },
+    {
+      "number": "67.24",
+      "translation": "And to the pindas he should offer anointment, flowers, incense, naivedya, and the like.",
+      "words": [
+        {
+          "deva": "पिण्डानां",
+          "gloss": "of the pindas"
+        },
+        {
+          "deva": "चानुलेपनपुष्पधूपनैवेद्यादि",
+          "gloss": "and anointment, flowers, incense, naivedya, and the rest"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "६७.२४",
+          "gloss": "67.24"
+        }
+      ]
+    },
+    {
+      "number": "67.25",
+      "translation": "Having placed a water jar [there], he should have the svastyayana benediction recited.",
+      "words": [
+        {
+          "deva": "उदककलशम्",
+          "gloss": "a water jar"
+        },
+        {
+          "deva": "उपनिधाय",
+          "gloss": "having placed by"
+        },
+        {
+          "deva": "स्वस्त्ययनं",
+          "gloss": "the svastyayana (benediction for welfare)"
+        },
+        {
+          "deva": "वाचयेत्",
+          "gloss": "he should cause to be recited"
+        },
+        {
+          "deva": "६७.२५",
+          "gloss": "67.25"
+        }
+      ]
+    },
+    {
+      "number": "67.26",
+      "translation": "He should scatter [food] on the ground for dogs, crows, and śvapacas.",
+      "words": [
+        {
+          "deva": "श्वकाकश्वपचानां",
+          "gloss": "for dogs, crows, and śvapacas (caṇḍālas)"
+        },
+        {
+          "deva": "भुवि",
+          "gloss": "on the ground"
+        },
+        {
+          "deva": "निर्वपेत्",
+          "gloss": "he should scatter/offer"
+        },
+        {
+          "deva": "६७.२६",
+          "gloss": "67.26"
+        }
+      ]
+    },
+    {
+      "number": "67.27",
+      "translation": "And he should give alms.",
+      "words": [
+        {
+          "deva": "भिक्षां",
+          "gloss": "alms"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "६७.२७",
+          "gloss": "67.27"
+        }
+      ]
+    },
+    {
+      "number": "67.28",
+      "translation": "And he should make the highest effort in honoring guests.",
+      "words": [
+        {
+          "deva": "अतिथिपूजने",
+          "gloss": "in honoring guests"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "परं",
+          "gloss": "the highest"
+        },
+        {
+          "deva": "यत्नम्",
+          "gloss": "effort"
+        },
+        {
+          "deva": "आतिष्ठेत",
+          "gloss": "he should undertake/apply"
+        },
+        {
+          "deva": "६७.२८",
+          "gloss": "67.28"
+        }
+      ]
+    },
+    {
+      "number": "67.29",
+      "translation": "In the evening he should honor with care a guest who has arrived.",
+      "words": [
+        {
+          "deva": "सायम्",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "अतिथिं",
+          "gloss": "a guest"
+        },
+        {
+          "deva": "प्राप्तं",
+          "gloss": "arrived"
+        },
+        {
+          "deva": "प्रयत्नेनार्चयेत्",
+          "gloss": "he should honor with effort"
+        },
+        {
+          "deva": "६७.२९",
+          "gloss": "67.29"
+        }
+      ]
+    },
+    {
+      "number": "67.30",
+      "translation": "He should not let an unfed guest stay in his house.",
+      "words": [
+        {
+          "deva": "अनाशितम्",
+          "gloss": "unfed"
+        },
+        {
+          "deva": "अतिथिं",
+          "gloss": "guest"
+        },
+        {
+          "deva": "गृहे",
+          "gloss": "in the house"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वासयेत्",
+          "gloss": "he should lodge/let stay"
+        },
+        {
+          "deva": "६७.३०",
+          "gloss": "67.30"
+        }
+      ]
+    },
+    {
+      "number": "67.31",
+      "translation": "As the brāhmaṇa is the lord of the varṇas, and as the husband is of women, so is the guest of the householder.",
+      "words": [
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "वर्णानां",
+          "gloss": "of the varṇas"
+        },
+        {
+          "deva": "ब्राह्मणः",
+          "gloss": "the brāhmaṇa"
+        },
+        {
+          "deva": "प्रभुर्",
+          "gloss": "lord"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "स्त्रीणां",
+          "gloss": "of women"
+        },
+        {
+          "deva": "भर्ता",
+          "gloss": "husband"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so"
+        },
+        {
+          "deva": "गृहस्थस्यातिथिः",
+          "gloss": "the guest of the householder"
+        },
+        {
+          "deva": "६७.३१",
+          "gloss": "67.31"
+        }
+      ]
+    },
+    {
+      "number": "67.32",
+      "translation": "By honoring him he attains heaven.",
+      "words": [
+        {
+          "deva": "तत्पूजया",
+          "gloss": "by honoring him"
+        },
+        {
+          "deva": "स्वर्गम्",
+          "gloss": "heaven"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he attains"
+        },
+        {
+          "deva": "६७.३२",
+          "gloss": "67.32"
+        }
+      ]
+    },
+    {
+      "number": "67.33",
+      "translation": "A guest whose hope is broken turns back from the house: from that [householder] he takes merit and gives him demerit instead.",
+      "words": [
+        {
+          "deva": "अतिथिर्",
+          "gloss": "a guest"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "भग्नाशो",
+          "gloss": "whose hope is broken"
+        },
+        {
+          "deva": "गृहात्",
+          "gloss": "from the house"
+        },
+        {
+          "deva": "प्रतिनिवर्तते",
+          "gloss": "turns back/returns"
+        },
+        {
+          "deva": "तस्मात्",
+          "gloss": "from him"
+        },
+        {
+          "deva": "सुकृतम्",
+          "gloss": "merit"
+        },
+        {
+          "deva": "आदाय",
+          "gloss": "having taken"
+        },
+        {
+          "deva": "दुष्कृतं",
+          "gloss": "demerit"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/instead"
+        },
+        {
+          "deva": "प्रयच्छति",
+          "gloss": "he gives"
+        },
+        {
+          "deva": "६७.३३",
+          "gloss": "67.33"
+        }
+      ]
+    },
+    {
+      "number": "67.34",
+      "translation": "A brāhmaṇa who stays for one night is regarded as a guest, for because he stays only temporarily, he is therefore called atithi.",
+      "words": [
+        {
+          "deva": "एकरात्रं",
+          "gloss": "for one night"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "निवसन्न्",
+          "gloss": "staying"
+        },
+        {
+          "deva": "अतिथिर्",
+          "gloss": "as a guest (atithi)"
+        },
+        {
+          "deva": "ब्राह्मणः",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "स्मृतः",
+          "gloss": "is regarded"
+        },
+        {
+          "deva": "अनित्यं",
+          "gloss": "not permanently, temporarily"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "स्थितो",
+          "gloss": "staying/stationed"
+        },
+        {
+          "deva": "यस्मात्",
+          "gloss": "since"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "अतिथिर्",
+          "gloss": "atithi (guest)"
+        },
+        {
+          "deva": "उच्यते",
+          "gloss": "is called"
+        },
+        {
+          "deva": "६७.३४",
+          "gloss": "67.34"
+        }
+      ]
+    },
+    {
+      "number": "67.35",
+      "translation": "He should not recognize as a guest a brāhmaṇa from the same village, nor a companion, nor one merely present in the house; he should recognize [as a guest one who comes] where his wife and fires are, or [one present there].",
+      "words": [
+        {
+          "deva": "नैकग्रामीणम्",
+          "gloss": "not one of the same village"
+        },
+        {
+          "deva": "अतिथिं",
+          "gloss": "as a guest"
+        },
+        {
+          "deva": "विप्रं",
+          "gloss": "brāhmaṇa"
+        },
+        {
+          "deva": "सांगतिकं",
+          "gloss": "a companion (sāṃgatika)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "उपस्थितं",
+          "gloss": "present"
+        },
+        {
+          "deva": "गृहे",
+          "gloss": "in the house"
+        },
+        {
+          "deva": "विन्द्याद्",
+          "gloss": "he should consider/recognize"
+        },
+        {
+          "deva": "भार्या",
+          "gloss": "wife"
+        },
+        {
+          "deva": "यत्राग्नयो",
+          "gloss": "where the fires [are] (uncertain construction)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "६७.३५",
+          "gloss": "67.35"
+        }
+      ]
+    },
+    {
+      "number": "67.36",
+      "translation": "But if a kṣatriya has come to the house as a guest by the guest-law, he may, if he wishes, feed him too after the brāhmaṇas have eaten.",
+      "words": [
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "अतिथिधर्मेण",
+          "gloss": "by the law of guestship"
+        },
+        {
+          "deva": "क्षत्रियो",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "गृहम्",
+          "gloss": "to the house"
+        },
+        {
+          "deva": "आगतः",
+          "gloss": "has come"
+        },
+        {
+          "deva": "भुक्तवत्सु",
+          "gloss": "after [they] have eaten"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विप्रेसु",
+          "gloss": "among the brāhmaṇas (printed विप्रेसु for विप्रेषु; uncertain)"
+        },
+        {
+          "deva": "कामं",
+          "gloss": "optionally, if he wishes"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "भोजयेत्",
+          "gloss": "he should feed"
+        },
+        {
+          "deva": "६७.३६",
+          "gloss": "67.36"
+        }
+      ]
+    },
+    {
+      "number": "67.37",
+      "translation": "If a vaiśya and a śūdra have arrived in the household as guests, he should feed them too, along with the servants, exercising kindness.",
+      "words": [
+        {
+          "deva": "वैश्यशूद्राव्",
+          "gloss": "a vaiśya and a śūdra"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "प्राप्तौ",
+          "gloss": "arrived (dual)"
+        },
+        {
+          "deva": "कुटुम्बे",
+          "gloss": "in the household"
+        },
+        {
+          "deva": "ऽतिथिधर्मिणौ",
+          "gloss": "observing the guest-law (dual)"
+        },
+        {
+          "deva": "भोजयेत्",
+          "gloss": "he should feed"
+        },
+        {
+          "deva": "सह",
+          "gloss": "along with"
+        },
+        {
+          "deva": "भृत्यैस्",
+          "gloss": "servants"
+        },
+        {
+          "deva": "ताव्",
+          "gloss": "them (dual)"
+        },
+        {
+          "deva": "आनृशंस्यं",
+          "gloss": "kindness (ānṛśaṃsya)"
+        },
+        {
+          "deva": "प्रयोजयन्",
+          "gloss": "exercising"
+        },
+        {
+          "deva": "६७.३७",
+          "gloss": "67.37"
+        }
+      ]
+    },
+    {
+      "number": "67.38",
+      "translation": "He should also feed with affection others such as friends who have come to the house, with ordinary food according to his ability, together with his wife.",
+      "words": [
+        {
+          "deva": "इतरान्",
+          "gloss": "others"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "सख्यादीन्",
+          "gloss": "friends and the like"
+        },
+        {
+          "deva": "संप्रीत्या",
+          "gloss": "with affection"
+        },
+        {
+          "deva": "गृहम्",
+          "gloss": "to the house"
+        },
+        {
+          "deva": "आगतान्",
+          "gloss": "come"
+        },
+        {
+          "deva": "प्रकृतान्नं",
+          "gloss": "ordinary food"
+        },
+        {
+          "deva": "यथाशक्ति",
+          "gloss": "according to ability"
+        },
+        {
+          "deva": "भोजयेत्",
+          "gloss": "he should feed"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together with"
+        },
+        {
+          "deva": "भार्यया",
+          "gloss": "his wife"
+        },
+        {
+          "deva": "६७.३८",
+          "gloss": "67.38"
+        }
+      ]
+    },
+    {
+      "number": "67.39",
+      "translation": "Without hesitation he should feed these first—the women residing in his house, a young girl, a sick woman, and a pregnant woman—ahead of the guests.",
+      "words": [
+        {
+          "deva": "स्ववासिनीं",
+          "gloss": "a female resident of his own house"
+        },
+        {
+          "deva": "कुमारीं",
+          "gloss": "a young girl"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "रोगिणीं",
+          "gloss": "a sick woman"
+        },
+        {
+          "deva": "गुर्विणीं",
+          "gloss": "a pregnant woman"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "अतिथिभ्यो",
+          "gloss": "to/for the guests"
+        },
+        {
+          "deva": "ऽग्र",
+          "gloss": "first (agra; uncertain)"
+        },
+        {
+          "deva": "एवैतान्",
+          "gloss": "just these (eva etān)"
+        },
+        {
+          "deva": "भोजयेद्",
+          "gloss": "he should feed"
+        },
+        {
+          "deva": "अविचारयन्",
+          "gloss": "without deliberating/hesitating"
+        },
+        {
+          "deva": "६७.३९",
+          "gloss": "67.39"
+        }
+      ]
+    },
+    {
+      "number": "67.40",
+      "translation": "But the undiscerning one who eats before giving to these does not know, as he eats, that his own devouring is by dogs and vultures.",
+      "words": [
+        {
+          "deva": "अदत्त्वा",
+          "gloss": "not having given"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "एतेभ्यः",
+          "gloss": "to these"
+        },
+        {
+          "deva": "पूर्वं",
+          "gloss": "first"
+        },
+        {
+          "deva": "भुङ्क्ते",
+          "gloss": "eats"
+        },
+        {
+          "deva": "ऽविचक्षणः",
+          "gloss": "undiscerning"
+        },
+        {
+          "deva": "भुञ्जानो",
+          "gloss": "eating"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "जानाति",
+          "gloss": "knows"
+        },
+        {
+          "deva": "श्वगृध्रैर्",
+          "gloss": "by dogs and vultures"
+        },
+        {
+          "deva": "जग्धिम्",
+          "gloss": "the devouring/eating"
+        },
+        {
+          "deva": "आत्मनः",
+          "gloss": "of himself"
+        },
+        {
+          "deva": "६७.४०",
+          "gloss": "67.40"
+        }
+      ]
+    },
+    {
+      "number": "67.41",
+      "translation": "After the brāhmaṇas and his own servants have eaten, then afterwards the married couple should eat the remainder.",
+      "words": [
+        {
+          "deva": "भुक्तवत्सु",
+          "gloss": "after [they] have eaten"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विप्रेषु",
+          "gloss": "among the brāhmaṇas"
+        },
+        {
+          "deva": "स्वेषु",
+          "gloss": "own"
+        },
+        {
+          "deva": "भृत्येषु",
+          "gloss": "among the servants"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "भुञ्जीयातां",
+          "gloss": "the two should eat"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "पश्चाद्",
+          "gloss": "afterwards"
+        },
+        {
+          "deva": "अवशिष्टं",
+          "gloss": "the remainder"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "दंपती",
+          "gloss": "the married couple"
+        },
+        {
+          "deva": "६७.४१",
+          "gloss": "67.41"
+        }
+      ]
+    },
+    {
+      "number": "67.42",
+      "translation": "Having worshipped the gods, ancestors, humans, servants, and household deities, the householder should then afterwards eat what remains.",
+      "words": [
+        {
+          "deva": "देवान्",
+          "gloss": "gods"
+        },
+        {
+          "deva": "पितॄन्",
+          "gloss": "ancestors"
+        },
+        {
+          "deva": "मनुष्यांश्",
+          "gloss": "humans"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भृत्यान्",
+          "gloss": "servants"
+        },
+        {
+          "deva": "गृह्याश्",
+          "gloss": "household deities"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "देवताः",
+          "gloss": "deities"
+        },
+        {
+          "deva": "पूजयित्वा",
+          "gloss": "having worshipped"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "पश्चाद्",
+          "gloss": "afterwards"
+        },
+        {
+          "deva": "गृहस्थः",
+          "gloss": "the householder"
+        },
+        {
+          "deva": "शेषभुग्",
+          "gloss": "eater of the remainder"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "should be/become"
+        },
+        {
+          "deva": "६७.४२",
+          "gloss": "67.42"
+        }
+      ]
+    },
+    {
+      "number": "67.43",
+      "translation": "He who cooks for his own sake eats only sin; for this eating of the remnant of the sacrifice is ordained as the food of the good.",
+      "words": [
+        {
+          "deva": "अघं",
+          "gloss": "sin"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "केवलं",
+          "gloss": "only"
+        },
+        {
+          "deva": "भुङ्क्ते",
+          "gloss": "eats"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "पचत्य्",
+          "gloss": "cooks"
+        },
+        {
+          "deva": "आत्मकारणात्",
+          "gloss": "for his own sake"
+        },
+        {
+          "deva": "यज्ञशिष्टाशनं",
+          "gloss": "the eating of the remnant of sacrifice"
+        },
+        {
+          "deva": "ह्य्",
+          "gloss": "for"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "सताम्",
+          "gloss": "of the good/righteous"
+        },
+        {
+          "deva": "अन्नं",
+          "gloss": "food"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is ordained"
+        },
+        {
+          "deva": "६७.४३",
+          "gloss": "67.43"
+        }
+      ]
+    },
+    {
+      "number": "67.44",
+      "translation": "By Vedic recitation, the agnihotra, sacrifice, and austerity the householder does not attain worlds as he does by honoring guests.",
+      "words": [
+        {
+          "deva": "स्वाध्यायेनाग्निहोत्रेण",
+          "gloss": "by Vedic recitation and the agnihotra"
+        },
+        {
+          "deva": "यज्ञेन",
+          "gloss": "by sacrifice"
+        },
+        {
+          "deva": "तपसा",
+          "gloss": "by austerity"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चाप्नोति",
+          "gloss": "and he attains"
+        },
+        {
+          "deva": "गृही",
+          "gloss": "the householder"
+        },
+        {
+          "deva": "लोकान्",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "अतिथिपूजनात्",
+          "gloss": "from honoring guests"
+        },
+        {
+          "deva": "६७.४४",
+          "gloss": "67.44"
+        }
+      ]
+    },
+    {
+      "number": "67.45",
+      "translation": "But in the evening and in the morning he should give the guest a seat and water, and also food according to his ability, honoring him and according to rule.",
+      "words": [
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "प्रातस्",
+          "gloss": "in the morning"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "अतिथये",
+          "gloss": "to the guest"
+        },
+        {
+          "deva": "प्रदद्याद्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "आसनोदके",
+          "gloss": "a seat and water"
+        },
+        {
+          "deva": "अन्नं",
+          "gloss": "food"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and also"
+        },
+        {
+          "deva": "यथाशक्त्या",
+          "gloss": "according to ability"
+        },
+        {
+          "deva": "सत्कृत्य",
+          "gloss": "having honored respectfully"
+        },
+        {
+          "deva": "विधिपूर्वकम्",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "६७.४५",
+          "gloss": "67.45"
+        }
+      ]
+    },
+    {
+      "number": "67.46",
+      "translation": "A lodging, and likewise a bed, and foot anointing together with a lamp—by giving each of these individually he attains a result equal to the gift of a cow.",
+      "words": [
+        {
+          "deva": "प्रतिश्रयं",
+          "gloss": "a lodging"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "शय्यां",
+          "gloss": "a bed"
+        },
+        {
+          "deva": "पादाभ्यङ्गं",
+          "gloss": "foot anointing"
+        },
+        {
+          "deva": "सदीपकम्",
+          "gloss": "with a lamp"
+        },
+        {
+          "deva": "प्रत्येकदानेनाप्नोति",
+          "gloss": "by giving each individually he attains"
+        },
+        {
+          "deva": "गोप्रदानसमं",
+          "gloss": "equal to the gift of a cow"
+        },
+        {
+          "deva": "फलम्",
+          "gloss": "a result"
+        },
+        {
+          "deva": "६७.४६",
+          "gloss": "67.46"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "67.8",
+      "reading": "स्वश्रिष्व्",
+      "note": "The locative plural form svaśriṣv is of uncertain analysis and referent; the translation provisionally takes it as 'at the hearths' and the gloss is marked uncertain."
+    },
+    {
+      "unit": "67.16",
+      "reading": "दक्षिनार्धे",
+      "note": "Printed दक्षिनार्धे with न for the expected ण of dakṣiṇārdhe, 'in the southern half'; the gloss keeps the printed reading and flags the irregular spelling."
+    },
+    {
+      "unit": "67.35",
+      "reading": "भार्या यत्राग्नयो ऽपि वा",
+      "note": "The final quarter is elliptical. The commentary understands the sense to be that a guest is recognized where the householder's wife and fires are, even if the householder is absent; the translation keeps the compressed construction and flags it."
+    },
+    {
+      "unit": "67.36",
+      "reading": "विप्रेसु",
+      "note": "Printed विप्रेसु with स for the expected ष of vipreṣu, 'among the brāhmaṇas'; the gloss keeps the printed reading and flags the irregular spelling."
+    },
+    {
+      "unit": "67.39",
+      "reading": "अतिथिभ्यो ऽग्र एवैतान्",
+      "note": "The text reads agra ('first') with atithibhyaḥ. Medhatithi on the parallel Manu passage notes the variant anvag ('after the guests') and comments on agra; the translation renders agra as 'first, ahead of the guests' and flags the compressed construction."
+    }
+  ]
+}

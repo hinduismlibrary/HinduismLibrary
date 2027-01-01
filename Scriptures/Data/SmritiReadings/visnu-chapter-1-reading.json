@@ -1,0 +1,3068 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 1",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_1.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-001.txt",
+    "sha256": "0aee6695553f43a50147178efecd5ef231733b6b33ead5fbd06255c1600bfe53",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 1; direct mūla p/lg elements with IDs ViS_1.1–ViS_1.65 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "1.1",
+      "translation": "When the night of Brahmā had passed and the lotus-born one had awakened, Viṣṇu, desiring to create beings, having perceived the earth gone under the waters",
+      "words": [
+        {
+          "deva": "ब्रह्मरात्र्यां",
+          "gloss": "in the night of Brahmā"
+        },
+        {
+          "deva": "व्यतीतायां",
+          "gloss": "when it had passed"
+        },
+        {
+          "deva": "प्रबुद्धे",
+          "gloss": "when awakened"
+        },
+        {
+          "deva": "पद्मसंभवे",
+          "gloss": "the lotus-born one"
+        },
+        {
+          "deva": "विष्णुः",
+          "gloss": "Viṣṇu"
+        },
+        {
+          "deva": "सिसृक्षुर्",
+          "gloss": "desiring to create"
+        },
+        {
+          "deva": "भूतानि",
+          "gloss": "beings"
+        },
+        {
+          "deva": "ज्ञात्वा",
+          "gloss": "having known"
+        },
+        {
+          "deva": "भूमिं",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "जलानुगाम्",
+          "gloss": "gone under the water"
+        },
+        {
+          "deva": "१.१",
+          "gloss": "1.1"
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "translation": "assuming a beautiful boar form, eager for sport in the water, he raised up the earth, as formerly at the beginnings of kalpas (uncertain).",
+      "words": [
+        {
+          "deva": "जलक्रीडारुचि",
+          "gloss": "eager for sport in the water"
+        },
+        {
+          "deva": "शुभं",
+          "gloss": "beautiful"
+        },
+        {
+          "deva": "कल्पाधिषु",
+          "gloss": "at the beginnings of kalpas (uncertain)"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "पुरा",
+          "gloss": "formerly"
+        },
+        {
+          "deva": "वाराहम्",
+          "gloss": "boar"
+        },
+        {
+          "deva": "आस्थितो",
+          "gloss": "having assumed"
+        },
+        {
+          "deva": "रूपम्",
+          "gloss": "form"
+        },
+        {
+          "deva": "उज्जहार",
+          "gloss": "he raised up"
+        },
+        {
+          "deva": "वसुंधराम्",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "१.२",
+          "gloss": "1.2"
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "translation": "The Vedas were his feet, the sacrificial posts his tusks, the sacrifices his teeth, the altar his face, fire his tongue, darbha grass his hair, Brahmā his head, and he was of great austerity.",
+      "words": [
+        {
+          "deva": "वेदपादो",
+          "gloss": "the Vedas his feet"
+        },
+        {
+          "deva": "यूपदंष्ट्रः",
+          "gloss": "sacrificial posts his tusks"
+        },
+        {
+          "deva": "क्रतुदन्तश्",
+          "gloss": "sacrifices his teeth"
+        },
+        {
+          "deva": "चितीमुखः",
+          "gloss": "the altar his face"
+        },
+        {
+          "deva": "अग्निजिह्वो",
+          "gloss": "fire his tongue"
+        },
+        {
+          "deva": "दर्भरोमा",
+          "gloss": "darbha grass his hair"
+        },
+        {
+          "deva": "ब्रह्मशीर्षो",
+          "gloss": "Brahmā his head"
+        },
+        {
+          "deva": "महातपाः",
+          "gloss": "of great austerity"
+        },
+        {
+          "deva": "१.३",
+          "gloss": "1.3"
+        }
+      ]
+    },
+    {
+      "number": "1.4",
+      "translation": "Day and night were his eyes; he was divine; the limbs of the Veda and the śruti were his ornaments; ghee was his nose, the sruva ladle his snout, the sound of Sāman chants his voice; and he was mighty.",
+      "words": [
+        {
+          "deva": "अहोरात्रेक्षणो",
+          "gloss": "day and night his eyes"
+        },
+        {
+          "deva": "दिव्यो",
+          "gloss": "divine"
+        },
+        {
+          "deva": "वेदाङ्गश्रुतिभूषणः",
+          "gloss": "the Vedāṅgas and śruti his ornaments"
+        },
+        {
+          "deva": "आज्यनासः",
+          "gloss": "ghee his nose"
+        },
+        {
+          "deva": "स्रुवतुण्डः",
+          "gloss": "the sruva ladle his snout"
+        },
+        {
+          "deva": "सामघोषस्वनो",
+          "gloss": "the sound of Sāman chants his voice"
+        },
+        {
+          "deva": "महान्",
+          "gloss": "mighty"
+        },
+        {
+          "deva": "१.४",
+          "gloss": "1.4"
+        }
+      ]
+    },
+    {
+      "number": "1.5",
+      "translation": "He was made of dharma and truth, possessed of splendor, honored by order and valor; expiation was his great snout, animals his knees, and he was of great form.",
+      "words": [
+        {
+          "deva": "धर्मसत्यमयः",
+          "gloss": "made of dharma and truth"
+        },
+        {
+          "deva": "श्रीमान्",
+          "gloss": "possessed of splendor"
+        },
+        {
+          "deva": "क्रमविक्रमसत्कृतः",
+          "gloss": "honored by order and valor"
+        },
+        {
+          "deva": "प्रायश्चित्तमहाघोणः",
+          "gloss": "expiation his great snout"
+        },
+        {
+          "deva": "पशुजानुर्",
+          "gloss": "animals his knees"
+        },
+        {
+          "deva": "महाकृतिः",
+          "gloss": "of great form"
+        },
+        {
+          "deva": "१.५",
+          "gloss": "1.5"
+        }
+      ]
+    },
+    {
+      "number": "1.6",
+      "translation": "The udgātṛ was his entrails, the oblation his mark, seeds and herbs his great fruits, the altar his inner self, the mantras his transformed haunches (uncertain), and Soma his blood.",
+      "words": [
+        {
+          "deva": "उद्गात्रान्त्रो",
+          "gloss": "the udgātṛ his entrails"
+        },
+        {
+          "deva": "होमलिङ्गो",
+          "gloss": "the oblation his mark"
+        },
+        {
+          "deva": "बीजौषधिमहाफलः",
+          "gloss": "seeds and herbs his great fruits"
+        },
+        {
+          "deva": "वेद्यन्तरात्मा",
+          "gloss": "the altar his inner self"
+        },
+        {
+          "deva": "मन्त्रस्फिग्विकृतः",
+          "gloss": "the mantras his transformed haunches (uncertain)"
+        },
+        {
+          "deva": "सोमशोणितः",
+          "gloss": "Soma his blood"
+        },
+        {
+          "deva": "१.६",
+          "gloss": "1.6"
+        }
+      ]
+    },
+    {
+      "number": "1.7",
+      "translation": "The altar was his shoulders, the oblation his fragrance, he possessed the speed of offerings to gods and ancestors; the prāgvaṃśa was his body, he was radiant, and accompanied by various consecrations.",
+      "words": [
+        {
+          "deva": "वेदिस्कन्धो",
+          "gloss": "the altar his shoulders"
+        },
+        {
+          "deva": "हविर्",
+          "gloss": "the oblation"
+        },
+        {
+          "deva": "गन्धो",
+          "gloss": "his fragrance"
+        },
+        {
+          "deva": "हव्यकव्यादिवेगवान्",
+          "gloss": "possessed of the speed of offerings to gods and ancestors"
+        },
+        {
+          "deva": "प्राग्वंषकायो",
+          "gloss": "the prāgvaṃśa hut his body (uncertain)"
+        },
+        {
+          "deva": "द्युतिमान्",
+          "gloss": "radiant"
+        },
+        {
+          "deva": "नानादीक्षाभिर्",
+          "gloss": "by various consecrations"
+        },
+        {
+          "deva": "अन्वितः",
+          "gloss": "accompanied"
+        },
+        {
+          "deva": "१.७",
+          "gloss": "1.7"
+        }
+      ]
+    },
+    {
+      "number": "1.8",
+      "translation": "The dakṣiṇā was his heart, he was made of the great mantra of yoga and was mighty; the upākarman rite was his charming lips, and he was adorned with the turning of the pravargya.",
+      "words": [
+        {
+          "deva": "दक्षिणाहृदयो",
+          "gloss": "the dakṣiṇā his heart"
+        },
+        {
+          "deva": "योगमहामन्त्रमयो",
+          "gloss": "made of the great mantra of yoga"
+        },
+        {
+          "deva": "महान्",
+          "gloss": "mighty"
+        },
+        {
+          "deva": "उपाकर्मोष्ठरुचिरः",
+          "gloss": "the upākarman rite his charming lips"
+        },
+        {
+          "deva": "प्रवर्ग्यावर्तभूषणः",
+          "gloss": "adorned with the turning of the pravargya"
+        },
+        {
+          "deva": "१.८",
+          "gloss": "1.8"
+        }
+      ]
+    },
+    {
+      "number": "1.9",
+      "translation": "The paths of the various metres were his course, the secret Upaniṣads his seat, and Chāyā was his wife and companion; verily he rose like a jewel-peaked mountain.",
+      "words": [
+        {
+          "deva": "नानाच्छन्दोगतिपथो",
+          "gloss": "the paths of the various metres his course"
+        },
+        {
+          "deva": "गुह्योपनिषदासनः",
+          "gloss": "the secret Upaniṣads his seat"
+        },
+        {
+          "deva": "छायापत्नीसहायो",
+          "gloss": "having Chāyā as wife and companion"
+        },
+        {
+          "deva": "वै",
+          "gloss": "verily"
+        },
+        {
+          "deva": "मणिशृङ्ग",
+          "gloss": "jewel-peaked one"
+        },
+        {
+          "deva": "इवोदितः",
+          "gloss": "risen like"
+        },
+        {
+          "deva": "१.९",
+          "gloss": "1.9"
+        }
+      ]
+    },
+    {
+      "number": "1.10",
+      "translation": "The lord, having entered the single ocean, [raised] the earth bounded by the ocean, with its mountains, forests, and groves, sunk in the waters of the single ocean.",
+      "words": [
+        {
+          "deva": "महीं",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "सागरपर्यन्तां",
+          "gloss": "bounded by the ocean"
+        },
+        {
+          "deva": "सशैलवनकाननां",
+          "gloss": "with mountains, forests, and groves"
+        },
+        {
+          "deva": "एकार्णवजलभ्रष्टाम्",
+          "gloss": "sunk in the waters of the single ocean"
+        },
+        {
+          "deva": "एकार्णवगतः",
+          "gloss": "gone into the single ocean"
+        },
+        {
+          "deva": "प्रभुः",
+          "gloss": "the lord"
+        },
+        {
+          "deva": "१.१०",
+          "gloss": "1.10"
+        }
+      ]
+    },
+    {
+      "number": "1.11",
+      "translation": "Having lifted [her] up with the tip of his tusk, out of desire for the welfare of the worlds, the primeval god, the great yogin, restored the world.",
+      "words": [
+        {
+          "deva": "दंष्ट्राग्रेण",
+          "gloss": "with the tip of his tusk"
+        },
+        {
+          "deva": "समुद्धृत्य",
+          "gloss": "having lifted up"
+        },
+        {
+          "deva": "लोकानां",
+          "gloss": "of the worlds"
+        },
+        {
+          "deva": "हितकाम्यया",
+          "gloss": "out of desire for welfare"
+        },
+        {
+          "deva": "आदिदेवो",
+          "gloss": "the primeval god"
+        },
+        {
+          "deva": "महायोगी",
+          "gloss": "the great yogin"
+        },
+        {
+          "deva": "चकार",
+          "gloss": "he made"
+        },
+        {
+          "deva": "जगतीं",
+          "gloss": "the world"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "१.११",
+          "gloss": "1.11"
+        }
+      ]
+    },
+    {
+      "number": "1.12",
+      "translation": "Thus in former times the goddess Earth, gone to the nether world, was raised up by [him] who had become the sacrificial boar, seeking the welfare of beings.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "यज्ञवराहेण",
+          "gloss": "by the sacrificial boar"
+        },
+        {
+          "deva": "भूत्वा",
+          "gloss": "having become"
+        },
+        {
+          "deva": "भूतहितार्थिना",
+          "gloss": "seeking the welfare of beings"
+        },
+        {
+          "deva": "उद्धृता",
+          "gloss": "raised up"
+        },
+        {
+          "deva": "पृथिवी",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "देवी",
+          "gloss": "the goddess"
+        },
+        {
+          "deva": "रसातलगता",
+          "gloss": "gone to the nether world"
+        },
+        {
+          "deva": "पुरा",
+          "gloss": "formerly"
+        },
+        {
+          "deva": "१.१२",
+          "gloss": "1.12"
+        }
+      ]
+    },
+    {
+      "number": "1.13",
+      "translation": "Having lifted [her] up and established [her] in a fixed place, and having apportioned the waters that had gone into her, each in its own place, Madhusūdana",
+      "words": [
+        {
+          "deva": "उद्धृत्य",
+          "gloss": "having lifted up"
+        },
+        {
+          "deva": "निश्चले",
+          "gloss": "in a fixed"
+        },
+        {
+          "deva": "स्थाने",
+          "gloss": "place"
+        },
+        {
+          "deva": "स्थापयित्वा",
+          "gloss": "having established"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and then"
+        },
+        {
+          "deva": "स्वके",
+          "gloss": "in its own"
+        },
+        {
+          "deva": "यथास्थानं",
+          "gloss": "according to place"
+        },
+        {
+          "deva": "विभज्यापस्",
+          "gloss": "having apportioned the waters"
+        },
+        {
+          "deva": "तद्गता",
+          "gloss": "gone into her"
+        },
+        {
+          "deva": "मधुसूदनः",
+          "gloss": "Madhusūdana"
+        },
+        {
+          "deva": "१.१३",
+          "gloss": "1.13"
+        }
+      ]
+    },
+    {
+      "number": "1.14",
+      "translation": "the ocean waters in the oceans, the river waters in the rivers, the pond waters in the ponds, and the lake-born in the lakes.",
+      "words": [
+        {
+          "deva": "सामुद्र्यश्",
+          "gloss": "the ocean waters"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "समुद्रेषु",
+          "gloss": "in the oceans"
+        },
+        {
+          "deva": "नादेयीश्",
+          "gloss": "the river waters"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नदीषु",
+          "gloss": "in the rivers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पल्वलेषु",
+          "gloss": "in the ponds"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पाल्वल्यः",
+          "gloss": "the pond waters"
+        },
+        {
+          "deva": "सरःसु",
+          "gloss": "in the lakes"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सरोभवाः",
+          "gloss": "the lake-born waters"
+        },
+        {
+          "deva": "१.१४",
+          "gloss": "1.14"
+        }
+      ]
+    },
+    {
+      "number": "1.15",
+      "translation": "He made the seven nether worlds, and likewise the sevenfold group of the worlds, and the various abodes of the islands and the oceans.",
+      "words": [
+        {
+          "deva": "पातालसप्तकं",
+          "gloss": "the seven nether worlds"
+        },
+        {
+          "deva": "चक्रे",
+          "gloss": "he made"
+        },
+        {
+          "deva": "लोकानां",
+          "gloss": "of the worlds"
+        },
+        {
+          "deva": "सप्तकं",
+          "gloss": "the sevenfold"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "द्वीपानाम्",
+          "gloss": "of the islands"
+        },
+        {
+          "deva": "उदधीनां",
+          "gloss": "of the oceans"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्थानानि",
+          "gloss": "abodes"
+        },
+        {
+          "deva": "विविधानि",
+          "gloss": "various"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१.१५",
+          "gloss": "1.15"
+        }
+      ]
+    },
+    {
+      "number": "1.16",
+      "translation": "the guardians of the places, the guardians of the worlds, the rivers, the mountains and trees, the seven seers who know dharma, the Vedas with their limbs, the gods and demons.",
+      "words": [
+        {
+          "deva": "स्थानपालान्",
+          "gloss": "guardians of the places"
+        },
+        {
+          "deva": "लोकपालान्",
+          "gloss": "guardians of the worlds"
+        },
+        {
+          "deva": "नदीः",
+          "gloss": "rivers"
+        },
+        {
+          "deva": "शैलवनस्पतीन्",
+          "gloss": "mountains and trees"
+        },
+        {
+          "deva": "ऋषींश्",
+          "gloss": "seers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सप्त",
+          "gloss": "seven"
+        },
+        {
+          "deva": "धर्मज्ञान्",
+          "gloss": "knowing dharma"
+        },
+        {
+          "deva": "वेदान्",
+          "gloss": "Vedas"
+        },
+        {
+          "deva": "सान्ङान्",
+          "gloss": "with their limbs (uncertain)"
+        },
+        {
+          "deva": "सुरासुरान्",
+          "gloss": "gods and demons"
+        },
+        {
+          "deva": "१.१६",
+          "gloss": "1.16"
+        }
+      ]
+    },
+    {
+      "number": "1.17",
+      "translation": "the piśācas, uragas, gandharvas, yakṣas, rākṣasas, and humans; and the fourfold host of beings beginning with beasts, birds, and deer; and the various sacrifices beginning with clouds, Indra's bow, and lightning (uncertain).",
+      "words": [
+        {
+          "deva": "पिशाचोरगगन्धर्वयक्षराक्षसमानुषान्",
+          "gloss": "piśācas, uragas, gandharvas, yakṣas, rākṣasas, and humans"
+        },
+        {
+          "deva": "पशुपक्षिमृगाद्यांश्",
+          "gloss": "beginning with beasts, birds, and deer"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भूतग्रामं",
+          "gloss": "the host of beings"
+        },
+        {
+          "deva": "चतुर्विधम्",
+          "gloss": "fourfold"
+        },
+        {
+          "deva": "मेघेन्द्रचापशम्पाद्यान्",
+          "gloss": "beginning with clouds, Indra's bow, and lightning (uncertain)"
+        },
+        {
+          "deva": "यज्ञांश्",
+          "gloss": "sacrifices"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विविधांस्",
+          "gloss": "various"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "१.१७",
+          "gloss": "1.17"
+        }
+      ]
+    },
+    {
+      "number": "1.18",
+      "translation": "Thus the blessed boar, having made this world with its moving and unmoving beings, then went to a course unknown to the worlds.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "वराहो",
+          "gloss": "the boar"
+        },
+        {
+          "deva": "भगवान्",
+          "gloss": "the blessed one"
+        },
+        {
+          "deva": "कृत्वेदं",
+          "gloss": "having made this"
+        },
+        {
+          "deva": "सचराचरम्",
+          "gloss": "with the moving and unmoving"
+        },
+        {
+          "deva": "जगज्",
+          "gloss": "world"
+        },
+        {
+          "deva": "जगाम",
+          "gloss": "he went"
+        },
+        {
+          "deva": "लोकानाम्",
+          "gloss": "of the worlds"
+        },
+        {
+          "deva": "अविज्ञातां",
+          "gloss": "unknown"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "गतिम्",
+          "gloss": "course"
+        },
+        {
+          "deva": "१.१८",
+          "gloss": "1.18"
+        }
+      ]
+    },
+    {
+      "number": "1.19",
+      "translation": "When the god of gods, Janārdana, had gone on that unknown course, the Earth became thoughtful: 'What will become of my support?'",
+      "words": [
+        {
+          "deva": "अविज्ञातां",
+          "gloss": "unknown"
+        },
+        {
+          "deva": "गतिं",
+          "gloss": "course"
+        },
+        {
+          "deva": "याते",
+          "gloss": "when [he] had gone"
+        },
+        {
+          "deva": "देवदेवे",
+          "gloss": "the god of gods"
+        },
+        {
+          "deva": "जनार्दने",
+          "gloss": "Janārdana"
+        },
+        {
+          "deva": "वसुधा",
+          "gloss": "the Earth"
+        },
+        {
+          "deva": "चिन्तयाम्",
+          "gloss": "in thought"
+        },
+        {
+          "deva": "आस",
+          "gloss": "became"
+        },
+        {
+          "deva": "का",
+          "gloss": "what"
+        },
+        {
+          "deva": "धृतिर्",
+          "gloss": "support"
+        },
+        {
+          "deva": "मे",
+          "gloss": "of me"
+        },
+        {
+          "deva": "भविष्यति",
+          "gloss": "will become"
+        },
+        {
+          "deva": "१.१९",
+          "gloss": "1.19"
+        }
+      ]
+    },
+    {
+      "number": "1.20",
+      "translation": "'I will go and ask Kaśyapa; he will tell me without doubt. The great sage always bears concern for me.'",
+      "words": [
+        {
+          "deva": "पृच्छामि",
+          "gloss": "I ask"
+        },
+        {
+          "deva": "कश्यपं",
+          "gloss": "Kaśyapa"
+        },
+        {
+          "deva": "गत्वा",
+          "gloss": "having gone"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "मे",
+          "gloss": "to me"
+        },
+        {
+          "deva": "वक्ष्यत्य्",
+          "gloss": "will tell"
+        },
+        {
+          "deva": "असंशयम्",
+          "gloss": "without doubt"
+        },
+        {
+          "deva": "मदीयां",
+          "gloss": "my"
+        },
+        {
+          "deva": "वहते",
+          "gloss": "bears (uncertain)"
+        },
+        {
+          "deva": "चिन्तां",
+          "gloss": "concern"
+        },
+        {
+          "deva": "नित्यम्",
+          "gloss": "always"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "महामुनिः",
+          "gloss": "the great sage"
+        },
+        {
+          "deva": "१.२०",
+          "gloss": "1.20"
+        }
+      ]
+    },
+    {
+      "number": "1.21",
+      "translation": "Thus the goddess, having taken that decision and assumed a woman's form, went to see Kaśyapa; and Kaśyapa saw her.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "निश्चयं",
+          "gloss": "decision"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "देवी",
+          "gloss": "the goddess"
+        },
+        {
+          "deva": "स्त्रीरूपधारिणी",
+          "gloss": "assuming a woman's form"
+        },
+        {
+          "deva": "जगाम",
+          "gloss": "went"
+        },
+        {
+          "deva": "कश्यपं",
+          "gloss": "Kaśyapa"
+        },
+        {
+          "deva": "द्रष्टुं",
+          "gloss": "to see"
+        },
+        {
+          "deva": "दृष्टवांस्",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "तां",
+          "gloss": "her"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कश्यपः",
+          "gloss": "Kaśyapa"
+        },
+        {
+          "deva": "१.२१",
+          "gloss": "1.21"
+        }
+      ]
+    },
+    {
+      "number": "1.22",
+      "translation": "She had eyes like blue lotus petals, a face like the autumn moon, locks of hair like a swarm of bees, a fair complexion, lips like bandhujīva flowers, and was auspicious.",
+      "words": [
+        {
+          "deva": "नीलपङ्कजपत्राक्षीं",
+          "gloss": "with eyes like blue lotus petals"
+        },
+        {
+          "deva": "शारदेन्दुनिभाननाम्",
+          "gloss": "with a face like the autumn moon"
+        },
+        {
+          "deva": "अलिसंघालकां",
+          "gloss": "with locks like a swarm of bees"
+        },
+        {
+          "deva": "शुभ्रां",
+          "gloss": "fair"
+        },
+        {
+          "deva": "बन्धुजीवाधरां",
+          "gloss": "with lips like bandhujīva flowers"
+        },
+        {
+          "deva": "शुभाम्",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "१.२२",
+          "gloss": "1.22"
+        }
+      ]
+    },
+    {
+      "number": "1.23",
+      "translation": "With lovely brows, very fine teeth, a charming nose, arched brows, a conch-like neck, close-set thighs, and full thighs and hips.",
+      "words": [
+        {
+          "deva": "सुभ्रूं",
+          "gloss": "with lovely brows"
+        },
+        {
+          "deva": "सुसूक्ष्मदशनां",
+          "gloss": "with very fine teeth"
+        },
+        {
+          "deva": "चारुनासां",
+          "gloss": "with a charming nose"
+        },
+        {
+          "deva": "नतभ्रुवम्",
+          "gloss": "with arched brows"
+        },
+        {
+          "deva": "कम्बुकण्ठीं",
+          "gloss": "with a conch-like neck"
+        },
+        {
+          "deva": "संहतोरूं",
+          "gloss": "with close-set thighs"
+        },
+        {
+          "deva": "पीनोरुजघनस्थलाम्",
+          "gloss": "with full thighs and hips"
+        },
+        {
+          "deva": "१.२३",
+          "gloss": "1.23"
+        }
+      ]
+    },
+    {
+      "number": "1.24",
+      "translation": "Her breasts shone, even and full, without gap, resembling the frontal globes of Indra's elephant, with a luster like gold.",
+      "words": [
+        {
+          "deva": "विरेजतुः",
+          "gloss": "shone"
+        },
+        {
+          "deva": "स्तनौ",
+          "gloss": "the breasts"
+        },
+        {
+          "deva": "यस्याः",
+          "gloss": "of whom"
+        },
+        {
+          "deva": "समौ",
+          "gloss": "even"
+        },
+        {
+          "deva": "पीनौ",
+          "gloss": "full"
+        },
+        {
+          "deva": "निरन्तरौ",
+          "gloss": "without gap"
+        },
+        {
+          "deva": "शक्रेभकुम्भसंकाशौ",
+          "gloss": "resembling the frontal globes of Indra's elephant"
+        },
+        {
+          "deva": "शातकुम्भसमद्युती",
+          "gloss": "with luster like gold"
+        },
+        {
+          "deva": "१.२४",
+          "gloss": "1.24"
+        }
+      ]
+    },
+    {
+      "number": "1.25",
+      "translation": "Her arms soft as lotus stalks, her hands like shoots, her thighs like golden pillars, her knees hidden and close-set.",
+      "words": [
+        {
+          "deva": "मृणालकोमलौ",
+          "gloss": "soft as lotus stalks"
+        },
+        {
+          "deva": "बाहू",
+          "gloss": "arms"
+        },
+        {
+          "deva": "करौ",
+          "gloss": "hands"
+        },
+        {
+          "deva": "किसलयोपमौ",
+          "gloss": "like sprouts"
+        },
+        {
+          "deva": "रुक्मस्तम्भनिभाव्",
+          "gloss": "like golden pillars"
+        },
+        {
+          "deva": "ऊरू",
+          "gloss": "thighs"
+        },
+        {
+          "deva": "गूढे",
+          "gloss": "hidden"
+        },
+        {
+          "deva": "श्लिष्टे",
+          "gloss": "close-set"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जानुनी",
+          "gloss": "knees"
+        },
+        {
+          "deva": "१.२५",
+          "gloss": "1.25"
+        }
+      ]
+    },
+    {
+      "number": "1.26",
+      "translation": "Her shins hairless and well-set, her feet most charming, her buttocks firm, and her waist like that of a lion's cub.",
+      "words": [
+        {
+          "deva": "जङ्घे",
+          "gloss": "shins"
+        },
+        {
+          "deva": "विरोमे",
+          "gloss": "hairless"
+        },
+        {
+          "deva": "सुसमे",
+          "gloss": "well-set"
+        },
+        {
+          "deva": "पादाव्",
+          "gloss": "feet"
+        },
+        {
+          "deva": "अतिमनोरमौ",
+          "gloss": "most charming"
+        },
+        {
+          "deva": "जघनं",
+          "gloss": "buttocks"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "घनं",
+          "gloss": "firm"
+        },
+        {
+          "deva": "मध्यं",
+          "gloss": "waist"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "like"
+        },
+        {
+          "deva": "केसरिणः",
+          "gloss": "of a lion"
+        },
+        {
+          "deva": "शिशोः",
+          "gloss": "cub"
+        },
+        {
+          "deva": "१.२६",
+          "gloss": "1.26"
+        }
+      ]
+    },
+    {
+      "number": "1.27",
+      "translation": "Her coppery nails radiant, her whole form all-charming, she made the directions always abound in blue lotuses with her glances.",
+      "words": [
+        {
+          "deva": "प्रभायुता",
+          "gloss": "with radiance"
+        },
+        {
+          "deva": "नखास्",
+          "gloss": "nails"
+        },
+        {
+          "deva": "ताम्रा",
+          "gloss": "coppery"
+        },
+        {
+          "deva": "रूपं",
+          "gloss": "form"
+        },
+        {
+          "deva": "सर्वमनोहरम्",
+          "gloss": "all-charming"
+        },
+        {
+          "deva": "कुर्वाणां",
+          "gloss": "making"
+        },
+        {
+          "deva": "वीक्षितैर्",
+          "gloss": "by her glances"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "always"
+        },
+        {
+          "deva": "नीलोत्पलयुता",
+          "gloss": "endowed with blue lotuses"
+        },
+        {
+          "deva": "दिशः",
+          "gloss": "the directions"
+        },
+        {
+          "deva": "१.२७",
+          "gloss": "1.27"
+        }
+      ]
+    },
+    {
+      "number": "1.28",
+      "translation": "The goddess made the directions free of darkness by her radiance; she wore a very fine white garment and was adorned with the best jewels.",
+      "words": [
+        {
+          "deva": "कुर्वाणां",
+          "gloss": "making"
+        },
+        {
+          "deva": "प्रभया",
+          "gloss": "by her radiance"
+        },
+        {
+          "deva": "देवीं",
+          "gloss": "the goddess"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "thus"
+        },
+        {
+          "deva": "वितिमिरा",
+          "gloss": "free of darkness"
+        },
+        {
+          "deva": "दिशः",
+          "gloss": "the directions"
+        },
+        {
+          "deva": "सुसूक्ष्मशुक्लवसनां",
+          "gloss": "wearing a very fine white garment"
+        },
+        {
+          "deva": "रत्नोत्तमविभूषितां",
+          "gloss": "adorned with the best jewels"
+        },
+        {
+          "deva": "१.२८",
+          "gloss": "1.28"
+        }
+      ]
+    },
+    {
+      "number": "1.29",
+      "translation": "With her footsteps she made the earth seem to have lotuses; endowed with beauty and youth, she stood there modestly.",
+      "words": [
+        {
+          "deva": "पदन्यासैर्",
+          "gloss": "by her footsteps"
+        },
+        {
+          "deva": "वसुमतीं",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "सपद्माम्",
+          "gloss": "with lotuses"
+        },
+        {
+          "deva": "इव",
+          "gloss": "as if"
+        },
+        {
+          "deva": "कुर्वतीं",
+          "gloss": "making"
+        },
+        {
+          "deva": "रूपयौवनसंपन्नां",
+          "gloss": "endowed with beauty and youth"
+        },
+        {
+          "deva": "विनीतवद्",
+          "gloss": "modestly"
+        },
+        {
+          "deva": "उपस्थिताम्",
+          "gloss": "standing near"
+        },
+        {
+          "deva": "१.२९",
+          "gloss": "1.29"
+        }
+      ]
+    },
+    {
+      "number": "1.30",
+      "translation": "Seeing her come near, Kaśyapa honored her and then said to her: 'O lovely-hipped one, I have known what is in your heart.'",
+      "words": [
+        {
+          "deva": "समीपम्",
+          "gloss": "near"
+        },
+        {
+          "deva": "आगतां",
+          "gloss": "come"
+        },
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "पूजयित्वाथ",
+          "gloss": "having honored, then"
+        },
+        {
+          "deva": "कश्यपः",
+          "gloss": "Kaśyapa"
+        },
+        {
+          "deva": "उवाच",
+          "gloss": "said"
+        },
+        {
+          "deva": "तां",
+          "gloss": "to her"
+        },
+        {
+          "deva": "वरारोहे",
+          "gloss": "O lovely-hipped one"
+        },
+        {
+          "deva": "विज्ञातं",
+          "gloss": "known"
+        },
+        {
+          "deva": "हृद्गतं",
+          "gloss": "gone to the heart"
+        },
+        {
+          "deva": "मया",
+          "gloss": "by me"
+        },
+        {
+          "deva": "१.३०",
+          "gloss": "1.30"
+        }
+      ]
+    },
+    {
+      "number": "1.31",
+      "translation": "'O Earth, O wide-eyed one, go to your Janārdana, O goddess; he will tell you fully how your support will be.'",
+      "words": [
+        {
+          "deva": "धरे",
+          "gloss": "O Earth"
+        },
+        {
+          "deva": "तव",
+          "gloss": "your"
+        },
+        {
+          "deva": "विशालाक्षि",
+          "gloss": "O wide-eyed one"
+        },
+        {
+          "deva": "गच्छ",
+          "gloss": "go"
+        },
+        {
+          "deva": "देवि",
+          "gloss": "O goddess"
+        },
+        {
+          "deva": "जनार्दनम्",
+          "gloss": "Janārdana"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "ते",
+          "gloss": "to you"
+        },
+        {
+          "deva": "वक्ष्यत्य्",
+          "gloss": "will tell"
+        },
+        {
+          "deva": "अशेषेण",
+          "gloss": "fully"
+        },
+        {
+          "deva": "भाविनी",
+          "gloss": "future"
+        },
+        {
+          "deva": "ते",
+          "gloss": "your"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "how"
+        },
+        {
+          "deva": "धृतिः",
+          "gloss": "support"
+        },
+        {
+          "deva": "१.३१",
+          "gloss": "1.31"
+        }
+      ]
+    },
+    {
+      "number": "1.32",
+      "translation": "'O lovely-faced one, I have known through the yoga of meditation his abode in the ocean of milk, O beautiful-limbed one, for your sake, through his grace.'",
+      "words": [
+        {
+          "deva": "क्षीरोदे",
+          "gloss": "in the ocean of milk"
+        },
+        {
+          "deva": "वसतिस्",
+          "gloss": "abode"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "मया",
+          "gloss": "by me"
+        },
+        {
+          "deva": "ज्ञाता",
+          "gloss": "known"
+        },
+        {
+          "deva": "शुभानने",
+          "gloss": "O lovely-faced one"
+        },
+        {
+          "deva": "ध्यानयोगेन",
+          "gloss": "through the yoga of meditation"
+        },
+        {
+          "deva": "चार्वङ्गि",
+          "gloss": "O beautiful-limbed one"
+        },
+        {
+          "deva": "त्वदर्थं",
+          "gloss": "for your sake"
+        },
+        {
+          "deva": "तत्प्रसादतः",
+          "gloss": "through his grace"
+        },
+        {
+          "deva": "१.३२",
+          "gloss": "1.32"
+        }
+      ]
+    },
+    {
+      "number": "1.33",
+      "translation": "Thus addressed, and having honored Kaśyapa, the Earth then went forth to see Keśava at the ocean of milk, the sea.",
+      "words": [
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "एवम्",
+          "gloss": "so"
+        },
+        {
+          "deva": "उक्ता",
+          "gloss": "addressed"
+        },
+        {
+          "deva": "संपूज्य",
+          "gloss": "having honored"
+        },
+        {
+          "deva": "कश्यपं",
+          "gloss": "Kaśyapa"
+        },
+        {
+          "deva": "वसुधा",
+          "gloss": "the Earth"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "प्रययौ",
+          "gloss": "departed"
+        },
+        {
+          "deva": "केशवं",
+          "gloss": "Keśava"
+        },
+        {
+          "deva": "द्रष्टुं",
+          "gloss": "to see"
+        },
+        {
+          "deva": "क्षीरोदम्",
+          "gloss": "the ocean of milk"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "सागरम्",
+          "gloss": "the ocean"
+        },
+        {
+          "deva": "१.३३",
+          "gloss": "1.33"
+        }
+      ]
+    },
+    {
+      "number": "1.34",
+      "translation": "She saw the storehouse of nectar, charming with the rays of the moon, filled with hundreds of waves born from the agitation of the wind.",
+      "words": [
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "ददर्शामृतनिधिं",
+          "gloss": "saw the storehouse of nectar"
+        },
+        {
+          "deva": "चन्द्ररश्मिमनोहरम्",
+          "gloss": "charming with moonbeams"
+        },
+        {
+          "deva": "पवनक्षोभसंजातवीचीशतसमाकुलम्",
+          "gloss": "filled with hundreds of waves born from the agitation of the wind"
+        },
+        {
+          "deva": "१.३४",
+          "gloss": "1.34"
+        }
+      ]
+    },
+    {
+      "number": "1.35",
+      "translation": "Resembling a hundred Himālayas, as if it were another terrestrial sphere, with its moving wave-hands it seemed to summon the earth.",
+      "words": [
+        {
+          "deva": "हिमवच्छतसंकाशं",
+          "gloss": "resembling a hundred Himālayas"
+        },
+        {
+          "deva": "भूमण्डलम्",
+          "gloss": "the terrestrial sphere"
+        },
+        {
+          "deva": "इवापरम्",
+          "gloss": "as if another"
+        },
+        {
+          "deva": "वीचीहस्तैः",
+          "gloss": "with wave-hands"
+        },
+        {
+          "deva": "प्रचलितैर्",
+          "gloss": "moving"
+        },
+        {
+          "deva": "आह्वयानम्",
+          "gloss": "summoning"
+        },
+        {
+          "deva": "इव",
+          "gloss": "as if"
+        },
+        {
+          "deva": "क्षितिम्",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "१.३५",
+          "gloss": "1.35"
+        }
+      ]
+    },
+    {
+      "number": "1.36",
+      "translation": "By those very waves it seemed continually to make the moon white; with Hari within, it was free of all stain.",
+      "words": [
+        {
+          "deva": "तैर्",
+          "gloss": "by those"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very"
+        },
+        {
+          "deva": "शुक्लतां",
+          "gloss": "whiteness"
+        },
+        {
+          "deva": "चन्द्रे",
+          "gloss": "in the moon"
+        },
+        {
+          "deva": "विदधानम्",
+          "gloss": "making"
+        },
+        {
+          "deva": "इवानिशम्",
+          "gloss": "as if constantly"
+        },
+        {
+          "deva": "अन्तरस्थेन",
+          "gloss": "being within"
+        },
+        {
+          "deva": "हरिणा",
+          "gloss": "by Hari"
+        },
+        {
+          "deva": "विगताशेषकल्मषम्",
+          "gloss": "free of all stain"
+        },
+        {
+          "deva": "१.३६",
+          "gloss": "1.36"
+        }
+      ]
+    },
+    {
+      "number": "1.37",
+      "translation": "Therefore it bore a pure white, vigorous body, pale, inaccessible to birds, dwelling in the lower world.",
+      "words": [
+        {
+          "deva": "यस्मात्",
+          "gloss": "because"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "धारयन्तं",
+          "gloss": "bearing"
+        },
+        {
+          "deva": "सुशुक्लां",
+          "gloss": "very white"
+        },
+        {
+          "deva": "तनुम्",
+          "gloss": "body"
+        },
+        {
+          "deva": "ऊर्जिताम्",
+          "gloss": "vigorous"
+        },
+        {
+          "deva": "पाण्डुरं",
+          "gloss": "pale"
+        },
+        {
+          "deva": "खगमागम्यम्",
+          "gloss": "inaccessible to birds"
+        },
+        {
+          "deva": "अधोभुवनवर्तिनम्",
+          "gloss": "dwelling in the lower world"
+        },
+        {
+          "deva": "१.३७",
+          "gloss": "1.37"
+        }
+      ]
+    },
+    {
+      "number": "1.38",
+      "translation": "Abounding in dark blue sapphires, as if the sky were inverted, as if piled with forest-clusters sprung from rows of fruits (uncertain).",
+      "words": [
+        {
+          "deva": "इन्द्रनीलकडाराढ्यं",
+          "gloss": "abounding in dark blue sapphires"
+        },
+        {
+          "deva": "विपरीतम्",
+          "gloss": "inverted"
+        },
+        {
+          "deva": "इवाम्बरम्",
+          "gloss": "as if the sky"
+        },
+        {
+          "deva": "फलावलीसमुद्भूतवनसंघम्",
+          "gloss": "forest-clusters arisen from rows of fruits (uncertain)"
+        },
+        {
+          "deva": "इवाचितम्",
+          "gloss": "as if piled"
+        },
+        {
+          "deva": "१.३८",
+          "gloss": "1.38"
+        }
+      ]
+    },
+    {
+      "number": "1.39",
+      "translation": "Like the cast-off skin of Śeṣa the serpent, spread out at the ends, exceedingly [vast]—having seen it, she then saw there in the middle the abode of Keśava.",
+      "words": [
+        {
+          "deva": "निर्मोकम्",
+          "gloss": "the cast-off skin"
+        },
+        {
+          "deva": "इव",
+          "gloss": "like"
+        },
+        {
+          "deva": "शेषाहेर्",
+          "gloss": "of Śeṣa the serpent"
+        },
+        {
+          "deva": "विस्तीर्णान्तम्",
+          "gloss": "spread out at the ends"
+        },
+        {
+          "deva": "अतीव",
+          "gloss": "exceedingly"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "तं",
+          "gloss": "that"
+        },
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "मध्यस्थं",
+          "gloss": "standing in the middle"
+        },
+        {
+          "deva": "दडृशे",
+          "gloss": "she saw (uncertain)"
+        },
+        {
+          "deva": "केशवालयम्",
+          "gloss": "the abode of Keśava"
+        },
+        {
+          "deva": "१.३९",
+          "gloss": "1.39"
+        }
+      ]
+    },
+    {
+      "number": "1.40",
+      "translation": "Of indefinable measure, possessed of indefinable splendor, resting on the couch of Śeṣa, she saw Madhusūdana there.",
+      "words": [
+        {
+          "deva": "अनिर्देश्यपरीमाणम्",
+          "gloss": "of indefinable measure"
+        },
+        {
+          "deva": "अनिर्देश्यर्द्धिसंयुतम्",
+          "gloss": "possessed of indefinable splendor"
+        },
+        {
+          "deva": "शेषपर्यङ्कगं",
+          "gloss": "resting on the couch of Śeṣa"
+        },
+        {
+          "deva": "तस्मिन्",
+          "gloss": "there"
+        },
+        {
+          "deva": "ददर्श",
+          "gloss": "she saw"
+        },
+        {
+          "deva": "मधुसूदनम्",
+          "gloss": "Madhusūdana"
+        },
+        {
+          "deva": "१.४०",
+          "gloss": "1.40"
+        }
+      ]
+    },
+    {
+      "number": "1.41",
+      "translation": "His lotus face was hard to make out by the rays of the jewels on Śeṣa's serpent hoods, resembling a hundred moons, with brilliance equal to ten thousand suns.",
+      "words": [
+        {
+          "deva": "शेषाहिफणरत्नांशुदुर्विभाव्यमुखाम्बुजम्",
+          "gloss": "whose lotus face is hard to discern by the rays of the jewels on Śeṣa's hoods"
+        },
+        {
+          "deva": "शशाङ्कशतसंकाशं",
+          "gloss": "resembling a hundred moons"
+        },
+        {
+          "deva": "सूर्यायुतसमप्रभम्",
+          "gloss": "with brilliance equal to ten thousand suns"
+        },
+        {
+          "deva": "१.४१",
+          "gloss": "1.41"
+        }
+      ]
+    },
+    {
+      "number": "1.42",
+      "translation": "Wearing a yellow garment, unshakable, adorned with all jewels, resplendent with a sun-colored crown [with jewels] and with earrings.",
+      "words": [
+        {
+          "deva": "पीतवाससमक्षोभ्यं",
+          "gloss": "wearing a yellow garment, unshakable"
+        },
+        {
+          "deva": "सर्वरत्नविभूषितम्",
+          "gloss": "adorned with all jewels"
+        },
+        {
+          "deva": "[सवरत्न]",
+          "gloss": "[with jewels] (uncertain)"
+        },
+        {
+          "deva": "मुकुटेनार्कवर्णेन",
+          "gloss": "with a sun-colored crown"
+        },
+        {
+          "deva": "कुण्डलाभ्यां",
+          "gloss": "with earrings"
+        },
+        {
+          "deva": "विराजितम्",
+          "gloss": "resplendent"
+        },
+        {
+          "deva": "१.४२",
+          "gloss": "1.42"
+        }
+      ]
+    },
+    {
+      "number": "1.43",
+      "translation": "His pair of feet massaged by Lakṣmī's auspicious palms, and attended on all sides by his personified weapons.",
+      "words": [
+        {
+          "deva": "संवाह्यमानाङ्घ्रियुगं",
+          "gloss": "whose pair of feet is being massaged"
+        },
+        {
+          "deva": "लक्ष्म्या",
+          "gloss": "by Lakṣmī"
+        },
+        {
+          "deva": "करतलैः",
+          "gloss": "with the palms"
+        },
+        {
+          "deva": "शुभैः",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "शरीरधारिभिः",
+          "gloss": "possessing bodies"
+        },
+        {
+          "deva": "शस्त्रैः",
+          "gloss": "by weapons"
+        },
+        {
+          "deva": "सेव्यमानं",
+          "gloss": "being attended"
+        },
+        {
+          "deva": "समन्ततः",
+          "gloss": "on all sides"
+        },
+        {
+          "deva": "१.४३",
+          "gloss": "1.43"
+        }
+      ]
+    },
+    {
+      "number": "1.44",
+      "translation": "Seeing him, the lotus-eyed Madhusūdana, she bowed down, going to the ground on her knees, and then she addressed him.",
+      "words": [
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "पुण्डरीकाक्षं",
+          "gloss": "the lotus-eyed one"
+        },
+        {
+          "deva": "ववन्दे",
+          "gloss": "she bowed"
+        },
+        {
+          "deva": "मधुसूदनम्",
+          "gloss": "Madhusūdana"
+        },
+        {
+          "deva": "जानुभ्याम्",
+          "gloss": "with her knees"
+        },
+        {
+          "deva": "अवनिं",
+          "gloss": "to the ground"
+        },
+        {
+          "deva": "गत्वा",
+          "gloss": "having gone"
+        },
+        {
+          "deva": "विज्ञापयति",
+          "gloss": "she addresses"
+        },
+        {
+          "deva": "चाप्य्",
+          "gloss": "and also"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "१.४४",
+          "gloss": "1.44"
+        }
+      ]
+    },
+    {
+      "number": "1.45",
+      "translation": "'O god, I was lifted up by you when I had gone to the bottom of the nether world, and established in my own place, O Viṣṇu, out of desire for the welfare of the worlds.'",
+      "words": [
+        {
+          "deva": "उद्धृताहं",
+          "gloss": "I was lifted up"
+        },
+        {
+          "deva": "त्वया",
+          "gloss": "by you"
+        },
+        {
+          "deva": "देव",
+          "gloss": "O god"
+        },
+        {
+          "deva": "रसातलतलं",
+          "gloss": "to the bottom of the nether world"
+        },
+        {
+          "deva": "गता",
+          "gloss": "gone"
+        },
+        {
+          "deva": "स्वस्थाने",
+          "gloss": "in my own place"
+        },
+        {
+          "deva": "स्थापिता",
+          "gloss": "established"
+        },
+        {
+          "deva": "विष्णो",
+          "gloss": "O Viṣṇu"
+        },
+        {
+          "deva": "लोकानां",
+          "gloss": "of the worlds"
+        },
+        {
+          "deva": "हितकाम्यया",
+          "gloss": "out of desire for welfare"
+        },
+        {
+          "deva": "१.४५",
+          "gloss": "1.45"
+        }
+      ]
+    },
+    {
+      "number": "1.46",
+      "translation": "'Now there, O lord of gods, what will become of my support?' Thus addressed by that goddess, the god spoke these words.",
+      "words": [
+        {
+          "deva": "तत्राधुना",
+          "gloss": "now there"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "देवेश",
+          "gloss": "O lord of gods"
+        },
+        {
+          "deva": "का",
+          "gloss": "what"
+        },
+        {
+          "deva": "धृतिर्",
+          "gloss": "support"
+        },
+        {
+          "deva": "मे",
+          "gloss": "my"
+        },
+        {
+          "deva": "भविष्यति",
+          "gloss": "will be"
+        },
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "उक्तस्",
+          "gloss": "addressed"
+        },
+        {
+          "deva": "तया",
+          "gloss": "by her"
+        },
+        {
+          "deva": "देव्या",
+          "gloss": "by the goddess"
+        },
+        {
+          "deva": "देवो",
+          "gloss": "the god"
+        },
+        {
+          "deva": "वचनम्",
+          "gloss": "words"
+        },
+        {
+          "deva": "अब्रवीत्",
+          "gloss": "he spoke"
+        },
+        {
+          "deva": "१.४६",
+          "gloss": "1.46"
+        }
+      ]
+    },
+    {
+      "number": "1.47",
+      "translation": "'O Earth, good people delighting in the conduct of the varṇas and āśramas, devoted solely to the scriptures, will sustain you; on them your burden is placed.'",
+      "words": [
+        {
+          "deva": "वर्णाश्रमाचाररताः",
+          "gloss": "delighting in the conduct of varṇas and āśramas"
+        },
+        {
+          "deva": "सन्तः",
+          "gloss": "good people"
+        },
+        {
+          "deva": "शास्त्रैकतत्पराः",
+          "gloss": "devoted solely to the scriptures"
+        },
+        {
+          "deva": "त्वां",
+          "gloss": "you"
+        },
+        {
+          "deva": "धरे",
+          "gloss": "O Earth"
+        },
+        {
+          "deva": "धारयिष्यन्ति",
+          "gloss": "they will sustain"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "on them"
+        },
+        {
+          "deva": "त्वद्भार",
+          "gloss": "your burden"
+        },
+        {
+          "deva": "आहितः",
+          "gloss": "placed"
+        },
+        {
+          "deva": "१.४७",
+          "gloss": "1.47"
+        }
+      ]
+    },
+    {
+      "number": "1.48",
+      "translation": "Thus addressed, the Earth spoke to the god of gods: 'O eternal one, tell the dharmas of the varṇas and āśramas.'",
+      "words": [
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "उक्ता",
+          "gloss": "addressed"
+        },
+        {
+          "deva": "वसुमती",
+          "gloss": "the Earth"
+        },
+        {
+          "deva": "देवदेवम्",
+          "gloss": "to the god of gods"
+        },
+        {
+          "deva": "अभाषत",
+          "gloss": "she spoke"
+        },
+        {
+          "deva": "वर्णानाम्",
+          "gloss": "of the varṇas"
+        },
+        {
+          "deva": "आश्रमाणां",
+          "gloss": "of the āśramas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धर्मान्",
+          "gloss": "dharmas"
+        },
+        {
+          "deva": "वद",
+          "gloss": "tell"
+        },
+        {
+          "deva": "सनातन",
+          "gloss": "O eternal one"
+        },
+        {
+          "deva": "१.४८",
+          "gloss": "1.48"
+        }
+      ]
+    },
+    {
+      "number": "1.49",
+      "translation": "'I wish to hear from you; for you are my supreme refuge. Homage to you, O lord of gods, destroyer of the strength of the enemies of the gods.'",
+      "words": [
+        {
+          "deva": "त्वत्तो",
+          "gloss": "from you"
+        },
+        {
+          "deva": "ऽहम्",
+          "gloss": "I"
+        },
+        {
+          "deva": "श्रोतुम्",
+          "gloss": "to hear"
+        },
+        {
+          "deva": "इच्छामि",
+          "gloss": "I wish"
+        },
+        {
+          "deva": "त्वं",
+          "gloss": "you"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "मे",
+          "gloss": "my"
+        },
+        {
+          "deva": "परमा",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "गतिः",
+          "gloss": "refuge"
+        },
+        {
+          "deva": "नमस्",
+          "gloss": "homage"
+        },
+        {
+          "deva": "ते",
+          "gloss": "to you"
+        },
+        {
+          "deva": "देवदेवेश",
+          "gloss": "O lord of the gods"
+        },
+        {
+          "deva": "देवारिबलसूदन",
+          "gloss": "O destroyer of the strength of the enemies of the gods"
+        },
+        {
+          "deva": "१.४९",
+          "gloss": "1.49"
+        }
+      ]
+    },
+    {
+      "number": "1.50",
+      "translation": "O Nārāyaṇa, lord of the world, bearer of conch, discus, and mace, lotus-naveled one, Hṛṣīkeśa, of great strength and valor.",
+      "words": [
+        {
+          "deva": "नारायण",
+          "gloss": "O Nārāyaṇa"
+        },
+        {
+          "deva": "जगन्नाथ",
+          "gloss": "O lord of the world"
+        },
+        {
+          "deva": "शङ्खचक्रगदाधर",
+          "gloss": "O bearer of conch, discus, and mace"
+        },
+        {
+          "deva": "पद्मनाभ",
+          "gloss": "O lotus-naveled one"
+        },
+        {
+          "deva": "हृषीकेश",
+          "gloss": "O Hṛṣīkeśa"
+        },
+        {
+          "deva": "महाबलपराक्रम",
+          "gloss": "O one of great strength and valor"
+        },
+        {
+          "deva": "१.५०",
+          "gloss": "1.50"
+        }
+      ]
+    },
+    {
+      "number": "1.51",
+      "translation": "O one beyond the senses, O hard to cross, O god, O bearer of the Śārṅga bow, O boar, O terrible one, O Govinda, O ancient one, O supreme person.",
+      "words": [
+        {
+          "deva": "अतीन्द्रिय",
+          "gloss": "O one beyond the senses"
+        },
+        {
+          "deva": "सुदुष्पार",
+          "gloss": "O hard to cross"
+        },
+        {
+          "deva": "देव",
+          "gloss": "O god"
+        },
+        {
+          "deva": "शार्ङ्गधनुर्धर",
+          "gloss": "O bearer of the Śārṅga bow"
+        },
+        {
+          "deva": "वराह",
+          "gloss": "O boar"
+        },
+        {
+          "deva": "भीम",
+          "gloss": "O terrible one"
+        },
+        {
+          "deva": "गोविन्द",
+          "gloss": "O Govinda"
+        },
+        {
+          "deva": "पुराण",
+          "gloss": "O ancient one"
+        },
+        {
+          "deva": "पुरुषोत्तम",
+          "gloss": "O supreme person"
+        },
+        {
+          "deva": "१.५१",
+          "gloss": "1.51"
+        }
+      ]
+    },
+    {
+      "number": "1.52",
+      "translation": "O golden-haired one, O all-eyed one, O embodied in sacrifice, O stainless one, O lord of the gods who is the field and the knower of the field, O reclining in the ocean of water.",
+      "words": [
+        {
+          "deva": "हिरण्यकेश",
+          "gloss": "O golden-haired one"
+        },
+        {
+          "deva": "विश्वाक्ष",
+          "gloss": "O all-eyed one"
+        },
+        {
+          "deva": "यज्ञमूर्ते",
+          "gloss": "O form of sacrifice"
+        },
+        {
+          "deva": "निरञ्जन",
+          "gloss": "O stainless one"
+        },
+        {
+          "deva": "क्षेत्रक्षेत्रज्ञदेवेश",
+          "gloss": "O lord of the gods, the field and the knower of the field"
+        },
+        {
+          "deva": "सलिलार्णवशायक",
+          "gloss": "O reclining in the ocean of water"
+        },
+        {
+          "deva": "१.५२",
+          "gloss": "1.52"
+        }
+      ]
+    },
+    {
+      "number": "1.53",
+      "translation": "O mantra, O bearer of mantras, O inconceivable one, O embodied Veda and Vedāṅga, O cause of the creation and destruction of this entire world.",
+      "words": [
+        {
+          "deva": "मन्त्र",
+          "gloss": "O mantra"
+        },
+        {
+          "deva": "मन्त्रवहाचिन्त्य",
+          "gloss": "O bearer of mantras, O inconceivable one"
+        },
+        {
+          "deva": "वेदवेदाङ्गविग्रह",
+          "gloss": "O embodied Veda and Vedāṅga"
+        },
+        {
+          "deva": "जगतो",
+          "gloss": "of the world"
+        },
+        {
+          "deva": "ऽस्य",
+          "gloss": "of this"
+        },
+        {
+          "deva": "समग्रस्य",
+          "gloss": "entire"
+        },
+        {
+          "deva": "सृष्टिसंहारकारक",
+          "gloss": "O cause of creation and destruction"
+        },
+        {
+          "deva": "१.५३",
+          "gloss": "1.53"
+        }
+      ]
+    },
+    {
+      "number": "1.54",
+      "translation": "O knower of dharma and adharma, O limb of dharma, O source of dharma, O bestower of boons, O nectar of Viṣvaksena, O sky, O destroyer of Madhu and Kaiṭabha.",
+      "words": [
+        {
+          "deva": "धर्माधर्मज्ञ",
+          "gloss": "O knower of dharma and adharma"
+        },
+        {
+          "deva": "धर्माङ्ग",
+          "gloss": "O limb of dharma"
+        },
+        {
+          "deva": "धर्मयोने",
+          "gloss": "O source of dharma"
+        },
+        {
+          "deva": "वरप्रद",
+          "gloss": "O bestower of boons"
+        },
+        {
+          "deva": "विष्वक्सेनामृत",
+          "gloss": "O nectar of Viṣvaksena"
+        },
+        {
+          "deva": "व्योम",
+          "gloss": "O sky"
+        },
+        {
+          "deva": "मधुकैटभसूदन",
+          "gloss": "O destroyer of Madhu and Kaiṭabha"
+        },
+        {
+          "deva": "१.५४",
+          "gloss": "1.54"
+        }
+      ]
+    },
+    {
+      "number": "1.55",
+      "translation": "O increaser of the great, O unknowable one, O all, O giver of fearlessness to all, O excellent sinless one, O cloud, O maker of the world.",
+      "words": [
+        {
+          "deva": "बृहतां",
+          "gloss": "of the great"
+        },
+        {
+          "deva": "बृंहणाज्ञेय",
+          "gloss": "O increaser, O unknowable one"
+        },
+        {
+          "deva": "सर्व",
+          "gloss": "O all"
+        },
+        {
+          "deva": "सर्वाभयप्रद",
+          "gloss": "O giver of fearlessness to all"
+        },
+        {
+          "deva": "वरेण्यानघ",
+          "gloss": "O excellent sinless one"
+        },
+        {
+          "deva": "जीमूत",
+          "gloss": "O cloud"
+        },
+        {
+          "deva": "जगन्निर्माणकारक",
+          "gloss": "O maker of the world"
+        },
+        {
+          "deva": "१.५५",
+          "gloss": "1.55"
+        }
+      ]
+    },
+    {
+      "number": "1.56",
+      "translation": "O refresher, O abode of the waters, O support of consciousness, O actionless one, O lord of the seven-headed sacrifice (uncertain), O ancient supreme person.",
+      "words": [
+        {
+          "deva": "आप्यायन",
+          "gloss": "O refresher"
+        },
+        {
+          "deva": "अपां",
+          "gloss": "of the waters"
+        },
+        {
+          "deva": "स्थान",
+          "gloss": "O abode"
+        },
+        {
+          "deva": "चैतन्याधार",
+          "gloss": "O support of consciousness"
+        },
+        {
+          "deva": "निष्क्रिय",
+          "gloss": "O actionless one"
+        },
+        {
+          "deva": "सप्तशीर्षाध्वरगुरो",
+          "gloss": "O lord of the seven-headed sacrifice (uncertain)"
+        },
+        {
+          "deva": "पुराणपुरुषोत्तम",
+          "gloss": "O ancient supreme person"
+        },
+        {
+          "deva": "१.५६",
+          "gloss": "1.56"
+        }
+      ]
+    },
+    {
+      "number": "1.57",
+      "translation": "O immutable syllable, O lord of the very subtle, O tender to devotees, O purifier, you are the refuge of all gods, you are the refuge of those who speak of Brahman.",
+      "words": [
+        {
+          "deva": "ध्रुवाक्षर",
+          "gloss": "O immutable syllable"
+        },
+        {
+          "deva": "सुसूक्ष्मेश",
+          "gloss": "O lord of the very subtle"
+        },
+        {
+          "deva": "भक्तवत्सल",
+          "gloss": "O loving to devotees"
+        },
+        {
+          "deva": "पावन",
+          "gloss": "O purifier"
+        },
+        {
+          "deva": "त्वं",
+          "gloss": "you"
+        },
+        {
+          "deva": "गतिः",
+          "gloss": "refuge"
+        },
+        {
+          "deva": "सर्वदेवानां",
+          "gloss": "of all gods"
+        },
+        {
+          "deva": "त्वं",
+          "gloss": "you"
+        },
+        {
+          "deva": "गतिर्",
+          "gloss": "refuge"
+        },
+        {
+          "deva": "ब्रह्मवादिनाम्",
+          "gloss": "of those who speak of Brahman"
+        },
+        {
+          "deva": "१.५७",
+          "gloss": "1.57"
+        }
+      ]
+    },
+    {
+      "number": "1.58",
+      "translation": "Likewise you are the refuge of those who have known what is to be known, O supreme person. I have taken refuge, O lord of the world, in the immutable lord of speech, the master.",
+      "words": [
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "विदितवेद्यानां",
+          "gloss": "of those who have known what is to be known"
+        },
+        {
+          "deva": "गतिस्",
+          "gloss": "refuge"
+        },
+        {
+          "deva": "त्वं",
+          "gloss": "you"
+        },
+        {
+          "deva": "पुरुषोत्तम",
+          "gloss": "O supreme person"
+        },
+        {
+          "deva": "प्रपन्नास्मि",
+          "gloss": "I have taken refuge"
+        },
+        {
+          "deva": "जगन्नाथ",
+          "gloss": "O lord of the world"
+        },
+        {
+          "deva": "ध्रुवं",
+          "gloss": "immutable"
+        },
+        {
+          "deva": "वाचस्पतिं",
+          "gloss": "lord of speech"
+        },
+        {
+          "deva": "प्रभुम्",
+          "gloss": "master"
+        },
+        {
+          "deva": "१.५८",
+          "gloss": "1.58"
+        }
+      ]
+    },
+    {
+      "number": "1.59",
+      "translation": "the well-praised one, the irresistible, the lord of wealth, the giver of wealth, endowed with the power of great yoga, Pṛśnigarbha, Dhṛtārciṣ.",
+      "words": [
+        {
+          "deva": "सुब्रह्मण्यम्",
+          "gloss": "the well-praised one"
+        },
+        {
+          "deva": "अनाधृष्यं",
+          "gloss": "the irresistible"
+        },
+        {
+          "deva": "वसुषेणं",
+          "gloss": "the lord of wealth"
+        },
+        {
+          "deva": "वसुप्रदम्",
+          "gloss": "the giver of wealth"
+        },
+        {
+          "deva": "महायोगबलोपेतं",
+          "gloss": "endowed with the power of great yoga"
+        },
+        {
+          "deva": "पृश्निगर्भं",
+          "gloss": "Pṛśnigarbha"
+        },
+        {
+          "deva": "धृतार्चिषम्",
+          "gloss": "Dhṛtārciṣ"
+        },
+        {
+          "deva": "१.५९",
+          "gloss": "1.59"
+        }
+      ]
+    },
+    {
+      "number": "1.60",
+      "translation": "Vāsudeva, the great self, the lotus-eyed, the immutable, the teacher of gods and demons, the god, the pervader, the great lord of beings.",
+      "words": [
+        {
+          "deva": "वासुदेवं",
+          "gloss": "Vāsudeva"
+        },
+        {
+          "deva": "महात्मानं",
+          "gloss": "the great self"
+        },
+        {
+          "deva": "पुण्डरीकाक्षं",
+          "gloss": "the lotus-eyed"
+        },
+        {
+          "deva": "अच्युतम्",
+          "gloss": "the immutable"
+        },
+        {
+          "deva": "सुरासुरगुरुं",
+          "gloss": "the teacher of gods and demons"
+        },
+        {
+          "deva": "देवं",
+          "gloss": "the god"
+        },
+        {
+          "deva": "विभुं",
+          "gloss": "the pervader"
+        },
+        {
+          "deva": "भूतमहेश्वरम्",
+          "gloss": "the great lord of beings"
+        },
+        {
+          "deva": "१.६०",
+          "gloss": "1.60"
+        }
+      ]
+    },
+    {
+      "number": "1.61",
+      "translation": "the single-emanation one, the four-armed, the cause of the cause of the world. O blessed one, tell me the eternal dharmas of the four varṇas.",
+      "words": [
+        {
+          "deva": "एकव्यूहं",
+          "gloss": "the single-emanation one"
+        },
+        {
+          "deva": "चतुर्बाहुं",
+          "gloss": "the four-armed"
+        },
+        {
+          "deva": "जगत्कारणकारणम्",
+          "gloss": "the cause of the cause of the world"
+        },
+        {
+          "deva": "ब्रूहि",
+          "gloss": "tell"
+        },
+        {
+          "deva": "मे",
+          "gloss": "to me"
+        },
+        {
+          "deva": "भगवन्",
+          "gloss": "O blessed one"
+        },
+        {
+          "deva": "धर्मांश्",
+          "gloss": "dharmas"
+        },
+        {
+          "deva": "चातुर्वर्ण्यस्य",
+          "gloss": "of the four varṇas"
+        },
+        {
+          "deva": "शाश्वतान्",
+          "gloss": "eternal"
+        },
+        {
+          "deva": "१.६१",
+          "gloss": "1.61"
+        }
+      ]
+    },
+    {
+      "number": "1.62",
+      "translation": "Connected with the conduct of the āśramas, with their secrets, and with their summaries. Thus addressed, the lord of gods spoke to the Earth.",
+      "words": [
+        {
+          "deva": "आश्रमाचारसंयुक्तान्",
+          "gloss": "connected with the conduct of the āśramas"
+        },
+        {
+          "deva": "सरहस्यान्",
+          "gloss": "with their secrets"
+        },
+        {
+          "deva": "ससंग्रहान्",
+          "gloss": "with their summaries"
+        },
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "उक्तस्",
+          "gloss": "addressed"
+        },
+        {
+          "deva": "तु",
+          "gloss": "then"
+        },
+        {
+          "deva": "देवेशः",
+          "gloss": "the lord of gods"
+        },
+        {
+          "deva": "क्षोण्या",
+          "gloss": "by the Earth"
+        },
+        {
+          "deva": "क्षोणीम्",
+          "gloss": "to the Earth"
+        },
+        {
+          "deva": "अभाषत",
+          "gloss": "spoke"
+        },
+        {
+          "deva": "१.६२",
+          "gloss": "1.62"
+        }
+      ]
+    },
+    {
+      "number": "1.63",
+      "translation": "'Listen, O goddess Earth, to the eternal dharmas of the four varṇas, joined with the conduct of the āśramas, with their secrets and with their summaries.'",
+      "words": [
+        {
+          "deva": "शृणु",
+          "gloss": "listen"
+        },
+        {
+          "deva": "देवि",
+          "gloss": "O goddess"
+        },
+        {
+          "deva": "धरे",
+          "gloss": "O Earth"
+        },
+        {
+          "deva": "धर्मांश्",
+          "gloss": "dharmas"
+        },
+        {
+          "deva": "चातुर्वर्ण्यस्य",
+          "gloss": "of the four varṇas"
+        },
+        {
+          "deva": "शाश्वतान्",
+          "gloss": "eternal"
+        },
+        {
+          "deva": "आश्रमाचारसंयुक्तान्",
+          "gloss": "joined with the conduct of the āśramas"
+        },
+        {
+          "deva": "सरहस्यान्",
+          "gloss": "with their secrets"
+        },
+        {
+          "deva": "ससंग्रहान्",
+          "gloss": "with their summaries"
+        },
+        {
+          "deva": "१.६३",
+          "gloss": "1.63"
+        }
+      ]
+    },
+    {
+      "number": "1.64",
+      "translation": "Those good people who will sustain you—[I shall declare] their supreme [dharmas]. Be seated, O lovely-thighed one, on this golden, excellent seat.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "त्वां",
+          "gloss": "you"
+        },
+        {
+          "deva": "धारयिष्यन्ति",
+          "gloss": "will sustain"
+        },
+        {
+          "deva": "सन्तस्",
+          "gloss": "good people"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "परायणान्",
+          "gloss": "the supreme"
+        },
+        {
+          "deva": "निषण्णा",
+          "gloss": "seated"
+        },
+        {
+          "deva": "भव",
+          "gloss": "be"
+        },
+        {
+          "deva": "वामोरु",
+          "gloss": "O lovely-thighed one"
+        },
+        {
+          "deva": "काञ्चने",
+          "gloss": "golden"
+        },
+        {
+          "deva": "ऽस्मिन्",
+          "gloss": "this"
+        },
+        {
+          "deva": "वरासने",
+          "gloss": "excellent seat"
+        },
+        {
+          "deva": "१.६४",
+          "gloss": "1.64"
+        }
+      ]
+    },
+    {
+      "number": "1.65",
+      "translation": "'Being comfortably seated, attend to the dharmas as I recite them.' Then the Earth, comfortably seated, heard the Vaiṣṇava dharmas.",
+      "words": [
+        {
+          "deva": "सुखासीना",
+          "gloss": "comfortably seated"
+        },
+        {
+          "deva": "निबोध",
+          "gloss": "attend"
+        },
+        {
+          "deva": "त्वं",
+          "gloss": "you"
+        },
+        {
+          "deva": "धर्मान्",
+          "gloss": "dharmas"
+        },
+        {
+          "deva": "निगदतो",
+          "gloss": "as I recite"
+        },
+        {
+          "deva": "मम",
+          "gloss": "of me"
+        },
+        {
+          "deva": "शुश्रुवे",
+          "gloss": "she heard"
+        },
+        {
+          "deva": "वैष्णवान्",
+          "gloss": "Vaiṣṇava"
+        },
+        {
+          "deva": "धर्मान्",
+          "gloss": "dharmas"
+        },
+        {
+          "deva": "सुखासीना",
+          "gloss": "comfortably seated"
+        },
+        {
+          "deva": "धरा",
+          "gloss": "the Earth"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "१.६५",
+          "gloss": "1.65"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "1.2",
+      "reading": "कल्पाधिषु",
+      "note": "Irregular printed form for कल्पादिषु, 'at the beginnings of kalpas'; the translation and gloss are provisional."
+    },
+    {
+      "unit": "1.6",
+      "reading": "मन्त्रस्फिग्विकृतः",
+      "note": "The compound is obscure; 'the mantras his transformed haunches' is a provisional literal rendering."
+    },
+    {
+      "unit": "1.7",
+      "reading": "प्राग्वंषकायो",
+      "note": "Printed प्राग्वंष for expected प्राग्वंश, 'the prāgvaṃśa hut'; the gloss keeps the evident sense provisionally."
+    },
+    {
+      "unit": "1.16",
+      "reading": "सान्ङान्",
+      "note": "Irregular printed सान्ङान्, evidently for साङ्गान्, 'with their limbs/aṅgas'; the gloss is provisional."
+    },
+    {
+      "unit": "1.17",
+      "reading": "मेघेन्द्रचापशम्पाद्यान्",
+      "note": "शम्पा is a rare word for lightning; the relation of this compound to यज्ञान् ('sacrifices beginning with...') is uncertain, so the gloss is provisional."
+    },
+    {
+      "unit": "1.20",
+      "reading": "वहते",
+      "note": "Printed वहते (middle voice) where वहति might be expected; the sense 'bears' is clear from context but the form is irregular."
+    },
+    {
+      "unit": "1.38",
+      "reading": "फलावलीसमुद्भूतवनसंघम्",
+      "note": "The printed फलावली ('rows of fruits') may be corrupt (perhaps फेनावली, 'rows of foam'); the compound's sense is uncertain and the gloss is provisional."
+    },
+    {
+      "unit": "1.39",
+      "reading": "दडृशे",
+      "note": "Irregular printed form, evidently for ददृशे ('she saw'); the gloss retains the evident sense provisionally."
+    },
+    {
+      "unit": "1.42",
+      "reading": "[सवरत्न]",
+      "note": "Bracketed form in the source is unclear (perhaps an editorial insertion or a corruption of सर्वरत्न); the gloss is provisional."
+    },
+    {
+      "unit": "1.56",
+      "reading": "सप्तशीर्षाध्वरगुरो",
+      "note": "The sense of सप्तशीर्ष in this epithet is uncertain ('seven-headed' or 'seven-peaked'); the gloss is provisional."
+    }
+  ]
+}

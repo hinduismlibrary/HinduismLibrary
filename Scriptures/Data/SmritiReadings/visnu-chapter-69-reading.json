@@ -1,0 +1,373 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 69",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_69.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-069.txt",
+    "sha256": "935b52f29bac1adc0ef172b85cadd914e01387f7c4b1b844e320cbabfefd1da7",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 69; direct mūla p/lg elements with IDs ViS_69.1–ViS_69.17 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "69.1",
+      "translation": "He should not approach a woman on the eighth, fourteenth, or fifteenth lunar days.",
+      "words": [
+        {
+          "deva": "नाष्टमीचतुर्दशीपञ्चदशीषु",
+          "gloss": "on the eighth, fourteenth, and fifteenth (lunar days)"
+        },
+        {
+          "deva": "स्त्रियम्",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "उपेयात्",
+          "gloss": "one should approach"
+        },
+        {
+          "deva": "६९.१",
+          "gloss": "69.1"
+        }
+      ]
+    },
+    {
+      "number": "69.2",
+      "translation": "Nor after eating a śrāddha meal.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "a śrāddha meal"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "६९.२",
+          "gloss": "69.2"
+        }
+      ]
+    },
+    {
+      "number": "69.3",
+      "translation": "Nor after having given (a śrāddha).",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "६९.३",
+          "gloss": "69.3"
+        }
+      ]
+    },
+    {
+      "number": "69.4",
+      "translation": "Nor when invited to a śrāddha.",
+      "words": [
+        {
+          "deva": "नोपनिमन्त्रितः",
+          "gloss": "not invited"
+        },
+        {
+          "deva": "श्राद्धे",
+          "gloss": "to a śrāddha"
+        },
+        {
+          "deva": "६९.४",
+          "gloss": "69.4"
+        }
+      ]
+    },
+    {
+      "number": "69.5",
+      "translation": "Nor one under a vow.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "व्रती",
+          "gloss": "one under a vow (vratin)"
+        },
+        {
+          "deva": "६९.५",
+          "gloss": "69.5"
+        }
+      ]
+    },
+    {
+      "number": "69.6",
+      "translation": "Nor one consecrated (dīkṣita).",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दीक्षितः",
+          "gloss": "one consecrated/initiated (dīkṣita)"
+        },
+        {
+          "deva": "६९.६",
+          "gloss": "69.6"
+        }
+      ]
+    },
+    {
+      "number": "69.7",
+      "translation": "Nor in a temple, cremation ground, or empty house.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "देवायतनश्मशानशून्यालयेषु",
+          "gloss": "in temples, cremation grounds, or empty houses"
+        },
+        {
+          "deva": "६९.७",
+          "gloss": "69.7"
+        }
+      ]
+    },
+    {
+      "number": "69.8",
+      "translation": "Nor at the roots of trees.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वृक्षमूलेषु",
+          "gloss": "at the roots of trees"
+        },
+        {
+          "deva": "६९.८",
+          "gloss": "69.8"
+        }
+      ]
+    },
+    {
+      "number": "69.9",
+      "translation": "Nor by day.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "६९.९",
+          "gloss": "69.9"
+        }
+      ]
+    },
+    {
+      "number": "69.10",
+      "translation": "Nor at the two twilights.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संध्ययोः",
+          "gloss": "at the two twilights"
+        },
+        {
+          "deva": "६९.१०",
+          "gloss": "69.10"
+        }
+      ]
+    },
+    {
+      "number": "69.11",
+      "translation": "Nor an unclean woman.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मलिनाम्",
+          "gloss": "an unclean (woman)"
+        },
+        {
+          "deva": "६९.११",
+          "gloss": "69.11"
+        }
+      ]
+    },
+    {
+      "number": "69.12",
+      "translation": "Nor being unclean himself.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मलिनः",
+          "gloss": "an unclean (man/self)"
+        },
+        {
+          "deva": "६९.१२",
+          "gloss": "69.12"
+        }
+      ]
+    },
+    {
+      "number": "69.13",
+      "translation": "Nor a woman anointed with unguents.",
+      "words": [
+        {
+          "deva": "नाभ्यक्ताम्",
+          "gloss": "not an anointed (woman)"
+        },
+        {
+          "deva": "६९.१३",
+          "gloss": "69.13"
+        }
+      ]
+    },
+    {
+      "number": "69.14",
+      "translation": "Nor being anointed himself.",
+      "words": [
+        {
+          "deva": "नाभ्यक्तः",
+          "gloss": "not an anointed (man/self)"
+        },
+        {
+          "deva": "६९.१४",
+          "gloss": "69.14"
+        }
+      ]
+    },
+    {
+      "number": "69.15",
+      "translation": "Nor a woman afflicted with disease.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रोगार्ताम्",
+          "gloss": "one afflicted with disease (woman)"
+        },
+        {
+          "deva": "६९.१५",
+          "gloss": "69.15"
+        }
+      ]
+    },
+    {
+      "number": "69.16",
+      "translation": "Nor being afflicted with disease himself.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रोगार्तः",
+          "gloss": "one afflicted with disease (himself)"
+        },
+        {
+          "deva": "६९.१६",
+          "gloss": "69.16"
+        }
+      ]
+    },
+    {
+      "number": "69.17",
+      "translation": "One desirous of living long should not approach a woman deficient in limbs, nor one with superfluous limbs, nor one advanced in age, nor a pregnant woman.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हीनाङ्गीं",
+          "gloss": "one deficient in limbs (woman)"
+        },
+        {
+          "deva": "नाधिकाङ्गीं",
+          "gloss": "nor one with superfluous limbs"
+        },
+        {
+          "deva": "तथैव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वयो",
+          "gloss": "in age"
+        },
+        {
+          "deva": "ऽधिकाम्",
+          "gloss": "advanced / greater (woman)"
+        },
+        {
+          "deva": "नोपेयाद्",
+          "gloss": "one should not approach"
+        },
+        {
+          "deva": "गुर्विणीं",
+          "gloss": "pregnant"
+        },
+        {
+          "deva": "नारीं",
+          "gloss": "woman"
+        },
+        {
+          "deva": "दीर्घम्",
+          "gloss": "long"
+        },
+        {
+          "deva": "आयुर्",
+          "gloss": "life"
+        },
+        {
+          "deva": "जिजीविषुः",
+          "gloss": "desiring to live"
+        },
+        {
+          "deva": "६९.१७",
+          "gloss": "69.17"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

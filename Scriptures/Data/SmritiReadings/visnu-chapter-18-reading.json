@@ -1,0 +1,1639 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 18",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_18.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-018.txt",
+    "sha256": "0b52badfdfc1b846dd72342ad59c0a283f562f76b22bd46f000a463ca6dbb683",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 18; direct mūla p/lg elements with IDs ViS_18.1–ViS_18.44 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "18.1",
+      "translation": "If a brāhmaṇa has sons in the four varṇas, they should divide the ancestral inheritance into ten shares.",
+      "words": [
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "चतुर्षु",
+          "gloss": "in the four"
+        },
+        {
+          "deva": "वर्णेषु",
+          "gloss": "varṇas / classes"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "पुत्रा",
+          "gloss": "sons"
+        },
+        {
+          "deva": "भवेयुः",
+          "gloss": "should exist / have"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "पैतृकं",
+          "gloss": "ancestral / paternal"
+        },
+        {
+          "deva": "रिक्थं",
+          "gloss": "inheritance"
+        },
+        {
+          "deva": "दशधा",
+          "gloss": "into ten [parts]"
+        },
+        {
+          "deva": "विभजेयुः",
+          "gloss": "should divide"
+        },
+        {
+          "deva": "१८.१",
+          "gloss": "18.1"
+        }
+      ]
+    },
+    {
+      "number": "18.2",
+      "translation": "Among them, the son of a brāhmaṇī should take four shares.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "among them / there"
+        },
+        {
+          "deva": "ब्राह्मणीपुत्रश्",
+          "gloss": "the son of a brāhmaṇī (printed -ś)"
+        },
+        {
+          "deva": "चतुरो",
+          "gloss": "four (acc.)"
+        },
+        {
+          "deva": "ऽंशान्",
+          "gloss": "shares (with avagraha)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.२",
+          "gloss": "18.2"
+        }
+      ]
+    },
+    {
+      "number": "18.3",
+      "translation": "The son of a kṣatriya [woman], three [shares].",
+      "words": [
+        {
+          "deva": "क्षत्रियापुत्रस्",
+          "gloss": "the son of a kṣatriya [woman] (printed -s)"
+        },
+        {
+          "deva": "त्रीन्",
+          "gloss": "three (acc.)"
+        },
+        {
+          "deva": "१८.३",
+          "gloss": "18.3"
+        }
+      ]
+    },
+    {
+      "number": "18.4",
+      "translation": "The son of a vaiśya [woman], two shares.",
+      "words": [
+        {
+          "deva": "द्वाव्",
+          "gloss": "two (printed -v)"
+        },
+        {
+          "deva": "अंशौ",
+          "gloss": "shares (acc. dual)"
+        },
+        {
+          "deva": "वैश्यापुत्रः",
+          "gloss": "the son of a vaiśya [woman]"
+        },
+        {
+          "deva": "१८.४",
+          "gloss": "18.4"
+        }
+      ]
+    },
+    {
+      "number": "18.5",
+      "translation": "But the son of a śūdra [woman], one [share].",
+      "words": [
+        {
+          "deva": "शूद्रापुत्रस्",
+          "gloss": "the son of a śūdra [woman] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "एकम्",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "१८.५",
+          "gloss": "18.5"
+        }
+      ]
+    },
+    {
+      "number": "18.6",
+      "translation": "Now if a brāhmaṇa has three sons, excluding a śūdra [son], then they should divide that property into nine shares.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "शूद्रवर्जं",
+          "gloss": "excluding a śūdra [son]"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "पुत्रत्रयं",
+          "gloss": "three sons"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "should be / exist"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "तद्धनं",
+          "gloss": "that property"
+        },
+        {
+          "deva": "नवधा",
+          "gloss": "into nine [parts]"
+        },
+        {
+          "deva": "विभजेयुः",
+          "gloss": "should divide"
+        },
+        {
+          "deva": "१८.६",
+          "gloss": "18.6"
+        }
+      ]
+    },
+    {
+      "number": "18.7",
+      "translation": "They should take shares made into four, three, and two parts, in order of class.",
+      "words": [
+        {
+          "deva": "वर्नानुक्रमेण",
+          "gloss": "in order of class (printed वर्न- for varṇa-)"
+        },
+        {
+          "deva": "चतुस्त्रिद्विभागीकृतान्",
+          "gloss": "made into four, three, and two divisions"
+        },
+        {
+          "deva": "अंशान्",
+          "gloss": "shares"
+        },
+        {
+          "deva": "आदद्युः",
+          "gloss": "they should take"
+        },
+        {
+          "deva": "१८.७",
+          "gloss": "18.7"
+        }
+      ]
+    },
+    {
+      "number": "18.8",
+      "translation": "Excluding a vaiśya [son], they should take four, three, and one [shares] from [the estate] divided into eight parts.",
+      "words": [
+        {
+          "deva": "वैश्यवर्जम्",
+          "gloss": "excluding a vaiśya [son]"
+        },
+        {
+          "deva": "अष्टधा",
+          "gloss": "into eight [parts]"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "made / divided"
+        },
+        {
+          "deva": "चतुरस्",
+          "gloss": "four (acc., printed -s)"
+        },
+        {
+          "deva": "त्रीन्",
+          "gloss": "three (acc.)"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "चादद्युः",
+          "gloss": "and they should take (ca + ādadhyuḥ)"
+        },
+        {
+          "deva": "१८.८",
+          "gloss": "18.8"
+        }
+      ]
+    },
+    {
+      "number": "18.9",
+      "translation": "Excluding a kṣatriya [son], [they should take] four, two, and one [shares] out of the [estate] divided into seven parts.",
+      "words": [
+        {
+          "deva": "क्षत्रियवर्जम्",
+          "gloss": "excluding a kṣatriya [son]"
+        },
+        {
+          "deva": "सप्तधा",
+          "gloss": "into seven [parts]"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "made / divided"
+        },
+        {
+          "deva": "चतुरो",
+          "gloss": "four (acc.)"
+        },
+        {
+          "deva": "द्वाव्",
+          "gloss": "two (printed -v)"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१८.९",
+          "gloss": "18.9"
+        }
+      ]
+    },
+    {
+      "number": "18.10",
+      "translation": "Excluding a brāhmaṇa [son], [they should take] three, two, and one [shares] out of the [estate] divided into six parts.",
+      "words": [
+        {
+          "deva": "ब्राह्मणवर्जं",
+          "gloss": "excluding a brāhmaṇa [son]"
+        },
+        {
+          "deva": "षड्धा",
+          "gloss": "into six [parts]"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "made / divided"
+        },
+        {
+          "deva": "त्रीन्",
+          "gloss": "three (acc.)"
+        },
+        {
+          "deva": "द्वाव्",
+          "gloss": "two (printed -v)"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१८.१०",
+          "gloss": "18.10"
+        }
+      ]
+    },
+    {
+      "number": "18.11",
+      "translation": "For a kṣatriya, this same division applies in the case of sons by a kṣatriyā, a vaiśyā, and a śūdrā.",
+      "words": [
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "क्षत्रियावैश्याशूद्रापुत्रेष्व्",
+          "gloss": "among sons by kṣatriyā, vaiśyā, and śūdrā [women] (printed -ṣv)"
+        },
+        {
+          "deva": "अयम्",
+          "gloss": "this"
+        },
+        {
+          "deva": "एव",
+          "gloss": "same / indeed"
+        },
+        {
+          "deva": "विभागः",
+          "gloss": "division"
+        },
+        {
+          "deva": "१८.११",
+          "gloss": "18.11"
+        }
+      ]
+    },
+    {
+      "number": "18.12",
+      "translation": "Now if a brāhmaṇa has two sons by a brāhmaṇī and a kṣatriyā, then from the property divided into seven parts the brāhmaṇa [son] should take four shares.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "ब्राह्मणक्षत्रियौ",
+          "gloss": "the brāhmaṇī and kṣatriya [sons]"
+        },
+        {
+          "deva": "पुत्रौ",
+          "gloss": "two sons"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "might be (dual)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "सप्तधा",
+          "gloss": "into seven [parts]"
+        },
+        {
+          "deva": "कृताद्",
+          "gloss": "from the made / divided (printed -d)"
+        },
+        {
+          "deva": "धनाद्",
+          "gloss": "from the property (printed -d)"
+        },
+        {
+          "deva": "ब्राह्मणश्",
+          "gloss": "the brāhmaṇa [son] (printed -ś)"
+        },
+        {
+          "deva": "चतुरो",
+          "gloss": "four (acc.)"
+        },
+        {
+          "deva": "ऽंशान्",
+          "gloss": "shares (with avagraha)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.१२",
+          "gloss": "18.12"
+        }
+      ]
+    },
+    {
+      "number": "18.13",
+      "translation": "Three, the kṣatriya [son].",
+      "words": [
+        {
+          "deva": "त्रीन्",
+          "gloss": "three (acc.)"
+        },
+        {
+          "deva": "राजन्यः",
+          "gloss": "the royal / kṣatriya [son]"
+        },
+        {
+          "deva": "१८.१३",
+          "gloss": "18.13"
+        }
+      ]
+    },
+    {
+      "number": "18.14",
+      "translation": "Now if a brāhmaṇa has [sons] by a brāhmaṇī and a vaiśyā, then of the [estate] divided into six parts the brāhmaṇa [son] should take four shares.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "ब्राह्मणवैश्यौ",
+          "gloss": "the brāhmaṇī and vaiśya [sons]"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "षड्धा",
+          "gloss": "into six [parts]"
+        },
+        {
+          "deva": "विभक्तस्य",
+          "gloss": "of the divided"
+        },
+        {
+          "deva": "चतुरो",
+          "gloss": "four (acc.)"
+        },
+        {
+          "deva": "ऽंशान्",
+          "gloss": "shares (with avagraha)"
+        },
+        {
+          "deva": "ब्राह्मणस्",
+          "gloss": "the brāhmaṇa [son] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.१४",
+          "gloss": "18.14"
+        }
+      ]
+    },
+    {
+      "number": "18.15",
+      "translation": "Two shares, the vaiśya [son].",
+      "words": [
+        {
+          "deva": "द्वाव्",
+          "gloss": "two (printed -v)"
+        },
+        {
+          "deva": "अंशौ",
+          "gloss": "shares (acc. dual)"
+        },
+        {
+          "deva": "वैश्यः",
+          "gloss": "the vaiśya [son]"
+        },
+        {
+          "deva": "१८.१५",
+          "gloss": "18.15"
+        }
+      ]
+    },
+    {
+      "number": "18.16",
+      "translation": "Now if a brāhmaṇa has two sons by a brāhmaṇī and a śūdrā, then they should divide that property into five parts.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "ब्राह्मणशूद्रौ",
+          "gloss": "the brāhmaṇī and śūdra [sons]"
+        },
+        {
+          "deva": "पुत्रौ",
+          "gloss": "two sons"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "might be (dual)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "तद्धनम्",
+          "gloss": "that property"
+        },
+        {
+          "deva": "पञ्चधा",
+          "gloss": "into five [parts]"
+        },
+        {
+          "deva": "विभजेयाताम्",
+          "gloss": "they two should divide"
+        },
+        {
+          "deva": "१८.१६",
+          "gloss": "18.16"
+        }
+      ]
+    },
+    {
+      "number": "18.17",
+      "translation": "Four shares the brāhmaṇa [son], however, should take.",
+      "words": [
+        {
+          "deva": "चतुरो",
+          "gloss": "four (acc.)"
+        },
+        {
+          "deva": "ऽंशान्",
+          "gloss": "shares (with avagraha)"
+        },
+        {
+          "deva": "ब्राह्मणस्",
+          "gloss": "the brāhmaṇa [son] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.१७",
+          "gloss": "18.17"
+        }
+      ]
+    },
+    {
+      "number": "18.18",
+      "translation": "One, the śūdra [son].",
+      "words": [
+        {
+          "deva": "एकं",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "शूद्रः",
+          "gloss": "the śūdra [son]"
+        },
+        {
+          "deva": "१८.१८",
+          "gloss": "18.18"
+        }
+      ]
+    },
+    {
+      "number": "18.19",
+      "translation": "Now if a brāhmaṇa or a kṣatriya has two sons by a kṣatriyā and a vaiśyā, then they should divide that property into five parts.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "क्षत्रियवैश्यौ",
+          "gloss": "the kṣatriya and vaiśya [sons]"
+        },
+        {
+          "deva": "पुत्रौ",
+          "gloss": "two sons"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "might be (dual)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "तद्धनं",
+          "gloss": "that property"
+        },
+        {
+          "deva": "पञ्चधा",
+          "gloss": "into five [parts]"
+        },
+        {
+          "deva": "विभजेयाताम्",
+          "gloss": "they two should divide"
+        },
+        {
+          "deva": "१८.१९",
+          "gloss": "18.19"
+        }
+      ]
+    },
+    {
+      "number": "18.20",
+      "translation": "Three shares the kṣatriya [son], however, should take.",
+      "words": [
+        {
+          "deva": "त्रीन्",
+          "gloss": "three (acc.)"
+        },
+        {
+          "deva": "अंशान्",
+          "gloss": "shares"
+        },
+        {
+          "deva": "क्षत्रियस्",
+          "gloss": "the kṣatriya [son] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.२०",
+          "gloss": "18.20"
+        }
+      ]
+    },
+    {
+      "number": "18.21",
+      "translation": "Two shares, the vaiśya [son].",
+      "words": [
+        {
+          "deva": "द्वाव्",
+          "gloss": "two (printed -v)"
+        },
+        {
+          "deva": "अंशौ",
+          "gloss": "shares (acc. dual)"
+        },
+        {
+          "deva": "वैश्यः",
+          "gloss": "the vaiśya [son]"
+        },
+        {
+          "deva": "१८.२१",
+          "gloss": "18.21"
+        }
+      ]
+    },
+    {
+      "number": "18.22",
+      "translation": "Now if a brāhmaṇa or a kṣatriya has two sons by a kṣatriyā and a śūdrā, then they should divide that property into four parts.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "क्षत्रियशूद्रौ",
+          "gloss": "the kṣatriya and śūdra [sons]"
+        },
+        {
+          "deva": "पुत्रौ",
+          "gloss": "two sons"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "might be (dual)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "तद्धनं",
+          "gloss": "that property"
+        },
+        {
+          "deva": "चतुर्धा",
+          "gloss": "into four [parts]"
+        },
+        {
+          "deva": "विभजेयाताम्",
+          "gloss": "they two should divide"
+        },
+        {
+          "deva": "१८.२२",
+          "gloss": "18.22"
+        }
+      ]
+    },
+    {
+      "number": "18.23",
+      "translation": "Three shares the kṣatriya [son], however, should take.",
+      "words": [
+        {
+          "deva": "त्रीन्",
+          "gloss": "three (acc.)"
+        },
+        {
+          "deva": "अंशान्",
+          "gloss": "shares"
+        },
+        {
+          "deva": "क्षत्रियस्",
+          "gloss": "the kṣatriya [son] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.२३",
+          "gloss": "18.23"
+        }
+      ]
+    },
+    {
+      "number": "18.24",
+      "translation": "One, the śūdra [son].",
+      "words": [
+        {
+          "deva": "एकं",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "शूद्रः",
+          "gloss": "the śūdra [son]"
+        },
+        {
+          "deva": "१८.२४",
+          "gloss": "18.24"
+        }
+      ]
+    },
+    {
+      "number": "18.25",
+      "translation": "Now if a brāhmaṇa, a kṣatriya, or a vaiśya has two sons by a vaiśyā and a śūdrā, then they should divide that property into three parts.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "of a vaiśya"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "वैश्यशूद्रौ",
+          "gloss": "the vaiśya and śūdra [sons]"
+        },
+        {
+          "deva": "पुत्रौ",
+          "gloss": "two sons"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "might be (dual)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "तद्धनं",
+          "gloss": "that property"
+        },
+        {
+          "deva": "त्रिधा",
+          "gloss": "into three [parts]"
+        },
+        {
+          "deva": "विभजेयाताम्",
+          "gloss": "they two should divide"
+        },
+        {
+          "deva": "१८.२५",
+          "gloss": "18.25"
+        }
+      ]
+    },
+    {
+      "number": "18.26",
+      "translation": "Two shares the vaiśya [son], however, should take.",
+      "words": [
+        {
+          "deva": "द्वाव्",
+          "gloss": "two (printed -v)"
+        },
+        {
+          "deva": "अंशौ",
+          "gloss": "shares (acc. dual)"
+        },
+        {
+          "deva": "वैश्यस्",
+          "gloss": "the vaiśya [son] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.२६",
+          "gloss": "18.26"
+        }
+      ]
+    },
+    {
+      "number": "18.27",
+      "translation": "One, the śūdra [son].",
+      "words": [
+        {
+          "deva": "एकं",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "शूद्रः",
+          "gloss": "the śūdra [son]"
+        },
+        {
+          "deva": "१८.२७",
+          "gloss": "18.27"
+        }
+      ]
+    },
+    {
+      "number": "18.28",
+      "translation": "Now the single sons of a brāhmaṇa—by a brāhmaṇī, a kṣatriyā, or a vaiśyā—take all.",
+      "words": [
+        {
+          "deva": "अथैकपुत्रा",
+          "gloss": "now, the single sons (atha + ekaputrāḥ)"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "ब्राह्मणक्षत्रियवैश्याः",
+          "gloss": "the brāhmaṇa, kṣatriya, and vaiśya [sons]"
+        },
+        {
+          "deva": "सर्वहराः",
+          "gloss": "takers of all"
+        },
+        {
+          "deva": "१८.२८",
+          "gloss": "18.28"
+        }
+      ]
+    },
+    {
+      "number": "18.29",
+      "translation": "Of a kṣatriya, [the sons] by a kṣatriyā and a vaiśyā.",
+      "words": [
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "राजन्यवैश्यौ",
+          "gloss": "the royal and vaiśya [sons]"
+        },
+        {
+          "deva": "१८.२९",
+          "gloss": "18.29"
+        }
+      ]
+    },
+    {
+      "number": "18.30",
+      "translation": "Of a vaiśya, the vaiśya [son].",
+      "words": [
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "of a vaiśya"
+        },
+        {
+          "deva": "वैश्यः",
+          "gloss": "the vaiśya [son]"
+        },
+        {
+          "deva": "१८.३०",
+          "gloss": "18.30"
+        }
+      ]
+    },
+    {
+      "number": "18.31",
+      "translation": "A śūdra [son] of a śūdra.",
+      "words": [
+        {
+          "deva": "शूद्रः",
+          "gloss": "the śūdra [son]"
+        },
+        {
+          "deva": "शूद्रस्य",
+          "gloss": "of a śūdra"
+        },
+        {
+          "deva": "१८.३१",
+          "gloss": "18.31"
+        }
+      ]
+    },
+    {
+      "number": "18.32",
+      "translation": "But for the twice-born, a single śūdra son is a taker of half.",
+      "words": [
+        {
+          "deva": "द्विजातीनां",
+          "gloss": "of the twice-born"
+        },
+        {
+          "deva": "शूद्रस्",
+          "gloss": "a śūdra [son] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "एकः",
+          "gloss": "single / one"
+        },
+        {
+          "deva": "पुत्रो",
+          "gloss": "son (printed -o for -ḥ)"
+        },
+        {
+          "deva": "ऽर्धहरः",
+          "gloss": "half-taker (with avagraha)"
+        },
+        {
+          "deva": "१८.३२",
+          "gloss": "18.32"
+        }
+      ]
+    },
+    {
+      "number": "18.33",
+      "translation": "Whatever is the fate of the inheritance of a sonless man, that [fate] applies here to the second half.",
+      "words": [
+        {
+          "deva": "अपुत्ररिक्थस्य",
+          "gloss": "of the estate of a sonless man"
+        },
+        {
+          "deva": "या",
+          "gloss": "whatever (f. nom.)"
+        },
+        {
+          "deva": "गतिः",
+          "gloss": "destination / fate"
+        },
+        {
+          "deva": "सात्रार्धस्य",
+          "gloss": "that here of the half (sā + atra + ardhasya) (uncertain)"
+        },
+        {
+          "deva": "द्वितीयस्य",
+          "gloss": "of the second"
+        },
+        {
+          "deva": "१८.३३",
+          "gloss": "18.33"
+        }
+      ]
+    },
+    {
+      "number": "18.34",
+      "translation": "The mothers are share-takers in accordance with the shares of their sons.",
+      "words": [
+        {
+          "deva": "मातरः",
+          "gloss": "mothers"
+        },
+        {
+          "deva": "पुत्रभागानुसारेण",
+          "gloss": "in accordance with the sons' shares"
+        },
+        {
+          "deva": "भागापहारिण्यः",
+          "gloss": "takers of shares"
+        },
+        {
+          "deva": "१८.३४",
+          "gloss": "18.34"
+        }
+      ]
+    },
+    {
+      "number": "18.35",
+      "translation": "And unmarried daughters [likewise take shares].",
+      "words": [
+        {
+          "deva": "अनूढाश्",
+          "gloss": "unmarried (printed -ś)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दुहितरः",
+          "gloss": "daughters"
+        },
+        {
+          "deva": "१८.३५",
+          "gloss": "18.35"
+        }
+      ]
+    },
+    {
+      "number": "18.36",
+      "translation": "Sons of the same varṇa should take equal shares.",
+      "words": [
+        {
+          "deva": "समानवर्णाः",
+          "gloss": "of the same varṇa"
+        },
+        {
+          "deva": "पुत्राः",
+          "gloss": "sons"
+        },
+        {
+          "deva": "समान्",
+          "gloss": "equal"
+        },
+        {
+          "deva": "अंशान्",
+          "gloss": "shares"
+        },
+        {
+          "deva": "आदद्युः",
+          "gloss": "should take"
+        },
+        {
+          "deva": "१८.३६",
+          "gloss": "18.36"
+        }
+      ]
+    },
+    {
+      "number": "18.37",
+      "translation": "They should give the eldest the best preferential share.",
+      "words": [
+        {
+          "deva": "ज्येष्ठाय",
+          "gloss": "to the eldest"
+        },
+        {
+          "deva": "श्रेष्ठम्",
+          "gloss": "best / superior"
+        },
+        {
+          "deva": "उद्धारं",
+          "gloss": "preferential share (uddhāra)"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "they should give"
+        },
+        {
+          "deva": "१८.३७",
+          "gloss": "18.37"
+        }
+      ]
+    },
+    {
+      "number": "18.38",
+      "translation": "If there are two sons of a brāhmaṇī and one son of a śūdrā, then of the property divided into nine parts the two brāhmaṇī-sons should take eight shares [and] the śūdra son one.",
+      "words": [
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "द्वौ",
+          "gloss": "two"
+        },
+        {
+          "deva": "ब्राह्मणीपुत्रौ",
+          "gloss": "sons of a brāhmaṇī"
+        },
+        {
+          "deva": "स्याताम्",
+          "gloss": "might be (dual)"
+        },
+        {
+          "deva": "एकः",
+          "gloss": "one"
+        },
+        {
+          "deva": "शूद्रापुत्रः",
+          "gloss": "son of a śūdrā"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "नवधा",
+          "gloss": "into nine [parts]"
+        },
+        {
+          "deva": "विभक्तस्यार्थस्य",
+          "gloss": "of the divided property (vibhaktasya + arthasya)"
+        },
+        {
+          "deva": "ब्राह्मणीपुत्राव्",
+          "gloss": "the two brāhmaṇī-sons (printed -v)"
+        },
+        {
+          "deva": "अष्टौ",
+          "gloss": "eight"
+        },
+        {
+          "deva": "भागान्",
+          "gloss": "shares"
+        },
+        {
+          "deva": "आदद्याताम्",
+          "gloss": "they two should take"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one (acc.)"
+        },
+        {
+          "deva": "शूद्रापुत्रः",
+          "gloss": "the śūdra son"
+        },
+        {
+          "deva": "१८.३८",
+          "gloss": "18.38"
+        }
+      ]
+    },
+    {
+      "number": "18.39",
+      "translation": "Now if both are śūdra sons and there is one son of a brāhmaṇī, then of the property divided into six parts the brāhmaṇa [son] should take four shares [and] the two śūdra sons two shares.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "शूद्रापुत्राव्",
+          "gloss": "the two śūdra sons (printed -v)"
+        },
+        {
+          "deva": "उभौ",
+          "gloss": "both"
+        },
+        {
+          "deva": "स्याताम्",
+          "gloss": "might be (dual)"
+        },
+        {
+          "deva": "एको",
+          "gloss": "one (printed -o)"
+        },
+        {
+          "deva": "ब्राह्मणीपुत्रः",
+          "gloss": "son of a brāhmaṇī"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "षड्धा",
+          "gloss": "into six [parts]"
+        },
+        {
+          "deva": "विभक्तस्यार्थस्य",
+          "gloss": "of the divided property"
+        },
+        {
+          "deva": "चतुरो",
+          "gloss": "four (acc.)"
+        },
+        {
+          "deva": "ऽंशान्",
+          "gloss": "shares (with avagraha)"
+        },
+        {
+          "deva": "ब्राह्मणस्",
+          "gloss": "the brāhmaṇa [son] (printed -s)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed -tv)"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "should take"
+        },
+        {
+          "deva": "द्वाव्",
+          "gloss": "two (printed -v)"
+        },
+        {
+          "deva": "अंशौ",
+          "gloss": "shares (acc. dual)"
+        },
+        {
+          "deva": "शूद्रापुत्रौ",
+          "gloss": "the two śūdra sons"
+        },
+        {
+          "deva": "१८.३९",
+          "gloss": "18.39"
+        }
+      ]
+    },
+    {
+      "number": "18.40",
+      "translation": "By this method the allocation of shares applies elsewhere too.",
+      "words": [
+        {
+          "deva": "अनेन",
+          "gloss": "by this"
+        },
+        {
+          "deva": "क्रमेणान्यत्राप्य्",
+          "gloss": "by method; elsewhere too (fused krameṇa + anyatra + api)"
+        },
+        {
+          "deva": "अंशकल्पना",
+          "gloss": "the allocation of shares"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "takes place / is"
+        },
+        {
+          "deva": "१८.४०",
+          "gloss": "18.40"
+        }
+      ]
+    },
+    {
+      "number": "18.41",
+      "translation": "Those who have divided [the estate] and live together should, if [they wish], divide again; in that case the division should be equal; seniority does not exist there.",
+      "words": [
+        {
+          "deva": "विभक्ताः",
+          "gloss": "having divided / those who have divided"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "जीवन्तो",
+          "gloss": "living (printed -o for -aḥ)"
+        },
+        {
+          "deva": "विभजेरन्",
+          "gloss": "they should divide"
+        },
+        {
+          "deva": "पुनर्",
+          "gloss": "again (printed -r)"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "समस्",
+          "gloss": "equal (printed -s)"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there / in that case"
+        },
+        {
+          "deva": "विभागः",
+          "gloss": "division"
+        },
+        {
+          "deva": "स्याज्",
+          "gloss": "should be (printed -j)"
+        },
+        {
+          "deva": "ज्यैष्ठ्यं",
+          "gloss": "seniority"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists / applies"
+        },
+        {
+          "deva": "१८.४१",
+          "gloss": "18.41"
+        }
+      ]
+    },
+    {
+      "number": "18.42",
+      "translation": "Whatever he earns by labor without diminishing the paternal property—that obtained by his own effort he is not obliged to give if unwilling.",
+      "words": [
+        {
+          "deva": "अनुपघ्नन्",
+          "gloss": "not diminishing / not harming"
+        },
+        {
+          "deva": "पितृद्रव्यं",
+          "gloss": "the paternal property"
+        },
+        {
+          "deva": "श्रमेण",
+          "gloss": "by labor / exertion"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "उपार्जयेत्",
+          "gloss": "he earns / would acquire"
+        },
+        {
+          "deva": "स्वयम्",
+          "gloss": "himself"
+        },
+        {
+          "deva": "ईहितलब्धं",
+          "gloss": "obtained by effort"
+        },
+        {
+          "deva": "तन्",
+          "gloss": "that (printed -n)"
+        },
+        {
+          "deva": "नाकामो",
+          "gloss": "if unwilling (printed nākāmaḥ) (uncertain)"
+        },
+        {
+          "deva": "दातुम्",
+          "gloss": "to give"
+        },
+        {
+          "deva": "अर्हति",
+          "gloss": "is obliged / ought"
+        },
+        {
+          "deva": "१८.४२",
+          "gloss": "18.42"
+        }
+      ]
+    },
+    {
+      "number": "18.43",
+      "translation": "But when he obtains ancestral property that had not [previously] come to him, he should not, if unwilling, share that with his sons—[it is] self-acquired.",
+      "words": [
+        {
+          "deva": "पैतृकं",
+          "gloss": "ancestral / paternal"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "द्रव्यम्",
+          "gloss": "property"
+        },
+        {
+          "deva": "अनवाप्तं",
+          "gloss": "not obtained before"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever / which"
+        },
+        {
+          "deva": "आप्नुयात्",
+          "gloss": "he obtains / would obtain"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that (printed -t)"
+        },
+        {
+          "deva": "पुत्रैर्",
+          "gloss": "with sons (printed -r)"
+        },
+        {
+          "deva": "भजेत्",
+          "gloss": "should share / divide"
+        },
+        {
+          "deva": "सार्धम्",
+          "gloss": "together with"
+        },
+        {
+          "deva": "अकामः",
+          "gloss": "if unwilling"
+        },
+        {
+          "deva": "स्वयम्",
+          "gloss": "himself"
+        },
+        {
+          "deva": "अर्जितम्",
+          "gloss": "acquired / self-acquired"
+        },
+        {
+          "deva": "१८.४३",
+          "gloss": "18.43"
+        }
+      ]
+    },
+    {
+      "number": "18.44",
+      "translation": "Clothing, vessels, ornaments, prepared food, water, women, means of support, and maintenance are not to be divided; and neither is a book.",
+      "words": [
+        {
+          "deva": "वस्त्रं",
+          "gloss": "clothing"
+        },
+        {
+          "deva": "पत्रम्",
+          "gloss": "vessels / utensils"
+        },
+        {
+          "deva": "अलंकारः",
+          "gloss": "ornaments"
+        },
+        {
+          "deva": "कृतान्नम्",
+          "gloss": "prepared food"
+        },
+        {
+          "deva": "उदकं",
+          "gloss": "water"
+        },
+        {
+          "deva": "स्त्रियः",
+          "gloss": "women"
+        },
+        {
+          "deva": "योगक्षेमं",
+          "gloss": "means of support / welfare"
+        },
+        {
+          "deva": "प्रचारश्",
+          "gloss": "maintenance / daily expenditure (printed -ś)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विभाज्यं",
+          "gloss": "to be divided"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुस्तकम्",
+          "gloss": "book / manuscript"
+        },
+        {
+          "deva": "१८.४४",
+          "gloss": "18.44"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "18.7",
+      "reading": "वर्नानुक्रमेण",
+      "note": "Printed वर्न- for expected वर्ण- (varṇa); the irregular spelling is retained and glossed 'in order of class'."
+    },
+    {
+      "unit": "18.33",
+      "reading": "सात्रार्धस्य द्वितीयस्य",
+      "note": "The printed sandhi is read as सा अत्र अर्धस्य द्वितीयस्य ('that here [applies] to the second half'); the elliptical construction and the referent of the 'second half' (presumably the half remaining after the Śūdra son's share) are uncertain."
+    },
+    {
+      "unit": "18.42",
+      "reading": "नाकामो",
+      "note": "Printed नाकामो is literally na + akāmaḥ ('not unwilling'); it is construed contextually with the negation of obligation ('he is not obliged to give if unwilling'), as in the parallel Manu 9.208."
+    }
+  ]
+}

@@ -1,0 +1,1615 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 28",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_28.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-028.txt",
+    "sha256": "233a8b053d68393342cab054d09160e570c79fbb16df65ec788724f4fc72841b",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 28; direct mūla p/lg elements with IDs ViS_28.1–ViS_28.53 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "28.1",
+      "translation": "Next, the brahmacārin's residence in the teacher's household.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "next (atha)"
+        },
+        {
+          "deva": "ब्रह्मचरिणां",
+          "gloss": "of the brahmacārins (students)"
+        },
+        {
+          "deva": "गुरुकुलवासः",
+          "gloss": "residence in the teacher's household (gurukula)"
+        },
+        {
+          "deva": "२८.१",
+          "gloss": "28.1"
+        }
+      ]
+    },
+    {
+      "number": "28.2",
+      "translation": "Worship at the two twilights.",
+      "words": [
+        {
+          "deva": "संध्याद्वयोपासनम्",
+          "gloss": "attendance/worship at the two twilights (saṃdhyā)"
+        },
+        {
+          "deva": "२८.२",
+          "gloss": "28.2"
+        }
+      ]
+    },
+    {
+      "number": "28.3",
+      "translation": "He should repeat the twilight prayer standing at the first twilight and seated at the second.",
+      "words": [
+        {
+          "deva": "पूर्वां",
+          "gloss": "the eastern (first)"
+        },
+        {
+          "deva": "संध्यां",
+          "gloss": "twilight (saṃdhyā)"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should repeat (japa)"
+        },
+        {
+          "deva": "तिष्ठन्",
+          "gloss": "standing"
+        },
+        {
+          "deva": "पश्चिमाम्",
+          "gloss": "the western (second)"
+        },
+        {
+          "deva": "आसीनः",
+          "gloss": "seated"
+        },
+        {
+          "deva": "२८.३",
+          "gloss": "28.3"
+        }
+      ]
+    },
+    {
+      "number": "28.4",
+      "translation": "Bathing and the performance of the fire rite at both times.",
+      "words": [
+        {
+          "deva": "कालद्वयम्",
+          "gloss": "the two times"
+        },
+        {
+          "deva": "अभिषेकाग्निकर्मकरणम्",
+          "gloss": "bathing and performance of the fire rite"
+        },
+        {
+          "deva": "२८.४",
+          "gloss": "28.4"
+        }
+      ]
+    },
+    {
+      "number": "28.5",
+      "translation": "Immersing himself in water like a staff (straight down).",
+      "words": [
+        {
+          "deva": "अप्सु",
+          "gloss": "in water"
+        },
+        {
+          "deva": "दण्डवन्",
+          "gloss": "like a staff (daṇḍavat)"
+        },
+        {
+          "deva": "मज्जनम्",
+          "gloss": "immersion (majjana)"
+        },
+        {
+          "deva": "२८.५",
+          "gloss": "28.5"
+        }
+      ]
+    },
+    {
+      "number": "28.6",
+      "translation": "Study upon being called (by the teacher).",
+      "words": [
+        {
+          "deva": "आहूताध्ययनम्",
+          "gloss": "study upon being called (to recite)"
+        },
+        {
+          "deva": "२८.६",
+          "gloss": "28.6"
+        }
+      ]
+    },
+    {
+      "number": "28.7",
+      "translation": "Doing what is dear and beneficial to the teacher.",
+      "words": [
+        {
+          "deva": "गुरोः",
+          "gloss": "of the teacher"
+        },
+        {
+          "deva": "प्रियहिताचरणम्",
+          "gloss": "practice of what is dear and beneficial"
+        },
+        {
+          "deva": "२८.७",
+          "gloss": "28.7"
+        }
+      ]
+    },
+    {
+      "number": "28.8",
+      "translation": "Wearing the girdle, staff, antelope-skin, and sacred cord.",
+      "words": [
+        {
+          "deva": "मेखलादण्डाजिनोपवीतधारणम्",
+          "gloss": "wearing the girdle (mekhalā), staff (daṇḍa), antelope-skin (ajina), and sacred cord (upavīta)"
+        },
+        {
+          "deva": "२८.८",
+          "gloss": "28.8"
+        }
+      ]
+    },
+    {
+      "number": "28.9",
+      "translation": "Begging alms from virtuous persons, excluding the teacher's household.",
+      "words": [
+        {
+          "deva": "गुरुकुलवर्जं",
+          "gloss": "excluding the teacher's household"
+        },
+        {
+          "deva": "गुणवत्सु",
+          "gloss": "among those endowed with virtue"
+        },
+        {
+          "deva": "भैक्ष्यचरणम्",
+          "gloss": "practice of begging alms"
+        },
+        {
+          "deva": "२८.९",
+          "gloss": "28.9"
+        }
+      ]
+    },
+    {
+      "number": "28.10",
+      "translation": "Consuming the begged food after the teacher's permission.",
+      "words": [
+        {
+          "deva": "गुर्वनुज्ञातं",
+          "gloss": "permitted by the teacher"
+        },
+        {
+          "deva": "भैक्ष्याभ्यवहरणम्",
+          "gloss": "consuming the alms-food"
+        },
+        {
+          "deva": "२८.१०",
+          "gloss": "28.10"
+        }
+      ]
+    },
+    {
+      "number": "28.11",
+      "translation": "Avoiding food offered at a śrāddha, salt, sour food, stale food, dancing, singing, women, honey, meat, ointment, leftovers, injury to living beings, and indecent speech.",
+      "words": [
+        {
+          "deva": "श्राद्धकृतलवणशुक्तपर्युषितनृत्यगीतस्त्रीमधुमांसाञ्जनोच्छिष्टप्राणिहिंसाश्लीलपरिवर्जनम्",
+          "gloss": "avoidance of food offered at a śrāddha, salt, sour food, stale food, dancing, singing, women, honey, meat, ointment, leftovers, injury to living beings, and indecent speech"
+        },
+        {
+          "deva": "२८.११",
+          "gloss": "28.11"
+        }
+      ]
+    },
+    {
+      "number": "28.12",
+      "translation": "Lying down on a low bed (on the ground).",
+      "words": [
+        {
+          "deva": "अधः",
+          "gloss": "low (on the ground)"
+        },
+        {
+          "deva": "शय्या",
+          "gloss": "bed / lying down"
+        },
+        {
+          "deva": "२८.१२",
+          "gloss": "28.12"
+        }
+      ]
+    },
+    {
+      "number": "28.13",
+      "translation": "Rising before the teacher and lying down after him.",
+      "words": [
+        {
+          "deva": "गुरोः",
+          "gloss": "of the teacher (than the teacher)"
+        },
+        {
+          "deva": "पूर्वोत्थानं",
+          "gloss": "rising earlier"
+        },
+        {
+          "deva": "चरमं",
+          "gloss": "last (later)"
+        },
+        {
+          "deva": "संवेशनम्",
+          "gloss": "lying down"
+        },
+        {
+          "deva": "२८.१३",
+          "gloss": "28.13"
+        }
+      ]
+    },
+    {
+      "number": "28.14",
+      "translation": "Having performed the twilight worship, he should salute the teacher.",
+      "words": [
+        {
+          "deva": "कृतसंध्योपासनश्",
+          "gloss": "having performed twilight worship"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गुर्वभिवादनं",
+          "gloss": "salutation of the teacher"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "२८.१४",
+          "gloss": "28.14"
+        }
+      ]
+    },
+    {
+      "number": "28.15",
+      "translation": "And he should touch his feet with crossed hands.",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "his"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "व्यत्यस्तकरः",
+          "gloss": "with hands crossed/reversed"
+        },
+        {
+          "deva": "पादाव्",
+          "gloss": "the two feet"
+        },
+        {
+          "deva": "उपस्पृशेत्",
+          "gloss": "he should touch"
+        },
+        {
+          "deva": "२८.१५",
+          "gloss": "28.15"
+        }
+      ]
+    },
+    {
+      "number": "28.16",
+      "translation": "The right (foot) with the right (hand), and the other with the other.",
+      "words": [
+        {
+          "deva": "दक्षिणं",
+          "gloss": "the right (foot)"
+        },
+        {
+          "deva": "दक्षिणेनेतरम्",
+          "gloss": "with the right (hand); the other"
+        },
+        {
+          "deva": "इतरेण",
+          "gloss": "with the other"
+        },
+        {
+          "deva": "२८.१६",
+          "gloss": "28.16"
+        }
+      ]
+    },
+    {
+      "number": "28.17",
+      "translation": "And at the end of the salutation he should announce his own name to him, ending with the word 'bhoḥ'.",
+      "words": [
+        {
+          "deva": "स्वं",
+          "gloss": "his own"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नामास्याभिवादनान्ते",
+          "gloss": "name to him at the end of the salutation"
+        },
+        {
+          "deva": "भोःशब्दान्तं",
+          "gloss": "ending with the word bhoḥ"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "he should announce"
+        },
+        {
+          "deva": "२८.१७",
+          "gloss": "28.17"
+        }
+      ]
+    },
+    {
+      "number": "28.18",
+      "translation": "He should not address him while he is standing, seated, lying down, eating, or facing away.",
+      "words": [
+        {
+          "deva": "तिष्ठन्न्",
+          "gloss": "standing"
+        },
+        {
+          "deva": "आसीनः",
+          "gloss": "seated"
+        },
+        {
+          "deva": "शयानो",
+          "gloss": "lying down"
+        },
+        {
+          "deva": "भुञ्जानः",
+          "gloss": "eating"
+        },
+        {
+          "deva": "पराङ्मुखश्",
+          "gloss": "facing away"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नास्याभिभाषणं",
+          "gloss": "address/conversation to him"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "२८.१८",
+          "gloss": "28.18"
+        }
+      ]
+    },
+    {
+      "number": "28.19",
+      "translation": "He should stand up for him who is seated, approach him who is going, go forth to meet him who is coming, and run behind him who is running.",
+      "words": [
+        {
+          "deva": "आसीनस्य",
+          "gloss": "of one seated"
+        },
+        {
+          "deva": "स्थितः",
+          "gloss": "standing"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "he should do/act"
+        },
+        {
+          "deva": "अभिगच्छंस्",
+          "gloss": "approaching"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/then"
+        },
+        {
+          "deva": "गच्छतः",
+          "gloss": "of one going"
+        },
+        {
+          "deva": "आगच्छतः",
+          "gloss": "of one coming"
+        },
+        {
+          "deva": "प्रत्युद्गम्य",
+          "gloss": "having gone forth to meet"
+        },
+        {
+          "deva": "पश्चाद्",
+          "gloss": "behind"
+        },
+        {
+          "deva": "धावंस्",
+          "gloss": "running"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/then"
+        },
+        {
+          "deva": "धावतः",
+          "gloss": "of one running"
+        },
+        {
+          "deva": "२८.१९",
+          "gloss": "28.19"
+        }
+      ]
+    },
+    {
+      "number": "28.20",
+      "translation": "He should face him who is facing away.",
+      "words": [
+        {
+          "deva": "पराङ्मुखस्याभिमुखः",
+          "gloss": "facing toward one who faces away"
+        },
+        {
+          "deva": "२८.२०",
+          "gloss": "28.20"
+        }
+      ]
+    },
+    {
+      "number": "28.21",
+      "translation": "Having gone near to one who is far away.",
+      "words": [
+        {
+          "deva": "दूरस्थस्यान्तिकम्",
+          "gloss": "of one far off; near"
+        },
+        {
+          "deva": "उपेत्य",
+          "gloss": "having approached"
+        },
+        {
+          "deva": "२८.२१",
+          "gloss": "28.21"
+        }
+      ]
+    },
+    {
+      "number": "28.22",
+      "translation": "Having bowed to one who is lying down.",
+      "words": [
+        {
+          "deva": "शयानस्य",
+          "gloss": "of one lying down"
+        },
+        {
+          "deva": "प्रणम्य",
+          "gloss": "having bowed (praṇamya)"
+        },
+        {
+          "deva": "२८.२२",
+          "gloss": "28.22"
+        }
+      ]
+    },
+    {
+      "number": "28.23",
+      "translation": "And in his sight he should not sit as he pleases.",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "चक्षुर्विषये",
+          "gloss": "in the range of sight"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "यथेष्टासनः",
+          "gloss": "sitting as desired (at ease)"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "२८.२३",
+          "gloss": "28.23"
+        }
+      ]
+    },
+    {
+      "number": "28.24",
+      "translation": "And he should not call him by his mere name.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चास्य",
+          "gloss": "his"
+        },
+        {
+          "deva": "केवलं",
+          "gloss": "merely"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "name"
+        },
+        {
+          "deva": "ब्रूयात्",
+          "gloss": "he should say/address"
+        },
+        {
+          "deva": "२८.२४",
+          "gloss": "28.24"
+        }
+      ]
+    },
+    {
+      "number": "28.25",
+      "translation": "He should not imitate his gait, gestures, speech, and the like.",
+      "words": [
+        {
+          "deva": "गतिचेष्टाभाषिताद्यं",
+          "gloss": "gait, gestures, speech, and the like"
+        },
+        {
+          "deva": "नास्यानुकुर्यात्",
+          "gloss": "he should not imitate him"
+        },
+        {
+          "deva": "२८.२५",
+          "gloss": "28.25"
+        }
+      ]
+    },
+    {
+      "number": "28.26",
+      "translation": "He should not stay where there is blame or abuse of him.",
+      "words": [
+        {
+          "deva": "यत्रास्य",
+          "gloss": "where of him"
+        },
+        {
+          "deva": "निन्दापरिवादौ",
+          "gloss": "blame and abuse"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "both might be"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "तिष्ठेत्",
+          "gloss": "he should stay"
+        },
+        {
+          "deva": "२८.२६",
+          "gloss": "28.26"
+        }
+      ]
+    },
+    {
+      "number": "28.27",
+      "translation": "He should not share the same seat with him.",
+      "words": [
+        {
+          "deva": "नास्यैकासनो",
+          "gloss": "not sharing one seat with him"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "२८.२७",
+          "gloss": "28.27"
+        }
+      ]
+    },
+    {
+      "number": "28.28",
+      "translation": "Except on stone, a slab, or in a boat.",
+      "words": [
+        {
+          "deva": "ऋते",
+          "gloss": "except"
+        },
+        {
+          "deva": "शिलाफलकनौयानेभ्यः",
+          "gloss": "than stone, slab, and boat"
+        },
+        {
+          "deva": "२८.२८",
+          "gloss": "28.28"
+        }
+      ]
+    },
+    {
+      "number": "28.29",
+      "translation": "When the teacher's teacher is present, he should behave toward him as toward the teacher.",
+      "words": [
+        {
+          "deva": "गुरोर्",
+          "gloss": "of the teacher"
+        },
+        {
+          "deva": "गुरौ",
+          "gloss": "toward the teacher (i.e., the teacher's teacher)"
+        },
+        {
+          "deva": "संनिहिते",
+          "gloss": "being present"
+        },
+        {
+          "deva": "गुरुवद्",
+          "gloss": "like the teacher"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should behave"
+        },
+        {
+          "deva": "२८.२९",
+          "gloss": "28.29"
+        }
+      ]
+    },
+    {
+      "number": "28.30",
+      "translation": "And unless directed by the teacher, he should not salute his own teachers.",
+      "words": [
+        {
+          "deva": "अनिर्दिष्टश्",
+          "gloss": "not directed (uninstructed)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गुरुणा",
+          "gloss": "by the teacher"
+        },
+        {
+          "deva": "स्वान्",
+          "gloss": "his own"
+        },
+        {
+          "deva": "गुरुन्",
+          "gloss": "teachers"
+        },
+        {
+          "deva": "नाभिवादयेत्",
+          "gloss": "he should not salute"
+        },
+        {
+          "deva": "२८.३०",
+          "gloss": "28.30"
+        }
+      ]
+    },
+    {
+      "number": "28.31",
+      "translation": "He should behave toward the teacher's son as toward the teacher, whether he is a child, of equal age, or a teacher.",
+      "words": [
+        {
+          "deva": "बाले",
+          "gloss": "when a child"
+        },
+        {
+          "deva": "समानवयसि",
+          "gloss": "of equal age"
+        },
+        {
+          "deva": "वाध्यापके",
+          "gloss": "or when a teacher"
+        },
+        {
+          "deva": "गुरुपुत्रे",
+          "gloss": "toward the teacher's son"
+        },
+        {
+          "deva": "गुरुवद्",
+          "gloss": "like the teacher"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should behave"
+        },
+        {
+          "deva": "२८.३१",
+          "gloss": "28.31"
+        }
+      ]
+    },
+    {
+      "number": "28.32",
+      "translation": "He should not wash his feet.",
+      "words": [
+        {
+          "deva": "नास्य",
+          "gloss": "he should not"
+        },
+        {
+          "deva": "पादौ",
+          "gloss": "the two feet"
+        },
+        {
+          "deva": "प्रक्षालयेत्",
+          "gloss": "he should wash"
+        },
+        {
+          "deva": "२८.३२",
+          "gloss": "28.32"
+        }
+      ]
+    },
+    {
+      "number": "28.33",
+      "translation": "He should not eat his leftovers.",
+      "words": [
+        {
+          "deva": "नोच्छिष्टम्",
+          "gloss": "not leftovers"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "२८.३३",
+          "gloss": "28.33"
+        }
+      ]
+    },
+    {
+      "number": "28.34",
+      "translation": "Thus he should take up one Veda, two Vedas, or all the Vedas.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "वेदं",
+          "gloss": "one Veda"
+        },
+        {
+          "deva": "वेदौ",
+          "gloss": "two Vedas"
+        },
+        {
+          "deva": "वेदान्",
+          "gloss": "the Vedas"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "स्वीकुर्यात्",
+          "gloss": "he should take up"
+        },
+        {
+          "deva": "२८.३४",
+          "gloss": "28.34"
+        }
+      ]
+    },
+    {
+      "number": "28.35",
+      "translation": "Then the Vedāṅgas (auxiliary sciences).",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "वेदाङ्गानि",
+          "gloss": "the limbs of the Veda (Vedāṅgas)"
+        },
+        {
+          "deva": "२८.३५",
+          "gloss": "28.35"
+        }
+      ]
+    },
+    {
+      "number": "28.36",
+      "translation": "But he who, not having studied the Veda, should exert himself elsewhere—he, with his descendants, falls to śūdrahood.",
+      "words": [
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अनधीतवेदो",
+          "gloss": "one who has not studied the Veda"
+        },
+        {
+          "deva": "ऽन्यत्र",
+          "gloss": "elsewhere"
+        },
+        {
+          "deva": "श्रमं",
+          "gloss": "labor/exertion"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "असौ",
+          "gloss": "he"
+        },
+        {
+          "deva": "ससंतानः",
+          "gloss": "together with his descendants"
+        },
+        {
+          "deva": "शूद्रत्वम्",
+          "gloss": "śūdrahood"
+        },
+        {
+          "deva": "एति",
+          "gloss": "he goes to/attains"
+        },
+        {
+          "deva": "२८.३६",
+          "gloss": "28.36"
+        }
+      ]
+    },
+    {
+      "number": "28.37",
+      "translation": "First, birth from the mother; second, the binding on of the muñja girdle.",
+      "words": [
+        {
+          "deva": "मातुर्",
+          "gloss": "of the mother"
+        },
+        {
+          "deva": "अग्रे",
+          "gloss": "first"
+        },
+        {
+          "deva": "विजननं",
+          "gloss": "birth"
+        },
+        {
+          "deva": "द्वितीयं",
+          "gloss": "second"
+        },
+        {
+          "deva": "मौञ्जिबन्धनम्",
+          "gloss": "binding of the muñja girdle"
+        },
+        {
+          "deva": "२८.३७",
+          "gloss": "28.37"
+        }
+      ]
+    },
+    {
+      "number": "28.38",
+      "translation": "There his mother is the Sāvitrī, and his father the teacher.",
+      "words": [
+        {
+          "deva": "तत्रास्य",
+          "gloss": "there his"
+        },
+        {
+          "deva": "माता",
+          "gloss": "mother"
+        },
+        {
+          "deva": "सावित्री",
+          "gloss": "the Sāvitrī"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes/is"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "आचार्यः",
+          "gloss": "the teacher (ācārya)"
+        },
+        {
+          "deva": "२८.३८",
+          "gloss": "28.38"
+        }
+      ]
+    },
+    {
+      "number": "28.39",
+      "translation": "By this alone is their twice-born status.",
+      "words": [
+        {
+          "deva": "एतेनैव",
+          "gloss": "by this alone"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "द्विजत्वम्",
+          "gloss": "twice-born state (dvijatva)"
+        },
+        {
+          "deva": "२८.३९",
+          "gloss": "28.39"
+        }
+      ]
+    },
+    {
+      "number": "28.40",
+      "translation": "Before the binding of the muñja girdle, a twice-born is equal to a śūdra.",
+      "words": [
+        {
+          "deva": "प्राङ्",
+          "gloss": "before"
+        },
+        {
+          "deva": "मौञ्जीबन्धनाद्",
+          "gloss": "the muñja-girdle binding"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "the twice-born"
+        },
+        {
+          "deva": "शूद्रसमो",
+          "gloss": "equal to a śūdra"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "he becomes/is"
+        },
+        {
+          "deva": "२८.४०",
+          "gloss": "28.40"
+        }
+      ]
+    },
+    {
+      "number": "28.41",
+      "translation": "A brahmacārin must be either shaven-headed or matted-haired.",
+      "words": [
+        {
+          "deva": "ब्रह्मचारिणा",
+          "gloss": "by a brahmacārin"
+        },
+        {
+          "deva": "मुण्डेन",
+          "gloss": "with shaven head"
+        },
+        {
+          "deva": "जटिलेन",
+          "gloss": "with matted hair (jaṭila)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "भाव्यम्",
+          "gloss": "it must be (gerundive)"
+        },
+        {
+          "deva": "२८.४१",
+          "gloss": "28.41"
+        }
+      ]
+    },
+    {
+      "number": "28.42",
+      "translation": "After taking up the Veda, permitted by the teacher, he should bathe after giving him a gift.",
+      "words": [
+        {
+          "deva": "वेदस्वीकरणाद्",
+          "gloss": "from the taking up of the Veda"
+        },
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "after"
+        },
+        {
+          "deva": "गुर्वनुज्ञातस्",
+          "gloss": "permitted by the teacher"
+        },
+        {
+          "deva": "तस्मै",
+          "gloss": "to him"
+        },
+        {
+          "deva": "वरं",
+          "gloss": "a boon/gift"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "स्नायात्",
+          "gloss": "he should bathe"
+        },
+        {
+          "deva": "२८.४२",
+          "gloss": "28.42"
+        }
+      ]
+    },
+    {
+      "number": "28.43",
+      "translation": "Or then he may spend the remainder of his life in the teacher's household itself.",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "गुरुकुल",
+          "gloss": "in the teacher's household"
+        },
+        {
+          "deva": "एव",
+          "gloss": "even/itself"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "जन्मनः",
+          "gloss": "of birth/life"
+        },
+        {
+          "deva": "शेषं",
+          "gloss": "remainder"
+        },
+        {
+          "deva": "नयेत्",
+          "gloss": "he should lead/spend"
+        },
+        {
+          "deva": "२८.४३",
+          "gloss": "28.43"
+        }
+      ]
+    },
+    {
+      "number": "28.44",
+      "translation": "There, when the teacher has died, he should behave toward the teacher's son as toward the teacher.",
+      "words": [
+        {
+          "deva": "तत्राचार्ये",
+          "gloss": "there when the teacher"
+        },
+        {
+          "deva": "प्रेते",
+          "gloss": "has departed/died"
+        },
+        {
+          "deva": "गुरुवत्",
+          "gloss": "like the teacher"
+        },
+        {
+          "deva": "गुरुपुत्रे",
+          "gloss": "toward the teacher's son"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should behave"
+        },
+        {
+          "deva": "२८.४४",
+          "gloss": "28.44"
+        }
+      ]
+    },
+    {
+      "number": "28.45",
+      "translation": "And toward the teacher's wives, if they are of the same varṇa.",
+      "words": [
+        {
+          "deva": "गुरुदारेषु",
+          "gloss": "toward the teacher's wives"
+        },
+        {
+          "deva": "सवर्णेषु",
+          "gloss": "of the same varṇa"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "२८.४५",
+          "gloss": "28.45"
+        }
+      ]
+    },
+    {
+      "number": "28.46",
+      "translation": "In their absence, he should be a lifelong brahmacārin tending the sacred fire.",
+      "words": [
+        {
+          "deva": "तदभावे",
+          "gloss": "in the absence of that"
+        },
+        {
+          "deva": "ऽग्निशुश्रूषुर्",
+          "gloss": "fire-attending"
+        },
+        {
+          "deva": "नैष्ठिको",
+          "gloss": "steadfast/lifelong (naiṣṭhika)"
+        },
+        {
+          "deva": "ब्रह्मचारी",
+          "gloss": "brahmacārin"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "२८.४६",
+          "gloss": "28.46"
+        }
+      ]
+    },
+    {
+      "number": "28.47",
+      "translation": "The brāhmaṇa who thus practices brahmacarya without sloth goes to the highest place and is not born again here.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "चरति",
+          "gloss": "he practices"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "the brāhmaṇa (vipra)"
+        },
+        {
+          "deva": "ब्रह्मचर्यम्",
+          "gloss": "brahmacarya"
+        },
+        {
+          "deva": "अतन्द्रितः",
+          "gloss": "not slothful/attentive"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "गच्छत्य्",
+          "gloss": "goes"
+        },
+        {
+          "deva": "उत्तमं",
+          "gloss": "the highest"
+        },
+        {
+          "deva": "स्थानं",
+          "gloss": "place"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चेहाजायते",
+          "gloss": "is born again here"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "२८.४७",
+          "gloss": "28.47"
+        }
+      ]
+    },
+    {
+      "number": "28.48",
+      "translation": "The knowers of dharma declare the voluntary emission of semen by a twice-born observing the vow to be a transgression of the brahmacārin's vow.",
+      "words": [
+        {
+          "deva": "कामतो",
+          "gloss": "from desire (voluntarily)"
+        },
+        {
+          "deva": "रेतसः",
+          "gloss": "of semen"
+        },
+        {
+          "deva": "सेकं",
+          "gloss": "emission"
+        },
+        {
+          "deva": "व्रतस्थस्य",
+          "gloss": "of one standing in the vow"
+        },
+        {
+          "deva": "द्विजन्मनः",
+          "gloss": "of the twice-born"
+        },
+        {
+          "deva": "अतिक्रमं",
+          "gloss": "transgression"
+        },
+        {
+          "deva": "व्रतस्याहुर्",
+          "gloss": "of the vow they call"
+        },
+        {
+          "deva": "धर्मज्ञा",
+          "gloss": "the knowers of dharma"
+        },
+        {
+          "deva": "ब्रह्मचारिणः",
+          "gloss": "of the brahmacārin"
+        },
+        {
+          "deva": "२८.४८",
+          "gloss": "28.48"
+        }
+      ]
+    },
+    {
+      "number": "28.49",
+      "translation": "Having incurred this sin, he should wear a donkey's hide, beg alms at seven houses, proclaiming his own deed.",
+      "words": [
+        {
+          "deva": "एतस्मिन्न्",
+          "gloss": "in this"
+        },
+        {
+          "deva": "एनसि",
+          "gloss": "sin/offense"
+        },
+        {
+          "deva": "प्राप्ते",
+          "gloss": "committed/incurred"
+        },
+        {
+          "deva": "वसित्वा",
+          "gloss": "having worn"
+        },
+        {
+          "deva": "गर्दभाजिनम्",
+          "gloss": "a donkey's hide"
+        },
+        {
+          "deva": "सप्तागारं",
+          "gloss": "seven-house (at seven houses)"
+        },
+        {
+          "deva": "चरेद्",
+          "gloss": "he should practice"
+        },
+        {
+          "deva": "भैक्षं",
+          "gloss": "alms"
+        },
+        {
+          "deva": "स्वकर्म",
+          "gloss": "his own deed"
+        },
+        {
+          "deva": "परिकीर्तयन्",
+          "gloss": "proclaiming"
+        },
+        {
+          "deva": "२८.४९",
+          "gloss": "28.49"
+        }
+      ]
+    },
+    {
+      "number": "28.50",
+      "translation": "Subsisting on the alms obtained from them, eating once a day, bathing at the three savanas, he becomes pure in a year.",
+      "words": [
+        {
+          "deva": "तेभ्यो",
+          "gloss": "from them"
+        },
+        {
+          "deva": "लब्धेन",
+          "gloss": "obtained"
+        },
+        {
+          "deva": "भैक्ष्येण",
+          "gloss": "with alms-food"
+        },
+        {
+          "deva": "वर्तयन्न्",
+          "gloss": "subsisting"
+        },
+        {
+          "deva": "एककालिकम्",
+          "gloss": "once a day / at one time"
+        },
+        {
+          "deva": "उपस्पृशंस्",
+          "gloss": "bathing/touching water"
+        },
+        {
+          "deva": "त्रिषवणम्",
+          "gloss": "at the three savanas"
+        },
+        {
+          "deva": "अब्देन",
+          "gloss": "by a year"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "विशुध्यति",
+          "gloss": "becomes purified"
+        },
+        {
+          "deva": "२८.५०",
+          "gloss": "28.50"
+        }
+      ]
+    },
+    {
+      "number": "28.51",
+      "translation": "If a twice-born brahmacārin involuntarily emits semen in a dream, he should bathe, worship the sun, and three times repeat the ṛc beginning 'punar mām'.",
+      "words": [
+        {
+          "deva": "स्वप्ने",
+          "gloss": "in a dream"
+        },
+        {
+          "deva": "सिक्त्वा",
+          "gloss": "having emitted semen"
+        },
+        {
+          "deva": "ब्रह्मचारी",
+          "gloss": "the brahmacārin"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "the twice-born"
+        },
+        {
+          "deva": "शुक्रम्",
+          "gloss": "semen"
+        },
+        {
+          "deva": "अकामतः",
+          "gloss": "involuntarily (without desire)"
+        },
+        {
+          "deva": "स्नात्वार्कम्",
+          "gloss": "having bathed; the sun"
+        },
+        {
+          "deva": "अर्चयित्वा",
+          "gloss": "having worshipped"
+        },
+        {
+          "deva": "त्रिः",
+          "gloss": "three times"
+        },
+        {
+          "deva": "पुनर्",
+          "gloss": "again"
+        },
+        {
+          "deva": "माम्",
+          "gloss": "me"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (iti)"
+        },
+        {
+          "deva": "ऋचं",
+          "gloss": "the ṛc verse"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should repeat (japa)"
+        },
+        {
+          "deva": "२८.५१",
+          "gloss": "28.51"
+        }
+      ]
+    },
+    {
+      "number": "28.52",
+      "translation": "If, not being ill, he omits the begging round or fails to tend the fire, he should perform the avakīrṇi penance for seven nights.",
+      "words": [
+        {
+          "deva": "अकृत्वा",
+          "gloss": "not having done"
+        },
+        {
+          "deva": "भैक्षचरणम्",
+          "gloss": "the practice of begging"
+        },
+        {
+          "deva": "असमिद्ध्य",
+          "gloss": "not having kindled/tended"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पावकम्",
+          "gloss": "the sacred fire"
+        },
+        {
+          "deva": "अनातुरः",
+          "gloss": "not ill"
+        },
+        {
+          "deva": "सप्तरात्रम्",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "अवकीर्णिव्रतं",
+          "gloss": "the avakīrṇi vow/penance"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "२८.५२",
+          "gloss": "28.52"
+        }
+      ]
+    },
+    {
+      "number": "28.53",
+      "translation": "If the sun should rise upon him while he lies down heedlessly, or set through inadvertence, he should fast for a day, muttering japa.",
+      "words": [
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "चेद्",
+          "gloss": "if"
+        },
+        {
+          "deva": "अभ्युदियात्",
+          "gloss": "should rise upon"
+        },
+        {
+          "deva": "सूर्यः",
+          "gloss": "the sun"
+        },
+        {
+          "deva": "शयानं",
+          "gloss": "lying down"
+        },
+        {
+          "deva": "कामकारतः",
+          "gloss": "at will/negligently"
+        },
+        {
+          "deva": "निम्लोचेद्",
+          "gloss": "should set"
+        },
+        {
+          "deva": "वाप्य+अविज्ञानाज्",
+          "gloss": "(uncertain) or else through inadvertence (vā api avijñānāt; printed fused with '+')"
+        },
+        {
+          "deva": "जपन्न्",
+          "gloss": "muttering (japa)"
+        },
+        {
+          "deva": "उपवसेद्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "दिनम्",
+          "gloss": "a day"
+        },
+        {
+          "deva": "२८.५३",
+          "gloss": "28.53"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "28.53",
+      "reading": "वाप्य+अविज्ञानाज्",
+      "note": "The pinned source prints a literal plus sign inside this token, apparently joining वा अपि अविज्ञानात् ('or even through inadvertence'); the gloss follows that sense while leaving the token unaltered."
+    }
+  ]
+}

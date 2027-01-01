@@ -1,0 +1,2157 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 71",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_71.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-071.txt",
+    "sha256": "4e81814c85c3bd6c6bfcbed466f7a9b91f634b4ea4b175bcef36f41f57d8b16e",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 71; direct mūla p/lg elements with IDs ViS_71.1–ViS_71.93 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "71.1",
+      "translation": "Then one should not despise anyone.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कंचनावमन्येत",
+          "gloss": "should despise anyone (kaṃcana + avamanyeta)"
+        },
+        {
+          "deva": "७१.१",
+          "gloss": "71.1"
+        }
+      ]
+    },
+    {
+      "number": "71.2",
+      "translation": "And one should not ridicule those with deficient or excessive limbs, fools, or the poor.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हीनाधिकाङ्गान्",
+          "gloss": "those with deficient or excessive limbs"
+        },
+        {
+          "deva": "मूर्खान्",
+          "gloss": "fools"
+        },
+        {
+          "deva": "धनहीनान्",
+          "gloss": "those lacking wealth"
+        },
+        {
+          "deva": "अवहसेत्",
+          "gloss": "should ridicule"
+        },
+        {
+          "deva": "७१.२",
+          "gloss": "71.2"
+        }
+      ]
+    },
+    {
+      "number": "71.3",
+      "translation": "One should not serve those of inferior status.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हीनान्",
+          "gloss": "inferior persons"
+        },
+        {
+          "deva": "सेवेत",
+          "gloss": "should serve"
+        },
+        {
+          "deva": "७१.३",
+          "gloss": "71.3"
+        }
+      ]
+    },
+    {
+      "number": "71.4",
+      "translation": "One should not undertake work that conflicts with one's recitation of the Veda.",
+      "words": [
+        {
+          "deva": "स्वाध्यायविरोधि",
+          "gloss": "opposed to recitation of the Veda"
+        },
+        {
+          "deva": "कर्म",
+          "gloss": "action"
+        },
+        {
+          "deva": "नाचरेत्",
+          "gloss": "should not perform (na + ācaret)"
+        },
+        {
+          "deva": "७१.४",
+          "gloss": "71.4"
+        }
+      ]
+    },
+    {
+      "number": "71.5",
+      "translation": "One should make his attire conform to his age,",
+      "words": [
+        {
+          "deva": "वयो",
+          "gloss": "age"
+        },
+        {
+          "deva": "ऽनुरूपं",
+          "gloss": "conformable (to that)"
+        },
+        {
+          "deva": "वेषं",
+          "gloss": "attire"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should make"
+        },
+        {
+          "deva": "७१.५",
+          "gloss": "71.5"
+        }
+      ]
+    },
+    {
+      "number": "71.6",
+      "translation": "to his learning, birth, wealth, and country,",
+      "words": [
+        {
+          "deva": "श्रुतस्याभिजनस्य",
+          "gloss": "of learning and birth"
+        },
+        {
+          "deva": "धनस्य",
+          "gloss": "of wealth"
+        },
+        {
+          "deva": "देशस्य",
+          "gloss": "of country"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७१.६",
+          "gloss": "71.6"
+        }
+      ]
+    },
+    {
+      "number": "71.7",
+      "translation": "and not be arrogant.",
+      "words": [
+        {
+          "deva": "नोद्धतः",
+          "gloss": "not arrogant (na + uddhata)"
+        },
+        {
+          "deva": "७१.७",
+          "gloss": "71.7"
+        }
+      ]
+    },
+    {
+      "number": "71.8",
+      "translation": "He should always be attentive to the scriptures and the rest.",
+      "words": [
+        {
+          "deva": "नित्यं",
+          "gloss": "constantly"
+        },
+        {
+          "deva": "शास्त्राद्यवेक्षी",
+          "gloss": "attentive to scripture and the rest"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "७१.८",
+          "gloss": "71.8"
+        }
+      ]
+    },
+    {
+      "number": "71.9",
+      "translation": "When he has means, he should not wear worn-out, dirty clothing.",
+      "words": [
+        {
+          "deva": "सति",
+          "gloss": "being present"
+        },
+        {
+          "deva": "विभवे",
+          "gloss": "when wealth (is present)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "जीर्णमलवद्वासाः",
+          "gloss": "wearing worn-out, dirty clothes"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "७१.९",
+          "gloss": "71.9"
+        }
+      ]
+    },
+    {
+      "number": "71.10",
+      "translation": "He should not address anyone with the words 'There is not.'",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नास्तीत्य्",
+          "gloss": "'there is not' (nāsti + iti)"
+        },
+        {
+          "deva": "अभिभाषेत",
+          "gloss": "should address"
+        },
+        {
+          "deva": "७१.१०",
+          "gloss": "71.10"
+        }
+      ]
+    },
+    {
+      "number": "71.11",
+      "translation": "He should not wear a garland that is scentless or of strong odor, or one that is red.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "निर्गन्धोग्रगन्धि",
+          "gloss": "scentless or strongly scented"
+        },
+        {
+          "deva": "रक्तं",
+          "gloss": "red"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "माल्यं",
+          "gloss": "garland"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "should wear"
+        },
+        {
+          "deva": "७१.११",
+          "gloss": "71.11"
+        }
+      ]
+    },
+    {
+      "number": "71.12",
+      "translation": "He may wear even a red water-born flower.",
+      "words": [
+        {
+          "deva": "बिभृयाज्",
+          "gloss": "he may wear"
+        },
+        {
+          "deva": "जलजं",
+          "gloss": "water-born (lotus)"
+        },
+        {
+          "deva": "रक्तम्",
+          "gloss": "red"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "७१.१२",
+          "gloss": "71.12"
+        }
+      ]
+    },
+    {
+      "number": "71.13",
+      "translation": "and a bamboo staff,",
+      "words": [
+        {
+          "deva": "यष्टिं",
+          "gloss": "staff"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वैणवीम्",
+          "gloss": "made of bamboo"
+        },
+        {
+          "deva": "७१.१३",
+          "gloss": "71.13"
+        }
+      ]
+    },
+    {
+      "number": "71.14",
+      "translation": "and a water-pot containing water,",
+      "words": [
+        {
+          "deva": "कमण्डलुं",
+          "gloss": "water-pot"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सोदकम्",
+          "gloss": "containing water"
+        },
+        {
+          "deva": "७१.१४",
+          "gloss": "71.14"
+        }
+      ]
+    },
+    {
+      "number": "71.15",
+      "translation": "a cotton sacred thread,",
+      "words": [
+        {
+          "deva": "कार्पासम्",
+          "gloss": "cotton"
+        },
+        {
+          "deva": "उपवीतम्",
+          "gloss": "sacred thread"
+        },
+        {
+          "deva": "७१.१५",
+          "gloss": "71.15"
+        }
+      ]
+    },
+    {
+      "number": "71.16",
+      "translation": "and golden earrings.",
+      "words": [
+        {
+          "deva": "रौक्मे",
+          "gloss": "golden"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कुण्डले",
+          "gloss": "two earrings"
+        },
+        {
+          "deva": "७१.१६",
+          "gloss": "71.16"
+        }
+      ]
+    },
+    {
+      "number": "71.17",
+      "translation": "He should not look at the rising sun,",
+      "words": [
+        {
+          "deva": "नादित्यम्",
+          "gloss": "not the sun (na + ādityam)"
+        },
+        {
+          "deva": "उद्यन्तम्",
+          "gloss": "rising"
+        },
+        {
+          "deva": "ईक्षेत",
+          "gloss": "should look at"
+        },
+        {
+          "deva": "७१.१७",
+          "gloss": "71.17"
+        }
+      ]
+    },
+    {
+      "number": "71.18",
+      "translation": "nor the setting sun,",
+      "words": [
+        {
+          "deva": "नास्तं",
+          "gloss": "not the setting (na + astam)"
+        },
+        {
+          "deva": "यान्तम्",
+          "gloss": "going"
+        },
+        {
+          "deva": "७१.१८",
+          "gloss": "71.18"
+        }
+      ]
+    },
+    {
+      "number": "71.19",
+      "translation": "nor the sun concealed by cloth,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वाससा",
+          "gloss": "by cloth"
+        },
+        {
+          "deva": "तिरोहितम्",
+          "gloss": "concealed"
+        },
+        {
+          "deva": "७१.१९",
+          "gloss": "71.19"
+        }
+      ]
+    },
+    {
+      "number": "71.20",
+      "translation": "nor the sun in the middle of a mirror or water,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चादर्शजलमध्यस्थम्",
+          "gloss": "and situated in the middle of a mirror or water (ca + ādarśa + jala + madhya + stha)"
+        },
+        {
+          "deva": "७१.२०",
+          "gloss": "71.20"
+        }
+      ]
+    },
+    {
+      "number": "71.21",
+      "translation": "nor at midday,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मध्याह्ने",
+          "gloss": "at midday"
+        },
+        {
+          "deva": "७१.२१",
+          "gloss": "71.21"
+        }
+      ]
+    },
+    {
+      "number": "71.22",
+      "translation": "nor the face of an angry elder,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "क्रुद्धस्य",
+          "gloss": "of an angry"
+        },
+        {
+          "deva": "गुरोर्",
+          "gloss": "elder/teacher"
+        },
+        {
+          "deva": "मुखम्",
+          "gloss": "face"
+        },
+        {
+          "deva": "७१.२२",
+          "gloss": "71.22"
+        }
+      ]
+    },
+    {
+      "number": "71.23",
+      "translation": "nor his own shadow in oil or water,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तैलोदकयोः",
+          "gloss": "in oil or water"
+        },
+        {
+          "deva": "स्वां",
+          "gloss": "his own"
+        },
+        {
+          "deva": "छायाम्",
+          "gloss": "shadow/reflection"
+        },
+        {
+          "deva": "७१.२३",
+          "gloss": "71.23"
+        }
+      ]
+    },
+    {
+      "number": "71.24",
+      "translation": "nor in a soiled mirror,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मलवत्य्",
+          "gloss": "in a dirty"
+        },
+        {
+          "deva": "आदर्शे",
+          "gloss": "mirror"
+        },
+        {
+          "deva": "७१.२४",
+          "gloss": "71.24"
+        }
+      ]
+    },
+    {
+      "number": "71.25",
+      "translation": "nor his wife at mealtime,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पत्नीं",
+          "gloss": "wife"
+        },
+        {
+          "deva": "भोजनसमये",
+          "gloss": "at mealtime"
+        },
+        {
+          "deva": "७१.२५",
+          "gloss": "71.25"
+        }
+      ]
+    },
+    {
+      "number": "71.26",
+      "translation": "nor a naked woman,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्त्रियं",
+          "gloss": "woman"
+        },
+        {
+          "deva": "नग्नाम्",
+          "gloss": "naked"
+        },
+        {
+          "deva": "७१.२६",
+          "gloss": "71.26"
+        }
+      ]
+    },
+    {
+      "number": "71.27",
+      "translation": "nor anyone urinating,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कंचन",
+          "gloss": "anyone"
+        },
+        {
+          "deva": "मेहमानम्",
+          "gloss": "urinating"
+        },
+        {
+          "deva": "७१.२७",
+          "gloss": "71.27"
+        }
+      ]
+    },
+    {
+      "number": "71.28",
+      "translation": "nor an elephant fallen from its post,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चालानभ्रष्टं",
+          "gloss": "and fallen from its post (ca + ālānabhraṣṭa)"
+        },
+        {
+          "deva": "कुञ्जरम्",
+          "gloss": "elephant"
+        },
+        {
+          "deva": "७१.२८",
+          "gloss": "71.28"
+        }
+      ]
+    },
+    {
+      "number": "71.29",
+      "translation": "nor, standing on uneven ground, the fighting of bulls and the like,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विषमस्थो",
+          "gloss": "standing on uneven ground"
+        },
+        {
+          "deva": "वृषादियुद्धम्",
+          "gloss": "fighting of bulls and the like"
+        },
+        {
+          "deva": "७१.२९",
+          "gloss": "71.29"
+        }
+      ]
+    },
+    {
+      "number": "71.30",
+      "translation": "nor a madman,",
+      "words": [
+        {
+          "deva": "नोन्मत्तम्",
+          "gloss": "nor a madman (na + unmattam)"
+        },
+        {
+          "deva": "७१.३०",
+          "gloss": "71.30"
+        }
+      ]
+    },
+    {
+      "number": "71.31",
+      "translation": "nor an intoxicated man.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मत्तम्",
+          "gloss": "intoxicated"
+        },
+        {
+          "deva": "७१.३१",
+          "gloss": "71.31"
+        }
+      ]
+    },
+    {
+      "number": "71.32",
+      "translation": "He should not throw an impure thing into the fire,",
+      "words": [
+        {
+          "deva": "नामेध्यम्",
+          "gloss": "not an impure thing (na + amedhyam)"
+        },
+        {
+          "deva": "अग्नौ",
+          "gloss": "into the fire"
+        },
+        {
+          "deva": "प्रक्षिपेत्",
+          "gloss": "should throw"
+        },
+        {
+          "deva": "७१.३२",
+          "gloss": "71.32"
+        }
+      ]
+    },
+    {
+      "number": "71.33",
+      "translation": "nor blood,",
+      "words": [
+        {
+          "deva": "नासृक्",
+          "gloss": "nor blood (na + asṛk)"
+        },
+        {
+          "deva": "७१.३३",
+          "gloss": "71.33"
+        }
+      ]
+    },
+    {
+      "number": "71.34",
+      "translation": "nor poison,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विषम्",
+          "gloss": "poison"
+        },
+        {
+          "deva": "७१.३४",
+          "gloss": "71.34"
+        }
+      ]
+    },
+    {
+      "number": "71.35",
+      "translation": "not even into water.",
+      "words": [
+        {
+          "deva": "अम्भस्यापि",
+          "gloss": "even in water"
+        },
+        {
+          "deva": "७१.३५",
+          "gloss": "71.35"
+        }
+      ]
+    },
+    {
+      "number": "71.36",
+      "translation": "He should not step over fire.",
+      "words": [
+        {
+          "deva": "नाग्निं",
+          "gloss": "not fire (na + agnim)"
+        },
+        {
+          "deva": "लङ्घयेत्",
+          "gloss": "should step over"
+        },
+        {
+          "deva": "७१.३६",
+          "gloss": "71.36"
+        }
+      ]
+    },
+    {
+      "number": "71.37",
+      "translation": "He should not warm his feet.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पादौ",
+          "gloss": "the two feet"
+        },
+        {
+          "deva": "प्रतापयेत्",
+          "gloss": "should warm"
+        },
+        {
+          "deva": "७१.३७",
+          "gloss": "71.37"
+        }
+      ]
+    },
+    {
+      "number": "71.38",
+      "translation": "He should not wipe himself with kuśa grass.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुशेषु",
+          "gloss": "on kuśa grass"
+        },
+        {
+          "deva": "परिमृज्यात्",
+          "gloss": "should wipe"
+        },
+        {
+          "deva": "७१.३८",
+          "gloss": "71.38"
+        }
+      ]
+    },
+    {
+      "number": "71.39",
+      "translation": "He should not wash his feet in a bronze vessel.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कांस्यभाजने",
+          "gloss": "in a bronze vessel"
+        },
+        {
+          "deva": "धावयेत्",
+          "gloss": "should wash"
+        },
+        {
+          "deva": "७१.३९",
+          "gloss": "71.39"
+        }
+      ]
+    },
+    {
+      "number": "71.40",
+      "translation": "nor tread with one foot upon the other.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पादं",
+          "gloss": "foot"
+        },
+        {
+          "deva": "पादेन",
+          "gloss": "with the foot"
+        },
+        {
+          "deva": "७१.४०",
+          "gloss": "71.40"
+        }
+      ]
+    },
+    {
+      "number": "71.41",
+      "translation": "He should not scratch the ground,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भुवम्",
+          "gloss": "the ground"
+        },
+        {
+          "deva": "आलिखेत्",
+          "gloss": "should scratch/draw"
+        },
+        {
+          "deva": "७१.४१",
+          "gloss": "71.41"
+        }
+      ]
+    },
+    {
+      "number": "71.42",
+      "translation": "He should not crush clods of earth.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "लोष्टमर्दी",
+          "gloss": "crusher of clods"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "७१.४२",
+          "gloss": "71.42"
+        }
+      ]
+    },
+    {
+      "number": "71.43",
+      "translation": "He should not cut grass.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तृणच्छेदी",
+          "gloss": "cutter of grass"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "७१.४३",
+          "gloss": "71.43"
+        }
+      ]
+    },
+    {
+      "number": "71.44",
+      "translation": "He should not cut nails or body hair with his teeth.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दन्तैर्",
+          "gloss": "with the teeth"
+        },
+        {
+          "deva": "नखलोमानि",
+          "gloss": "nails and body hair"
+        },
+        {
+          "deva": "छिन्द्यात्",
+          "gloss": "should cut"
+        },
+        {
+          "deva": "७१.४४",
+          "gloss": "71.44"
+        }
+      ]
+    },
+    {
+      "number": "71.45",
+      "translation": "And he should avoid gambling,",
+      "words": [
+        {
+          "deva": "द्यूतं",
+          "gloss": "gambling"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वर्जयेत्",
+          "gloss": "should avoid"
+        },
+        {
+          "deva": "७१.४५",
+          "gloss": "71.45"
+        }
+      ]
+    },
+    {
+      "number": "71.46",
+      "translation": "and exposure to the early sun.",
+      "words": [
+        {
+          "deva": "बालातपसेवां",
+          "gloss": "exposure to the early sun"
+        },
+        {
+          "deva": "व",
+          "gloss": "or (printed व; probably for वा) (uncertain)"
+        },
+        {
+          "deva": "७१.४६",
+          "gloss": "71.46"
+        }
+      ]
+    },
+    {
+      "number": "71.47",
+      "translation": "He should not wear garments, shoes, garlands, or sacred threads worn by another.",
+      "words": [
+        {
+          "deva": "वस्त्रोपानहमाल्योपवीतान्य्",
+          "gloss": "garments, shoes, garlands, and sacred threads"
+        },
+        {
+          "deva": "अन्यधृतानि",
+          "gloss": "worn by another"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "धारयेत्",
+          "gloss": "should wear"
+        },
+        {
+          "deva": "७१.४७",
+          "gloss": "71.47"
+        }
+      ]
+    },
+    {
+      "number": "71.48",
+      "translation": "He should not give counsel to a śūdra,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शूद्राय",
+          "gloss": "to a śūdra"
+        },
+        {
+          "deva": "मतिं",
+          "gloss": "counsel"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "७१.४८",
+          "gloss": "71.48"
+        }
+      ]
+    },
+    {
+      "number": "71.49",
+      "translation": "nor [give] a leftover oblation,",
+      "words": [
+        {
+          "deva": "नोच्छिष्टहविषी",
+          "gloss": "nor leftover oblation (na + ucchiṣṭahaviṣī) (uncertain)"
+        },
+        {
+          "deva": "७१.४९",
+          "gloss": "71.49"
+        }
+      ]
+    },
+    {
+      "number": "71.50",
+      "translation": "nor sesame seeds,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तिलान्",
+          "gloss": "sesame seeds"
+        },
+        {
+          "deva": "७१.५०",
+          "gloss": "71.50"
+        }
+      ]
+    },
+    {
+      "number": "71.51",
+      "translation": "and one should not teach him dharma,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चास्योपदिशेद्",
+          "gloss": "and should not instruct him (ca + asya + upadiśet)"
+        },
+        {
+          "deva": "धर्मम्",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "७१.५१",
+          "gloss": "71.51"
+        }
+      ]
+    },
+    {
+      "number": "71.52",
+      "translation": "nor a vow.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "व्रतम्",
+          "gloss": "a vow"
+        },
+        {
+          "deva": "७१.५२",
+          "gloss": "71.52"
+        }
+      ]
+    },
+    {
+      "number": "71.53",
+      "translation": "He should not scratch his head or belly with both hands joined.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संहताभ्यां",
+          "gloss": "with joined"
+        },
+        {
+          "deva": "पाणिभ्यां",
+          "gloss": "two hands"
+        },
+        {
+          "deva": "शिर",
+          "gloss": "head"
+        },
+        {
+          "deva": "उदरं",
+          "gloss": "belly"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कण्डूयेत्",
+          "gloss": "should scratch"
+        },
+        {
+          "deva": "७१.५३",
+          "gloss": "71.53"
+        }
+      ]
+    },
+    {
+      "number": "71.54",
+      "translation": "He should not refuse curds and flowers.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दधिसुमनसी",
+          "gloss": "curds and flowers"
+        },
+        {
+          "deva": "प्रत्याचक्षीत",
+          "gloss": "should refuse"
+        },
+        {
+          "deva": "७१.५४",
+          "gloss": "71.54"
+        }
+      ]
+    },
+    {
+      "number": "71.55",
+      "translation": "He should not remove his own garland.",
+      "words": [
+        {
+          "deva": "नात्मनः",
+          "gloss": "not his own (na + ātmanaḥ)"
+        },
+        {
+          "deva": "स्रजम्",
+          "gloss": "garland"
+        },
+        {
+          "deva": "अपकर्षेत्",
+          "gloss": "should remove"
+        },
+        {
+          "deva": "७१.५५",
+          "gloss": "71.55"
+        }
+      ]
+    },
+    {
+      "number": "71.56",
+      "translation": "He should not awaken one who is asleep.",
+      "words": [
+        {
+          "deva": "सुप्तं",
+          "gloss": "sleeping"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "प्रबोधयेत्",
+          "gloss": "should awaken"
+        },
+        {
+          "deva": "७१.५६",
+          "gloss": "71.56"
+        }
+      ]
+    },
+    {
+      "number": "71.57",
+      "translation": "He should not make red lose its color.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रक्तं",
+          "gloss": "red"
+        },
+        {
+          "deva": "विरागयेत्",
+          "gloss": "should cause to lose color"
+        },
+        {
+          "deva": "७१.५७",
+          "gloss": "71.57"
+        }
+      ]
+    },
+    {
+      "number": "71.58",
+      "translation": "He should not speak to a menstruating woman,",
+      "words": [
+        {
+          "deva": "नोदक्याम्",
+          "gloss": "not a menstruating woman (na + udakyā)"
+        },
+        {
+          "deva": "अभिभाषेत",
+          "gloss": "should address"
+        },
+        {
+          "deva": "७१.५८",
+          "gloss": "71.58"
+        }
+      ]
+    },
+    {
+      "number": "71.59",
+      "translation": "nor to mlecchas or outcastes.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "म्लेच्छान्त्यजान्",
+          "gloss": "mlecchas and outcastes"
+        },
+        {
+          "deva": "७१.५९",
+          "gloss": "71.59"
+        }
+      ]
+    },
+    {
+      "number": "71.60",
+      "translation": "In the presence of fire, gods, and brahmins, he should raise his right hand.",
+      "words": [
+        {
+          "deva": "अग्निदेवब्राह्मणसंनिधौ",
+          "gloss": "in the presence of fire, gods, and brahmins"
+        },
+        {
+          "deva": "दक्षिणं",
+          "gloss": "right"
+        },
+        {
+          "deva": "पाणिम्",
+          "gloss": "hand"
+        },
+        {
+          "deva": "उद्धरेत्",
+          "gloss": "should raise"
+        },
+        {
+          "deva": "७१.६०",
+          "gloss": "71.60"
+        }
+      ]
+    },
+    {
+      "number": "71.61",
+      "translation": "He should not report a cow grazing in another's field,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "परक्षेत्रे",
+          "gloss": "in another's field"
+        },
+        {
+          "deva": "चरन्तीं",
+          "gloss": "grazing"
+        },
+        {
+          "deva": "गाम्",
+          "gloss": "cow"
+        },
+        {
+          "deva": "आचक्षीत",
+          "gloss": "should report"
+        },
+        {
+          "deva": "७१.६१",
+          "gloss": "71.61"
+        }
+      ]
+    },
+    {
+      "number": "71.62",
+      "translation": "nor a calf that is drinking,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पिबन्तं",
+          "gloss": "drinking"
+        },
+        {
+          "deva": "वत्सकम्",
+          "gloss": "calf"
+        },
+        {
+          "deva": "७१.६२",
+          "gloss": "71.62"
+        }
+      ]
+    },
+    {
+      "number": "71.63",
+      "translation": "nor should he encourage the arrogant.",
+      "words": [
+        {
+          "deva": "नोद्धतान्",
+          "gloss": "not the arrogant (na + uddhatān)"
+        },
+        {
+          "deva": "प्रहर्षयेत्",
+          "gloss": "should encourage"
+        },
+        {
+          "deva": "७१.६३",
+          "gloss": "71.63"
+        }
+      ]
+    },
+    {
+      "number": "71.64",
+      "translation": "He should not live in a kingdom ruled by a śūdra,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शूद्रराज्ये",
+          "gloss": "in a śūdra kingdom"
+        },
+        {
+          "deva": "निवसेत्",
+          "gloss": "should live"
+        },
+        {
+          "deva": "७१.६४",
+          "gloss": "71.64"
+        }
+      ]
+    },
+    {
+      "number": "71.65",
+      "translation": "nor in [a country] crowded with unrighteous people,",
+      "words": [
+        {
+          "deva": "नाधार्मिकजनाकीर्णे",
+          "gloss": "nor in one crowded with unrighteous people (na + adhārmikajana + ākīrṇa)"
+        },
+        {
+          "deva": "७१.६५",
+          "gloss": "71.65"
+        }
+      ]
+    },
+    {
+      "number": "71.66",
+      "translation": "He should not dwell in one lacking a physician,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संवसेद्",
+          "gloss": "should dwell"
+        },
+        {
+          "deva": "वैद्यहीने",
+          "gloss": "in one lacking a physician"
+        },
+        {
+          "deva": "७१.६६",
+          "gloss": "71.66"
+        }
+      ]
+    },
+    {
+      "number": "71.67",
+      "translation": "nor in one afflicted [by calamity],",
+      "words": [
+        {
+          "deva": "नोपसृष्टे",
+          "gloss": "nor in one afflicted (na + upasṛṣṭa)"
+        },
+        {
+          "deva": "७१.६७",
+          "gloss": "71.67"
+        }
+      ]
+    },
+    {
+      "number": "71.68",
+      "translation": "nor for a long time on a mountain.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चिरं",
+          "gloss": "for a long time"
+        },
+        {
+          "deva": "पर्वते",
+          "gloss": "on a mountain"
+        },
+        {
+          "deva": "७१.६८",
+          "gloss": "71.68"
+        }
+      ]
+    },
+    {
+      "number": "71.69",
+      "translation": "He should not perform purposeless activity.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वृथाचेष्टां",
+          "gloss": "purposeless activity"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should do"
+        },
+        {
+          "deva": "७१.६९",
+          "gloss": "71.69"
+        }
+      ]
+    },
+    {
+      "number": "71.70",
+      "translation": "nor [engage in] dancing and singing,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नृत्यगीते",
+          "gloss": "dancing and singing"
+        },
+        {
+          "deva": "७१.७०",
+          "gloss": "71.70"
+        }
+      ]
+    },
+    {
+      "number": "71.71",
+      "translation": "nor clapping.",
+      "words": [
+        {
+          "deva": "नास्फोटनम्",
+          "gloss": "nor clapping (na + āsphoṭanam)"
+        },
+        {
+          "deva": "७१.७१",
+          "gloss": "71.71"
+        }
+      ]
+    },
+    {
+      "number": "71.72",
+      "translation": "He should not utter anything obscene,",
+      "words": [
+        {
+          "deva": "नाश्लीलं",
+          "gloss": "not the obscene (na + aślīlam)"
+        },
+        {
+          "deva": "कीर्तयेत्",
+          "gloss": "should utter"
+        },
+        {
+          "deva": "७१.७२",
+          "gloss": "71.72"
+        }
+      ]
+    },
+    {
+      "number": "71.73",
+      "translation": "nor falsehood,",
+      "words": [
+        {
+          "deva": "नानृतम्",
+          "gloss": "nor falsehood (na + anṛtam)"
+        },
+        {
+          "deva": "७१.७३",
+          "gloss": "71.73"
+        }
+      ]
+    },
+    {
+      "number": "71.74",
+      "translation": "nor what is unpleasant,",
+      "words": [
+        {
+          "deva": "नाप्रियम्",
+          "gloss": "nor what is unpleasant (na + apriyam)"
+        },
+        {
+          "deva": "७१.७४",
+          "gloss": "71.74"
+        }
+      ]
+    },
+    {
+      "number": "71.75",
+      "translation": "He should not touch anyone in a vulnerable spot.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कंचिन्",
+          "gloss": "anyone"
+        },
+        {
+          "deva": "मर्मणि",
+          "gloss": "in a vulnerable spot"
+        },
+        {
+          "deva": "स्पृशेत्",
+          "gloss": "should touch"
+        },
+        {
+          "deva": "७१.७५",
+          "gloss": "71.75"
+        }
+      ]
+    },
+    {
+      "number": "71.76",
+      "translation": "One who wishes to live long should not despise himself.",
+      "words": [
+        {
+          "deva": "नात्मानम्",
+          "gloss": "not himself (na + ātmānam)"
+        },
+        {
+          "deva": "अवजानीयाद्",
+          "gloss": "should despise"
+        },
+        {
+          "deva": "दीर्घम्",
+          "gloss": "long"
+        },
+        {
+          "deva": "आयुर्",
+          "gloss": "life"
+        },
+        {
+          "deva": "जिजीविषुः",
+          "gloss": "wishing to live"
+        },
+        {
+          "deva": "७१.७६",
+          "gloss": "71.76"
+        }
+      ]
+    },
+    {
+      "number": "71.77",
+      "translation": "He should perform the worship of the sandhyās for a long time.",
+      "words": [
+        {
+          "deva": "चिरं",
+          "gloss": "for a long time"
+        },
+        {
+          "deva": "संध्योपासनं",
+          "gloss": "worship of the sandhyās"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "७१.७७",
+          "gloss": "71.77"
+        }
+      ]
+    },
+    {
+      "number": "71.78",
+      "translation": "He should not play with snakes or weapons.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सर्पशस्त्रैः",
+          "gloss": "with snakes and weapons"
+        },
+        {
+          "deva": "कृईडेत्",
+          "gloss": "should play (printed कृईडेत्, probably for क्रीडेत्) (uncertain)"
+        },
+        {
+          "deva": "७१.७८",
+          "gloss": "71.78"
+        }
+      ]
+    },
+    {
+      "number": "71.79",
+      "translation": "He should not touch the bodily openings without a reason.",
+      "words": [
+        {
+          "deva": "अनिमित्ततः",
+          "gloss": "without a reason"
+        },
+        {
+          "deva": "खानि",
+          "gloss": "bodily openings"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्पृशेत्",
+          "gloss": "should touch"
+        },
+        {
+          "deva": "७१.७९",
+          "gloss": "71.79"
+        }
+      ]
+    },
+    {
+      "number": "71.80",
+      "translation": "He should not raise a rod against another.",
+      "words": [
+        {
+          "deva": "परस्य",
+          "gloss": "of another"
+        },
+        {
+          "deva": "दण्डं",
+          "gloss": "rod"
+        },
+        {
+          "deva": "नोद्यच्छेत्",
+          "gloss": "should not raise (na + udyacchet)"
+        },
+        {
+          "deva": "७१.८०",
+          "gloss": "71.80"
+        }
+      ]
+    },
+    {
+      "number": "71.81",
+      "translation": "He should strike one who is to be chastised, for the sake of chastisement—",
+      "words": [
+        {
+          "deva": "शास्यं",
+          "gloss": "one to be chastised"
+        },
+        {
+          "deva": "शासनार्थं",
+          "gloss": "for the sake of chastisement"
+        },
+        {
+          "deva": "ताडयेत्",
+          "gloss": "should strike"
+        },
+        {
+          "deva": "७१.८१",
+          "gloss": "71.81"
+        }
+      ]
+    },
+    {
+      "number": "71.82",
+      "translation": "him on the back with a bamboo strip or a rope.",
+      "words": [
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "वेणुदलेन",
+          "gloss": "with a bamboo strip"
+        },
+        {
+          "deva": "रज्ज्वा",
+          "gloss": "with a rope"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पृष्ठे",
+          "gloss": "on the back"
+        },
+        {
+          "deva": "७१.८२",
+          "gloss": "71.82"
+        }
+      ]
+    },
+    {
+      "number": "71.83",
+      "translation": "He should avoid slandering gods, brahmins, scriptures, and great souls.",
+      "words": [
+        {
+          "deva": "देवब्राह्मणशास्त्रमहात्मनां",
+          "gloss": "of gods, brahmins, scriptures, and great souls"
+        },
+        {
+          "deva": "परिवादं",
+          "gloss": "slander"
+        },
+        {
+          "deva": "परिहरेत्",
+          "gloss": "should avoid"
+        },
+        {
+          "deva": "७१.८३",
+          "gloss": "71.83"
+        }
+      ]
+    },
+    {
+      "number": "71.84",
+      "translation": "and [avoid] wealth and desire opposed to dharma,",
+      "words": [
+        {
+          "deva": "धर्मविरुद्धौ",
+          "gloss": "opposed to dharma"
+        },
+        {
+          "deva": "चार्थकामौ",
+          "gloss": "and wealth and desire (ca + artha + kāmau)"
+        },
+        {
+          "deva": "७१.८४",
+          "gloss": "71.84"
+        }
+      ]
+    },
+    {
+      "number": "71.85",
+      "translation": "and even a dharma hated by the people.",
+      "words": [
+        {
+          "deva": "लोकविद्विष्टं",
+          "gloss": "hated by the world"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धर्मम्",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "७१.८५",
+          "gloss": "71.85"
+        }
+      ]
+    },
+    {
+      "number": "71.86",
+      "translation": "And on parvan days he should perform propitiatory homas.",
+      "words": [
+        {
+          "deva": "पर्वसु",
+          "gloss": "on parvan days"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शान्तिहोमान्",
+          "gloss": "propitiatory fire-offerings"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "७१.८६",
+          "gloss": "71.86"
+        }
+      ]
+    },
+    {
+      "number": "71.87",
+      "translation": "He should not cut even grass.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तृणम्",
+          "gloss": "grass"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "छिन्द्यात्",
+          "gloss": "should cut"
+        },
+        {
+          "deva": "७१.८७",
+          "gloss": "71.87"
+        }
+      ]
+    },
+    {
+      "number": "71.88",
+      "translation": "And he should remain adorned.",
+      "words": [
+        {
+          "deva": "अलंकृतश्",
+          "gloss": "adorned"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तिष्ठेत्",
+          "gloss": "should remain"
+        },
+        {
+          "deva": "७१.८८",
+          "gloss": "71.88"
+        }
+      ]
+    },
+    {
+      "number": "71.89",
+      "translation": "Thus he should be one devoted to good conduct.",
+      "words": [
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "आचारसेवी",
+          "gloss": "devoted to good conduct"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "७१.८९",
+          "gloss": "71.89"
+        }
+      ]
+    },
+    {
+      "number": "71.90",
+      "translation": "One who desires dharma and has conquered his senses should practice that conduct which is declared by śruti and smṛti, which is righteous, and which is practiced by the good.",
+      "words": [
+        {
+          "deva": "श्रुतिस्मृत्युदितं",
+          "gloss": "declared by śruti and smṛti"
+        },
+        {
+          "deva": "धर्म्यं",
+          "gloss": "righteous"
+        },
+        {
+          "deva": "साधुभिश्",
+          "gloss": "by the good"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "निषेवितम्",
+          "gloss": "practiced"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "that"
+        },
+        {
+          "deva": "आचारं",
+          "gloss": "conduct"
+        },
+        {
+          "deva": "निषेवेत",
+          "gloss": "should practice"
+        },
+        {
+          "deva": "धर्मकामो",
+          "gloss": "desirous of dharma"
+        },
+        {
+          "deva": "जितेन्द्रियः",
+          "gloss": "one who has conquered the senses"
+        },
+        {
+          "deva": "७१.९०",
+          "gloss": "71.90"
+        }
+      ]
+    },
+    {
+      "number": "71.91",
+      "translation": "From good conduct he obtains life; from good conduct the desired destination; from good conduct imperishable wealth; from good conduct he destroys misfortune.",
+      "words": [
+        {
+          "deva": "आचाराल्",
+          "gloss": "from good conduct"
+        },
+        {
+          "deva": "लभते",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "चायुर्",
+          "gloss": "and life (ca + āyuḥ)"
+        },
+        {
+          "deva": "आचाराद्",
+          "gloss": "from good conduct"
+        },
+        {
+          "deva": "ईप्सितां",
+          "gloss": "desired"
+        },
+        {
+          "deva": "गतिम्",
+          "gloss": "destination"
+        },
+        {
+          "deva": "आचाराद्",
+          "gloss": "from good conduct"
+        },
+        {
+          "deva": "धनम्",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "अक्षय्यम्",
+          "gloss": "imperishable"
+        },
+        {
+          "deva": "आचाराद्",
+          "gloss": "from good conduct"
+        },
+        {
+          "deva": "धन्त्य्",
+          "gloss": "destroys (irregular धन्त्य्; uncertain)"
+        },
+        {
+          "deva": "अलक्षणम्",
+          "gloss": "misfortune/ill mark"
+        },
+        {
+          "deva": "७१.९१",
+          "gloss": "71.91"
+        }
+      ]
+    },
+    {
+      "number": "71.93",
+      "translation": "Even a man devoid of all auspicious marks, who is of good conduct, faithful, and free from envy, lives a hundred years.",
+      "words": [
+        {
+          "deva": "सर्वलक्षनहीनो",
+          "gloss": "devoid of all marks (printed लक्षन for लक्षण) (uncertain)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "सदाचारवान्",
+          "gloss": "possessing good conduct"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "man"
+        },
+        {
+          "deva": "श्रद्धधानो",
+          "gloss": "having faith"
+        },
+        {
+          "deva": "ऽनसूयश्",
+          "gloss": "free from envy"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शतं",
+          "gloss": "a hundred"
+        },
+        {
+          "deva": "वर्षाणि",
+          "gloss": "years"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "lives"
+        },
+        {
+          "deva": "७१.९३",
+          "gloss": "71.93"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "71.46",
+      "reading": "व",
+      "note": "Printed व (va) where वा (vā, 'or') appears to be intended; glossed provisionally as 'or' and treated as continuing the prohibition."
+    },
+    {
+      "unit": "71.49",
+      "reading": "नोच्छिष्टहविषी",
+      "note": "The printed compound ucchiṣṭahaviṣī is irregular and its segmentation is uncertain; the parallel Vasiṣṭha 18 reading ucchiṣṭaṃ na haviṣkṛtam suggests a prohibition involving leftovers or sacrificial offerings, so it is rendered provisionally as 'nor leftover oblation.'"
+    },
+    {
+      "unit": "71.78",
+      "reading": "कृईडेत्",
+      "note": "Irregular printed spelling with an extra vowel sequence; evidently for क्रीडेत् (krīḍet), 'should play.'"
+    },
+    {
+      "unit": "71.91",
+      "reading": "धन्त्य्",
+      "note": "Irregular printed form dhanty; probably stands for हन्ति/धन्ति (hanti/dhanti), 'destroys'; glossed provisionally as 'destroys.'"
+    },
+    {
+      "unit": "71.93",
+      "reading": "सर्वलक्षनहीनो",
+      "note": "Printed with न (lakṣana) instead of expected ण (lakṣaṇa); glossed as 'devoid of all marks.'"
+    }
+  ]
+}

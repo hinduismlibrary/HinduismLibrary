@@ -1,0 +1,837 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 86",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_86.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-086.txt",
+    "sha256": "405da1e01fafb0cbb821af9abb6ffe96f715d727b8879051c7ee2253778abd37",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 86; direct mūla p/lg elements with IDs ViS_86.1–ViS_86.20 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "86.1",
+      "translation": "Now, the release of a bull.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "वृषोत्सर्गः",
+          "gloss": "release of a bull (vṛṣotsarga)"
+        },
+        {
+          "deva": "८६.१",
+          "gloss": "86.1"
+        }
+      ]
+    },
+    {
+      "number": "86.2",
+      "translation": "On the Kārttikī or the Āśvayujī.",
+      "words": [
+        {
+          "deva": "कार्त्तिक्याम्",
+          "gloss": "on the Kārttikī (full moon of Kārttika)"
+        },
+        {
+          "deva": "आश्वयुज्यां",
+          "gloss": "on the Āśvayujī (full moon of Āśvayuja)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "८६.२",
+          "gloss": "86.2"
+        }
+      ]
+    },
+    {
+      "number": "86.3",
+      "translation": "There, first of all, one should examine the bull.",
+      "words": [
+        {
+          "deva": "तत्रादाव्",
+          "gloss": "there, at first"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "वृषभं",
+          "gloss": "bull"
+        },
+        {
+          "deva": "परीक्षेत",
+          "gloss": "he should examine"
+        },
+        {
+          "deva": "८६.३",
+          "gloss": "86.3"
+        }
+      ]
+    },
+    {
+      "number": "86.4",
+      "translation": "the son of a milk-giving cow whose calf is alive.",
+      "words": [
+        {
+          "deva": "जीवद्वत्सायाः",
+          "gloss": "of one whose calf is alive"
+        },
+        {
+          "deva": "पयस्विन्याः",
+          "gloss": "of a milk-giving (cow)"
+        },
+        {
+          "deva": "पुत्रम्",
+          "gloss": "son"
+        },
+        {
+          "deva": "८६.४",
+          "gloss": "86.4"
+        }
+      ]
+    },
+    {
+      "number": "86.5",
+      "translation": "endowed with all (auspicious) marks.",
+      "words": [
+        {
+          "deva": "सर्वलक्षणोपेतम्",
+          "gloss": "endowed with all marks/characteristics"
+        },
+        {
+          "deva": "८६.५",
+          "gloss": "86.5"
+        }
+      ]
+    },
+    {
+      "number": "86.6",
+      "translation": "black.",
+      "words": [
+        {
+          "deva": "नीलम्",
+          "gloss": "black (dark)"
+        },
+        {
+          "deva": "८६.६",
+          "gloss": "86.6"
+        }
+      ]
+    },
+    {
+      "number": "86.7",
+      "translation": "or red, white in face, tail, feet, and horns.",
+      "words": [
+        {
+          "deva": "लोहितं",
+          "gloss": "red"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "मुखपुच्छपादशृङ्गशुक्लम्",
+          "gloss": "white in face, tail, feet, and horns"
+        },
+        {
+          "deva": "८६.७",
+          "gloss": "86.7"
+        }
+      ]
+    },
+    {
+      "number": "86.8",
+      "translation": "one that shelters the herd.",
+      "words": [
+        {
+          "deva": "यूथस्याच्छादकम्",
+          "gloss": "sheltering/protecting the herd"
+        },
+        {
+          "deva": "८६.८",
+          "gloss": "86.8"
+        }
+      ]
+    },
+    {
+      "number": "86.9",
+      "translation": "Then, in the midst of the cows, having spread around a well-kindled fire, cooked the Pūṣan caru with milk, and offered the oblation with 'May Pūṣan follow the cows; let there be no lingering here,' a blacksmith should mark the bull.",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "गवां",
+          "gloss": "of the cows"
+        },
+        {
+          "deva": "मध्ये",
+          "gloss": "in the midst"
+        },
+        {
+          "deva": "सुसमिद्धम्",
+          "gloss": "well-kindled"
+        },
+        {
+          "deva": "अग्निं",
+          "gloss": "fire"
+        },
+        {
+          "deva": "परिस्तीर्य",
+          "gloss": "having strewn around (sacred grass)"
+        },
+        {
+          "deva": "पौष्णं",
+          "gloss": "belonging to Pūṣan"
+        },
+        {
+          "deva": "चरुं",
+          "gloss": "caru (grain oblation)"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "with milk"
+        },
+        {
+          "deva": "श्रपयित्वा",
+          "gloss": "having cooked"
+        },
+        {
+          "deva": "पूषा",
+          "gloss": "Pūṣan"
+        },
+        {
+          "deva": "गा",
+          "gloss": "cows"
+        },
+        {
+          "deva": "अन्वेतु",
+          "gloss": "may follow/attend"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "इह",
+          "gloss": "here"
+        },
+        {
+          "deva": "रतिर्",
+          "gloss": "delight/lingering (uncertain)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (formula-ending)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हुत्वा",
+          "gloss": "having offered oblations"
+        },
+        {
+          "deva": "वृषम्",
+          "gloss": "bull"
+        },
+        {
+          "deva": "अयस्कारस्",
+          "gloss": "blacksmith"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but/then"
+        },
+        {
+          "deva": "अङ्कयेत्",
+          "gloss": "should mark/brand"
+        },
+        {
+          "deva": "८६.९",
+          "gloss": "86.9"
+        }
+      ]
+    },
+    {
+      "number": "86.10",
+      "translation": "with a discus on one side and a trident on the other side.",
+      "words": [
+        {
+          "deva": "एकस्मिन्",
+          "gloss": "on one"
+        },
+        {
+          "deva": "पार्श्वे",
+          "gloss": "side"
+        },
+        {
+          "deva": "चक्रेणापरस्मिन्",
+          "gloss": "with a discus (and) on the other"
+        },
+        {
+          "deva": "पार्श्वे",
+          "gloss": "side"
+        },
+        {
+          "deva": "शूलेन",
+          "gloss": "with a trident"
+        },
+        {
+          "deva": "८६.१०",
+          "gloss": "86.10"
+        }
+      ]
+    },
+    {
+      "number": "86.11",
+      "translation": "And he should bathe the marked (bull) with the four verses beginning 'Hiraṇyavarṇā' and with 'Śaṃ no devīr'.",
+      "words": [
+        {
+          "deva": "अङ्कितं",
+          "gloss": "marked"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हिरण्यवर्णेति",
+          "gloss": "with 'Hiraṇyavarṇā' (iti)"
+        },
+        {
+          "deva": "चतसृभिः",
+          "gloss": "with four (verses)"
+        },
+        {
+          "deva": "शं",
+          "gloss": "śaṃ"
+        },
+        {
+          "deva": "नो",
+          "gloss": "our"
+        },
+        {
+          "deva": "देवीर्",
+          "gloss": "goddesses"
+        },
+        {
+          "deva": "इति",
+          "gloss": "iti (thus)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्नापयेत्",
+          "gloss": "he should bathe"
+        },
+        {
+          "deva": "८६.११",
+          "gloss": "86.11"
+        }
+      ]
+    },
+    {
+      "number": "86.12",
+      "translation": "Having brought the bathed and adorned (bull) together with four bathed and adorned young cows, he should recite the Rudras, the Puruṣasūkta, and the Kūṣmāṇḍa (hymns).",
+      "words": [
+        {
+          "deva": "स्नातम्",
+          "gloss": "bathed"
+        },
+        {
+          "deva": "अलंकृतं",
+          "gloss": "adorned"
+        },
+        {
+          "deva": "स्नातालंकृताभिश्",
+          "gloss": "with bathed and adorned"
+        },
+        {
+          "deva": "चतसृभिर्",
+          "gloss": "four"
+        },
+        {
+          "deva": "वत्सतरीभिः",
+          "gloss": "with young cows (heifers)"
+        },
+        {
+          "deva": "सार्धम्",
+          "gloss": "together with"
+        },
+        {
+          "deva": "आनीय",
+          "gloss": "having brought"
+        },
+        {
+          "deva": "रुद्रान्",
+          "gloss": "the Rudras (hymns)"
+        },
+        {
+          "deva": "पुरुषसूक्तं",
+          "gloss": "the Puruṣasūkta"
+        },
+        {
+          "deva": "कूश्माण्डीश्",
+          "gloss": "the Kūṣmāṇḍa (hymns)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should recite"
+        },
+        {
+          "deva": "८६.१२",
+          "gloss": "86.12"
+        }
+      ]
+    },
+    {
+      "number": "86.13",
+      "translation": "He should recite 'Pitā vatsānām' in the right ear of the bull.",
+      "words": [
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "वत्सानाम्",
+          "gloss": "of the calves"
+        },
+        {
+          "deva": "इति",
+          "gloss": "iti (formula)"
+        },
+        {
+          "deva": "वृषभस्य",
+          "gloss": "of the bull"
+        },
+        {
+          "deva": "दक्षिणे",
+          "gloss": "right"
+        },
+        {
+          "deva": "कर्णे",
+          "gloss": "in the ear"
+        },
+        {
+          "deva": "पठेत्",
+          "gloss": "he should recite"
+        },
+        {
+          "deva": "८६.१३",
+          "gloss": "86.13"
+        }
+      ]
+    },
+    {
+      "number": "86.14",
+      "translation": "And this (formula):",
+      "words": [
+        {
+          "deva": "इमं",
+          "gloss": "this"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८६.१४",
+          "gloss": "86.14"
+        }
+      ]
+    },
+    {
+      "number": "86.15",
+      "translation": "For the bull is declared to be the Blessed Lord Dharma, four-footed; I choose him with devotion; may he protect me from all sides.",
+      "words": [
+        {
+          "deva": "वृषो",
+          "gloss": "the bull"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for/indeed"
+        },
+        {
+          "deva": "भगवान्",
+          "gloss": "Blessed Lord"
+        },
+        {
+          "deva": "धर्मश्",
+          "gloss": "Dharma"
+        },
+        {
+          "deva": "चतुष्पादः",
+          "gloss": "four-footed"
+        },
+        {
+          "deva": "प्रकीर्तितः",
+          "gloss": "declared/proclaimed"
+        },
+        {
+          "deva": "वृणोमि",
+          "gloss": "I choose"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "अहं",
+          "gloss": "I"
+        },
+        {
+          "deva": "भक्त्या",
+          "gloss": "with devotion"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "मे",
+          "gloss": "me"
+        },
+        {
+          "deva": "रक्षतु",
+          "gloss": "may he protect"
+        },
+        {
+          "deva": "सर्वतः",
+          "gloss": "from all sides"
+        },
+        {
+          "deva": "८६.१५",
+          "gloss": "86.15"
+        }
+      ]
+    },
+    {
+      "number": "86.16",
+      "translation": "I give you this young husband; playing, move about with this dear one. May we not be deprived of offspring, not of bodies; may we not be given over to the enemy, O Soma the King.",
+      "words": [
+        {
+          "deva": "एतं",
+          "gloss": "this"
+        },
+        {
+          "deva": "युवानं",
+          "gloss": "young"
+        },
+        {
+          "deva": "पतिं",
+          "gloss": "husband/lord"
+        },
+        {
+          "deva": "वो",
+          "gloss": "to you"
+        },
+        {
+          "deva": "ददाम्य्",
+          "gloss": "I give"
+        },
+        {
+          "deva": "अनेन",
+          "gloss": "with him"
+        },
+        {
+          "deva": "क्रीडन्तीश्",
+          "gloss": "playing/rejoicing"
+        },
+        {
+          "deva": "चरत",
+          "gloss": "move about/live"
+        },
+        {
+          "deva": "प्रियेण",
+          "gloss": "with the dear one"
+        },
+        {
+          "deva": "मा",
+          "gloss": "not"
+        },
+        {
+          "deva": "हास्महि",
+          "gloss": "may we be deprived"
+        },
+        {
+          "deva": "प्रजया",
+          "gloss": "of offspring"
+        },
+        {
+          "deva": "मा",
+          "gloss": "not"
+        },
+        {
+          "deva": "तनूभिर्",
+          "gloss": "of bodies"
+        },
+        {
+          "deva": "मा",
+          "gloss": "not"
+        },
+        {
+          "deva": "रधाम",
+          "gloss": "may we be ruined/subjected"
+        },
+        {
+          "deva": "द्विषते",
+          "gloss": "to the hater/enemy"
+        },
+        {
+          "deva": "सोम",
+          "gloss": "O Soma"
+        },
+        {
+          "deva": "राजन्",
+          "gloss": "O King"
+        },
+        {
+          "deva": "८६.१६",
+          "gloss": "86.16"
+        }
+      ]
+    },
+    {
+      "number": "86.17",
+      "translation": "He should have the bull, accompanied by young cows, placed in the north-eastern direction; he should give the Hotṛ a pair of garments, gold, and bronze.",
+      "words": [
+        {
+          "deva": "वृषं",
+          "gloss": "bull"
+        },
+        {
+          "deva": "वत्सतरीयुक्तम्",
+          "gloss": "accompanied by young cows"
+        },
+        {
+          "deva": "ऐशान्यां",
+          "gloss": "in the north-eastern (Īśāna)"
+        },
+        {
+          "deva": "कारयेद्",
+          "gloss": "he should cause (to be placed)"
+        },
+        {
+          "deva": "दिशि",
+          "gloss": "direction"
+        },
+        {
+          "deva": "होतुर्",
+          "gloss": "to the Hotṛ"
+        },
+        {
+          "deva": "वस्त्रयुगं",
+          "gloss": "pair of garments"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "सुवर्णं",
+          "gloss": "gold"
+        },
+        {
+          "deva": "कांस्यम्",
+          "gloss": "bronze"
+        },
+        {
+          "deva": "एव",
+          "gloss": "also/indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८६.१७",
+          "gloss": "86.17"
+        }
+      ]
+    },
+    {
+      "number": "86.18",
+      "translation": "The blacksmith's fee is to be given as desired by his mind, and food with abundant ghee; and here he should feed the Brāhmaṇas.",
+      "words": [
+        {
+          "deva": "अयस्कारस्य",
+          "gloss": "of the blacksmith"
+        },
+        {
+          "deva": "दातव्यं",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "वेतनं",
+          "gloss": "wage/fee"
+        },
+        {
+          "deva": "मनसेप्सितम्",
+          "gloss": "desired by his mind"
+        },
+        {
+          "deva": "भोजनं",
+          "gloss": "food"
+        },
+        {
+          "deva": "बहुसर्पिष्कं",
+          "gloss": "with abundant ghee"
+        },
+        {
+          "deva": "ब्राह्मणांश्",
+          "gloss": "Brāhmaṇas"
+        },
+        {
+          "deva": "चात्र",
+          "gloss": "and here"
+        },
+        {
+          "deva": "भोजयेत्",
+          "gloss": "he should feed"
+        },
+        {
+          "deva": "८६.१८",
+          "gloss": "86.18"
+        }
+      ]
+    },
+    {
+      "number": "86.19",
+      "translation": "The released bull, in whichever water body he then drinks—that entire water body serves his Fathers.",
+      "words": [
+        {
+          "deva": "उत्सृष्टो",
+          "gloss": "released"
+        },
+        {
+          "deva": "वृषभो",
+          "gloss": "bull"
+        },
+        {
+          "deva": "यस्मिन्",
+          "gloss": "in which"
+        },
+        {
+          "deva": "पिबत्य्",
+          "gloss": "drinks"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "जलाशये",
+          "gloss": "in water body/reservoir"
+        },
+        {
+          "deva": "जलाशयं",
+          "gloss": "water body/reservoir"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "सकलं",
+          "gloss": "entire"
+        },
+        {
+          "deva": "पितॄंस्",
+          "gloss": "Fathers"
+        },
+        {
+          "deva": "तस्योपतिस्ठति",
+          "gloss": "of him, serves/attends"
+        },
+        {
+          "deva": "८६.१९",
+          "gloss": "86.19"
+        }
+      ]
+    },
+    {
+      "number": "86.20",
+      "translation": "Wherever, exulting, he scratches the ground with his horn, there abundant food and drink for the Fathers becomes available.",
+      "words": [
+        {
+          "deva": "शृङ्गेणोल्लिखते",
+          "gloss": "with his horn scratches"
+        },
+        {
+          "deva": "भूमिं",
+          "gloss": "ground"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "क्वचन",
+          "gloss": "anywhere/wherever"
+        },
+        {
+          "deva": "दर्पितः",
+          "gloss": "proud/exulting"
+        },
+        {
+          "deva": "पितॄणाम्",
+          "gloss": "of the Fathers"
+        },
+        {
+          "deva": "अन्नपानं",
+          "gloss": "food and drink"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "प्रभूतम्",
+          "gloss": "abundant"
+        },
+        {
+          "deva": "उपतिष्ठति",
+          "gloss": "becomes available/attends"
+        },
+        {
+          "deva": "८६.२०",
+          "gloss": "86.20"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "86.9",
+      "reading": "न इह रतिर्",
+      "note": "The quoted mantra is elliptical; रतिः is rendered provisionally as 'lingering/delight'."
+    }
+  ]
+}

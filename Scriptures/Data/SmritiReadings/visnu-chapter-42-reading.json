@@ -1,0 +1,99 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 42",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_42.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-042.txt",
+    "sha256": "89b25fff6345e87f62b9dd4539ec9d784109c76aff222110384df4eb2e86787d",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 42; direct mūla p/lg elements with IDs ViS_42.1–ViS_42.2 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "42.1",
+      "translation": "What has not been stated is the prakīrṇaka (miscellaneous category).",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "what"
+        },
+        {
+          "deva": "अनुक्तं",
+          "gloss": "unstated/not mentioned"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "प्रकीर्णकम्",
+          "gloss": "the miscellaneous (prakīrṇaka)"
+        },
+        {
+          "deva": "४२.१",
+          "gloss": "42.1"
+        }
+      ]
+    },
+    {
+      "number": "42.2",
+      "translation": "In the case of a miscellaneous sin, having ascertained its gravity or lightness, a wise man should perform the expiation as approved by Brahmins.",
+      "words": [
+        {
+          "deva": "प्रकीर्णपातके",
+          "gloss": "in a miscellaneous sin (प्रकीर्ण-पातक)"
+        },
+        {
+          "deva": "ज्ञात्वा",
+          "gloss": "having ascertained/known"
+        },
+        {
+          "deva": "गुरुत्वम्",
+          "gloss": "heaviness/gravity"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "or"
+        },
+        {
+          "deva": "लाघवम्",
+          "gloss": "lightness"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "बुधः",
+          "gloss": "a wise man"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "ब्राह्मणानुमतो",
+          "gloss": "with the approval of Brahmins (ब्राह्मण-अनुमतः)"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as/according to"
+        },
+        {
+          "deva": "४२.२",
+          "gloss": "42.2"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

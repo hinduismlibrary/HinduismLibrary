@@ -1,0 +1,2522 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 96",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_96.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-096.txt",
+    "sha256": "7b33ba6c5b55ad111f326a59207d9372a284f6045f81b3ee826e051cfa429bda",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 96; direct mūla p/lg elements with IDs ViS_96.1–ViS_96.98 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "96.1",
+      "translation": "Then, in the three āśramas, with his passions matured, having performed a Prājāpatya iṣṭi and given all his property as dakṣiṇā, he should become a member of the pravrajyā āśrama.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "त्रिष्व्",
+          "gloss": "in the three"
+        },
+        {
+          "deva": "आश्रमेषु",
+          "gloss": "āśramas"
+        },
+        {
+          "deva": "पक्वकषायः",
+          "gloss": "with passions matured"
+        },
+        {
+          "deva": "प्राजापत्याम्",
+          "gloss": "Prājāpatya"
+        },
+        {
+          "deva": "इष्टिं",
+          "gloss": "iṣṭi sacrifice"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "सर्ववेदसं",
+          "gloss": "all property"
+        },
+        {
+          "deva": "दक्षिणां",
+          "gloss": "as dakṣiṇā"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "प्रव्रज्याश्रमी",
+          "gloss": "one in the pravrajyā āśrama"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९६.१",
+          "gloss": "96.1"
+        }
+      ]
+    },
+    {
+      "number": "96.2",
+      "translation": "Having deposited the sacred fires in himself, he should go to a village for alms.",
+      "words": [
+        {
+          "deva": "आत्मन्य्",
+          "gloss": "in himself"
+        },
+        {
+          "deva": "अग्नीन्",
+          "gloss": "the sacred fires"
+        },
+        {
+          "deva": "आरोप्य",
+          "gloss": "having deposited"
+        },
+        {
+          "deva": "भिक्षार्थं",
+          "gloss": "for alms"
+        },
+        {
+          "deva": "ग्रामम्",
+          "gloss": "to a village"
+        },
+        {
+          "deva": "इयात्",
+          "gloss": "he should go"
+        },
+        {
+          "deva": "९६.२",
+          "gloss": "96.2"
+        }
+      ]
+    },
+    {
+      "number": "96.3",
+      "translation": "He should seek alms from seven houses.",
+      "words": [
+        {
+          "deva": "सप्तागारिकं",
+          "gloss": "from seven houses"
+        },
+        {
+          "deva": "भैक्षम्",
+          "gloss": "alms"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "he should seek"
+        },
+        {
+          "deva": "९६.३",
+          "gloss": "96.3"
+        }
+      ]
+    },
+    {
+      "number": "96.4",
+      "translation": "If he obtains nothing, he should not be distressed.",
+      "words": [
+        {
+          "deva": "अलाभे",
+          "gloss": "when nothing is obtained"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "व्यथेत",
+          "gloss": "he should be distressed"
+        },
+        {
+          "deva": "९६.४",
+          "gloss": "96.4"
+        }
+      ]
+    },
+    {
+      "number": "96.5",
+      "translation": "He should not beg from a beggar.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भिक्षुकं",
+          "gloss": "from a beggar"
+        },
+        {
+          "deva": "भिक्षेत",
+          "gloss": "he should beg"
+        },
+        {
+          "deva": "९६.५",
+          "gloss": "96.5"
+        }
+      ]
+    },
+    {
+      "number": "96.6",
+      "translation": "When the people have eaten and departed, at the gathering of the vessels he should take alms.",
+      "words": [
+        {
+          "deva": "भुक्तवति",
+          "gloss": "when they have eaten"
+        },
+        {
+          "deva": "जने",
+          "gloss": "people"
+        },
+        {
+          "deva": "अतीते",
+          "gloss": "departed"
+        },
+        {
+          "deva": "पात्रसंपाते",
+          "gloss": "at the gathering of the vessels"
+        },
+        {
+          "deva": "भैक्षम्",
+          "gloss": "alms"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "he should take"
+        },
+        {
+          "deva": "९६.६",
+          "gloss": "96.6"
+        }
+      ]
+    },
+    {
+      "number": "96.7",
+      "translation": "In an earthenware vessel, a wooden vessel, or a gourd vessel.",
+      "words": [
+        {
+          "deva": "मृन्मये",
+          "gloss": "in an earthenware"
+        },
+        {
+          "deva": "दारुपात्रे",
+          "gloss": "wooden vessel"
+        },
+        {
+          "deva": "ऽलाबुपात्रे",
+          "gloss": "gourd vessel"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९६.७",
+          "gloss": "96.7"
+        }
+      ]
+    },
+    {
+      "number": "96.8",
+      "translation": "And the purification of those should be with water.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of those"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तस्याद्भिः",
+          "gloss": "by its water (uncertain)"
+        },
+        {
+          "deva": "शुद्धिः",
+          "gloss": "purification"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "९६.८",
+          "gloss": "96.8"
+        }
+      ]
+    },
+    {
+      "number": "96.9",
+      "translation": "He should be alarmed by gain accompanied by homage.",
+      "words": [
+        {
+          "deva": "अभिपूजितलाभाद्",
+          "gloss": "from gain accompanied by homage"
+        },
+        {
+          "deva": "उद्विजेत",
+          "gloss": "he should be alarmed"
+        },
+        {
+          "deva": "९६.९",
+          "gloss": "96.9"
+        }
+      ]
+    },
+    {
+      "number": "96.10",
+      "translation": "He should make an empty house his dwelling.",
+      "words": [
+        {
+          "deva": "शून्यागारनिकेतनः",
+          "gloss": "dwelling in an empty house"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९६.१०",
+          "gloss": "96.10"
+        }
+      ]
+    },
+    {
+      "number": "96.11",
+      "translation": "Or at the root of a tree.",
+      "words": [
+        {
+          "deva": "वृक्षमूलनिकेतनो",
+          "gloss": "dwelling at the root of a tree"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९६.११",
+          "gloss": "96.11"
+        }
+      ]
+    },
+    {
+      "number": "96.12",
+      "translation": "He should not stay in a village for a second night.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ग्रामे",
+          "gloss": "in a village"
+        },
+        {
+          "deva": "द्वितीयां",
+          "gloss": "second"
+        },
+        {
+          "deva": "रात्रिम्",
+          "gloss": "night"
+        },
+        {
+          "deva": "आवसेत्",
+          "gloss": "he should stay"
+        },
+        {
+          "deva": "९६.१२",
+          "gloss": "96.12"
+        }
+      ]
+    },
+    {
+      "number": "96.13",
+      "translation": "He should take as clothing only a covering for the loins.",
+      "words": [
+        {
+          "deva": "कौपीनाच्छादनमात्रम्",
+          "gloss": "only a covering for the loins"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just"
+        },
+        {
+          "deva": "वसनम्",
+          "gloss": "clothing"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "he should take"
+        },
+        {
+          "deva": "९६.१३",
+          "gloss": "96.13"
+        }
+      ]
+    },
+    {
+      "number": "96.14",
+      "translation": "He should place his foot purified by sight.",
+      "words": [
+        {
+          "deva": "दृष्टिपूतं",
+          "gloss": "purified by sight"
+        },
+        {
+          "deva": "न्यसेत्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "पादम्",
+          "gloss": "foot"
+        },
+        {
+          "deva": "९६.१४",
+          "gloss": "96.14"
+        }
+      ]
+    },
+    {
+      "number": "96.15",
+      "translation": "He should take water purified by cloth.",
+      "words": [
+        {
+          "deva": "वस्त्रपूतं",
+          "gloss": "purified by cloth"
+        },
+        {
+          "deva": "जलम्",
+          "gloss": "water"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "he should take"
+        },
+        {
+          "deva": "९६.१५",
+          "gloss": "96.15"
+        }
+      ]
+    },
+    {
+      "number": "96.16",
+      "translation": "He should speak what is purified by truth.",
+      "words": [
+        {
+          "deva": "सत्यपूतं",
+          "gloss": "purified by truth"
+        },
+        {
+          "deva": "वदेत्",
+          "gloss": "he should speak"
+        },
+        {
+          "deva": "९६.१६",
+          "gloss": "96.16"
+        }
+      ]
+    },
+    {
+      "number": "96.17",
+      "translation": "He should conduct himself with mind purified.",
+      "words": [
+        {
+          "deva": "मनःपूतम्",
+          "gloss": "purified by mind"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "he should conduct himself"
+        },
+        {
+          "deva": "९६.१७",
+          "gloss": "96.17"
+        }
+      ]
+    },
+    {
+      "number": "96.18",
+      "translation": "He should not long for death or for life.",
+      "words": [
+        {
+          "deva": "मरणं",
+          "gloss": "death"
+        },
+        {
+          "deva": "नाभिकामयेत",
+          "gloss": "not"
+        },
+        {
+          "deva": "जीवितं",
+          "gloss": "he should eagerly desire"
+        },
+        {
+          "deva": "च",
+          "gloss": "life"
+        },
+        {
+          "deva": "९६.१८",
+          "gloss": "96.18"
+        }
+      ]
+    },
+    {
+      "number": "96.19",
+      "translation": "He should endure revilings.",
+      "words": [
+        {
+          "deva": "अतिवादांस्",
+          "gloss": "revilings"
+        },
+        {
+          "deva": "तितिक्षेत",
+          "gloss": "he should endure"
+        },
+        {
+          "deva": "९६.१९",
+          "gloss": "96.19"
+        }
+      ]
+    },
+    {
+      "number": "96.20",
+      "translation": "He should not despise anyone.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कंचनावमन्येत",
+          "gloss": "should despise anyone"
+        },
+        {
+          "deva": "९६.२०",
+          "gloss": "96.20"
+        }
+      ]
+    },
+    {
+      "number": "96.21",
+      "translation": "He should be free of expectation.",
+      "words": [
+        {
+          "deva": "निराशीः",
+          "gloss": "free of expectation"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९६.२१",
+          "gloss": "96.21"
+        }
+      ]
+    },
+    {
+      "number": "96.22",
+      "translation": "He should be one who offers no salutation.",
+      "words": [
+        {
+          "deva": "निर्नमस्कारः",
+          "gloss": "one who offers no salutation"
+        },
+        {
+          "deva": "९६.२२",
+          "gloss": "96.22"
+        }
+      ]
+    },
+    {
+      "number": "96.23",
+      "translation": "He should think neither evil nor good of those two: the one cutting off one arm with an adze and the one sprinkling one arm with sandalwood.",
+      "words": [
+        {
+          "deva": "वास्यैकं",
+          "gloss": "one (arm) with an adze"
+        },
+        {
+          "deva": "तक्षतो",
+          "gloss": "of the one cutting"
+        },
+        {
+          "deva": "बाहुं",
+          "gloss": "arm"
+        },
+        {
+          "deva": "चन्दनेनैकम्",
+          "gloss": "one (arm) with sandalwood"
+        },
+        {
+          "deva": "उक्षतः",
+          "gloss": "of the one sprinkling"
+        },
+        {
+          "deva": "नाकल्याणं",
+          "gloss": "neither evil"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कल्याणं",
+          "gloss": "the good"
+        },
+        {
+          "deva": "तयोर्",
+          "gloss": "of those two"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "चिन्तयेत्",
+          "gloss": "he should think"
+        },
+        {
+          "deva": "९६.२३",
+          "gloss": "96.23"
+        }
+      ]
+    },
+    {
+      "number": "96.24",
+      "translation": "He should be constantly engaged in prāṇāyāma, dhāraṇā, and dhyāna.",
+      "words": [
+        {
+          "deva": "प्राणायामधारणाध्याननित्यः",
+          "gloss": "constant in prāṇāyāma, dhāraṇā, and dhyāna"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९६.२४",
+          "gloss": "96.24"
+        }
+      ]
+    },
+    {
+      "number": "96.25",
+      "translation": "He should see the impermanence of saṃsāra.",
+      "words": [
+        {
+          "deva": "संसारस्यानित्यतां",
+          "gloss": "the impermanence of saṃsāra"
+        },
+        {
+          "deva": "पश्येत्",
+          "gloss": "he should see"
+        },
+        {
+          "deva": "९६.२५",
+          "gloss": "96.25"
+        }
+      ]
+    },
+    {
+      "number": "96.26",
+      "translation": "He should see the impure nature of the body.",
+      "words": [
+        {
+          "deva": "शरीरस्याशुचिभावम्",
+          "gloss": "the impure nature of the body"
+        },
+        {
+          "deva": "९६.२६",
+          "gloss": "96.26"
+        }
+      ]
+    },
+    {
+      "number": "96.27",
+      "translation": "He should see the alteration of form by old age.",
+      "words": [
+        {
+          "deva": "जरया",
+          "gloss": "by old age"
+        },
+        {
+          "deva": "रूपविपर्ययम्",
+          "gloss": "alteration of form"
+        },
+        {
+          "deva": "९६.२७",
+          "gloss": "96.27"
+        }
+      ]
+    },
+    {
+      "number": "96.28",
+      "translation": "He should see the torment by bodily, mental, and adventitious diseases.",
+      "words": [
+        {
+          "deva": "शारीरमानसागन्तुकव्याधिभिश्",
+          "gloss": "by bodily, mental, and adventitious diseases"
+        },
+        {
+          "deva": "चोपतापम्",
+          "gloss": "and torment"
+        },
+        {
+          "deva": "९६.२८",
+          "gloss": "96.28"
+        }
+      ]
+    },
+    {
+      "number": "96.29",
+      "translation": "and by innate ones as well.",
+      "words": [
+        {
+          "deva": "सहजैश्",
+          "gloss": "by innate ones"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९६.२९",
+          "gloss": "96.29"
+        }
+      ]
+    },
+    {
+      "number": "96.30",
+      "translation": "He should see dwelling in the womb in perpetual darkness.",
+      "words": [
+        {
+          "deva": "नित्यान्धकारे",
+          "gloss": "in perpetual darkness"
+        },
+        {
+          "deva": "गर्भे",
+          "gloss": "in the womb"
+        },
+        {
+          "deva": "वसतिम्",
+          "gloss": "dwelling"
+        },
+        {
+          "deva": "९६.३०",
+          "gloss": "96.30"
+        }
+      ]
+    },
+    {
+      "number": "96.31",
+      "translation": "and amidst urine and feces.",
+      "words": [
+        {
+          "deva": "मूत्रपुरीषमध्ये",
+          "gloss": "amidst urine and feces"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९६.३१",
+          "gloss": "96.31"
+        }
+      ]
+    },
+    {
+      "number": "96.32",
+      "translation": "and there the experience of the pain of cold and heat.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शीतोष्णदुःखानुभवनम्",
+          "gloss": "experience of the pain of cold and heat"
+        },
+        {
+          "deva": "९६.३२",
+          "gloss": "96.32"
+        }
+      ]
+    },
+    {
+      "number": "96.33",
+      "translation": "at birth, the experience of great pain from emerging through the narrow passage of the womb.",
+      "words": [
+        {
+          "deva": "जन्मसमये",
+          "gloss": "at the time of birth"
+        },
+        {
+          "deva": "योनिसंकटनिर्गमनात्",
+          "gloss": "from emerging through the narrow passage of the womb"
+        },
+        {
+          "deva": "महद्दुःखानुभवनम्",
+          "gloss": "experience of great pain"
+        },
+        {
+          "deva": "९६.३३",
+          "gloss": "96.33"
+        }
+      ]
+    },
+    {
+      "number": "96.34",
+      "translation": "in childhood, delusion and dependence on elders.",
+      "words": [
+        {
+          "deva": "बाल्ये",
+          "gloss": "in childhood"
+        },
+        {
+          "deva": "मोहं",
+          "gloss": "delusion"
+        },
+        {
+          "deva": "गुरुपरवश्यताम्",
+          "gloss": "subjection to elders"
+        },
+        {
+          "deva": "९६.३४",
+          "gloss": "96.34"
+        }
+      ]
+    },
+    {
+      "number": "96.35",
+      "translation": "many hardships from study.",
+      "words": [
+        {
+          "deva": "अध्ययनाद्",
+          "gloss": "from study"
+        },
+        {
+          "deva": "अनेकक्लेशम्",
+          "gloss": "many hardships"
+        },
+        {
+          "deva": "९६.३५",
+          "gloss": "96.35"
+        }
+      ]
+    },
+    {
+      "number": "96.36",
+      "translation": "and in youth, failure to obtain sense objects, and when they are obtained by improper means, the fall into hell through enjoyment of sense objects.",
+      "words": [
+        {
+          "deva": "यौवने",
+          "gloss": "in youth"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विषयाप्राप्ताव्",
+          "gloss": "when sense objects are not obtained"
+        },
+        {
+          "deva": "अमार्गेण",
+          "gloss": "by an improper way"
+        },
+        {
+          "deva": "तदवाप्तौ",
+          "gloss": "when they are obtained"
+        },
+        {
+          "deva": "विषयसेवनान्",
+          "gloss": "from enjoyment of sense objects"
+        },
+        {
+          "deva": "नरके",
+          "gloss": "in hell"
+        },
+        {
+          "deva": "पतनम्",
+          "gloss": "falling"
+        },
+        {
+          "deva": "९६.३६",
+          "gloss": "96.36"
+        }
+      ]
+    },
+    {
+      "number": "96.37",
+      "translation": "dwelling with the unpleasant and separation from the pleasant.",
+      "words": [
+        {
+          "deva": "अप्रियैर्",
+          "gloss": "with the unpleasant"
+        },
+        {
+          "deva": "वसतिं",
+          "gloss": "dwelling"
+        },
+        {
+          "deva": "प्रियैश्",
+          "gloss": "from the pleasant"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विप्रयोगम्",
+          "gloss": "separation"
+        },
+        {
+          "deva": "९६.३७",
+          "gloss": "96.37"
+        }
+      ]
+    },
+    {
+      "number": "96.38",
+      "translation": "and in hell, very great suffering.",
+      "words": [
+        {
+          "deva": "नरके",
+          "gloss": "in hell"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुमहद्दुःखम्",
+          "gloss": "very great suffering"
+        },
+        {
+          "deva": "९६.३८",
+          "gloss": "96.38"
+        }
+      ]
+    },
+    {
+      "number": "96.39",
+      "translation": "and in the round of saṃsāra and in animal births.",
+      "words": [
+        {
+          "deva": "संसारसंसृतौ",
+          "gloss": "in the round of saṃsāra"
+        },
+        {
+          "deva": "तिर्यग्योनिषु",
+          "gloss": "in animal births"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९६.३९",
+          "gloss": "96.39"
+        }
+      ]
+    },
+    {
+      "number": "96.40",
+      "translation": "Thus in this ever-moving saṃsāra there is no happiness at all.",
+      "words": [
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "अस्मिन्",
+          "gloss": "in this"
+        },
+        {
+          "deva": "सततयायिनि",
+          "gloss": "ever-moving"
+        },
+        {
+          "deva": "संसारे",
+          "gloss": "saṃsāra"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "किंचित्",
+          "gloss": "any"
+        },
+        {
+          "deva": "सुखम्",
+          "gloss": "happiness"
+        },
+        {
+          "deva": "९६.४०",
+          "gloss": "96.40"
+        }
+      ]
+    },
+    {
+      "number": "96.41",
+      "translation": "Even whatever little is termed happiness in comparison with the absence of suffering is also impermanent.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "किंचित्",
+          "gloss": "a little"
+        },
+        {
+          "deva": "दुःखाभावापेक्षया",
+          "gloss": "in comparison with the absence of suffering"
+        },
+        {
+          "deva": "सुखसंज्ञं",
+          "gloss": "termed happiness"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "अप्य्",
+          "gloss": "even"
+        },
+        {
+          "deva": "अनित्यम्",
+          "gloss": "impermanent"
+        },
+        {
+          "deva": "९६.४१",
+          "gloss": "96.41"
+        }
+      ]
+    },
+    {
+      "number": "96.42",
+      "translation": "In the capacity for enjoying it, or when it is not obtained, there is great suffering.",
+      "words": [
+        {
+          "deva": "तत्सेवाशक्ताव्",
+          "gloss": "in the capacity for enjoying it"
+        },
+        {
+          "deva": "अलाभे",
+          "gloss": "when it is not obtained"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "महद्दुःखम्",
+          "gloss": "great suffering"
+        },
+        {
+          "deva": "९६.४२",
+          "gloss": "96.42"
+        }
+      ]
+    },
+    {
+      "number": "96.43",
+      "translation": "And he should see this body as having seven constituents.",
+      "words": [
+        {
+          "deva": "शरीरं",
+          "gloss": "body"
+        },
+        {
+          "deva": "चेदं",
+          "gloss": "and this"
+        },
+        {
+          "deva": "सप्तधातुकं",
+          "gloss": "having seven constituents"
+        },
+        {
+          "deva": "पश्येत्",
+          "gloss": "he should see"
+        },
+        {
+          "deva": "९६.४३",
+          "gloss": "96.43"
+        }
+      ]
+    },
+    {
+      "number": "96.44",
+      "translation": "composed of fat, blood, flesh, adipose, bone, marrow, and semen.",
+      "words": [
+        {
+          "deva": "वसारुधिरमांसमेदो",
+          "gloss": "fat, blood, flesh, and adipose"
+        },
+        {
+          "deva": "ऽस्थिमज्जाशुक्रात्मकम्",
+          "gloss": "consisting of bone, marrow, and semen"
+        },
+        {
+          "deva": "९६.४४",
+          "gloss": "96.44"
+        }
+      ]
+    },
+    {
+      "number": "96.45",
+      "translation": "covered with skin.",
+      "words": [
+        {
+          "deva": "चर्मावनद्धम्",
+          "gloss": "covered with skin"
+        },
+        {
+          "deva": "९६.४५",
+          "gloss": "96.45"
+        }
+      ]
+    },
+    {
+      "number": "96.46",
+      "translation": "and foul-smelling.",
+      "words": [
+        {
+          "deva": "दुर्गन्धि",
+          "gloss": "foul-smelling"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९६.४६",
+          "gloss": "96.46"
+        }
+      ]
+    },
+    {
+      "number": "96.47",
+      "translation": "a receptacle of filth.",
+      "words": [
+        {
+          "deva": "मलायतनम्",
+          "gloss": "a receptacle of filth"
+        },
+        {
+          "deva": "९६.४७",
+          "gloss": "96.47"
+        }
+      ]
+    },
+    {
+      "number": "96.48",
+      "translation": "Even surrounded by hundreds of pleasures, it is subject to change.",
+      "words": [
+        {
+          "deva": "सुखशतैर्",
+          "gloss": "by hundreds of pleasures"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "वृतं",
+          "gloss": "surrounded"
+        },
+        {
+          "deva": "विकारि",
+          "gloss": "subject to change"
+        },
+        {
+          "deva": "९६.४८",
+          "gloss": "96.48"
+        }
+      ]
+    },
+    {
+      "number": "96.49",
+      "translation": "Even maintained by effort, it is perishable.",
+      "words": [
+        {
+          "deva": "प्रयत्नाद्",
+          "gloss": "by effort"
+        },
+        {
+          "deva": "धृतम्",
+          "gloss": "maintained"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "विनाशि",
+          "gloss": "perishable"
+        },
+        {
+          "deva": "९६.४९",
+          "gloss": "96.49"
+        }
+      ]
+    },
+    {
+      "number": "96.50",
+      "translation": "a seat of desire, anger, greed, delusion, pride, and envy.",
+      "words": [
+        {
+          "deva": "कामक्रोधलोभमोहमदमात्सर्यस्थानम्",
+          "gloss": "a seat of desire, anger, greed, delusion, pride, and envy"
+        },
+        {
+          "deva": "९६.५०",
+          "gloss": "96.50"
+        }
+      ]
+    },
+    {
+      "number": "96.51",
+      "translation": "consisting of earth, water, fire, air, and ether.",
+      "words": [
+        {
+          "deva": "पृथिव्यप्तेजोवाय्वाकाशात्मकम्",
+          "gloss": "consisting of earth, water, fire, air, and ether"
+        },
+        {
+          "deva": "९६.५१",
+          "gloss": "96.51"
+        }
+      ]
+    },
+    {
+      "number": "96.52",
+      "translation": "joined with bones, veins, arteries, and sinews.",
+      "words": [
+        {
+          "deva": "अस्थिसिराधमनीस्नायुयुतम्",
+          "gloss": "joined with bones, veins, arteries, and sinews"
+        },
+        {
+          "deva": "९६.५२",
+          "gloss": "96.52"
+        }
+      ]
+    },
+    {
+      "number": "96.53",
+      "translation": "full of passion.",
+      "words": [
+        {
+          "deva": "रजस्वलम्",
+          "gloss": "full of rajas (passion)"
+        },
+        {
+          "deva": "९६.५३",
+          "gloss": "96.53"
+        }
+      ]
+    },
+    {
+      "number": "96.54",
+      "translation": "having six layers of skin.",
+      "words": [
+        {
+          "deva": "षट्त्वचम्",
+          "gloss": "having six layers of skin"
+        },
+        {
+          "deva": "९६.५४",
+          "gloss": "96.54"
+        }
+      ]
+    },
+    {
+      "number": "96.55",
+      "translation": "supported by three hundred and sixty bones.",
+      "words": [
+        {
+          "deva": "अस्थ्नां",
+          "gloss": "of bones"
+        },
+        {
+          "deva": "त्रिभिः",
+          "gloss": "by three"
+        },
+        {
+          "deva": "शतैः",
+          "gloss": "hundreds"
+        },
+        {
+          "deva": "षष्त्यधिकैर्",
+          "gloss": "increased by sixty (uncertain)"
+        },
+        {
+          "deva": "धार्यमाणम्",
+          "gloss": "being supported"
+        },
+        {
+          "deva": "९६.५५",
+          "gloss": "96.55"
+        }
+      ]
+    },
+    {
+      "number": "96.56",
+      "translation": "Their distribution is as follows.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of those"
+        },
+        {
+          "deva": "विभागः",
+          "gloss": "distribution"
+        },
+        {
+          "deva": "९६.५६",
+          "gloss": "96.56"
+        }
+      ]
+    },
+    {
+      "number": "96.57",
+      "translation": "Together with the small ones, the teeth are sixty-four.",
+      "words": [
+        {
+          "deva": "सूक्ष्मैः",
+          "gloss": "with the small ones"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "चतुःषष्टिर्",
+          "gloss": "sixty-four"
+        },
+        {
+          "deva": "दशनाः",
+          "gloss": "teeth"
+        },
+        {
+          "deva": "९६.५७",
+          "gloss": "96.57"
+        }
+      ]
+    },
+    {
+      "number": "96.58",
+      "translation": "The nails are twenty.",
+      "words": [
+        {
+          "deva": "विंशतिर्",
+          "gloss": "twenty"
+        },
+        {
+          "deva": "नखाः",
+          "gloss": "nails"
+        },
+        {
+          "deva": "९६.५८",
+          "gloss": "96.58"
+        }
+      ]
+    },
+    {
+      "number": "96.59",
+      "translation": "and the small bones of the hands and feet.",
+      "words": [
+        {
+          "deva": "पाणिपादशलाकाश्",
+          "gloss": "small bones of the hands and feet"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९६.५९",
+          "gloss": "96.59"
+        }
+      ]
+    },
+    {
+      "number": "96.60",
+      "translation": "The joints of the fingers are sixty.",
+      "words": [
+        {
+          "deva": "षष्टिर्",
+          "gloss": "sixty"
+        },
+        {
+          "deva": "अङ्गुलीनां",
+          "gloss": "of fingers"
+        },
+        {
+          "deva": "पर्वाणि",
+          "gloss": "joints"
+        },
+        {
+          "deva": "९६.६०",
+          "gloss": "96.60"
+        }
+      ]
+    },
+    {
+      "number": "96.61",
+      "translation": "Two in the heels.",
+      "words": [
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "पार्ष्ण्योः",
+          "gloss": "in the heels"
+        },
+        {
+          "deva": "९६.६१",
+          "gloss": "96.61"
+        }
+      ]
+    },
+    {
+      "number": "96.62",
+      "translation": "Four in the ankles.",
+      "words": [
+        {
+          "deva": "चतुष्टयं",
+          "gloss": "four"
+        },
+        {
+          "deva": "गुल्फेषु",
+          "gloss": "in the ankles"
+        },
+        {
+          "deva": "९६.६२",
+          "gloss": "96.62"
+        }
+      ]
+    },
+    {
+      "number": "96.63",
+      "translation": "Four in the elbows.",
+      "words": [
+        {
+          "deva": "चत्वार्य्",
+          "gloss": "four"
+        },
+        {
+          "deva": "अरत्न्योः",
+          "gloss": "in the elbows"
+        },
+        {
+          "deva": "९६.६३",
+          "gloss": "96.63"
+        }
+      ]
+    },
+    {
+      "number": "96.64",
+      "translation": "Four in the shanks.",
+      "words": [
+        {
+          "deva": "चत्वारि",
+          "gloss": "four"
+        },
+        {
+          "deva": "जङ्घयोः",
+          "gloss": "in the shanks"
+        },
+        {
+          "deva": "९६.६४",
+          "gloss": "96.64"
+        }
+      ]
+    },
+    {
+      "number": "96.65",
+      "translation": "Two each in the knees and cheeks.",
+      "words": [
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "द्वे",
+          "gloss": "each"
+        },
+        {
+          "deva": "जानुकपोलयोः",
+          "gloss": "in the knees and cheeks"
+        },
+        {
+          "deva": "९६.६५",
+          "gloss": "96.65"
+        }
+      ]
+    },
+    {
+      "number": "96.66",
+      "translation": "in the thighs and shoulders.",
+      "words": [
+        {
+          "deva": "ऊर्वंसयोह्",
+          "gloss": "in the thighs and shoulders (uncertain)"
+        },
+        {
+          "deva": "९६.६६",
+          "gloss": "96.66"
+        }
+      ]
+    },
+    {
+      "number": "96.67",
+      "translation": "in the temples, palate, hips, and hip-bones.",
+      "words": [
+        {
+          "deva": "अक्षतालूषकश्रोणिफलकेषु",
+          "gloss": "in the temples, palate, hips, and hip-bones (uncertain)"
+        },
+        {
+          "deva": "९६.६७",
+          "gloss": "96.67"
+        }
+      ]
+    },
+    {
+      "number": "96.68",
+      "translation": "one bone at the pubis.",
+      "words": [
+        {
+          "deva": "भगास्थ्येकम्",
+          "gloss": "one bone at the pubis"
+        },
+        {
+          "deva": "९६.६८",
+          "gloss": "96.68"
+        }
+      ]
+    },
+    {
+      "number": "96.69",
+      "translation": "The backbone has forty-five parts.",
+      "words": [
+        {
+          "deva": "पृष्ठास्थि",
+          "gloss": "backbone"
+        },
+        {
+          "deva": "पञ्चचत्वारिंशद्",
+          "gloss": "forty-five"
+        },
+        {
+          "deva": "भागम्",
+          "gloss": "parts"
+        },
+        {
+          "deva": "९६.६९",
+          "gloss": "96.69"
+        }
+      ]
+    },
+    {
+      "number": "96.70",
+      "translation": "The neck has fifteen bones.",
+      "words": [
+        {
+          "deva": "पञ्चदशास्थीनि",
+          "gloss": "fifteen bones"
+        },
+        {
+          "deva": "ग्रीवा",
+          "gloss": "neck"
+        },
+        {
+          "deva": "९६.७०",
+          "gloss": "96.70"
+        }
+      ]
+    },
+    {
+      "number": "96.71",
+      "translation": "One at the collarbone.",
+      "words": [
+        {
+          "deva": "जत्र्वेकम्",
+          "gloss": "one at the collarbone"
+        },
+        {
+          "deva": "९६.७१",
+          "gloss": "96.71"
+        }
+      ]
+    },
+    {
+      "number": "96.72",
+      "translation": "Likewise, the jaw.",
+      "words": [
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "हनुः",
+          "gloss": "jaw"
+        },
+        {
+          "deva": "९६.७२",
+          "gloss": "96.72"
+        }
+      ]
+    },
+    {
+      "number": "96.73",
+      "translation": "and two at its base.",
+      "words": [
+        {
+          "deva": "तन्मूले",
+          "gloss": "at its base"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "९६.७३",
+          "gloss": "96.73"
+        }
+      ]
+    },
+    {
+      "number": "96.74",
+      "translation": "two at the forehead, eyes, and cheeks.",
+      "words": [
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "ललाटाक्षिगण्डे",
+          "gloss": "at the forehead, eyes, and cheeks"
+        },
+        {
+          "deva": "९६.७४",
+          "gloss": "96.74"
+        }
+      ]
+    },
+    {
+      "number": "96.75",
+      "translation": "The nose is of solid bone.",
+      "words": [
+        {
+          "deva": "नासा",
+          "gloss": "nose"
+        },
+        {
+          "deva": "घनास्थिका",
+          "gloss": "having solid bones"
+        },
+        {
+          "deva": "९६.७५",
+          "gloss": "96.75"
+        }
+      ]
+    },
+    {
+      "number": "96.76",
+      "translation": "Together with the arbuda and sthālaka bones, the ribs are seventy-two.",
+      "words": [
+        {
+          "deva": "अर्बुदैः",
+          "gloss": "with the arbuda (bones)"
+        },
+        {
+          "deva": "स्थालकैश्",
+          "gloss": "with the sthālaka (bones)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सार्धं",
+          "gloss": "together"
+        },
+        {
+          "deva": "द्वासप्ततिः",
+          "gloss": "seventy-two"
+        },
+        {
+          "deva": "पार्श्वकाः",
+          "gloss": "ribs"
+        },
+        {
+          "deva": "९६.७६",
+          "gloss": "96.76"
+        }
+      ]
+    },
+    {
+      "number": "96.77",
+      "translation": "The chest has seventeen.",
+      "words": [
+        {
+          "deva": "उरः",
+          "gloss": "chest"
+        },
+        {
+          "deva": "सप्तदश",
+          "gloss": "seventeen"
+        },
+        {
+          "deva": "९६.७७",
+          "gloss": "96.77"
+        }
+      ]
+    },
+    {
+      "number": "96.78",
+      "translation": "The two temples.",
+      "words": [
+        {
+          "deva": "द्वौ",
+          "gloss": "two"
+        },
+        {
+          "deva": "शङ्खकौ",
+          "gloss": "the two temples"
+        },
+        {
+          "deva": "९६.७८",
+          "gloss": "96.78"
+        }
+      ]
+    },
+    {
+      "number": "96.79",
+      "translation": "and four skull-bones of the head.",
+      "words": [
+        {
+          "deva": "चत्वारि",
+          "gloss": "four"
+        },
+        {
+          "deva": "कपालानि",
+          "gloss": "skull-bones"
+        },
+        {
+          "deva": "शिरसश्",
+          "gloss": "of the head"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and so"
+        },
+        {
+          "deva": "९६.७९",
+          "gloss": "96.79"
+        }
+      ]
+    },
+    {
+      "number": "96.80",
+      "translation": "In this body there are seven hundred veins.",
+      "words": [
+        {
+          "deva": "शरीरे",
+          "gloss": "in the body"
+        },
+        {
+          "deva": "ऽस्मिन्",
+          "gloss": "in this"
+        },
+        {
+          "deva": "सप्त",
+          "gloss": "seven"
+        },
+        {
+          "deva": "सिराशतानि",
+          "gloss": "hundreds of veins"
+        },
+        {
+          "deva": "९६.८०",
+          "gloss": "96.80"
+        }
+      ]
+    },
+    {
+      "number": "96.81",
+      "translation": "nine hundred sinews.",
+      "words": [
+        {
+          "deva": "नव",
+          "gloss": "nine"
+        },
+        {
+          "deva": "स्नायुशतानि",
+          "gloss": "hundreds of sinews"
+        },
+        {
+          "deva": "९६.८१",
+          "gloss": "96.81"
+        }
+      ]
+    },
+    {
+      "number": "96.82",
+      "translation": "two hundred arteries.",
+      "words": [
+        {
+          "deva": "धमनीशते",
+          "gloss": "hundreds of arteries"
+        },
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "९६.८२",
+          "gloss": "96.82"
+        }
+      ]
+    },
+    {
+      "number": "96.83",
+      "translation": "five hundred muscles.",
+      "words": [
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "पेशीशतानि",
+          "gloss": "hundreds of muscles"
+        },
+        {
+          "deva": "९६.८३",
+          "gloss": "96.83"
+        }
+      ]
+    },
+    {
+      "number": "96.84",
+      "translation": "The small dhamanīs number twenty-nine lakhs, nine hundred and fifty-six.",
+      "words": [
+        {
+          "deva": "क्षुद्रधमनीनाम्",
+          "gloss": "of the small dhamanīs"
+        },
+        {
+          "deva": "एकोनत्रिंशल्लक्षाणि",
+          "gloss": "twenty-nine lakhs"
+        },
+        {
+          "deva": "नवशतानि",
+          "gloss": "nine hundreds"
+        },
+        {
+          "deva": "षट्पञ्चाशद्धमन्यः",
+          "gloss": "fifty-six dhamanīs"
+        },
+        {
+          "deva": "९६.८४",
+          "gloss": "96.84"
+        }
+      ]
+    },
+    {
+      "number": "96.85",
+      "translation": "Three lakhs of follicles of beard and head hair.",
+      "words": [
+        {
+          "deva": "लक्षत्रयं",
+          "gloss": "three lakhs"
+        },
+        {
+          "deva": "श्मश्रुकेशकूपानाम्",
+          "gloss": "of beard-and-head-hair follicles"
+        },
+        {
+          "deva": "९६.८५",
+          "gloss": "96.85"
+        }
+      ]
+    },
+    {
+      "number": "96.86",
+      "translation": "One hundred and seven vital spots.",
+      "words": [
+        {
+          "deva": "सप्तोत्तरं",
+          "gloss": "increased by seven"
+        },
+        {
+          "deva": "मर्मशतम्",
+          "gloss": "hundred vital spots"
+        },
+        {
+          "deva": "९६.८६",
+          "gloss": "96.86"
+        }
+      ]
+    },
+    {
+      "number": "96.87",
+      "translation": "Two hundred joints.",
+      "words": [
+        {
+          "deva": "संधिशते",
+          "gloss": "hundred joints"
+        },
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "९६.८७",
+          "gloss": "96.87"
+        }
+      ]
+    },
+    {
+      "number": "96.88",
+      "translation": "Fifty-four crores and sixty-seven lakhs of hair-tips.",
+      "words": [
+        {
+          "deva": "चतुष्पञ्चाशद्रोमकोट्यः",
+          "gloss": "fifty-four crores of hair-tips"
+        },
+        {
+          "deva": "सप्तषष्टिश्",
+          "gloss": "sixty-seven"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "लक्षाणि",
+          "gloss": "lakhs"
+        },
+        {
+          "deva": "९६.८८",
+          "gloss": "96.88"
+        }
+      ]
+    },
+    {
+      "number": "96.89",
+      "translation": "The navel, vital energy, anus, semen, blood, the two temples, the head, neck, and heart—these are the seats of the vital breaths.",
+      "words": [
+        {
+          "deva": "नाभिराजो",
+          "gloss": "navel and vital energy (uncertain)"
+        },
+        {
+          "deva": "गुदं",
+          "gloss": "anus"
+        },
+        {
+          "deva": "शुक्रं",
+          "gloss": "semen"
+        },
+        {
+          "deva": "शोणितं",
+          "gloss": "blood"
+        },
+        {
+          "deva": "शङ्खकौ",
+          "gloss": "the two temples"
+        },
+        {
+          "deva": "मूर्धा",
+          "gloss": "head"
+        },
+        {
+          "deva": "कण्ठो",
+          "gloss": "neck"
+        },
+        {
+          "deva": "हृदयं",
+          "gloss": "heart"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and so"
+        },
+        {
+          "deva": "प्राणायतनाणि",
+          "gloss": "seats of the vital breaths"
+        },
+        {
+          "deva": "९६.८९",
+          "gloss": "96.89"
+        }
+      ]
+    },
+    {
+      "number": "96.90",
+      "translation": "The two arms, the two shanks, the middle, and the head—these are the six limbs.",
+      "words": [
+        {
+          "deva": "बाहुद्वयं",
+          "gloss": "two arms"
+        },
+        {
+          "deva": "जङ्घाद्वयं",
+          "gloss": "two shanks"
+        },
+        {
+          "deva": "मध्यं",
+          "gloss": "middle"
+        },
+        {
+          "deva": "शीर्षम्",
+          "gloss": "head"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "षडङ्गानि",
+          "gloss": "six limbs"
+        },
+        {
+          "deva": "९६.९०",
+          "gloss": "96.90"
+        }
+      ]
+    },
+    {
+      "number": "96.91",
+      "translation": "Fat, omentum, lungs, navel, pleural mass, liver, spleen, small intestine, the two kidneys, bladder, receptacle of feces, stomach, heart, large intestine, anus, abdomen, and rectal cavity.",
+      "words": [
+        {
+          "deva": "वसा",
+          "gloss": "fat"
+        },
+        {
+          "deva": "वपा",
+          "gloss": "omentum"
+        },
+        {
+          "deva": "अवहननं",
+          "gloss": "lungs"
+        },
+        {
+          "deva": "नाभिः",
+          "gloss": "navel"
+        },
+        {
+          "deva": "क्लोमा",
+          "gloss": "pleural mass"
+        },
+        {
+          "deva": "यकृत्",
+          "gloss": "liver"
+        },
+        {
+          "deva": "प्लीहा",
+          "gloss": "spleen"
+        },
+        {
+          "deva": "क्षुद्रान्त्रं",
+          "gloss": "small intestine"
+        },
+        {
+          "deva": "वृक्ककौ",
+          "gloss": "the two kidneys"
+        },
+        {
+          "deva": "बस्तिः",
+          "gloss": "bladder"
+        },
+        {
+          "deva": "पुरीषाधानं",
+          "gloss": "receptacle of feces"
+        },
+        {
+          "deva": "आमाशयः",
+          "gloss": "stomach"
+        },
+        {
+          "deva": "हृदयं",
+          "gloss": "heart"
+        },
+        {
+          "deva": "स्थूलान्त्रं",
+          "gloss": "large intestine"
+        },
+        {
+          "deva": "गुदम्",
+          "gloss": "anus"
+        },
+        {
+          "deva": "उदरं",
+          "gloss": "abdomen"
+        },
+        {
+          "deva": "गुदकोष्ठम्",
+          "gloss": "rectal cavity (uncertain)"
+        },
+        {
+          "deva": "९६.९१",
+          "gloss": "96.91"
+        }
+      ]
+    },
+    {
+      "number": "96.92",
+      "translation": "The two pupils, the two eye sockets, the two ear-cartilages, the two ears, the two ear-lobes, the two cheeks, the two eyebrows, the two temples, the two gums, the two lips, the two hip-hollows, the two groins, the two testicles, the two kidneys, the two phlegm-formed breasts, the uvula, the two buttocks, the two arms, the two shanks, the two thighs, the two calves, the palate and abdomen, the two bladder-tops, the chin, the two throat-passages, and the hollow—these are the stations in this body.",
+      "words": [
+        {
+          "deva": "कनीनिके",
+          "gloss": "the two pupils"
+        },
+        {
+          "deva": "अक्षिकूटे",
+          "gloss": "the two eye sockets"
+        },
+        {
+          "deva": "शष्कुली",
+          "gloss": "the two ear-cartilages (uncertain)"
+        },
+        {
+          "deva": "कर्णौ",
+          "gloss": "the two ears"
+        },
+        {
+          "deva": "कर्णपत्रकौ",
+          "gloss": "the two ear-lobes"
+        },
+        {
+          "deva": "गण्डौ",
+          "gloss": "the two cheeks"
+        },
+        {
+          "deva": "भ्रुवौ",
+          "gloss": "the two eyebrows"
+        },
+        {
+          "deva": "शङ्खौ",
+          "gloss": "the two temples"
+        },
+        {
+          "deva": "दन्तवेष्टौ",
+          "gloss": "the two gums"
+        },
+        {
+          "deva": "ओष्ठौ",
+          "gloss": "the two lips"
+        },
+        {
+          "deva": "ककुन्दरे",
+          "gloss": "the two hip-hollows (uncertain)"
+        },
+        {
+          "deva": "वङ्क्षणौ",
+          "gloss": "the two groins"
+        },
+        {
+          "deva": "वृषणौ",
+          "gloss": "the two testicles"
+        },
+        {
+          "deva": "वृक्कौ",
+          "gloss": "the two kidneys"
+        },
+        {
+          "deva": "श्लेष्मसंघातिकौ",
+          "gloss": "the two formed from phlegm-conglomeration (uncertain)"
+        },
+        {
+          "deva": "स्तनौ",
+          "gloss": "the two breasts"
+        },
+        {
+          "deva": "उपजिह्वा",
+          "gloss": "the uvula"
+        },
+        {
+          "deva": "स्फिचौ",
+          "gloss": "the two buttocks"
+        },
+        {
+          "deva": "बाहू",
+          "gloss": "the two arms"
+        },
+        {
+          "deva": "जङ्घे",
+          "gloss": "the two shanks"
+        },
+        {
+          "deva": "ऊरू",
+          "gloss": "the two thighs"
+        },
+        {
+          "deva": "पिण्डिके",
+          "gloss": "the two calves"
+        },
+        {
+          "deva": "तालूदरं",
+          "gloss": "the palate and abdomen"
+        },
+        {
+          "deva": "बस्तिशीर्षौ",
+          "gloss": "the two bladder-tops (uncertain)"
+        },
+        {
+          "deva": "चिबुकं",
+          "gloss": "the chin"
+        },
+        {
+          "deva": "गलशुण्डिके",
+          "gloss": "the two throat-passages (uncertain)"
+        },
+        {
+          "deva": "अवटुश्",
+          "gloss": "the hollow (uncertain)"
+        },
+        {
+          "deva": "चेत्य्",
+          "gloss": "and thus"
+        },
+        {
+          "deva": "अस्मिन्",
+          "gloss": "in this"
+        },
+        {
+          "deva": "शरीरे",
+          "gloss": "body"
+        },
+        {
+          "deva": "स्थानानि",
+          "gloss": "stations"
+        },
+        {
+          "deva": "९६.९२",
+          "gloss": "96.92"
+        }
+      ]
+    },
+    {
+      "number": "96.93",
+      "translation": "Sound, touch, form, taste, and smell are the sense objects.",
+      "words": [
+        {
+          "deva": "शब्दस्पर्शरूपरसगन्धाश्",
+          "gloss": "sound, touch, form, taste, and smell"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विषयाः",
+          "gloss": "objects (of the senses)"
+        },
+        {
+          "deva": "९६.९३",
+          "gloss": "96.93"
+        }
+      ]
+    },
+    {
+      "number": "96.94",
+      "translation": "The nose, eye, skin, tongue, and ear—these are the organs of perception.",
+      "words": [
+        {
+          "deva": "नासिकालोचनत्वग्जिह्वाश्रोत्रम्",
+          "gloss": "nose, eye, skin, tongue, and ear"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "बुद्धीन्द्रियाणि",
+          "gloss": "organs of perception"
+        },
+        {
+          "deva": "९६.९४",
+          "gloss": "96.94"
+        }
+      ]
+    },
+    {
+      "number": "96.95",
+      "translation": "The two hands, the two feet, the anus and generative organ, and the tongue—these are the organs of action.",
+      "words": [
+        {
+          "deva": "हस्तौ",
+          "gloss": "the two hands"
+        },
+        {
+          "deva": "पादौ",
+          "gloss": "the two feet"
+        },
+        {
+          "deva": "पायूपस्थं",
+          "gloss": "anus and generative organ"
+        },
+        {
+          "deva": "जिह्वेति",
+          "gloss": "and the tongue, thus"
+        },
+        {
+          "deva": "कर्मेन्द्रियाणि",
+          "gloss": "organs of action"
+        },
+        {
+          "deva": "९६.९५",
+          "gloss": "96.95"
+        }
+      ]
+    },
+    {
+      "number": "96.96",
+      "translation": "Mind, intellect, self, and the unmanifest—these are beyond the senses.",
+      "words": [
+        {
+          "deva": "मनो",
+          "gloss": "mind"
+        },
+        {
+          "deva": "बुद्धिर्",
+          "gloss": "intellect"
+        },
+        {
+          "deva": "आत्मा",
+          "gloss": "self"
+        },
+        {
+          "deva": "चाव्यक्तम्",
+          "gloss": "and the unmanifest"
+        },
+        {
+          "deva": "इतीन्द्रियातीताः",
+          "gloss": "thus beyond the senses"
+        },
+        {
+          "deva": "९६.९६",
+          "gloss": "96.96"
+        }
+      ]
+    },
+    {
+      "number": "96.97",
+      "translation": "O Vasudhā, this body is called the field; those who know this call him the knower of the field.",
+      "words": [
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "शरीरं",
+          "gloss": "body"
+        },
+        {
+          "deva": "वसुधे",
+          "gloss": "O Vasudhā"
+        },
+        {
+          "deva": "क्षेत्रम्",
+          "gloss": "field"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "अभिधीयते",
+          "gloss": "is declared"
+        },
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "वेत्ति",
+          "gloss": "knows"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "प्राहुः",
+          "gloss": "they call"
+        },
+        {
+          "deva": "क्षेत्रज्ञम्",
+          "gloss": "knower of the field"
+        },
+        {
+          "deva": "इति",
+          "gloss": "as"
+        },
+        {
+          "deva": "तद्विदः",
+          "gloss": "those who know that"
+        },
+        {
+          "deva": "९६.९७",
+          "gloss": "96.97"
+        }
+      ]
+    },
+    {
+      "number": "96.98",
+      "translation": "And know me to be the knower of the field in all fields, O Bhāvini; the knowledge of the field and the knower of the field is always to be known by one seeking liberation.",
+      "words": [
+        {
+          "deva": "क्षेत्रज्ञम्",
+          "gloss": "knower of the field"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "मां",
+          "gloss": "me"
+        },
+        {
+          "deva": "विद्धि",
+          "gloss": "know"
+        },
+        {
+          "deva": "सर्वक्षेत्रेषु",
+          "gloss": "in all fields"
+        },
+        {
+          "deva": "भाविनि",
+          "gloss": "O Bhāvini"
+        },
+        {
+          "deva": "क्षेत्रक्षेत्रज्ञविज्ञानं",
+          "gloss": "knowledge of the field and the knower of the field"
+        },
+        {
+          "deva": "ज्ञेयं",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "always"
+        },
+        {
+          "deva": "मुमुक्षुणा",
+          "gloss": "by one seeking liberation"
+        },
+        {
+          "deva": "९६.९८",
+          "gloss": "96.98"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "96.8",
+      "reading": "तस्याद्भिः",
+      "note": "Syntactically awkward after तेषां च; read as तस्य + अद्भिः ('by its water'), referring to the vessel, and rendered 'by water'."
+    },
+    {
+      "unit": "96.55",
+      "reading": "षष्त्यधिकैर्",
+      "note": "Printed with dental t and short a (ṣaṣty-) for expected ṣaṣṭyā-; meaning 'increased by sixty' is clear."
+    },
+    {
+      "unit": "96.66",
+      "reading": "ऊर्वंसयोह्",
+      "note": "Final ह् stands for expected visarga ः in ऊर्वंसयोः (ūrvaṃsayoḥ, 'in thighs and shoulders'); retained as printed."
+    },
+    {
+      "unit": "96.67",
+      "reading": "अक्षतालूषकश्रोणिफलकेषु",
+      "note": "Rare anatomical terms; rendered provisionally 'in the temples, palate, hips, and hip-bones' following the parallel at Yājñavalkya 3.87."
+    },
+    {
+      "unit": "96.76",
+      "reading": "अर्बुदैः स्थालकैश्",
+      "note": "Rare anatomical bone terms left transliterated as arbuda and sthālaka; the parallel at Yājñavalkya 3.89 calls them special bones."
+    },
+    {
+      "unit": "96.89",
+      "reading": "नाभिराजो",
+      "note": "Probably printed for नाभिरोजो (nābhir ojaḥ, 'navel and vital energy'); retained as printed and rendered provisionally 'navel and vital energy'."
+    },
+    {
+      "unit": "96.91",
+      "reading": "अवहननं ... क्लोमा ... गुदकोष्ठम्",
+      "note": "Rare anatomical terms: अवहनन rendered 'lungs' following the parallel commentary at Yājñavalkya 3.95 (avahananaṃ phupphusaḥ); क्लोमा provisionally 'pleural mass'; गुदकोष्ठम् printed singular and rendered 'rectal cavity' (parallel गुदौ कोष्ठ्यौ)."
+    },
+    {
+      "unit": "96.92",
+      "reading": "शष्कुली ... ककुन्दरे ... श्लेष्मसंघातिकौ ... बस्तिशीर्षौ ... गलशुण्डिके ... अवटुश्",
+      "note": "Several rare anatomical terms are glossed provisionally with the help of the parallel list at Yājñavalkya 3.96–98: शष्कुली 'ear-cartilages', ककुन्दरे 'hip-hollows', श्लेष्मसंघातिकौ 'formed from phlegm-conglomeration', बस्तिशीर्षौ 'bladder-tops', गलशुण्डिके 'throat-passages', अवटुश् 'hollow'."
+    },
+    {
+      "unit": "96.97",
+      "reading": "वसुधे",
+      "note": "Vocative Vasudhe stands where Bhagavad Gītā 13.2 has Kaunteya; retained as a vocative address, 'O Vasudhā'."
+    },
+    {
+      "unit": "96.98",
+      "reading": "भाविनि",
+      "note": "Vocative Bhāvini stands where Bhagavad Gītā 13.3 has Bhārata; retained as a vocative address, 'O Bhāvini'."
+    }
+  ]
+}

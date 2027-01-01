@@ -1,0 +1,683 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 32",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_32.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-032.txt",
+    "sha256": "f66af6d4d2962c9a2d119c886f46a53af6e6c69f2819dbad2f0fbf608c53de2d",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 32; direct mūla p/lg elements with IDs ViS_32.1–ViS_32.18 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "32.1",
+      "translation": "The king, the officiating priest, the śrotriya, the suppressor of adharma, the upādhyāya, the paternal uncle, the maternal grandfather, the maternal uncle, the father-in-law, the elder brother, and relatives (are to be treated) like the teacher.",
+      "words": [
+        {
+          "deva": "राजर्त्विक्श्रोत्रियाधर्मप्रतिषेध्युपाध्यायपितृव्यमातामहमातुलश्वशुरज्येष्ठभ्रातृसंबन्धिनश्",
+          "gloss": "the king, the officiating priest, the śrotriya, the suppressor of adharma, the upādhyāya, the paternal uncle, the maternal grandfather, the maternal uncle, the father-in-law, the elder brother, and the relatives"
+        },
+        {
+          "deva": "चाचार्यवत्",
+          "gloss": "and like the teacher (ācāryavat)"
+        },
+        {
+          "deva": "३२.१",
+          "gloss": "32.1"
+        }
+      ]
+    },
+    {
+      "number": "32.2",
+      "translation": "Their wives of the same varṇa (are to be treated likewise).",
+      "words": [
+        {
+          "deva": "पत्न्य",
+          "gloss": "wives"
+        },
+        {
+          "deva": "एतेषां",
+          "gloss": "of these"
+        },
+        {
+          "deva": "सवर्णाः",
+          "gloss": "of the same varṇa"
+        },
+        {
+          "deva": "३२.२",
+          "gloss": "32.2"
+        }
+      ]
+    },
+    {
+      "number": "32.3",
+      "translation": "The maternal aunt, the paternal aunt, and the elder sister.",
+      "words": [
+        {
+          "deva": "मातृष्वसा",
+          "gloss": "maternal aunt (mother's sister)"
+        },
+        {
+          "deva": "पितृष्वसा",
+          "gloss": "paternal aunt (father's sister)"
+        },
+        {
+          "deva": "ज्येष्ठा",
+          "gloss": "elder"
+        },
+        {
+          "deva": "स्वसा",
+          "gloss": "sister"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३२.३",
+          "gloss": "32.3"
+        }
+      ]
+    },
+    {
+      "number": "32.4",
+      "translation": "For the younger among the father-in-law, paternal uncle, maternal uncle, and officiating priest, rising to meet is indeed the salutation.",
+      "words": [
+        {
+          "deva": "श्वशुरपितृव्यमातुलर्त्विजां",
+          "gloss": "of father-in-law, paternal uncle, maternal uncle, and officiating priest"
+        },
+        {
+          "deva": "कनीयसां",
+          "gloss": "of the younger (ones)"
+        },
+        {
+          "deva": "प्रत्युत्थानम्",
+          "gloss": "rising to meet"
+        },
+        {
+          "deva": "एवाभिवादनम्",
+          "gloss": "indeed the salutation"
+        },
+        {
+          "deva": "३२.४",
+          "gloss": "32.4"
+        }
+      ]
+    },
+    {
+      "number": "32.5",
+      "translation": "For the teacher's wives of lower varṇa, salutation is from afar, not the touching of the feet.",
+      "words": [
+        {
+          "deva": "हीनवर्णानां",
+          "gloss": "of lower varṇa"
+        },
+        {
+          "deva": "गुरुपत्नीनां",
+          "gloss": "of the wives of the teacher"
+        },
+        {
+          "deva": "दूराद्",
+          "gloss": "from afar"
+        },
+        {
+          "deva": "अभिवादनं",
+          "gloss": "salutation"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पादोपस्पर्शनम्",
+          "gloss": "touching of the feet"
+        },
+        {
+          "deva": "३२.५",
+          "gloss": "32.5"
+        }
+      ]
+    },
+    {
+      "number": "32.6",
+      "translation": "One should not, for the teacher's wives, do (such things as) causing extinction of their family, applying collyrium, tying their hair, washing their feet, and the like.",
+      "words": [
+        {
+          "deva": "गुरुपत्नीनां",
+          "gloss": "for the teacher's wives"
+        },
+        {
+          "deva": "गोत्रोत्सादनाञ्जनकेशसंयमनपादप्रक्षालनादीनि",
+          "gloss": "causing extinction of the family, applying collyrium, tying the hair, washing the feet, and the like"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should do"
+        },
+        {
+          "deva": "३२.६",
+          "gloss": "32.6"
+        }
+      ]
+    },
+    {
+      "number": "32.7",
+      "translation": "Even if unacquainted, another man's wife should be addressed as 'sister', 'daughter', or 'mother'.",
+      "words": [
+        {
+          "deva": "असंस्तुतापि",
+          "gloss": "even if unacquainted"
+        },
+        {
+          "deva": "परपत्नी",
+          "gloss": "another's wife"
+        },
+        {
+          "deva": "भगिनीति",
+          "gloss": "as 'sister'"
+        },
+        {
+          "deva": "वाच्या",
+          "gloss": "to be addressed"
+        },
+        {
+          "deva": "पुत्रीति",
+          "gloss": "as 'daughter'"
+        },
+        {
+          "deva": "मातेति",
+          "gloss": "as 'mother'"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "३२.७",
+          "gloss": "32.7"
+        }
+      ]
+    },
+    {
+      "number": "32.8",
+      "translation": "And one should not say 'tvam' (thou) to the teachers.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गुरूणां",
+          "gloss": "to the teachers"
+        },
+        {
+          "deva": "त्वम्",
+          "gloss": "'tvam' (thou)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ब्रूयात्",
+          "gloss": "one should say"
+        },
+        {
+          "deva": "३२.८",
+          "gloss": "32.8"
+        }
+      ]
+    },
+    {
+      "number": "32.9",
+      "translation": "On transgressing that, one should fast; at the end of the day, having propitiated him, one should eat.",
+      "words": [
+        {
+          "deva": "तदतिक्रमे",
+          "gloss": "on transgressing that"
+        },
+        {
+          "deva": "निराहारो",
+          "gloss": "without food (fasting)"
+        },
+        {
+          "deva": "दिवसान्ते",
+          "gloss": "at the end of the day"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "प्रसाद्याश्नीयात्",
+          "gloss": "having propitiated, one should eat"
+        },
+        {
+          "deva": "३२.९",
+          "gloss": "32.9"
+        }
+      ]
+    },
+    {
+      "number": "32.10",
+      "translation": "And one should not engage in contentious talk with the teacher.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गुरुणा",
+          "gloss": "with the teacher"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "विगृह्य",
+          "gloss": "having quarreled"
+        },
+        {
+          "deva": "कथाः",
+          "gloss": "conversations"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should make"
+        },
+        {
+          "deva": "३२.१०",
+          "gloss": "32.10"
+        }
+      ]
+    },
+    {
+      "number": "32.11",
+      "translation": "And one should not (utter) censure of him,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चैवास्य",
+          "gloss": "and indeed of him"
+        },
+        {
+          "deva": "परीवादम्",
+          "gloss": "censure (reviling)"
+        },
+        {
+          "deva": "३२.११",
+          "gloss": "32.11"
+        }
+      ]
+    },
+    {
+      "number": "32.12",
+      "translation": "nor (do) what is not approved.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चानभिप्रेतम्",
+          "gloss": "and what is not approved (desired)"
+        },
+        {
+          "deva": "३२.१२",
+          "gloss": "32.12"
+        }
+      ]
+    },
+    {
+      "number": "32.13",
+      "translation": "But a young wife of the teacher is not to be saluted at the feet here by one who has completed twenty years and knows good and evil.",
+      "words": [
+        {
+          "deva": "गुरुपत्नी",
+          "gloss": "the teacher's wife"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "युवतिर्",
+          "gloss": "young"
+        },
+        {
+          "deva": "नाभिवाद्येह",
+          "gloss": "is not to be saluted here (na abhivādyā iha)"
+        },
+        {
+          "deva": "पादयोः",
+          "gloss": "at the feet"
+        },
+        {
+          "deva": "पूर्णविंशतिवर्षेण",
+          "gloss": "by one who has completed twenty years"
+        },
+        {
+          "deva": "गुणदोषौ",
+          "gloss": "good and evil"
+        },
+        {
+          "deva": "विजानता",
+          "gloss": "by one who knows"
+        },
+        {
+          "deva": "३२.१३",
+          "gloss": "32.13"
+        }
+      ]
+    },
+    {
+      "number": "32.14",
+      "translation": "But a young man may, if he wishes, duly make salutation to the teacher's young wives on earth, saying 'I am so-and-so.'",
+      "words": [
+        {
+          "deva": "कामं",
+          "gloss": "at will (optionally)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "गुरुपत्नीनां",
+          "gloss": "of the teacher's wives"
+        },
+        {
+          "deva": "युवतीनां",
+          "gloss": "young"
+        },
+        {
+          "deva": "युवा",
+          "gloss": "a young man"
+        },
+        {
+          "deva": "भुवि",
+          "gloss": "on earth"
+        },
+        {
+          "deva": "विधिवद्",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "वन्दनं",
+          "gloss": "salutation"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "should make"
+        },
+        {
+          "deva": "असाव्",
+          "gloss": "that one (so-and-so)"
+        },
+        {
+          "deva": "अहम्",
+          "gloss": "I"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ब्रुवन्",
+          "gloss": "saying"
+        },
+        {
+          "deva": "३२.१४",
+          "gloss": "32.14"
+        }
+      ]
+    },
+    {
+      "number": "32.15",
+      "translation": "Having returned from abroad, one should every day perform the grasping of the feet and salutation toward the teacher's wives, remembering the dharma of the good.",
+      "words": [
+        {
+          "deva": "विप्रोष्य",
+          "gloss": "having returned from abroad"
+        },
+        {
+          "deva": "पादग्रहणम्",
+          "gloss": "grasping the feet"
+        },
+        {
+          "deva": "अन्वहं",
+          "gloss": "every day"
+        },
+        {
+          "deva": "चाभिवादनम्",
+          "gloss": "and salutation"
+        },
+        {
+          "deva": "गुरुदारेषु",
+          "gloss": "toward the teacher's wives"
+        },
+        {
+          "deva": "कुर्वीत",
+          "gloss": "one should perform"
+        },
+        {
+          "deva": "सतां",
+          "gloss": "of the good"
+        },
+        {
+          "deva": "धर्मम्",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "अनुस्मरन्",
+          "gloss": "remembering"
+        },
+        {
+          "deva": "३२.१५",
+          "gloss": "32.15"
+        }
+      ]
+    },
+    {
+      "number": "32.16",
+      "translation": "Wealth, kinship, age, action, and knowledge is the fifth; these are grounds of respect, and whichever is later is the greater.",
+      "words": [
+        {
+          "deva": "वित्तं",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "बन्धुर्",
+          "gloss": "kinship (relative)"
+        },
+        {
+          "deva": "वयः",
+          "gloss": "age"
+        },
+        {
+          "deva": "कर्म",
+          "gloss": "action"
+        },
+        {
+          "deva": "विद्या",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "is"
+        },
+        {
+          "deva": "पञ्चमी",
+          "gloss": "the fifth"
+        },
+        {
+          "deva": "एतानि",
+          "gloss": "these"
+        },
+        {
+          "deva": "मानस्थानानि",
+          "gloss": "grounds of honor"
+        },
+        {
+          "deva": "गरीयो",
+          "gloss": "greater"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "which"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whichever"
+        },
+        {
+          "deva": "उत्तरम्",
+          "gloss": "later (higher)"
+        },
+        {
+          "deva": "३२.१६",
+          "gloss": "32.16"
+        }
+      ]
+    },
+    {
+      "number": "32.17",
+      "translation": "A ten-year-old Brahmin and a hundred-year-old king one should know as father and son; but the Brahmin is the father of the two.",
+      "words": [
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a Brahmin"
+        },
+        {
+          "deva": "दशवर्षं",
+          "gloss": "ten years (old)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शतवर्षं",
+          "gloss": "a hundred years (old)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भूमिपम्",
+          "gloss": "a king (lord of the earth)"
+        },
+        {
+          "deva": "पितापुत्रौ",
+          "gloss": "father and son"
+        },
+        {
+          "deva": "विजानीयाद्",
+          "gloss": "one should know"
+        },
+        {
+          "deva": "ब्राह्मणस्",
+          "gloss": "the Brahmin"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "तयोः",
+          "gloss": "of the two"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "३२.१७",
+          "gloss": "32.17"
+        }
+      ]
+    },
+    {
+      "number": "32.18",
+      "translation": "Seniority among Brahmins is by knowledge, among Kṣatriyas by valor, among Vaiśyas by grain and wealth, among Śūdras by birth alone.",
+      "words": [
+        {
+          "deva": "विप्राणां",
+          "gloss": "of the Brahmins"
+        },
+        {
+          "deva": "ज्ञानतो",
+          "gloss": "by knowledge"
+        },
+        {
+          "deva": "ज्यैष्ठ्यं",
+          "gloss": "seniority"
+        },
+        {
+          "deva": "क्षत्रियाणां",
+          "gloss": "of the Kṣatriyas"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "वीर्यतः",
+          "gloss": "by valor"
+        },
+        {
+          "deva": "वैश्यानां",
+          "gloss": "of the Vaiśyas"
+        },
+        {
+          "deva": "धान्यधनतः",
+          "gloss": "by grain and wealth"
+        },
+        {
+          "deva": "शूद्राणाम्",
+          "gloss": "of the Śūdras"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone"
+        },
+        {
+          "deva": "जन्मतः",
+          "gloss": "by birth"
+        },
+        {
+          "deva": "३२.१८",
+          "gloss": "32.18"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

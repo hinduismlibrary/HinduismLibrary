@@ -1,0 +1,1015 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 48",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_48.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-048.txt",
+    "sha256": "73aa06016fcdf096d6202644dd3cc185d50ba87d7b325539fde7a4ace3ac60cb",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 48; direct mūla p/lg elements with IDs ViS_48.1–ViS_48.22 in source order. The adjacent repeated ViS_48.6 source ID is grouped once under its source locator.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "48.1",
+      "translation": "Now, because of deeds done by himself, he should regard himself as guilty (heavy); for his own sake he should cook a prasṛti of barley-gruel (yāvaka).",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "कर्मभिर्",
+          "gloss": "by deeds"
+        },
+        {
+          "deva": "आत्मकृतैर्",
+          "gloss": "done by himself"
+        },
+        {
+          "deva": "गुरुम्",
+          "gloss": "guilty (lit. heavy)"
+        },
+        {
+          "deva": "आत्मानं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "मन्येतात्मार्थे",
+          "gloss": "he should consider—for his own sake (fused)"
+        },
+        {
+          "deva": "प्रसृतियावकं",
+          "gloss": "a prasṛti of yāvaka (barley-gruel)"
+        },
+        {
+          "deva": "श्रपयेत्",
+          "gloss": "he should cook"
+        },
+        {
+          "deva": "४८.१",
+          "gloss": "48.1"
+        }
+      ]
+    },
+    {
+      "number": "48.2",
+      "translation": "He should not offer any of it in the fire.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ततो",
+          "gloss": "from that / therefore"
+        },
+        {
+          "deva": "ऽग्नौ",
+          "gloss": "in the fire (fused with avagraha)"
+        },
+        {
+          "deva": "जुहुयात्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "४८.२",
+          "gloss": "48.2"
+        }
+      ]
+    },
+    {
+      "number": "48.3",
+      "translation": "And there is no offering of bali here.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चात्र",
+          "gloss": "and here (fused च + अत्र)"
+        },
+        {
+          "deva": "बलिकर्म",
+          "gloss": "bali-offering"
+        },
+        {
+          "deva": "४८.३",
+          "gloss": "48.3"
+        }
+      ]
+    },
+    {
+      "number": "48.4",
+      "translation": "He should consecrate with a mantra the uncooked, the being-cooked, and the cooked (barley).",
+      "words": [
+        {
+          "deva": "अशृतं",
+          "gloss": "uncooked"
+        },
+        {
+          "deva": "श्रप्यमाणं",
+          "gloss": "being cooked"
+        },
+        {
+          "deva": "शृतं",
+          "gloss": "cooked"
+        },
+        {
+          "deva": "चाभिमन्त्रयेत्",
+          "gloss": "and he should consecrate (fused)"
+        },
+        {
+          "deva": "४८.४",
+          "gloss": "48.4"
+        }
+      ]
+    },
+    {
+      "number": "48.5",
+      "translation": "While it is being cooked, he should perform a protection (rite).",
+      "words": [
+        {
+          "deva": "श्रप्यमाणे",
+          "gloss": "while being cooked"
+        },
+        {
+          "deva": "रक्षां",
+          "gloss": "protection (rakṣā)"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "४८.५",
+          "gloss": "48.5"
+        }
+      ]
+    },
+    {
+      "number": "48.6",
+      "translation": "Brahmā is the leader of the gods, the ṛṣi of poets, the buffalo of wild beasts, the eagle of vultures, the axe of the forests; Soma passes through the filter, exulting. Thus he ties the darbha grasses.",
+      "words": [
+        {
+          "deva": "ब्रह्मा",
+          "gloss": "Brahmā"
+        },
+        {
+          "deva": "देवानां",
+          "gloss": "of the gods"
+        },
+        {
+          "deva": "पदवीः",
+          "gloss": "leader (or path; padavīḥ)"
+        },
+        {
+          "deva": "कवीनाम्",
+          "gloss": "of poets / sages"
+        },
+        {
+          "deva": "ऋषिर्",
+          "gloss": "the ṛṣi"
+        },
+        {
+          "deva": "विप्राणां",
+          "gloss": "of the inspired poets (vipras)"
+        },
+        {
+          "deva": "महिषो",
+          "gloss": "the buffalo"
+        },
+        {
+          "deva": "मृगाणाम्",
+          "gloss": "of wild beasts"
+        },
+        {
+          "deva": "श्येनो",
+          "gloss": "the eagle / falcon"
+        },
+        {
+          "deva": "गृध्राणां",
+          "gloss": "of the vultures"
+        },
+        {
+          "deva": "स्वधितिर्",
+          "gloss": "the axe (svadhiti)"
+        },
+        {
+          "deva": "वनानां",
+          "gloss": "of the forests"
+        },
+        {
+          "deva": "सोमः",
+          "gloss": "Soma"
+        },
+        {
+          "deva": "पवित्रम्",
+          "gloss": "the filter (pavitra)"
+        },
+        {
+          "deva": "अत्येति",
+          "gloss": "passes across"
+        },
+        {
+          "deva": "रेभन्",
+          "gloss": "exulting / roaring"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "दर्भान्",
+          "gloss": "the darbha grasses"
+        },
+        {
+          "deva": "बध्नाति",
+          "gloss": "he ties"
+        },
+        {
+          "deva": "४८.६",
+          "gloss": "48.6"
+        }
+      ]
+    },
+    {
+      "number": "48.7",
+      "translation": "And having poured the cooked (barley) into a vessel, he should eat it.",
+      "words": [
+        {
+          "deva": "शृतं",
+          "gloss": "cooked"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "it"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "पात्रे",
+          "gloss": "in a vessel"
+        },
+        {
+          "deva": "निषिच्य",
+          "gloss": "having poured"
+        },
+        {
+          "deva": "४८.७",
+          "gloss": "48.7"
+        }
+      ]
+    },
+    {
+      "number": "48.8",
+      "translation": "The gods who are mind-born, delighting in mind, of good skill, the fathers of Dakṣa—may they protect us, may they help us. To them be homage, to them svāhā: thus he should offer in his own self.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "देवा",
+          "gloss": "gods"
+        },
+        {
+          "deva": "मनोजाता",
+          "gloss": "mind-born"
+        },
+        {
+          "deva": "मोनोजुषः",
+          "gloss": "delighting in mind (uncertain: printed मोनोजुषः for मनोजुषः)"
+        },
+        {
+          "deva": "सुदक्षा",
+          "gloss": "of good skill (sudakṣa)"
+        },
+        {
+          "deva": "दक्षपितरस्",
+          "gloss": "the fathers of Dakṣa"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "नः",
+          "gloss": "us"
+        },
+        {
+          "deva": "पान्तु",
+          "gloss": "may they protect"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "नो",
+          "gloss": "us"
+        },
+        {
+          "deva": "ऽवन्तु",
+          "gloss": "may they help (fused with avagraha)"
+        },
+        {
+          "deva": "तेभ्यो",
+          "gloss": "to them"
+        },
+        {
+          "deva": "नमस्",
+          "gloss": "homage (namas)"
+        },
+        {
+          "deva": "तेभ्यः",
+          "gloss": "to them"
+        },
+        {
+          "deva": "स्वाहेत्य्",
+          "gloss": "svāhā—thus (fused)"
+        },
+        {
+          "deva": "आत्मनि",
+          "gloss": "in his own self"
+        },
+        {
+          "deva": "जुहुयात्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "४८.८",
+          "gloss": "48.8"
+        }
+      ]
+    },
+    {
+      "number": "48.9",
+      "translation": "Then, having sipped water, he should touch his navel.",
+      "words": [
+        {
+          "deva": "अथाचान्तो",
+          "gloss": "then, having sipped (water) (fused अथ + आचान्तः)"
+        },
+        {
+          "deva": "नाभिम्",
+          "gloss": "the navel"
+        },
+        {
+          "deva": "आलभेत",
+          "gloss": "he should touch"
+        },
+        {
+          "deva": "४८.९",
+          "gloss": "48.9"
+        }
+      ]
+    },
+    {
+      "number": "48.10",
+      "translation": "O waters, may you become bathed-in and drunk and (as) barley in our belly; may those divine, immortal, truth-increasing ones be free from disease, free from consumption, and without guilt for us.",
+      "words": [
+        {
+          "deva": "स्नाताः",
+          "gloss": "bathed-in (uncertain)"
+        },
+        {
+          "deva": "पीता",
+          "gloss": "drunk (uncertain: printed without visarga)"
+        },
+        {
+          "deva": "भवत",
+          "gloss": "may you become / be (2pl imp.)"
+        },
+        {
+          "deva": "यूयम्",
+          "gloss": "you"
+        },
+        {
+          "deva": "आपो",
+          "gloss": "O waters (āpaḥ)"
+        },
+        {
+          "deva": "ऽस्माकम्",
+          "gloss": "our (fused with avagraha)"
+        },
+        {
+          "deva": "उदरे",
+          "gloss": "in the belly"
+        },
+        {
+          "deva": "यवाः",
+          "gloss": "barley grains (or O barley grains; uncertain)"
+        },
+        {
+          "deva": "ता",
+          "gloss": "those"
+        },
+        {
+          "deva": "अस्मभ्यम्",
+          "gloss": "for us"
+        },
+        {
+          "deva": "अनमीवा",
+          "gloss": "free from disease"
+        },
+        {
+          "deva": "अयक्ष्मा",
+          "gloss": "free from consumption (yakṣma)"
+        },
+        {
+          "deva": "अनागसः",
+          "gloss": "guiltless / without sin"
+        },
+        {
+          "deva": "सन्तु",
+          "gloss": "may they be"
+        },
+        {
+          "deva": "देवीर्",
+          "gloss": "divine (goddesses)"
+        },
+        {
+          "deva": "अमृतां",
+          "gloss": "immortal (uncertain: printed अमृतां)"
+        },
+        {
+          "deva": "ऋतावृध",
+          "gloss": "truth-increasing (ṛta-vṛdh)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "४८.१०",
+          "gloss": "48.10"
+        }
+      ]
+    },
+    {
+      "number": "48.11",
+      "translation": "One desirous of wisdom (should drink it) for three nights.",
+      "words": [
+        {
+          "deva": "त्रिरात्रं",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "मेधार्थी",
+          "gloss": "one desirous of wisdom (medhā-arthin)"
+        },
+        {
+          "deva": "४८.११",
+          "gloss": "48.11"
+        }
+      ]
+    },
+    {
+      "number": "48.12",
+      "translation": "A sinner (should do so) for six nights.",
+      "words": [
+        {
+          "deva": "षड्रात्रं",
+          "gloss": "for six nights"
+        },
+        {
+          "deva": "पापकृत्",
+          "gloss": "a sinner / evildoer (pāpakṛt)"
+        },
+        {
+          "deva": "४८.१२",
+          "gloss": "48.12"
+        }
+      ]
+    },
+    {
+      "number": "48.13",
+      "translation": "Having drunk (it) for seven nights, he purifies one of the great sinners.",
+      "words": [
+        {
+          "deva": "सप्तरात्रं",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "महापातकिनाम्",
+          "gloss": "of the great sinners (mahāpātakins)"
+        },
+        {
+          "deva": "अन्यतमं",
+          "gloss": "one of / any one"
+        },
+        {
+          "deva": "पुनाति",
+          "gloss": "he purifies"
+        },
+        {
+          "deva": "४८.१३",
+          "gloss": "48.13"
+        }
+      ]
+    },
+    {
+      "number": "48.14",
+      "translation": "By twelve nights he burns away even sin committed by previous generations.",
+      "words": [
+        {
+          "deva": "द्वादशरात्रेण",
+          "gloss": "by twelve nights"
+        },
+        {
+          "deva": "पूर्वपुरुषकृतम्",
+          "gloss": "done by former persons / ancestors"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "sin"
+        },
+        {
+          "deva": "निर्दहति",
+          "gloss": "he burns up / destroys"
+        },
+        {
+          "deva": "४८.१४",
+          "gloss": "48.14"
+        }
+      ]
+    },
+    {
+      "number": "48.15",
+      "translation": "Having drunk (it) for a month, he destroys all sins.",
+      "words": [
+        {
+          "deva": "मासं",
+          "gloss": "for a month"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "सर्वपापानि",
+          "gloss": "all sins"
+        },
+        {
+          "deva": "४८.१५",
+          "gloss": "48.15"
+        }
+      ]
+    },
+    {
+      "number": "48.16",
+      "translation": "And for twenty-one nights, (he should drink) of barley freed from cow-dung.",
+      "words": [
+        {
+          "deva": "गोनिहारमुक्तानां",
+          "gloss": "of (barley) freed from cow-dung (goṇīhāra; uncertain spelling)"
+        },
+        {
+          "deva": "यवानाम्",
+          "gloss": "of barley"
+        },
+        {
+          "deva": "एकविंशतिरात्रं",
+          "gloss": "for twenty-one nights"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४८.१६",
+          "gloss": "48.16"
+        }
+      ]
+    },
+    {
+      "number": "48.17",
+      "translation": "You are barley; you are the king of grains, belonging to Varuṇa, joined with honey, the remover of all sins, the purifier upheld by the ṛṣis.",
+      "words": [
+        {
+          "deva": "यवो",
+          "gloss": "barley"
+        },
+        {
+          "deva": "ऽसि",
+          "gloss": "you are (fused with avagraha)"
+        },
+        {
+          "deva": "धान्यराजो",
+          "gloss": "the king of grains"
+        },
+        {
+          "deva": "ऽसि",
+          "gloss": "you are (fused with avagraha)"
+        },
+        {
+          "deva": "वारुणो",
+          "gloss": "belonging to Varuṇa (vāruṇa)"
+        },
+        {
+          "deva": "मधुसंयुतः",
+          "gloss": "joined with honey"
+        },
+        {
+          "deva": "निर्णोदः",
+          "gloss": "the remover / expeller (nirṇoda)"
+        },
+        {
+          "deva": "सर्वपापानां",
+          "gloss": "of all sins"
+        },
+        {
+          "deva": "पवित्रम्",
+          "gloss": "purifier"
+        },
+        {
+          "deva": "ऋषिभिर्",
+          "gloss": "by the ṛṣis"
+        },
+        {
+          "deva": "धृतम्",
+          "gloss": "upheld / held"
+        },
+        {
+          "deva": "४८.१७",
+          "gloss": "48.17"
+        }
+      ]
+    },
+    {
+      "number": "48.18",
+      "translation": "Ghee with barley, honey with barley, or water: barley grains are nectar. May all of you purify my sin, whatever evil deed of mine there may be.",
+      "words": [
+        {
+          "deva": "घृतं",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "यवा",
+          "gloss": "with barley (uncertain: archaic instr. yavā)"
+        },
+        {
+          "deva": "मधु",
+          "gloss": "honey"
+        },
+        {
+          "deva": "यवा",
+          "gloss": "with barley (uncertain: archaic instr. yavā)"
+        },
+        {
+          "deva": "आपो",
+          "gloss": "waters"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "अमृतं",
+          "gloss": "nectar / immortality (amṛta)"
+        },
+        {
+          "deva": "यवाः",
+          "gloss": "barley grains (or O barley grains)"
+        },
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "पुनीत",
+          "gloss": "purify (imperative)"
+        },
+        {
+          "deva": "मे",
+          "gloss": "my"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "sin"
+        },
+        {
+          "deva": "यन्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "मे",
+          "gloss": "of me / my"
+        },
+        {
+          "deva": "किंचन",
+          "gloss": "any / at all"
+        },
+        {
+          "deva": "दुष्कृतम्",
+          "gloss": "evil deed / wrong (duṣkṛta)"
+        },
+        {
+          "deva": "४८.१८",
+          "gloss": "48.18"
+        }
+      ]
+    },
+    {
+      "number": "48.19",
+      "translation": "What is done by speech, done by action, wrongly thought by mind; Alakṣmī and Kālakarṇī—destroy them, O my barley grains.",
+      "words": [
+        {
+          "deva": "वाचा",
+          "gloss": "by speech"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "done"
+        },
+        {
+          "deva": "कर्मकृतं",
+          "gloss": "done by action (karma-kṛta)"
+        },
+        {
+          "deva": "मनसा",
+          "gloss": "by mind"
+        },
+        {
+          "deva": "दुर्विचिन्तितम्",
+          "gloss": "wrongly thought / imagined"
+        },
+        {
+          "deva": "अलक्ष्मीं",
+          "gloss": "Alakṣmī (ill fortune)"
+        },
+        {
+          "deva": "कालकर्णीं",
+          "gloss": "Kālakarṇī (evil omen / demoness)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नाशयध्वं",
+          "gloss": "destroy (2pl imperative)"
+        },
+        {
+          "deva": "यवा",
+          "gloss": "O barley grains"
+        },
+        {
+          "deva": "मम",
+          "gloss": "my"
+        },
+        {
+          "deva": "४८.१९",
+          "gloss": "48.19"
+        }
+      ]
+    },
+    {
+      "number": "48.20",
+      "translation": "What is licked by dogs and pigs, and what is defiled by leftovers; and the failure to serve father and mother—purify that, O my barley grains.",
+      "words": [
+        {
+          "deva": "श्वसूकरावलीढं",
+          "gloss": "licked by dogs and pigs (fused)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "उच्छिष्टोपहतं",
+          "gloss": "defiled by leftovers (ucchiṣṭa)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "what / which"
+        },
+        {
+          "deva": "मातापित्रोर्",
+          "gloss": "of father and mother"
+        },
+        {
+          "deva": "अशुश्रूषां",
+          "gloss": "failure to serve / obey (aśuśrūṣā)"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "पुनीध्वं",
+          "gloss": "purify (2pl imperative)"
+        },
+        {
+          "deva": "यवा",
+          "gloss": "O barley grains"
+        },
+        {
+          "deva": "मम",
+          "gloss": "my"
+        },
+        {
+          "deva": "४८.२०",
+          "gloss": "48.20"
+        }
+      ]
+    },
+    {
+      "number": "48.21",
+      "translation": "Food from a guild, food from a courtesan, and śūdra food, a śrāddha impurity, the food of a thief, a new śrāddha—purify (them), O my barley grains.",
+      "words": [
+        {
+          "deva": "गणान्नं",
+          "gloss": "food from a guild / group (gaṇa-anna)"
+        },
+        {
+          "deva": "गणिकान्नं",
+          "gloss": "food from a courtesan (gaṇikā-anna)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शूद्रान्नं",
+          "gloss": "śūdra food"
+        },
+        {
+          "deva": "श्राद्धसूतकम्",
+          "gloss": "śrāddha impurity / food connected with a śrāddha or sūtaka"
+        },
+        {
+          "deva": "चौरस्यान्नं",
+          "gloss": "food of a thief (fused)"
+        },
+        {
+          "deva": "नवश्राद्धं",
+          "gloss": "new śrāddha (food)"
+        },
+        {
+          "deva": "पुनीध्वं",
+          "gloss": "purify (2pl imperative)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यवा",
+          "gloss": "O barley grains"
+        },
+        {
+          "deva": "मम",
+          "gloss": "my"
+        },
+        {
+          "deva": "४८.२१",
+          "gloss": "48.21"
+        }
+      ]
+    },
+    {
+      "number": "48.22",
+      "translation": "Deceit against a child and wrong, and what is done at the king's gate; the stealing of gold, breach of vow, and the officiating (as priest) for one unfit to sacrifice; the reviling of Brahmins—purify (all) that, O my barley grains.",
+      "words": [
+        {
+          "deva": "बालधूर्तम्",
+          "gloss": "deceit against a child (uncertain)"
+        },
+        {
+          "deva": "अधर्मं",
+          "gloss": "wrong / adharma"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "राजद्वारकृतं",
+          "gloss": "done at the king's gate / court"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "what / which"
+        },
+        {
+          "deva": "सुवर्णस्तैन्यम्",
+          "gloss": "stealing of gold (suvarṇa-stainya)"
+        },
+        {
+          "deva": "अव्रात्यम्",
+          "gloss": "breach of vow / conduct of an avrātya"
+        },
+        {
+          "deva": "अयाज्यस्य",
+          "gloss": "of one not fit to have sacrifice performed (ayājya)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "याजनम्",
+          "gloss": "the officiating (yājana)"
+        },
+        {
+          "deva": "ब्राह्मणानां",
+          "gloss": "of Brahmins"
+        },
+        {
+          "deva": "परीवादं",
+          "gloss": "reviling / reproach (parīvāda)"
+        },
+        {
+          "deva": "पुनीध्वं",
+          "gloss": "purify (2pl imperative)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यवा",
+          "gloss": "O barley grains"
+        },
+        {
+          "deva": "मम",
+          "gloss": "my"
+        },
+        {
+          "deva": "४८.२२",
+          "gloss": "48.22"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "48.8",
+      "reading": "मोनोजुषः",
+      "note": "Printed with ओ in the first syllable where the expected form is मनोजुषः, 'delighting in mind'; glossed as such."
+    },
+    {
+      "unit": "48.10",
+      "reading": "पीता",
+      "note": "Printed without final visarga where nominative plural पीताः might be expected; taken with स्नाताः as 'bathed-in and drunk'."
+    },
+    {
+      "unit": "48.10",
+      "reading": "अमृतां",
+      "note": "Printed with anusvāra; taken as 'immortal' in apposition with the divine ones (cf. the parallel forms अमृताः/अमृता)."
+    },
+    {
+      "unit": "48.10",
+      "reading": "स्नाताः पीता भवत ... यवाः",
+      "note": "The relation of स्नाताः पीता to यूयम् आपो and of यवाः to भवत is syntactically ambiguous; rendered 'may you become bathed-in and drunk and (as) barley in our belly', with यवाः alternatively 'O barley grains'."
+    },
+    {
+      "unit": "48.16",
+      "reading": "गोनिहारमुक्तानां",
+      "note": "Printed गोनिहार with dental n; identified with goṇīhāra, 'cow-dung' (cf. Monier-Williams gonihāra), hence 'barley freed from cow-dung'. The Baudhāyana parallel has गोनिष्क्रान्तानां ('passed out from a cow')."
+    },
+    {
+      "unit": "48.18",
+      "reading": "यवा ... यवा",
+      "note": "The form यवा (twice) is taken as an archaic Vedic instrumental singular, 'with barley' (cf. the Baudhāyana parallel घृतं यवा मधु यवा आपो यवा...); it could alternatively be read as an irregular vocative/nominative plural for यवाः."
+    },
+    {
+      "unit": "48.22",
+      "reading": "बालधूर्तम्",
+      "note": "Compound of uncertain sense; rendered 'deceit against a child'. The Baudhāyana parallel reads बालवृद्धम् ('the young and the old')."
+    }
+  ]
+}

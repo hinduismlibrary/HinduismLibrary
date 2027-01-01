@@ -1,0 +1,427 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 95",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_95.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-095.txt",
+    "sha256": "c4e642814167385d35e180a814cf49259c3486b37e61259f899c0ac19c4da9e3",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 95; direct mūla p/lg elements with IDs ViS_95.1–ViS_95.16 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "95.1",
+      "translation": "A forest-dweller should emaciate his body by austerity.",
+      "words": [
+        {
+          "deva": "वानप्रस्थस्",
+          "gloss": "forest-dweller (vānaprastha)"
+        },
+        {
+          "deva": "तपसा",
+          "gloss": "by austerity"
+        },
+        {
+          "deva": "शरीरं",
+          "gloss": "body"
+        },
+        {
+          "deva": "शोषयेत्",
+          "gloss": "he should dry up/emaciate"
+        },
+        {
+          "deva": "९५.१",
+          "gloss": "95.1"
+        }
+      ]
+    },
+    {
+      "number": "95.2",
+      "translation": "In summer he should practice the five-fire austerity.",
+      "words": [
+        {
+          "deva": "ग्रीष्मे",
+          "gloss": "in summer"
+        },
+        {
+          "deva": "पञ्चतपाः",
+          "gloss": "one practicing the five-fire austerity (pañcatapas)"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९५.२",
+          "gloss": "95.2"
+        }
+      ]
+    },
+    {
+      "number": "95.3",
+      "translation": "In the rainy season he should sleep in the open.",
+      "words": [
+        {
+          "deva": "आकाशशायी",
+          "gloss": "sleeping in the open sky"
+        },
+        {
+          "deva": "प्रावृषि",
+          "gloss": "in the rainy season"
+        },
+        {
+          "deva": "९५.३",
+          "gloss": "95.3"
+        }
+      ]
+    },
+    {
+      "number": "95.4",
+      "translation": "In winter he should wear wet clothes.",
+      "words": [
+        {
+          "deva": "आर्द्रवासा",
+          "gloss": "wearing wet garments"
+        },
+        {
+          "deva": "हेमन्ते",
+          "gloss": "in winter (hemanta)"
+        },
+        {
+          "deva": "९५.४",
+          "gloss": "95.4"
+        }
+      ]
+    },
+    {
+      "number": "95.5",
+      "translation": "He should eat only at night.",
+      "words": [
+        {
+          "deva": "नक्ताशी",
+          "gloss": "eating at night (naktāśin)"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९५.५",
+          "gloss": "95.5"
+        }
+      ]
+    },
+    {
+      "number": "95.6",
+      "translation": "Or he should eat at intervals of one, two, or three days.",
+      "words": [
+        {
+          "deva": "एकान्तरद्व्यन्तरत्र्यन्तराशी",
+          "gloss": "eating at intervals of one, two, or three (days)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९५.६",
+          "gloss": "95.6"
+        }
+      ]
+    },
+    {
+      "number": "95.7",
+      "translation": "He should eat flowers.",
+      "words": [
+        {
+          "deva": "पुष्पाशी",
+          "gloss": "eating flowers (flower-eater)"
+        },
+        {
+          "deva": "९५.७",
+          "gloss": "95.7"
+        }
+      ]
+    },
+    {
+      "number": "95.8",
+      "translation": "He should eat fruits.",
+      "words": [
+        {
+          "deva": "फलाशी",
+          "gloss": "eating fruits (fruit-eater)"
+        },
+        {
+          "deva": "९५.८",
+          "gloss": "95.8"
+        }
+      ]
+    },
+    {
+      "number": "95.9",
+      "translation": "He should eat vegetables.",
+      "words": [
+        {
+          "deva": "शाकाशी",
+          "gloss": "eating vegetables/potherbs"
+        },
+        {
+          "deva": "९५.९",
+          "gloss": "95.9"
+        }
+      ]
+    },
+    {
+      "number": "95.10",
+      "translation": "Or he should eat leaves.",
+      "words": [
+        {
+          "deva": "पर्णाशी",
+          "gloss": "eating leaves (leaf-eater)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९५.१०",
+          "gloss": "95.10"
+        }
+      ]
+    },
+    {
+      "number": "95.11",
+      "translation": "Or he should eat barley-food once at the ends of a fortnight.",
+      "words": [
+        {
+          "deva": "यवान्नं",
+          "gloss": "barley-food"
+        },
+        {
+          "deva": "पक्षान्तयोर्",
+          "gloss": "at the two ends of a fortnight"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "सकृद्",
+          "gloss": "once"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "९५.११",
+          "gloss": "95.11"
+        }
+      ]
+    },
+    {
+      "number": "95.12",
+      "translation": "Or he should live by the cāndrāyaṇa observances.",
+      "words": [
+        {
+          "deva": "चान्द्रायणैर्",
+          "gloss": "by cāndrāyaṇa (lunar) observances"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should live/conduct himself"
+        },
+        {
+          "deva": "९५.१२",
+          "gloss": "95.12"
+        }
+      ]
+    },
+    {
+      "number": "95.13",
+      "translation": "He should grind (his food) with a stone.",
+      "words": [
+        {
+          "deva": "अश्मकुट्टः",
+          "gloss": "one who grinds with a stone (aśmakutta)"
+        },
+        {
+          "deva": "९५.१३",
+          "gloss": "95.13"
+        }
+      ]
+    },
+    {
+      "number": "95.14",
+      "translation": "Or he should use his teeth as a mortar.",
+      "words": [
+        {
+          "deva": "दन्तोलूखलिको",
+          "gloss": "one who uses his teeth as a mortar"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९५.१४",
+          "gloss": "95.14"
+        }
+      ]
+    },
+    {
+      "number": "95.15",
+      "translation": "This entire world, divine and human, is rooted in austerity, has austerity as its middle and austerity as its end, and is upheld by austerity.",
+      "words": [
+        {
+          "deva": "तपोमूलम्",
+          "gloss": "having austerity as its root"
+        },
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "entire"
+        },
+        {
+          "deva": "देवमानुषिकं",
+          "gloss": "divine and human"
+        },
+        {
+          "deva": "जगत्",
+          "gloss": "world"
+        },
+        {
+          "deva": "तपोमध्यं",
+          "gloss": "having austerity as its middle"
+        },
+        {
+          "deva": "तपो",
+          "gloss": "austerity (in तपो ऽन्तम्)"
+        },
+        {
+          "deva": "ऽन्तं",
+          "gloss": "as end (अन्तम्, with avagraha)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तपसा",
+          "gloss": "by austerity"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "धृतम्",
+          "gloss": "upheld/sustained"
+        },
+        {
+          "deva": "९५.१५",
+          "gloss": "95.15"
+        }
+      ]
+    },
+    {
+      "number": "95.16",
+      "translation": "Whatever is hard to practice, whatever is hard to attain, whatever is far, and whatever is difficult to do — all that is attainable by austerity, for austerity is hard to overcome.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "दुष्चरं",
+          "gloss": "hard to practice"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "दुरापं",
+          "gloss": "hard to attain"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "दूरं",
+          "gloss": "far (distant)"
+        },
+        {
+          "deva": "यच्",
+          "gloss": "and whatever"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दुष्करम्",
+          "gloss": "difficult to do"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "all"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "तपसा",
+          "gloss": "by austerity"
+        },
+        {
+          "deva": "साध्यं",
+          "gloss": "attainable/accomplishable"
+        },
+        {
+          "deva": "तपो",
+          "gloss": "austerity"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for/indeed"
+        },
+        {
+          "deva": "दुरतिक्रमम्",
+          "gloss": "hard to overcome"
+        },
+        {
+          "deva": "९५.१६",
+          "gloss": "95.16"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

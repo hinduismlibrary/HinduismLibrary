@@ -1,0 +1,1241 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 64",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_64.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-064.txt",
+    "sha256": "cef190bcf8cd16d4db3643a9bcf569b52ada673e359eb7a149b4ad0439703497",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 64; direct mūla p/lg elements with IDs ViS_64.1–ViS_64.42 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "64.1",
+      "translation": "One should not bathe at others' watering places.",
+      "words": [
+        {
+          "deva": "परनिपानेषु",
+          "gloss": "at others' watering places"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्नानम्",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "६४.१",
+          "gloss": "64.1"
+        }
+      ]
+    },
+    {
+      "number": "64.2",
+      "translation": "In an emergency he may do that after lifting out five lumps from the water.",
+      "words": [
+        {
+          "deva": "आचरेत्",
+          "gloss": "he should do/perform"
+        },
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "पिण्डान्",
+          "gloss": "lumps (of earth)"
+        },
+        {
+          "deva": "उद्धृत्यापस्",
+          "gloss": "having lifted out from the water (fused उद्धृत्य + अपः, ablative/genitive) (uncertain)"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "आपदि",
+          "gloss": "in an emergency"
+        },
+        {
+          "deva": "६४.२",
+          "gloss": "64.2"
+        }
+      ]
+    },
+    {
+      "number": "64.3",
+      "translation": "Not when food is undigested.",
+      "words": [
+        {
+          "deva": "नाजीर्णे",
+          "gloss": "not when [food is] undigested (fused न + अजीर्णे)"
+        },
+        {
+          "deva": "६४.३",
+          "gloss": "64.3"
+        }
+      ]
+    },
+    {
+      "number": "64.4",
+      "translation": "Nor when ill.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चातुरः",
+          "gloss": "and when ill (fused च + आतुरः)"
+        },
+        {
+          "deva": "६४.४",
+          "gloss": "64.4"
+        }
+      ]
+    },
+    {
+      "number": "64.5",
+      "translation": "Nor naked.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नग्नः",
+          "gloss": "naked"
+        },
+        {
+          "deva": "६४.५",
+          "gloss": "64.5"
+        }
+      ]
+    },
+    {
+      "number": "64.6",
+      "translation": "Nor at night.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रात्रौ",
+          "gloss": "at night"
+        },
+        {
+          "deva": "६४.६",
+          "gloss": "64.6"
+        }
+      ]
+    },
+    {
+      "number": "64.7",
+      "translation": "Except at the sight of Rāhu.",
+      "words": [
+        {
+          "deva": "राहुदर्शनवर्जम्",
+          "gloss": "except at the appearance/sight of Rāhu (eclipse)"
+        },
+        {
+          "deva": "६४.७",
+          "gloss": "64.7"
+        }
+      ]
+    },
+    {
+      "number": "64.8",
+      "translation": "Nor at the twilights.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संध्ययोः",
+          "gloss": "at the twilights"
+        },
+        {
+          "deva": "६४.८",
+          "gloss": "64.8"
+        }
+      ]
+    },
+    {
+      "number": "64.9",
+      "translation": "One accustomed to morning bathing should bathe after seeing the eastern quarter red as the dawn.",
+      "words": [
+        {
+          "deva": "प्रातःस्नानशीलो",
+          "gloss": "one accustomed to morning bathing (fused प्रातःस्नानशीलः)"
+        },
+        {
+          "deva": "ऽरुणताम्रां",
+          "gloss": "red as the dawn/copper-red (fused अरुणताम्राम्)"
+        },
+        {
+          "deva": "प्राचीम्",
+          "gloss": "the eastern quarter"
+        },
+        {
+          "deva": "आलोक्य",
+          "gloss": "having seen/looked at"
+        },
+        {
+          "deva": "स्नायात्",
+          "gloss": "should bathe"
+        },
+        {
+          "deva": "६४.९",
+          "gloss": "64.9"
+        }
+      ]
+    },
+    {
+      "number": "64.10",
+      "translation": "Having bathed, he should not shake his head.",
+      "words": [
+        {
+          "deva": "स्नातः",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "शिरो",
+          "gloss": "the head (fused शिरः before न)"
+        },
+        {
+          "deva": "नावधुनेत्",
+          "gloss": "should not shake off (fused न + अवधुनेत्)"
+        },
+        {
+          "deva": "६४.१०",
+          "gloss": "64.10"
+        }
+      ]
+    },
+    {
+      "number": "64.11",
+      "translation": "Nor should he remove the water from his limbs.",
+      "words": [
+        {
+          "deva": "नाङ्गेभ्यस्",
+          "gloss": "not from the limbs (fused न + अङ्गेभ्यः)"
+        },
+        {
+          "deva": "तोयम्",
+          "gloss": "water"
+        },
+        {
+          "deva": "उद्धरेत्",
+          "gloss": "should remove"
+        },
+        {
+          "deva": "६४.११",
+          "gloss": "64.11"
+        }
+      ]
+    },
+    {
+      "number": "64.12",
+      "translation": "Nor should he touch [anything] with oil (or: like oil).",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तैलवत्",
+          "gloss": "like oil / with oil (uncertain)"
+        },
+        {
+          "deva": "संस्पृशेत्",
+          "gloss": "should touch"
+        },
+        {
+          "deva": "६४.१२",
+          "gloss": "64.12"
+        }
+      ]
+    },
+    {
+      "number": "64.13",
+      "translation": "He should not wear a previously worn garment that has not been washed.",
+      "words": [
+        {
+          "deva": "नाप्रक्षालितं",
+          "gloss": "not unwashed (fused न + अप्रक्षालितम्)"
+        },
+        {
+          "deva": "पूर्वधृतं",
+          "gloss": "previously worn"
+        },
+        {
+          "deva": "वसनं",
+          "gloss": "garment"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "should wear"
+        },
+        {
+          "deva": "६४.१३",
+          "gloss": "64.13"
+        }
+      ]
+    },
+    {
+      "number": "64.14",
+      "translation": "Only after bathing should he wear washed garments with a turban.",
+      "words": [
+        {
+          "deva": "स्नात",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "एव",
+          "gloss": "only/indeed"
+        },
+        {
+          "deva": "सोष्णीषे",
+          "gloss": "with a turban/head-cloth (fused स-उष्णीषे)"
+        },
+        {
+          "deva": "धौते",
+          "gloss": "washed (dual)"
+        },
+        {
+          "deva": "वाससी",
+          "gloss": "two garments (dual)"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "should wear"
+        },
+        {
+          "deva": "६४.१४",
+          "gloss": "64.14"
+        }
+      ]
+    },
+    {
+      "number": "64.15",
+      "translation": "He should not hold conversation with mlecchas, outcastes, or fallen persons.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "म्लेच्छान्त्यजपतितैः",
+          "gloss": "with mlecchas, outcastes (antyajas), and fallen persons"
+        },
+        {
+          "deva": "सह",
+          "gloss": "with"
+        },
+        {
+          "deva": "संभाषणं",
+          "gloss": "conversation"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should do"
+        },
+        {
+          "deva": "६४.१५",
+          "gloss": "64.15"
+        }
+      ]
+    },
+    {
+      "number": "64.16",
+      "translation": "He should bathe at springs, divinely made tanks, and lakes.",
+      "words": [
+        {
+          "deva": "स्नायात्",
+          "gloss": "should bathe"
+        },
+        {
+          "deva": "प्रस्रवणदेवखातसरोवरेषु",
+          "gloss": "at springs, divinely made tanks, and lakes"
+        },
+        {
+          "deva": "६४.१६",
+          "gloss": "64.16"
+        }
+      ]
+    },
+    {
+      "number": "64.17",
+      "translation": "Water standing on the ground is purer than water drawn up; flowing water is purer than stationary water; river water is purer than that; even than that is water received from a good man; Ganges water is purer than all.",
+      "words": [
+        {
+          "deva": "उद्धृतात्",
+          "gloss": "than/what is drawn up"
+        },
+        {
+          "deva": "भूमिष्ठम्",
+          "gloss": "standing on the ground"
+        },
+        {
+          "deva": "उदकं",
+          "gloss": "water"
+        },
+        {
+          "deva": "पुण्यं",
+          "gloss": "pure/purer"
+        },
+        {
+          "deva": "स्थावरात्",
+          "gloss": "than the stationary"
+        },
+        {
+          "deva": "प्रस्रवत्",
+          "gloss": "flowing (water)"
+        },
+        {
+          "deva": "तस्मान्",
+          "gloss": "than that"
+        },
+        {
+          "deva": "नादेयं",
+          "gloss": "river water (nādeya)"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "than that"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "साधुपरिगृहीतं",
+          "gloss": "received from a good man"
+        },
+        {
+          "deva": "सर्वत",
+          "gloss": "from all/everywhere"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "गाङ्गम्",
+          "gloss": "Ganges water"
+        },
+        {
+          "deva": "६४.१७",
+          "gloss": "64.17"
+        }
+      ]
+    },
+    {
+      "number": "64.18",
+      "translation": "Having removed dirt with earth and water, he should immerse himself in the water and sit, and should consecrate the tīrtha with the three [verses] beginning 'āpo hi ṣṭhā', the four beginning 'hiraṇyavarṇā', and 'idam āpaḥ pravahata'.",
+      "words": [
+        {
+          "deva": "मृत्तोयैः",
+          "gloss": "with earth and water"
+        },
+        {
+          "deva": "कृतमलापकऋषो",
+          "gloss": "having accomplished the removal of dirt (irregular कृतमलापकऋषो, likely for कृतमलापकर्षो) (uncertain)"
+        },
+        {
+          "deva": "ऽप्सु",
+          "gloss": "in the water (fused अप्सु)"
+        },
+        {
+          "deva": "निमज्ज्योपविश्यापो",
+          "gloss": "having immersed and sat down; 'āpo' (fused निमज्ज्य + उपविश्य + आपो)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "'hi' (in the mantra)"
+        },
+        {
+          "deva": "ष्ठेति",
+          "gloss": "'ṣṭhā'—thus (fused ष्ठा + इति)"
+        },
+        {
+          "deva": "तिसृभिर्",
+          "gloss": "with three (verses)"
+        },
+        {
+          "deva": "हिरण्यवर्णेति",
+          "gloss": "'hiraṇyavarṇā'—thus (fused हिरण्यवर्णा + इति)"
+        },
+        {
+          "deva": "चतसृभिर्",
+          "gloss": "with four (verses)"
+        },
+        {
+          "deva": "इदम्",
+          "gloss": "'idam'"
+        },
+        {
+          "deva": "आपः",
+          "gloss": "'āpaḥ'"
+        },
+        {
+          "deva": "प्रवहतेति",
+          "gloss": "'pravahata'—thus (fused प्रवहत + इति)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तीर्थम्",
+          "gloss": "the tīrtha"
+        },
+        {
+          "deva": "अभिमन्त्रयेत्",
+          "gloss": "should consecrate/invoke with mantras"
+        },
+        {
+          "deva": "६४.१८",
+          "gloss": "64.18"
+        }
+      ]
+    },
+    {
+      "number": "64.19",
+      "translation": "Then, immersed in the water, he should recite the Aghamarṣaṇa three times.",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then (fused ततः)"
+        },
+        {
+          "deva": "ऽप्सु",
+          "gloss": "in the water (fused अप्सु)"
+        },
+        {
+          "deva": "निमग्नस्",
+          "gloss": "immersed"
+        },
+        {
+          "deva": "त्रिर्",
+          "gloss": "three times"
+        },
+        {
+          "deva": "अघमर्षणं",
+          "gloss": "the Aghamarṣaṇa"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "should recite"
+        },
+        {
+          "deva": "६४.१९",
+          "gloss": "64.19"
+        }
+      ]
+    },
+    {
+      "number": "64.20",
+      "translation": "Or [he should recite] 'tad viṣṇoḥ paramaṃ padam'.",
+      "words": [
+        {
+          "deva": "तद्विष्णोः",
+          "gloss": "'tad viṣṇoḥ' (fused तत् + विष्णोः)"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "पदम्",
+          "gloss": "foot/abode"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "६४.२०",
+          "gloss": "64.20"
+        }
+      ]
+    },
+    {
+      "number": "64.21",
+      "translation": "And the Drupadā and the Sāvitrī.",
+      "words": [
+        {
+          "deva": "द्रुपदां",
+          "gloss": "the Drupadā"
+        },
+        {
+          "deva": "सावित्रीं",
+          "gloss": "the Sāvitrī"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६४.२१",
+          "gloss": "64.21"
+        }
+      ]
+    },
+    {
+      "number": "64.22",
+      "translation": "Or the anuvāka [beginning] 'yuñjate manaḥ'.",
+      "words": [
+        {
+          "deva": "युञ्जते",
+          "gloss": "'yuñjate'"
+        },
+        {
+          "deva": "मन",
+          "gloss": "'manaḥ' (printed मन before इति)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (fused इति)"
+        },
+        {
+          "deva": "अनुवाकं",
+          "gloss": "the anuvāka"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "६४.२२",
+          "gloss": "64.22"
+        }
+      ]
+    },
+    {
+      "number": "64.23",
+      "translation": "Or the Puruṣasūkta.",
+      "words": [
+        {
+          "deva": "पुरुषसूक्तं",
+          "gloss": "the Puruṣasūkta"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "६४.२३",
+          "gloss": "64.23"
+        }
+      ]
+    },
+    {
+      "number": "64.24",
+      "translation": "Having bathed, and wearing wet clothes, he should perform the tarpana to gods and ancestors while standing in the water.",
+      "words": [
+        {
+          "deva": "स्नातश्",
+          "gloss": "having bathed (fused स्नातः)"
+        },
+        {
+          "deva": "चार्द्रवासा",
+          "gloss": "and wearing wet clothes (fused च + आर्द्रवासाः)"
+        },
+        {
+          "deva": "देवपितृतर्पणम्",
+          "gloss": "the tarpana to gods and ancestors"
+        },
+        {
+          "deva": "अम्भःस्थ",
+          "gloss": "standing in water"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed/only"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "६४.२४",
+          "gloss": "64.24"
+        }
+      ]
+    },
+    {
+      "number": "64.25",
+      "translation": "But if he has changed his clothes, after emerging from the tīrtha [he should perform it].",
+      "words": [
+        {
+          "deva": "परिवर्तितवासाश्",
+          "gloss": "one whose garment has been changed/one who has changed clothes"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "तीर्थम्",
+          "gloss": "the tīrtha"
+        },
+        {
+          "deva": "उत्तीर्य",
+          "gloss": "having emerged from"
+        },
+        {
+          "deva": "६४.२५",
+          "gloss": "64.25"
+        }
+      ]
+    },
+    {
+      "number": "64.26",
+      "translation": "Without performing the tarpana to gods and ancestors, he should not wring out the bathing cloth.",
+      "words": [
+        {
+          "deva": "अकृत्वा",
+          "gloss": "without having done"
+        },
+        {
+          "deva": "देवपितृतर्पणं",
+          "gloss": "the tarpana to gods and ancestors"
+        },
+        {
+          "deva": "स्नानशाटीं",
+          "gloss": "the bathing cloth"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पीडयेत्",
+          "gloss": "should wring/press"
+        },
+        {
+          "deva": "६४.२६",
+          "gloss": "64.26"
+        }
+      ]
+    },
+    {
+      "number": "64.27",
+      "translation": "Having bathed and sipped water, he should sip water according to rule.",
+      "words": [
+        {
+          "deva": "स्नात्वाचम्य",
+          "gloss": "having bathed and sipped water (fused स्नात्वा + आचम्य)"
+        },
+        {
+          "deva": "विधिवद्",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "उपस्पृशेत्",
+          "gloss": "should sip/touch water"
+        },
+        {
+          "deva": "६४.२७",
+          "gloss": "64.27"
+        }
+      ]
+    },
+    {
+      "number": "64.28",
+      "translation": "With the Puruṣasūkta, verse by verse, he should offer flowers to Puruṣa.",
+      "words": [
+        {
+          "deva": "पुरुषसूक्तेन",
+          "gloss": "with the Puruṣasūkta"
+        },
+        {
+          "deva": "प्रत्यृचं",
+          "gloss": "verse by verse/for each verse"
+        },
+        {
+          "deva": "पुरुषाय",
+          "gloss": "to Puruṣa"
+        },
+        {
+          "deva": "पुष्पानि",
+          "gloss": "flowers"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should offer"
+        },
+        {
+          "deva": "६४.२८",
+          "gloss": "64.28"
+        }
+      ]
+    },
+    {
+      "number": "64.29",
+      "translation": "And handfuls of water [he should offer].",
+      "words": [
+        {
+          "deva": "उदकाञ्जलींश्",
+          "gloss": "handfuls of water (acc. pl.)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६४.२९",
+          "gloss": "64.29"
+        }
+      ]
+    },
+    {
+      "number": "64.30",
+      "translation": "At the very beginning he should perform the tarpana of the gods with the divine tīrtha.",
+      "words": [
+        {
+          "deva": "आदाव्",
+          "gloss": "at first/in the beginning"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "दैवेन",
+          "gloss": "with the divine"
+        },
+        {
+          "deva": "तीर्थेन",
+          "gloss": "with the tīrtha"
+        },
+        {
+          "deva": "देवानां",
+          "gloss": "of the gods"
+        },
+        {
+          "deva": "तर्पणं",
+          "gloss": "tarpana"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "६४.३०",
+          "gloss": "64.30"
+        }
+      ]
+    },
+    {
+      "number": "64.31",
+      "translation": "After that, with the ancestral [tīrtha], [the tarpana] of the ancestors.",
+      "words": [
+        {
+          "deva": "तदनन्तरं",
+          "gloss": "after that (fused तद् + अनन्तरम्)"
+        },
+        {
+          "deva": "पित्र्येण",
+          "gloss": "with the ancestral [tīrtha/rite]"
+        },
+        {
+          "deva": "पितॄणाम्",
+          "gloss": "of the ancestors"
+        },
+        {
+          "deva": "६४.३१",
+          "gloss": "64.31"
+        }
+      ]
+    },
+    {
+      "number": "64.32",
+      "translation": "There, first, he should perform the tarpana for those of his own lineage.",
+      "words": [
+        {
+          "deva": "तत्रादौ",
+          "gloss": "there first (fused तत्र + आदौ)"
+        },
+        {
+          "deva": "स्ववंश्यानां",
+          "gloss": "of those of one's own lineage"
+        },
+        {
+          "deva": "तर्पणं",
+          "gloss": "tarpana"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "६४.३२",
+          "gloss": "64.32"
+        }
+      ]
+    },
+    {
+      "number": "64.33",
+      "translation": "Then [the tarpana] of relations and kinsmen.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "संबन्धिबान्धवानाम्",
+          "gloss": "of relations and kinsmen"
+        },
+        {
+          "deva": "६४.३३",
+          "gloss": "64.33"
+        }
+      ]
+    },
+    {
+      "number": "64.34",
+      "translation": "Then of friends.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "सुहृदाम्",
+          "gloss": "of friends"
+        },
+        {
+          "deva": "६४.३४",
+          "gloss": "64.34"
+        }
+      ]
+    },
+    {
+      "number": "64.35",
+      "translation": "Thus he should be a daily bather.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "नित्यस्नायी",
+          "gloss": "one bathing daily/a daily bather"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be/become"
+        },
+        {
+          "deva": "६४.३५",
+          "gloss": "64.35"
+        }
+      ]
+    },
+    {
+      "number": "64.36",
+      "translation": "Having bathed, he should recite the purifying hymns (Pavitras) according to his ability.",
+      "words": [
+        {
+          "deva": "स्नातश्",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पवित्राणि",
+          "gloss": "the purifying hymns (Pavitras)"
+        },
+        {
+          "deva": "यथाशक्ति",
+          "gloss": "according to ability"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "should recite"
+        },
+        {
+          "deva": "६४.३६",
+          "gloss": "64.36"
+        }
+      ]
+    },
+    {
+      "number": "64.37",
+      "translation": "Especially the Sāvitrī.",
+      "words": [
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        },
+        {
+          "deva": "सावित्रीम्",
+          "gloss": "the Sāvitrī"
+        },
+        {
+          "deva": "६४.३७",
+          "gloss": "64.37"
+        }
+      ]
+    },
+    {
+      "number": "64.38",
+      "translation": "And the Puruṣasūkta.",
+      "words": [
+        {
+          "deva": "पुरुषसूक्तं",
+          "gloss": "the Puruṣasūkta"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६४.३८",
+          "gloss": "64.38"
+        }
+      ]
+    },
+    {
+      "number": "64.39",
+      "translation": "There is nothing greater than these two.",
+      "words": [
+        {
+          "deva": "नैताभ्याम्",
+          "gloss": "than these two (fused न + एताभ्याम्)"
+        },
+        {
+          "deva": "अधिकम्",
+          "gloss": "more/greater"
+        },
+        {
+          "deva": "अस्ति",
+          "gloss": "is/exists"
+        },
+        {
+          "deva": "६४.३९",
+          "gloss": "64.39"
+        }
+      ]
+    },
+    {
+      "number": "64.40",
+      "translation": "A bathed person becomes eligible for divine and ancestral rites, and likewise for reciting the purifying hymns and for giving as prescribed by rule.",
+      "words": [
+        {
+          "deva": "स्नातो",
+          "gloss": "a bathed person (fused स्नातः)"
+        },
+        {
+          "deva": "ऽधिकारी",
+          "gloss": "eligible/authorized (fused अधिकारी)"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "दैवे",
+          "gloss": "in the divine"
+        },
+        {
+          "deva": "पित्र्ये",
+          "gloss": "in the ancestral"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कर्मणि",
+          "gloss": "rite/action"
+        },
+        {
+          "deva": "पवित्राणां",
+          "gloss": "of the Pavitras (purifying hymns)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "जप्ये",
+          "gloss": "in the recitation/japa"
+        },
+        {
+          "deva": "दाने",
+          "gloss": "in giving"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विधिबोधिते",
+          "gloss": "prescribed/taught by rule"
+        },
+        {
+          "deva": "६४.४०",
+          "gloss": "64.40"
+        }
+      ]
+    },
+    {
+      "number": "64.41",
+      "translation": "Alakṣmī, Kālakarṇī, a bad dream, and an evil thought perish for one sprinkled with mere water—such is the rule.",
+      "words": [
+        {
+          "deva": "अलक्स्मीः",
+          "gloss": "Alakṣmī (misfortune; printed अलक्स्मीः for अलक्ष्मीः) (uncertain)"
+        },
+        {
+          "deva": "कालकर्णी",
+          "gloss": "Kālakarṇī (evil omen/demoness)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दुःस्वप्नं",
+          "gloss": "a bad dream"
+        },
+        {
+          "deva": "दुर्विचिन्तितम्",
+          "gloss": "an evil thought"
+        },
+        {
+          "deva": "अब्मात्रेणाभिषिक्तस्य",
+          "gloss": "of one sprinkled with mere water (fused अब्मात्रेण + अभिषिक्तस्य)"
+        },
+        {
+          "deva": "नश्यन्त",
+          "gloss": "they perish (printed नश्यन्त for नश्यन्ति) (uncertain)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "धारणा",
+          "gloss": "the rule/conviction"
+        },
+        {
+          "deva": "६४.४१",
+          "gloss": "64.41"
+        }
+      ]
+    },
+    {
+      "number": "64.42",
+      "translation": "For a daily bather does not see the painful torment of Yama; by daily bathing, even men who are sinners are purified.",
+      "words": [
+        {
+          "deva": "याम्यं",
+          "gloss": "belonging to Yama/hellish"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "यातनादुःखं",
+          "gloss": "the suffering of torments"
+        },
+        {
+          "deva": "नित्यस्नायी",
+          "gloss": "one bathing daily/a daily bather"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पश्यति",
+          "gloss": "sees/experiences"
+        },
+        {
+          "deva": "नित्यस्नानेन",
+          "gloss": "by daily bathing"
+        },
+        {
+          "deva": "पूयन्ते",
+          "gloss": "are purified"
+        },
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even (fused अपि)"
+        },
+        {
+          "deva": "पापकृतो",
+          "gloss": "sinners/evil-doers (fused पापकृतः)"
+        },
+        {
+          "deva": "नराः",
+          "gloss": "men"
+        },
+        {
+          "deva": "६४.४२",
+          "gloss": "64.42"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "64.2",
+      "reading": "उद्धृत्यापस्",
+      "note": "The fused form is taken as उद्धृत्य + अपः (ablative/genitive singular, 'from the water'), following the parallel rule about five piṇḍas; the precise construction is compact and somewhat uncertain."
+    },
+    {
+      "unit": "64.12",
+      "reading": "न तैलवत् संस्पृशेत्",
+      "note": "तैलवत् may mean 'with oil' or 'like oil'; the exact prohibited action is uncertain."
+    },
+    {
+      "unit": "64.18",
+      "reading": "कृतमलापकऋषो",
+      "note": "Printed कृतमलापकऋषो is irregular, likely for कृतमलापकर्षो ('having accomplished removal of dirt')."
+    },
+    {
+      "unit": "64.41",
+      "reading": "अलक्स्मीः",
+      "note": "Printed अलक्स्मीः is an irregular spelling for अलक्ष्मीः (Alakṣmī, misfortune)."
+    },
+    {
+      "unit": "64.41",
+      "reading": "नश्यन्त",
+      "note": "Printed नश्यन्त appears irregular for नश्यन्ति ('they perish'), the expected third-person plural active form."
+    }
+  ]
+}

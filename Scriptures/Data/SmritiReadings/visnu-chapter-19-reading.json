@@ -1,0 +1,875 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 19",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_19.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-019.txt",
+    "sha256": "8bab216eda08c775f685d26438d1880b91b2e050cee0eb4a6f4a5a4221880fbb",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 19; direct mūla p/lg elements with IDs ViS_19.1–ViS_19.24 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "19.1",
+      "translation": "One should not have a śūdra carry out a dead twice-born man.",
+      "words": [
+        {
+          "deva": "मृतं",
+          "gloss": "dead"
+        },
+        {
+          "deva": "द्विजं",
+          "gloss": "twice-born (man)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शूद्रेण",
+          "gloss": "by a śūdra"
+        },
+        {
+          "deva": "निर्हारयेत्",
+          "gloss": "should cause to be carried out"
+        },
+        {
+          "deva": "१९.१",
+          "gloss": "19.1"
+        }
+      ]
+    },
+    {
+      "number": "19.2",
+      "translation": "Nor should a twice-born man carry out a śūdra.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शूद्रं",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "द्विजेन",
+          "gloss": "by a twice-born"
+        },
+        {
+          "deva": "१९.२",
+          "gloss": "19.2"
+        }
+      ]
+    },
+    {
+      "number": "19.3",
+      "translation": "Sons should carry out their father and mother.",
+      "words": [
+        {
+          "deva": "पितरं",
+          "gloss": "father"
+        },
+        {
+          "deva": "मातरं",
+          "gloss": "mother"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुत्रा",
+          "gloss": "sons"
+        },
+        {
+          "deva": "निर्हरेयुः",
+          "gloss": "should carry out"
+        },
+        {
+          "deva": "१९.३",
+          "gloss": "19.3"
+        }
+      ]
+    },
+    {
+      "number": "19.4",
+      "translation": "Śūdras should not carry out even a twice-born father.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "द्विजं",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "पितरम्",
+          "gloss": "father"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "शूद्राः",
+          "gloss": "śūdras"
+        },
+        {
+          "deva": "१९.४",
+          "gloss": "19.4"
+        }
+      ]
+    },
+    {
+      "number": "19.5",
+      "translation": "Those brāhmaṇas who carry out a brāhmaṇa without kin become sharers of the heavenly world.",
+      "words": [
+        {
+          "deva": "ब्राह्मणम्",
+          "gloss": "brāhmaṇa"
+        },
+        {
+          "deva": "अनाथं",
+          "gloss": "without kin"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "ब्राह्मणा",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "निर्हरन्ति",
+          "gloss": "carry out"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "स्वर्गलोकभाजः",
+          "gloss": "sharers of the heavenly world"
+        },
+        {
+          "deva": "१९.५",
+          "gloss": "19.5"
+        }
+      ]
+    },
+    {
+      "number": "19.6",
+      "translation": "And having carried out the deceased relative and performed the rites, they should approach the pyre by the non-clockwise path and immerse themselves in water with their clothes on.",
+      "words": [
+        {
+          "deva": "निर्हृत्य",
+          "gloss": "having carried out"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बान्धवं",
+          "gloss": "the relative"
+        },
+        {
+          "deva": "प्रेतं",
+          "gloss": "the deceased"
+        },
+        {
+          "deva": "संष्कृत्याप्रदक्षिणेन",
+          "gloss": "having performed the rites; by the non-clockwise [path] (printed संष्कृत्य irregular for संस्कृत्य; uncertain)"
+        },
+        {
+          "deva": "चिताम्",
+          "gloss": "pyre"
+        },
+        {
+          "deva": "अभिगम्याप्सु",
+          "gloss": "having approached; in the waters"
+        },
+        {
+          "deva": "सवाससो",
+          "gloss": "with clothes on"
+        },
+        {
+          "deva": "निमज्जनं",
+          "gloss": "immersion"
+        },
+        {
+          "deva": "कुर्युः",
+          "gloss": "they should perform"
+        },
+        {
+          "deva": "१९.६",
+          "gloss": "19.6"
+        }
+      ]
+    },
+    {
+      "number": "19.7",
+      "translation": "Having made the water offering to the deceased, they should give one piṇḍa on kuśa grass.",
+      "words": [
+        {
+          "deva": "प्रेतस्योदकनिर्वपणं",
+          "gloss": "the water offering for the deceased (pretasya + udaka-nirvapaṇam)"
+        },
+        {
+          "deva": "कृत्वैकं",
+          "gloss": "having done; one (kṛtvā + ekam)"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa (rice ball)"
+        },
+        {
+          "deva": "कुशेषु",
+          "gloss": "on kuśa grasses"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "they should give"
+        },
+        {
+          "deva": "१९.७",
+          "gloss": "19.7"
+        }
+      ]
+    },
+    {
+      "number": "19.8",
+      "translation": "And with their clothes changed, having bitten nimba leaves, having placed a foot on the stone at the door, they should enter the house.",
+      "words": [
+        {
+          "deva": "प्रिवर्तितवाससश्",
+          "gloss": "with changed clothes (printed प्रिवर्तित- irregular for परिवर्तित-; uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "निम्बपत्राणि",
+          "gloss": "nimba leaves"
+        },
+        {
+          "deva": "विदश्य",
+          "gloss": "having bitten"
+        },
+        {
+          "deva": "द्वार्य्",
+          "gloss": "at the door (sandhi form of द्वारि)"
+        },
+        {
+          "deva": "अश्मनि",
+          "gloss": "on a stone"
+        },
+        {
+          "deva": "पदन्यासं",
+          "gloss": "placing of a foot"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "गृहं",
+          "gloss": "house"
+        },
+        {
+          "deva": "प्रविशेयुः",
+          "gloss": "they should enter"
+        },
+        {
+          "deva": "१९.८",
+          "gloss": "19.8"
+        }
+      ]
+    },
+    {
+      "number": "19.9",
+      "translation": "And they should throw unbroken grains into the fire.",
+      "words": [
+        {
+          "deva": "अक्षतांश्",
+          "gloss": "unbroken grains (akṣatān)"
+        },
+        {
+          "deva": "चाग्नौ",
+          "gloss": "and in the fire (ca + agnau)"
+        },
+        {
+          "deva": "क्षिपेयुः",
+          "gloss": "they should throw"
+        },
+        {
+          "deva": "१९.९",
+          "gloss": "19.9"
+        }
+      ]
+    },
+    {
+      "number": "19.10",
+      "translation": "On the fourth day they should perform the gathering of the bones.",
+      "words": [
+        {
+          "deva": "चतुर्थे",
+          "gloss": "on the fourth"
+        },
+        {
+          "deva": "दिवसे",
+          "gloss": "day"
+        },
+        {
+          "deva": "ऽस्थिसंचयनं",
+          "gloss": "the gathering of the bones (initial a elided)"
+        },
+        {
+          "deva": "कुर्युः",
+          "gloss": "they should perform"
+        },
+        {
+          "deva": "१९.१०",
+          "gloss": "19.10"
+        }
+      ]
+    },
+    {
+      "number": "19.11",
+      "translation": "The casting of those [bones] into the water of the Ganges.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of those"
+        },
+        {
+          "deva": "गङ्गाम्भसि",
+          "gloss": "in the Ganges water"
+        },
+        {
+          "deva": "प्रक्षेपः",
+          "gloss": "casting"
+        },
+        {
+          "deva": "१९.११",
+          "gloss": "19.11"
+        }
+      ]
+    },
+    {
+      "number": "19.12",
+      "translation": "As many bones of a man as remain in the Ganges water, for that many thousands of years he dwells in the heavenly world.",
+      "words": [
+        {
+          "deva": "यावत्",
+          "gloss": "as many"
+        },
+        {
+          "deva": "संख्यम्",
+          "gloss": "in number"
+        },
+        {
+          "deva": "अस्थि",
+          "gloss": "bone(s)"
+        },
+        {
+          "deva": "पुरुषस्य",
+          "gloss": "of a man"
+        },
+        {
+          "deva": "गङ्गाम्भसि",
+          "gloss": "in the Ganges water"
+        },
+        {
+          "deva": "तिष्ठति",
+          "gloss": "remains"
+        },
+        {
+          "deva": "तावद्",
+          "gloss": "that many"
+        },
+        {
+          "deva": "वर्षसहस्राणि",
+          "gloss": "thousands of years"
+        },
+        {
+          "deva": "स्वर्गलोकम्",
+          "gloss": "the heavenly world"
+        },
+        {
+          "deva": "अधितिष्ठति",
+          "gloss": "he dwells in"
+        },
+        {
+          "deva": "१९.१२",
+          "gloss": "19.12"
+        }
+      ]
+    },
+    {
+      "number": "19.13",
+      "translation": "For as long as the impurity [lasts], so long they should give the water offering and one piṇḍa to the deceased.",
+      "words": [
+        {
+          "deva": "यावद्",
+          "gloss": "as long as"
+        },
+        {
+          "deva": "आशौचं",
+          "gloss": "impurity"
+        },
+        {
+          "deva": "तावत्",
+          "gloss": "so long"
+        },
+        {
+          "deva": "प्रेतस्योदकं",
+          "gloss": "water (offering) for the deceased (pretasya + udakam)"
+        },
+        {
+          "deva": "पिण्डम्",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "they should give"
+        },
+        {
+          "deva": "१९.१३",
+          "gloss": "19.13"
+        }
+      ]
+    },
+    {
+      "number": "19.14",
+      "translation": "And they should be eaters of food obtained by purchase.",
+      "words": [
+        {
+          "deva": "क्रीतलब्धाशनाश्",
+          "gloss": "whose food is obtained by purchase (kṛīta-labdha-āśanāḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भवेयुः",
+          "gloss": "they should be"
+        },
+        {
+          "deva": "१९.१४",
+          "gloss": "19.14"
+        }
+      ]
+    },
+    {
+      "number": "19.15",
+      "translation": "And [they should be] eaters of meatless food.",
+      "words": [
+        {
+          "deva": "अमांसाशनाश्",
+          "gloss": "eaters of meatless food (a-māṃsa-āśanāḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१९.१५",
+          "gloss": "19.15"
+        }
+      ]
+    },
+    {
+      "number": "19.16",
+      "translation": "[They should be] lying on the ground.",
+      "words": [
+        {
+          "deva": "स्थण्डिलशायिनः",
+          "gloss": "lying on the ground (sthaṇḍila-śāyin)"
+        },
+        {
+          "deva": "१९.१६",
+          "gloss": "19.16"
+        }
+      ]
+    },
+    {
+      "number": "19.17",
+      "translation": "And [they should be] lying separately.",
+      "words": [
+        {
+          "deva": "पृथक्शायिनश्",
+          "gloss": "lying separately (pṛthak-śāyin)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१९.१७",
+          "gloss": "19.17"
+        }
+      ]
+    },
+    {
+      "number": "19.18",
+      "translation": "Having left the villages, at the end of the impurity period, having performed the shaving rites, bathed with sesame paste or mustard paste, with changed clothes, they should enter the house.",
+      "words": [
+        {
+          "deva": "ग्रामान्",
+          "gloss": "villages"
+        },
+        {
+          "deva": "निष्क्रम्याशौचान्ते",
+          "gloss": "having gone out; at the end of the impurity period (niṣkramya + āśaucānte)"
+        },
+        {
+          "deva": "कृतश्मश्रुकर्माणस्",
+          "gloss": "having performed the shaving rites"
+        },
+        {
+          "deva": "तिलकल्कैः",
+          "gloss": "with sesame paste (tila-kalka)"
+        },
+        {
+          "deva": "सर्षपकल्कैर्",
+          "gloss": "with mustard paste (sarṣapa-kalka)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "स्नाताः",
+          "gloss": "bathed"
+        },
+        {
+          "deva": "परिवर्तितवाससो",
+          "gloss": "with changed clothes"
+        },
+        {
+          "deva": "गृहं",
+          "gloss": "house"
+        },
+        {
+          "deva": "प्रविशेयुः",
+          "gloss": "they should enter"
+        },
+        {
+          "deva": "१९.१८",
+          "gloss": "19.18"
+        }
+      ]
+    },
+    {
+      "number": "19.19",
+      "translation": "There, having performed a pacificatory rite, they should worship the brāhmaṇas.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "शान्तिं",
+          "gloss": "pacificatory rite (śānti)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "ब्राह्मणानां",
+          "gloss": "of the brāhmaṇas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पूजनं",
+          "gloss": "worship"
+        },
+        {
+          "deva": "कुर्युः",
+          "gloss": "they should perform"
+        },
+        {
+          "deva": "१९.१९",
+          "gloss": "19.19"
+        }
+      ]
+    },
+    {
+      "number": "19.20",
+      "translation": "The gods are the invisible gods; the brāhmaṇas are the visible gods.",
+      "words": [
+        {
+          "deva": "देवाः",
+          "gloss": "gods"
+        },
+        {
+          "deva": "परोक्षदेवाः",
+          "gloss": "invisible gods (parokṣa-deva)"
+        },
+        {
+          "deva": "प्रत्यक्षदेवा",
+          "gloss": "visible gods (pratyakṣa-deva; visarga dropped)"
+        },
+        {
+          "deva": "ब्राह्माणाः",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "१९.२०",
+          "gloss": "19.20"
+        }
+      ]
+    },
+    {
+      "number": "19.21",
+      "translation": "The worlds are sustained by brāhmaṇas.",
+      "words": [
+        {
+          "deva": "ब्राह्मणैर्",
+          "gloss": "by brāhmaṇas"
+        },
+        {
+          "deva": "लोका",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "धार्यन्ते",
+          "gloss": "are sustained"
+        },
+        {
+          "deva": "१९.२१",
+          "gloss": "19.21"
+        }
+      ]
+    },
+    {
+      "number": "19.22",
+      "translation": "By the grace of the brāhmaṇas the gods dwell in heaven; a word spoken by a brāhmaṇa never becomes false.",
+      "words": [
+        {
+          "deva": "ब्राह्मणानां",
+          "gloss": "of the brāhmaṇas"
+        },
+        {
+          "deva": "प्रसादेन",
+          "gloss": "by the grace"
+        },
+        {
+          "deva": "दिवि",
+          "gloss": "in heaven"
+        },
+        {
+          "deva": "तिष्ठन्ति",
+          "gloss": "dwell"
+        },
+        {
+          "deva": "देवताः",
+          "gloss": "gods"
+        },
+        {
+          "deva": "ब्राह्मणाभिहितं",
+          "gloss": "spoken by a brāhmaṇa"
+        },
+        {
+          "deva": "वाक्यं",
+          "gloss": "statement"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मिथ्या",
+          "gloss": "false"
+        },
+        {
+          "deva": "जायते",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "ever"
+        },
+        {
+          "deva": "१९.२२",
+          "gloss": "19.22"
+        }
+      ]
+    },
+    {
+      "number": "19.23",
+      "translation": "What the most content brāhmaṇas say, the gods approve in response; when the visible gods are pleased, the invisible gods are always pleased.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "what"
+        },
+        {
+          "deva": "ब्राह्मणास्",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "तुष्टतमा",
+          "gloss": "most content"
+        },
+        {
+          "deva": "वदन्ति",
+          "gloss": "say"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "देवताः",
+          "gloss": "gods"
+        },
+        {
+          "deva": "प्रत्यभिनन्दयन्ति",
+          "gloss": "approve in response"
+        },
+        {
+          "deva": "तुष्टेषु",
+          "gloss": "when [they are] pleased"
+        },
+        {
+          "deva": "तुष्टाः",
+          "gloss": "pleased"
+        },
+        {
+          "deva": "सततं",
+          "gloss": "always"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "प्रत्यक्षदेवेषु",
+          "gloss": "in the visible gods"
+        },
+        {
+          "deva": "परोक्षदेवाः",
+          "gloss": "the invisible gods"
+        },
+        {
+          "deva": "१९.२३",
+          "gloss": "19.23"
+        }
+      ]
+    },
+    {
+      "number": "19.24",
+      "translation": "Those whose spirit is not dejected should offer consolation to those afflicted with sorrow whose relatives have died. But with whatever words, O Earth, I shall address you, those words I [speak] to the delighted mind. (uncertain)",
+      "words": [
+        {
+          "deva": "दुःखान्वितानां",
+          "gloss": "of those afflicted with sorrow"
+        },
+        {
+          "deva": "मृतबान्धवानाम्",
+          "gloss": "of those whose relatives have died"
+        },
+        {
+          "deva": "आश्वासनं",
+          "gloss": "consolation"
+        },
+        {
+          "deva": "कुर्युर्",
+          "gloss": "they should make"
+        },
+        {
+          "deva": "अदीनसत्त्वाः",
+          "gloss": "those whose spirit is not dejected"
+        },
+        {
+          "deva": "वाक्यैस्",
+          "gloss": "with words"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "यैर्",
+          "gloss": "with which"
+        },
+        {
+          "deva": "भूमि",
+          "gloss": "O Earth (voc.; uncertain)"
+        },
+        {
+          "deva": "तवाभिधास्ये",
+          "gloss": "I shall address you (tava + abhidhāsye; uncertain)"
+        },
+        {
+          "deva": "वाक्यान्य्",
+          "gloss": "words"
+        },
+        {
+          "deva": "अहं",
+          "gloss": "I"
+        },
+        {
+          "deva": "तानि",
+          "gloss": "those"
+        },
+        {
+          "deva": "मनो",
+          "gloss": "mind"
+        },
+        {
+          "deva": "ऽभिरामे",
+          "gloss": "in the delighted [mind] (abhirāme; uncertain)"
+        },
+        {
+          "deva": "१९.२४",
+          "gloss": "19.24"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "19.6",
+      "reading": "संष्कृत्याप्रदक्षिणेन",
+      "note": "The printed संष्कृत्य- has ष् for expected संस्कृत्य- (saṃskṛtya, 'having performed the rites'); the token is treated as a sandhi fusion of संस्कृत्य + अप्रदक्षिणेन and the irregular spelling is retained."
+    },
+    {
+      "unit": "19.8",
+      "reading": "प्रिवर्तितवाससश्",
+      "note": "Printed प्रिवर्तित- is irregular for expected परिवर्तित- ('changed', as in परिवर्तितवाससो at 19.18); the translation and gloss assume the intended sense 'with changed clothes'."
+    },
+    {
+      "unit": "19.24",
+      "reading": "वाक्यैस् तु यैर् भूमि तवाभिधास्ये वाक्यान्य् अहं तानि मनो ऽभिरामे",
+      "note": "The second half is syntactically obscure: भूमि is apparently a vocative ('O Earth') though the regular vocative of भूमि would be भूमे; तवाभिधास्ये appears to be तव + अभिधास्ये ('I shall address you') though त्वाम् would be expected; and मनो ऽभिरामे ('mind' + 'in the delighted/enamoured') lacks clear agreement. The rendering is provisional and literal."
+    }
+  ]
+}

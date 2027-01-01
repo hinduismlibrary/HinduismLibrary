@@ -1,0 +1,469 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 25",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_25.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-025.txt",
+    "sha256": "9fe7ded0c6661d280c22f68499da6d5214ad9dd9a00b130f3589eb5537cf6580",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 25; direct mūla p/lg elements with IDs ViS_25.1–ViS_25.17 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "25.1",
+      "translation": "Now the duties of women.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "स्त्रीणां",
+          "gloss": "of women"
+        },
+        {
+          "deva": "धर्माः",
+          "gloss": "duties"
+        },
+        {
+          "deva": "२५.१",
+          "gloss": "25.1"
+        }
+      ]
+    },
+    {
+      "number": "25.2",
+      "translation": "Sharing the same vows and conduct as her husband.",
+      "words": [
+        {
+          "deva": "भर्तुः",
+          "gloss": "of the husband"
+        },
+        {
+          "deva": "समानव्रतचारित्वम्",
+          "gloss": "sharing the same vows and conduct"
+        },
+        {
+          "deva": "२५.२",
+          "gloss": "25.2"
+        }
+      ]
+    },
+    {
+      "number": "25.3",
+      "translation": "Honoring the mother-in-law, father-in-law, guru, deities, and guests.",
+      "words": [
+        {
+          "deva": "श्वश्रूश्वशुरगुरुदेवतातिथिपूजनम्",
+          "gloss": "honoring the mother-in-law, father-in-law, guru, deities, and guests"
+        },
+        {
+          "deva": "२५.३",
+          "gloss": "25.3"
+        }
+      ]
+    },
+    {
+      "number": "25.4",
+      "translation": "Keeping the household utensils well prepared.",
+      "words": [
+        {
+          "deva": "सुसंस्कृतोपस्करता",
+          "gloss": "having household utensils well prepared"
+        },
+        {
+          "deva": "२५.४",
+          "gloss": "25.4"
+        }
+      ]
+    },
+    {
+      "number": "25.5",
+      "translation": "Not being free-handed in expenditure.",
+      "words": [
+        {
+          "deva": "अमुक्तहस्तता",
+          "gloss": "not being free-handed with expenditure"
+        },
+        {
+          "deva": "२५.५",
+          "gloss": "25.5"
+        }
+      ]
+    },
+    {
+      "number": "25.6",
+      "translation": "Keeping the household stores well guarded.",
+      "words": [
+        {
+          "deva": "सुगुप्तभाण्डता",
+          "gloss": "keeping the stores well guarded"
+        },
+        {
+          "deva": "२५.६",
+          "gloss": "25.6"
+        }
+      ]
+    },
+    {
+      "number": "25.7",
+      "translation": "Not delighting in root-magic.",
+      "words": [
+        {
+          "deva": "मूलक्रियास्व्",
+          "gloss": "in root-magic (sorcery)"
+        },
+        {
+          "deva": "अनभिरतिः",
+          "gloss": "not delighting"
+        },
+        {
+          "deva": "२५.७",
+          "gloss": "25.7"
+        }
+      ]
+    },
+    {
+      "number": "25.8",
+      "translation": "Being devoted to auspicious customs.",
+      "words": [
+        {
+          "deva": "मङ्गलाचारतत्परता",
+          "gloss": "being devoted to auspicious customs"
+        },
+        {
+          "deva": "२५.८",
+          "gloss": "25.8"
+        }
+      ]
+    },
+    {
+      "number": "25.9",
+      "translation": "Not performing any counter-action when her husband is away.",
+      "words": [
+        {
+          "deva": "भर्तरि",
+          "gloss": "when the husband"
+        },
+        {
+          "deva": "प्रवसिते",
+          "gloss": "has gone abroad"
+        },
+        {
+          "deva": "ऽप्रतिकर्मक्रिया",
+          "gloss": "not performing counter-action"
+        },
+        {
+          "deva": "२५.९",
+          "gloss": "25.9"
+        }
+      ]
+    },
+    {
+      "number": "25.10",
+      "translation": "Not going to other people's houses.",
+      "words": [
+        {
+          "deva": "परगृहेष्व्",
+          "gloss": "to other people's houses"
+        },
+        {
+          "deva": "अनभिगमनम्",
+          "gloss": "not going"
+        },
+        {
+          "deva": "२५.१०",
+          "gloss": "25.10"
+        }
+      ]
+    },
+    {
+      "number": "25.11",
+      "translation": "Not lingering at the doorway or windows.",
+      "words": [
+        {
+          "deva": "द्वारदेशगवाक्षेष्व्",
+          "gloss": "at the doorway and windows"
+        },
+        {
+          "deva": "अनवस्थानम्",
+          "gloss": "not standing"
+        },
+        {
+          "deva": "२५.११",
+          "gloss": "25.11"
+        }
+      ]
+    },
+    {
+      "number": "25.12",
+      "translation": "Not being independent in any actions.",
+      "words": [
+        {
+          "deva": "सर्वकर्मस्व्",
+          "gloss": "in all actions"
+        },
+        {
+          "deva": "अस्वतन्त्रता",
+          "gloss": "not being independent"
+        },
+        {
+          "deva": "२५.१२",
+          "gloss": "25.12"
+        }
+      ]
+    },
+    {
+      "number": "25.13",
+      "translation": "Even in childhood, youth, and old age, being subject to her father, husband, or son.",
+      "words": [
+        {
+          "deva": "बाल्ययौवनवार्धकेष्व्",
+          "gloss": "in childhood, youth, and old age"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "पितृभर्तृपुत्राधीनता",
+          "gloss": "subjection to father, husband, and son"
+        },
+        {
+          "deva": "२५.१३",
+          "gloss": "25.13"
+        }
+      ]
+    },
+    {
+      "number": "25.14",
+      "translation": "When her husband is dead, celibacy or ascending after him [in death].",
+      "words": [
+        {
+          "deva": "मृते",
+          "gloss": "when dead"
+        },
+        {
+          "deva": "भर्तरि",
+          "gloss": "husband"
+        },
+        {
+          "deva": "ब्रह्मचर्यं",
+          "gloss": "celibacy"
+        },
+        {
+          "deva": "तदन्व्",
+          "gloss": "after him (tad + anu)"
+        },
+        {
+          "deva": "आरोहणं",
+          "gloss": "ascending"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "२५.१४",
+          "gloss": "25.14"
+        }
+      ]
+    },
+    {
+      "number": "25.15",
+      "translation": "There is no separate sacrifice for women, nor a vow, nor even fasting; but what [she does] in serving her husband—by that she is exalted in heaven.",
+      "words": [
+        {
+          "deva": "नास्ति",
+          "gloss": "there is not"
+        },
+        {
+          "deva": "स्त्रीणां",
+          "gloss": "for women"
+        },
+        {
+          "deva": "पृथग्यज्ञो",
+          "gloss": "a separate sacrifice"
+        },
+        {
+          "deva": "न",
+          "gloss": "nor"
+        },
+        {
+          "deva": "व्रतं",
+          "gloss": "a vow"
+        },
+        {
+          "deva": "नाप्य्",
+          "gloss": "nor even (na + api)"
+        },
+        {
+          "deva": "उपोषितम्",
+          "gloss": "fasting"
+        },
+        {
+          "deva": "पतिं",
+          "gloss": "the husband"
+        },
+        {
+          "deva": "शुश्रूषते",
+          "gloss": "she serves"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "what"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "स्वर्गे",
+          "gloss": "in heaven"
+        },
+        {
+          "deva": "महीयते",
+          "gloss": "she is exalted"
+        },
+        {
+          "deva": "२५.१५",
+          "gloss": "25.15"
+        }
+      ]
+    },
+    {
+      "number": "25.16",
+      "translation": "While her husband lives, a woman who practices a fasting vow takes away her husband's lifespan and goes to hell.",
+      "words": [
+        {
+          "deva": "पत्यौ",
+          "gloss": "while the husband"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "lives"
+        },
+        {
+          "deva": "या",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "योषिद्",
+          "gloss": "woman"
+        },
+        {
+          "deva": "उपवासव्रतं",
+          "gloss": "a fasting vow"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "practices"
+        },
+        {
+          "deva": "आयुः",
+          "gloss": "life"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "हरते",
+          "gloss": "takes away"
+        },
+        {
+          "deva": "भर्तुर्",
+          "gloss": "of her husband"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed (ca + eva)"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "she goes"
+        },
+        {
+          "deva": "२५.१६",
+          "gloss": "25.16"
+        }
+      ]
+    },
+    {
+      "number": "25.17",
+      "translation": "When her husband is dead, a chaste woman established in celibacy goes to heaven even without a son, like those brahmacārins.",
+      "words": [
+        {
+          "deva": "मृते",
+          "gloss": "when dead"
+        },
+        {
+          "deva": "भर्तरि",
+          "gloss": "husband"
+        },
+        {
+          "deva": "साध्वी",
+          "gloss": "chaste"
+        },
+        {
+          "deva": "स्त्री",
+          "gloss": "woman"
+        },
+        {
+          "deva": "ब्रह्मचर्ये",
+          "gloss": "in celibacy"
+        },
+        {
+          "deva": "व्यवस्थिता",
+          "gloss": "established"
+        },
+        {
+          "deva": "स्वर्गं",
+          "gloss": "to heaven"
+        },
+        {
+          "deva": "गच्छत्य्",
+          "gloss": "she goes"
+        },
+        {
+          "deva": "अपुत्रापि",
+          "gloss": "even without a son"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "like"
+        },
+        {
+          "deva": "ते",
+          "gloss": "those"
+        },
+        {
+          "deva": "ब्रह्मचारिणः",
+          "gloss": "brahmacārins"
+        },
+        {
+          "deva": "२५.१७",
+          "gloss": "25.17"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

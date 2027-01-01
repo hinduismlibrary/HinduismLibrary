@@ -1,0 +1,1159 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 68",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_68.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-068.txt",
+    "sha256": "67bf829802ce3339ad3272f2033e8bb15965f9cdc4029cfe7584ed56daf1298a",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 68; direct mūla p/lg elements with IDs ViS_68.1–ViS_68.49 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "68.1",
+      "translation": "He should not eat during an eclipse of the moon or the sun.",
+      "words": [
+        {
+          "deva": "चन्द्रार्कोपरागे",
+          "gloss": "during an eclipse of the moon or sun"
+        },
+        {
+          "deva": "नाश्नीयात्",
+          "gloss": "one should not eat"
+        },
+        {
+          "deva": "६८.१",
+          "gloss": "68.1"
+        }
+      ]
+    },
+    {
+      "number": "68.2",
+      "translation": "Having bathed, he may eat once they are released.",
+      "words": [
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "मुक्तयोर्",
+          "gloss": "when they are released"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "one may eat"
+        },
+        {
+          "deva": "६८.२",
+          "gloss": "68.2"
+        }
+      ]
+    },
+    {
+      "number": "68.3",
+      "translation": "If they have set without being released, having bathed and seen them, he may eat on the following day.",
+      "words": [
+        {
+          "deva": "अमुक्तयोर्",
+          "gloss": "when they are not released"
+        },
+        {
+          "deva": "अस्तं",
+          "gloss": "to setting"
+        },
+        {
+          "deva": "गतयोः",
+          "gloss": "having gone"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "चापरे",
+          "gloss": "and on the next"
+        },
+        {
+          "deva": "ऽह्नि",
+          "gloss": "day"
+        },
+        {
+          "deva": "६८.३",
+          "gloss": "68.3"
+        }
+      ]
+    },
+    {
+      "number": "68.4",
+      "translation": "He should not eat during a calamity affecting cows or brāhmaṇas.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गोब्राह्मणोपरागे",
+          "gloss": "during a calamity affecting cows and brāhmaṇas"
+        },
+        {
+          "deva": "ऽश्नीयात्",
+          "gloss": "one should eat"
+        },
+        {
+          "deva": "६८.४",
+          "gloss": "68.4"
+        }
+      ]
+    },
+    {
+      "number": "68.5",
+      "translation": "Nor during a king's calamity.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "राज्ञो",
+          "gloss": "of the king"
+        },
+        {
+          "deva": "व्यसने",
+          "gloss": "in calamity"
+        },
+        {
+          "deva": "६८.५",
+          "gloss": "68.5"
+        }
+      ]
+    },
+    {
+      "number": "68.6",
+      "translation": "An Agnihotrin who is away from home may eat when he believes the Agnihotra has been performed.",
+      "words": [
+        {
+          "deva": "प्रवसिताग्निहोत्री",
+          "gloss": "an Agnihotrin away from home"
+        },
+        {
+          "deva": "यदाग्निहोत्रं",
+          "gloss": "when the Agnihotra"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "performed"
+        },
+        {
+          "deva": "मन्यते",
+          "gloss": "he thinks"
+        },
+        {
+          "deva": "तदाश्नीयात्",
+          "gloss": "then he may eat"
+        },
+        {
+          "deva": "६८.६",
+          "gloss": "68.6"
+        }
+      ]
+    },
+    {
+      "number": "68.7",
+      "translation": "And when he believes the Vaiśvadeva offering has been performed as well.",
+      "words": [
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "performed"
+        },
+        {
+          "deva": "मन्येत",
+          "gloss": "he thinks"
+        },
+        {
+          "deva": "वैश्वदेवम्",
+          "gloss": "the Vaiśvadeva offering"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "६८.७",
+          "gloss": "68.7"
+        }
+      ]
+    },
+    {
+      "number": "68.8",
+      "translation": "And on a parvan day, when he believes the parvan rite has been performed.",
+      "words": [
+        {
+          "deva": "पर्वणि",
+          "gloss": "on a parvan (new/full moon) day"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "performed"
+        },
+        {
+          "deva": "मन्येत",
+          "gloss": "he thinks"
+        },
+        {
+          "deva": "पर्व",
+          "gloss": "the parvan rite"
+        },
+        {
+          "deva": "६८.८",
+          "gloss": "68.8"
+        }
+      ]
+    },
+    {
+      "number": "68.9",
+      "translation": "And he should not eat while the food is undigested.",
+      "words": [
+        {
+          "deva": "नाश्नीयाच्",
+          "gloss": "and one should not eat"
+        },
+        {
+          "deva": "चाजीर्णे",
+          "gloss": "and when [food] is undigested"
+        },
+        {
+          "deva": "६८.९",
+          "gloss": "68.9"
+        }
+      ]
+    },
+    {
+      "number": "68.10",
+      "translation": "Nor at midnight.",
+      "words": [
+        {
+          "deva": "नार्धरात्रे",
+          "gloss": "not at midnight"
+        },
+        {
+          "deva": "६८.१०",
+          "gloss": "68.10"
+        }
+      ]
+    },
+    {
+      "number": "68.11",
+      "translation": "Nor at midday.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मद्याह्ने",
+          "gloss": "at midday (uncertain: printed मद्याह्ने for मध्याह्ने)"
+        },
+        {
+          "deva": "६८.११",
+          "gloss": "68.11"
+        }
+      ]
+    },
+    {
+      "number": "68.12",
+      "translation": "Nor at the two twilights.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संध्ययोः",
+          "gloss": "at the two twilights"
+        },
+        {
+          "deva": "६८.१२",
+          "gloss": "68.12"
+        }
+      ]
+    },
+    {
+      "number": "68.13",
+      "translation": "Nor while wearing wet clothes.",
+      "words": [
+        {
+          "deva": "नार्द्रवासाः",
+          "gloss": "not one wearing wet clothes"
+        },
+        {
+          "deva": "६८.१३",
+          "gloss": "68.13"
+        }
+      ]
+    },
+    {
+      "number": "68.14",
+      "translation": "Nor wearing a single garment.",
+      "words": [
+        {
+          "deva": "नैकवासाः",
+          "gloss": "not wearing a single garment"
+        },
+        {
+          "deva": "६८.१४",
+          "gloss": "68.14"
+        }
+      ]
+    },
+    {
+      "number": "68.15",
+      "translation": "Nor naked.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नग्नः",
+          "gloss": "naked"
+        },
+        {
+          "deva": "६८.१५",
+          "gloss": "68.15"
+        }
+      ]
+    },
+    {
+      "number": "68.16",
+      "translation": "Nor in water.",
+      "words": [
+        {
+          "deva": "नोदके",
+          "gloss": "not in water"
+        },
+        {
+          "deva": "६८.१६",
+          "gloss": "68.16"
+        }
+      ]
+    },
+    {
+      "number": "68.17",
+      "translation": "Nor squatting on the hams.",
+      "words": [
+        {
+          "deva": "नोत्कुटकः",
+          "gloss": "not squatting on the hams (utkuṭaka posture)"
+        },
+        {
+          "deva": "६८.१७",
+          "gloss": "68.17"
+        }
+      ]
+    },
+    {
+      "number": "68.18",
+      "translation": "Nor seated on a broken seat.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भिन्नासनगतः",
+          "gloss": "seated on a broken seat"
+        },
+        {
+          "deva": "६८.१८",
+          "gloss": "68.18"
+        }
+      ]
+    },
+    {
+      "number": "68.19",
+      "translation": "Nor lying on a bed.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शयनगतः",
+          "gloss": "lying on a bed/couch"
+        },
+        {
+          "deva": "६८.१९",
+          "gloss": "68.19"
+        }
+      ]
+    },
+    {
+      "number": "68.20",
+      "translation": "Nor from a broken dish.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भिन्नभोजने",
+          "gloss": "in/from a broken dish (uncertain)"
+        },
+        {
+          "deva": "६८.२०",
+          "gloss": "68.20"
+        }
+      ]
+    },
+    {
+      "number": "68.21",
+      "translation": "Nor on the lap.",
+      "words": [
+        {
+          "deva": "नोत्सङ्गे",
+          "gloss": "not on the lap"
+        },
+        {
+          "deva": "६८.२१",
+          "gloss": "68.21"
+        }
+      ]
+    },
+    {
+      "number": "68.22",
+      "translation": "Nor on the ground.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भुवि",
+          "gloss": "on the ground"
+        },
+        {
+          "deva": "६८.२२",
+          "gloss": "68.22"
+        }
+      ]
+    },
+    {
+      "number": "68.23",
+      "translation": "Nor in the hand.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पाणौ",
+          "gloss": "in the hand"
+        },
+        {
+          "deva": "६८.२३",
+          "gloss": "68.23"
+        }
+      ]
+    },
+    {
+      "number": "68.24",
+      "translation": "And he should not eat that in which salt is put.",
+      "words": [
+        {
+          "deva": "लवणं",
+          "gloss": "salt"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "in which"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "one puts"
+        },
+        {
+          "deva": "तन्",
+          "gloss": "that"
+        },
+        {
+          "deva": "नाश्नीयात्",
+          "gloss": "he should not eat"
+        },
+        {
+          "deva": "६८.२४",
+          "gloss": "68.24"
+        }
+      ]
+    },
+    {
+      "number": "68.25",
+      "translation": "He should not abuse children.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "बालकान्",
+          "gloss": "children"
+        },
+        {
+          "deva": "निर्भत्सेयन्",
+          "gloss": "one should abuse (uncertain: irregular optative for निर्भत्सयेत्)"
+        },
+        {
+          "deva": "६८.२५",
+          "gloss": "68.25"
+        }
+      ]
+    },
+    {
+      "number": "68.26",
+      "translation": "One should not eat choice food alone.",
+      "words": [
+        {
+          "deva": "नैको",
+          "gloss": "not alone"
+        },
+        {
+          "deva": "मृष्टम्",
+          "gloss": "choice/fine food"
+        },
+        {
+          "deva": "६८.२६",
+          "gloss": "68.26"
+        }
+      ]
+    },
+    {
+      "number": "68.27",
+      "translation": "Nor food from which the fat has been taken out.",
+      "words": [
+        {
+          "deva": "नोद्धृतस्नेहम्",
+          "gloss": "not food whose fat/oil has been removed"
+        },
+        {
+          "deva": "६८.२७",
+          "gloss": "68.27"
+        }
+      ]
+    },
+    {
+      "number": "68.28",
+      "translation": "Nor parched grain by day.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "धानाः",
+          "gloss": "parched grains"
+        },
+        {
+          "deva": "६८.२८",
+          "gloss": "68.28"
+        }
+      ]
+    },
+    {
+      "number": "68.29",
+      "translation": "Nor sesame-related food at night.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रात्रौ",
+          "gloss": "at night"
+        },
+        {
+          "deva": "तिलसंबन्धम्",
+          "gloss": "sesame-related (food)"
+        },
+        {
+          "deva": "६८.२९",
+          "gloss": "68.29"
+        }
+      ]
+    },
+    {
+      "number": "68.30",
+      "translation": "Nor curds with barley-meal.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दधिसक्तून्",
+          "gloss": "curds with barley-meal (saktu)"
+        },
+        {
+          "deva": "६८.३०",
+          "gloss": "68.30"
+        }
+      ]
+    },
+    {
+      "number": "68.31",
+      "translation": "Nor the vegetables kovidāra, vaṭa, pippala, and śāṇa.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कोविदारवटपिप्पलशाणशाकम्",
+          "gloss": "the vegetables kovidāra (mountain ebony), vaṭa (banyan), pippala (sacred fig), and śāṇa (hemp)"
+        },
+        {
+          "deva": "६८.३१",
+          "gloss": "68.31"
+        }
+      ]
+    },
+    {
+      "number": "68.32",
+      "translation": "He should not eat without having first given.",
+      "words": [
+        {
+          "deva": "नादत्त्वा",
+          "gloss": "not without having given"
+        },
+        {
+          "deva": "६८.३२",
+          "gloss": "68.32"
+        }
+      ]
+    },
+    {
+      "number": "68.33",
+      "translation": "Nor without having first made a burnt offering.",
+      "words": [
+        {
+          "deva": "नाहुत्वा",
+          "gloss": "not without having offered a burnt oblation"
+        },
+        {
+          "deva": "६८.३३",
+          "gloss": "68.33"
+        }
+      ]
+    },
+    {
+      "number": "68.34",
+      "translation": "Nor without having wet his feet.",
+      "words": [
+        {
+          "deva": "नानार्द्रपादः",
+          "gloss": "not without wet feet (not one whose feet are dry)"
+        },
+        {
+          "deva": "६८.३४",
+          "gloss": "68.34"
+        }
+      ]
+    },
+    {
+      "number": "68.35",
+      "translation": "And not without having wet his hands and face.",
+      "words": [
+        {
+          "deva": "नानार्द्रकरमुखश्",
+          "gloss": "not without wet hands and face"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६८.३५",
+          "gloss": "68.35"
+        }
+      ]
+    },
+    {
+      "number": "68.36",
+      "translation": "And being unclean from eating, he should not take ghee.",
+      "words": [
+        {
+          "deva": "नोच्छिष्टश्",
+          "gloss": "and not one who is ucchiṣṭa (unclean from eating)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "घृतम्",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "he should take"
+        },
+        {
+          "deva": "६८.३६",
+          "gloss": "68.36"
+        }
+      ]
+    },
+    {
+      "number": "68.37",
+      "translation": "He should not look at the moon, sun, or stars.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चन्द्रार्कतारका",
+          "gloss": "the moon, sun, and stars"
+        },
+        {
+          "deva": "निरीक्षेत",
+          "gloss": "one should look at"
+        },
+        {
+          "deva": "६८.३७",
+          "gloss": "68.37"
+        }
+      ]
+    },
+    {
+      "number": "68.38",
+      "translation": "He should not touch his head.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मूर्धानं",
+          "gloss": "the head"
+        },
+        {
+          "deva": "स्पृशेत्",
+          "gloss": "one should touch"
+        },
+        {
+          "deva": "६८.३८",
+          "gloss": "68.38"
+        }
+      ]
+    },
+    {
+      "number": "68.39",
+      "translation": "He should not recite the Veda.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ब्रह्म",
+          "gloss": "the Veda (brahman)"
+        },
+        {
+          "deva": "कीर्तयेत्",
+          "gloss": "one should recite/mention"
+        },
+        {
+          "deva": "६८.३९",
+          "gloss": "68.39"
+        }
+      ]
+    },
+    {
+      "number": "68.40",
+      "translation": "He should eat facing east.",
+      "words": [
+        {
+          "deva": "प्राङ्मुखो",
+          "gloss": "facing east"
+        },
+        {
+          "deva": "ऽश्नीयात्",
+          "gloss": "one should eat"
+        },
+        {
+          "deva": "६८.४०",
+          "gloss": "68.40"
+        }
+      ]
+    },
+    {
+      "number": "68.41",
+      "translation": "Or facing south.",
+      "words": [
+        {
+          "deva": "दक्षिणामुखो",
+          "gloss": "facing south"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "६८.४१",
+          "gloss": "68.41"
+        }
+      ]
+    },
+    {
+      "number": "68.42",
+      "translation": "Having reverenced the food.",
+      "words": [
+        {
+          "deva": "अभिपूज्यान्नम्",
+          "gloss": "having reverenced the food"
+        },
+        {
+          "deva": "६८.४२",
+          "gloss": "68.42"
+        }
+      ]
+    },
+    {
+      "number": "68.43",
+      "translation": "Cheerful, wearing a garland, and anointed.",
+      "words": [
+        {
+          "deva": "सुमनाः",
+          "gloss": "cheerful-minded"
+        },
+        {
+          "deva": "स्रग्व्यनुलिप्तश्",
+          "gloss": "garlanded and anointed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६८.४३",
+          "gloss": "68.43"
+        }
+      ]
+    },
+    {
+      "number": "68.44",
+      "translation": "He should not finish it entirely without leaving a remnant.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "निःशेषकृत्",
+          "gloss": "one who makes without remainder"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "६८.४४",
+          "gloss": "68.44"
+        }
+      ]
+    },
+    {
+      "number": "68.45",
+      "translation": "Except for curds, honey, ghee, milk, barley-meal, meat, and sweetmeats.",
+      "words": [
+        {
+          "deva": "अन्यत्र",
+          "gloss": "except"
+        },
+        {
+          "deva": "दधिमधुसर्पिःपयःसक्तुपलमोदकेभ्यः",
+          "gloss": "for curds, honey, ghee, milk, barley-meal (saktu), pula (meat), and modaka (sweetmeats)"
+        },
+        {
+          "deva": "६८.४५",
+          "gloss": "68.45"
+        }
+      ]
+    },
+    {
+      "number": "68.46",
+      "translation": "He should not eat together with his wife, nor in the open air, nor standing, while many look on; nor should many eat in that manner before one [spectator].",
+      "words": [
+        {
+          "deva": "नाश्नीयाद्",
+          "gloss": "he should not eat"
+        },
+        {
+          "deva": "भार्यया",
+          "gloss": "with his wife"
+        },
+        {
+          "deva": "सार्धं",
+          "gloss": "together"
+        },
+        {
+          "deva": "नाकाशे",
+          "gloss": "nor in the open air"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तथोत्थितः",
+          "gloss": "thus risen / standing"
+        },
+        {
+          "deva": "बहूनां",
+          "gloss": "of many"
+        },
+        {
+          "deva": "प्रेक्षमाणानां",
+          "gloss": "looking on"
+        },
+        {
+          "deva": "नैकस्मिन्",
+          "gloss": "nor before one"
+        },
+        {
+          "deva": "बहवस्",
+          "gloss": "many"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "in that manner"
+        },
+        {
+          "deva": "६८.४६",
+          "gloss": "68.46"
+        }
+      ]
+    },
+    {
+      "number": "68.47",
+      "translation": "He should never eat in an empty house, in a house where the sacred fires are kept, or in a temple; he should not drink water with cupped hands, nor practise excessive satiety.",
+      "words": [
+        {
+          "deva": "शून्यालये",
+          "gloss": "in an empty house"
+        },
+        {
+          "deva": "वह्निगृहे",
+          "gloss": "in a house where the sacred fires are kept"
+        },
+        {
+          "deva": "देवागारे",
+          "gloss": "in a temple"
+        },
+        {
+          "deva": "कथंचन",
+          "gloss": "by any means / ever"
+        },
+        {
+          "deva": "पिबेन्",
+          "gloss": "one should drink (uncertain: irregular optative for पिबेत्)"
+        },
+        {
+          "deva": "नाञ्जलिना",
+          "gloss": "not with cupped (joined) hands"
+        },
+        {
+          "deva": "तोयं",
+          "gloss": "water"
+        },
+        {
+          "deva": "नातिसौहित्यम्",
+          "gloss": "not excessive satiety"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "one should practise"
+        },
+        {
+          "deva": "६८.४७",
+          "gloss": "68.47"
+        }
+      ]
+    },
+    {
+      "number": "68.48",
+      "translation": "He should not eat a third time, nor ever food that is unwholesome; not too early, not too late; nor in the evening after having eaten in the morning.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तृतीयम्",
+          "gloss": "a third time"
+        },
+        {
+          "deva": "अथाश्नीत",
+          "gloss": "then one should eat"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चापथ्यं",
+          "gloss": "and unwholesome (food)"
+        },
+        {
+          "deva": "कथंचन",
+          "gloss": "ever / by any means"
+        },
+        {
+          "deva": "नातिप्रगे",
+          "gloss": "not too early"
+        },
+        {
+          "deva": "नातिसायं",
+          "gloss": "not too late"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "प्रातर्",
+          "gloss": "in the morning"
+        },
+        {
+          "deva": "आशितः",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "६८.४८",
+          "gloss": "68.48"
+        }
+      ]
+    },
+    {
+      "number": "68.49",
+      "translation": "He should not eat food that is bad in nature, nor from a vessel that is bad in nature, nor while lying down, nor with his feet raised, nor having adopted the avasakthikā posture.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भावदुष्टम्",
+          "gloss": "food spoiled in nature (intrinsically bad)"
+        },
+        {
+          "deva": "अश्नीयान्",
+          "gloss": "one should eat"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भाण्डे",
+          "gloss": "in/from a vessel"
+        },
+        {
+          "deva": "भावदूषिते",
+          "gloss": "spoiled in nature (defiled)"
+        },
+        {
+          "deva": "शयानः",
+          "gloss": "lying down"
+        },
+        {
+          "deva": "प्रौढपादश्",
+          "gloss": "with feet raised"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made/adopted"
+        },
+        {
+          "deva": "चैवावसक्थिकाम्",
+          "gloss": "and indeed the avasakthikā (sitting-on-heels) posture"
+        },
+        {
+          "deva": "६८.४९",
+          "gloss": "68.49"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "68.11",
+      "reading": "मद्याह्ने",
+      "note": "Printed मद्याह्ने appears to stand for मध्याह्ने ('at midday'); the gloss follows the evident sense while preserving the printed token."
+    },
+    {
+      "unit": "68.20",
+      "reading": "भिन्नभोजने",
+      "note": "The compound is ambiguous between 'in/from a broken dish or vessel' and 'in separate eating'; rendered following the traditional interpretation as 'from a broken dish' and marked in the gloss."
+    },
+    {
+      "unit": "68.25",
+      "reading": "निर्भत्सेयन्",
+      "note": "The printed form is an irregular optative (expected निर्भत्सयेत्, 'one should abuse/revile'); retained as printed."
+    },
+    {
+      "unit": "68.45",
+      "reading": "पुलमोदकेभ्यः",
+      "note": "The rare food term पुल is rendered 'meat', following the traditional interpretation; मोदक denotes sweetmeats."
+    },
+    {
+      "unit": "68.47",
+      "reading": "पिबेन्",
+      "note": "The printed optative पिबेन् is irregular (expected पिबेत्, 'one should drink'); retained as printed."
+    }
+  ]
+}

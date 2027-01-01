@@ -1,0 +1,403 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 80",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_80.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-080.txt",
+    "sha256": "f1b03d86556667c794860da0d21423e92058bec925e705e8d69dcaee5256d5c5",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 80; direct mūla p/lg elements with IDs ViS_80.1–ViS_80.14 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "80.1",
+      "translation": "With sesame, rice and barley, māṣa beans, water, roots and fruits, leafy vegetables, śyāmāka millet, priyaṅgu, nīvāra rice, mung beans, and wheat, they are pleased for a month.",
+      "words": [
+        {
+          "deva": "तिलैर्",
+          "gloss": "with sesame seeds"
+        },
+        {
+          "deva": "व्रीहियवैर्",
+          "gloss": "with rice and barley"
+        },
+        {
+          "deva": "माषैर्",
+          "gloss": "with māṣa beans"
+        },
+        {
+          "deva": "अद्भिर्",
+          "gloss": "with water"
+        },
+        {
+          "deva": "मूलफलैः",
+          "gloss": "with roots and fruits"
+        },
+        {
+          "deva": "शाकैः",
+          "gloss": "with leafy vegetables"
+        },
+        {
+          "deva": "श्यामाकैः",
+          "gloss": "with śyāmāka millet"
+        },
+        {
+          "deva": "प्रियङ्गुभिर्",
+          "gloss": "with priyaṅgu (a grain)"
+        },
+        {
+          "deva": "नीवारैर्",
+          "gloss": "with nīvāra rice"
+        },
+        {
+          "deva": "मुद्गैर्",
+          "gloss": "with mung beans"
+        },
+        {
+          "deva": "गोधूमैश्",
+          "gloss": "with wheat"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मासं",
+          "gloss": "for a month"
+        },
+        {
+          "deva": "प्रीयन्ते",
+          "gloss": "they are pleased"
+        },
+        {
+          "deva": "८०.१",
+          "gloss": "80.1"
+        }
+      ]
+    },
+    {
+      "number": "80.2",
+      "translation": "For two months, with fish flesh.",
+      "words": [
+        {
+          "deva": "द्वौ",
+          "gloss": "two"
+        },
+        {
+          "deva": "मासौ",
+          "gloss": "months"
+        },
+        {
+          "deva": "मत्स्यमांसेन",
+          "gloss": "with fish flesh"
+        },
+        {
+          "deva": "८०.२",
+          "gloss": "80.2"
+        }
+      ]
+    },
+    {
+      "number": "80.3",
+      "translation": "For three months, with deer meat.",
+      "words": [
+        {
+          "deva": "त्रीन्",
+          "gloss": "three"
+        },
+        {
+          "deva": "हारिणेन",
+          "gloss": "with deer meat"
+        },
+        {
+          "deva": "८०.३",
+          "gloss": "80.3"
+        }
+      ]
+    },
+    {
+      "number": "80.4",
+      "translation": "For four months, with caurabhra (sheep?) meat.",
+      "words": [
+        {
+          "deva": "चतुरश्",
+          "gloss": "four"
+        },
+        {
+          "deva": "चौरभ्रेण",
+          "gloss": "with caurabhra (sheep?) meat (uncertain)"
+        },
+        {
+          "deva": "८०.४",
+          "gloss": "80.4"
+        }
+      ]
+    },
+    {
+      "number": "80.5",
+      "translation": "For five months, with game-bird meat.",
+      "words": [
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "शाकुनेन",
+          "gloss": "with game-bird meat"
+        },
+        {
+          "deva": "८०.५",
+          "gloss": "80.5"
+        }
+      ]
+    },
+    {
+      "number": "80.6",
+      "translation": "For six months, with goat meat.",
+      "words": [
+        {
+          "deva": "षट्",
+          "gloss": "six"
+        },
+        {
+          "deva": "छागेन",
+          "gloss": "with goat meat"
+        },
+        {
+          "deva": "८०.६",
+          "gloss": "80.6"
+        }
+      ]
+    },
+    {
+      "number": "80.7",
+      "translation": "For seven months, with ruru deer meat.",
+      "words": [
+        {
+          "deva": "सप्त",
+          "gloss": "seven"
+        },
+        {
+          "deva": "रौरवेण",
+          "gloss": "with ruru deer meat"
+        },
+        {
+          "deva": "८०.७",
+          "gloss": "80.7"
+        }
+      ]
+    },
+    {
+      "number": "80.8",
+      "translation": "For eight months, with pṛṣata (spotted deer) meat.",
+      "words": [
+        {
+          "deva": "अष्टौ",
+          "gloss": "eight"
+        },
+        {
+          "deva": "पार्षतेन",
+          "gloss": "with pṛṣata (spotted deer) meat"
+        },
+        {
+          "deva": "८०.८",
+          "gloss": "80.8"
+        }
+      ]
+    },
+    {
+      "number": "80.9",
+      "translation": "For nine months, with gavaya (wild ox) meat.",
+      "words": [
+        {
+          "deva": "नव",
+          "gloss": "nine"
+        },
+        {
+          "deva": "गावयेन",
+          "gloss": "with gavaya (wild ox) meat"
+        },
+        {
+          "deva": "८०.९",
+          "gloss": "80.9"
+        }
+      ]
+    },
+    {
+      "number": "80.10",
+      "translation": "For ten months, with buffalo meat.",
+      "words": [
+        {
+          "deva": "दश",
+          "gloss": "ten"
+        },
+        {
+          "deva": "माहिषेण",
+          "gloss": "with buffalo meat"
+        },
+        {
+          "deva": "८०.१०",
+          "gloss": "80.10"
+        }
+      ]
+    },
+    {
+      "number": "80.11",
+      "translation": "For eleven months, with tūpara ram and goat meat.",
+      "words": [
+        {
+          "deva": "एकादश",
+          "gloss": "eleven"
+        },
+        {
+          "deva": "तूपरेणाजेन",
+          "gloss": "with tūpara (ram) and goat meat"
+        },
+        {
+          "deva": "८०.११",
+          "gloss": "80.11"
+        }
+      ]
+    },
+    {
+      "number": "80.12",
+      "translation": "For a year, with cow's milk or its preparations.",
+      "words": [
+        {
+          "deva": "संवत्सरं",
+          "gloss": "for a year"
+        },
+        {
+          "deva": "गव्येन",
+          "gloss": "with cow's (milk)"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "with milk"
+        },
+        {
+          "deva": "तद्विकारैर्",
+          "gloss": "with its preparations"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "८०.१२",
+          "gloss": "80.12"
+        }
+      ]
+    },
+    {
+      "number": "80.13",
+      "translation": "Here the verse sung by the ancestors occurs.",
+      "words": [
+        {
+          "deva": "अत्र",
+          "gloss": "here"
+        },
+        {
+          "deva": "पितृगीता",
+          "gloss": "sung by the ancestors"
+        },
+        {
+          "deva": "गाथा",
+          "gloss": "verse"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "occurs"
+        },
+        {
+          "deva": "८०.१३",
+          "gloss": "80.13"
+        }
+      ]
+    },
+    {
+      "number": "80.14",
+      "translation": "We eat the dark potherb (kālaśāka), the great fish (mahāśalka), the flesh of the vārdhrīṇasa (old white goat?), and those hornless rhinoceroses—until the sun (āsūryam, uncertain).",
+      "words": [
+        {
+          "deva": "कालशाकं",
+          "gloss": "the dark potherb (kālaśāka)"
+        },
+        {
+          "deva": "महाशल्कं",
+          "gloss": "the great fish (mahāśalka)"
+        },
+        {
+          "deva": "मांसं",
+          "gloss": "the flesh"
+        },
+        {
+          "deva": "वार्ध्रीणसस्य",
+          "gloss": "of the vārdhrīṇasa (old white goat?) (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विषाणवर्ज्या",
+          "gloss": "deprived of horns"
+        },
+        {
+          "deva": "ये",
+          "gloss": "which"
+        },
+        {
+          "deva": "खड्गा",
+          "gloss": "rhinoceroses"
+        },
+        {
+          "deva": "आसूर्यं",
+          "gloss": "until the sun (uncertain)"
+        },
+        {
+          "deva": "तांस्",
+          "gloss": "those"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "भुङ्क्ष्महे",
+          "gloss": "we eat"
+        },
+        {
+          "deva": "८०.१४",
+          "gloss": "80.14"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "80.4",
+      "reading": "चौरभ्रेण",
+      "note": "The animal denoted by चौरभ्र (caurabhra) is uncertain; rendered provisionally as a sheep/ram."
+    },
+    {
+      "unit": "80.14",
+      "reading": "वार्ध्रीणसस्य",
+      "note": "The animal denoted by वार्ध्रीणस is uncertain; traditional glosses identify it as an old white goat, but the identification is not certain."
+    },
+    {
+      "unit": "80.14",
+      "reading": "आसूर्यं",
+      "note": "The precise sense of आसूर्यम् (literally 'up to the sun') is uncertain; it may mean 'until sunrise' or 'as long as the sun is up'."
+    }
+  ]
+}

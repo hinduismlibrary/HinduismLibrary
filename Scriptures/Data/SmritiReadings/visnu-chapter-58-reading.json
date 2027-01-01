@@ -1,0 +1,429 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 58",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_58.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-058.txt",
+    "sha256": "4c42af25f06147d5512c748b1a63e6a6cf8d1b3447738e318355e990d07095ec",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 58; direct mūla p/lg elements with IDs ViS_58.1–ViS_58.12 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "58.1",
+      "translation": "Now the householder's wealth is threefold.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "गृहाश्रमिणस्",
+          "gloss": "of the householder"
+        },
+        {
+          "deva": "त्रिविधो",
+          "gloss": "threefold"
+        },
+        {
+          "deva": "ऽर्थो",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "is"
+        },
+        {
+          "deva": "५८.१",
+          "gloss": "58.1"
+        }
+      ]
+    },
+    {
+      "number": "58.2",
+      "translation": "White, speckled, and black.",
+      "words": [
+        {
+          "deva": "शुक्लः",
+          "gloss": "white"
+        },
+        {
+          "deva": "शबलो",
+          "gloss": "speckled"
+        },
+        {
+          "deva": "ऽसितश्",
+          "gloss": "black"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५८.२",
+          "gloss": "58.2"
+        }
+      ]
+    },
+    {
+      "number": "58.3",
+      "translation": "Whatever he does with white wealth for the other world, by that he attains godhood.",
+      "words": [
+        {
+          "deva": "शुक्लेनार्थेन",
+          "gloss": "with white wealth (fused: śuklena + arthena)"
+        },
+        {
+          "deva": "यद+और्ध्वदेहिकं",
+          "gloss": "whatever is for the other world (printed यद+और्ध्वदेहिकं)"
+        },
+        {
+          "deva": "करोति",
+          "gloss": "he does"
+        },
+        {
+          "deva": "तेनास्य",
+          "gloss": "by that, for him (fused: tena + asya)"
+        },
+        {
+          "deva": "देवत्वम्",
+          "gloss": "godhood"
+        },
+        {
+          "deva": "आसादयति",
+          "gloss": "he attains"
+        },
+        {
+          "deva": "५८.३",
+          "gloss": "58.3"
+        }
+      ]
+    },
+    {
+      "number": "58.4",
+      "translation": "Whatever he does with speckled wealth, that is the human state.",
+      "words": [
+        {
+          "deva": "यच्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "छबलेन",
+          "gloss": "with speckled"
+        },
+        {
+          "deva": "तन्",
+          "gloss": "that"
+        },
+        {
+          "deva": "मानुष्यम्",
+          "gloss": "human state"
+        },
+        {
+          "deva": "५८.४",
+          "gloss": "58.4"
+        }
+      ]
+    },
+    {
+      "number": "58.5",
+      "translation": "Whatever he does with black wealth, that is the animal state.",
+      "words": [
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "कृष्णेन",
+          "gloss": "with black"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "तिर्यक्त्वम्",
+          "gloss": "animal state"
+        },
+        {
+          "deva": "५८.५",
+          "gloss": "58.5"
+        }
+      ]
+    },
+    {
+      "number": "58.6",
+      "translation": "What is acquired by one's own occupation is white for all.",
+      "words": [
+        {
+          "deva": "स्ववृत्त्युपार्जितं",
+          "gloss": "acquired by one's own occupation"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "for all"
+        },
+        {
+          "deva": "शुक्लम्",
+          "gloss": "white"
+        },
+        {
+          "deva": "५८.६",
+          "gloss": "58.6"
+        }
+      ]
+    },
+    {
+      "number": "58.7",
+      "translation": "What is obtained by the immediately following occupation is speckled.",
+      "words": [
+        {
+          "deva": "अनन्तरवृत्त्युपात्तं",
+          "gloss": "obtained by the immediately following occupation"
+        },
+        {
+          "deva": "शबलम्",
+          "gloss": "speckled"
+        },
+        {
+          "deva": "५८.७",
+          "gloss": "58.7"
+        }
+      ]
+    },
+    {
+      "number": "58.8",
+      "translation": "And what is obtained by an occupation with one intervening is black.",
+      "words": [
+        {
+          "deva": "एकान्तरितवृत्त्युपात्तं",
+          "gloss": "obtained by an occupation with one intervening"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कृष्णम्",
+          "gloss": "black"
+        },
+        {
+          "deva": "५८.८",
+          "gloss": "58.8"
+        }
+      ]
+    },
+    {
+      "number": "58.9",
+      "translation": "Wealth come down in due order, given out of affection, and received together with a wife is declared white for all without distinction.",
+      "words": [
+        {
+          "deva": "क्रमागतं",
+          "gloss": "come down in due order"
+        },
+        {
+          "deva": "प्रीतिदायं",
+          "gloss": "given out of affection"
+        },
+        {
+          "deva": "प्राप्तं",
+          "gloss": "received"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together with"
+        },
+        {
+          "deva": "भार्यया",
+          "gloss": "a wife"
+        },
+        {
+          "deva": "अविशेषेण",
+          "gloss": "without distinction"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "for all"
+        },
+        {
+          "deva": "धनं",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "शुक्लम्",
+          "gloss": "white"
+        },
+        {
+          "deva": "उदाहृतम्",
+          "gloss": "is declared"
+        },
+        {
+          "deva": "५८.९",
+          "gloss": "58.9"
+        }
+      ]
+    },
+    {
+      "number": "58.10",
+      "translation": "What is obtained as a bribe or fee, what is obtained by selling what is not to be sold, and what is obtained for a service rendered, is declared speckled.",
+      "words": [
+        {
+          "deva": "उत्कोचशुल्कसंप्राप्तम्",
+          "gloss": "obtained as a bribe or fee"
+        },
+        {
+          "deva": "अविक्रेयस्य",
+          "gloss": "of what is not to be sold"
+        },
+        {
+          "deva": "विक्रयैः",
+          "gloss": "by sales"
+        },
+        {
+          "deva": "कृतोपकाराद्",
+          "gloss": "from a service rendered"
+        },
+        {
+          "deva": "आप्तं",
+          "gloss": "obtained"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शबलं",
+          "gloss": "speckled"
+        },
+        {
+          "deva": "समुदाहृतम्",
+          "gloss": "is declared"
+        },
+        {
+          "deva": "५८.१०",
+          "gloss": "58.10"
+        }
+      ]
+    },
+    {
+      "number": "58.11",
+      "translation": "And whatever is earned by deceit through wagering, gambling, theft, extortion, counterfeiting, and violence is declared black.",
+      "words": [
+        {
+          "deva": "पार्श्विकद्यूतचौर्याप्तप्रतिरूपकसाहसैः",
+          "gloss": "through wagering, gambling, theft, extortion (uncertain: printed चौर्याप्त), counterfeiting, and violence"
+        },
+        {
+          "deva": "व्याजेनोपार्जितं",
+          "gloss": "earned by deceit (fused: vyājena + upārjitam)"
+        },
+        {
+          "deva": "यच्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "कृष्णं",
+          "gloss": "black"
+        },
+        {
+          "deva": "समुदाहृतम्",
+          "gloss": "is declared"
+        },
+        {
+          "deva": "५८.११",
+          "gloss": "58.11"
+        }
+      ]
+    },
+    {
+      "number": "58.12",
+      "translation": "Whatever a man does with wealth of whatever kind, he obtains fruit of that kind after death and here.",
+      "words": [
+        {
+          "deva": "यथाविधेन",
+          "gloss": "of whatever kind"
+        },
+        {
+          "deva": "द्रव्येण",
+          "gloss": "with wealth"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "किंचित्",
+          "gloss": "anything"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "does"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "a man"
+        },
+        {
+          "deva": "तथाविधम्",
+          "gloss": "of that kind"
+        },
+        {
+          "deva": "अवाप्नोति",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "फलं",
+          "gloss": "fruit"
+        },
+        {
+          "deva": "प्रेत्य",
+          "gloss": "after death"
+        },
+        {
+          "deva": "चेह",
+          "gloss": "and here"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५८.१२",
+          "gloss": "58.12"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "58.11",
+      "reading": "चौर्याप्त",
+      "note": "Printed चौर्याप्त in the compound appears to stand for चौर्यार्ति ('theft and extortion'), as in parallel lists (cf. Nārada 4.43); the printed spelling is preserved and the gloss is provisional."
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 92",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_92.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-092.txt",
+    "sha256": "46e71317e61f56d3d773ed47164d91fc3114b532e34ac423f57f1de18576c3c5",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 92; direct mūla p/lg elements with IDs ViS_92.1–ViS_92.32 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "92.1",
+      "translation": "The gift of fearlessness is greater than all gifts.",
+      "words": [
+        {
+          "deva": "सर्वदानाधिकम्",
+          "gloss": "greater than all gifts"
+        },
+        {
+          "deva": "अभयप्रदानम्",
+          "gloss": "the gift of fearlessness"
+        },
+        {
+          "deva": "९२.१",
+          "gloss": "92.1"
+        }
+      ]
+    },
+    {
+      "number": "92.2",
+      "translation": "By giving that, he obtains the world he desires.",
+      "words": [
+        {
+          "deva": "तत्प्रदानेनाभीप्सितं",
+          "gloss": "by the gift of that, the desired"
+        },
+        {
+          "deva": "लोकम्",
+          "gloss": "world"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "९२.२",
+          "gloss": "92.2"
+        }
+      ]
+    },
+    {
+      "number": "92.3",
+      "translation": "And by the gift of land.",
+      "words": [
+        {
+          "deva": "भूमिदानेन",
+          "gloss": "by the gift of land"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९२.३",
+          "gloss": "92.3"
+        }
+      ]
+    },
+    {
+      "number": "92.4",
+      "translation": "Having given even a tract of land the size of a cowhide, he becomes purified from all sins.",
+      "words": [
+        {
+          "deva": "गोचर्ममात्राम्",
+          "gloss": "measuring a cowhide (only as much as a cowhide)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "भुवं",
+          "gloss": "land"
+        },
+        {
+          "deva": "प्रदाय",
+          "gloss": "having given"
+        },
+        {
+          "deva": "सर्वपापेभ्यः",
+          "gloss": "from all sins"
+        },
+        {
+          "deva": "पूतो",
+          "gloss": "purified"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "he becomes"
+        },
+        {
+          "deva": "९२.४",
+          "gloss": "92.4"
+        }
+      ]
+    },
+    {
+      "number": "92.5",
+      "translation": "By the gift of a cow he obtains the heavenly world.",
+      "words": [
+        {
+          "deva": "गोप्रदानेन",
+          "gloss": "by the gift of a cow"
+        },
+        {
+          "deva": "स्वर्गलोकम्",
+          "gloss": "the heavenly world"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "९२.५",
+          "gloss": "92.5"
+        }
+      ]
+    },
+    {
+      "number": "92.6",
+      "translation": "The giver of ten cows (obtains) the worlds of cows.",
+      "words": [
+        {
+          "deva": "दशधेनुप्रदो",
+          "gloss": "giver of ten cows"
+        },
+        {
+          "deva": "गोलोकान्",
+          "gloss": "the cow-worlds"
+        },
+        {
+          "deva": "९२.६",
+          "gloss": "92.6"
+        }
+      ]
+    },
+    {
+      "number": "92.7",
+      "translation": "The giver of a hundred cows (obtains) the worlds of Brahmā.",
+      "words": [
+        {
+          "deva": "शतधेनुप्रदो",
+          "gloss": "giver of a hundred cows"
+        },
+        {
+          "deva": "ब्रहमलोकान्",
+          "gloss": "the worlds of Brahmā (uncertain: printed ब्रहम for ब्रह्म)"
+        },
+        {
+          "deva": "९२.७",
+          "gloss": "92.7"
+        }
+      ]
+    },
+    {
+      "number": "92.8",
+      "translation": "Having given a cow with golden horns, silver hooves, a pearl tail, a bronze udder, and a cloth covering, he obtains the heavenly world for as many years as there are hairs on the cow.",
+      "words": [
+        {
+          "deva": "सुवर्णशृङ्गीं",
+          "gloss": "with golden horns"
+        },
+        {
+          "deva": "रौप्यखुरां",
+          "gloss": "with silver hooves"
+        },
+        {
+          "deva": "मुक्तालाङ्गूलां",
+          "gloss": "with a pearl tail"
+        },
+        {
+          "deva": "कांस्योपदोहां",
+          "gloss": "with a bronze udder"
+        },
+        {
+          "deva": "वस्त्रोत्तरीयां",
+          "gloss": "with a cloth covering"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "धेनुरोमसंख्यानि",
+          "gloss": "numbering as many as the cow's hairs"
+        },
+        {
+          "deva": "वर्षाणि",
+          "gloss": "years"
+        },
+        {
+          "deva": "स्वर्गलोकम्",
+          "gloss": "the heavenly world"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "९२.८",
+          "gloss": "92.8"
+        }
+      ]
+    },
+    {
+      "number": "92.9",
+      "translation": "Especially a tawny (kapilā) cow.",
+      "words": [
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        },
+        {
+          "deva": "कपिलाम्",
+          "gloss": "a tawny (kapilā) cow"
+        },
+        {
+          "deva": "९२.९",
+          "gloss": "92.9"
+        }
+      ]
+    },
+    {
+      "number": "92.10",
+      "translation": "Having given one that is tamed and fit for the yoke, he becomes one who has given ten cows.",
+      "words": [
+        {
+          "deva": "दान्तं",
+          "gloss": "tamed"
+        },
+        {
+          "deva": "धुरंधरं",
+          "gloss": "bearing the yoke"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "दशधेनुप्रदो",
+          "gloss": "giver of ten cows"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "he becomes"
+        },
+        {
+          "deva": "९२.१०",
+          "gloss": "92.10"
+        }
+      ]
+    },
+    {
+      "number": "92.11",
+      "translation": "The giver of a horse obtains the world of the Sun.",
+      "words": [
+        {
+          "deva": "अश्वदः",
+          "gloss": "giver of a horse"
+        },
+        {
+          "deva": "सूर्यसालोक्यम्",
+          "gloss": "fellowship with the Sun (the solar world)"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "९२.११",
+          "gloss": "92.11"
+        }
+      ]
+    },
+    {
+      "number": "92.12",
+      "translation": "The giver of clothing (obtains) the world of the Moon.",
+      "words": [
+        {
+          "deva": "वासोदश्",
+          "gloss": "giver of clothing"
+        },
+        {
+          "deva": "चन्द्रसालोक्यम्",
+          "gloss": "fellowship with the Moon (the lunar world)"
+        },
+        {
+          "deva": "९२.१२",
+          "gloss": "92.12"
+        }
+      ]
+    },
+    {
+      "number": "92.13",
+      "translation": "By the gift of gold (he obtains) fellowship with Agni (the fire-world).",
+      "words": [
+        {
+          "deva": "सुवर्णदानेनाग्निसालोक्यम्",
+          "gloss": "by the gift of gold, fellowship with Agni (the fire-world)"
+        },
+        {
+          "deva": "९२.१३",
+          "gloss": "92.13"
+        }
+      ]
+    },
+    {
+      "number": "92.14",
+      "translation": "By the gift of silver, beauty.",
+      "words": [
+        {
+          "deva": "रूप्यदानेन",
+          "gloss": "by the gift of silver"
+        },
+        {
+          "deva": "रूपम्",
+          "gloss": "beauty"
+        },
+        {
+          "deva": "९२.१४",
+          "gloss": "92.14"
+        }
+      ]
+    },
+    {
+      "number": "92.15",
+      "translation": "By giving vessels made of metal he becomes a vessel for all desires.",
+      "words": [
+        {
+          "deva": "तैजसानां",
+          "gloss": "of metal"
+        },
+        {
+          "deva": "पात्राणां",
+          "gloss": "of vessels"
+        },
+        {
+          "deva": "प्रदानेन",
+          "gloss": "by the gift"
+        },
+        {
+          "deva": "पात्रीभवति",
+          "gloss": "he becomes a vessel"
+        },
+        {
+          "deva": "सर्वकामानाम्",
+          "gloss": "of all desires"
+        },
+        {
+          "deva": "९२.१५",
+          "gloss": "92.15"
+        }
+      ]
+    },
+    {
+      "number": "92.16",
+      "translation": "By the gift of ghee, honey, and oil, health.",
+      "words": [
+        {
+          "deva": "घृतमधुतैलप्रदानेनारोग्यम्",
+          "gloss": "by the gift of ghee, honey, and oil, health (freedom from disease)"
+        },
+        {
+          "deva": "९२.१६",
+          "gloss": "92.16"
+        }
+      ]
+    },
+    {
+      "number": "92.17",
+      "translation": "By the gift of medicine.",
+      "words": [
+        {
+          "deva": "औषधप्रदानेन",
+          "gloss": "by the gift of medicine"
+        },
+        {
+          "deva": "९२.१७",
+          "gloss": "92.17"
+        }
+      ]
+    },
+    {
+      "number": "92.18",
+      "translation": "And by the gift of salt, beauty.",
+      "words": [
+        {
+          "deva": "लवणदानेन",
+          "gloss": "by the gift of salt"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "लावण्यम्",
+          "gloss": "beauty (charm)"
+        },
+        {
+          "deva": "९२.१८",
+          "gloss": "92.18"
+        }
+      ]
+    },
+    {
+      "number": "92.19",
+      "translation": "By the gift of grain, satisfaction.",
+      "words": [
+        {
+          "deva": "धान्यप्रदानेन",
+          "gloss": "by the gift of grain"
+        },
+        {
+          "deva": "तृप्तिम्",
+          "gloss": "satisfaction"
+        },
+        {
+          "deva": "९२.१९",
+          "gloss": "92.19"
+        }
+      ]
+    },
+    {
+      "number": "92.20",
+      "translation": "And by the gift of crops.",
+      "words": [
+        {
+          "deva": "सस्यप्रदानेन",
+          "gloss": "by the gift of crops"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९२.२०",
+          "gloss": "92.20"
+        }
+      ]
+    },
+    {
+      "number": "92.21",
+      "translation": "The giver of food (obtains) everything.",
+      "words": [
+        {
+          "deva": "अन्नदः",
+          "gloss": "giver of food"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "everything"
+        },
+        {
+          "deva": "९२.२१",
+          "gloss": "92.21"
+        }
+      ]
+    },
+    {
+      "number": "92.22",
+      "translation": "By the gift of grain, good fortune.",
+      "words": [
+        {
+          "deva": "धान्यप्रदानेन",
+          "gloss": "by the gift of grain"
+        },
+        {
+          "deva": "सौभाग्यम्",
+          "gloss": "good fortune"
+        },
+        {
+          "deva": "९२.२२",
+          "gloss": "92.22"
+        }
+      ]
+    },
+    {
+      "number": "92.23",
+      "translation": "The giver of sesame (obtains) desired progeny.",
+      "words": [
+        {
+          "deva": "तिलप्रदः",
+          "gloss": "giver of sesame"
+        },
+        {
+          "deva": "प्रजाम्",
+          "gloss": "progeny"
+        },
+        {
+          "deva": "इष्टाम्",
+          "gloss": "desired"
+        },
+        {
+          "deva": "९२.२३",
+          "gloss": "92.23"
+        }
+      ]
+    },
+    {
+      "number": "92.24",
+      "translation": "By the gift of fuel he becomes one whose fire blazes.",
+      "words": [
+        {
+          "deva": "इन्धनप्रदानेन",
+          "gloss": "by the gift of fuel"
+        },
+        {
+          "deva": "दीप्ताग्निर्",
+          "gloss": "of blazing fire"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "he becomes"
+        },
+        {
+          "deva": "९२.२४",
+          "gloss": "92.24"
+        }
+      ]
+    },
+    {
+      "number": "92.25",
+      "translation": "And in battle he obtains victory over all.",
+      "words": [
+        {
+          "deva": "संग्रामे",
+          "gloss": "in battle"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वजयम्",
+          "gloss": "victory over all"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "९२.२५",
+          "gloss": "92.25"
+        }
+      ]
+    },
+    {
+      "number": "92.26",
+      "translation": "By the gift of a seat (he obtains) a place.",
+      "words": [
+        {
+          "deva": "आसनप्रदानेन",
+          "gloss": "by the gift of a seat"
+        },
+        {
+          "deva": "स्थानम्",
+          "gloss": "a place (position)"
+        },
+        {
+          "deva": "९२.२६",
+          "gloss": "92.26"
+        }
+      ]
+    },
+    {
+      "number": "92.27",
+      "translation": "By the gift of a bed (he obtains) a wife.",
+      "words": [
+        {
+          "deva": "शय्याप्रदानेन",
+          "gloss": "by the gift of a bed"
+        },
+        {
+          "deva": "भार्याम्",
+          "gloss": "a wife"
+        },
+        {
+          "deva": "९२.२७",
+          "gloss": "92.27"
+        }
+      ]
+    },
+    {
+      "number": "92.28",
+      "translation": "By the gift of sandals (he obtains) a chariot yoked with mules.",
+      "words": [
+        {
+          "deva": "उपानत्प्रदानेनाश्वतरीयुक्तं",
+          "gloss": "by the gift of sandals, yoked with she-mules"
+        },
+        {
+          "deva": "रथम्",
+          "gloss": "a chariot"
+        },
+        {
+          "deva": "९२.२८",
+          "gloss": "92.28"
+        }
+      ]
+    },
+    {
+      "number": "92.29",
+      "translation": "By the gift of an umbrella, heaven.",
+      "words": [
+        {
+          "deva": "छत्रप्रदानेन",
+          "gloss": "by the gift of an umbrella"
+        },
+        {
+          "deva": "स्वर्गम्",
+          "gloss": "heaven"
+        },
+        {
+          "deva": "९२.२९",
+          "gloss": "92.29"
+        }
+      ]
+    },
+    {
+      "number": "92.30",
+      "translation": "By the gift of palm-leaf fans and chowries, comfort on a journey.",
+      "words": [
+        {
+          "deva": "तालवृन्तचामरप्रदानेनाध्वसुखित्वम्",
+          "gloss": "by the gift of palm-leaf fans and chowries, comfort on a journey"
+        },
+        {
+          "deva": "९२.३०",
+          "gloss": "92.30"
+        }
+      ]
+    },
+    {
+      "number": "92.31",
+      "translation": "By the gift of a dwelling site, lordship over a city.",
+      "words": [
+        {
+          "deva": "वास्तुप्रदानेन",
+          "gloss": "by the gift of a dwelling site (vāstu)"
+        },
+        {
+          "deva": "नगराधिपत्यम्",
+          "gloss": "lordship over a city"
+        },
+        {
+          "deva": "९२.३१",
+          "gloss": "92.31"
+        }
+      ]
+    },
+    {
+      "number": "92.32",
+      "translation": "Whatever is most desired in the world, and whatever beloved thing there is in the house, that should be given to a worthy person by one who desires it to be imperishable.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "इष्टतमं",
+          "gloss": "most desired"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "यच्",
+          "gloss": "and whatever"
+        },
+        {
+          "deva": "चास्ति",
+          "gloss": "and there is (च + अस्ति)"
+        },
+        {
+          "deva": "दयितं",
+          "gloss": "beloved"
+        },
+        {
+          "deva": "गृहे",
+          "gloss": "in the house"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that very"
+        },
+        {
+          "deva": "गुणवते",
+          "gloss": "to a worthy (qualified) person"
+        },
+        {
+          "deva": "देयं",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "एवाक्षयम्",
+          "gloss": "indeed imperishable (एव + अक्षयम्)"
+        },
+        {
+          "deva": "इच्छता",
+          "gloss": "by one desiring"
+        },
+        {
+          "deva": "९२.३२",
+          "gloss": "92.32"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "92.7",
+      "reading": "ब्रहमलोकान्",
+      "note": "Printed ब्रहमलोकान् appears to stand for ब्रह्मलोकान् ('worlds of Brahmā'); the spelling is retained as printed."
+    }
+  ]
+}

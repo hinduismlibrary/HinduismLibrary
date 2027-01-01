@@ -1,0 +1,2303 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 23",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_23.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-023.txt",
+    "sha256": "3b0b39b0b8d73ac72628662b8bd4d96493bcc05b6581eeb932196b8f0edcea53",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 23; direct mūla p/lg elements with IDs ViS_23.1–ViS_23.61 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "23.1",
+      "translation": "That which is contaminated by bodily impurities, by surā, or by madya liquors is utterly spoiled.",
+      "words": [
+        {
+          "deva": "शारीरैर्",
+          "gloss": "by bodily"
+        },
+        {
+          "deva": "मलैः",
+          "gloss": "impurities"
+        },
+        {
+          "deva": "सुराभिर्",
+          "gloss": "by surā (liquor)"
+        },
+        {
+          "deva": "मद्यैर्",
+          "gloss": "by madya (intoxicating drinks)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "उपहतं",
+          "gloss": "is contaminated"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "अत्यन्तोपहतम्",
+          "gloss": "is utterly spoiled"
+        },
+        {
+          "deva": "२३.१",
+          "gloss": "23.1"
+        }
+      ]
+    },
+    {
+      "number": "23.2",
+      "translation": "Every utterly spoiled metal vessel becomes pure when cast into fire.",
+      "words": [
+        {
+          "deva": "अत्यन्तोपहतं",
+          "gloss": "utterly spoiled"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "all"
+        },
+        {
+          "deva": "लोहभाण्डम्",
+          "gloss": "metal vessel"
+        },
+        {
+          "deva": "अग्नौ",
+          "gloss": "in fire"
+        },
+        {
+          "deva": "प्रक्षिप्तं",
+          "gloss": "cast/thrown"
+        },
+        {
+          "deva": "शुध्येत्",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२३.२",
+          "gloss": "23.2"
+        }
+      ]
+    },
+    {
+      "number": "23.3",
+      "translation": "Objects made of gems, of stone, and of water-born substances (abja) are purified by burying them in the earth for seven nights.",
+      "words": [
+        {
+          "deva": "मणिमयम्",
+          "gloss": "made of gems"
+        },
+        {
+          "deva": "अश्ममयम्",
+          "gloss": "made of stone"
+        },
+        {
+          "deva": "अब्जं",
+          "gloss": "water-born (abja: conch, crystal)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सप्तरात्रं",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "महीनिखननेन",
+          "gloss": "by burying in the earth"
+        },
+        {
+          "deva": "२३.३",
+          "gloss": "23.3"
+        }
+      ]
+    },
+    {
+      "number": "23.4",
+      "translation": "Objects made of horn, ivory (tooth), or bone are purified by planing.",
+      "words": [
+        {
+          "deva": "शृङ्गदन्तास्थिमयं",
+          "gloss": "made of horn, tooth (ivory), and bone"
+        },
+        {
+          "deva": "तक्षणेन",
+          "gloss": "by planing/cutting"
+        },
+        {
+          "deva": "२३.४",
+          "gloss": "23.4"
+        }
+      ]
+    },
+    {
+      "number": "23.5",
+      "translation": "One should discard wooden and earthenware objects.",
+      "words": [
+        {
+          "deva": "दारवं",
+          "gloss": "wooden"
+        },
+        {
+          "deva": "मृन्मयं",
+          "gloss": "earthen/clay-made"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जह्यात्",
+          "gloss": "one should discard"
+        },
+        {
+          "deva": "२३.५",
+          "gloss": "23.5"
+        }
+      ]
+    },
+    {
+      "number": "23.6",
+      "translation": "Of an utterly spoiled cloth, whatever part becomes discolored when washed, that one should cut off.",
+      "words": [
+        {
+          "deva": "अत्यन्तोपहतस्य",
+          "gloss": "of the utterly spoiled"
+        },
+        {
+          "deva": "वस्त्रस्य",
+          "gloss": "of the cloth"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "प्रक्षालितं",
+          "gloss": "washed"
+        },
+        {
+          "deva": "सद्",
+          "gloss": "being"
+        },
+        {
+          "deva": "विरज्यते",
+          "gloss": "becomes discolored/faded"
+        },
+        {
+          "deva": "तच्",
+          "gloss": "that"
+        },
+        {
+          "deva": "छिन्द्यात्",
+          "gloss": "one should cut off"
+        },
+        {
+          "deva": "२३.६",
+          "gloss": "23.6"
+        }
+      ]
+    },
+    {
+      "number": "23.7",
+      "translation": "Of objects made of gold, silver, water-born substances (abja), and gems that are free of coating, purification is with water.",
+      "words": [
+        {
+          "deva": "सौवर्णराजताब्जमणिमयानां",
+          "gloss": "of objects made of gold, silver, water-born (abja), and gems"
+        },
+        {
+          "deva": "निर्लेपानाम्",
+          "gloss": "of those free of coating/stain"
+        },
+        {
+          "deva": "अद्भिः",
+          "gloss": "with water"
+        },
+        {
+          "deva": "शुद्धिः",
+          "gloss": "purification"
+        },
+        {
+          "deva": "२३.७",
+          "gloss": "23.7"
+        }
+      ]
+    },
+    {
+      "number": "23.8",
+      "translation": "(Purification with water applies) to stone-made camasa cups and graha vessels.",
+      "words": [
+        {
+          "deva": "अश्ममयानां",
+          "gloss": "of stone-made"
+        },
+        {
+          "deva": "चमसानां",
+          "gloss": "of camasa cups"
+        },
+        {
+          "deva": "ग्रहाणां",
+          "gloss": "of graha vessels"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.८",
+          "gloss": "23.8"
+        }
+      ]
+    },
+    {
+      "number": "23.9",
+      "translation": "Of caru pots, sruk ladles, and sruva spoons, purification is with hot water.",
+      "words": [
+        {
+          "deva": "चरुस्रुक्स्रुवाणाम्",
+          "gloss": "of caru pot, sruk ladle, and sruva spoon"
+        },
+        {
+          "deva": "उष्णेनाम्भसा",
+          "gloss": "with hot water"
+        },
+        {
+          "deva": "२३.९",
+          "gloss": "23.9"
+        }
+      ]
+    },
+    {
+      "number": "23.10",
+      "translation": "During a sacrificial rite, sacrificial vessels are purified by wiping with the hand.",
+      "words": [
+        {
+          "deva": "यज्ञकर्मणि",
+          "gloss": "in sacrificial rite"
+        },
+        {
+          "deva": "यज्ञपात्राणां",
+          "gloss": "of sacrificial vessels"
+        },
+        {
+          "deva": "पाणिना",
+          "gloss": "with the hand"
+        },
+        {
+          "deva": "संमार्जनेन",
+          "gloss": "by wiping"
+        },
+        {
+          "deva": "२३.१०",
+          "gloss": "23.10"
+        }
+      ]
+    },
+    {
+      "number": "23.11",
+      "translation": "Of the sphya, winnowing basket, cart, pestle, and mortar, purification is by sprinkling.",
+      "words": [
+        {
+          "deva": "स्फ्यशूर्पशकटमुसलोलूखलानां",
+          "gloss": "of sphya, winnowing basket, cart, pestle, and mortar"
+        },
+        {
+          "deva": "प्रोक्षणेन",
+          "gloss": "by sprinkling"
+        },
+        {
+          "deva": "२३.११",
+          "gloss": "23.11"
+        }
+      ]
+    },
+    {
+      "number": "23.12",
+      "translation": "And of beds, vehicles, and seats.",
+      "words": [
+        {
+          "deva": "शयनयानासनानां",
+          "gloss": "of beds, vehicles, and seats"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.१२",
+          "gloss": "23.12"
+        }
+      ]
+    },
+    {
+      "number": "23.13",
+      "translation": "And of many [objects].",
+      "words": [
+        {
+          "deva": "बहूनां",
+          "gloss": "of many [objects]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.१३",
+          "gloss": "23.13"
+        }
+      ]
+    },
+    {
+      "number": "23.14",
+      "translation": "And of grain, hides, ropes, thread-made goods, split-bamboo goods, threads, cotton, and garments.",
+      "words": [
+        {
+          "deva": "धान्याजिनरज्जुतान्तववैदलसूत्रकार्पासवाससां",
+          "gloss": "of grain, hides, ropes, thread-made goods, split-bamboo goods, threads, cotton, and garments"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.१४",
+          "gloss": "23.14"
+        }
+      ]
+    },
+    {
+      "number": "23.15",
+      "translation": "And of vegetables, roots, fruits, and flowers.",
+      "words": [
+        {
+          "deva": "शाकमूलफलपुष्पाणां",
+          "gloss": "of vegetables, roots, fruits, and flowers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.१५",
+          "gloss": "23.15"
+        }
+      ]
+    },
+    {
+      "number": "23.16",
+      "translation": "And of grass, firewood, and dry leaves.",
+      "words": [
+        {
+          "deva": "तृणकाष्ठशुष्कपलाशानां",
+          "gloss": "of grass, firewood, and dry leaves"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.१६",
+          "gloss": "23.16"
+        }
+      ]
+    },
+    {
+      "number": "23.17",
+      "translation": "Of these, purification is by washing.",
+      "words": [
+        {
+          "deva": "एतेषां",
+          "gloss": "of these"
+        },
+        {
+          "deva": "प्रक्षालनेन",
+          "gloss": "by washing"
+        },
+        {
+          "deva": "२३.१७",
+          "gloss": "23.17"
+        }
+      ]
+    },
+    {
+      "number": "23.18",
+      "translation": "And of small [quantities].",
+      "words": [
+        {
+          "deva": "अल्पानां",
+          "gloss": "of small [quantities]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.१८",
+          "gloss": "23.18"
+        }
+      ]
+    },
+    {
+      "number": "23.19",
+      "translation": "Of silk and sheep's-wool cloth, purification is with ūṣa (alkaline lye).",
+      "words": [
+        {
+          "deva": "ऊषैः",
+          "gloss": "with ūṣa (alkaline lye/salt)"
+        },
+        {
+          "deva": "कौशेयाविकयोः",
+          "gloss": "of silk and sheep's wool"
+        },
+        {
+          "deva": "२३.१९",
+          "gloss": "23.19"
+        }
+      ]
+    },
+    {
+      "number": "23.20",
+      "translation": "Of kutapa woolen cloths, purification is with ariṣṭaka (soap-berry) fruits.",
+      "words": [
+        {
+          "deva": "अरिष्टकैः",
+          "gloss": "with ariṣṭaka (soap-berry) fruits"
+        },
+        {
+          "deva": "कुतपानाम्",
+          "gloss": "of kutapa (woolen) cloths"
+        },
+        {
+          "deva": "२३.२०",
+          "gloss": "23.20"
+        }
+      ]
+    },
+    {
+      "number": "23.21",
+      "translation": "Of aṃśupaṭṭa cloths, purification is with śrīphala (citron) fruits.",
+      "words": [
+        {
+          "deva": "श्रीफलैर्",
+          "gloss": "with śrīphala (citron) fruits"
+        },
+        {
+          "deva": "अंशुपट्टानाम्",
+          "gloss": "of aṃśupaṭṭa (fine-thread) cloths"
+        },
+        {
+          "deva": "२३.२१",
+          "gloss": "23.21"
+        }
+      ]
+    },
+    {
+      "number": "23.22",
+      "translation": "Of kṣauma (linen) cloths, purification is with white mustard seeds.",
+      "words": [
+        {
+          "deva": "गौरसर्षपैः",
+          "gloss": "with white mustard seeds"
+        },
+        {
+          "deva": "क्षौमाणाम्",
+          "gloss": "of kṣauma (linen) cloths"
+        },
+        {
+          "deva": "२३.२२",
+          "gloss": "23.22"
+        }
+      ]
+    },
+    {
+      "number": "23.23",
+      "translation": "And of objects made of horn, bone, and ivory.",
+      "words": [
+        {
+          "deva": "शृङ्गास्थिदन्तमयानां",
+          "gloss": "of objects made of horn, bone, and ivory (tooth)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.२३",
+          "gloss": "23.23"
+        }
+      ]
+    },
+    {
+      "number": "23.24",
+      "translation": "Of mṛgalomika (deer-wool) garments, purification is with padmākṣa (lotus seeds).",
+      "words": [
+        {
+          "deva": "पद्माक्षैर्",
+          "gloss": "with padmākṣa (lotus seeds)"
+        },
+        {
+          "deva": "मृगलोमिकानाम्",
+          "gloss": "of mṛgalomika (deer-wool) garments"
+        },
+        {
+          "deva": "२३.२४",
+          "gloss": "23.24"
+        }
+      ]
+    },
+    {
+      "number": "23.25",
+      "translation": "Of objects made of copper, rīti-metal, tin, and lead, purification is with sour water.",
+      "words": [
+        {
+          "deva": "ताम्ररीतित्रपुसीसमयानाम्",
+          "gloss": "of objects made of copper, rīti-metal, tin, and lead"
+        },
+        {
+          "deva": "अम्लोदकेन",
+          "gloss": "with sour water"
+        },
+        {
+          "deva": "२३.२५",
+          "gloss": "23.25"
+        }
+      ]
+    },
+    {
+      "number": "23.26",
+      "translation": "Of bronze and iron, purification is with ash.",
+      "words": [
+        {
+          "deva": "भस्मना",
+          "gloss": "with ash"
+        },
+        {
+          "deva": "कांस्यलोहयोः",
+          "gloss": "of bronze and iron"
+        },
+        {
+          "deva": "२३.२६",
+          "gloss": "23.26"
+        }
+      ]
+    },
+    {
+      "number": "23.27",
+      "translation": "Of wooden objects, purification is by planing.",
+      "words": [
+        {
+          "deva": "तक्षणेन",
+          "gloss": "by planing/cutting"
+        },
+        {
+          "deva": "दारवाणाम्",
+          "gloss": "of wooden [objects]"
+        },
+        {
+          "deva": "२३.२७",
+          "gloss": "23.27"
+        }
+      ]
+    },
+    {
+      "number": "23.28",
+      "translation": "Of things produced from fruits, purification is with cow-tail hair.",
+      "words": [
+        {
+          "deva": "गोवालैः",
+          "gloss": "with cow-tail hair"
+        },
+        {
+          "deva": "फलसंभवानाम्",
+          "gloss": "of things produced from fruits"
+        },
+        {
+          "deva": "२३.२८",
+          "gloss": "23.28"
+        }
+      ]
+    },
+    {
+      "number": "23.29",
+      "translation": "Of joined composite things, purification is by sprinkling.",
+      "words": [
+        {
+          "deva": "प्रोक्षणेन",
+          "gloss": "by sprinkling"
+        },
+        {
+          "deva": "संहतानाम्",
+          "gloss": "of joined/composite things"
+        },
+        {
+          "deva": "२३.२९",
+          "gloss": "23.29"
+        }
+      ]
+    },
+    {
+      "number": "23.30",
+      "translation": "Of liquids, purification is by straining.",
+      "words": [
+        {
+          "deva": "उत्पवनेन",
+          "gloss": "by straining/filtering (utpavana)"
+        },
+        {
+          "deva": "द्रवाणाम्",
+          "gloss": "of liquids"
+        },
+        {
+          "deva": "२३.३०",
+          "gloss": "23.30"
+        }
+      ]
+    },
+    {
+      "number": "23.31",
+      "translation": "Of guḍa and other sugarcane products, when abundant and stored in the house, purification is by applying water and fire.",
+      "words": [
+        {
+          "deva": "गुडादीनाम्",
+          "gloss": "of guḍa (molasses) and the like"
+        },
+        {
+          "deva": "इक्षुविकाराणां",
+          "gloss": "of sugarcane products"
+        },
+        {
+          "deva": "प्रभूतानां",
+          "gloss": "of abundant/large quantity"
+        },
+        {
+          "deva": "गृहनिहितानां",
+          "gloss": "of those stored in the house"
+        },
+        {
+          "deva": "वार्यग्निदानेन",
+          "gloss": "by applying water and fire"
+        },
+        {
+          "deva": "२३.३१",
+          "gloss": "23.31"
+        }
+      ]
+    },
+    {
+      "number": "23.32",
+      "translation": "And of all salts.",
+      "words": [
+        {
+          "deva": "सर्वलवणानां",
+          "gloss": "of all salts"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.३२",
+          "gloss": "23.32"
+        }
+      ]
+    },
+    {
+      "number": "23.33",
+      "translation": "Of earthenware, purification is by firing again.",
+      "words": [
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "पाकेन",
+          "gloss": "by cooking/firing"
+        },
+        {
+          "deva": "मृन्मयानाम्",
+          "gloss": "of earthenware"
+        },
+        {
+          "deva": "२३.३३",
+          "gloss": "23.33"
+        }
+      ]
+    },
+    {
+      "number": "23.34",
+      "translation": "Of images of deities that have been cleansed like ordinary objects, purification is by re-consecration.",
+      "words": [
+        {
+          "deva": "द्रव्यवत्",
+          "gloss": "like [other] objects"
+        },
+        {
+          "deva": "कृतशौचानां",
+          "gloss": "of those whose cleansing has been performed"
+        },
+        {
+          "deva": "देवतार्चानां",
+          "gloss": "of images of deities"
+        },
+        {
+          "deva": "भूयः",
+          "gloss": "again"
+        },
+        {
+          "deva": "प्रतिष्ठापनेन",
+          "gloss": "by reinstallation/consecration"
+        },
+        {
+          "deva": "२३.३४",
+          "gloss": "23.34"
+        }
+      ]
+    },
+    {
+      "number": "23.35",
+      "translation": "Of uncooked food, whatever portion is contaminated, discarding exactly that portion, one should husk and wash the remainder.",
+      "words": [
+        {
+          "deva": "असिद्धस्यान्नस्य",
+          "gloss": "of uncooked food"
+        },
+        {
+          "deva": "यन्मात्रम्",
+          "gloss": "whatever amount"
+        },
+        {
+          "deva": "उपहतं",
+          "gloss": "is contaminated"
+        },
+        {
+          "deva": "तन्मात्रं",
+          "gloss": "that amount"
+        },
+        {
+          "deva": "परित्यज्य",
+          "gloss": "having discarded"
+        },
+        {
+          "deva": "शेषस्य",
+          "gloss": "of the remainder"
+        },
+        {
+          "deva": "कण्डनप्रक्षालने",
+          "gloss": "husking/pounding and washing"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should perform"
+        },
+        {
+          "deva": "२३.३५",
+          "gloss": "23.35"
+        }
+      ]
+    },
+    {
+      "number": "23.36",
+      "translation": "Cooked food exceeding a droṇa does not become spoiled when contaminated.",
+      "words": [
+        {
+          "deva": "द्रोणाभ्यधिकम्",
+          "gloss": "more than a droṇa"
+        },
+        {
+          "deva": "सिद्धम्",
+          "gloss": "cooked"
+        },
+        {
+          "deva": "अन्नम्",
+          "gloss": "food"
+        },
+        {
+          "deva": "उपहतं",
+          "gloss": "contaminated"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दुष्यति",
+          "gloss": "becomes spoiled/impure"
+        },
+        {
+          "deva": "२३.३६",
+          "gloss": "23.36"
+        }
+      ]
+    },
+    {
+      "number": "23.37",
+      "translation": "Having removed just the contaminated portion of it, he should pour in gold-water consecrated with the Gāyatrī, and show it to a goat and to fire.",
+      "words": [
+        {
+          "deva": "तस्योपहतमात्रम्",
+          "gloss": "of that, just the contaminated portion"
+        },
+        {
+          "deva": "अपास्य",
+          "gloss": "having removed"
+        },
+        {
+          "deva": "गायत्र्याभिमन्त्रितं",
+          "gloss": "consecrated with the Gāyatrī"
+        },
+        {
+          "deva": "सुवर्णाम्भः",
+          "gloss": "gold-water"
+        },
+        {
+          "deva": "प्रक्षिपेत्",
+          "gloss": "he should pour in"
+        },
+        {
+          "deva": "बस्तस्य",
+          "gloss": "to a goat"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रदर्शयेद्",
+          "gloss": "he should show"
+        },
+        {
+          "deva": "अग्नेश्",
+          "gloss": "to fire"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.३७",
+          "gloss": "23.37"
+        }
+      ]
+    },
+    {
+      "number": "23.38",
+      "translation": "What has been eaten by birds, smelled by a cow, shaken off, sneezed upon, or defiled by hair and insects becomes pure by throwing earth upon it.",
+      "words": [
+        {
+          "deva": "पक्षिजग्धं",
+          "gloss": "eaten by birds"
+        },
+        {
+          "deva": "गवा",
+          "gloss": "by a cow"
+        },
+        {
+          "deva": "घ्रातम्",
+          "gloss": "smelled"
+        },
+        {
+          "deva": "अवधूतम्",
+          "gloss": "shaken off"
+        },
+        {
+          "deva": "अवक्षुतम्",
+          "gloss": "sneezed upon"
+        },
+        {
+          "deva": "दूषितं",
+          "gloss": "defiled"
+        },
+        {
+          "deva": "केशकीटैश्",
+          "gloss": "by hair and insects"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मृत्प्रक्षेपेण",
+          "gloss": "by throwing earth"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "२३.३८",
+          "gloss": "23.38"
+        }
+      ]
+    },
+    {
+      "number": "23.39",
+      "translation": "Until the smell and stain produced thereby depart from what has been smeared with impure matter, so long should mud and water be applied in all purifications of objects.",
+      "words": [
+        {
+          "deva": "यावन्",
+          "gloss": "as long as / until"
+        },
+        {
+          "deva": "नापैत्य्",
+          "gloss": "does not depart"
+        },
+        {
+          "deva": "अमेध्याक्ताद्",
+          "gloss": "from what is smeared with impure matter"
+        },
+        {
+          "deva": "गन्धो",
+          "gloss": "smell"
+        },
+        {
+          "deva": "लेपश्",
+          "gloss": "stain/coating"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तत्कृतः",
+          "gloss": "produced by that"
+        },
+        {
+          "deva": "तावन्",
+          "gloss": "so long"
+        },
+        {
+          "deva": "मृद्वारि",
+          "gloss": "mud and water"
+        },
+        {
+          "deva": "देयं",
+          "gloss": "is to be applied"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "should be"
+        },
+        {
+          "deva": "सर्वासु",
+          "gloss": "in all"
+        },
+        {
+          "deva": "द्रव्यशुद्धिषु",
+          "gloss": "purifications of objects"
+        },
+        {
+          "deva": "२३.३९",
+          "gloss": "23.39"
+        }
+      ]
+    },
+    {
+      "number": "23.40",
+      "translation": "The goat and horse are pure as to the mouth; not so the cow, nor human-born impurities; and roads become pure by the rays of the moon and sun and by the wind.",
+      "words": [
+        {
+          "deva": "अजाश्वं",
+          "gloss": "goat and horse (irregular for ajāśvayoḥ) (uncertain)"
+        },
+        {
+          "deva": "मुखतो",
+          "gloss": "from the mouth / as to the mouth"
+        },
+        {
+          "deva": "मेध्यं",
+          "gloss": "pure"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "गौर्",
+          "gloss": "cow"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नरजा",
+          "gloss": "human-born"
+        },
+        {
+          "deva": "मलाः",
+          "gloss": "impurities"
+        },
+        {
+          "deva": "पन्थानश्",
+          "gloss": "roads"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विशुध्यन्ति",
+          "gloss": "become pure"
+        },
+        {
+          "deva": "सोमसूर्यांशुमारुतैः",
+          "gloss": "by the rays of the moon and sun and by the wind"
+        },
+        {
+          "deva": "२३.४०",
+          "gloss": "23.40"
+        }
+      ]
+    },
+    {
+      "number": "23.41",
+      "translation": "Mud and water of the street, though touched by outcastes, horses, or crows, become pure by wind alone; and so do structures built of baked bricks.",
+      "words": [
+        {
+          "deva": "रथ्याकर्दमतोयानि",
+          "gloss": "mud and water of the street"
+        },
+        {
+          "deva": "स्पृष्टान्य्",
+          "gloss": "touched"
+        },
+        {
+          "deva": "अन्त्यश्ववायसैः",
+          "gloss": "by outcastes, horses, and crows"
+        },
+        {
+          "deva": "मारुतेनैव",
+          "gloss": "by wind alone"
+        },
+        {
+          "deva": "शुध्यन्ति",
+          "gloss": "become pure"
+        },
+        {
+          "deva": "पक्वेष्टकचितानि",
+          "gloss": "built of baked bricks"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.४१",
+          "gloss": "23.41"
+        }
+      ]
+    },
+    {
+      "number": "23.42",
+      "translation": "Now one should perform purification for all living beings with earth and water, and for the utterly spoiled always diligently.",
+      "words": [
+        {
+          "deva": "प्राणिनाम्",
+          "gloss": "of living beings"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all"
+        },
+        {
+          "deva": "मृद्भिर्",
+          "gloss": "with earth"
+        },
+        {
+          "deva": "अद्भिश्",
+          "gloss": "with water"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कारयेत्",
+          "gloss": "one should perform"
+        },
+        {
+          "deva": "अत्यन्तोपहतानां",
+          "gloss": "of the utterly spoiled"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शौचं",
+          "gloss": "purification"
+        },
+        {
+          "deva": "नित्यम्",
+          "gloss": "always"
+        },
+        {
+          "deva": "अतन्द्रितम्",
+          "gloss": "diligently/unremittingly"
+        },
+        {
+          "deva": "२३.४२",
+          "gloss": "23.42"
+        }
+      ]
+    },
+    {
+      "number": "23.43",
+      "translation": "Water lying on the ground is pure where a cow's thirst is quenched, if it is not pervaded by impure matter; likewise water resting on stone.",
+      "words": [
+        {
+          "deva": "भूमिष्ठम्",
+          "gloss": "lying on the ground"
+        },
+        {
+          "deva": "उदकं",
+          "gloss": "water"
+        },
+        {
+          "deva": "पुण्यं",
+          "gloss": "pure"
+        },
+        {
+          "deva": "वैतृष्ण्यं",
+          "gloss": "satisfaction/freedom from thirst"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "गोर्",
+          "gloss": "of a cow"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "would be/occur"
+        },
+        {
+          "deva": "अव्याप्तं",
+          "gloss": "not pervaded/contaminated"
+        },
+        {
+          "deva": "चेद्",
+          "gloss": "if"
+        },
+        {
+          "deva": "अमेध्येन",
+          "gloss": "by impure matter"
+        },
+        {
+          "deva": "तद्वद्",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just/indeed"
+        },
+        {
+          "deva": "शिलागतम्",
+          "gloss": "resting on stone"
+        },
+        {
+          "deva": "२३.४३",
+          "gloss": "23.43"
+        }
+      ]
+    },
+    {
+      "number": "23.44",
+      "translation": "From a well contaminated by a dead five-nailed animal, and from one utterly spoiled, one should draw out all the water; he should cleanse the remainder with cloth.",
+      "words": [
+        {
+          "deva": "मृतपञ्चनखात्",
+          "gloss": "from [a well contaminated] by a dead five-nailed animal"
+        },
+        {
+          "deva": "कूपाद्",
+          "gloss": "from a well"
+        },
+        {
+          "deva": "अत्यन्तोपहतात्",
+          "gloss": "from the utterly spoiled"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise/and so"
+        },
+        {
+          "deva": "अपः",
+          "gloss": "waters"
+        },
+        {
+          "deva": "समुद्धरेत्",
+          "gloss": "one should draw out"
+        },
+        {
+          "deva": "सर्वाः",
+          "gloss": "all"
+        },
+        {
+          "deva": "शेषं",
+          "gloss": "the remainder"
+        },
+        {
+          "deva": "वस्त्रेण",
+          "gloss": "with cloth"
+        },
+        {
+          "deva": "शोधयेत्",
+          "gloss": "one should cleanse"
+        },
+        {
+          "deva": "२३.४४",
+          "gloss": "23.44"
+        }
+      ]
+    },
+    {
+      "number": "23.45",
+      "translation": "He should kindle a fire in a well built of baked bricks; afterwards, when new water has arisen, he should place pañcagavya into it.",
+      "words": [
+        {
+          "deva": "वह्निप्रज्वालनं",
+          "gloss": "kindling of fire"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "कूपे",
+          "gloss": "in a well"
+        },
+        {
+          "deva": "पक्वेष्टकाचिते",
+          "gloss": "built of baked bricks"
+        },
+        {
+          "deva": "पञ्चगव्यं",
+          "gloss": "pañcagavya (five cow products)"
+        },
+        {
+          "deva": "न्यसेत्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "पश्चान्",
+          "gloss": "afterwards"
+        },
+        {
+          "deva": "नवतोयसमुद्भवे",
+          "gloss": "when new water has arisen"
+        },
+        {
+          "deva": "२३.४५",
+          "gloss": "23.45"
+        }
+      ]
+    },
+    {
+      "number": "23.46",
+      "translation": "Now in small water reservoirs and in stationary waters on the earth, purification is declared to be like that of a well; but in large ones there is no defilement.",
+      "words": [
+        {
+          "deva": "जलाशयेष्व्",
+          "gloss": "in water reservoirs"
+        },
+        {
+          "deva": "अथाल्पेषु",
+          "gloss": "now in small ones"
+        },
+        {
+          "deva": "स्थावरेषु",
+          "gloss": "in stationary ones"
+        },
+        {
+          "deva": "वसुंधरे",
+          "gloss": "on the earth (uncertain form)"
+        },
+        {
+          "deva": "कूपवत्",
+          "gloss": "like a well"
+        },
+        {
+          "deva": "कथिता",
+          "gloss": "declared"
+        },
+        {
+          "deva": "शुद्धिर्",
+          "gloss": "purification"
+        },
+        {
+          "deva": "महत्सु",
+          "gloss": "in large ones"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "no"
+        },
+        {
+          "deva": "दूषणम्",
+          "gloss": "defilement"
+        },
+        {
+          "deva": "२३.४६",
+          "gloss": "23.46"
+        }
+      ]
+    },
+    {
+      "number": "23.47",
+      "translation": "The gods ordained three purifiers for brāhmaṇas: the unseen, what is cleansed with water, and what is praised by speech.",
+      "words": [
+        {
+          "deva": "त्रीणि",
+          "gloss": "three"
+        },
+        {
+          "deva": "देवाः",
+          "gloss": "the gods"
+        },
+        {
+          "deva": "पवित्राणि",
+          "gloss": "purifiers"
+        },
+        {
+          "deva": "ब्राह्मणानाम्",
+          "gloss": "for brāhmaṇas"
+        },
+        {
+          "deva": "अकल्पयन्",
+          "gloss": "ordained"
+        },
+        {
+          "deva": "अदृष्टम्",
+          "gloss": "the unseen"
+        },
+        {
+          "deva": "अद्भिर्",
+          "gloss": "with water"
+        },
+        {
+          "deva": "निर्णिक्तं",
+          "gloss": "cleansed"
+        },
+        {
+          "deva": "यच्",
+          "gloss": "and what"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वाचा",
+          "gloss": "by speech"
+        },
+        {
+          "deva": "प्रशस्यते",
+          "gloss": "is praised"
+        },
+        {
+          "deva": "२३.४७",
+          "gloss": "23.47"
+        }
+      ]
+    },
+    {
+      "number": "23.48",
+      "translation": "A craftsman's hand is always pure, and merchandise that is displayed; alms mediated through a brāhmaṇa, and all mines.",
+      "words": [
+        {
+          "deva": "नित्यं",
+          "gloss": "always"
+        },
+        {
+          "deva": "शुद्धः",
+          "gloss": "pure"
+        },
+        {
+          "deva": "कारुहस्तः",
+          "gloss": "craftsman's hand"
+        },
+        {
+          "deva": "पण्यं",
+          "gloss": "merchandise"
+        },
+        {
+          "deva": "यच्",
+          "gloss": "and what"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रसारितम्",
+          "gloss": "displayed"
+        },
+        {
+          "deva": "ब्राहमणान्तरितं",
+          "gloss": "mediated by a brāhmaṇa (uncertain)"
+        },
+        {
+          "deva": "भैक्ष्यम्",
+          "gloss": "alms"
+        },
+        {
+          "deva": "आकराः",
+          "gloss": "mines"
+        },
+        {
+          "deva": "सर्व",
+          "gloss": "all"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.४८",
+          "gloss": "23.48"
+        }
+      ]
+    },
+    {
+      "number": "23.49",
+      "translation": "A woman's mouth is always pure; a bird at the falling of fruit; a calf at the flowing of milk; a dog when it catches game.",
+      "words": [
+        {
+          "deva": "नित्यम्",
+          "gloss": "always"
+        },
+        {
+          "deva": "आस्यं",
+          "gloss": "mouth"
+        },
+        {
+          "deva": "शुचि",
+          "gloss": "pure"
+        },
+        {
+          "deva": "स्त्रीणां",
+          "gloss": "of women"
+        },
+        {
+          "deva": "शकुनिः",
+          "gloss": "bird"
+        },
+        {
+          "deva": "फलपातने",
+          "gloss": "at the falling of fruit"
+        },
+        {
+          "deva": "प्रस्रवे",
+          "gloss": "at the flowing [of milk]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शुचिर्",
+          "gloss": "pure"
+        },
+        {
+          "deva": "वत्सः",
+          "gloss": "calf"
+        },
+        {
+          "deva": "श्वा",
+          "gloss": "dog"
+        },
+        {
+          "deva": "मृगग्रहणे",
+          "gloss": "at the catching of game"
+        },
+        {
+          "deva": "शुचिः",
+          "gloss": "pure"
+        },
+        {
+          "deva": "२३.४९",
+          "gloss": "23.49"
+        }
+      ]
+    },
+    {
+      "number": "23.50",
+      "translation": "The flesh of one killed by dogs is declared pure, and of one killed by flesh-eaters, by other cāṇḍālas, and by robbers.",
+      "words": [
+        {
+          "deva": "श्वभिर्",
+          "gloss": "by dogs"
+        },
+        {
+          "deva": "हतस्य",
+          "gloss": "of the killed [animal]"
+        },
+        {
+          "deva": "यन्",
+          "gloss": "which"
+        },
+        {
+          "deva": "मांसं",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "शुचि",
+          "gloss": "pure"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "परिकीर्तितम्",
+          "gloss": "declared"
+        },
+        {
+          "deva": "क्रव्याद्भिश्",
+          "gloss": "by flesh-eaters"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हतस्यान्यैश्",
+          "gloss": "of the killed by others"
+        },
+        {
+          "deva": "चण्डालाद्यैश्",
+          "gloss": "by cāṇḍālas and others"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दस्युभिः",
+          "gloss": "by robbers"
+        },
+        {
+          "deva": "२३.५०",
+          "gloss": "23.50"
+        }
+      ]
+    },
+    {
+      "number": "23.51",
+      "translation": "The openings above the navel, those one should declare pure; those below are impure, and likewise the impurities discharged from the body.",
+      "words": [
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "above"
+        },
+        {
+          "deva": "नाभेर्",
+          "gloss": "of the navel"
+        },
+        {
+          "deva": "यानि",
+          "gloss": "whichever"
+        },
+        {
+          "deva": "खानि",
+          "gloss": "openings"
+        },
+        {
+          "deva": "तानि",
+          "gloss": "those"
+        },
+        {
+          "deva": "मेध्यानि",
+          "gloss": "pure"
+        },
+        {
+          "deva": "निर्दिशेत्",
+          "gloss": "one should declare"
+        },
+        {
+          "deva": "यान्य्",
+          "gloss": "whichever"
+        },
+        {
+          "deva": "अधस्तान्य्",
+          "gloss": "below"
+        },
+        {
+          "deva": "अमेध्यानि",
+          "gloss": "impure"
+        },
+        {
+          "deva": "देहाच्",
+          "gloss": "from the body"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and also"
+        },
+        {
+          "deva": "मलाश्",
+          "gloss": "impurities"
+        },
+        {
+          "deva": "च्युताः",
+          "gloss": "discharged"
+        },
+        {
+          "deva": "२३.५१",
+          "gloss": "23.51"
+        }
+      ]
+    },
+    {
+      "number": "23.52",
+      "translation": "A fly, drops of water, shade, a cow, an elephant, a horse, rays of light, dust, earth, wind, fire, and a cat are always pure.",
+      "words": [
+        {
+          "deva": "मक्षिका",
+          "gloss": "fly"
+        },
+        {
+          "deva": "विप्रुषश्",
+          "gloss": "drops [of water]"
+        },
+        {
+          "deva": "छाया",
+          "gloss": "shade"
+        },
+        {
+          "deva": "गौर्",
+          "gloss": "cow"
+        },
+        {
+          "deva": "गजाश्वमरीचयः",
+          "gloss": "elephants, horses, and rays [of light]"
+        },
+        {
+          "deva": "रजो",
+          "gloss": "dust"
+        },
+        {
+          "deva": "भूर्",
+          "gloss": "earth"
+        },
+        {
+          "deva": "वायुर्",
+          "gloss": "wind"
+        },
+        {
+          "deva": "अग्निश्",
+          "gloss": "fire"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मार्जारश्",
+          "gloss": "cat"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "शुचिः",
+          "gloss": "pure"
+        },
+        {
+          "deva": "२३.५२",
+          "gloss": "23.52"
+        }
+      ]
+    },
+    {
+      "number": "23.53",
+      "translation": "The chief ones do not make leavings of drops which do not reach the body; nor of whiskers that have entered the mouth; nor of what is lodged between the teeth.",
+      "words": [
+        {
+          "deva": "नोच्छिष्टं",
+          "gloss": "not leavings"
+        },
+        {
+          "deva": "कुर्वते",
+          "gloss": "they make"
+        },
+        {
+          "deva": "मुख्या",
+          "gloss": "the chief ones"
+        },
+        {
+          "deva": "विप्रुषो",
+          "gloss": "drops"
+        },
+        {
+          "deva": "ऽङ्गे",
+          "gloss": "on the body"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "यान्ति",
+          "gloss": "reach"
+        },
+        {
+          "deva": "याः",
+          "gloss": "which"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "श्मश्रूणि",
+          "gloss": "whiskers"
+        },
+        {
+          "deva": "गतान्य्",
+          "gloss": "gone"
+        },
+        {
+          "deva": "आस्यं",
+          "gloss": "mouth"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दन्तान्तरवेष्टितम्",
+          "gloss": "lodged between the teeth"
+        },
+        {
+          "deva": "२३.५३",
+          "gloss": "23.53"
+        }
+      ]
+    },
+    {
+      "number": "23.54",
+      "translation": "Drops which touch the feet of those sipping water for others are to be known as equal to those on the ground; one does not become impure by them.",
+      "words": [
+        {
+          "deva": "स्पृशन्ति",
+          "gloss": "touch"
+        },
+        {
+          "deva": "बिन्दवः",
+          "gloss": "drops"
+        },
+        {
+          "deva": "पादौ",
+          "gloss": "feet"
+        },
+        {
+          "deva": "य",
+          "gloss": "which/when"
+        },
+        {
+          "deva": "आचामयतः",
+          "gloss": "of those sipping water"
+        },
+        {
+          "deva": "परान्",
+          "gloss": "for others"
+        },
+        {
+          "deva": "भौमिकैस्",
+          "gloss": "with those on the ground"
+        },
+        {
+          "deva": "ते",
+          "gloss": "those"
+        },
+        {
+          "deva": "समा",
+          "gloss": "equal"
+        },
+        {
+          "deva": "ज्ञेया",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तैर्",
+          "gloss": "by them"
+        },
+        {
+          "deva": "अप्रयतो",
+          "gloss": "impure/unpurified"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "would become"
+        },
+        {
+          "deva": "२३.५४",
+          "gloss": "23.54"
+        }
+      ]
+    },
+    {
+      "number": "23.55",
+      "translation": "But if a hand holding a thing is touched by leavings in any way, without setting down that thing, having sipped water, he may attain purity.",
+      "words": [
+        {
+          "deva": "उच्छिष्टेन",
+          "gloss": "by leavings"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "संस्पृष्टो",
+          "gloss": "touched"
+        },
+        {
+          "deva": "द्रव्यहस्तः",
+          "gloss": "hand with a thing"
+        },
+        {
+          "deva": "कथंचन",
+          "gloss": "in any way"
+        },
+        {
+          "deva": "अनिधायैव",
+          "gloss": "without setting down"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "द्रव्यम्",
+          "gloss": "thing"
+        },
+        {
+          "deva": "आचान्तः",
+          "gloss": "having sipped water"
+        },
+        {
+          "deva": "शुचिताम्",
+          "gloss": "purity"
+        },
+        {
+          "deva": "इयात्",
+          "gloss": "may attain"
+        },
+        {
+          "deva": "२३.५५",
+          "gloss": "23.55"
+        }
+      ]
+    },
+    {
+      "number": "23.56",
+      "translation": "A house is purified by sweeping and smearing, a manuscript by sprinkling; and by sweeping, smearing, sprinkling, and scraping.",
+      "words": [
+        {
+          "deva": "मार्जनोपाञ्जनैर्",
+          "gloss": "by wiping/sweeping and smearing"
+        },
+        {
+          "deva": "वेश्म",
+          "gloss": "house"
+        },
+        {
+          "deva": "प्रोक्षणेनैव",
+          "gloss": "by sprinkling alone"
+        },
+        {
+          "deva": "पुस्तकम्",
+          "gloss": "manuscript/book"
+        },
+        {
+          "deva": "संमार्जनेनाञ्जनेन",
+          "gloss": "by sweeping and smearing"
+        },
+        {
+          "deva": "सेकेनोल्लेखनेन",
+          "gloss": "by sprinkling and scraping"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२३.५६",
+          "gloss": "23.56"
+        }
+      ]
+    },
+    {
+      "number": "23.57",
+      "translation": "And purification of the ground is by burning, or else by the dwelling of cows. Cows are pure and auspicious; the worlds are established in cows.",
+      "words": [
+        {
+          "deva": "दाहेन",
+          "gloss": "by burning"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भुवः",
+          "gloss": "of the ground"
+        },
+        {
+          "deva": "शुद्धिर्",
+          "gloss": "purification"
+        },
+        {
+          "deva": "वासेनाप्य्",
+          "gloss": "by dwelling also"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "or"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "गवाम्",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "गावः",
+          "gloss": "cows"
+        },
+        {
+          "deva": "पवित्रमङ्गल्यं",
+          "gloss": "pure and auspicious (aṅgalya, uncertain for maṅgalya)"
+        },
+        {
+          "deva": "गोषु",
+          "gloss": "in cows"
+        },
+        {
+          "deva": "लोकाः",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "प्रतिष्ठिताः",
+          "gloss": "established"
+        },
+        {
+          "deva": "२३.५७",
+          "gloss": "23.57"
+        }
+      ]
+    },
+    {
+      "number": "23.58",
+      "translation": "Cows perform the sacrifice; cows destroy all sins. Cow-urine, cow-dung, ghee, milk, curds, and rocanā—",
+      "words": [
+        {
+          "deva": "गावो",
+          "gloss": "cows"
+        },
+        {
+          "deva": "वितन्वते",
+          "gloss": "extend/perform"
+        },
+        {
+          "deva": "य्ज्ञं",
+          "gloss": "sacrifice (irregular for yajñam; uncertain)"
+        },
+        {
+          "deva": "गावः",
+          "gloss": "cows"
+        },
+        {
+          "deva": "सर्वाघसूदनाः",
+          "gloss": "destroyers of all sins"
+        },
+        {
+          "deva": "गोमूत्रं",
+          "gloss": "cow-urine"
+        },
+        {
+          "deva": "गोमयं",
+          "gloss": "cow-dung"
+        },
+        {
+          "deva": "सर्पिः",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "क्षीरं",
+          "gloss": "milk"
+        },
+        {
+          "deva": "दधि",
+          "gloss": "curds"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "रोचना",
+          "gloss": "rocanā (yellow pigment)"
+        },
+        {
+          "deva": "२३.५८",
+          "gloss": "23.58"
+        }
+      ]
+    },
+    {
+      "number": "23.59",
+      "translation": "This six-membered [set] is the supreme auspicious thing of cows; the horn-water of cows is holy and destroys all sins.",
+      "words": [
+        {
+          "deva": "षडङ्गम्",
+          "gloss": "six-membered"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "मङ्गल्यं",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "गवाम्",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "शृङ्गोदकं",
+          "gloss": "horn-water"
+        },
+        {
+          "deva": "गवां",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "पुण्यं",
+          "gloss": "holy"
+        },
+        {
+          "deva": "सर्वाघविनिषूदनम्",
+          "gloss": "destroying all sins"
+        },
+        {
+          "deva": "२३.५९",
+          "gloss": "23.59"
+        }
+      ]
+    },
+    {
+      "number": "23.60",
+      "translation": "And scratching cows destroys all stains of sin; by giving fodder to cows one is glorified in the heavenly world.",
+      "words": [
+        {
+          "deva": "गवाम्",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "कण्डूयनं",
+          "gloss": "scratching"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "सर्वकल्मषनाशनम्",
+          "gloss": "destroying all stains of sin"
+        },
+        {
+          "deva": "गवां",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "ग्रासप्रदानेन",
+          "gloss": "by giving a morsel/fodder"
+        },
+        {
+          "deva": "स्वर्गलोके",
+          "gloss": "in the heavenly world"
+        },
+        {
+          "deva": "महीयते",
+          "gloss": "one is glorified"
+        },
+        {
+          "deva": "२३.६०",
+          "gloss": "23.60"
+        }
+      ]
+    },
+    {
+      "number": "23.61",
+      "translation": "For Gaṅgā dwells here at the sacred ford of cows; their nourishment is likewise increased in the dust; Lakṣmī in the dung; and dharma in bowing to them. One should always make obeisance to them.",
+      "words": [
+        {
+          "deva": "गवां",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for/indeed"
+        },
+        {
+          "deva": "तीर्थे",
+          "gloss": "at the sacred ford"
+        },
+        {
+          "deva": "वसतीह",
+          "gloss": "dwells here"
+        },
+        {
+          "deva": "गङ्गा",
+          "gloss": "Gaṅgā"
+        },
+        {
+          "deva": "पुष्टिस्",
+          "gloss": "nourishment/prosperity"
+        },
+        {
+          "deva": "तथासां",
+          "gloss": "likewise of them"
+        },
+        {
+          "deva": "रजसि",
+          "gloss": "in the dust"
+        },
+        {
+          "deva": "प्रवृद्धा",
+          "gloss": "increased"
+        },
+        {
+          "deva": "लक्ष्मीः",
+          "gloss": "Lakṣmī"
+        },
+        {
+          "deva": "करीषे",
+          "gloss": "in the dung"
+        },
+        {
+          "deva": "प्रणतौ",
+          "gloss": "in bowing/prostration"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धर्मस्",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "तासां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "प्रणामं",
+          "gloss": "obeisance"
+        },
+        {
+          "deva": "सततं",
+          "gloss": "always"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should do"
+        },
+        {
+          "deva": "२३.६१",
+          "gloss": "23.61"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "23.40",
+      "reading": "अजाश्वं मुखतो",
+      "note": "The form ajāśvam with mukhataḥ is irregular; expected ajāśvayor mukham ('the mouth of a goat and a horse'), as in Yājñavalkya 8.13. Rendered 'the goat and horse are pure as to the mouth'."
+    },
+    {
+      "unit": "23.46",
+      "reading": "वसुंधरे",
+      "note": "The form is difficult; taken as a locative meaning 'on the earth' (cf. vasuṃdharā)."
+    },
+    {
+      "unit": "23.48",
+      "reading": "ब्राहमणान्तरितं",
+      "note": "Spelled with short a in brāhmaṇa; meaning uncertain. Rendered 'mediated through a brāhmaṇa'; Manu 5.129 has brāhmacārigatam ('received by a brahmacārin')."
+    },
+    {
+      "unit": "23.57",
+      "reading": "अङ्गल्यं",
+      "note": "Appears to stand for maṅgalyam ('auspicious'), with loss of the initial m."
+    },
+    {
+      "unit": "23.58",
+      "reading": "य्ज्ञं",
+      "note": "Irregular spelling for yajñam ('sacrifice'), missing the vowel a after y."
+    }
+  ]
+}

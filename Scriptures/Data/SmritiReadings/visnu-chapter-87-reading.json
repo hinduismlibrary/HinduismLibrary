@@ -1,0 +1,411 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 87",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_87.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-087.txt",
+    "sha256": "e5ce44783f7566cf1050f0b9edbac686ffe1bfa5b0605232605662ae87a50cc8",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 87; direct mūla p/lg elements with IDs ViS_87.1–ViS_87.10 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "87.1",
+      "translation": "Now, on the full-moon day of Vaiśākha, having fashioned a black antelope skin with hooves, with horns, golden horns, silver hooves, and adorned with a pearl tail, he should spread it on a woolen cloth.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "वैशाख्यां",
+          "gloss": "on the Vaiśākhī (full moon of Vaiśākha)"
+        },
+        {
+          "deva": "पौर्णमास्यां",
+          "gloss": "on the full-moon day"
+        },
+        {
+          "deva": "कृष्णाजिनं",
+          "gloss": "black antelope skin"
+        },
+        {
+          "deva": "सखुरं",
+          "gloss": "with hooves"
+        },
+        {
+          "deva": "सशृङ्गं",
+          "gloss": "with horns"
+        },
+        {
+          "deva": "सुवर्णशृङ्गं",
+          "gloss": "with golden horns"
+        },
+        {
+          "deva": "रौप्यखुरं",
+          "gloss": "with silver hooves"
+        },
+        {
+          "deva": "मौक्तिकलाङ्गूलभूषितं",
+          "gloss": "adorned with a pearl tail"
+        },
+        {
+          "deva": "कृत्वाविके",
+          "gloss": "having made (it), on a woolen"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वस्त्रे",
+          "gloss": "on a cloth"
+        },
+        {
+          "deva": "प्रसारयेत्",
+          "gloss": "he should spread"
+        },
+        {
+          "deva": "८७.१",
+          "gloss": "87.1"
+        }
+      ]
+    },
+    {
+      "number": "87.2",
+      "translation": "Then he should cover it with sesame seeds.",
+      "words": [
+        {
+          "deva": "ततस्",
+          "gloss": "then"
+        },
+        {
+          "deva": "तिलैः",
+          "gloss": "with sesame seeds"
+        },
+        {
+          "deva": "प्रच्छादयेत्",
+          "gloss": "he should cover"
+        },
+        {
+          "deva": "८७.२",
+          "gloss": "87.2"
+        }
+      ]
+    },
+    {
+      "number": "87.3",
+      "translation": "And he should make a golden navel.",
+      "words": [
+        {
+          "deva": "सुवर्णनाभिं",
+          "gloss": "golden navel"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "८७.३",
+          "gloss": "87.3"
+        }
+      ]
+    },
+    {
+      "number": "87.4",
+      "translation": "He should cover it with an unworn pair of garments.",
+      "words": [
+        {
+          "deva": "अहतेन",
+          "gloss": "with an unworn (new)"
+        },
+        {
+          "deva": "वासोयुगेन",
+          "gloss": "with a pair of garments"
+        },
+        {
+          "deva": "प्रच्छादयेत्",
+          "gloss": "he should cover"
+        },
+        {
+          "deva": "८७.४",
+          "gloss": "87.4"
+        }
+      ]
+    },
+    {
+      "number": "87.5",
+      "translation": "And he should make it adorned with all perfumes and jewels.",
+      "words": [
+        {
+          "deva": "सर्वगन्धरत्नैश्",
+          "gloss": "with all perfumes and jewels"
+        },
+        {
+          "deva": "चालंकृतं",
+          "gloss": "and adorned"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "८७.५",
+          "gloss": "87.5"
+        }
+      ]
+    },
+    {
+      "number": "87.6",
+      "translation": "Having placed four metal vessels filled with milk, curds, honey, and ghee in the four directions, he should give them to an adorned Brāhmaṇa who maintains the sacred fire and is covered with a pair of garments.",
+      "words": [
+        {
+          "deva": "चतसृषु",
+          "gloss": "in four"
+        },
+        {
+          "deva": "दिक्षु",
+          "gloss": "directions"
+        },
+        {
+          "deva": "चत्वारि",
+          "gloss": "four"
+        },
+        {
+          "deva": "तैजसानि",
+          "gloss": "metal (made of metal)"
+        },
+        {
+          "deva": "पात्राणि",
+          "gloss": "vessels"
+        },
+        {
+          "deva": "क्षीरदधिमधुघृतपूर्णानि",
+          "gloss": "filled with milk, curds, honey, and ghee"
+        },
+        {
+          "deva": "निध्यायाहिताग्नये",
+          "gloss": "having placed (them), to one who maintains the sacred fire"
+        },
+        {
+          "deva": "ब्राह्मणायालंकृताय",
+          "gloss": "to an adorned Brāhmaṇa"
+        },
+        {
+          "deva": "वासोयुगेन",
+          "gloss": "with a pair of garments"
+        },
+        {
+          "deva": "प्रच्छादिताय",
+          "gloss": "to one covered"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "८७.६",
+          "gloss": "87.6"
+        }
+      ]
+    },
+    {
+      "number": "87.7",
+      "translation": "And here there are verses.",
+      "words": [
+        {
+          "deva": "अत्र",
+          "gloss": "here"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गाथा",
+          "gloss": "verses"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "८७.७",
+          "gloss": "87.7"
+        }
+      ]
+    },
+    {
+      "number": "87.8",
+      "translation": "But whoever would give a black antelope skin with hooves, joined with horns, having covered it with sesame seeds and adorned it with garments and all jewels—",
+      "words": [
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "कृष्णाजिनं",
+          "gloss": "black antelope skin"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "would give"
+        },
+        {
+          "deva": "सखुरं",
+          "gloss": "with hooves"
+        },
+        {
+          "deva": "शृङ्गसंयुतम्",
+          "gloss": "joined with horns"
+        },
+        {
+          "deva": "तिलैः",
+          "gloss": "with sesame seeds"
+        },
+        {
+          "deva": "प्रच्छाद्य",
+          "gloss": "having covered"
+        },
+        {
+          "deva": "वासोभिः",
+          "gloss": "with garments"
+        },
+        {
+          "deva": "सर्वरत्नैर्",
+          "gloss": "with all jewels"
+        },
+        {
+          "deva": "अलंकृतम्",
+          "gloss": "adorned"
+        },
+        {
+          "deva": "८७.८",
+          "gloss": "87.8"
+        }
+      ]
+    },
+    {
+      "number": "87.9",
+      "translation": "By him the earth with its four ends—with oceans and caves, mountains, forests, and groves—would be given; there is no doubt here.",
+      "words": [
+        {
+          "deva": "ससमुद्रगुहा",
+          "gloss": "with oceans and caves"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by him"
+        },
+        {
+          "deva": "सशैलवनकानना",
+          "gloss": "with mountains, forests, and groves"
+        },
+        {
+          "deva": "चतुरन्ता",
+          "gloss": "having four ends (the whole earth)"
+        },
+        {
+          "deva": "भवेद्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "दत्ता",
+          "gloss": "given"
+        },
+        {
+          "deva": "पृथिवी",
+          "gloss": "earth"
+        },
+        {
+          "deva": "नात्र",
+          "gloss": "here no"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        },
+        {
+          "deva": "८७.९",
+          "gloss": "87.9"
+        }
+      ]
+    },
+    {
+      "number": "87.10",
+      "translation": "But whoever, having placed sesame seeds on a black antelope skin, gives it to a Brāhmaṇa together with gold, honey, and ghee, crosses over all evil deeds.",
+      "words": [
+        {
+          "deva": "कृष्णाजिने",
+          "gloss": "on a black antelope skin"
+        },
+        {
+          "deva": "तिलान्",
+          "gloss": "sesame seeds"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having placed"
+        },
+        {
+          "deva": "हिरण्यं",
+          "gloss": "gold"
+        },
+        {
+          "deva": "मधुसर्पिषी",
+          "gloss": "honey and ghee"
+        },
+        {
+          "deva": "ददाति",
+          "gloss": "gives"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "विप्राय",
+          "gloss": "to a Brāhmaṇa"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "all"
+        },
+        {
+          "deva": "तरति",
+          "gloss": "crosses over"
+        },
+        {
+          "deva": "दुष्कृतम्",
+          "gloss": "evil deeds (wrong-doing)"
+        },
+        {
+          "deva": "८७.१०",
+          "gloss": "87.10"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

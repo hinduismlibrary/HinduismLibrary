@@ -1,0 +1,301 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 36",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_36.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-036.txt",
+    "sha256": "0536903ee21eb109eed527582598104b624253ed2459bee6acfba0b872a83752",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 36; direct mūla p/lg elements with IDs ViS_36.1–ViS_36.8 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "36.1",
+      "translation": "Killing a Kṣatriya or a Vaiśya engaged in a sacrifice, a menstruating woman, a pregnant woman, a woman of another gotra, an unknown embryo, or one who has come for refuge, is equal to Brahmin-murder.",
+      "words": [
+        {
+          "deva": "यागस्थस्य",
+          "gloss": "of one engaged in a sacrifice"
+        },
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a Kṣatriya"
+        },
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "of a Vaiśya"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "रजस्वलायाश्",
+          "gloss": "of a menstruating woman"
+        },
+        {
+          "deva": "चान्तर्वत्न्याश्",
+          "gloss": "and of a pregnant woman"
+        },
+        {
+          "deva": "चात्रिगोत्रायाश्",
+          "gloss": "and of a woman of another gotra (printed अत्रिगोत्रा; uncertain)"
+        },
+        {
+          "deva": "चाविज्ञातस्य",
+          "gloss": "and of an unknown/unrecognized"
+        },
+        {
+          "deva": "गर्भस्य",
+          "gloss": "of an embryo/fetus"
+        },
+        {
+          "deva": "शरणागतस्य",
+          "gloss": "of one who has come for refuge"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "घातनं",
+          "gloss": "killing"
+        },
+        {
+          "deva": "ब्रह्महत्यासमानीति",
+          "gloss": "is equal to Brahmin-murder, thus (iti)"
+        },
+        {
+          "deva": "३६.१",
+          "gloss": "36.1"
+        }
+      ]
+    },
+    {
+      "number": "36.2",
+      "translation": "False evidence (perjury) and killing a friend — these two are equal to liquor-drinking.",
+      "words": [
+        {
+          "deva": "कौटसाक्ष्यं",
+          "gloss": "false evidence (perjury)"
+        },
+        {
+          "deva": "सुहृद्वध",
+          "gloss": "killing a friend"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "एतौ",
+          "gloss": "these two"
+        },
+        {
+          "deva": "सुरापानसमौ",
+          "gloss": "equal to liquor-drinking"
+        },
+        {
+          "deva": "३६.२",
+          "gloss": "36.2"
+        }
+      ]
+    },
+    {
+      "number": "36.3",
+      "translation": "Taking away a Brahmin's land and taking away a deposit are equal to stealing gold.",
+      "words": [
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a Brahmin"
+        },
+        {
+          "deva": "भूम्यपहरणं",
+          "gloss": "taking away land"
+        },
+        {
+          "deva": "निक्षेपापहरणं",
+          "gloss": "taking away a deposit"
+        },
+        {
+          "deva": "सुवर्णस्तेयसमम्",
+          "gloss": "equal to gold-theft"
+        },
+        {
+          "deva": "३६.३",
+          "gloss": "36.3"
+        }
+      ]
+    },
+    {
+      "number": "36.4",
+      "translation": "Approaching the wives of one's father's brother, maternal grandfather, maternal uncle, father-in-law, and king is equal to approaching the guru's wife.",
+      "words": [
+        {
+          "deva": "पितृव्यमातामहमातुलश्वशुरनृपपत्न्यभिगमनं",
+          "gloss": "approaching the wives of the father's brother, maternal grandfather, maternal uncle, father-in-law, and king"
+        },
+        {
+          "deva": "गुरुदारगमनसमम्",
+          "gloss": "equal to approaching the guru's wife"
+        },
+        {
+          "deva": "३६.४",
+          "gloss": "36.4"
+        }
+      ]
+    },
+    {
+      "number": "36.5",
+      "translation": "and approaching one's father's sister, mother's sister, or sister;",
+      "words": [
+        {
+          "deva": "पितृष्वसृमातृष्वसृस्वसृगमनम्",
+          "gloss": "approaching the father's sister, mother's sister, or sister"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३६.५",
+          "gloss": "36.5"
+        }
+      ]
+    },
+    {
+      "number": "36.6",
+      "translation": "and approaching the wives of a śrotriya, an officiating priest, a teacher, and a friend;",
+      "words": [
+        {
+          "deva": "श्रोत्रियर्त्विगुपाध्यायमित्रपत्न्यभिगमनं",
+          "gloss": "approaching the wives of a śrotriya (Vedic scholar), officiating priest, upādhyāya (teacher), and friend"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३६.६",
+          "gloss": "36.6"
+        }
+      ]
+    },
+    {
+      "number": "36.7",
+      "translation": "and approaching one's sister, a female friend, a woman of the same gotra, a woman of higher caste, a maiden, a low-born woman, a menstruating woman, a refuge-seeker, a female ascetic, and a woman entrusted [to one's care].",
+      "words": [
+        {
+          "deva": "स्वसुः",
+          "gloss": "of one's sister"
+        },
+        {
+          "deva": "सख्याः",
+          "gloss": "of a female friend"
+        },
+        {
+          "deva": "सगोत्राय",
+          "gloss": "of a woman of the same gotra"
+        },
+        {
+          "deva": "उत्तमवर्णायाः",
+          "gloss": "of a woman of higher caste/varṇa"
+        },
+        {
+          "deva": "कुमार्या",
+          "gloss": "of a maiden"
+        },
+        {
+          "deva": "अन्त्यजाया",
+          "gloss": "of a low-born (antyaja) woman"
+        },
+        {
+          "deva": "रजस्वलायाः",
+          "gloss": "of a menstruating woman"
+        },
+        {
+          "deva": "शरणागतायाः",
+          "gloss": "of one who has come for refuge"
+        },
+        {
+          "deva": "प्रव्रजिताया",
+          "gloss": "of a female ascetic (pravrajitā)"
+        },
+        {
+          "deva": "निक्षिप्तायाश्",
+          "gloss": "of one entrusted/placed in trust"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३६.७",
+          "gloss": "36.7"
+        }
+      ]
+    },
+    {
+      "number": "36.8",
+      "translation": "But these anupātakins, like mahāpātakins, are purified by an Aśvamedha or by recourse to sacred fords.",
+      "words": [
+        {
+          "deva": "अनुपातकिनस्",
+          "gloss": "the anupātakins"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "महापातकिनो",
+          "gloss": "mahāpātakins"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "like/as"
+        },
+        {
+          "deva": "अश्वमेधेन",
+          "gloss": "by an Aśvamedha"
+        },
+        {
+          "deva": "शुध्यन्ति",
+          "gloss": "are purified"
+        },
+        {
+          "deva": "तीर्थानुसरणेन",
+          "gloss": "by recourse to sacred fords"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "३६.८",
+          "gloss": "36.8"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "36.1",
+      "reading": "अत्रिगोत्रायाः",
+      "note": "Literal sense of अत्रिगोत्रा is uncertain; the parallel recension reads असगोत्रा and the context suggests a woman of a different (not one's own) gotra."
+    }
+  ]
+}

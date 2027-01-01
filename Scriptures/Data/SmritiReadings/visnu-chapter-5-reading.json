@@ -1,0 +1,5473 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 5",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_5.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-005.txt",
+    "sha256": "a850bdf877b5b237f1f5f7f4d56524aaae3d42f2fa555bf23323638e77639196",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 5; direct mūla p/lg elements with IDs ViS_5.1–ViS_5.197 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "5.1",
+      "translation": "Now, all great sinners other than a brāhmaṇa are to be put to death.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "महापातकिनो",
+          "gloss": "great sinners"
+        },
+        {
+          "deva": "ब्राह्मणवर्जं",
+          "gloss": "except a brāhmaṇa"
+        },
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "वध्याः",
+          "gloss": "are to be killed"
+        },
+        {
+          "deva": "५.१",
+          "gloss": "5.1"
+        }
+      ]
+    },
+    {
+      "number": "5.2",
+      "translation": "A brāhmaṇa is not subject to corporal punishment.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शारीरो",
+          "gloss": "corporal"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "दण्डः",
+          "gloss": "punishment"
+        },
+        {
+          "deva": "५.२",
+          "gloss": "5.2"
+        }
+      ]
+    },
+    {
+      "number": "5.3",
+      "translation": "He should expel a branded brāhmaṇa from his own country.",
+      "words": [
+        {
+          "deva": "स्वदेशात्",
+          "gloss": "from his own country"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "कृताङ्कं",
+          "gloss": "branded"
+        },
+        {
+          "deva": "विवासयेत्",
+          "gloss": "he should expel"
+        },
+        {
+          "deva": "५.३",
+          "gloss": "5.3"
+        }
+      ]
+    },
+    {
+      "number": "5.4",
+      "translation": "And in the case of killing a brāhmaṇa, he should make [the image of] a headless man on his forehead.",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ब्रह्महत्यायाम्",
+          "gloss": "in the case of killing a brāhmaṇa"
+        },
+        {
+          "deva": "अशिरस्कं",
+          "gloss": "headless"
+        },
+        {
+          "deva": "पुरुषं",
+          "gloss": "man"
+        },
+        {
+          "deva": "ललाटे",
+          "gloss": "on the forehead"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "५.४",
+          "gloss": "5.4"
+        }
+      ]
+    },
+    {
+      "number": "5.5",
+      "translation": "For drinking liquor, [he should make] a liquor-banner.",
+      "words": [
+        {
+          "deva": "सुराध्वजं",
+          "gloss": "liquor-banner"
+        },
+        {
+          "deva": "सुरापाने",
+          "gloss": "for drinking liquor"
+        },
+        {
+          "deva": "५.५",
+          "gloss": "5.5"
+        }
+      ]
+    },
+    {
+      "number": "5.6",
+      "translation": "For theft, [he should make] a dog's footprint.",
+      "words": [
+        {
+          "deva": "श्वपदं",
+          "gloss": "dog's footprint"
+        },
+        {
+          "deva": "स्तेये",
+          "gloss": "for theft"
+        },
+        {
+          "deva": "५.६",
+          "gloss": "5.6"
+        }
+      ]
+    },
+    {
+      "number": "5.7",
+      "translation": "For violating the teacher's bed, [he should make] the female organ.",
+      "words": [
+        {
+          "deva": "भगं",
+          "gloss": "female organ"
+        },
+        {
+          "deva": "गुरुतल्पगमने",
+          "gloss": "for violating the teacher's bed"
+        },
+        {
+          "deva": "५.७",
+          "gloss": "5.7"
+        }
+      ]
+    },
+    {
+      "number": "5.8",
+      "translation": "Even in another case deserving capital punishment, he should expel him together with all his wealth and unharmed.",
+      "words": [
+        {
+          "deva": "अन्यत्रापि",
+          "gloss": "even in another"
+        },
+        {
+          "deva": "वध्यकर्मणि",
+          "gloss": "case deserving capital punishment"
+        },
+        {
+          "deva": "तिष्ठन्तं",
+          "gloss": "standing [liable]"
+        },
+        {
+          "deva": "समग्रधनम्",
+          "gloss": "with all his wealth"
+        },
+        {
+          "deva": "अक्षतं",
+          "gloss": "unharmed"
+        },
+        {
+          "deva": "विवासयेत्",
+          "gloss": "he should expel"
+        },
+        {
+          "deva": "५.८",
+          "gloss": "5.8"
+        }
+      ]
+    },
+    {
+      "number": "5.9",
+      "translation": "And the king should put to death those who forge royal edicts,",
+      "words": [
+        {
+          "deva": "कूटशासनकर्तॄंश्",
+          "gloss": "forgers of royal edicts"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "the king"
+        },
+        {
+          "deva": "हन्यात्",
+          "gloss": "should put to death"
+        },
+        {
+          "deva": "५.९",
+          "gloss": "5.9"
+        }
+      ]
+    },
+    {
+      "number": "5.10",
+      "translation": "and those who forge documents.",
+      "words": [
+        {
+          "deva": "कूटलेख्यकारांश्",
+          "gloss": "forgers of documents"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१०",
+          "gloss": "5.10"
+        }
+      ]
+    },
+    {
+      "number": "5.11",
+      "translation": "poisoners, arsonists, forcible robbers, and killers of women, children, and men.",
+      "words": [
+        {
+          "deva": "गरदाग्निदप्रसह्यतस्करान्",
+          "gloss": "poisoners, arsonists, and forcible robbers"
+        },
+        {
+          "deva": "स्त्रीबालपुरुषघातिनश्",
+          "gloss": "killers of women, children, and men"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.११",
+          "gloss": "5.11"
+        }
+      ]
+    },
+    {
+      "number": "5.12",
+      "translation": "And those who steal grain more than ten kumbhas,",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धान्यं",
+          "gloss": "grain"
+        },
+        {
+          "deva": "दशभ्यः",
+          "gloss": "than ten"
+        },
+        {
+          "deva": "कुम्भेभ्यो",
+          "gloss": "from kumbhas"
+        },
+        {
+          "deva": "ऽधिकम्",
+          "gloss": "more"
+        },
+        {
+          "deva": "अपहरेयुः",
+          "gloss": "would steal"
+        },
+        {
+          "deva": "५.१२",
+          "gloss": "5.12"
+        }
+      ]
+    },
+    {
+      "number": "5.13",
+      "translation": "and more than a hundred of dhārima measures (uncertain).",
+      "words": [
+        {
+          "deva": "धरिममेयानां",
+          "gloss": "of dhārima-measured [grain] (uncertain)"
+        },
+        {
+          "deva": "शताद्",
+          "gloss": "than a hundred"
+        },
+        {
+          "deva": "अभ्यधिकम्",
+          "gloss": "more"
+        },
+        {
+          "deva": "५.१३",
+          "gloss": "5.13"
+        }
+      ]
+    },
+    {
+      "number": "5.14",
+      "translation": "And those who, not of noble family, covet kingship,",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "चाकुलीना",
+          "gloss": "and not of noble family"
+        },
+        {
+          "deva": "राज्यम्",
+          "gloss": "kingship"
+        },
+        {
+          "deva": "अभिकामयेयुः",
+          "gloss": "would covet"
+        },
+        {
+          "deva": "५.१४",
+          "gloss": "5.14"
+        }
+      ]
+    },
+    {
+      "number": "5.15",
+      "translation": "and breakers of dams,",
+      "words": [
+        {
+          "deva": "सेतुभेदकांश्",
+          "gloss": "breakers of dams"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१५",
+          "gloss": "5.15"
+        }
+      ]
+    },
+    {
+      "number": "5.16",
+      "translation": "and those who give shelter and food to forcible thieves.",
+      "words": [
+        {
+          "deva": "प्रसह्य",
+          "gloss": "forcible"
+        },
+        {
+          "deva": "तस्कराणां",
+          "gloss": "of thieves"
+        },
+        {
+          "deva": "चावकाशभक्तप्रदांश्",
+          "gloss": "and givers of shelter and food"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१६",
+          "gloss": "5.16"
+        }
+      ]
+    },
+    {
+      "number": "5.17",
+      "translation": "except when acting by the king's authority.",
+      "words": [
+        {
+          "deva": "अन्यत्र",
+          "gloss": "except"
+        },
+        {
+          "deva": "राजाशक्तेः",
+          "gloss": "from the king's authority"
+        },
+        {
+          "deva": "५.१७",
+          "gloss": "5.17"
+        }
+      ]
+    },
+    {
+      "number": "5.18",
+      "translation": "a woman whose husband is impotent, and one who is unfaithful to him,",
+      "words": [
+        {
+          "deva": "स्त्रियम्",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "अशक्तभर्तृकां",
+          "gloss": "whose husband is impotent"
+        },
+        {
+          "deva": "तदतिक्रमणीं",
+          "gloss": "who transgresses him"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१८",
+          "gloss": "5.18"
+        }
+      ]
+    },
+    {
+      "number": "5.19",
+      "translation": "If a man of lower varṇa commits an offense against one of higher varṇa with a limb, that very limb of his should be cut off.",
+      "words": [
+        {
+          "deva": "हीनवर्णो",
+          "gloss": "a man of lower varṇa"
+        },
+        {
+          "deva": "ऽधिकवर्णस्य",
+          "gloss": "of a higher varṇa"
+        },
+        {
+          "deva": "येनाङ्गेनापराधं",
+          "gloss": "with whatever limb [he commits] an offense"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "would commit"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "एवास्य",
+          "gloss": "very of him"
+        },
+        {
+          "deva": "शातयेत्",
+          "gloss": "he should cut off"
+        },
+        {
+          "deva": "५.१९",
+          "gloss": "5.19"
+        }
+      ]
+    },
+    {
+      "number": "5.20",
+      "translation": "One who sits on the same seat should be expelled, branded on the hip.",
+      "words": [
+        {
+          "deva": "एकासनोपवेशी",
+          "gloss": "one who sits on the same seat"
+        },
+        {
+          "deva": "कट्यां",
+          "gloss": "on the hip"
+        },
+        {
+          "deva": "कृताङ्को",
+          "gloss": "branded"
+        },
+        {
+          "deva": "निर्वास्यः",
+          "gloss": "to be expelled"
+        },
+        {
+          "deva": "५.२०",
+          "gloss": "5.20"
+        }
+      ]
+    },
+    {
+      "number": "5.21",
+      "translation": "One who has spat should be made devoid of both lips.",
+      "words": [
+        {
+          "deva": "निष्ठीव्यौष्ठद्वयविहीनः",
+          "gloss": "having spat, devoid of both lips"
+        },
+        {
+          "deva": "कार्यः",
+          "gloss": "to be made"
+        },
+        {
+          "deva": "५.२१",
+          "gloss": "5.21"
+        }
+      ]
+    },
+    {
+      "number": "5.22",
+      "translation": "And one who breaks wind should be made devoid of the anus.",
+      "words": [
+        {
+          "deva": "अवशर्धयिता",
+          "gloss": "one who breaks wind"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गुदहीनः",
+          "gloss": "devoid of the anus"
+        },
+        {
+          "deva": "५.२२",
+          "gloss": "5.22"
+        }
+      ]
+    },
+    {
+      "number": "5.23",
+      "translation": "And one who insults should be made tongueless.",
+      "words": [
+        {
+          "deva": "आक्रोशयिता",
+          "gloss": "one who insults"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विजिह्वः",
+          "gloss": "tongueless"
+        },
+        {
+          "deva": "५.२३",
+          "gloss": "5.23"
+        }
+      ]
+    },
+    {
+      "number": "5.24",
+      "translation": "The king should pour heated oil into the mouth of those who arrogantly give instruction in dharma.",
+      "words": [
+        {
+          "deva": "दर्पेण",
+          "gloss": "with arrogance"
+        },
+        {
+          "deva": "धर्मोपदेशकारिणां",
+          "gloss": "of those who give instruction in dharma"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "the king"
+        },
+        {
+          "deva": "तप्तम्",
+          "gloss": "heated"
+        },
+        {
+          "deva": "आसेचयेत्",
+          "gloss": "should pour"
+        },
+        {
+          "deva": "तैलम्",
+          "gloss": "oil"
+        },
+        {
+          "deva": "आस्ये",
+          "gloss": "into the mouth"
+        },
+        {
+          "deva": "५.२४",
+          "gloss": "5.24"
+        }
+      ]
+    },
+    {
+      "number": "5.25",
+      "translation": "And for treacherously mentioning [his] name and caste, a spike ten fingers long should be driven into him.",
+      "words": [
+        {
+          "deva": "द्रोहेण",
+          "gloss": "for treachery"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नामजातिग्रहणे",
+          "gloss": "in mentioning name and caste"
+        },
+        {
+          "deva": "दशाङ्गुलो",
+          "gloss": "ten fingers long"
+        },
+        {
+          "deva": "ऽस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "शङ्कुर्",
+          "gloss": "spike"
+        },
+        {
+          "deva": "निखेयः",
+          "gloss": "to be driven in"
+        },
+        {
+          "deva": "५.२५",
+          "gloss": "5.25"
+        }
+      ]
+    },
+    {
+      "number": "5.26",
+      "translation": "One who speaks falsely about [another's] learning, country, caste, or occupation should be fined two hundred kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "श्रुतदेशजातिकर्मणाम्",
+          "gloss": "of learning, country, caste, and occupation"
+        },
+        {
+          "deva": "अन्यथावादी",
+          "gloss": "speaking otherwise (falsely)"
+        },
+        {
+          "deva": "कार्शापणशतद्वयं",
+          "gloss": "two hundred kārṣāpaṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.२६",
+          "gloss": "5.26"
+        }
+      ]
+    },
+    {
+      "number": "5.27",
+      "translation": "For the one-eyed, the lame, and the like, even one who speaks the truth [shall pay] two kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "काणखञ्जादीनां",
+          "gloss": "of the one-eyed, lame, and the like"
+        },
+        {
+          "deva": "तथ्यवाद्य्",
+          "gloss": "truth-speaker"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "कार्शापणद्वयम्",
+          "gloss": "two kārṣāpaṇas"
+        },
+        {
+          "deva": "५.२७",
+          "gloss": "5.27"
+        }
+      ]
+    },
+    {
+      "number": "5.28",
+      "translation": "He who reviles his elders [shall pay] two hundred kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "गुरून्",
+          "gloss": "elders (gurus)"
+        },
+        {
+          "deva": "आक्षिपन्",
+          "gloss": "reviling"
+        },
+        {
+          "deva": "कार्शापणशतद्वयम्",
+          "gloss": "two hundred kārṣāpaṇas"
+        },
+        {
+          "deva": "५.२८",
+          "gloss": "5.28"
+        }
+      ]
+    },
+    {
+      "number": "5.29",
+      "translation": "When an accusation that would cause another's fall [from caste] is made, the highest sāhasa [is imposed].",
+      "words": [
+        {
+          "deva": "परस्य",
+          "gloss": "of another"
+        },
+        {
+          "deva": "पतनीयाक्षेपे",
+          "gloss": "in an accusation causing fall"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when made"
+        },
+        {
+          "deva": "तूत्तमसाहसम्",
+          "gloss": "but the highest sāhasa"
+        },
+        {
+          "deva": "५.२९",
+          "gloss": "5.29"
+        }
+      ]
+    },
+    {
+      "number": "5.30",
+      "translation": "In one involving an upapātaka (minor sin), the middle [sāhasa].",
+      "words": [
+        {
+          "deva": "उपपातकयुक्ते",
+          "gloss": "in one involving an upapātaka"
+        },
+        {
+          "deva": "मध्यमम्",
+          "gloss": "middle [sāhasa]"
+        },
+        {
+          "deva": "५.३०",
+          "gloss": "5.30"
+        }
+      ]
+    },
+    {
+      "number": "5.31",
+      "translation": "In reviling elders versed in the three Vedas, and guilds of castes,",
+      "words": [
+        {
+          "deva": "त्रैविद्यवृद्धानां",
+          "gloss": "of elders versed in the three Vedas"
+        },
+        {
+          "deva": "क्षेपे",
+          "gloss": "in reviling"
+        },
+        {
+          "deva": "जातिपूगानां",
+          "gloss": "of caste guilds"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.३१",
+          "gloss": "5.31"
+        }
+      ]
+    },
+    {
+      "number": "5.32",
+      "translation": "and villages and countries, the first sāhasa [is imposed].",
+      "words": [
+        {
+          "deva": "ग्रामदेशयोश्",
+          "gloss": "of village and country"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रथमसाहसम्",
+          "gloss": "the first sāhasa"
+        },
+        {
+          "deva": "५.३२",
+          "gloss": "5.32"
+        }
+      ]
+    },
+    {
+      "number": "5.33",
+      "translation": "For reviling one afflicted with a deformity, one hundred kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "न्यङ्गतायुक्ते",
+          "gloss": "in one afflicted with deformity"
+        },
+        {
+          "deva": "क्षेपे",
+          "gloss": "in reviling"
+        },
+        {
+          "deva": "कार्शापणशतम्",
+          "gloss": "one hundred kārṣāpaṇas"
+        },
+        {
+          "deva": "५.३३",
+          "gloss": "5.33"
+        }
+      ]
+    },
+    {
+      "number": "5.34",
+      "translation": "But when [the reviling] includes [his] mother, the highest [sāhasa].",
+      "words": [
+        {
+          "deva": "मातृयुक्ते",
+          "gloss": "when the mother is included"
+        },
+        {
+          "deva": "तूत्तमम्",
+          "gloss": "but the highest"
+        },
+        {
+          "deva": "५.३४",
+          "gloss": "5.34"
+        }
+      ]
+    },
+    {
+      "number": "5.35",
+      "translation": "For reviling one of equal varṇa, he should be fined twelve paṇas.",
+      "words": [
+        {
+          "deva": "समवर्णाक्रोशने",
+          "gloss": "in reviling one of equal varṇa"
+        },
+        {
+          "deva": "द्वादश",
+          "gloss": "twelve"
+        },
+        {
+          "deva": "पणान्",
+          "gloss": "paṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.३५",
+          "gloss": "5.35"
+        }
+      ]
+    },
+    {
+      "number": "5.36",
+      "translation": "For reviling one of lower varṇa, six [paṇas].",
+      "words": [
+        {
+          "deva": "हीनवर्णाकृओशने",
+          "gloss": "in reviling one of lower varṇa (uncertain)"
+        },
+        {
+          "deva": "षट्",
+          "gloss": "six"
+        },
+        {
+          "deva": "५.३६",
+          "gloss": "5.36"
+        }
+      ]
+    },
+    {
+      "number": "5.37",
+      "translation": "For reviling one of higher varṇa, the fine is of that measure, according to the time,",
+      "words": [
+        {
+          "deva": "यथाकालम्",
+          "gloss": "according to the time"
+        },
+        {
+          "deva": "उत्तमवर्णाक्षेपे",
+          "gloss": "in reviling one of higher varṇa"
+        },
+        {
+          "deva": "तत्प्रमाणो",
+          "gloss": "of that measure"
+        },
+        {
+          "deva": "दण्डः",
+          "gloss": "fine"
+        },
+        {
+          "deva": "५.३७",
+          "gloss": "5.37"
+        }
+      ]
+    },
+    {
+      "number": "5.38",
+      "translation": "or three kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "त्रयो",
+          "gloss": "three"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कार्षापणाः",
+          "gloss": "kārṣāpaṇas"
+        },
+        {
+          "deva": "५.३८",
+          "gloss": "5.38"
+        }
+      ]
+    },
+    {
+      "number": "5.39",
+      "translation": "In uttering deceitful words, just the same [penalty applies].",
+      "words": [
+        {
+          "deva": "शुक्तवाक्याभिधाने",
+          "gloss": "in uttering deceitful words"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just"
+        },
+        {
+          "deva": "५.३९",
+          "gloss": "5.39"
+        }
+      ]
+    },
+    {
+      "number": "5.40",
+      "translation": "One who approaches another's wife: for union with a woman of equal varṇa, he should be fined the highest sāhasa.",
+      "words": [
+        {
+          "deva": "पारजायी",
+          "gloss": "one who approaches another's wife"
+        },
+        {
+          "deva": "सवर्णागमने",
+          "gloss": "in approaching [a woman] of equal varṇa"
+        },
+        {
+          "deva": "तूत्तमसाहसं",
+          "gloss": "but the highest sāhasa"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.४०",
+          "gloss": "5.40"
+        }
+      ]
+    },
+    {
+      "number": "5.41",
+      "translation": "For approaching one of lower varṇa, the middle [sāhasa].",
+      "words": [
+        {
+          "deva": "हीनवर्णागमने",
+          "gloss": "in approaching one of lower varṇa"
+        },
+        {
+          "deva": "मध्यमम्",
+          "gloss": "middle [sāhasa]"
+        },
+        {
+          "deva": "५.४१",
+          "gloss": "5.41"
+        }
+      ]
+    },
+    {
+      "number": "5.42",
+      "translation": "And for approaching a cow.",
+      "words": [
+        {
+          "deva": "गोगमने",
+          "gloss": "in approaching a cow"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.४२",
+          "gloss": "5.42"
+        }
+      ]
+    },
+    {
+      "number": "5.43",
+      "translation": "For approaching one of the lowest varṇa, he is to be put to death.",
+      "words": [
+        {
+          "deva": "अन्त्यागमने",
+          "gloss": "in approaching one of the lowest varṇa"
+        },
+        {
+          "deva": "वध्यः",
+          "gloss": "to be killed"
+        },
+        {
+          "deva": "५.४३",
+          "gloss": "5.43"
+        }
+      ]
+    },
+    {
+      "number": "5.44",
+      "translation": "For approaching an animal, he should be fined one hundred kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "पशुगमने",
+          "gloss": "in approaching an animal"
+        },
+        {
+          "deva": "कार्षापणशतं",
+          "gloss": "one hundred kārṣāpaṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.४४",
+          "gloss": "5.44"
+        }
+      ]
+    },
+    {
+      "number": "5.45",
+      "translation": "And one who gives a maiden [in marriage] without declaring a defect,",
+      "words": [
+        {
+          "deva": "दोषम्",
+          "gloss": "defect"
+        },
+        {
+          "deva": "अनाख्याय",
+          "gloss": "without declaring"
+        },
+        {
+          "deva": "कन्यां",
+          "gloss": "a maiden"
+        },
+        {
+          "deva": "प्रयच्छंश्",
+          "gloss": "giving"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.४५",
+          "gloss": "5.45"
+        }
+      ]
+    },
+    {
+      "number": "5.46",
+      "translation": "he should maintain her.",
+      "words": [
+        {
+          "deva": "तां",
+          "gloss": "her"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "he should maintain"
+        },
+        {
+          "deva": "५.४६",
+          "gloss": "5.46"
+        }
+      ]
+    },
+    {
+      "number": "5.47",
+      "translation": "One who calls a faultless [maiden] faulty [shall pay] the highest sāhasa.",
+      "words": [
+        {
+          "deva": "अदुष्टां",
+          "gloss": "faultless"
+        },
+        {
+          "deva": "दुष्टाम्",
+          "gloss": "faulty"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ब्रुवन्न्",
+          "gloss": "saying (calling)"
+        },
+        {
+          "deva": "उत्तमसाहसम्",
+          "gloss": "the highest sāhasa"
+        },
+        {
+          "deva": "५.४७",
+          "gloss": "5.47"
+        }
+      ]
+    },
+    {
+      "number": "5.48",
+      "translation": "But one who kills an elephant, horse, camel, or cow is to be made to lose a hand and a foot.",
+      "words": [
+        {
+          "deva": "गजाश्वोष्ट्रगोघाती",
+          "gloss": "killer of an elephant, horse, camel, or cow"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एककरपादः",
+          "gloss": "one-handed and one-footed"
+        },
+        {
+          "deva": "कार्यः",
+          "gloss": "to be made"
+        },
+        {
+          "deva": "५.४८",
+          "gloss": "5.48"
+        }
+      ]
+    },
+    {
+      "number": "5.49",
+      "translation": "And a seller of condemned flesh.",
+      "words": [
+        {
+          "deva": "विमांसविक्रयी",
+          "gloss": "seller of condemned flesh"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.४९",
+          "gloss": "5.49"
+        }
+      ]
+    },
+    {
+      "number": "5.50",
+      "translation": "A killer of domesticated animals should be fined one hundred kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "ग्राम्यपशुघाती",
+          "gloss": "killer of domesticated animals"
+        },
+        {
+          "deva": "कार्षापणशतं",
+          "gloss": "one hundred kārṣāpaṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.५०",
+          "gloss": "5.50"
+        }
+      ]
+    },
+    {
+      "number": "5.51",
+      "translation": "He should give its value to the owner of the animal.",
+      "words": [
+        {
+          "deva": "पशुस्वामिने",
+          "gloss": "to the owner of the animal"
+        },
+        {
+          "deva": "तन्मूल्यं",
+          "gloss": "its value"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५.५१",
+          "gloss": "5.51"
+        }
+      ]
+    },
+    {
+      "number": "5.52",
+      "translation": "A killer of wild animals [shall pay] fifty kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "आरण्यपशुघाती",
+          "gloss": "killer of wild animals"
+        },
+        {
+          "deva": "पञ्चाशतं",
+          "gloss": "fifty"
+        },
+        {
+          "deva": "कार्षापणान्",
+          "gloss": "kārṣāpaṇas"
+        },
+        {
+          "deva": "५.५२",
+          "gloss": "5.52"
+        }
+      ]
+    },
+    {
+      "number": "5.53",
+      "translation": "A killer of birds and a killer of fish [shall pay] ten kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "पक्षिघाती",
+          "gloss": "killer of birds"
+        },
+        {
+          "deva": "मत्स्यघाती",
+          "gloss": "killer of fish"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दश",
+          "gloss": "ten"
+        },
+        {
+          "deva": "कार्षापणान्",
+          "gloss": "kārṣāpaṇas"
+        },
+        {
+          "deva": "५.५३",
+          "gloss": "5.53"
+        }
+      ]
+    },
+    {
+      "number": "5.54",
+      "translation": "And one who destroys insects [shall pay] one kārṣāpaṇa.",
+      "words": [
+        {
+          "deva": "कीटोपघाती",
+          "gloss": "destroyer of insects"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कार्षापणम्",
+          "gloss": "one kārṣāpaṇa"
+        },
+        {
+          "deva": "५.५४",
+          "gloss": "5.54"
+        }
+      ]
+    },
+    {
+      "number": "5.55",
+      "translation": "But one who cuts down a tree bearing fruit [shall pay] the highest sāhasa.",
+      "words": [
+        {
+          "deva": "फलोपगमद्रुमच्छेदी",
+          "gloss": "cutter of a tree bearing fruit"
+        },
+        {
+          "deva": "तूत्तमसाहसम्",
+          "gloss": "but the highest sāhasa"
+        },
+        {
+          "deva": "५.५५",
+          "gloss": "5.55"
+        }
+      ]
+    },
+    {
+      "number": "5.56",
+      "translation": "One who cuts down a tree bearing flowers [shall pay] the middle [sāhasa].",
+      "words": [
+        {
+          "deva": "पुष्पोपगमद्रुमच्छेदी",
+          "gloss": "cutter of a tree bearing flowers"
+        },
+        {
+          "deva": "मध्यमम्",
+          "gloss": "middle [sāhasa]"
+        },
+        {
+          "deva": "५.५६",
+          "gloss": "5.56"
+        }
+      ]
+    },
+    {
+      "number": "5.57",
+      "translation": "One who cuts down creepers, shrubs, or vines [shall pay] one hundred kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "वल्लीगुल्मलताच्छेदी",
+          "gloss": "cutter of creepers, shrubs, and vines"
+        },
+        {
+          "deva": "कार्षापणशतम्",
+          "gloss": "one hundred kārṣāpaṇas"
+        },
+        {
+          "deva": "५.५७",
+          "gloss": "5.57"
+        }
+      ]
+    },
+    {
+      "number": "5.58",
+      "translation": "One who cuts grass [shall pay] one [kārṣāpaṇa].",
+      "words": [
+        {
+          "deva": "तृणच्छेद्य्",
+          "gloss": "cutter of grass"
+        },
+        {
+          "deva": "एकम्",
+          "gloss": "one"
+        },
+        {
+          "deva": "५.५८",
+          "gloss": "5.58"
+        }
+      ]
+    },
+    {
+      "number": "5.59",
+      "translation": "And all [of them] [shall give] its produce to the owners thereof.",
+      "words": [
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तत्स्वामिनां",
+          "gloss": "of the owners thereof"
+        },
+        {
+          "deva": "तदुत्पत्तिम्",
+          "gloss": "its produce"
+        },
+        {
+          "deva": "५.५९",
+          "gloss": "5.59"
+        }
+      ]
+    },
+    {
+      "number": "5.60",
+      "translation": "One who strikes with the hand [shall pay] ten kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "हस्तेनोद्गूरयिता",
+          "gloss": "one who strikes with the hand"
+        },
+        {
+          "deva": "दशकार्षापणम्",
+          "gloss": "ten kārṣāpaṇas"
+        },
+        {
+          "deva": "५.६०",
+          "gloss": "5.60"
+        }
+      ]
+    },
+    {
+      "number": "5.61",
+      "translation": "With the foot, twenty [kārṣāpaṇas].",
+      "words": [
+        {
+          "deva": "पादेन",
+          "gloss": "with the foot"
+        },
+        {
+          "deva": "विंशतिम्",
+          "gloss": "twenty"
+        },
+        {
+          "deva": "५.६१",
+          "gloss": "5.61"
+        }
+      ]
+    },
+    {
+      "number": "5.62",
+      "translation": "With a stick, the first sāhasa.",
+      "words": [
+        {
+          "deva": "काष्ठेन",
+          "gloss": "with a stick"
+        },
+        {
+          "deva": "प्रथमसाहसम्",
+          "gloss": "the first sāhasa"
+        },
+        {
+          "deva": "५.६२",
+          "gloss": "5.62"
+        }
+      ]
+    },
+    {
+      "number": "5.63",
+      "translation": "With a stone, the middle [sāhasa].",
+      "words": [
+        {
+          "deva": "पाषाणेन",
+          "gloss": "with a stone"
+        },
+        {
+          "deva": "मध्यमम्",
+          "gloss": "middle [sāhasa]"
+        },
+        {
+          "deva": "५.६३",
+          "gloss": "5.63"
+        }
+      ]
+    },
+    {
+      "number": "5.64",
+      "translation": "With a weapon, the highest [sāhasa].",
+      "words": [
+        {
+          "deva": "शस्त्रेणोत्तमम्",
+          "gloss": "with a weapon, the highest [sāhasa]"
+        },
+        {
+          "deva": "५.६४",
+          "gloss": "5.64"
+        }
+      ]
+    },
+    {
+      "number": "5.65",
+      "translation": "For pulling [another's] foot, hair, garment, or hand, ten paṇas.",
+      "words": [
+        {
+          "deva": "पादकेशांशुककरलुञ्चने",
+          "gloss": "in pulling foot, hair, garment, or hand"
+        },
+        {
+          "deva": "दश",
+          "gloss": "ten"
+        },
+        {
+          "deva": "पणान्",
+          "gloss": "paṇas"
+        },
+        {
+          "deva": "५.६५",
+          "gloss": "5.65"
+        }
+      ]
+    },
+    {
+      "number": "5.66",
+      "translation": "One who causes pain without drawing blood [shall pay] thirty-two paṇas.",
+      "words": [
+        {
+          "deva": "शोणितेन",
+          "gloss": "with blood"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "दुःखम्",
+          "gloss": "pain"
+        },
+        {
+          "deva": "उत्पादयिता",
+          "gloss": "one who causes"
+        },
+        {
+          "deva": "द्वात्रिंशत्",
+          "gloss": "thirty-two"
+        },
+        {
+          "deva": "पणान्",
+          "gloss": "paṇas"
+        },
+        {
+          "deva": "५.६६",
+          "gloss": "5.66"
+        }
+      ]
+    },
+    {
+      "number": "5.67",
+      "translation": "With blood, sixty-four [paṇas].",
+      "words": [
+        {
+          "deva": "सह",
+          "gloss": "with"
+        },
+        {
+          "deva": "शोणितेन",
+          "gloss": "blood"
+        },
+        {
+          "deva": "चतुःषष्टिम्",
+          "gloss": "sixty-four"
+        },
+        {
+          "deva": "५.६७",
+          "gloss": "5.67"
+        }
+      ]
+    },
+    {
+      "number": "5.68",
+      "translation": "For breaking a hand, foot, or tooth, or slitting an ear or nose, the middle [sāhasa].",
+      "words": [
+        {
+          "deva": "करपाददन्तभङ्गे",
+          "gloss": "in breaking hand, foot, or tooth"
+        },
+        {
+          "deva": "कर्णनासाविकर्तने",
+          "gloss": "in cutting ear or nose"
+        },
+        {
+          "deva": "मध्यमम्",
+          "gloss": "middle [sāhasa]"
+        },
+        {
+          "deva": "५.६८",
+          "gloss": "5.68"
+        }
+      ]
+    },
+    {
+      "number": "5.69",
+      "translation": "For obstructing movement, food, or speech, and for giving blows, [the middle sāhasa].",
+      "words": [
+        {
+          "deva": "चेष्टाभोजनवाग्रोधे",
+          "gloss": "in obstructing movement, food, or speech"
+        },
+        {
+          "deva": "प्रहारदाने",
+          "gloss": "in giving blows"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.६९",
+          "gloss": "5.69"
+        }
+      ]
+    },
+    {
+      "number": "5.70",
+      "translation": "For breaking an eye, neck, arm, thigh, or shoulder, and the highest [sāhasa].",
+      "words": [
+        {
+          "deva": "नेत्रकंधराबाहुसक्थ्यंसभङ्गे",
+          "gloss": "in breaking eye, neck, arm, thigh, or shoulder"
+        },
+        {
+          "deva": "चोत्तमम्",
+          "gloss": "and the highest"
+        },
+        {
+          "deva": "५.७०",
+          "gloss": "5.70"
+        }
+      ]
+    },
+    {
+      "number": "5.71",
+      "translation": "The king should never release from bonds one who destroys both eyes, as long as he lives.",
+      "words": [
+        {
+          "deva": "उभयनेत्रभेदिनं",
+          "gloss": "one who destroys both eyes"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "the king"
+        },
+        {
+          "deva": "यावज्",
+          "gloss": "as long as"
+        },
+        {
+          "deva": "जीवं",
+          "gloss": "he lives"
+        },
+        {
+          "deva": "बन्धनान्",
+          "gloss": "from bonds (uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मुञ्चेत्",
+          "gloss": "should release"
+        },
+        {
+          "deva": "५.७१",
+          "gloss": "5.71"
+        }
+      ]
+    },
+    {
+      "number": "5.72",
+      "translation": "Or he may do the like to him.",
+      "words": [
+        {
+          "deva": "तादृशम्",
+          "gloss": "such"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "५.७२",
+          "gloss": "5.72"
+        }
+      ]
+    },
+    {
+      "number": "5.73",
+      "translation": "When many kill one [person], the [penalty] for each is double the stated fine.",
+      "words": [
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "बहूनां",
+          "gloss": "of many"
+        },
+        {
+          "deva": "निघ्नतां",
+          "gloss": "of those killing"
+        },
+        {
+          "deva": "प्रत्येकम्",
+          "gloss": "for each"
+        },
+        {
+          "deva": "उक्ताद्",
+          "gloss": "than the stated"
+        },
+        {
+          "deva": "दण्डाद्",
+          "gloss": "fine"
+        },
+        {
+          "deva": "द्विगुणः",
+          "gloss": "double"
+        },
+        {
+          "deva": "५.७३",
+          "gloss": "5.73"
+        }
+      ]
+    },
+    {
+      "number": "5.74",
+      "translation": "And for those nearby who do not run towards one crying out but move away, [the fine is] double.",
+      "words": [
+        {
+          "deva": "उत्क्रोशन्तम्",
+          "gloss": "one crying out"
+        },
+        {
+          "deva": "अनभिधावतां",
+          "gloss": "of those not running towards"
+        },
+        {
+          "deva": "तत्समीपवर्तिनां",
+          "gloss": "of those nearby"
+        },
+        {
+          "deva": "संसरतां",
+          "gloss": "of those moving away"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.७४",
+          "gloss": "5.74"
+        }
+      ]
+    },
+    {
+      "number": "5.75",
+      "translation": "And all those who cause injury to a person shall pay the expense of his recovery.",
+      "words": [
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुरुषपीडाकरास्",
+          "gloss": "those causing injury to a person"
+        },
+        {
+          "deva": "तदुत्थानव्ययं",
+          "gloss": "the expense of his recovery"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "shall give"
+        },
+        {
+          "deva": "५.७५",
+          "gloss": "5.75"
+        }
+      ]
+    },
+    {
+      "number": "5.76",
+      "translation": "And those who cause injury to domesticated animals.",
+      "words": [
+        {
+          "deva": "ग्राम्यपशुपीडाकराश्",
+          "gloss": "those causing injury to domesticated animals"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.७६",
+          "gloss": "5.76"
+        }
+      ]
+    },
+    {
+      "number": "5.77",
+      "translation": "One who steals cattle, horses, camels, or elephants is to be made one-handed and one-footed.",
+      "words": [
+        {
+          "deva": "गोऽश्वोष्ट्रगजापहार्य्",
+          "gloss": "stealer of cows, horses, camels, or elephants"
+        },
+        {
+          "deva": "एककरपादः",
+          "gloss": "one-handed and one-footed"
+        },
+        {
+          "deva": "कार्यः",
+          "gloss": "to be made"
+        },
+        {
+          "deva": "५.७७",
+          "gloss": "5.77"
+        }
+      ]
+    },
+    {
+      "number": "5.78",
+      "translation": "And one who steals goats or sheep is to be made one-handed.",
+      "words": [
+        {
+          "deva": "अजाव्यपहार्य्",
+          "gloss": "stealer of goats and sheep"
+        },
+        {
+          "deva": "एककरश्",
+          "gloss": "one-handed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.७८",
+          "gloss": "5.78"
+        }
+      ]
+    },
+    {
+      "number": "5.79",
+      "translation": "A stealer of grain should be fined eleven times [its value].",
+      "words": [
+        {
+          "deva": "धान्यापहार्य्",
+          "gloss": "stealer of grain"
+        },
+        {
+          "deva": "एकादशगुणं",
+          "gloss": "elevenfold"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.७९",
+          "gloss": "5.79"
+        }
+      ]
+    },
+    {
+      "number": "5.80",
+      "translation": "And a stealer of crops.",
+      "words": [
+        {
+          "deva": "सस्यापहारी",
+          "gloss": "stealer of crops"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.८०",
+          "gloss": "5.80"
+        }
+      ]
+    },
+    {
+      "number": "5.81",
+      "translation": "But one who steals gold, silver, or clothes exceeding fifty [units] is to be made mutilated.",
+      "words": [
+        {
+          "deva": "सुवर्णरजतवस्त्राणां",
+          "gloss": "of gold, silver, and clothes"
+        },
+        {
+          "deva": "पञ्चाशतस्",
+          "gloss": "than fifty"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अभ्यधिकम्",
+          "gloss": "more"
+        },
+        {
+          "deva": "अपहरन्",
+          "gloss": "stealing"
+        },
+        {
+          "deva": "विकरः",
+          "gloss": "mutilated"
+        },
+        {
+          "deva": "५.८१",
+          "gloss": "5.81"
+        }
+      ]
+    },
+    {
+      "number": "5.82",
+      "translation": "For less than that, he should be fined elevenfold.",
+      "words": [
+        {
+          "deva": "तदूनम्",
+          "gloss": "less than that"
+        },
+        {
+          "deva": "एकादशगुणं",
+          "gloss": "elevenfold"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.८२",
+          "gloss": "5.82"
+        }
+      ]
+    },
+    {
+      "number": "5.83",
+      "translation": "A stealer of thread, cotton, cow dung, jaggery, curd, milk, buttermilk, grass, salt, earth, ashes, birds, fish, ghee, oil, meat, honey, wooden, bamboo, earthen, or iron vessels should be fined three times the value.",
+      "words": [
+        {
+          "deva": "सूत्रकार्पासगोमयगुडदधिक्षीरतक्रतृणलवणमृद्भस्मपक्षिमत्स्यघृततैलमांसमधुवैदलवेणुमृन्मयलोहभाण्डानाम्",
+          "gloss": "of thread, cotton, cow dung, jaggery, curd, milk, buttermilk, grass, salt, earth, ashes, birds, fish, ghee, oil, meat, honey, wooden, bamboo, earthen, and iron vessels"
+        },
+        {
+          "deva": "अपहर्ता",
+          "gloss": "stealer"
+        },
+        {
+          "deva": "मूल्यात्",
+          "gloss": "from the value"
+        },
+        {
+          "deva": "त्रिगुणं",
+          "gloss": "threefold"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.८३",
+          "gloss": "5.83"
+        }
+      ]
+    },
+    {
+      "number": "5.84",
+      "translation": "And of cooked food [the same].",
+      "words": [
+        {
+          "deva": "पक्वान्नानां",
+          "gloss": "of cooked food"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.८४",
+          "gloss": "5.84"
+        }
+      ]
+    },
+    {
+      "number": "5.85",
+      "translation": "For stealing flowers, greens, shrubs, creepers, vines, or leaves, five kṛṣṇalas.",
+      "words": [
+        {
+          "deva": "पुष्पहरितगुल्मवल्लीलतापर्णानाम्",
+          "gloss": "of flowers, greens, shrubs, creepers, vines, and leaves"
+        },
+        {
+          "deva": "अपहरणे",
+          "gloss": "in stealing"
+        },
+        {
+          "deva": "पञ्चकृष्णलम्",
+          "gloss": "five kṛṣṇalas"
+        },
+        {
+          "deva": "५.८५",
+          "gloss": "5.85"
+        }
+      ]
+    },
+    {
+      "number": "5.86",
+      "translation": "And of vegetables, roots, and fruits [the same].",
+      "words": [
+        {
+          "deva": "शाकमूलफलानां",
+          "gloss": "of vegetables, roots, and fruits"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.८६",
+          "gloss": "5.86"
+        }
+      ]
+    },
+    {
+      "number": "5.87",
+      "translation": "A stealer of gems [shall pay] the highest sāhasa.",
+      "words": [
+        {
+          "deva": "रत्नापहार्य्",
+          "gloss": "stealer of gems"
+        },
+        {
+          "deva": "उत्तमसाहसम्",
+          "gloss": "the highest sāhasa"
+        },
+        {
+          "deva": "५.८७",
+          "gloss": "5.87"
+        }
+      ]
+    },
+    {
+      "number": "5.88",
+      "translation": "A stealer of goods not mentioned [above] [shall pay] the equivalent of their value.",
+      "words": [
+        {
+          "deva": "अनुक्तद्रव्याणाम्",
+          "gloss": "of unmentioned goods"
+        },
+        {
+          "deva": "अपहर्ता",
+          "gloss": "stealer"
+        },
+        {
+          "deva": "मूल्यसमम्",
+          "gloss": "equal to the value"
+        },
+        {
+          "deva": "५.८८",
+          "gloss": "5.88"
+        }
+      ]
+    },
+    {
+      "number": "5.89",
+      "translation": "Thieves shall be made to give back all that was stolen to the owner.",
+      "words": [
+        {
+          "deva": "स्तेनाः",
+          "gloss": "thieves"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "अपहृतं",
+          "gloss": "stolen"
+        },
+        {
+          "deva": "धनिकस्य",
+          "gloss": "of the owner"
+        },
+        {
+          "deva": "दाप्याः",
+          "gloss": "to be made to give"
+        },
+        {
+          "deva": "५.८९",
+          "gloss": "5.89"
+        }
+      ]
+    },
+    {
+      "number": "5.90",
+      "translation": "After that, the stated penalty is to be applied to them.",
+      "words": [
+        {
+          "deva": "ततस्",
+          "gloss": "then"
+        },
+        {
+          "deva": "तेषाम्",
+          "gloss": "of them"
+        },
+        {
+          "deva": "अभिहितदण्डप्रयोगः",
+          "gloss": "application of the stated penalty"
+        },
+        {
+          "deva": "५.९०",
+          "gloss": "5.90"
+        }
+      ]
+    },
+    {
+      "number": "5.91",
+      "translation": "One who gives a wrong path to those to whom a path is due shall be fined twenty-five kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "येषां",
+          "gloss": "of those for whom"
+        },
+        {
+          "deva": "देयः",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "पन्थास्",
+          "gloss": "path"
+        },
+        {
+          "deva": "तेषाम्",
+          "gloss": "to them"
+        },
+        {
+          "deva": "अपथदायी",
+          "gloss": "giver of a wrong path"
+        },
+        {
+          "deva": "कार्षापणपञ्चविंशतिं",
+          "gloss": "twenty-five kārṣāpaṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.९१",
+          "gloss": "5.91"
+        }
+      ]
+    },
+    {
+      "number": "5.92",
+      "translation": "And one who does not give a seat to one entitled to a seat.",
+      "words": [
+        {
+          "deva": "आसनार्हस्यासनम्",
+          "gloss": "a seat to one deserving a seat"
+        },
+        {
+          "deva": "अददच्",
+          "gloss": "not giving"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.९२",
+          "gloss": "5.92"
+        }
+      ]
+    },
+    {
+      "number": "5.93",
+      "translation": "And one who does not honor one worthy of honor.",
+      "words": [
+        {
+          "deva": "पूजार्हम्",
+          "gloss": "one deserving honor"
+        },
+        {
+          "deva": "अपूजयंश्",
+          "gloss": "not honoring"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.९३",
+          "gloss": "5.93"
+        }
+      ]
+    },
+    {
+      "number": "5.94",
+      "translation": "And for failing to invite a neighboring brāhmaṇa.",
+      "words": [
+        {
+          "deva": "प्रातिवेश्यब्राह्मणनिमन्त्रणातिक्रमणे",
+          "gloss": "in transgressing the invitation of a neighboring brāhmaṇa"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.९४",
+          "gloss": "5.94"
+        }
+      ]
+    },
+    {
+      "number": "5.95",
+      "translation": "And those who, having invited, do not give food.",
+      "words": [
+        {
+          "deva": "निमन्त्रयित्वा",
+          "gloss": "having invited"
+        },
+        {
+          "deva": "भोजनादायिनश्",
+          "gloss": "not giving food"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.९५",
+          "gloss": "5.95"
+        }
+      ]
+    },
+    {
+      "number": "5.96",
+      "translation": "One who, though invited, says 'yes' and then does not eat [shall pay] a golden māṣaka.",
+      "words": [
+        {
+          "deva": "निमन्त्रितस्",
+          "gloss": "invited"
+        },
+        {
+          "deva": "तथेत्य्",
+          "gloss": "saying 'yes'"
+        },
+        {
+          "deva": "उक्त्वा",
+          "gloss": "having said"
+        },
+        {
+          "deva": "चाभुञ्जानः",
+          "gloss": "and not eating"
+        },
+        {
+          "deva": "सुवर्णमाषकम्",
+          "gloss": "golden māṣaka"
+        },
+        {
+          "deva": "५.९६",
+          "gloss": "5.96"
+        }
+      ]
+    },
+    {
+      "number": "5.97",
+      "translation": "And the host [shall pay] double the food.",
+      "words": [
+        {
+          "deva": "निकेतयितुश्",
+          "gloss": "of the inviter (host)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "द्विगुणम्",
+          "gloss": "double"
+        },
+        {
+          "deva": "अन्नम्",
+          "gloss": "food"
+        },
+        {
+          "deva": "५.९७",
+          "gloss": "5.97"
+        }
+      ]
+    },
+    {
+      "number": "5.98",
+      "translation": "One who defiles a brāhmaṇa with forbidden food [shall pay] sixteen suvarṇas.",
+      "words": [
+        {
+          "deva": "अभक्ष्येण",
+          "gloss": "with forbidden food"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa (uncertain)"
+        },
+        {
+          "deva": "दूषयिता",
+          "gloss": "defiler"
+        },
+        {
+          "deva": "षोडश",
+          "gloss": "sixteen"
+        },
+        {
+          "deva": "सुवर्णान्",
+          "gloss": "suvarṇas"
+        },
+        {
+          "deva": "५.९८",
+          "gloss": "5.98"
+        }
+      ]
+    },
+    {
+      "number": "5.99",
+      "translation": "By one causing loss of caste, a hundred [suvarṇas].",
+      "words": [
+        {
+          "deva": "जात्यपहारिणा",
+          "gloss": "by one causing loss of caste"
+        },
+        {
+          "deva": "शतम्",
+          "gloss": "a hundred"
+        },
+        {
+          "deva": "५.९९",
+          "gloss": "5.99"
+        }
+      ]
+    },
+    {
+      "number": "5.100",
+      "translation": "With liquor, he is to be put to death.",
+      "words": [
+        {
+          "deva": "सुरया",
+          "gloss": "with liquor"
+        },
+        {
+          "deva": "वध्यः",
+          "gloss": "to be killed"
+        },
+        {
+          "deva": "५.१००",
+          "gloss": "5.100"
+        }
+      ]
+    },
+    {
+      "number": "5.101",
+      "translation": "For one who defiles a kṣatriya, half of that.",
+      "words": [
+        {
+          "deva": "क्षत्रियं",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "दूषयितुस्",
+          "gloss": "of one defiling"
+        },
+        {
+          "deva": "तदर्धम्",
+          "gloss": "half of that"
+        },
+        {
+          "deva": "५.१०१",
+          "gloss": "5.101"
+        }
+      ]
+    },
+    {
+      "number": "5.102",
+      "translation": "For one who defiles a vaiśya, half of that also.",
+      "words": [
+        {
+          "deva": "वैश्यं",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "दूषयितुस्",
+          "gloss": "of one defiling"
+        },
+        {
+          "deva": "तदर्धम्",
+          "gloss": "half of that"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "५.१०२",
+          "gloss": "5.102"
+        }
+      ]
+    },
+    {
+      "number": "5.103",
+      "translation": "For one who defiles a śūdra, the first sāhasa.",
+      "words": [
+        {
+          "deva": "शूद्रं",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "दूषयितुः",
+          "gloss": "of one defiling"
+        },
+        {
+          "deva": "प्रथमसाहसम्",
+          "gloss": "the first sāhasa"
+        },
+        {
+          "deva": "५.१०३",
+          "gloss": "5.103"
+        }
+      ]
+    },
+    {
+      "number": "5.104",
+      "translation": "An untouchable who intentionally touches a member of the three varṇas is to be put to death.",
+      "words": [
+        {
+          "deva": "अस्पृश्यः",
+          "gloss": "an untouchable"
+        },
+        {
+          "deva": "कामकारेण",
+          "gloss": "intentionally"
+        },
+        {
+          "deva": "स्पृशन्",
+          "gloss": "touching"
+        },
+        {
+          "deva": "स्पृश्यं",
+          "gloss": "a touchable person"
+        },
+        {
+          "deva": "त्रैवर्णिकं",
+          "gloss": "of the three varṇas"
+        },
+        {
+          "deva": "वध्यः",
+          "gloss": "to be killed"
+        },
+        {
+          "deva": "५.१०४",
+          "gloss": "5.104"
+        }
+      ]
+    },
+    {
+      "number": "5.105",
+      "translation": "For [touching] a menstruating woman, he should be beaten with canes.",
+      "words": [
+        {
+          "deva": "रजस्वलां",
+          "gloss": "a menstruating woman"
+        },
+        {
+          "deva": "शिफाभिस्",
+          "gloss": "with canes (śiphā)"
+        },
+        {
+          "deva": "ताडयेत्",
+          "gloss": "he should beat"
+        },
+        {
+          "deva": "५.१०५",
+          "gloss": "5.105"
+        }
+      ]
+    },
+    {
+      "number": "5.106",
+      "translation": "Even near a road, garden, or water, one who causes impurity [shall pay] one hundred paṇas.",
+      "words": [
+        {
+          "deva": "पथ्युद्यानोदकसमीपे",
+          "gloss": "near a road, garden, or water"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "even"
+        },
+        {
+          "deva": "अशुचिकारी",
+          "gloss": "one who causes impurity"
+        },
+        {
+          "deva": "पणशतम्",
+          "gloss": "one hundred paṇas"
+        },
+        {
+          "deva": "५.१०६",
+          "gloss": "5.106"
+        }
+      ]
+    },
+    {
+      "number": "5.107",
+      "translation": "And he should remove it.",
+      "words": [
+        {
+          "deva": "तच्",
+          "gloss": "that"
+        },
+        {
+          "deva": "चापास्यात्",
+          "gloss": "and he should remove"
+        },
+        {
+          "deva": "५.१०७",
+          "gloss": "5.107"
+        }
+      ]
+    },
+    {
+      "number": "5.108",
+      "translation": "One who breaks a house, land, wall, or the like [shall pay] the middle sāhasa.",
+      "words": [
+        {
+          "deva": "गृहभूकुड्याद्युपभेत्ता",
+          "gloss": "breaker of house, land, wall, and the like"
+        },
+        {
+          "deva": "मध्यमसाहसम्",
+          "gloss": "the middle sāhasa"
+        },
+        {
+          "deva": "५.१०८",
+          "gloss": "5.108"
+        }
+      ]
+    },
+    {
+      "number": "5.109",
+      "translation": "And he should restore it.",
+      "words": [
+        {
+          "deva": "तच्",
+          "gloss": "that"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "योजयेत्",
+          "gloss": "he should restore"
+        },
+        {
+          "deva": "५.१०९",
+          "gloss": "5.109"
+        }
+      ]
+    },
+    {
+      "number": "5.110",
+      "translation": "One who throws a harmful substance into a house [shall pay] one hundred paṇas.",
+      "words": [
+        {
+          "deva": "गृहे",
+          "gloss": "in a house"
+        },
+        {
+          "deva": "पीडाकरं",
+          "gloss": "harmful"
+        },
+        {
+          "deva": "द्रव्यं",
+          "gloss": "substance"
+        },
+        {
+          "deva": "प्रक्षिपन्",
+          "gloss": "throwing"
+        },
+        {
+          "deva": "पणशतम्",
+          "gloss": "one hundred paṇas"
+        },
+        {
+          "deva": "५.११०",
+          "gloss": "5.110"
+        }
+      ]
+    },
+    {
+      "number": "5.111",
+      "translation": "And one who misappropriates common property.",
+      "words": [
+        {
+          "deva": "साधारणापलापी",
+          "gloss": "one who denies common property"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१११",
+          "gloss": "5.111"
+        }
+      ]
+    },
+    {
+      "number": "5.112",
+      "translation": "And one who fails to deliver what was sent.",
+      "words": [
+        {
+          "deva": "प्रेषितस्याप्रदाता",
+          "gloss": "of what was sent"
+        },
+        {
+          "deva": "च",
+          "gloss": "non-giver"
+        },
+        {
+          "deva": "५.११२",
+          "gloss": "5.112"
+        }
+      ]
+    },
+    {
+      "number": "5.113",
+      "translation": "And one who abandons father, son, teacher, patron, or officiating priest when the other has fallen into distress,",
+      "words": [
+        {
+          "deva": "पितृपुत्राचार्ययाज्यर्त्विजाम्",
+          "gloss": "of father, son, teacher, patron, and officiating priest"
+        },
+        {
+          "deva": "अन्योन्यापतितत्यागी",
+          "gloss": "abandoner of the other when fallen into distress (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.११३",
+          "gloss": "5.113"
+        }
+      ]
+    },
+    {
+      "number": "5.114",
+      "translation": "he should not abandon them.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तान्",
+          "gloss": "them"
+        },
+        {
+          "deva": "जह्यात्",
+          "gloss": "he should abandon"
+        },
+        {
+          "deva": "५.११४",
+          "gloss": "5.114"
+        }
+      ]
+    },
+    {
+      "number": "5.115",
+      "translation": "And those who feed śūdras and ascetics at a rite for the gods or ancestors.",
+      "words": [
+        {
+          "deva": "शूद्रप्रव्रजितानां",
+          "gloss": "of śūdras and ascetics"
+        },
+        {
+          "deva": "दैवे",
+          "gloss": "in a divine rite"
+        },
+        {
+          "deva": "पित्र्ये",
+          "gloss": "in an ancestral rite"
+        },
+        {
+          "deva": "भोजकाश्",
+          "gloss": "feeders"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.११५",
+          "gloss": "5.115"
+        }
+      ]
+    },
+    {
+      "number": "5.116",
+      "translation": "And one who performs an improper act.",
+      "words": [
+        {
+          "deva": "अयोग्यकर्मकारी",
+          "gloss": "one who does an unworthy act"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.११६",
+          "gloss": "5.116"
+        }
+      ]
+    },
+    {
+      "number": "5.117",
+      "translation": "And one who breaks into a sealed house.",
+      "words": [
+        {
+          "deva": "समुद्रगृहभेदकश्",
+          "gloss": "breaker of a sealed house"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.११७",
+          "gloss": "5.117"
+        }
+      ]
+    },
+    {
+      "number": "5.118",
+      "translation": "One who takes an oath without being authorized.",
+      "words": [
+        {
+          "deva": "अनियुक्तः",
+          "gloss": "not authorized"
+        },
+        {
+          "deva": "शपथकारी",
+          "gloss": "one who takes an oath"
+        },
+        {
+          "deva": "५.११८",
+          "gloss": "5.118"
+        }
+      ]
+    },
+    {
+      "number": "5.119",
+      "translation": "One who destroys the virility of animals.",
+      "words": [
+        {
+          "deva": "पशूनां",
+          "gloss": "of animals"
+        },
+        {
+          "deva": "पुंस्त्वोपघातकारी",
+          "gloss": "destroyer of virility"
+        },
+        {
+          "deva": "५.११९",
+          "gloss": "5.119"
+        }
+      ]
+    },
+    {
+      "number": "5.120",
+      "translation": "In a dispute between father and son, the fine for witnesses is ten paṇas.",
+      "words": [
+        {
+          "deva": "पितापुत्रविरोधे",
+          "gloss": "in a dispute between father and son"
+        },
+        {
+          "deva": "साक्षिणां",
+          "gloss": "of witnesses"
+        },
+        {
+          "deva": "दशपणो",
+          "gloss": "ten paṇas"
+        },
+        {
+          "deva": "दण्डः",
+          "gloss": "fine"
+        },
+        {
+          "deva": "५.१२०",
+          "gloss": "5.120"
+        }
+      ]
+    },
+    {
+      "number": "5.121",
+      "translation": "And whoever would be between the two—his [penalty] is the highest sāhasa.",
+      "words": [
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तयोश्",
+          "gloss": "of the two"
+        },
+        {
+          "deva": "चान्तरे",
+          "gloss": "and in between"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "तस्योत्तमसाहसः",
+          "gloss": "his is the highest sāhasa"
+        },
+        {
+          "deva": "५.१२१",
+          "gloss": "5.121"
+        }
+      ]
+    },
+    {
+      "number": "5.122",
+      "translation": "And one who falsifies scales and measures.",
+      "words": [
+        {
+          "deva": "तुलामानकूटकर्तुश्",
+          "gloss": "of one who falsifies scales and measures"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१२२",
+          "gloss": "5.122"
+        }
+      ]
+    },
+    {
+      "number": "5.123",
+      "translation": "And when that [transaction] is not fraudulent, one who makes a false claim.",
+      "words": [
+        {
+          "deva": "तदकूटे",
+          "gloss": "when that is not fraudulent"
+        },
+        {
+          "deva": "कूटवादिनश्",
+          "gloss": "of one who speaks falsely"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१२३",
+          "gloss": "5.123"
+        }
+      ]
+    },
+    {
+      "number": "5.124",
+      "translation": "And one who sells imitation goods.",
+      "words": [
+        {
+          "deva": "द्रव्याणां",
+          "gloss": "of goods"
+        },
+        {
+          "deva": "प्रतिरूपविक्रयिकस्य",
+          "gloss": "of the seller of imitation goods"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१२४",
+          "gloss": "5.124"
+        }
+      ]
+    },
+    {
+      "number": "5.125",
+      "translation": "Of merchants who combine together and hold back merchandise at an unfair price,",
+      "words": [
+        {
+          "deva": "संभूय",
+          "gloss": "having combined"
+        },
+        {
+          "deva": "वणिजां",
+          "gloss": "of merchants"
+        },
+        {
+          "deva": "पण्यम्",
+          "gloss": "merchandise"
+        },
+        {
+          "deva": "अनर्घेणावरुन्धताम्",
+          "gloss": "at an unfair price holding back"
+        },
+        {
+          "deva": "५.१२५",
+          "gloss": "5.125"
+        }
+      ]
+    },
+    {
+      "number": "5.126",
+      "translation": "and those who sell individually.",
+      "words": [
+        {
+          "deva": "प्रत्येकं",
+          "gloss": "individually"
+        },
+        {
+          "deva": "विक्रीणतां",
+          "gloss": "of those selling"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१२६",
+          "gloss": "5.126"
+        }
+      ]
+    },
+    {
+      "number": "5.127",
+      "translation": "Whoever takes the price and does not give the merchandise to the buyer—he is to be made to pay it to him with interest.",
+      "words": [
+        {
+          "deva": "गृहीतमूल्यं",
+          "gloss": "having taken the price"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "पण्यं",
+          "gloss": "merchandise"
+        },
+        {
+          "deva": "क्रेतुर्",
+          "gloss": "to the buyer"
+        },
+        {
+          "deva": "नैव",
+          "gloss": "not"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "would give"
+        },
+        {
+          "deva": "तस्यासौ",
+          "gloss": "to him, he"
+        },
+        {
+          "deva": "सोदयं",
+          "gloss": "with interest"
+        },
+        {
+          "deva": "दाप्यः",
+          "gloss": "to be made to pay"
+        },
+        {
+          "deva": "५.१२७",
+          "gloss": "5.127"
+        }
+      ]
+    },
+    {
+      "number": "5.128",
+      "translation": "And he is to be fined one hundred paṇas by the king.",
+      "words": [
+        {
+          "deva": "राज्ञा",
+          "gloss": "by the king"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पणशतं",
+          "gloss": "one hundred paṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.१२८",
+          "gloss": "5.128"
+        }
+      ]
+    },
+    {
+      "number": "5.129",
+      "translation": "Whatever loss arises from one who fails to buy what he has agreed to buy shall be the buyer's alone.",
+      "words": [
+        {
+          "deva": "क्रीतम्",
+          "gloss": "what was bought"
+        },
+        {
+          "deva": "अक्रीणतो",
+          "gloss": "of one not buying"
+        },
+        {
+          "deva": "या",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "हानिः",
+          "gloss": "loss"
+        },
+        {
+          "deva": "सा",
+          "gloss": "that"
+        },
+        {
+          "deva": "क्रेतुर्",
+          "gloss": "of the buyer"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "shall be"
+        },
+        {
+          "deva": "५.१२९",
+          "gloss": "5.129"
+        }
+      ]
+    },
+    {
+      "number": "5.130",
+      "translation": "For one who sells what is forbidden by the king, confiscation thereof [is the penalty].",
+      "words": [
+        {
+          "deva": "राजनिषिद्धं",
+          "gloss": "forbidden by the king"
+        },
+        {
+          "deva": "विक्रीणतस्",
+          "gloss": "of one selling"
+        },
+        {
+          "deva": "तदपहारः",
+          "gloss": "confiscation of that"
+        },
+        {
+          "deva": "५.१३०",
+          "gloss": "5.130"
+        }
+      ]
+    },
+    {
+      "number": "5.131",
+      "translation": "A ferryman who levies a toll on land traffic shall be fined ten paṇas.",
+      "words": [
+        {
+          "deva": "तरिकः",
+          "gloss": "ferryman"
+        },
+        {
+          "deva": "स्थलजं",
+          "gloss": "arising on land"
+        },
+        {
+          "deva": "शुल्कं",
+          "gloss": "toll"
+        },
+        {
+          "deva": "गृह्णन्",
+          "gloss": "taking"
+        },
+        {
+          "deva": "दशपणान्",
+          "gloss": "ten paṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.१३१",
+          "gloss": "5.131"
+        }
+      ]
+    },
+    {
+      "number": "5.132",
+      "translation": "And a boatman or toll collector who takes a toll from brahmacārins, forest hermits, mendicants, pregnant women, or pilgrims.",
+      "words": [
+        {
+          "deva": "ब्रह्मचारिवानप्रस्थभिक्षुगुर्विणीतीर्थानुसारिणां",
+          "gloss": "of brahmacārins, forest hermits, mendicants, pregnant women, and pilgrims"
+        },
+        {
+          "deva": "नाविकः",
+          "gloss": "boatman"
+        },
+        {
+          "deva": "शौल्किकः",
+          "gloss": "toll collector"
+        },
+        {
+          "deva": "शुल्कम्",
+          "gloss": "toll"
+        },
+        {
+          "deva": "आददानश्",
+          "gloss": "taking"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१३२",
+          "gloss": "5.132"
+        }
+      ]
+    },
+    {
+      "number": "5.133",
+      "translation": "And he should give it back to them.",
+      "words": [
+        {
+          "deva": "तच्",
+          "gloss": "that"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "to them"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५.१३३",
+          "gloss": "5.133"
+        }
+      ]
+    },
+    {
+      "number": "5.134",
+      "translation": "In gambling, those who play with false dice shall have their hand cut off.",
+      "words": [
+        {
+          "deva": "द्यूते",
+          "gloss": "in gambling"
+        },
+        {
+          "deva": "कूटाक्षदेविनां",
+          "gloss": "of those playing with false dice"
+        },
+        {
+          "deva": "करच्छेदः",
+          "gloss": "cutting off of the hand"
+        },
+        {
+          "deva": "५.१३४",
+          "gloss": "5.134"
+        }
+      ]
+    },
+    {
+      "number": "5.135",
+      "translation": "Of those who gamble deceitfully, the cutting off of the thumb and forefinger.",
+      "words": [
+        {
+          "deva": "उपधिदेविनां",
+          "gloss": "of those who play deceitfully"
+        },
+        {
+          "deva": "संदंशच्छेदः",
+          "gloss": "cutting off of the pincer (thumb and forefinger)"
+        },
+        {
+          "deva": "५.१३५",
+          "gloss": "5.135"
+        }
+      ]
+    },
+    {
+      "number": "5.136",
+      "translation": "And of pickpockets,",
+      "words": [
+        {
+          "deva": "ग्रन्थिभेदकानां",
+          "gloss": "of knot-breakers (pickpockets)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१३६",
+          "gloss": "5.136"
+        }
+      ]
+    },
+    {
+      "number": "5.137",
+      "translation": "and of snatchers, the cutting off of the hand.",
+      "words": [
+        {
+          "deva": "उत्क्षेपकानां",
+          "gloss": "of snatchers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "करच्छेदः",
+          "gloss": "cutting off of the hand"
+        },
+        {
+          "deva": "५.१३७",
+          "gloss": "5.137"
+        }
+      ]
+    },
+    {
+      "number": "5.138",
+      "translation": "By day, when cattle are attacked by wolves and the like, if the herdsman is not attending [them], the fault is the herdsman's.",
+      "words": [
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "पशूनां",
+          "gloss": "of cattle"
+        },
+        {
+          "deva": "वृकाद्युपघाते",
+          "gloss": "in the attack of wolves and the like"
+        },
+        {
+          "deva": "पाले",
+          "gloss": "when the herdsman"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अनायति",
+          "gloss": "is not attending (uncertain)"
+        },
+        {
+          "deva": "पालदोषः",
+          "gloss": "fault of the herdsman"
+        },
+        {
+          "deva": "५.१३८",
+          "gloss": "5.138"
+        }
+      ]
+    },
+    {
+      "number": "5.139",
+      "translation": "And he should give the value of the lost animal to the owner.",
+      "words": [
+        {
+          "deva": "विनष्टपशुमूल्यं",
+          "gloss": "value of the lost animal"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्वामिने",
+          "gloss": "to the owner"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५.१३९",
+          "gloss": "5.139"
+        }
+      ]
+    },
+    {
+      "number": "5.140",
+      "translation": "One who milks [a cow] without permission [shall pay] twenty-five kārṣāpaṇas.",
+      "words": [
+        {
+          "deva": "अननुज्ञातां",
+          "gloss": "without permission"
+        },
+        {
+          "deva": "दुहन्",
+          "gloss": "milking"
+        },
+        {
+          "deva": "पञ्चविंशतिं",
+          "gloss": "twenty-five"
+        },
+        {
+          "deva": "कार्षापणान्",
+          "gloss": "kārṣāpaṇas"
+        },
+        {
+          "deva": "५.१४०",
+          "gloss": "5.140"
+        }
+      ]
+    },
+    {
+      "number": "5.141",
+      "translation": "If a she-buffalo damages crops, its keeper, however, is to be fined eight māṣas.",
+      "words": [
+        {
+          "deva": "महिषी",
+          "gloss": "she-buffalo"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "सस्यनाशं",
+          "gloss": "destruction of crops"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "would do"
+        },
+        {
+          "deva": "तत्पालस्",
+          "gloss": "its keeper"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अष्टौ",
+          "gloss": "eight"
+        },
+        {
+          "deva": "माषान्",
+          "gloss": "māṣas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.१४१",
+          "gloss": "5.141"
+        }
+      ]
+    },
+    {
+      "number": "5.142",
+      "translation": "For one without a keeper, the owner [is liable].",
+      "words": [
+        {
+          "deva": "अपालायाः",
+          "gloss": "of one without a keeper"
+        },
+        {
+          "deva": "स्वामी",
+          "gloss": "the owner"
+        },
+        {
+          "deva": "५.१४२",
+          "gloss": "5.142"
+        }
+      ]
+    },
+    {
+      "number": "5.143",
+      "translation": "Or [if it be] a horse, camel, or donkey.",
+      "words": [
+        {
+          "deva": "अश्वस्",
+          "gloss": "horse"
+        },
+        {
+          "deva": "तूष्ट्रो",
+          "gloss": "camel (printed तूष्ट्रो)"
+        },
+        {
+          "deva": "गर्दभो",
+          "gloss": "donkey"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "५.१४३",
+          "gloss": "5.143"
+        }
+      ]
+    },
+    {
+      "number": "5.144",
+      "translation": "If it is a cow, half of that.",
+      "words": [
+        {
+          "deva": "गौश्",
+          "gloss": "a cow"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "तदर्धम्",
+          "gloss": "half of that"
+        },
+        {
+          "deva": "५.१४४",
+          "gloss": "5.144"
+        }
+      ]
+    },
+    {
+      "number": "5.145",
+      "translation": "Half of that for goats and sheep.",
+      "words": [
+        {
+          "deva": "तदर्धम्",
+          "gloss": "half of that"
+        },
+        {
+          "deva": "अजाविकम्",
+          "gloss": "goats and sheep"
+        },
+        {
+          "deva": "५.१४५",
+          "gloss": "5.145"
+        }
+      ]
+    },
+    {
+      "number": "5.146",
+      "translation": "If they have eaten and settled down [there], double [the fine].",
+      "words": [
+        {
+          "deva": "भक्षयित्वोपविष्टेषु",
+          "gloss": "when they have eaten and settled down"
+        },
+        {
+          "deva": "द्विगुणम्",
+          "gloss": "double"
+        },
+        {
+          "deva": "५.१४६",
+          "gloss": "5.146"
+        }
+      ]
+    },
+    {
+      "number": "5.147",
+      "translation": "And in every case, the value of the destroyed crop [is to be given] to the owner.",
+      "words": [
+        {
+          "deva": "सर्वत्र",
+          "gloss": "everywhere (in every case)"
+        },
+        {
+          "deva": "स्वामिने",
+          "gloss": "to the owner"
+        },
+        {
+          "deva": "विनष्टसस्यमूल्यं",
+          "gloss": "value of the destroyed crop"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१४७",
+          "gloss": "5.147"
+        }
+      ]
+    },
+    {
+      "number": "5.148",
+      "translation": "On a road, in a village, or at the boundary of a pasture, there is no fault.",
+      "words": [
+        {
+          "deva": "पथि",
+          "gloss": "on a road"
+        },
+        {
+          "deva": "ग्रामे",
+          "gloss": "in a village"
+        },
+        {
+          "deva": "विवीतान्ते",
+          "gloss": "at the edge of a pasture"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दोषः",
+          "gloss": "fault"
+        },
+        {
+          "deva": "५.१४८",
+          "gloss": "5.148"
+        }
+      ]
+    },
+    {
+      "number": "5.149",
+      "translation": "And in an unenclosed [field].",
+      "words": [
+        {
+          "deva": "अनावृते",
+          "gloss": "not enclosed (open)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१४९",
+          "gloss": "5.149"
+        }
+      ]
+    },
+    {
+      "number": "5.150",
+      "translation": "For a short time.",
+      "words": [
+        {
+          "deva": "अल्पकालम्",
+          "gloss": "for a short time"
+        },
+        {
+          "deva": "५.१५०",
+          "gloss": "5.150"
+        }
+      ]
+    },
+    {
+      "number": "5.151",
+      "translation": "And of let-loose bulls and cows that have calved.",
+      "words": [
+        {
+          "deva": "उत्सृष्टवृषभसूतिकानां",
+          "gloss": "of let-loose bulls and cows that have calved"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१५१",
+          "gloss": "5.151"
+        }
+      ]
+    },
+    {
+      "number": "5.152",
+      "translation": "But one who employs men of the highest varṇa in servitude—his penalty is the highest sāhasa.",
+      "words": [
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तूत्तमवर्णान्",
+          "gloss": "but men of the highest varṇa"
+        },
+        {
+          "deva": "दास्ये",
+          "gloss": "in servitude"
+        },
+        {
+          "deva": "नियोजयेत्",
+          "gloss": "would employ"
+        },
+        {
+          "deva": "तस्योत्तमसाहसो",
+          "gloss": "his is the highest sāhasa"
+        },
+        {
+          "deva": "दण्डः",
+          "gloss": "penalty"
+        },
+        {
+          "deva": "५.१५२",
+          "gloss": "5.152"
+        }
+      ]
+    },
+    {
+      "number": "5.153",
+      "translation": "One who has abandoned asceticism should perform servitude to the king.",
+      "words": [
+        {
+          "deva": "त्यक्तप्रव्रज्यो",
+          "gloss": "one who has abandoned asceticism"
+        },
+        {
+          "deva": "राज्ञो",
+          "gloss": "of the king"
+        },
+        {
+          "deva": "दास्यं",
+          "gloss": "servitude"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should do"
+        },
+        {
+          "deva": "५.१५३",
+          "gloss": "5.153"
+        }
+      ]
+    },
+    {
+      "number": "5.154",
+      "translation": "And a hired servant who leaves his service before the full term should pay the entire amount.",
+      "words": [
+        {
+          "deva": "भृतकश्",
+          "gloss": "hired servant"
+        },
+        {
+          "deva": "चापूर्णे",
+          "gloss": "and before the completion"
+        },
+        {
+          "deva": "काले",
+          "gloss": "of the term"
+        },
+        {
+          "deva": "भृतिं",
+          "gloss": "service"
+        },
+        {
+          "deva": "त्यजन्",
+          "gloss": "abandoning"
+        },
+        {
+          "deva": "सकलम्",
+          "gloss": "entire"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just"
+        },
+        {
+          "deva": "मूल्यं",
+          "gloss": "amount"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५.१५४",
+          "gloss": "5.154"
+        }
+      ]
+    },
+    {
+      "number": "5.155",
+      "translation": "And when [it is] discovered, he should pay one hundred paṇas.",
+      "words": [
+        {
+          "deva": "जाज्ञे",
+          "gloss": "when discovered (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पणशतं",
+          "gloss": "one hundred paṇas"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५.१५५",
+          "gloss": "5.155"
+        }
+      ]
+    },
+    {
+      "number": "5.156",
+      "translation": "Whatever is lost through his fault, that [he should give] to the owner.",
+      "words": [
+        {
+          "deva": "तद्दोषेण",
+          "gloss": "through his fault"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "विनश्येत्",
+          "gloss": "would perish"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "स्वामिने",
+          "gloss": "to the owner"
+        },
+        {
+          "deva": "५.१५६",
+          "gloss": "5.156"
+        }
+      ]
+    },
+    {
+      "number": "5.157",
+      "translation": "Except through an act of God.",
+      "words": [
+        {
+          "deva": "अन्यत्र",
+          "gloss": "except"
+        },
+        {
+          "deva": "दैवोपघातात्",
+          "gloss": "from an act of God (calamity)"
+        },
+        {
+          "deva": "५.१५७",
+          "gloss": "5.157"
+        }
+      ]
+    },
+    {
+      "number": "5.158",
+      "translation": "If the master dismisses the servant before the full term, he should give him the entire amount.",
+      "words": [
+        {
+          "deva": "स्वामी",
+          "gloss": "master"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "भृतकम्",
+          "gloss": "servant"
+        },
+        {
+          "deva": "अपूर्णे",
+          "gloss": "incomplete"
+        },
+        {
+          "deva": "काले",
+          "gloss": "in time"
+        },
+        {
+          "deva": "जह्यात्",
+          "gloss": "would dismiss"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "to him"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just"
+        },
+        {
+          "deva": "मूल्यं",
+          "gloss": "amount"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५.१५८",
+          "gloss": "5.158"
+        }
+      ]
+    },
+    {
+      "number": "5.159",
+      "translation": "And one hundred paṇas to the king.",
+      "words": [
+        {
+          "deva": "पणशतं",
+          "gloss": "one hundred paṇas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "राजनि",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "५.१५९",
+          "gloss": "5.159"
+        }
+      ]
+    },
+    {
+      "number": "5.160",
+      "translation": "Except through the servant's fault.",
+      "words": [
+        {
+          "deva": "अन्यत्र",
+          "gloss": "except"
+        },
+        {
+          "deva": "भृतकदोशात्",
+          "gloss": "from the servant's fault (printed दोशात्)"
+        },
+        {
+          "deva": "५.१६०",
+          "gloss": "5.160"
+        }
+      ]
+    },
+    {
+      "number": "5.161",
+      "translation": "He who gives a maiden already given to another to someone else shall be punished like a thief.",
+      "words": [
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "कन्यां",
+          "gloss": "a maiden"
+        },
+        {
+          "deva": "पूर्वदत्ताम्",
+          "gloss": "previously given"
+        },
+        {
+          "deva": "अन्यस्मै",
+          "gloss": "to another"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "would give"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "चौरवच्",
+          "gloss": "like a thief"
+        },
+        {
+          "deva": "छास्यः",
+          "gloss": "to be punished"
+        },
+        {
+          "deva": "५.१६१",
+          "gloss": "5.161"
+        }
+      ]
+    },
+    {
+      "number": "5.162",
+      "translation": "Except for a fault in the groom.",
+      "words": [
+        {
+          "deva": "वरदोषं",
+          "gloss": "fault of the groom"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without (except)"
+        },
+        {
+          "deva": "५.१६२",
+          "gloss": "5.162"
+        }
+      ]
+    },
+    {
+      "number": "5.163",
+      "translation": "One who abandons a faultless [bride],",
+      "words": [
+        {
+          "deva": "निर्दोषां",
+          "gloss": "faultless"
+        },
+        {
+          "deva": "परित्यजन्",
+          "gloss": "abandoning"
+        },
+        {
+          "deva": "५.१६३",
+          "gloss": "5.163"
+        }
+      ]
+    },
+    {
+      "number": "5.164",
+      "translation": "and a wife.",
+      "words": [
+        {
+          "deva": "पत्नीं",
+          "gloss": "a wife"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१६४",
+          "gloss": "5.164"
+        }
+      ]
+    },
+    {
+      "number": "5.165",
+      "translation": "If one unknowingly buys another's property in the open, there is no fault on his part.",
+      "words": [
+        {
+          "deva": "अजानानः",
+          "gloss": "not knowing"
+        },
+        {
+          "deva": "प्रकाशं",
+          "gloss": "openly"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "परद्रव्यं",
+          "gloss": "another's property"
+        },
+        {
+          "deva": "क्रीणीयात्",
+          "gloss": "would buy"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दोषः",
+          "gloss": "fault"
+        },
+        {
+          "deva": "५.१६५",
+          "gloss": "5.165"
+        }
+      ]
+    },
+    {
+      "number": "5.166",
+      "translation": "The owner shall recover the property.",
+      "words": [
+        {
+          "deva": "स्वामी",
+          "gloss": "the owner"
+        },
+        {
+          "deva": "द्रव्यम्",
+          "gloss": "property"
+        },
+        {
+          "deva": "आप्नुयात्",
+          "gloss": "would obtain"
+        },
+        {
+          "deva": "५.१६६",
+          "gloss": "5.166"
+        }
+      ]
+    },
+    {
+      "number": "5.167",
+      "translation": "If he buys secretly and at a low price, then the buyer and the seller shall both be punished like thieves.",
+      "words": [
+        {
+          "deva": "यद्य्",
+          "gloss": "if"
+        },
+        {
+          "deva": "अप्रकाशं",
+          "gloss": "secretly"
+        },
+        {
+          "deva": "हीनमूल्यं",
+          "gloss": "at a low price"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "क्रीणीयात्",
+          "gloss": "would buy"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "क्रेता",
+          "gloss": "buyer"
+        },
+        {
+          "deva": "विक्रेता",
+          "gloss": "seller"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "चौरवच्",
+          "gloss": "like thieves"
+        },
+        {
+          "deva": "छास्यौ",
+          "gloss": "to be punished"
+        },
+        {
+          "deva": "५.१६७",
+          "gloss": "5.167"
+        }
+      ]
+    },
+    {
+      "number": "5.168",
+      "translation": "One who steals the property of a guild shall be expelled.",
+      "words": [
+        {
+          "deva": "गणद्रव्यापहर्ता",
+          "gloss": "stealer of guild property"
+        },
+        {
+          "deva": "विवास्यः",
+          "gloss": "to be expelled"
+        },
+        {
+          "deva": "५.१६८",
+          "gloss": "5.168"
+        }
+      ]
+    },
+    {
+      "number": "5.169",
+      "translation": "And one who violates that agreement.",
+      "words": [
+        {
+          "deva": "तत्संविदं",
+          "gloss": "that agreement"
+        },
+        {
+          "deva": "यश्",
+          "gloss": "who"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "लङ्घयेत्",
+          "gloss": "would transgress"
+        },
+        {
+          "deva": "५.१६९",
+          "gloss": "5.169"
+        }
+      ]
+    },
+    {
+      "number": "5.170",
+      "translation": "One who steals a deposit shall be made to pay the owner the wealth together with its increase.",
+      "words": [
+        {
+          "deva": "निक्षेपापहार्यर्थवृद्धिसहितं",
+          "gloss": "deposit-stealer, together with increase of wealth"
+        },
+        {
+          "deva": "धनं",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "धनिकस्य",
+          "gloss": "of the owner"
+        },
+        {
+          "deva": "दाप्यः",
+          "gloss": "to be made to pay"
+        },
+        {
+          "deva": "५.१७०",
+          "gloss": "5.170"
+        }
+      ]
+    },
+    {
+      "number": "5.171",
+      "translation": "And he shall be punished by the king like a thief.",
+      "words": [
+        {
+          "deva": "राज्ञा",
+          "gloss": "by the king"
+        },
+        {
+          "deva": "चौरवच्",
+          "gloss": "like a thief"
+        },
+        {
+          "deva": "छास्यः",
+          "gloss": "to be punished"
+        },
+        {
+          "deva": "५.१७१",
+          "gloss": "5.171"
+        }
+      ]
+    },
+    {
+      "number": "5.172",
+      "translation": "And one who claims that what was not deposited was deposited.",
+      "words": [
+        {
+          "deva": "यश्",
+          "gloss": "who"
+        },
+        {
+          "deva": "चानिक्षिप्तं",
+          "gloss": "and what was not deposited"
+        },
+        {
+          "deva": "निक्षिप्तम्",
+          "gloss": "deposited"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ब्रूयात्",
+          "gloss": "would say"
+        },
+        {
+          "deva": "५.१७२",
+          "gloss": "5.172"
+        }
+      ]
+    },
+    {
+      "number": "5.173",
+      "translation": "Having fined the boundary-breaker the highest sāhasa, he should have the boundary re-established.",
+      "words": [
+        {
+          "deva": "सीमाभेत्तारम्",
+          "gloss": "boundary-breaker"
+        },
+        {
+          "deva": "उत्तमसाहसं",
+          "gloss": "the highest sāhasa"
+        },
+        {
+          "deva": "दण्डयित्वा",
+          "gloss": "having fined"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "सीमां",
+          "gloss": "boundary"
+        },
+        {
+          "deva": "कारयेत्",
+          "gloss": "he should have made"
+        },
+        {
+          "deva": "५.१७३",
+          "gloss": "5.173"
+        }
+      ]
+    },
+    {
+      "number": "5.174",
+      "translation": "One who eats forbidden food that causes loss of caste is to be expelled.",
+      "words": [
+        {
+          "deva": "जातिभ्रंशकरस्याभक्ष्यस्य",
+          "gloss": "of forbidden food causing loss of caste"
+        },
+        {
+          "deva": "भक्षयिता",
+          "gloss": "eater"
+        },
+        {
+          "deva": "विवास्यः",
+          "gloss": "to be expelled"
+        },
+        {
+          "deva": "५.१७४",
+          "gloss": "5.174"
+        }
+      ]
+    },
+    {
+      "number": "5.175",
+      "translation": "The seller of forbidden and unsellable [food], and the breaker of an image of a god, [shall be] punished with the highest sāhasa.",
+      "words": [
+        {
+          "deva": "अभक्ष्यस्याविक्रेयस्य",
+          "gloss": "of forbidden and unsellable [food]"
+        },
+        {
+          "deva": "विक्रयी",
+          "gloss": "seller"
+        },
+        {
+          "deva": "देवप्रतिमाभेदकश्",
+          "gloss": "breaker of a god-image"
+        },
+        {
+          "deva": "चोत्तमसाहसं",
+          "gloss": "and the highest sāhasa"
+        },
+        {
+          "deva": "दण्डनीयः",
+          "gloss": "to be punished"
+        },
+        {
+          "deva": "५.१७५",
+          "gloss": "5.175"
+        }
+      ]
+    },
+    {
+      "number": "5.176",
+      "translation": "A physician acting falsely toward superior persons [shall pay] the highest sāhasa.",
+      "words": [
+        {
+          "deva": "भिषङ्",
+          "gloss": "physician"
+        },
+        {
+          "deva": "मिथ्याचरन्न्",
+          "gloss": "acting falsely"
+        },
+        {
+          "deva": "उत्तमेषु",
+          "gloss": "among superior"
+        },
+        {
+          "deva": "पुरुषेषु",
+          "gloss": "persons"
+        },
+        {
+          "deva": "५.१७६",
+          "gloss": "5.176"
+        }
+      ]
+    },
+    {
+      "number": "5.177",
+      "translation": "Among middle [persons], the middle [sāhasa].",
+      "words": [
+        {
+          "deva": "मध्यमेषु",
+          "gloss": "among middle [persons]"
+        },
+        {
+          "deva": "मध्यमम्",
+          "gloss": "the middle [sāhasa]"
+        },
+        {
+          "deva": "५.१७७",
+          "gloss": "5.177"
+        }
+      ]
+    },
+    {
+      "number": "5.178",
+      "translation": "Among animals, the first [sāhasa].",
+      "words": [
+        {
+          "deva": "तिर्यक्षु",
+          "gloss": "among animals"
+        },
+        {
+          "deva": "प्रथमम्",
+          "gloss": "the first [sāhasa]"
+        },
+        {
+          "deva": "५.१७८",
+          "gloss": "5.178"
+        }
+      ]
+    },
+    {
+      "number": "5.179",
+      "translation": "One who fails to give what was promised shall, after being made to give it, be fined the first sāhasa.",
+      "words": [
+        {
+          "deva": "प्रतिश्रुतस्याप्रदायी",
+          "gloss": "non-giver of what was promised"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "दापयित्वा",
+          "gloss": "having caused to be given"
+        },
+        {
+          "deva": "प्रथमसाहसं",
+          "gloss": "the first sāhasa"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.१७९",
+          "gloss": "5.179"
+        }
+      ]
+    },
+    {
+      "number": "5.180",
+      "translation": "For false witnesses, confiscation of all their property shall be carried out.",
+      "words": [
+        {
+          "deva": "कूटसाक्षिणां",
+          "gloss": "of false witnesses"
+        },
+        {
+          "deva": "सर्वस्वापहारः",
+          "gloss": "confiscation of all property"
+        },
+        {
+          "deva": "कार्यः",
+          "gloss": "to be made"
+        },
+        {
+          "deva": "५.१८०",
+          "gloss": "5.180"
+        }
+      ]
+    },
+    {
+      "number": "5.181",
+      "translation": "And [the same] for those who live by bribes and for the members of the assembly.",
+      "words": [
+        {
+          "deva": "उत्कोचोपजीविनां",
+          "gloss": "of those living by bribes"
+        },
+        {
+          "deva": "सभ्यानां",
+          "gloss": "of the members of the assembly"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५.१८१",
+          "gloss": "5.181"
+        }
+      ]
+    },
+    {
+      "number": "5.182",
+      "translation": "Whoever gives to another land exceeding the measure of a cowhide that was mortgaged to another, without releasing it from that [mortgage], is to be put to death.",
+      "words": [
+        {
+          "deva": "गोचर्ममात्राधिकां",
+          "gloss": "more than the measure of a cowhide"
+        },
+        {
+          "deva": "भुवम्",
+          "gloss": "land"
+        },
+        {
+          "deva": "अन्यस्याधीकृतां",
+          "gloss": "pledged to another"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "from that"
+        },
+        {
+          "deva": "अनिर्मोच्यान्यस्य",
+          "gloss": "not released to another"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "प्रयच्छेत्",
+          "gloss": "would give"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "वध्यः",
+          "gloss": "to be killed"
+        },
+        {
+          "deva": "५.१८२",
+          "gloss": "5.182"
+        }
+      ]
+    },
+    {
+      "number": "5.183",
+      "translation": "If it is less, he shall be fined sixteen suvarṇas.",
+      "words": [
+        {
+          "deva": "ऊनां",
+          "gloss": "less"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if"
+        },
+        {
+          "deva": "षोडश",
+          "gloss": "sixteen"
+        },
+        {
+          "deva": "सुवर्णान्",
+          "gloss": "suvarṇas"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined"
+        },
+        {
+          "deva": "५.१८३",
+          "gloss": "5.183"
+        }
+      ]
+    },
+    {
+      "number": "5.184",
+      "translation": "That land is cowhide-measured which would yield the produce that one man might eat for a year, whether that land be small or large.",
+      "words": [
+        {
+          "deva": "एको",
+          "gloss": "one"
+        },
+        {
+          "deva": "ऽश्नीयाद्",
+          "gloss": "might eat"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "उत्पन्नं",
+          "gloss": "produced"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "man"
+        },
+        {
+          "deva": "संवत्सरं",
+          "gloss": "for a year"
+        },
+        {
+          "deva": "फलम्",
+          "gloss": "produce"
+        },
+        {
+          "deva": "गोचर्ममात्रा",
+          "gloss": "cowhide-measured"
+        },
+        {
+          "deva": "सा",
+          "gloss": "that"
+        },
+        {
+          "deva": "क्षोणी",
+          "gloss": "land"
+        },
+        {
+          "deva": "स्तोका",
+          "gloss": "small"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "बहु",
+          "gloss": "large"
+        },
+        {
+          "deva": "५.१८४",
+          "gloss": "5.184"
+        }
+      ]
+    },
+    {
+      "number": "5.185",
+      "translation": "When two men dispute over a deposited pledge, the one whose enjoyment was made without coercion—the produce belongs to him.",
+      "words": [
+        {
+          "deva": "ययोर्",
+          "gloss": "of whom"
+        },
+        {
+          "deva": "निक्षिप्त",
+          "gloss": "deposited"
+        },
+        {
+          "deva": "आधिस्",
+          "gloss": "pledge"
+        },
+        {
+          "deva": "तौ",
+          "gloss": "those two"
+        },
+        {
+          "deva": "विवदेतां",
+          "gloss": "would dispute"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "नरौ",
+          "gloss": "men"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whom"
+        },
+        {
+          "deva": "भुक्तिः",
+          "gloss": "enjoyment"
+        },
+        {
+          "deva": "फलं",
+          "gloss": "produce"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "बलात्",
+          "gloss": "by force"
+        },
+        {
+          "deva": "कारं",
+          "gloss": "violence (printed separately)"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "कृता",
+          "gloss": "made"
+        },
+        {
+          "deva": "५.१८५",
+          "gloss": "5.185"
+        }
+      ]
+    },
+    {
+      "number": "5.186",
+      "translation": "But when [property] is duly enjoyed by lawful acquisition and enjoyment, whatever the claimant obtains, that is never to be taken away from him.",
+      "words": [
+        {
+          "deva": "सागमेन",
+          "gloss": "with lawful acquisition"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "भोगेन",
+          "gloss": "by enjoyment"
+        },
+        {
+          "deva": "भुक्तं",
+          "gloss": "enjoyed"
+        },
+        {
+          "deva": "सम्यग्",
+          "gloss": "duly"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "आहर्ता",
+          "gloss": "claimant"
+        },
+        {
+          "deva": "लभते",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "in that case"
+        },
+        {
+          "deva": "नापहार्यं",
+          "gloss": "not to be taken away"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "ever"
+        },
+        {
+          "deva": "५.१८६",
+          "gloss": "5.186"
+        }
+      ]
+    },
+    {
+      "number": "5.187",
+      "translation": "Whatever property was rightfully enjoyed by the father according to the rules of enjoyment—when he is dead, his son is not to be questioned; for that was obtained by enjoyment and is his.",
+      "words": [
+        {
+          "deva": "पित्रा",
+          "gloss": "by the father"
+        },
+        {
+          "deva": "भुक्तं",
+          "gloss": "enjoyed"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "द्रव्यं",
+          "gloss": "property"
+        },
+        {
+          "deva": "भुक्त्याचारेण",
+          "gloss": "according to the rules of enjoyment"
+        },
+        {
+          "deva": "धर्मतः",
+          "gloss": "rightfully"
+        },
+        {
+          "deva": "तस्मिन्",
+          "gloss": "when he"
+        },
+        {
+          "deva": "प्रेते",
+          "gloss": "deceased"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वाच्यो",
+          "gloss": "to be called to account"
+        },
+        {
+          "deva": "ऽसौ",
+          "gloss": "he"
+        },
+        {
+          "deva": "भुक्त्या",
+          "gloss": "by enjoyment"
+        },
+        {
+          "deva": "प्राप्तं",
+          "gloss": "obtained"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "५.१८७",
+          "gloss": "5.187"
+        }
+      ]
+    },
+    {
+      "number": "5.188",
+      "translation": "But land that has been enjoyed by three men in due order—even without a document, a fourth [person] shall obtain it there.",
+      "words": [
+        {
+          "deva": "त्रिभिर्",
+          "gloss": "by three"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "या",
+          "gloss": "which"
+        },
+        {
+          "deva": "भुक्ता",
+          "gloss": "enjoyed"
+        },
+        {
+          "deva": "पुरुषैर्",
+          "gloss": "by men"
+        },
+        {
+          "deva": "भूर्",
+          "gloss": "land"
+        },
+        {
+          "deva": "यथाविधि",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "लेख्याभावे",
+          "gloss": "in the absence of a document"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "तां",
+          "gloss": "that"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "चतुर्थः",
+          "gloss": "a fourth"
+        },
+        {
+          "deva": "समवाप्नुयात्",
+          "gloss": "would obtain"
+        },
+        {
+          "deva": "५.१८८",
+          "gloss": "5.188"
+        }
+      ]
+    },
+    {
+      "number": "5.189",
+      "translation": "In killing clawed, horned, fanged, or attacking [animals], as well as elephants, horses, and others, the killer incurs no fault.",
+      "words": [
+        {
+          "deva": "नखिनां",
+          "gloss": "of clawed ones"
+        },
+        {
+          "deva": "शृङ्गिणां",
+          "gloss": "of horned ones"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "दंष्ट्रिणाम्",
+          "gloss": "of fanged ones"
+        },
+        {
+          "deva": "आततायिनाम्",
+          "gloss": "of aggressors"
+        },
+        {
+          "deva": "हस्त्यश्वानां",
+          "gloss": "of elephants and horses"
+        },
+        {
+          "deva": "तथान्येषां",
+          "gloss": "and of others likewise"
+        },
+        {
+          "deva": "वधे",
+          "gloss": "in killing"
+        },
+        {
+          "deva": "हन्ता",
+          "gloss": "killer"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दोषभाक्",
+          "gloss": "sharing fault"
+        },
+        {
+          "deva": "५.१८९",
+          "gloss": "5.189"
+        }
+      ]
+    },
+    {
+      "number": "5.190",
+      "translation": "Or a guru, or a child or aged person, or a brāhmaṇa, or a very learned man, if he comes as an aggressor—one may kill him without hesitation.",
+      "words": [
+        {
+          "deva": "गुरुं",
+          "gloss": "guru"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "बालवृद्धौ",
+          "gloss": "a child or aged person"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "बहुश्रुतम्",
+          "gloss": "very learned"
+        },
+        {
+          "deva": "आततायिनम्",
+          "gloss": "aggressor"
+        },
+        {
+          "deva": "आयान्तं",
+          "gloss": "coming"
+        },
+        {
+          "deva": "हन्याद्",
+          "gloss": "one should kill"
+        },
+        {
+          "deva": "एवाविचारयन्",
+          "gloss": "indeed without deliberating"
+        },
+        {
+          "deva": "५.१९०",
+          "gloss": "5.190"
+        }
+      ]
+    },
+    {
+      "number": "5.191",
+      "translation": "There is no fault of the killer in killing an aggressor; whether openly or secretly, anger meets anger.",
+      "words": [
+        {
+          "deva": "नाततायिवधे",
+          "gloss": "not in the killing of an aggressor"
+        },
+        {
+          "deva": "दोषो",
+          "gloss": "fault"
+        },
+        {
+          "deva": "हन्तुर्",
+          "gloss": "of the killer"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "arises"
+        },
+        {
+          "deva": "कश्चन",
+          "gloss": "any"
+        },
+        {
+          "deva": "प्रकाशं",
+          "gloss": "openly"
+        },
+        {
+          "deva": "वाप्रकाशं",
+          "gloss": "or secretly"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "मन्युस्",
+          "gloss": "anger"
+        },
+        {
+          "deva": "तन्",
+          "gloss": "that"
+        },
+        {
+          "deva": "मन्युम्",
+          "gloss": "anger"
+        },
+        {
+          "deva": "ऋच्छति",
+          "gloss": "reaches"
+        },
+        {
+          "deva": "५.१९१",
+          "gloss": "5.191"
+        }
+      ]
+    },
+    {
+      "number": "5.192",
+      "translation": "And [one who has] raised a sword, poison, or fire; likewise one who has raised his hand to curse; one who kills by Atharvan spell; and a slanderer among rulers—",
+      "words": [
+        {
+          "deva": "उद्यतासिविषाग्निं",
+          "gloss": "one with raised sword, poison, or fire"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शापोद्यतकरं",
+          "gloss": "one with hand raised to curse"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "आथर्वणेन",
+          "gloss": "by Atharvan magic"
+        },
+        {
+          "deva": "हन्तारं",
+          "gloss": "killer"
+        },
+        {
+          "deva": "पिशुनं",
+          "gloss": "slanderer"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "राजसु",
+          "gloss": "among rulers"
+        },
+        {
+          "deva": "५.१९२",
+          "gloss": "5.192"
+        }
+      ]
+    },
+    {
+      "number": "5.193",
+      "translation": "And one should know the violator of another's wife as [one of] the seven aggressors; others who steal fame and wealth they call destroyers of dharma and wealth.",
+      "words": [
+        {
+          "deva": "भार्यातिक्रमिणं",
+          "gloss": "violator of another's wife"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "विद्यात्",
+          "gloss": "one should know"
+        },
+        {
+          "deva": "सप्ताततायिनः",
+          "gloss": "the seven aggressors"
+        },
+        {
+          "deva": "यशोवित्तहरान्",
+          "gloss": "stealers of fame and wealth"
+        },
+        {
+          "deva": "अन्यान्",
+          "gloss": "others"
+        },
+        {
+          "deva": "आहुर्",
+          "gloss": "they call"
+        },
+        {
+          "deva": "धर्मार्थहारकान्",
+          "gloss": "destroyers of dharma and wealth"
+        },
+        {
+          "deva": "५.१९३",
+          "gloss": "5.193"
+        }
+      ]
+    },
+    {
+      "number": "5.194",
+      "translation": "By way of indication, O Dharā, the law of punishment has been told to you by me; [the treatment] of all offenses in detail is too extensive.",
+      "words": [
+        {
+          "deva": "उद्देशतस्",
+          "gloss": "by way of indication"
+        },
+        {
+          "deva": "ते",
+          "gloss": "to you"
+        },
+        {
+          "deva": "कथितो",
+          "gloss": "told"
+        },
+        {
+          "deva": "धरे",
+          "gloss": "O Dharā"
+        },
+        {
+          "deva": "दण्डविधिर्",
+          "gloss": "law of punishment"
+        },
+        {
+          "deva": "मया",
+          "gloss": "by me"
+        },
+        {
+          "deva": "सर्वेषाम्",
+          "gloss": "of all"
+        },
+        {
+          "deva": "अपराधानां",
+          "gloss": "offenses"
+        },
+        {
+          "deva": "विस्तराद्",
+          "gloss": "in detail"
+        },
+        {
+          "deva": "अतिविस्तरः",
+          "gloss": "too extensive"
+        },
+        {
+          "deva": "५.१९४",
+          "gloss": "5.194"
+        }
+      ]
+    },
+    {
+      "number": "5.195",
+      "translation": "And in other offenses, having considered jāti, wealth, and age, the king should determine the punishment after consulting with brāhmaṇas.",
+      "words": [
+        {
+          "deva": "अपराधेषु",
+          "gloss": "in offenses"
+        },
+        {
+          "deva": "चान्येसु",
+          "gloss": "and in others"
+        },
+        {
+          "deva": "ज्ञात्वा",
+          "gloss": "having considered"
+        },
+        {
+          "deva": "जातिं",
+          "gloss": "jāti"
+        },
+        {
+          "deva": "धनं",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "वयः",
+          "gloss": "age"
+        },
+        {
+          "deva": "दण्डं",
+          "gloss": "punishment"
+        },
+        {
+          "deva": "प्रकल्पयेद्",
+          "gloss": "should determine"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "the king"
+        },
+        {
+          "deva": "संमन्त्र्य",
+          "gloss": "having consulted"
+        },
+        {
+          "deva": "ब्राह्मणैः",
+          "gloss": "with brāhmaṇas"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "५.१९५",
+          "gloss": "5.195"
+        }
+      ]
+    },
+    {
+      "number": "5.196",
+      "translation": "One who releases one who should be punished from punishment shall incur double the punishment; and an appointed officer who punishes the unpunishable is the lowest of men.",
+      "words": [
+        {
+          "deva": "दण्ड्यं",
+          "gloss": "one to be punished"
+        },
+        {
+          "deva": "प्रमोचयन्",
+          "gloss": "releasing"
+        },
+        {
+          "deva": "दण्ड्याद्",
+          "gloss": "from the punishable"
+        },
+        {
+          "deva": "द्विगुणं",
+          "gloss": "double"
+        },
+        {
+          "deva": "दण्डम्",
+          "gloss": "punishment"
+        },
+        {
+          "deva": "आवहेत्",
+          "gloss": "should incur"
+        },
+        {
+          "deva": "नियुक्तश्",
+          "gloss": "one appointed"
+        },
+        {
+          "deva": "चाप्य्",
+          "gloss": "and also"
+        },
+        {
+          "deva": "अदण्ड्यानां",
+          "gloss": "of the unpunishable"
+        },
+        {
+          "deva": "दण्डकारी",
+          "gloss": "inflictor of punishment"
+        },
+        {
+          "deva": "नराधमः",
+          "gloss": "lowest of men"
+        },
+        {
+          "deva": "५.१९६",
+          "gloss": "5.196"
+        }
+      ]
+    },
+    {
+      "number": "5.197",
+      "translation": "In whose city there is no thief, no one going after another's wife, no evil speaker, and no one evading the punishment for violence—that king partakes of Indra's world.",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "in whose"
+        },
+        {
+          "deva": "चौरः",
+          "gloss": "thief"
+        },
+        {
+          "deva": "पुरे",
+          "gloss": "in city"
+        },
+        {
+          "deva": "नास्ति",
+          "gloss": "is not"
+        },
+        {
+          "deva": "नान्यस्त्रीगो",
+          "gloss": "no one going after another's wife"
+        },
+        {
+          "deva": "न",
+          "gloss": "no"
+        },
+        {
+          "deva": "दुष्टवाक्",
+          "gloss": "evil speaker"
+        },
+        {
+          "deva": "न",
+          "gloss": "no"
+        },
+        {
+          "deva": "साहसिकदण्डघ्नौ",
+          "gloss": "one incurring punishment for violence (irregular dual)"
+        },
+        {
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "शक्रलोकभाक्",
+          "gloss": "partaker of Śakra's world"
+        },
+        {
+          "deva": "५.१९७",
+          "gloss": "5.197"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "5.13",
+      "reading": "धरिममेयानां",
+      "note": "The printed compound is irregular or corrupt; the sense of the dhārima measure and its relation to the hundred are uncertain, and the gloss is provisional."
+    },
+    {
+      "unit": "5.36",
+      "reading": "हीनवर्णाकृओशने",
+      "note": "The printed form has irregular आकृओशने for expected आक्रोशने; the sense 'in reviling one of lower varṇa' is supplied from the parallel construction in 5.35."
+    },
+    {
+      "unit": "5.46",
+      "reading": "तां च बिभृयात्",
+      "note": "The subject of बिभृयात् ('he should maintain her') is not explicit in the sentence; the translation keeps the literal sense without specifying whether the giver or the husband is meant."
+    },
+    {
+      "unit": "5.71",
+      "reading": "बन्धनान्",
+      "note": "The printed बन्धनान् is irregular for expected बन्धनात् ('from bonds'); the gloss treats it in the ablative sense while retaining the printed token."
+    },
+    {
+      "unit": "5.97",
+      "reading": "निकेतयितुश्",
+      "note": "The rare agent noun निकेतयितृ is glossed provisionally as 'inviter/host' from causative niketayati; its precise reference in this hospitality rule is uncertain."
+    },
+    {
+      "unit": "5.98",
+      "reading": "ब्राह्मणस्य",
+      "note": "The genitive ब्राह्मणस्य is irregular with दूषयिता where the parallels at 5.101–5.103 use the accusative; the gloss retains the printed form and takes the sense as 'a brāhmaṇa'."
+    },
+    {
+      "unit": "5.105",
+      "reading": "रजस्वलां शिफाभिस् ताडयेत्",
+      "note": "The clause is elliptical and continues the offense of 5.104; it is unclear whether रजस्वलाम् is the object of an implied 'touching' or of ताडयेत्, and शिफा is taken provisionally as a cane or reed whip."
+    },
+    {
+      "unit": "5.113",
+      "reading": "अन्योन्यापतितत्यागी",
+      "note": "The compound is read provisionally as 'one who abandons the other when he has fallen into distress'; the force of अन्योन्य and the relation to 5.114 are uncertain."
+    },
+    {
+      "unit": "5.117",
+      "reading": "समुद्रगृहभेदकश्",
+      "note": "Printed समुद्र-गृह literally means 'sea-house'; the parallel Yājñavalkya tradition explains the expression as मुद्रित-गृह, 'a sealed house', which the rendering follows provisionally."
+    },
+    {
+      "unit": "5.138",
+      "reading": "अनायति",
+      "note": "The printed अनायति is literally 'not coming/not at hand'; its precise legal sense here ('not attending', or possibly 'not negligent') is uncertain and the gloss is provisional."
+    },
+    {
+      "unit": "5.143",
+      "reading": "तूष्ट्रो",
+      "note": "Printed तूष्ट्रो is irregular for expected उष्ट्रो ('camel'); the translation follows the evident sense while retaining the printed token."
+    },
+    {
+      "unit": "5.155",
+      "reading": "जाज्ञे",
+      "note": "The printed जाज्ञे is obscure; it is provisionally taken as ज्ञाते, 'when known/detected', but the reading and its connection with 5.154 are uncertain."
+    },
+    {
+      "unit": "5.160",
+      "reading": "भृतकदोशात्",
+      "note": "Printed दोशात् has श for expected ष in दोषात् ('from the fault'); the printed token is retained and glossed by sense."
+    },
+    {
+      "unit": "5.185",
+      "reading": "बलात् कारं",
+      "note": "The source prints बलात् and कारं as two tokens where बलात्कारम्/बलात्कारं ('violence, coercion') is expected; the token boundary is preserved and glossed together in sense."
+    },
+    {
+      "unit": "5.197",
+      "reading": "साहसिकदण्डघ्नौ",
+      "note": "The printed साहसिकदण्डघ्नौ shows an irregular dual ending (the Manu parallel reads साहसिकदण्डघ्नो); the exact sense ('one evading/incurring punishment for violence') is uncertain and the gloss is provisional."
+    }
+  ]
+}

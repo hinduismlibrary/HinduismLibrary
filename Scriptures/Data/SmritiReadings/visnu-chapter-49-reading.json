@@ -1,0 +1,387 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 49",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_49.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-049.txt",
+    "sha256": "89fdb19e1b1caf062b6dcb851fa29f44176951a02e92c9f54016a9df16f26dfc",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 49; direct mūla p/lg elements with IDs ViS_49.1–ViS_49.10 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "49.1",
+      "translation": "On the eleventh day of the bright fortnight of Mārgaśīrṣa, having fasted, he should worship the blessed Lord Śrī Vāsudeva on the twelfth day.",
+      "words": [
+        {
+          "deva": "मार्गशीर्षशुक्लैकादश्याम्",
+          "gloss": "on the eleventh day of the bright fortnight of Mārgaśīrṣa"
+        },
+        {
+          "deva": "उपोषितो",
+          "gloss": "having fasted (upoṣita)"
+        },
+        {
+          "deva": "द्वादश्यां",
+          "gloss": "on the twelfth day"
+        },
+        {
+          "deva": "भगवन्तं",
+          "gloss": "the blessed Lord"
+        },
+        {
+          "deva": "श्रीवासुदेवम्",
+          "gloss": "Śrī Vāsudeva"
+        },
+        {
+          "deva": "अर्चयेत्",
+          "gloss": "he should worship"
+        },
+        {
+          "deva": "४९.१",
+          "gloss": "49.1"
+        }
+      ]
+    },
+    {
+      "number": "49.2",
+      "translation": "With flowers, incense, unguents, lamps, and food offerings, and with propitiations of the sacred fire and brāhmaṇas.",
+      "words": [
+        {
+          "deva": "पुष्पधूपानुलेपनदीपनैवेद्यैः",
+          "gloss": "with flowers, incense, unguents, lamps, and food offerings"
+        },
+        {
+          "deva": "वह्निब्राह्मणतर्पणैश्",
+          "gloss": "with propitiations of the sacred fire and brāhmaṇas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४९.२",
+          "gloss": "49.2"
+        }
+      ]
+    },
+    {
+      "number": "49.3",
+      "translation": "Having performed this vow for a year, he becomes purified from sins.",
+      "words": [
+        {
+          "deva": "व्रतम्",
+          "gloss": "vow"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "संवत्सरं",
+          "gloss": "for a year (saṃvatsara)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "पापेभ्यः",
+          "gloss": "from sins"
+        },
+        {
+          "deva": "पूतो",
+          "gloss": "purified"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "he becomes"
+        },
+        {
+          "deva": "४९.३",
+          "gloss": "49.3"
+        }
+      ]
+    },
+    {
+      "number": "49.4",
+      "translation": "Having performed it as long as he lives, he reaches Śvetadvīpa.",
+      "words": [
+        {
+          "deva": "यावज्",
+          "gloss": "as long as"
+        },
+        {
+          "deva": "जीवं",
+          "gloss": "life"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "श्वेतद्वीपम्",
+          "gloss": "Śvetadvīpa"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he reaches"
+        },
+        {
+          "deva": "४९.४",
+          "gloss": "49.4"
+        }
+      ]
+    },
+    {
+      "number": "49.5",
+      "translation": "Thus, on the twelfth days of both fortnights, he reaches the heavenly world within a year.",
+      "words": [
+        {
+          "deva": "उभयपक्षद्वादशीष्व्",
+          "gloss": "on the twelfth days of both fortnights"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "संवत्सरेण",
+          "gloss": "by a year"
+        },
+        {
+          "deva": "स्वर्गलोकम्",
+          "gloss": "the heavenly world (svargaloka)"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he reaches"
+        },
+        {
+          "deva": "४९.५",
+          "gloss": "49.5"
+        }
+      ]
+    },
+    {
+      "number": "49.6",
+      "translation": "Having performed it for life, (he reaches) the world of Viṣṇu.",
+      "words": [
+        {
+          "deva": "यावज्",
+          "gloss": "as long as"
+        },
+        {
+          "deva": "जीवं",
+          "gloss": "life"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "विष्णुलोकम्",
+          "gloss": "the world of Viṣṇu"
+        },
+        {
+          "deva": "४९.६",
+          "gloss": "49.6"
+        }
+      ]
+    },
+    {
+      "number": "49.7",
+      "translation": "Likewise also on the fifteenth days.",
+      "words": [
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just so (eva)"
+        },
+        {
+          "deva": "पञ्चदशीष्व्",
+          "gloss": "on the fifteenth days (pañcadaśī)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "४९.७",
+          "gloss": "49.7"
+        }
+      ]
+    },
+    {
+      "number": "49.8",
+      "translation": "Worshipping Keśava as Brahman on the new-moon day, and likewise as Yoga on the full-moon day, he should obtain the great (reward).",
+      "words": [
+        {
+          "deva": "ब्रह्मभूतम्",
+          "gloss": "being Brahman (brahmabhūta)"
+        },
+        {
+          "deva": "अमावास्यां",
+          "gloss": "on the new-moon day"
+        },
+        {
+          "deva": "पौर्णमास्यां",
+          "gloss": "on the full-moon day"
+        },
+        {
+          "deva": "तथैव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "योगभूतं",
+          "gloss": "being Yoga (yogabhūta)"
+        },
+        {
+          "deva": "परिचरन्",
+          "gloss": "worshipping / attending upon"
+        },
+        {
+          "deva": "केशवं",
+          "gloss": "Keśava"
+        },
+        {
+          "deva": "महद्",
+          "gloss": "the great (reward)"
+        },
+        {
+          "deva": "आप्नुयात्",
+          "gloss": "he should obtain"
+        },
+        {
+          "deva": "४९.८",
+          "gloss": "49.8"
+        }
+      ]
+    },
+    {
+      "number": "49.9",
+      "translation": "The full-moon day on which the moon and Jupiter are seen together in the sky is declared the great one; that one is in the year.",
+      "words": [
+        {
+          "deva": "दृश्येते",
+          "gloss": "are seen"
+        },
+        {
+          "deva": "सहितौ",
+          "gloss": "together"
+        },
+        {
+          "deva": "यस्यां",
+          "gloss": "on which"
+        },
+        {
+          "deva": "दिवि",
+          "gloss": "in the sky"
+        },
+        {
+          "deva": "चन्द्रबृहस्पती",
+          "gloss": "the moon and Jupiter (Bṛhaspati)"
+        },
+        {
+          "deva": "पौर्णमासी",
+          "gloss": "full-moon day"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed (tu)"
+        },
+        {
+          "deva": "महती",
+          "gloss": "great (mahāpauṛṇamāsī)"
+        },
+        {
+          "deva": "प्रोक्ता",
+          "gloss": "is declared"
+        },
+        {
+          "deva": "संवत्सरे",
+          "gloss": "in the year"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed (tu)"
+        },
+        {
+          "deva": "सा",
+          "gloss": "that (one)"
+        },
+        {
+          "deva": "४९.९",
+          "gloss": "49.9"
+        }
+      ]
+    },
+    {
+      "number": "49.10",
+      "translation": "On that (day), giving, fasting, and the rest are declared imperishable; and likewise the bright twelfth day that is joined with Śravaṇa.",
+      "words": [
+        {
+          "deva": "तस्यां",
+          "gloss": "on that (day)"
+        },
+        {
+          "deva": "दानोपवासाद्यम्",
+          "gloss": "giving, fasting, and the rest"
+        },
+        {
+          "deva": "अक्षयं",
+          "gloss": "imperishable"
+        },
+        {
+          "deva": "परिकीर्तितम्",
+          "gloss": "declared"
+        },
+        {
+          "deva": "तथैव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "द्वादशी",
+          "gloss": "the twelfth day"
+        },
+        {
+          "deva": "शुक्ला",
+          "gloss": "bright (of the bright fortnight)"
+        },
+        {
+          "deva": "या",
+          "gloss": "which"
+        },
+        {
+          "deva": "स्याच्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "छ्रवणसंयुता",
+          "gloss": "joined with Śravaṇa (sandhi form छ्रवण-)"
+        },
+        {
+          "deva": "४९.१०",
+          "gloss": "49.10"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

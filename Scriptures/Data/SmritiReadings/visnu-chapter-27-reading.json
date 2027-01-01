@@ -1,0 +1,807 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 27",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_27.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-027.txt",
+    "sha256": "c324c1759b2734cd6e244480bc4628e134eb6dea4c9881734d700ad6e206ff80",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 27; direct mūla p/lg elements with IDs ViS_27.1–ViS_27.29 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "27.1",
+      "translation": "When the embryo is clearly known, the niṣeka rite.",
+      "words": [
+        {
+          "deva": "गर्भस्य",
+          "gloss": "of the embryo"
+        },
+        {
+          "deva": "स्पष्टताज्ञाने",
+          "gloss": "on clear knowledge"
+        },
+        {
+          "deva": "निषेककर्म",
+          "gloss": "the niṣeka rite"
+        },
+        {
+          "deva": "२७.१",
+          "gloss": "27.1"
+        }
+      ]
+    },
+    {
+      "number": "27.2",
+      "translation": "Before [the fetus] moves, the puṃsavana rite.",
+      "words": [
+        {
+          "deva": "स्पन्दनात्",
+          "gloss": "movement (ablative)"
+        },
+        {
+          "deva": "पुरा",
+          "gloss": "before"
+        },
+        {
+          "deva": "पुंसवनम्",
+          "gloss": "the puṃsavana rite"
+        },
+        {
+          "deva": "२७.२",
+          "gloss": "27.2"
+        }
+      ]
+    },
+    {
+      "number": "27.3",
+      "translation": "In the sixth or eighth month, the sīmantonnayana rite.",
+      "words": [
+        {
+          "deva": "षष्ठे",
+          "gloss": "in the sixth"
+        },
+        {
+          "deva": "ऽष्टमे",
+          "gloss": "or the eighth"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "मासि",
+          "gloss": "month"
+        },
+        {
+          "deva": "सीमन्तोन्नयनम्",
+          "gloss": "the sīmantonnayana rite"
+        },
+        {
+          "deva": "२७.३",
+          "gloss": "27.3"
+        }
+      ]
+    },
+    {
+      "number": "27.4",
+      "translation": "And when a child is born, the jātakarma rite.",
+      "words": [
+        {
+          "deva": "जाते",
+          "gloss": "when born"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दारके",
+          "gloss": "a child"
+        },
+        {
+          "deva": "जातकर्म",
+          "gloss": "the jātakarma rite"
+        },
+        {
+          "deva": "२७.४",
+          "gloss": "27.4"
+        }
+      ]
+    },
+    {
+      "number": "27.5",
+      "translation": "When impurity has passed, the naming rite.",
+      "words": [
+        {
+          "deva": "आशौचव्यपगमे",
+          "gloss": "when impurity has passed"
+        },
+        {
+          "deva": "नामधेयम्",
+          "gloss": "the naming rite"
+        },
+        {
+          "deva": "२७.५",
+          "gloss": "27.5"
+        }
+      ]
+    },
+    {
+      "number": "27.6",
+      "translation": "An auspicious [name] for a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "मङ्गल्यं",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "ब्राहमणस्य",
+          "gloss": "of a brāhmaṇa (irregular spelling; uncertain)"
+        },
+        {
+          "deva": "२७.६",
+          "gloss": "27.6"
+        }
+      ]
+    },
+    {
+      "number": "27.7",
+      "translation": "A powerful [name] for a kṣatriya.",
+      "words": [
+        {
+          "deva": "बलवत्",
+          "gloss": "powerful"
+        },
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "२७.७",
+          "gloss": "27.7"
+        }
+      ]
+    },
+    {
+      "number": "27.8",
+      "translation": "A wealth-associated [name] for a vaiśya.",
+      "words": [
+        {
+          "deva": "धनोपेतं",
+          "gloss": "associated with wealth"
+        },
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "of a vaiśya"
+        },
+        {
+          "deva": "२७.८",
+          "gloss": "27.8"
+        }
+      ]
+    },
+    {
+      "number": "27.9",
+      "translation": "A despised [name] for a śūdra.",
+      "words": [
+        {
+          "deva": "जुगुप्सितं",
+          "gloss": "despised"
+        },
+        {
+          "deva": "शूद्रस्य",
+          "gloss": "of a śūdra"
+        },
+        {
+          "deva": "२७.९",
+          "gloss": "27.9"
+        }
+      ]
+    },
+    {
+      "number": "27.10",
+      "translation": "In the fourth month, the showing [of the child] to the sun.",
+      "words": [
+        {
+          "deva": "चतुर्थे",
+          "gloss": "in the fourth"
+        },
+        {
+          "deva": "मास्य्",
+          "gloss": "month"
+        },
+        {
+          "deva": "आदित्यदर्शनम्",
+          "gloss": "showing to the sun (Āditya)"
+        },
+        {
+          "deva": "२७.१०",
+          "gloss": "27.10"
+        }
+      ]
+    },
+    {
+      "number": "27.11",
+      "translation": "In the sixth [month], the annaprāśana rite.",
+      "words": [
+        {
+          "deva": "षष्ठे",
+          "gloss": "in the sixth"
+        },
+        {
+          "deva": "ऽन्नप्राशनम्",
+          "gloss": "the annaprāśana (feeding of solid food)"
+        },
+        {
+          "deva": "२७.११",
+          "gloss": "27.11"
+        }
+      ]
+    },
+    {
+      "number": "27.12",
+      "translation": "In the third year, the cūḍākaraṇa rite.",
+      "words": [
+        {
+          "deva": "तृतीये",
+          "gloss": "in the third"
+        },
+        {
+          "deva": "ऽब्दे",
+          "gloss": "year"
+        },
+        {
+          "deva": "चूडाकरणम्",
+          "gloss": "the cūḍākaraṇa (tonsure) rite"
+        },
+        {
+          "deva": "२७.१२",
+          "gloss": "27.12"
+        }
+      ]
+    },
+    {
+      "number": "27.13",
+      "translation": "These very rites [are performed] for women without mantras.",
+      "words": [
+        {
+          "deva": "एता",
+          "gloss": "these"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very"
+        },
+        {
+          "deva": "क्रियाः",
+          "gloss": "rites"
+        },
+        {
+          "deva": "स्त्रीणाम्",
+          "gloss": "of women"
+        },
+        {
+          "deva": "अमन्त्रकाः",
+          "gloss": "without mantras"
+        },
+        {
+          "deva": "२७.१३",
+          "gloss": "27.13"
+        }
+      ]
+    },
+    {
+      "number": "27.14",
+      "translation": "For them, marriage is with mantras.",
+      "words": [
+        {
+          "deva": "तासां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "समन्त्रको",
+          "gloss": "with mantras"
+        },
+        {
+          "deva": "विवाहः",
+          "gloss": "marriage"
+        },
+        {
+          "deva": "२७.१४",
+          "gloss": "27.14"
+        }
+      ]
+    },
+    {
+      "number": "27.15",
+      "translation": "In the eighth year from conception, the upanayana of a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "गर्भाष्टमे",
+          "gloss": "in the eighth from conception"
+        },
+        {
+          "deva": "ऽब्दे",
+          "gloss": "year"
+        },
+        {
+          "deva": "ब्राह्मणस्योपनयनम्",
+          "gloss": "the upanayana of a brāhmaṇa"
+        },
+        {
+          "deva": "२७.१५",
+          "gloss": "27.15"
+        }
+      ]
+    },
+    {
+      "number": "27.16",
+      "translation": "In the eleventh year from conception, [the upanayana] of a kṣatriya.",
+      "words": [
+        {
+          "deva": "गर्भैकादशे",
+          "gloss": "in the eleventh from conception"
+        },
+        {
+          "deva": "राज्ञः",
+          "gloss": "of a king (kṣatriya)"
+        },
+        {
+          "deva": "२७.१६",
+          "gloss": "27.16"
+        }
+      ]
+    },
+    {
+      "number": "27.17",
+      "translation": "In the twelfth year from conception, [the upanayana] of a vaiśya.",
+      "words": [
+        {
+          "deva": "गर्भद्वादशे",
+          "gloss": "in the twelfth from conception"
+        },
+        {
+          "deva": "विशः",
+          "gloss": "of a vaiśya (viś)"
+        },
+        {
+          "deva": "२७.१७",
+          "gloss": "27.17"
+        }
+      ]
+    },
+    {
+      "number": "27.18",
+      "translation": "Their muñja-grass girdles are made of muñja, jyā, and balbaja.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "मुञ्जज्याबल्बजमय्यो",
+          "gloss": "made of muñja, jyā, and balbaja"
+        },
+        {
+          "deva": "मौञ्ज्यः",
+          "gloss": "the muñja-grass girdles"
+        },
+        {
+          "deva": "२७.१८",
+          "gloss": "27.18"
+        }
+      ]
+    },
+    {
+      "number": "27.19",
+      "translation": "The sacred threads and garments are made of cotton, śaṇa, and wool.",
+      "words": [
+        {
+          "deva": "कार्पासशाणाविकान्य्",
+          "gloss": "made of cotton, śaṇa, and wool"
+        },
+        {
+          "deva": "उपवीतानि",
+          "gloss": "sacred threads"
+        },
+        {
+          "deva": "वासांसि",
+          "gloss": "garments"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२७.१९",
+          "gloss": "27.19"
+        }
+      ]
+    },
+    {
+      "number": "27.20",
+      "translation": "The hides are of deer, tiger, and goat.",
+      "words": [
+        {
+          "deva": "मार्गवैयाघ्रबास्तानि",
+          "gloss": "of deer, tiger, and goat"
+        },
+        {
+          "deva": "चर्माणि",
+          "gloss": "hides"
+        },
+        {
+          "deva": "२७.२०",
+          "gloss": "27.20"
+        }
+      ]
+    },
+    {
+      "number": "27.21",
+      "translation": "The staves are of palāśa, khadira, and udumbara wood.",
+      "words": [
+        {
+          "deva": "पालाशखादिरौदुम्बरा",
+          "gloss": "of palāśa, khadira, and udumbara"
+        },
+        {
+          "deva": "दण्डाः",
+          "gloss": "staves"
+        },
+        {
+          "deva": "२७.२१",
+          "gloss": "27.21"
+        }
+      ]
+    },
+    {
+      "number": "27.22",
+      "translation": "Equal in measure to the hair-end, forehead, and nose [respectively].",
+      "words": [
+        {
+          "deva": "केशान्तललाटनासादेशतुल्याः",
+          "gloss": "equal to the measure of the hair-end, forehead, and nose"
+        },
+        {
+          "deva": "२७.२२",
+          "gloss": "27.22"
+        }
+      ]
+    },
+    {
+      "number": "27.23",
+      "translation": "Or all of them alike.",
+      "words": [
+        {
+          "deva": "सर्व",
+          "gloss": "all"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "२७.२३",
+          "gloss": "27.23"
+        }
+      ]
+    },
+    {
+      "number": "27.24",
+      "translation": "And they should be straight and with bark.",
+      "words": [
+        {
+          "deva": "अकुटिलाः",
+          "gloss": "not crooked (straight)"
+        },
+        {
+          "deva": "सत्वचश्",
+          "gloss": "with bark"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "२७.२४",
+          "gloss": "27.24"
+        }
+      ]
+    },
+    {
+      "number": "27.25",
+      "translation": "The practice of begging alms [is performed] with 'bhavat' at the beginning, with 'bhavat' in the middle, and with 'bhavat' at the end.",
+      "words": [
+        {
+          "deva": "भवदाद्यं",
+          "gloss": "with 'bhavat' at the beginning"
+        },
+        {
+          "deva": "भवन्मध्यं",
+          "gloss": "with 'bhavat' in the middle"
+        },
+        {
+          "deva": "भवदन्तं",
+          "gloss": "with 'bhavat' at the end"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भैक्ष्यचरनम्",
+          "gloss": "the practice of begging alms"
+        },
+        {
+          "deva": "२७.२५",
+          "gloss": "27.25"
+        }
+      ]
+    },
+    {
+      "number": "27.26",
+      "translation": "The Sāvitrī [initiation] of a brāhmaṇa does not go beyond the sixteenth [year]; of a kṣatriya, beyond the twenty-second; of a vaiśya, beyond the twenty-fourth.",
+      "words": [
+        {
+          "deva": "आ",
+          "gloss": "up to"
+        },
+        {
+          "deva": "षोडशाद्",
+          "gloss": "the sixteenth"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "सावित्री",
+          "gloss": "the Sāvitrī [initiation]"
+        },
+        {
+          "deva": "नातिवर्तते",
+          "gloss": "does not go beyond"
+        },
+        {
+          "deva": "आ",
+          "gloss": "up to"
+        },
+        {
+          "deva": "द्वाविंशात्",
+          "gloss": "the twenty-second"
+        },
+        {
+          "deva": "क्षत्रबन्धोर्",
+          "gloss": "of a kṣatriya (kṣatrabandhu)"
+        },
+        {
+          "deva": "आ",
+          "gloss": "up to"
+        },
+        {
+          "deva": "चतुर्विंशतेर्",
+          "gloss": "the twenty-fourth"
+        },
+        {
+          "deva": "विशः",
+          "gloss": "of a vaiśya (viś)"
+        },
+        {
+          "deva": "२७.२६",
+          "gloss": "27.26"
+        }
+      ]
+    },
+    {
+      "number": "27.27",
+      "translation": "After that, all these three, if not initiated at the due time, fallen from the Sāvitrī, become vrātyas, censured by the noble.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "after that"
+        },
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "beyond"
+        },
+        {
+          "deva": "त्रयो",
+          "gloss": "three"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "also (api)"
+        },
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "यथाकालम्",
+          "gloss": "at the due time"
+        },
+        {
+          "deva": "असंस्कृताः",
+          "gloss": "uninitiated"
+        },
+        {
+          "deva": "सावित्रीपतिता",
+          "gloss": "fallen from the Sāvitrī"
+        },
+        {
+          "deva": "व्रात्या",
+          "gloss": "vrātyas"
+        },
+        {
+          "deva": "भवन्त्य्",
+          "gloss": "become"
+        },
+        {
+          "deva": "आर्यविगर्हिताः",
+          "gloss": "censured by the noble"
+        },
+        {
+          "deva": "२७.२७",
+          "gloss": "27.27"
+        }
+      ]
+    },
+    {
+      "number": "27.28",
+      "translation": "Whatever hide is prescribed for him, whatever thread, and whatever girdle; whatever staff, and whatever garment—that same is his also in [his] vows.",
+      "words": [
+        {
+          "deva": "यद्य्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "अस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "विहितं",
+          "gloss": "prescribed"
+        },
+        {
+          "deva": "चर्म",
+          "gloss": "hide"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "सूत्रं",
+          "gloss": "thread"
+        },
+        {
+          "deva": "या",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मेखला",
+          "gloss": "girdle"
+        },
+        {
+          "deva": "यो",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "दण्डो",
+          "gloss": "staff"
+        },
+        {
+          "deva": "यच्",
+          "gloss": "and whatever"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वसनं",
+          "gloss": "garment"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "same"
+        },
+        {
+          "deva": "अस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "व्रतेष्व्",
+          "gloss": "in vows"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "२७.२८",
+          "gloss": "27.28"
+        }
+      ]
+    },
+    {
+      "number": "27.29",
+      "translation": "Having thrown the worn-out girdle, hide, staff, sacred thread, and water vessel into water, he should take others with mantras.",
+      "words": [
+        {
+          "deva": "मेखलाम्",
+          "gloss": "the girdle"
+        },
+        {
+          "deva": "अजिनं",
+          "gloss": "the hide"
+        },
+        {
+          "deva": "दण्डम्",
+          "gloss": "the staff"
+        },
+        {
+          "deva": "उपवीतं",
+          "gloss": "the sacred thread"
+        },
+        {
+          "deva": "कमण्डलुम्",
+          "gloss": "the water vessel"
+        },
+        {
+          "deva": "अप्सु",
+          "gloss": "into water"
+        },
+        {
+          "deva": "प्रास्य",
+          "gloss": "having thrown"
+        },
+        {
+          "deva": "विनष्टानि",
+          "gloss": "worn out"
+        },
+        {
+          "deva": "गृह्णीतान्यानि",
+          "gloss": "he should take others"
+        },
+        {
+          "deva": "मन्त्रवत्",
+          "gloss": "with mantras"
+        },
+        {
+          "deva": "२७.२९",
+          "gloss": "27.29"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "27.6",
+      "reading": "ब्राहमणस्य",
+      "note": "Nonstandard spelling of ब्राह्मणस्य (brāhmaṇasya), with short a after h; the printed token is retained unchanged."
+    }
+  ]
+}

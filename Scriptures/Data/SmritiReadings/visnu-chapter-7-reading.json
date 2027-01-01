@@ -1,0 +1,433 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 7",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_7.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-007.txt",
+    "sha256": "b2d75278624ff772b9f4010a75a24abb207c5e2e07e6ac042478035294608789",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 7; direct mūla p/lg elements with IDs ViS_7.1–ViS_7.13 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "7.1",
+      "translation": "Next, a document is of three kinds.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "next/now (atha)"
+        },
+        {
+          "deva": "लेख्यं",
+          "gloss": "document/writing (lekhyam)"
+        },
+        {
+          "deva": "त्रिविधम्",
+          "gloss": "threefold/of three kinds (tri-vidham)"
+        },
+        {
+          "deva": "७.१",
+          "gloss": "7.1"
+        }
+      ]
+    },
+    {
+      "number": "7.2",
+      "translation": "Attested by the king, witnessed, and unwitnessed.",
+      "words": [
+        {
+          "deva": "राजसाक्षिकं",
+          "gloss": "attested by the king (rāja-sākṣikam)"
+        },
+        {
+          "deva": "ससाक्षिकम्",
+          "gloss": "with witnesses (sa-sākṣikam)"
+        },
+        {
+          "deva": "असाक्षिकं",
+          "gloss": "without witnesses (a-sākṣikam)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७.२",
+          "gloss": "7.2"
+        }
+      ]
+    },
+    {
+      "number": "7.3",
+      "translation": "One made in a royal court by a kāyastha appointed by it, marked with the hand-sign of its superintendent, is attested by the king.",
+      "words": [
+        {
+          "deva": "राजाधिकरणे",
+          "gloss": "in the royal court/tribunal (rāja-adhikaraṇe)"
+        },
+        {
+          "deva": "तन्नियुक्तकायस्थकृतं",
+          "gloss": "made by a kāyastha appointed by it (tad-niyukta-kāyastha-kṛtam)"
+        },
+        {
+          "deva": "तदध्यक्षकरचिह्नितं",
+          "gloss": "marked with the hand-sign of its superintendent (tad-adhyakṣa-kara-cihnitam)"
+        },
+        {
+          "deva": "राजसाक्षिकम्",
+          "gloss": "attested by the king (rāja-sākṣikam)"
+        },
+        {
+          "deva": "७.३",
+          "gloss": "7.3"
+        }
+      ]
+    },
+    {
+      "number": "7.4",
+      "translation": "Written anywhere by anyone whatsoever, and marked by the witnesses with their own hands, [it is] witnessed.",
+      "words": [
+        {
+          "deva": "यत्र",
+          "gloss": "where/wherein (yatra)"
+        },
+        {
+          "deva": "क्वचन",
+          "gloss": "anywhere (kva-cana)"
+        },
+        {
+          "deva": "येन",
+          "gloss": "by whom (yena)"
+        },
+        {
+          "deva": "केनचिल्",
+          "gloss": "by anyone whatsoever (kena-cit, printed -l before l)"
+        },
+        {
+          "deva": "लिखितं",
+          "gloss": "written"
+        },
+        {
+          "deva": "साक्षिभिः",
+          "gloss": "by witnesses (sākṣibhiḥ)"
+        },
+        {
+          "deva": "स्वहस्तचिह्नितं",
+          "gloss": "marked with their own hand (sva-hasta-cihnitam)"
+        },
+        {
+          "deva": "ससाक्षिकम्",
+          "gloss": "with witnesses (sa-sākṣikam)"
+        },
+        {
+          "deva": "७.४",
+          "gloss": "7.4"
+        }
+      ]
+    },
+    {
+      "number": "7.5",
+      "translation": "Written by one's own hand, [it is] unwitnessed.",
+      "words": [
+        {
+          "deva": "स्वहस्तलिखितम्",
+          "gloss": "written by one's own hand (sva-hasta-likhitam)"
+        },
+        {
+          "deva": "असाक्षिकम्",
+          "gloss": "unwitnessed (a-sākṣikam)"
+        },
+        {
+          "deva": "७.५",
+          "gloss": "7.5"
+        }
+      ]
+    },
+    {
+      "number": "7.6",
+      "translation": "That [document] executed by force is invalid.",
+      "words": [
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "बलात्",
+          "gloss": "by force (balāt)"
+        },
+        {
+          "deva": "कारितम्",
+          "gloss": "caused to be made (kāritam)"
+        },
+        {
+          "deva": "अप्रमाणम्",
+          "gloss": "invalid/not evidence (a-pramāṇam)"
+        },
+        {
+          "deva": "७.६",
+          "gloss": "7.6"
+        }
+      ]
+    },
+    {
+      "number": "7.7",
+      "translation": "All those made through fraud [are invalid].",
+      "words": [
+        {
+          "deva": "उपधिकृतानि",
+          "gloss": "made with deceit/fraud (upadhi-kṛtāni)"
+        },
+        {
+          "deva": "सर्वाण्य्",
+          "gloss": "all (sarvāṇi, printed sarvāṇy before e)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed/only (eva)"
+        },
+        {
+          "deva": "७.७",
+          "gloss": "7.7"
+        }
+      ]
+    },
+    {
+      "number": "7.8",
+      "translation": "Marked by a corrupt official and corrupt witnesses, even when witnessed, [it is invalid].",
+      "words": [
+        {
+          "deva": "दूषितकर्मदुष्टसाक्ष्यङ्कितं",
+          "gloss": "marked by a corrupt official and corrupt witness (dūṣita-karma-duṣṭa-sākṣya-aṅkitam) (uncertain)"
+        },
+        {
+          "deva": "ससाक्षिकम्",
+          "gloss": "with witnesses (sa-sākṣikam)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even/also (api)"
+        },
+        {
+          "deva": "७.८",
+          "gloss": "7.8"
+        }
+      ]
+    },
+    {
+      "number": "7.9",
+      "translation": "And [one] written by a writer of such a kind [is invalid].",
+      "words": [
+        {
+          "deva": "तादृग्विधेन",
+          "gloss": "of such a kind (tādṛg-vidhena)"
+        },
+        {
+          "deva": "लेखकेन",
+          "gloss": "by a writer/scribe (lekhakena)"
+        },
+        {
+          "deva": "लिखितं",
+          "gloss": "written"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७.९",
+          "gloss": "7.9"
+        }
+      ]
+    },
+    {
+      "number": "7.10",
+      "translation": "And [one] made by a woman, a child, a dependent, an intoxicated person, a madman, a frightened person, or a beaten person [is invalid].",
+      "words": [
+        {
+          "deva": "स्त्रीबालास्वतन्त्रमत्तोन्मत्तभीतताडितकृतं",
+          "gloss": "made by a woman, child, dependent, intoxicated, mad, frightened, or beaten person (fused compound)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७.१०",
+          "gloss": "7.10"
+        }
+      ]
+    },
+    {
+      "number": "7.11",
+      "translation": "Not contrary to local custom, with the marks of the persons concerned clear, and its letters in order not missing, [it is] valid.",
+      "words": [
+        {
+          "deva": "देशाचाराविरुद्धं",
+          "gloss": "not contrary to local custom (deśa-ācāra-aviruddham)"
+        },
+        {
+          "deva": "व्यक्ताधिकृतलक्षणम्",
+          "gloss": "with the marks of those concerned/authorized clear (vyakta-adhikṛta-lakṣaṇam)"
+        },
+        {
+          "deva": "अलुप्तप्रक्रमाक्षरं",
+          "gloss": "with its letters in order not lost/effaced (a-lupta-prakrama-akṣaram)"
+        },
+        {
+          "deva": "प्रमाणम्",
+          "gloss": "valid evidence (pramāṇam)"
+        },
+        {
+          "deva": "७.११",
+          "gloss": "7.11"
+        }
+      ]
+    },
+    {
+      "number": "7.12",
+      "translation": "A doubtful document one should establish by letters, by marks made by him, by the leaves themselves, and by reasoning, by [means] corresponding to those arguments.",
+      "words": [
+        {
+          "deva": "वर्णैश्",
+          "gloss": "by letters/syllables (varṇaiḥ, printed -ś before c)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तत्कृतैश्",
+          "gloss": "made by him/that [writer] (tat-kṛtaiḥ)"
+        },
+        {
+          "deva": "चिह्नैः",
+          "gloss": "by marks (cihnaiḥ)"
+        },
+        {
+          "deva": "पत्रैर्",
+          "gloss": "by leaves/material (patraiḥ, printed -r before e)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed/also (eva)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "युक्तिभिः",
+          "gloss": "by reasoning/arguments (yuktibhiḥ)"
+        },
+        {
+          "deva": "संदिग्धं",
+          "gloss": "doubtful (saṃdigdham)"
+        },
+        {
+          "deva": "साधयेल्",
+          "gloss": "one should establish (sādhayet, printed sādhayel before l)"
+        },
+        {
+          "deva": "लेख्यं",
+          "gloss": "document (lekhyam)"
+        },
+        {
+          "deva": "तद्युक्तिप्रतिरूपितैः",
+          "gloss": "by those corresponding to those arguments (tad-yukti-pratirūpitaiḥ) (uncertain)"
+        },
+        {
+          "deva": "७.१२",
+          "gloss": "7.12"
+        }
+      ]
+    },
+    {
+      "number": "7.13",
+      "translation": "When the debtor, or the creditor, or a witness, or the writer dies, then that document should be established by their own handwriting.",
+      "words": [
+        {
+          "deva": "यत्र+ऋणी",
+          "gloss": "when/where the debtor (printed fused यत्र+ऋणी = yatra + ṛṇī) (uncertain)"
+        },
+        {
+          "deva": "धनिको",
+          "gloss": "creditor (dhanikaḥ)"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or also (vā + api)"
+        },
+        {
+          "deva": "साक्षी",
+          "gloss": "witness (sākṣī)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "लेखको",
+          "gloss": "writer (lekhakaḥ)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also (api, with avagraha)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "म्रियते",
+          "gloss": "dies (mriyate)"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "then/there (tatra)"
+        },
+        {
+          "deva": "तल्लेख्यं",
+          "gloss": "that document (tad-lekhyam)"
+        },
+        {
+          "deva": "तत्स्वहस्तैः",
+          "gloss": "by their own hands/handwriting (tad-sva-hastaiḥ)"
+        },
+        {
+          "deva": "प्रसाधयेत्",
+          "gloss": "one should establish/prove (prasādhayet)"
+        },
+        {
+          "deva": "७.१३",
+          "gloss": "7.13"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "7.8",
+      "reading": "दूषितकर्मदुष्टसाक्ष्यङ्कितं",
+      "note": "dūṣita-karma may denote a corrupt official, agent, or act/transaction; the translation renders it as 'a corrupt official' in context with corrupt witnesses."
+    },
+    {
+      "unit": "7.12",
+      "reading": "तद्युक्तिप्रतिरूपितैः",
+      "note": "The compound tad-yukti-pratirūpitaiḥ is compressed; it is rendered as 'by [means] corresponding to those arguments,' but could also mean 'by [marks] imitating that reasoning.'"
+    },
+    {
+      "unit": "7.13",
+      "reading": "यत्र+ऋणी",
+      "note": "The pinned source prints a literal plus sign in यत्र+ऋणी, apparently marking an unresolved sandhi junction between yatra and ṛṇī; rendered as 'when the debtor.'"
+    }
+  ]
+}

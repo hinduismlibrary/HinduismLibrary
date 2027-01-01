@@ -1,0 +1,115 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 34",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_34.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-034.txt",
+    "sha256": "20611f365f9ff03495985fe1e7bfea4343ac03827d50224bc8d452f0e89d0b7b",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 34; direct mūla p/lg elements with IDs ViS_34.1–ViS_34.2 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "34.1",
+      "translation": "Approaching one's mother, one's daughter, and one's daughter-in-law — these are the atipātakas (heinous sins).",
+      "words": [
+        {
+          "deva": "मातृगमनं",
+          "gloss": "approaching one's mother sexually"
+        },
+        {
+          "deva": "दुहितृगमनं",
+          "gloss": "approaching one's daughter sexually"
+        },
+        {
+          "deva": "स्नुषागमनम्",
+          "gloss": "approaching one's daughter-in-law sexually"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "these are (iti)"
+        },
+        {
+          "deva": "अतिपातकानि",
+          "gloss": "atipātakas, heinous sins"
+        },
+        {
+          "deva": "३४.१",
+          "gloss": "34.1"
+        }
+      ]
+    },
+    {
+      "number": "34.2",
+      "translation": "But these atipātakins should enter the fire; for no other expiation whatever exists for them.",
+      "words": [
+        {
+          "deva": "अतिपातकिनस्",
+          "gloss": "the atipātakins (perpetrators of atipātaka)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "प्रविशेयुर्",
+          "gloss": "should enter"
+        },
+        {
+          "deva": "हुताशनम्",
+          "gloss": "the fire"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ह्य्",
+          "gloss": "for (hi)"
+        },
+        {
+          "deva": "अन्या",
+          "gloss": "other"
+        },
+        {
+          "deva": "निष्कृतिस्",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "for them"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "कथंचन",
+          "gloss": "in any way"
+        },
+        {
+          "deva": "३४.२",
+          "gloss": "34.2"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

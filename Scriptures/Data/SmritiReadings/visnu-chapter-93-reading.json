@@ -1,0 +1,585 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 93",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_93.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-093.txt",
+    "sha256": "acd7f8378f5446cd65a17846f457b9b2b9704bfa6db298cbdcf0175ace65740c",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 93; direct mūla p/lg elements with IDs ViS_93.1–ViS_93.14 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "93.1",
+      "translation": "What is given to a non-brāhmaṇa yields just its equal in the next world.",
+      "words": [
+        {
+          "deva": "अब्राह्मणे",
+          "gloss": "to a non-brāhmaṇa"
+        },
+        {
+          "deva": "दत्तं",
+          "gloss": "given"
+        },
+        {
+          "deva": "तत्समम्",
+          "gloss": "equal to that"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just/indeed"
+        },
+        {
+          "deva": "पारलौकिकम्",
+          "gloss": "otherworldly (reward)"
+        },
+        {
+          "deva": "९३.१",
+          "gloss": "93.1"
+        }
+      ]
+    },
+    {
+      "number": "93.2",
+      "translation": "Double for one who calls himself a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "द्विगुणं",
+          "gloss": "twofold"
+        },
+        {
+          "deva": "ब्राह्मणब्रुवे",
+          "gloss": "for one who calls himself a brāhmaṇa (a nominal brāhmaṇa)"
+        },
+        {
+          "deva": "९३.२",
+          "gloss": "93.2"
+        }
+      ]
+    },
+    {
+      "number": "93.3",
+      "translation": "A thousandfold for one who has studied.",
+      "words": [
+        {
+          "deva": "सहस्रगुणं",
+          "gloss": "a thousandfold"
+        },
+        {
+          "deva": "प्राधीते",
+          "gloss": "for one who has studied"
+        },
+        {
+          "deva": "९३.३",
+          "gloss": "93.3"
+        }
+      ]
+    },
+    {
+      "number": "93.4",
+      "translation": "Endless for one who has mastered the Veda.",
+      "words": [
+        {
+          "deva": "अनन्तं",
+          "gloss": "endless (infinite)"
+        },
+        {
+          "deva": "वेदपारगे",
+          "gloss": "for one who has reached the far shore of the Veda (a Veda-master)"
+        },
+        {
+          "deva": "९३.४",
+          "gloss": "93.4"
+        }
+      ]
+    },
+    {
+      "number": "93.5",
+      "translation": "But one's own family priest is a worthy recipient for oneself.",
+      "words": [
+        {
+          "deva": "पुरोहितस्",
+          "gloss": "family priest"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (तु, sandhied as त्व्)"
+        },
+        {
+          "deva": "आत्मन",
+          "gloss": "of oneself"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed/itself"
+        },
+        {
+          "deva": "पात्रम्",
+          "gloss": "worthy recipient (vessel)"
+        },
+        {
+          "deva": "९३.५",
+          "gloss": "93.5"
+        }
+      ]
+    },
+    {
+      "number": "93.6",
+      "translation": "And one's sister, daughter, and son-in-law.",
+      "words": [
+        {
+          "deva": "स्वसा",
+          "gloss": "sister"
+        },
+        {
+          "deva": "दुहितृजामातरश्",
+          "gloss": "daughter and son-in-law (uncertain; printed nominative plural compound)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९३.६",
+          "gloss": "93.6"
+        }
+      ]
+    },
+    {
+      "number": "93.7",
+      "translation": "A knower of dharma should not give even water to a twice-born who practices the cat-vow, nor to a sinful one who practices the crane-vow, nor to one who does not know the Veda.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वार्य्",
+          "gloss": "water (वारि, sandhied as वार्य्)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "प्रयच्छेत",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "बैडालव्रतिके",
+          "gloss": "to one practicing the cat-vow (baiḍāla-vrata)"
+        },
+        {
+          "deva": "द्विजे",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "न",
+          "gloss": "nor"
+        },
+        {
+          "deva": "बकव्रतिके",
+          "gloss": "to a crane-vow practitioner (baka-vrata)"
+        },
+        {
+          "deva": "पापे",
+          "gloss": "sinful"
+        },
+        {
+          "deva": "नावेदविदि",
+          "gloss": "to one not knowing the Veda (न + अवेदविदि)"
+        },
+        {
+          "deva": "धर्मवित्",
+          "gloss": "knower of dharma"
+        },
+        {
+          "deva": "९३.७",
+          "gloss": "93.7"
+        }
+      ]
+    },
+    {
+      "number": "93.8",
+      "translation": "One who bears the banner of dharma, always greedy, deceitful, and deceiving the world, is to be known as a cat-vowed one, harmful and plotting against all.",
+      "words": [
+        {
+          "deva": "धर्मध्वजी",
+          "gloss": "bearing the banner of dharma"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "लुब्धश्",
+          "gloss": "greedy"
+        },
+        {
+          "deva": "छाद्मिको",
+          "gloss": "deceitful"
+        },
+        {
+          "deva": "लोकदाम्भिकः",
+          "gloss": "deceiving the world"
+        },
+        {
+          "deva": "बैडालव्रतिको",
+          "gloss": "cat-vow practitioner"
+        },
+        {
+          "deva": "ज्ञेयो",
+          "gloss": "to be known"
+        },
+        {
+          "deva": "हिंस्रः",
+          "gloss": "harmful"
+        },
+        {
+          "deva": "सर्वाभिसंधकः",
+          "gloss": "plotting against all (an intriguer against everyone)"
+        },
+        {
+          "deva": "९३.८",
+          "gloss": "93.8"
+        }
+      ]
+    },
+    {
+      "number": "93.9",
+      "translation": "Downward-gazing, deceitful, intent on accomplishing his own ends, crafty, and falsely humble — such a twice-born is devoted to the crane-vow.",
+      "words": [
+        {
+          "deva": "अधोदृष्टिर्",
+          "gloss": "looking downward"
+        },
+        {
+          "deva": "नैकृतिकः",
+          "gloss": "deceitful"
+        },
+        {
+          "deva": "स्वार्थसाधनतत्परः",
+          "gloss": "intent on accomplishing his own ends"
+        },
+        {
+          "deva": "शठो",
+          "gloss": "crafty"
+        },
+        {
+          "deva": "मिथ्याविनीतश्",
+          "gloss": "falsely humble"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बकव्रतपरो",
+          "gloss": "devoted to the crane-vow"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "९३.९",
+          "gloss": "93.9"
+        }
+      ]
+    },
+    {
+      "number": "93.10",
+      "translation": "Those in the world who practice the crane-vow, and those who wear the guise of cats, fall into blinding darkness by that sinful deed.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "बकव्रतिनो",
+          "gloss": "crane-vow practitioners"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मार्जारलिङ्गिनः",
+          "gloss": "wearing the guise of cats"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "पतन्त्य्",
+          "gloss": "fall (पतन्ति, sandhied as पतन्त्य्)"
+        },
+        {
+          "deva": "अन्धतामिस्रे",
+          "gloss": "into blinding darkness (Andhatāmisra)"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "पापेन",
+          "gloss": "sinful"
+        },
+        {
+          "deva": "कर्मणा",
+          "gloss": "deed"
+        },
+        {
+          "deva": "९३.१०",
+          "gloss": "93.10"
+        }
+      ]
+    },
+    {
+      "number": "93.11",
+      "translation": "One should not, under the pretext of dharma, having done evil, undertake a vow, concealing evil by the vow while practicing deceit toward women and śūdras.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "धर्मस्यापदेशेन",
+          "gloss": "under the pretext of dharma (धर्मस्य + अपदेशेन)"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "evil"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "व्रतं",
+          "gloss": "vow"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "he should undertake/practice"
+        },
+        {
+          "deva": "व्रतेन",
+          "gloss": "by the vow"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "evil"
+        },
+        {
+          "deva": "प्रच्छाद्य",
+          "gloss": "having concealed"
+        },
+        {
+          "deva": "कुर्वन्",
+          "gloss": "practicing"
+        },
+        {
+          "deva": "स्त्रीशूद्रदम्भनम्",
+          "gloss": "deceit of women and śūdras"
+        },
+        {
+          "deva": "९३.११",
+          "gloss": "93.11"
+        }
+      ]
+    },
+    {
+      "number": "93.12",
+      "translation": "After death and here, such a brāhmaṇa is censured by the Brahmavādins, and the vow he practices under deceit goes to the rākṣasas.",
+      "words": [
+        {
+          "deva": "प्रेत्येह",
+          "gloss": "after death and here (प्रेत्य + इह)"
+        },
+        {
+          "deva": "चेदृशो",
+          "gloss": "and such (च + ईदृशो)"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "brāhmaṇa"
+        },
+        {
+          "deva": "गर्ह्यते",
+          "gloss": "is censured"
+        },
+        {
+          "deva": "ब्रह्मवादिभिः",
+          "gloss": "by the Brahmavādins (exponents of Brahman)"
+        },
+        {
+          "deva": "छद्मनाचरितं",
+          "gloss": "practiced under deceit"
+        },
+        {
+          "deva": "यच्",
+          "gloss": "and which"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "व्रतं",
+          "gloss": "vow"
+        },
+        {
+          "deva": "रक्षांसि",
+          "gloss": "to the rākṣasas"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "९३.१२",
+          "gloss": "93.12"
+        }
+      ]
+    },
+    {
+      "number": "93.13",
+      "translation": "Whoever, himself without the marks (of an ascetic), lives by assuming the garb of one who bears the marks — he takes away the guilt of the marked ones and is born in an animal womb.",
+      "words": [
+        {
+          "deva": "अलिङ्गी",
+          "gloss": "one without the marks (not a genuine ascetic)"
+        },
+        {
+          "deva": "लिङ्गिवेषेण",
+          "gloss": "by the garb of one bearing the marks"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "वृत्तिम्",
+          "gloss": "livelihood"
+        },
+        {
+          "deva": "उपजीवति",
+          "gloss": "lives by"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "लिङ्गिनां",
+          "gloss": "of the marked ones (ascetics)"
+        },
+        {
+          "deva": "हरत्य्",
+          "gloss": "takes away (हरति, sandhied as हरत्य्)"
+        },
+        {
+          "deva": "एनस्",
+          "gloss": "guilt"
+        },
+        {
+          "deva": "तिर्यग्योनौ",
+          "gloss": "in an animal womb"
+        },
+        {
+          "deva": "प्रजायते",
+          "gloss": "is born"
+        },
+        {
+          "deva": "९३.१३",
+          "gloss": "93.13"
+        }
+      ]
+    },
+    {
+      "number": "93.14",
+      "translation": "One should not give a gift for fame, nor from fear, nor to a benefactor, nor to those whose conduct is dancing and singing — it is settled that (it is) for the sake of dharma.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दानं",
+          "gloss": "gift"
+        },
+        {
+          "deva": "यशसे",
+          "gloss": "for fame"
+        },
+        {
+          "deva": "दद्यान्",
+          "gloss": "he should give (दद्यात्, sandhied as दद्यान् before न)"
+        },
+        {
+          "deva": "न",
+          "gloss": "nor"
+        },
+        {
+          "deva": "भयान्",
+          "gloss": "from fear (भयात्, sandhied as भयान् before न)"
+        },
+        {
+          "deva": "नोपकारिणे",
+          "gloss": "nor to a benefactor (न + उपकारिणे)"
+        },
+        {
+          "deva": "न",
+          "gloss": "nor"
+        },
+        {
+          "deva": "नृत्यगीतशीलेभ्यो",
+          "gloss": "to those whose conduct is dancing and singing"
+        },
+        {
+          "deva": "धर्मार्थम्",
+          "gloss": "for the sake of dharma"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "निश्चितम्",
+          "gloss": "it is settled/determined"
+        },
+        {
+          "deva": "९३.१४",
+          "gloss": "93.14"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "93.6",
+      "reading": "दुहितृजामातरश्",
+      "note": "Compact nominative-plural compound; understood as '(one's) daughter and son-in-law' (a dvandva of recipients), though the plural form is irregular in context."
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 52",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_52.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-052.txt",
+    "sha256": "e4e56571b85ffde02fe5e9fc554c8b7f779b2783a1ae9a955025f8d4d44727ea",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 52; direct mūla p/lg elements with IDs ViS_52.1–ViS_52.17 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "52.1",
+      "translation": "One who steals gold, declaring his deed to the king, should hand over the pestle.",
+      "words": [
+        {
+          "deva": "सुवर्णस्तेयकृद्",
+          "gloss": "one who steals gold"
+        },
+        {
+          "deva": "राज्ञे",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "कर्माचक्षाणो",
+          "gloss": "declaring his deed"
+        },
+        {
+          "deva": "मुसलम्",
+          "gloss": "pestle"
+        },
+        {
+          "deva": "अर्पयेत्",
+          "gloss": "should hand over"
+        },
+        {
+          "deva": "५२.१",
+          "gloss": "52.1"
+        }
+      ]
+    },
+    {
+      "number": "52.2",
+      "translation": "By being killed or by abandonment he becomes purified.",
+      "words": [
+        {
+          "deva": "वधात्",
+          "gloss": "by being killed"
+        },
+        {
+          "deva": "त्यागाद्",
+          "gloss": "by abandonment"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "प्रयतो",
+          "gloss": "purified"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "५२.२",
+          "gloss": "52.2"
+        }
+      ]
+    },
+    {
+      "number": "52.3",
+      "translation": "Or he should perform the Great Vow for twelve years.",
+      "words": [
+        {
+          "deva": "महाव्रतं",
+          "gloss": "the Great Vow (mahāvrata)"
+        },
+        {
+          "deva": "द्वादशाब्दानि",
+          "gloss": "for twelve years"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५२.३",
+          "gloss": "52.3"
+        }
+      ]
+    },
+    {
+      "number": "52.4",
+      "translation": "And one who misappropriates a deposit.",
+      "words": [
+        {
+          "deva": "निक्षेपापहारी",
+          "gloss": "one who misappropriates a deposit"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५२.४",
+          "gloss": "52.4"
+        }
+      ]
+    },
+    {
+      "number": "52.5",
+      "translation": "And one who steals grain or wealth [should perform] the kṛcchra penance for a year.",
+      "words": [
+        {
+          "deva": "धान्यधनापहारी",
+          "gloss": "one who steals grain or wealth"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कृच्छ्रम्",
+          "gloss": "the kṛcchra penance"
+        },
+        {
+          "deva": "अब्दम्",
+          "gloss": "for a year"
+        },
+        {
+          "deva": "५२.५",
+          "gloss": "52.5"
+        }
+      ]
+    },
+    {
+      "number": "52.6",
+      "translation": "In the theft of human beings, women, wells, fields, or tanks, the cāndrāyaṇa [penance].",
+      "words": [
+        {
+          "deva": "मनुष्यस्त्रीकूपक्षेत्रवापीनाम्",
+          "gloss": "of human beings, women, wells, fields, and tanks"
+        },
+        {
+          "deva": "अपहारे",
+          "gloss": "in theft"
+        },
+        {
+          "deva": "चान्द्रायणम्",
+          "gloss": "the cāndrāyaṇa penance"
+        },
+        {
+          "deva": "५२.६",
+          "gloss": "52.6"
+        }
+      ]
+    },
+    {
+      "number": "52.7",
+      "translation": "For goods of little value, the sāṃtapana [penance].",
+      "words": [
+        {
+          "deva": "द्रव्याणाम्",
+          "gloss": "of goods"
+        },
+        {
+          "deva": "अल्पसाराणां",
+          "gloss": "of little worth"
+        },
+        {
+          "deva": "सांतपनम्",
+          "gloss": "the sāṃtapana penance"
+        },
+        {
+          "deva": "५२.७",
+          "gloss": "52.7"
+        }
+      ]
+    },
+    {
+      "number": "52.8",
+      "translation": "For chewable and edible foods, vehicles, beds, seats, flowers, roots, and fruits, the drinking of pañcagavya.",
+      "words": [
+        {
+          "deva": "भक्ष्यभोज्ययानशय्यासनपुष्पमूलफलानां",
+          "gloss": "of chewable and edible foods, vehicles, beds, seats, flowers, roots, and fruits"
+        },
+        {
+          "deva": "पञ्चगव्यपानम्",
+          "gloss": "drinking of pañcagavya (the five cow-products)"
+        },
+        {
+          "deva": "५२.८",
+          "gloss": "52.8"
+        }
+      ]
+    },
+    {
+      "number": "52.9",
+      "translation": "For grass, wood, trees, dry food, jaggery, cloth, hides, and meat, he should fast for three nights.",
+      "words": [
+        {
+          "deva": "तृणकाष्ठद्रुमशुष्कान्नगुडवस्त्रचर्मामिषाणां",
+          "gloss": "of grass, wood, trees, dry food, jaggery, cloth, hides, and meat"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५२.९",
+          "gloss": "52.9"
+        }
+      ]
+    },
+    {
+      "number": "52.10",
+      "translation": "For gems, pearls, coral, copper, silver, iron, and bronze, he should eat broken grains for twelve days.",
+      "words": [
+        {
+          "deva": "मणिमुक्ताप्रवालताम्ररजतायःकांस्यानां",
+          "gloss": "of gems, pearls, coral, copper, silver, iron, and bronze"
+        },
+        {
+          "deva": "द्वादशाहं",
+          "gloss": "for twelve days"
+        },
+        {
+          "deva": "कणान्",
+          "gloss": "broken grains"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "५२.१०",
+          "gloss": "52.10"
+        }
+      ]
+    },
+    {
+      "number": "52.11",
+      "translation": "In the theft of cotton, silk, wool, and the like, he should subsist on milk for three nights.",
+      "words": [
+        {
+          "deva": "कार्पासकीटजोर्णाद्यपहरणे",
+          "gloss": "in the theft of cotton, silk (kīṭaja), wool, and the like"
+        },
+        {
+          "deva": "त्रिरात्रं",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "with milk"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should subsist"
+        },
+        {
+          "deva": "५२.११",
+          "gloss": "52.11"
+        }
+      ]
+    },
+    {
+      "number": "52.12",
+      "translation": "In the theft of two-hoofed and one-hoofed animals, he should fast for two nights.",
+      "words": [
+        {
+          "deva": "द्विशफैकशफापहरणे",
+          "gloss": "in the theft of two-hoofed and one-hoofed animals"
+        },
+        {
+          "deva": "द्विरात्रम्",
+          "gloss": "for two nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५२.१२",
+          "gloss": "52.12"
+        }
+      ]
+    },
+    {
+      "number": "52.13",
+      "translation": "In the theft of birds, perfumes, herbs, ropes, and bamboo, he should fast for a day.",
+      "words": [
+        {
+          "deva": "पक्षिगन्धौषधिरज्जुवैदलानाम्",
+          "gloss": "of birds, perfumes, herbs, ropes, and bamboo"
+        },
+        {
+          "deva": "अपहरणे",
+          "gloss": "in theft"
+        },
+        {
+          "deva": "दिनम्",
+          "gloss": "for a day"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५२.१३",
+          "gloss": "52.13"
+        }
+      ]
+    },
+    {
+      "number": "52.14",
+      "translation": "Having first restored the stolen property to its owner, even by some expedient, he should then perform penance for the removal of his stain.",
+      "words": [
+        {
+          "deva": "दत्त्वैवापहृतं",
+          "gloss": "having first given back the stolen"
+        },
+        {
+          "deva": "द्रव्यं",
+          "gloss": "property"
+        },
+        {
+          "deva": "धनिकस्याप्य्",
+          "gloss": "even to the owner"
+        },
+        {
+          "deva": "उपायतः",
+          "gloss": "by some expedient"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "penance"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "कल्मषस्यापनुत्तये",
+          "gloss": "for the removal of the stain"
+        },
+        {
+          "deva": "५२.१४",
+          "gloss": "52.14"
+        }
+      ]
+    },
+    {
+      "number": "52.15",
+      "translation": "Whatever an unrestrained man takes from others, he is deprived of that very thing wherever he is born.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatsoever"
+        },
+        {
+          "deva": "परेभ्यस्",
+          "gloss": "from others"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "आदद्यात्",
+          "gloss": "might take"
+        },
+        {
+          "deva": "पुरुषस्",
+          "gloss": "a man"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "निरङ्कुशः",
+          "gloss": "unrestrained"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that very [thing]"
+        },
+        {
+          "deva": "विहीनः",
+          "gloss": "deprived"
+        },
+        {
+          "deva": "स्याद्",
+          "gloss": "he would be"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "wherever"
+        },
+        {
+          "deva": "यत्राभिजायते",
+          "gloss": "he is born (again)"
+        },
+        {
+          "deva": "५२.१५",
+          "gloss": "52.15"
+        }
+      ]
+    },
+    {
+      "number": "52.16",
+      "translation": "Since life, dharma, and kāma rest upon wealth, therefore one should by every effort avoid injury to wealth.",
+      "words": [
+        {
+          "deva": "जीवितं",
+          "gloss": "life"
+        },
+        {
+          "deva": "धर्मकामौ",
+          "gloss": "dharma and kāma"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धने",
+          "gloss": "on wealth"
+        },
+        {
+          "deva": "यस्मात्",
+          "gloss": "since"
+        },
+        {
+          "deva": "प्रतिष्ठितौ",
+          "gloss": "are founded"
+        },
+        {
+          "deva": "तस्मात्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "सर्वप्रयत्नेन",
+          "gloss": "by every effort"
+        },
+        {
+          "deva": "धनहिंसां",
+          "gloss": "injury to wealth"
+        },
+        {
+          "deva": "विवर्जयेत्",
+          "gloss": "one should avoid"
+        },
+        {
+          "deva": "५२.१६",
+          "gloss": "52.16"
+        }
+      ]
+    },
+    {
+      "number": "52.17",
+      "translation": "He who is devoted to harming living beings, and likewise he who is devoted to harming wealth, obtains great suffering; the one devoted to harming wealth [suffers] in both [worlds] (uncertain).",
+      "words": [
+        {
+          "deva": "प्राणिहिंसापरो",
+          "gloss": "devoted to harming living beings"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "धनहिंसापरस्",
+          "gloss": "devoted to harming wealth"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "महद्",
+          "gloss": "great"
+        },
+        {
+          "deva": "दुःखम्",
+          "gloss": "suffering"
+        },
+        {
+          "deva": "अवाप्नोति",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "धनहिंसापरस्",
+          "gloss": "devoted to harming wealth"
+        },
+        {
+          "deva": "तयोः",
+          "gloss": "of/in the two (uncertain)"
+        },
+        {
+          "deva": "५२.१७",
+          "gloss": "52.17"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "52.17",
+      "reading": "तयोः",
+      "note": "The referent of तयोः (dual genitive/locative) is unclear—possibly the two offenders, the two kinds of harm, or the two worlds; rendered provisionally as 'in both [worlds]'."
+    }
+  ]
+}

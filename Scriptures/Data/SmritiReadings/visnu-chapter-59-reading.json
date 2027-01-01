@@ -1,0 +1,879 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 59",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_59.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-059.txt",
+    "sha256": "24c69135e35db34b24a49c2a7ade73e4a50cdbd3050657763f7e409f0572a850",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 59; direct mūla p/lg elements with IDs ViS_59.1–ViS_59.29 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "59.1",
+      "translation": "The householder should perform the pākayajñas on the marriage fire.",
+      "words": [
+        {
+          "deva": "गृहाश्रमी",
+          "gloss": "householder"
+        },
+        {
+          "deva": "वैवाहिकाग्नौ",
+          "gloss": "on the marriage fire"
+        },
+        {
+          "deva": "पाकयज्ञान्",
+          "gloss": "the pākayajñas"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५९.१",
+          "gloss": "59.1"
+        }
+      ]
+    },
+    {
+      "number": "59.2",
+      "translation": "And the agnihotra in the evening and in the morning.",
+      "words": [
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "प्रातश्",
+          "gloss": "in the morning"
+        },
+        {
+          "deva": "चाग्निहोत्रं",
+          "gloss": "and the agnihotra (fused: ca + agnihotram)"
+        },
+        {
+          "deva": "५९.२",
+          "gloss": "59.2"
+        }
+      ]
+    },
+    {
+      "number": "59.3",
+      "translation": "He should offer oblations to the deities.",
+      "words": [
+        {
+          "deva": "देवताभ्यो",
+          "gloss": "to the deities"
+        },
+        {
+          "deva": "जुहुयात्",
+          "gloss": "he should offer oblations"
+        },
+        {
+          "deva": "५९.३",
+          "gloss": "59.3"
+        }
+      ]
+    },
+    {
+      "number": "59.4",
+      "translation": "At the conjunction and separation of the moon and the sun, he should sacrifice with the darśa and pūrṇamāsa [rites].",
+      "words": [
+        {
+          "deva": "चन्द्रार्कसंनिकर्षविप्रकर्षयोर्",
+          "gloss": "at the conjunction and separation of the moon and the sun"
+        },
+        {
+          "deva": "दर्शपूर्णमासाभ्यां",
+          "gloss": "with the darśa and pūrṇamāsa [sacrifices]"
+        },
+        {
+          "deva": "यजेत",
+          "gloss": "he should sacrifice"
+        },
+        {
+          "deva": "५९.४",
+          "gloss": "59.4"
+        }
+      ]
+    },
+    {
+      "number": "59.5",
+      "translation": "The pratyayana rite with an animal.",
+      "words": [
+        {
+          "deva": "प्रत्ययनं",
+          "gloss": "the pratyayana rite"
+        },
+        {
+          "deva": "पशुना",
+          "gloss": "with an animal"
+        },
+        {
+          "deva": "५९.५",
+          "gloss": "59.5"
+        }
+      ]
+    },
+    {
+      "number": "59.6",
+      "translation": "And in autumn and summer with the āgrayaṇa [offering].",
+      "words": [
+        {
+          "deva": "शरद्ग्रीष्मयोश्",
+          "gloss": "in autumn and summer"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "आग्रयणेन",
+          "gloss": "with the āgrayaṇa [offering]"
+        },
+        {
+          "deva": "५९.६",
+          "gloss": "59.6"
+        }
+      ]
+    },
+    {
+      "number": "59.7",
+      "translation": "Or at the ripening of rice and barley.",
+      "words": [
+        {
+          "deva": "व्रीहियवयोर्",
+          "gloss": "of rice and barley"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पाके",
+          "gloss": "at the ripening/cooking"
+        },
+        {
+          "deva": "५९.७",
+          "gloss": "59.7"
+        }
+      ]
+    },
+    {
+      "number": "59.8",
+      "translation": "One whose food is more than three years' [supply].",
+      "words": [
+        {
+          "deva": "त्रैवार्षिकाभ्यधिकान्",
+          "gloss": "more than three years' (uncertain)"
+        },
+        {
+          "deva": "नः",
+          "gloss": "food (uncertain; printed नः for -अन्नः)"
+        },
+        {
+          "deva": "५९.८",
+          "gloss": "59.8"
+        }
+      ]
+    },
+    {
+      "number": "59.9",
+      "translation": "Every year with Soma.",
+      "words": [
+        {
+          "deva": "प्रत्यब्दं",
+          "gloss": "every year"
+        },
+        {
+          "deva": "सोमेन",
+          "gloss": "with Soma"
+        },
+        {
+          "deva": "५९.९",
+          "gloss": "59.9"
+        }
+      ]
+    },
+    {
+      "number": "59.10",
+      "translation": "In the absence of wealth, with the Vaiśvānarī iṣṭi.",
+      "words": [
+        {
+          "deva": "वित्ताभावे",
+          "gloss": "in the absence of wealth"
+        },
+        {
+          "deva": "इष्ट्या",
+          "gloss": "with the iṣṭi offering"
+        },
+        {
+          "deva": "वैश्वानर्या",
+          "gloss": "Vaiśvānarī"
+        },
+        {
+          "deva": "५९.१०",
+          "gloss": "59.10"
+        }
+      ]
+    },
+    {
+      "number": "59.11",
+      "translation": "He should give away the entire wealth obtained by begging for a sacrifice.",
+      "words": [
+        {
+          "deva": "यज्ञार्थं",
+          "gloss": "for the sake of sacrifice"
+        },
+        {
+          "deva": "भिक्षितम्",
+          "gloss": "begged"
+        },
+        {
+          "deva": "अवाप्तम्",
+          "gloss": "obtained"
+        },
+        {
+          "deva": "अर्थं",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "सकलम्",
+          "gloss": "entire"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "वितरेत्",
+          "gloss": "he should distribute"
+        },
+        {
+          "deva": "५९.११",
+          "gloss": "59.11"
+        }
+      ]
+    },
+    {
+      "number": "59.12",
+      "translation": "In the evening and in the morning he should offer the Vaiśvadeva oblation.",
+      "words": [
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "प्रातर्",
+          "gloss": "in the morning"
+        },
+        {
+          "deva": "वैश्वदेवं",
+          "gloss": "the Vaiśvadeva [offering]"
+        },
+        {
+          "deva": "जुहुयात्",
+          "gloss": "he should offer oblations"
+        },
+        {
+          "deva": "५९.१२",
+          "gloss": "59.12"
+        }
+      ]
+    },
+    {
+      "number": "59.13",
+      "translation": "And he should give alms to a mendicant.",
+      "words": [
+        {
+          "deva": "भिक्षां",
+          "gloss": "alms"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भिक्षवे",
+          "gloss": "to a mendicant"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५९.१३",
+          "gloss": "59.13"
+        }
+      ]
+    },
+    {
+      "number": "59.14",
+      "translation": "By giving alms with honor he obtains the fruit of a cow-gift.",
+      "words": [
+        {
+          "deva": "अर्चितभिक्षादानेन",
+          "gloss": "by giving alms with honor"
+        },
+        {
+          "deva": "गोदानफलम्",
+          "gloss": "the fruit of a cow-gift"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "५९.१४",
+          "gloss": "59.14"
+        }
+      ]
+    },
+    {
+      "number": "59.15",
+      "translation": "In the absence of a mendicant, he should give a morsel to the cows.",
+      "words": [
+        {
+          "deva": "भिक्ष्वभावे",
+          "gloss": "in the absence of a mendicant"
+        },
+        {
+          "deva": "ग्रासमात्रं",
+          "gloss": "a morsel only"
+        },
+        {
+          "deva": "गवां",
+          "gloss": "to cows"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५९.१५",
+          "gloss": "59.15"
+        }
+      ]
+    },
+    {
+      "number": "59.16",
+      "translation": "Or he should throw it into the fire.",
+      "words": [
+        {
+          "deva": "वह्नौ",
+          "gloss": "into the fire"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "प्रक्षिपेत्",
+          "gloss": "he should throw"
+        },
+        {
+          "deva": "५९.१६",
+          "gloss": "59.16"
+        }
+      ]
+    },
+    {
+      "number": "59.17",
+      "translation": "Even when he has eaten, while food remains, he should not refuse a mendicant.",
+      "words": [
+        {
+          "deva": "भुक्ते",
+          "gloss": "when eaten"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "even"
+        },
+        {
+          "deva": "अन्ने",
+          "gloss": "food"
+        },
+        {
+          "deva": "विद्यमाने",
+          "gloss": "remaining"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भिक्षुकं",
+          "gloss": "a mendicant"
+        },
+        {
+          "deva": "प्रत्याचक्षीत",
+          "gloss": "he should refuse"
+        },
+        {
+          "deva": "५९.१७",
+          "gloss": "59.17"
+        }
+      ]
+    },
+    {
+      "number": "59.18",
+      "translation": "The pounding vessel, grinding stone, hearth, water pot, and utensil—these five are the slaughter-houses of the householder.",
+      "words": [
+        {
+          "deva": "कण्डनी",
+          "gloss": "pounding vessel"
+        },
+        {
+          "deva": "पेषणी",
+          "gloss": "grinding stone"
+        },
+        {
+          "deva": "चुल्ली",
+          "gloss": "hearth"
+        },
+        {
+          "deva": "उदकुम्भ",
+          "gloss": "water pot"
+        },
+        {
+          "deva": "उपस्कर",
+          "gloss": "utensil"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "सूना",
+          "gloss": "slaughter-houses"
+        },
+        {
+          "deva": "गृहस्थस्य",
+          "gloss": "of the householder"
+        },
+        {
+          "deva": "५९.१८",
+          "gloss": "59.18"
+        }
+      ]
+    },
+    {
+      "number": "59.19",
+      "translation": "And to expiate those, he should perform the Brahma, Deva, Bhūta, Pitṛ, and Nara sacrifices.",
+      "words": [
+        {
+          "deva": "तन्निष्कृत्यर्थं",
+          "gloss": "for expiation of those"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ब्रह्मदेवभूतपितृनरयज्ञान्",
+          "gloss": "the Brahma, Deva, Bhūta, Pitṛ, and Nara sacrifices"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५९.१९",
+          "gloss": "59.19"
+        }
+      ]
+    },
+    {
+      "number": "59.20",
+      "translation": "Recitation of the Veda is the Brahma sacrifice.",
+      "words": [
+        {
+          "deva": "स्वाध्यायो",
+          "gloss": "recitation of the Veda"
+        },
+        {
+          "deva": "ब्रह्मयज्ञः",
+          "gloss": "the Brahma sacrifice"
+        },
+        {
+          "deva": "५९.२०",
+          "gloss": "59.20"
+        }
+      ]
+    },
+    {
+      "number": "59.21",
+      "translation": "Oblation is the Deva sacrifice.",
+      "words": [
+        {
+          "deva": "होमो",
+          "gloss": "oblation"
+        },
+        {
+          "deva": "दैवः",
+          "gloss": "the Deva sacrifice"
+        },
+        {
+          "deva": "५९.२१",
+          "gloss": "59.21"
+        }
+      ]
+    },
+    {
+      "number": "59.22",
+      "translation": "Libation to the ancestors is the Pitṛ sacrifice.",
+      "words": [
+        {
+          "deva": "पितृतर्पणं",
+          "gloss": "libation to the ancestors"
+        },
+        {
+          "deva": "पित्र्यः",
+          "gloss": "the Pitṛ sacrifice"
+        },
+        {
+          "deva": "५९.२२",
+          "gloss": "59.22"
+        }
+      ]
+    },
+    {
+      "number": "59.23",
+      "translation": "The bali offering is the Bhūta sacrifice.",
+      "words": [
+        {
+          "deva": "बलिर्",
+          "gloss": "bali offering"
+        },
+        {
+          "deva": "भौतः",
+          "gloss": "the Bhūta sacrifice"
+        },
+        {
+          "deva": "५९.२३",
+          "gloss": "59.23"
+        }
+      ]
+    },
+    {
+      "number": "59.24",
+      "translation": "And honoring guests is the Nara sacrifice.",
+      "words": [
+        {
+          "deva": "नृयज्ञश्",
+          "gloss": "the Nara sacrifice"
+        },
+        {
+          "deva": "चातिथिपूजनम्",
+          "gloss": "and honoring of guests (fused: ca + ātithipūjanam)"
+        },
+        {
+          "deva": "५९.२४",
+          "gloss": "59.24"
+        }
+      ]
+    },
+    {
+      "number": "59.25",
+      "translation": "Whoever does not offer a share to the five—deities, guests, servants, ancestors, and himself—does not live, even while breathing.",
+      "words": [
+        {
+          "deva": "देवतातिथिभृत्यानां",
+          "gloss": "of deities, guests, and servants"
+        },
+        {
+          "deva": "पितॄणाम्",
+          "gloss": "of the ancestors"
+        },
+        {
+          "deva": "आत्मनश्",
+          "gloss": "of himself"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "निर्वपति",
+          "gloss": "offers a share"
+        },
+        {
+          "deva": "पञ्चानाम्",
+          "gloss": "of the five"
+        },
+        {
+          "deva": "उच्छ्वसन्",
+          "gloss": "breathing"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "lives"
+        },
+        {
+          "deva": "५९.२५",
+          "gloss": "59.25"
+        }
+      ]
+    },
+    {
+      "number": "59.26",
+      "translation": "A brahmacārin, an ascetic, and a mendicant—these live from the householder state; therefore the householder should not despise these guests.",
+      "words": [
+        {
+          "deva": "ब्रह्मचारी",
+          "gloss": "brahmacārin"
+        },
+        {
+          "deva": "यतिर्",
+          "gloss": "ascetic"
+        },
+        {
+          "deva": "भिक्षुर्",
+          "gloss": "mendicant"
+        },
+        {
+          "deva": "जीवन्त्य्",
+          "gloss": "live"
+        },
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "गृहाश्रमात्",
+          "gloss": "from the householder state"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "अभ्यागतान्",
+          "gloss": "guests"
+        },
+        {
+          "deva": "एतान्",
+          "gloss": "these"
+        },
+        {
+          "deva": "गृहस्थो",
+          "gloss": "the householder"
+        },
+        {
+          "deva": "नावमानयेत्",
+          "gloss": "should not despise (fused: na + avamānayet)"
+        },
+        {
+          "deva": "५९.२६",
+          "gloss": "59.26"
+        }
+      ]
+    },
+    {
+      "number": "59.27",
+      "translation": "The householder alone sacrifices; the householder performs austerity; the householder gives; and therefore the householder is the best.",
+      "words": [
+        {
+          "deva": "गृहस्थ",
+          "gloss": "householder"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "यजते",
+          "gloss": "sacrifices"
+        },
+        {
+          "deva": "गृहस्थस्",
+          "gloss": "householder"
+        },
+        {
+          "deva": "तप्यते",
+          "gloss": "performs"
+        },
+        {
+          "deva": "तपः",
+          "gloss": "austerity"
+        },
+        {
+          "deva": "प्रददाति",
+          "gloss": "gives"
+        },
+        {
+          "deva": "गृहस्थश्",
+          "gloss": "householder"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तस्माच्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "छ्रेष्ठो",
+          "gloss": "best"
+        },
+        {
+          "deva": "गृहाश्रमी",
+          "gloss": "householder"
+        },
+        {
+          "deva": "५९.२७",
+          "gloss": "59.27"
+        }
+      ]
+    },
+    {
+      "number": "59.28",
+      "translation": "The sages, ancestors, gods, beings, and guests thus look to the householder for support; therefore the householder is the best.",
+      "words": [
+        {
+          "deva": "ऋषयः",
+          "gloss": "sages"
+        },
+        {
+          "deva": "पितरो",
+          "gloss": "ancestors"
+        },
+        {
+          "deva": "देवा",
+          "gloss": "gods"
+        },
+        {
+          "deva": "भूतान्य्",
+          "gloss": "beings"
+        },
+        {
+          "deva": "अतिथयस्",
+          "gloss": "guests"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "thus"
+        },
+        {
+          "deva": "आशासते",
+          "gloss": "look expectantly"
+        },
+        {
+          "deva": "कुडुम्बिभ्यस्",
+          "gloss": "from the householder"
+        },
+        {
+          "deva": "तस्माच्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "छ्रेष्ठो",
+          "gloss": "best"
+        },
+        {
+          "deva": "गृहाश्रमी",
+          "gloss": "householder"
+        },
+        {
+          "deva": "५९.२८",
+          "gloss": "59.28"
+        }
+      ]
+    },
+    {
+      "number": "59.29",
+      "translation": "Having performed the service of the three goals of life, constant giving of food, worship of the gods, honoring of brāhmaṇas, devotion to Vedic recitation, and libation to the ancestors, the householder goes to the station of Śakra.",
+      "words": [
+        {
+          "deva": "त्रिवर्गसेवां",
+          "gloss": "service of the three goals of life"
+        },
+        {
+          "deva": "सततान्नदानं",
+          "gloss": "constant giving of food"
+        },
+        {
+          "deva": "सुरार्चनं",
+          "gloss": "worship of the gods"
+        },
+        {
+          "deva": "ब्राह्मणपूजनं",
+          "gloss": "honoring of brāhmaṇas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्वाध्यायसेवां",
+          "gloss": "devotion to recitation"
+        },
+        {
+          "deva": "पितृतर्पणं",
+          "gloss": "libation to the ancestors"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "गृही",
+          "gloss": "householder"
+        },
+        {
+          "deva": "शक्रपदं",
+          "gloss": "station of Śakra"
+        },
+        {
+          "deva": "प्रयाति",
+          "gloss": "goes to"
+        },
+        {
+          "deva": "५९.२९",
+          "gloss": "59.29"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "59.8",
+      "reading": "त्रैवार्षिकाभ्यधिकान् नः",
+      "note": "The printed division appears to split the expected compound त्रैवार्षिकाभ्यधिकान्नः (traivārṣikābhyadhikānnaḥ), 'one whose food exceeds three years' (cf. Yājñavalkya 5.28); preserved and glossed provisionally."
+    }
+  ]
+}

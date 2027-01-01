@@ -1,0 +1,897 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 21",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_21.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-021.txt",
+    "sha256": "b362e915d75a4d965b796632b08456b384521c37bf5a9c95843da7e7a27d017d",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 21; direct mūla p/lg elements with IDs ViS_21.1–ViS_21.23 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "21.1",
+      "translation": "Then, when the impurity (aśauca) has passed, having bathed well, with hands and feet well washed, and having sipped water, he should feed exactly such brāhmaṇas, according to his ability, facing north and honored with sandalwood, garlands, garments, ornaments, and the like.",
+      "words": [
+        {
+          "deva": "अथाशौचव्यपगमे",
+          "gloss": "then, when the impurity (aśauca) has passed"
+        },
+        {
+          "deva": "सुस्नातः",
+          "gloss": "having bathed well"
+        },
+        {
+          "deva": "सुप्रक्षालितपाणिपादः",
+          "gloss": "with hands and feet well washed"
+        },
+        {
+          "deva": "स्वाचान्तस्",
+          "gloss": "having sipped water (ācamana)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "however (tu)"
+        },
+        {
+          "deva": "एवंविधान्",
+          "gloss": "of this kind / such"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just / indeed"
+        },
+        {
+          "deva": "ब्राह्मणान्",
+          "gloss": "brāhmaṇas (acc.)"
+        },
+        {
+          "deva": "यथाशक्ति",
+          "gloss": "according to his ability"
+        },
+        {
+          "deva": "उदङ्मुखान्",
+          "gloss": "facing north"
+        },
+        {
+          "deva": "गन्धमाल्यवस्त्रालंकारादिभिः",
+          "gloss": "with sandalwood, garlands, garments, ornaments, and the like"
+        },
+        {
+          "deva": "पूजितान्",
+          "gloss": "honored"
+        },
+        {
+          "deva": "भोजयेत्",
+          "gloss": "he should feed"
+        },
+        {
+          "deva": "२१.१",
+          "gloss": "21.1"
+        }
+      ]
+    },
+    {
+      "number": "21.2",
+      "translation": "In the ekoddiṣṭa rite he should adapt the mantras to the singular (ekavat).",
+      "words": [
+        {
+          "deva": "एकवन्मन्त्रान्",
+          "gloss": "mantras in the singular (ekavat)"
+        },
+        {
+          "deva": "ऊहेद्",
+          "gloss": "he should adapt (ūh)"
+        },
+        {
+          "deva": "एकोद्दिष्टे",
+          "gloss": "in the ekoddiṣṭa rite"
+        },
+        {
+          "deva": "२१.२",
+          "gloss": "21.2"
+        }
+      ]
+    },
+    {
+      "number": "21.3",
+      "translation": "In the presence of the remnants he should offer just one piṇḍa by his name and gotra.",
+      "words": [
+        {
+          "deva": "उच्छिष्टसंनिधाव्",
+          "gloss": "in the presence of the remnants (ucchiṣṭa)"
+        },
+        {
+          "deva": "एकम्",
+          "gloss": "one"
+        },
+        {
+          "deva": "एव",
+          "gloss": "only / just"
+        },
+        {
+          "deva": "तन्नामगोत्राभ्यां",
+          "gloss": "by his name and gotra"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa (rice ball)"
+        },
+        {
+          "deva": "निर्वपेत्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "२१.३",
+          "gloss": "21.3"
+        }
+      ]
+    },
+    {
+      "number": "21.4",
+      "translation": "When the brāhmaṇas have eaten and been honored with a dakṣiṇā, having given the akṣayya water by the deceased's name and gotra, he should make three kārṣūs, four fingers broad, with the same interval, dug to the same depth, and a vitasti long.",
+      "words": [
+        {
+          "deva": "भुक्तवत्सु",
+          "gloss": "when they have eaten"
+        },
+        {
+          "deva": "ब्राह्मणेषु",
+          "gloss": "the brāhmaṇas (loc.)"
+        },
+        {
+          "deva": "दक्षिणयाभिपूजितेषु",
+          "gloss": "honored with a dakṣiṇā"
+        },
+        {
+          "deva": "प्रेतनामगोत्राभ्यां",
+          "gloss": "by the deceased's name and gotra"
+        },
+        {
+          "deva": "दत्ताक्षय्योदकः",
+          "gloss": "having given the akṣayya water"
+        },
+        {
+          "deva": "चतुरङ्गुलपृथ्वीः",
+          "gloss": "four fingers broad"
+        },
+        {
+          "deva": "तावदन्तराः",
+          "gloss": "with the same interval"
+        },
+        {
+          "deva": "तावदधःखाताः",
+          "gloss": "dug to the same depth"
+        },
+        {
+          "deva": "वितस्त्यायताः",
+          "gloss": "a vitasti (span) long"
+        },
+        {
+          "deva": "तिस्रः",
+          "gloss": "three"
+        },
+        {
+          "deva": "कर्षूः",
+          "gloss": "kārṣūs (trenches)"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "२१.४",
+          "gloss": "21.4"
+        }
+      ]
+    },
+    {
+      "number": "21.5",
+      "translation": "And near the kārṣūs, having kindled the three fires and strewn around [them], he should offer three oblations in each one.",
+      "words": [
+        {
+          "deva": "कर्षूसमीपे",
+          "gloss": "near the kārṣūs"
+        },
+        {
+          "deva": "चाग्नित्रयम्",
+          "gloss": "and the three fires"
+        },
+        {
+          "deva": "उपसमाधाय",
+          "gloss": "having kindled"
+        },
+        {
+          "deva": "परिस्तीर्य",
+          "gloss": "having strewn around"
+        },
+        {
+          "deva": "तत्रैकैकस्मिन्",
+          "gloss": "in each one there"
+        },
+        {
+          "deva": "आहुतित्रयं",
+          "gloss": "three oblations"
+        },
+        {
+          "deva": "जुहुयात्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "२१.५",
+          "gloss": "21.5"
+        }
+      ]
+    },
+    {
+      "number": "21.6",
+      "translation": "To Soma, who has the fathers (Pitṛmat), svadhā, homage.",
+      "words": [
+        {
+          "deva": "सोमाय",
+          "gloss": "to Soma"
+        },
+        {
+          "deva": "पितृमते",
+          "gloss": "who has the fathers (Pitṛmat)"
+        },
+        {
+          "deva": "स्वधा",
+          "gloss": "svadhā"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        },
+        {
+          "deva": "२१.६",
+          "gloss": "21.6"
+        }
+      ]
+    },
+    {
+      "number": "21.7",
+      "translation": "To Agni Kavyavāhana, svadhā, homage.",
+      "words": [
+        {
+          "deva": "अग्नये",
+          "gloss": "to Agni"
+        },
+        {
+          "deva": "कव्यवाहनाय",
+          "gloss": "to Kavyavāhana (carrier of the ancestors' offerings)"
+        },
+        {
+          "deva": "स्वथा",
+          "gloss": "svadhā (uncertain)"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        },
+        {
+          "deva": "२१.७",
+          "gloss": "21.7"
+        }
+      ]
+    },
+    {
+      "number": "21.8",
+      "translation": "To Yama Aṅgirasa, svadhā, homage.",
+      "words": [
+        {
+          "deva": "यमायाङ्गिरसे",
+          "gloss": "to Yama Aṅgirasa"
+        },
+        {
+          "deva": "स्वधा",
+          "gloss": "svadhā"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        },
+        {
+          "deva": "२१.८",
+          "gloss": "21.8"
+        }
+      ]
+    },
+    {
+      "number": "21.9",
+      "translation": "And in the three places he should perform the offering of piṇḍas as before.",
+      "words": [
+        {
+          "deva": "स्थानत्रये",
+          "gloss": "in the three places"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्राग्वत्",
+          "gloss": "as before"
+        },
+        {
+          "deva": "पिण्डनिर्वपणं",
+          "gloss": "the offering of piṇḍas"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "२१.९",
+          "gloss": "21.9"
+        }
+      ]
+    },
+    {
+      "number": "21.10",
+      "translation": "Having filled the three kārṣūs with food, curds, ghee, honey, and meat, he should murmur, 'This is for that one.'",
+      "words": [
+        {
+          "deva": "अन्नदधिघृतमधुमांसैः",
+          "gloss": "with food, curds, ghee, honey, and meat"
+        },
+        {
+          "deva": "कर्षूत्रयं",
+          "gloss": "the three kārṣūs"
+        },
+        {
+          "deva": "पूरयित्वा",
+          "gloss": "having filled"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "त",
+          "gloss": "for that one (uncertain)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should murmur / recite"
+        },
+        {
+          "deva": "२१.१०",
+          "gloss": "21.10"
+        }
+      ]
+    },
+    {
+      "number": "21.11",
+      "translation": "Thus he should perform [this] every month on the day of death.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "मृताहे",
+          "gloss": "on the day of death"
+        },
+        {
+          "deva": "प्रतिमासं",
+          "gloss": "every month"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "२१.११",
+          "gloss": "21.11"
+        }
+      ]
+    },
+    {
+      "number": "21.12",
+      "translation": "At the end of the year he should feed brāhmaṇas, with the gods first, for the deceased, his father, his grandfather, and his great-grandfather.",
+      "words": [
+        {
+          "deva": "संवत्सरान्ते",
+          "gloss": "at the end of the year"
+        },
+        {
+          "deva": "प्रेताय",
+          "gloss": "for the deceased (preta)"
+        },
+        {
+          "deva": "तत्पित्रे",
+          "gloss": "for his father"
+        },
+        {
+          "deva": "तत्पितामहाय",
+          "gloss": "for his grandfather"
+        },
+        {
+          "deva": "तत्प्रपितामहाय",
+          "gloss": "for his great-grandfather"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ब्राह्मणान्",
+          "gloss": "brāhmaṇas (acc.)"
+        },
+        {
+          "deva": "देवपूर्वान्",
+          "gloss": "with the gods first (deva-pūrva)"
+        },
+        {
+          "deva": "भोजयेत्",
+          "gloss": "he should feed"
+        },
+        {
+          "deva": "२१.१२",
+          "gloss": "21.12"
+        }
+      ]
+    },
+    {
+      "number": "21.13",
+      "translation": "Here he should perform the fire-offering, invocation, and pādya.",
+      "words": [
+        {
+          "deva": "अत्राग्नौकरणम्",
+          "gloss": "here the agnaukaraṇa (fire-offering)"
+        },
+        {
+          "deva": "आवाहनं",
+          "gloss": "invocation"
+        },
+        {
+          "deva": "पाद्यं",
+          "gloss": "pādya (water for the feet)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "२१.१३",
+          "gloss": "21.13"
+        }
+      ]
+    },
+    {
+      "number": "21.14",
+      "translation": "With [the mantra] 'May the earth and the level (ground) join you,' he should apply [it] to the pādya vessel of the deceased and to the three pādya vessels of the fathers.",
+      "words": [
+        {
+          "deva": "संसृजतु",
+          "gloss": "may [it] join / mix"
+        },
+        {
+          "deva": "त्वा",
+          "gloss": "you"
+        },
+        {
+          "deva": "पृथिवी",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "समानी",
+          "gloss": "the level / common one"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रेतपाद्यपात्रे",
+          "gloss": "in the pādya vessel of the deceased"
+        },
+        {
+          "deva": "पितृपाद्यपात्रत्रये",
+          "gloss": "in the three pādya vessels of the fathers"
+        },
+        {
+          "deva": "योजयेत्",
+          "gloss": "he should apply / join"
+        },
+        {
+          "deva": "२१.१४",
+          "gloss": "21.14"
+        }
+      ]
+    },
+    {
+      "number": "21.15",
+      "translation": "In the presence of the remnants he should make four piṇḍas.",
+      "words": [
+        {
+          "deva": "उच्छिष्टसंनिधौ",
+          "gloss": "in the presence of the remnants"
+        },
+        {
+          "deva": "पिण्डचतुष्टयं",
+          "gloss": "four piṇḍas"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "२१.१५",
+          "gloss": "21.15"
+        }
+      ]
+    },
+    {
+      "number": "21.16",
+      "translation": "And having accompanied the brāhmaṇas, who have sipped water and been given dakṣiṇā, he should dismiss them.",
+      "words": [
+        {
+          "deva": "ब्राह्मणांश्",
+          "gloss": "brāhmaṇas (acc.)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्वाचान्तान्",
+          "gloss": "who have sipped water"
+        },
+        {
+          "deva": "दत्तदक्षिणांश्",
+          "gloss": "to whom dakṣiṇā has been given"
+        },
+        {
+          "deva": "चानुव्रज्य",
+          "gloss": "and having followed / accompanied"
+        },
+        {
+          "deva": "विसर्जयेत्",
+          "gloss": "he should dismiss"
+        },
+        {
+          "deva": "२१.१६",
+          "gloss": "21.16"
+        }
+      ]
+    },
+    {
+      "number": "21.17",
+      "translation": "Then he should place the deceased's piṇḍa into the three piṇḍas, as [he did] with the water of the pādya vessel.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "प्रेतपिण्डं",
+          "gloss": "the piṇḍa of the deceased"
+        },
+        {
+          "deva": "पाद्यपात्रोदकवत्",
+          "gloss": "like the water of the pādya vessel"
+        },
+        {
+          "deva": "पिण्डत्रये",
+          "gloss": "into the three piṇḍas"
+        },
+        {
+          "deva": "निदध्यात्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "२१.१७",
+          "gloss": "21.17"
+        }
+      ]
+    },
+    {
+      "number": "21.18",
+      "translation": "And in the vicinity of the three kārṣūs also, in the same way.",
+      "words": [
+        {
+          "deva": "कर्षूत्रयसंनिक्र्षे",
+          "gloss": "in the vicinity of the three kārṣūs (uncertain)"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "also"
+        },
+        {
+          "deva": "एवम्",
+          "gloss": "thus / in this way"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just / only"
+        },
+        {
+          "deva": "२१.१८",
+          "gloss": "21.18"
+        }
+      ]
+    },
+    {
+      "number": "21.19",
+      "translation": "He should perform the sapindikaraṇa like the monthly rite, having performed the twelfth-day śrāddha, or on the thirteenth day.",
+      "words": [
+        {
+          "deva": "सपिण्डीकरणं",
+          "gloss": "the sapindikaraṇa"
+        },
+        {
+          "deva": "मासिकार्थवत्",
+          "gloss": "like the monthly rite"
+        },
+        {
+          "deva": "द्वादशाहं",
+          "gloss": "on the twelfth day"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "त्रयोदशे",
+          "gloss": "on the thirteenth"
+        },
+        {
+          "deva": "ऽह्नि",
+          "gloss": "day"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "२१.१९",
+          "gloss": "21.19"
+        }
+      ]
+    },
+    {
+      "number": "21.20",
+      "translation": "For śūdras, indeed, [it is] on the twelfth day without mantras.",
+      "words": [
+        {
+          "deva": "मन्त्रवर्जं",
+          "gloss": "without mantras"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "शूद्राणां",
+          "gloss": "of śūdras"
+        },
+        {
+          "deva": "द्वादशे",
+          "gloss": "on the twelfth"
+        },
+        {
+          "deva": "ऽह्नि",
+          "gloss": "day"
+        },
+        {
+          "deva": "२१.२०",
+          "gloss": "21.20"
+        }
+      ]
+    },
+    {
+      "number": "21.21",
+      "translation": "If within the year an intercalary month occurs, then he should add one day to the monthly rite.",
+      "words": [
+        {
+          "deva": "संवत्सराभ्यन्तरे",
+          "gloss": "within the year"
+        },
+        {
+          "deva": "यद्य्",
+          "gloss": "if"
+        },
+        {
+          "deva": "अधिमासो",
+          "gloss": "an intercalary month"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "occurs"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "मासिकार्थे",
+          "gloss": "for the monthly rite"
+        },
+        {
+          "deva": "दिनम्",
+          "gloss": "day (acc.)"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "वर्धयेत्",
+          "gloss": "he should add"
+        },
+        {
+          "deva": "२१.२१",
+          "gloss": "21.21"
+        }
+      ]
+    },
+    {
+      "number": "21.22",
+      "translation": "The sapindikaraṇa for women is to be performed; thus it should be. As long as he lives, he should perform the śrāddha every year in that manner.",
+      "words": [
+        {
+          "deva": "सपिण्डीकरणं",
+          "gloss": "the sapindikaraṇa"
+        },
+        {
+          "deva": "स्त्रीणां",
+          "gloss": "for women"
+        },
+        {
+          "deva": "कार्यम्",
+          "gloss": "is to be performed"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "it should be"
+        },
+        {
+          "deva": "यावज्",
+          "gloss": "as long as"
+        },
+        {
+          "deva": "जीवं",
+          "gloss": "life"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "in that manner"
+        },
+        {
+          "deva": "कुर्याच्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "छ्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / however"
+        },
+        {
+          "deva": "प्रतिवत्सरम्",
+          "gloss": "every year"
+        },
+        {
+          "deva": "२१.२२",
+          "gloss": "21.22"
+        }
+      ]
+    },
+    {
+      "number": "21.23",
+      "translation": "For one whose sapindikaraṇa has been performed before the year, he should also give food together with a water vessel to a twice-born for a year.",
+      "words": [
+        {
+          "deva": "अर्वाक्",
+          "gloss": "before"
+        },
+        {
+          "deva": "सपिण्डीकरणं",
+          "gloss": "the sapindikaraṇa"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whom / for whom"
+        },
+        {
+          "deva": "संवत्सरात्",
+          "gloss": "than the year"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "performed"
+        },
+        {
+          "deva": "तस्याप्य्",
+          "gloss": "for him also"
+        },
+        {
+          "deva": "अन्नं",
+          "gloss": "food"
+        },
+        {
+          "deva": "सोदकुम्भं",
+          "gloss": "with a water vessel"
+        },
+        {
+          "deva": "दद्याद्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "वर्षं",
+          "gloss": "for a year"
+        },
+        {
+          "deva": "द्विजन्मने",
+          "gloss": "to a twice-born"
+        },
+        {
+          "deva": "२१.२३",
+          "gloss": "21.23"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "21.7",
+      "reading": "स्वथा",
+      "note": "The printed स्वथा appears to be an irregular spelling of स्वधा (svadhā); glossed as svadhā (uncertain)."
+    },
+    {
+      "unit": "21.10",
+      "reading": "एतत् त",
+      "note": "The monosyllabic त is irregular and its sense uncertain; probably a truncation of ते or तत्. Translated literally as 'for that one'."
+    },
+    {
+      "unit": "21.18",
+      "reading": "कर्षूत्रयसंनिक्र्षे",
+      "note": "The printed संनिक्र्षे is an irregular form of संनिकृष्टे (sannikṛṣṭe, 'in the vicinity'); glossed as 'in the vicinity (uncertain)'."
+    }
+  ]
+}

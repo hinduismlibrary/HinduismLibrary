@@ -1,0 +1,371 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 94",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_94.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-094.txt",
+    "sha256": "65b6701b4d804577f0d3eefde74e9655566025fc95165e048f630ab44b776f77",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 94; direct mūla p/lg elements with IDs ViS_94.1–ViS_94.13 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "94.1",
+      "translation": "A householder, at the sight of wrinkles and grey hair, should become a forest-dweller.",
+      "words": [
+        {
+          "deva": "गृही",
+          "gloss": "householder"
+        },
+        {
+          "deva": "वलीपलितदर्शने",
+          "gloss": "at the sight of wrinkles and grey hair"
+        },
+        {
+          "deva": "वनाश्रयो",
+          "gloss": "taking refuge in the forest (forest-dweller)"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "should become"
+        },
+        {
+          "deva": "९४.१",
+          "gloss": "94.1"
+        }
+      ]
+    },
+    {
+      "number": "94.2",
+      "translation": "Or at the sight of the offspring of his offspring (a grandchild).",
+      "words": [
+        {
+          "deva": "अपत्यस्य",
+          "gloss": "of an offspring"
+        },
+        {
+          "deva": "चापत्यदर्शने",
+          "gloss": "and at the sight of an offspring (i.e., a grandchild)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९४.२",
+          "gloss": "94.2"
+        }
+      ]
+    },
+    {
+      "number": "94.3",
+      "translation": "Or, having entrusted his wife to his sons, being accompanied by her.",
+      "words": [
+        {
+          "deva": "पुत्रेषु",
+          "gloss": "to/among his sons"
+        },
+        {
+          "deva": "भार्यां",
+          "gloss": "wife"
+        },
+        {
+          "deva": "निक्षिप्य",
+          "gloss": "having entrusted"
+        },
+        {
+          "deva": "तयानुग्म्यमानो",
+          "gloss": "being accompanied by her (uncertain form अनुग्म्यमानो)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९४.३",
+          "gloss": "94.3"
+        }
+      ]
+    },
+    {
+      "number": "94.4",
+      "translation": "Even there he should tend the sacred fires.",
+      "words": [
+        {
+          "deva": "तत्राप्य्",
+          "gloss": "even there (तत्र + अपि)"
+        },
+        {
+          "deva": "अग्नीन्",
+          "gloss": "the sacred fires"
+        },
+        {
+          "deva": "उपचरेत्",
+          "gloss": "he should tend/worship"
+        },
+        {
+          "deva": "९४.४",
+          "gloss": "94.4"
+        }
+      ]
+    },
+    {
+      "number": "94.5",
+      "translation": "Even with unploughed (wild) produce he should not let the five sacrifices lapse.",
+      "words": [
+        {
+          "deva": "अफालकृष्टेन",
+          "gloss": "by what is not ploughed (unploughed produce)"
+        },
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "यज्ञान्",
+          "gloss": "sacrifices"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हापयेत्",
+          "gloss": "should cause to lapse"
+        },
+        {
+          "deva": "९४.५",
+          "gloss": "94.5"
+        }
+      ]
+    },
+    {
+      "number": "94.6",
+      "translation": "And he should not abandon Vedic recitation.",
+      "words": [
+        {
+          "deva": "स्वाध्यायं",
+          "gloss": "Vedic recitation (svādhyāya)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "जह्यात्",
+          "gloss": "should abandon"
+        },
+        {
+          "deva": "९४.६",
+          "gloss": "94.6"
+        }
+      ]
+    },
+    {
+      "number": "94.7",
+      "translation": "He should observe chastity.",
+      "words": [
+        {
+          "deva": "ब्रह्मचर्यं",
+          "gloss": "chastity (brahmacarya)"
+        },
+        {
+          "deva": "पालयेत्",
+          "gloss": "he should observe/maintain"
+        },
+        {
+          "deva": "९४.७",
+          "gloss": "94.7"
+        }
+      ]
+    },
+    {
+      "number": "94.8",
+      "translation": "He should wear garments of hide and bark.",
+      "words": [
+        {
+          "deva": "चर्मचीरवासाः",
+          "gloss": "wearing hide and bark-cloth"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९४.८",
+          "gloss": "94.8"
+        }
+      ]
+    },
+    {
+      "number": "94.9",
+      "translation": "And he should maintain matted locks, beard, body hair, and nails.",
+      "words": [
+        {
+          "deva": "जटाश्मश्रुलोमनखांश्",
+          "gloss": "matted locks, beard, body hair, nails"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "he should maintain"
+        },
+        {
+          "deva": "९४.९",
+          "gloss": "94.9"
+        }
+      ]
+    },
+    {
+      "number": "94.10",
+      "translation": "He should bathe at the three daily savanas.",
+      "words": [
+        {
+          "deva": "त्रिषवणस्नायी",
+          "gloss": "bathing at the three savanas (daily bath-times)"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "९४.१०",
+          "gloss": "94.10"
+        }
+      ]
+    },
+    {
+      "number": "94.11",
+      "translation": "He should live like a pigeon (picking up food as it comes), or store food for a month, or for a year.",
+      "words": [
+        {
+          "deva": "कपोतवृत्तिर्",
+          "gloss": "having the manner of a pigeon"
+        },
+        {
+          "deva": "मासनिचयः",
+          "gloss": "storing (food) for a month"
+        },
+        {
+          "deva": "संवत्सरनिचयो",
+          "gloss": "storing (food) for a year"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९४.११",
+          "gloss": "94.11"
+        }
+      ]
+    },
+    {
+      "number": "94.12",
+      "translation": "One who stores food for a year should discard the previously stored food on the Āśvayujī (full-moon day of Āśvina).",
+      "words": [
+        {
+          "deva": "संवत्सरनिचयी",
+          "gloss": "one who stores for a year"
+        },
+        {
+          "deva": "पूर्वनिचितम्",
+          "gloss": "previously stored"
+        },
+        {
+          "deva": "आश्वयुज्यां",
+          "gloss": "on the Āśvayujī (Āśvina full-moon day)"
+        },
+        {
+          "deva": "जह्यात्",
+          "gloss": "he should discard"
+        },
+        {
+          "deva": "९४.१२",
+          "gloss": "94.12"
+        }
+      ]
+    },
+    {
+      "number": "94.13",
+      "translation": "Or, dwelling in the forest, he should bring (food) from the village and eat eight morsels with a leaf-cup, a palāśa leaf, his hand, or a potsherd.",
+      "words": [
+        {
+          "deva": "ग्रामाद्",
+          "gloss": "from the village"
+        },
+        {
+          "deva": "आहृत्य",
+          "gloss": "having brought"
+        },
+        {
+          "deva": "वाश्नीयाद्",
+          "gloss": "or he should eat (वा + अश्नीयात्, sandhied as वाश्नीयाद्)"
+        },
+        {
+          "deva": "अष्टौ",
+          "gloss": "eight"
+        },
+        {
+          "deva": "ग्रासान्",
+          "gloss": "morsels"
+        },
+        {
+          "deva": "वने",
+          "gloss": "in the forest"
+        },
+        {
+          "deva": "वसन्",
+          "gloss": "dwelling"
+        },
+        {
+          "deva": "पुटेनैव",
+          "gloss": "with a leaf-cup indeed (पुटेन + एव)"
+        },
+        {
+          "deva": "पलाशेन",
+          "gloss": "with a palāśa leaf"
+        },
+        {
+          "deva": "पाणिना",
+          "gloss": "with his hand"
+        },
+        {
+          "deva": "शकलेन",
+          "gloss": "with a potsherd (or chip)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "९४.१३",
+          "gloss": "94.13"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "94.3",
+      "reading": "तयानुग्म्यमानो",
+      "note": "The participle is printed अनुग्म्यमानो (for expected अनुगम्यमानो, 'being accompanied/followed'); retained as printed."
+    }
+  ]
+}

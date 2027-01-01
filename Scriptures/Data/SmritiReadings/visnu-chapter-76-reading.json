@@ -1,0 +1,135 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 76",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_76.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-076.txt",
+    "sha256": "de9a47ab24a3994029bc45263c3148d2b9a313fc9c13c3ee50dda039d9e5ab90",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 76; direct mūla p/lg elements with IDs ViS_76.1–ViS_76.2 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "76.1",
+      "translation": "The new-moon days, the three aṣṭakās, the three anvaṣṭakās, the Māghī, the Prauṣṭhapadī, the dark thirteenth thereafter, and the ripening of rice and barley—thus.",
+      "words": [
+        {
+          "deva": "अमावास्यास्",
+          "gloss": "new-moon days"
+        },
+        {
+          "deva": "तिस्रो",
+          "gloss": "three"
+        },
+        {
+          "deva": "ऽष्टकास्",
+          "gloss": "aṣṭakā rites"
+        },
+        {
+          "deva": "तिस्रो",
+          "gloss": "three"
+        },
+        {
+          "deva": "ऽन्वष्टका",
+          "gloss": "anvaṣṭakā rites"
+        },
+        {
+          "deva": "माघी",
+          "gloss": "Māghī [full moon of Māgha]"
+        },
+        {
+          "deva": "प्रौष्ठपद्य्",
+          "gloss": "Prauṣṭhapadī [full moon of Prauṣṭhapada]"
+        },
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "thereafter"
+        },
+        {
+          "deva": "कृष्णत्रयोदशी",
+          "gloss": "the dark thirteenth"
+        },
+        {
+          "deva": "व्रीहियवपाकौ",
+          "gloss": "the ripening of rice and barley"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and thus"
+        },
+        {
+          "deva": "७६.१",
+          "gloss": "76.1"
+        }
+      ]
+    },
+    {
+      "number": "76.2",
+      "translation": "Prajāpati declares these indeed to be regular śrāddha times; one who does not perform śrāddha on these falls into hell.",
+      "words": [
+        {
+          "deva": "एतांस्",
+          "gloss": "these"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "श्राद्धकालान्",
+          "gloss": "śrāddha times"
+        },
+        {
+          "deva": "वै",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "नित्यान्",
+          "gloss": "regular"
+        },
+        {
+          "deva": "आह",
+          "gloss": "declares"
+        },
+        {
+          "deva": "प्रजापतिः",
+          "gloss": "Prajāpati"
+        },
+        {
+          "deva": "श्राद्धम्",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "एतेष्व्",
+          "gloss": "on these"
+        },
+        {
+          "deva": "अकुर्वाणो",
+          "gloss": "not performing"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "hell"
+        },
+        {
+          "deva": "प्रतिपद्यते",
+          "gloss": "goes to"
+        },
+        {
+          "deva": "७६.२",
+          "gloss": "76.2"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

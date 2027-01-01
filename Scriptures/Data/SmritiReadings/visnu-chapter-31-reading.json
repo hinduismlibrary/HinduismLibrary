@@ -1,0 +1,427 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 31",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_31.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-031.txt",
+    "sha256": "d0bf3bcc31b7bfab2d2b0b8466876541438285a7d821d24e3d4a4c1d725e2b36",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 31; direct mūla p/lg elements with IDs ViS_31.1–ViS_31.10 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "31.1",
+      "translation": "Three supreme teachers (atiguru) exist for a man.",
+      "words": [
+        {
+          "deva": "त्रयः",
+          "gloss": "three"
+        },
+        {
+          "deva": "पुरुषस्यातिगुरवो",
+          "gloss": "supreme teachers of a man"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "३१.१",
+          "gloss": "31.1"
+        }
+      ]
+    },
+    {
+      "number": "31.2",
+      "translation": "Mother, father, and teacher.",
+      "words": [
+        {
+          "deva": "माता",
+          "gloss": "mother"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "आचार्यश्",
+          "gloss": "the teacher"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३१.२",
+          "gloss": "31.2"
+        }
+      ]
+    },
+    {
+      "number": "31.3",
+      "translation": "One who wishes to serve them must always attend upon them.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "नित्यम्",
+          "gloss": "always"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "शुश्रूषुणा",
+          "gloss": "by one wishing to serve"
+        },
+        {
+          "deva": "भवितव्यम्",
+          "gloss": "it must be (done)"
+        },
+        {
+          "deva": "३१.३",
+          "gloss": "31.3"
+        }
+      ]
+    },
+    {
+      "number": "31.4",
+      "translation": "Whatever they say, that one should do.",
+      "words": [
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "ब्रूयुस्",
+          "gloss": "say"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should do"
+        },
+        {
+          "deva": "३१.४",
+          "gloss": "31.4"
+        }
+      ]
+    },
+    {
+      "number": "31.5",
+      "translation": "One should do what is dear and beneficial to them.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "प्रियहितम्",
+          "gloss": "dear and beneficial"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "one should do"
+        },
+        {
+          "deva": "३१.५",
+          "gloss": "31.5"
+        }
+      ]
+    },
+    {
+      "number": "31.6",
+      "translation": "Not permitted by them, one should do nothing at all.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तैर्",
+          "gloss": "by them"
+        },
+        {
+          "deva": "अननुज्ञातः",
+          "gloss": "not permitted"
+        },
+        {
+          "deva": "किंचिद्",
+          "gloss": "anything"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "at all"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "one should do"
+        },
+        {
+          "deva": "३१.६",
+          "gloss": "31.6"
+        }
+      ]
+    },
+    {
+      "number": "31.7",
+      "translation": "These very three are the Vedas, these very three are the gods, these very three are the worlds, these very three are the fires.",
+      "words": [
+        {
+          "deva": "एत",
+          "gloss": "these"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very"
+        },
+        {
+          "deva": "त्रयो",
+          "gloss": "three"
+        },
+        {
+          "deva": "वेदा",
+          "gloss": "Vedas"
+        },
+        {
+          "deva": "एत",
+          "gloss": "these"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very"
+        },
+        {
+          "deva": "त्रयः",
+          "gloss": "three"
+        },
+        {
+          "deva": "सुराः",
+          "gloss": "gods"
+        },
+        {
+          "deva": "एत",
+          "gloss": "these"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very"
+        },
+        {
+          "deva": "त्रयो",
+          "gloss": "three"
+        },
+        {
+          "deva": "लोका",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "एत",
+          "gloss": "these"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very"
+        },
+        {
+          "deva": "त्रयो",
+          "gloss": "three"
+        },
+        {
+          "deva": "ऽग्नयः",
+          "gloss": "fires"
+        },
+        {
+          "deva": "३१.७",
+          "gloss": "31.7"
+        }
+      ]
+    },
+    {
+      "number": "31.8",
+      "translation": "The father is the Gārhapatya fire, the mother the Dakṣiṇa fire, the teacher the Āhavanīya fire.",
+      "words": [
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "गार्हप्त्यो",
+          "gloss": "the Gārhapatya (fire) (uncertain)"
+        },
+        {
+          "deva": "ऽग्निः",
+          "gloss": "fire"
+        },
+        {
+          "deva": "दक्षिनाग्निर्",
+          "gloss": "the Dakṣiṇa (southern) fire (uncertain)"
+        },
+        {
+          "deva": "माता",
+          "gloss": "mother"
+        },
+        {
+          "deva": "गुरुर्",
+          "gloss": "the teacher"
+        },
+        {
+          "deva": "आहवनीयः",
+          "gloss": "the Āhavanīya (fire)"
+        },
+        {
+          "deva": "३१.८",
+          "gloss": "31.8"
+        }
+      ]
+    },
+    {
+      "number": "31.9",
+      "translation": "All his dharmas are honored whose these three are honored; but all his rites are fruitless who does not honor these three.",
+      "words": [
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "तस्यादृता",
+          "gloss": "of him, honored"
+        },
+        {
+          "deva": "धर्मा",
+          "gloss": "dharmas"
+        },
+        {
+          "deva": "यस्यैते",
+          "gloss": "of whom these"
+        },
+        {
+          "deva": "त्रय",
+          "gloss": "three"
+        },
+        {
+          "deva": "आदृताः",
+          "gloss": "honored"
+        },
+        {
+          "deva": "अनादृत्यास्",
+          "gloss": "not honoring (uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "यस्यैते",
+          "gloss": "of whom these"
+        },
+        {
+          "deva": "सर्वास्",
+          "gloss": "all"
+        },
+        {
+          "deva": "तस्याफलाः",
+          "gloss": "of him, fruitless"
+        },
+        {
+          "deva": "क्रियाः",
+          "gloss": "actions"
+        },
+        {
+          "deva": "३१.९",
+          "gloss": "31.9"
+        }
+      ]
+    },
+    {
+      "number": "31.10",
+      "translation": "By devotion to his mother he attains this world, by devotion to his father the middle world, and by service to his teacher he attains the world of Brahman.",
+      "words": [
+        {
+          "deva": "इमं",
+          "gloss": "this"
+        },
+        {
+          "deva": "लोकं",
+          "gloss": "world"
+        },
+        {
+          "deva": "मातृभक्त्या",
+          "gloss": "by devotion to mother"
+        },
+        {
+          "deva": "पितृभक्त्या",
+          "gloss": "by devotion to father"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "मध्यमम्",
+          "gloss": "the middle (world)"
+        },
+        {
+          "deva": "गुरुशुश्रूषया",
+          "gloss": "by service to the teacher"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एव",
+          "gloss": "verily"
+        },
+        {
+          "deva": "ब्रह्मलोकं",
+          "gloss": "the world of Brahman"
+        },
+        {
+          "deva": "समाश्नुते",
+          "gloss": "he attains"
+        },
+        {
+          "deva": "३१.१०",
+          "gloss": "31.10"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "31.8",
+      "reading": "गार्हप्त्यो",
+      "note": "The printed spelling lacks the expected syllable: gārhaptyo for gārhapatyaḥ (the Gārhapatya fire)."
+    },
+    {
+      "unit": "31.8",
+      "reading": "दक्षिनाग्निर्",
+      "note": "The printed spelling has dental n: dakṣināgnir for the expected dakṣiṇāgniḥ (the Dakṣiṇa fire)."
+    },
+    {
+      "unit": "31.9",
+      "reading": "अनादृत्यास्",
+      "note": "The printed form adds a final s to anādṛtya (or substitutes for anādṛtāḥ); glossed as 'not honoring' with uncertainty."
+    }
+  ]
+}

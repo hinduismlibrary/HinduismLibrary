@@ -1,0 +1,503 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 29",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_29.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-029.txt",
+    "sha256": "cfe8535f7e43131b10115d075161c55cbb4b04b14306e07666919b2aa420a464",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 29; direct mūla p/lg elements with IDs ViS_29.1–ViS_29.10 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "29.1",
+      "translation": "But he who, having initiated him and established the vow, teaches him the Veda—him one should know as the ācārya.",
+      "words": [
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "तूपनीय",
+          "gloss": "but having initiated"
+        },
+        {
+          "deva": "व्रतादेशं",
+          "gloss": "the enjoining of the vow"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "वेदम्",
+          "gloss": "the Veda"
+        },
+        {
+          "deva": "अध्यापयेत्",
+          "gloss": "he teaches/causes to study"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "आचार्यं",
+          "gloss": "as the ācārya"
+        },
+        {
+          "deva": "विद्यात्",
+          "gloss": "one should know"
+        },
+        {
+          "deva": "२९.१",
+          "gloss": "29.1"
+        }
+      ]
+    },
+    {
+      "number": "29.2",
+      "translation": "But he who teaches him for a price—him one should know as the upādhyāya, or (one who teaches) a single portion (of the Veda).",
+      "words": [
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एनं",
+          "gloss": "him"
+        },
+        {
+          "deva": "मूल्येनाध्यापयेत्",
+          "gloss": "for a price/fee he teaches"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "उपाध्यायम्",
+          "gloss": "as the upādhyāya"
+        },
+        {
+          "deva": "एकदेशं",
+          "gloss": "one portion"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "२९.२",
+          "gloss": "29.2"
+        }
+      ]
+    },
+    {
+      "number": "29.3",
+      "translation": "He who performs sacrificial rites for someone—him one should know as the ṛtvij.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "for whom"
+        },
+        {
+          "deva": "यज्ञ्नकर्माणि",
+          "gloss": "(uncertain) sacrificial rites"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "ऋत्विजं",
+          "gloss": "as the ṛtvij (officiating priest)"
+        },
+        {
+          "deva": "विद्यात्",
+          "gloss": "one should know"
+        },
+        {
+          "deva": "२९.३",
+          "gloss": "29.3"
+        }
+      ]
+    },
+    {
+      "number": "29.4",
+      "translation": "He should not employ one who has not been examined.",
+      "words": [
+        {
+          "deva": "नापरीक्षितं",
+          "gloss": "not an unexamined/untested person"
+        },
+        {
+          "deva": "योजयेत्",
+          "gloss": "he should employ"
+        },
+        {
+          "deva": "२९.४",
+          "gloss": "29.4"
+        }
+      ]
+    },
+    {
+      "number": "29.5",
+      "translation": "He should not teach.",
+      "words": [
+        {
+          "deva": "नाध्यापयेत्",
+          "gloss": "he should not teach"
+        },
+        {
+          "deva": "२९.५",
+          "gloss": "29.5"
+        }
+      ]
+    },
+    {
+      "number": "29.6",
+      "translation": "He should not initiate.",
+      "words": [
+        {
+          "deva": "नोपनयेत्",
+          "gloss": "he should not initiate (upānayana)"
+        },
+        {
+          "deva": "२९.६",
+          "gloss": "29.6"
+        }
+      ]
+    },
+    {
+      "number": "29.7",
+      "translation": "And he who speaks unrighteously and he who asks unrighteously—one of the two dies or incurs hostility.",
+      "words": [
+        {
+          "deva": "अधर्मेण",
+          "gloss": "unrighteously"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "प्राह",
+          "gloss": "speaks"
+        },
+        {
+          "deva": "यश्",
+          "gloss": "and he (yaḥ, sandhi form yaś)"
+        },
+        {
+          "deva": "चाधर्मेण",
+          "gloss": "and unrighteously (ca + adharmeṇa)"
+        },
+        {
+          "deva": "पृच्छति",
+          "gloss": "asks"
+        },
+        {
+          "deva": "तयोर्",
+          "gloss": "of those two (tayoḥ, sandhi form)"
+        },
+        {
+          "deva": "अन्यतरः",
+          "gloss": "one of the two"
+        },
+        {
+          "deva": "प्रैति",
+          "gloss": "goes forth (dies)"
+        },
+        {
+          "deva": "विद्वेषं",
+          "gloss": "hatred/hostility"
+        },
+        {
+          "deva": "वाधिगच्छति",
+          "gloss": "or incurs (vā + adhigacchati)"
+        },
+        {
+          "deva": "२९.७",
+          "gloss": "29.7"
+        }
+      ]
+    },
+    {
+      "number": "29.8",
+      "translation": "Where there are not dharma and wealth, or service of that kind, there learning should not be imparted, like good seed in barren ground.",
+      "words": [
+        {
+          "deva": "धर्मार्थौ",
+          "gloss": "dharma and wealth (dual)"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "the two would be"
+        },
+        {
+          "deva": "शुश्रूषा",
+          "gloss": "service (śuśrūṣā)"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or even (vā api)"
+        },
+        {
+          "deva": "तद्विधा",
+          "gloss": "of that kind"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "विद्या",
+          "gloss": "learning"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वक्तव्या",
+          "gloss": "to be spoken/imparted"
+        },
+        {
+          "deva": "शुभं",
+          "gloss": "good"
+        },
+        {
+          "deva": "बीजम्",
+          "gloss": "seed"
+        },
+        {
+          "deva": "इवोषरे",
+          "gloss": "like in barren soil (iva + uṣare)"
+        },
+        {
+          "deva": "२९.८",
+          "gloss": "29.8"
+        }
+      ]
+    },
+    {
+      "number": "29.9",
+      "translation": "Knowledge verily came to a brāhmaṇa: 'Protect me; I am a treasure to you. Do not speak of me to one who is jealous, dishonest, or unrestrained; then I would become devoid of strength.'",
+      "words": [
+        {
+          "deva": "विद्या",
+          "gloss": "knowledge (vidyā)"
+        },
+        {
+          "deva": "ह",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "वै",
+          "gloss": "verily"
+        },
+        {
+          "deva": "ब्रह्मणम्",
+          "gloss": "to a brāhmaṇa"
+        },
+        {
+          "deva": "आजगाम",
+          "gloss": "came"
+        },
+        {
+          "deva": "गोपाय",
+          "gloss": "protect"
+        },
+        {
+          "deva": "मा",
+          "gloss": "me"
+        },
+        {
+          "deva": "शेवधिष्टे",
+          "gloss": "treasure to you (śevadhiḥ te)"
+        },
+        {
+          "deva": "ऽहम्",
+          "gloss": "I ('ham)"
+        },
+        {
+          "deva": "अस्ति",
+          "gloss": "(uncertain) is (expected: am, अस्मि)"
+        },
+        {
+          "deva": "असूयकायानृजवे",
+          "gloss": "to the jealous and dishonest"
+        },
+        {
+          "deva": "ऽयताय",
+          "gloss": "to the unrestrained (ayata)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मां",
+          "gloss": "me"
+        },
+        {
+          "deva": "ब्रूया",
+          "gloss": "you should tell"
+        },
+        {
+          "deva": "अवीर्यवती",
+          "gloss": "devoid of strength (feminine)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "thus"
+        },
+        {
+          "deva": "स्याम्",
+          "gloss": "I would be/become"
+        },
+        {
+          "deva": "२९.९",
+          "gloss": "29.9"
+        }
+      ]
+    },
+    {
+      "number": "29.10",
+      "translation": "Whom you know to be pure, vigilant, intelligent, and endowed with brahmacarya, who would not harm you and would not say 'what?'—to him, O Brahmin, speak of me as a treasure.",
+      "words": [
+        {
+          "deva": "यम्",
+          "gloss": "whom"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed/just"
+        },
+        {
+          "deva": "विद्याः",
+          "gloss": "you should know"
+        },
+        {
+          "deva": "शुचिम्",
+          "gloss": "pure"
+        },
+        {
+          "deva": "अप्रमत्तं",
+          "gloss": "vigilant (not heedless)"
+        },
+        {
+          "deva": "मेधाविनं",
+          "gloss": "intelligent"
+        },
+        {
+          "deva": "ब्रह्मचर्योपपन्नम्",
+          "gloss": "endowed with brahmacarya"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who"
+        },
+        {
+          "deva": "ते",
+          "gloss": "to you"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "द्रुह्येत्",
+          "gloss": "would harm"
+        },
+        {
+          "deva": "कतमच्",
+          "gloss": "(uncertain) 'what?' / anything"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नाह",
+          "gloss": "(uncertain) would not say (na āha; cf. nāham)"
+        },
+        {
+          "deva": "तस्मै",
+          "gloss": "to him"
+        },
+        {
+          "deva": "मां",
+          "gloss": "me"
+        },
+        {
+          "deva": "ब्रूया",
+          "gloss": "you should tell"
+        },
+        {
+          "deva": "निधिपाय",
+          "gloss": "as a deposit/treasure (nidhipāya)"
+        },
+        {
+          "deva": "ब्रह्मन्",
+          "gloss": "O Brahmin"
+        },
+        {
+          "deva": "२९.१०",
+          "gloss": "29.10"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "29.3",
+      "reading": "यज्ञ्नकर्माणि",
+      "note": "The pinned source prints यज्ञ्नकर्माणि where the expected reading is यज्ञकर्माणि ('sacrificial rites'); retained as printed and marked uncertain."
+    },
+    {
+      "unit": "29.9",
+      "reading": "शेवधिष्टे ऽहम् अस्ति",
+      "note": "The pinned source prints अस्ति ('is') where the syntax with अहम् ('I') and the parallel text require अस्मि ('I am'); retained as printed and marked uncertain."
+    },
+    {
+      "unit": "29.10",
+      "reading": "कतमच् च नाह",
+      "note": "नाह is taken as न आह ('does not say') with कतमच् as the interrogative 'what?'; the Vasistha parallel reads कतमच्च नाहम्, so the reading and construal are uncertain."
+    }
+  ]
+}

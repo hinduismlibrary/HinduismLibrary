@@ -1,0 +1,1044 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 24",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_24.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-024.txt",
+    "sha256": "e50f0f7b7e06f919cb719b72ea3b5798937040820835c5e20ebc1a9f84ae4067",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 24; direct mūla p/lg elements with IDs ViS_24.1–ViS_24.41 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "24.1",
+      "translation": "Now a brāhmaṇa has four wives, in order of the classes.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa"
+        },
+        {
+          "deva": "वर्णानुक्रमेण",
+          "gloss": "in order of class"
+        },
+        {
+          "deva": "चतस्रो",
+          "gloss": "four"
+        },
+        {
+          "deva": "भार्या",
+          "gloss": "wives"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "२४.१",
+          "gloss": "24.1"
+        }
+      ]
+    },
+    {
+      "number": "24.2",
+      "translation": "A kṣatriya has three.",
+      "words": [
+        {
+          "deva": "तिस्रः",
+          "gloss": "three"
+        },
+        {
+          "deva": "क्षत्रियस्य",
+          "gloss": "of a kṣatriya"
+        },
+        {
+          "deva": "२४.२",
+          "gloss": "24.2"
+        }
+      ]
+    },
+    {
+      "number": "24.3",
+      "translation": "A vaiśya has two.",
+      "words": [
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "of a vaiśya"
+        },
+        {
+          "deva": "२४.३",
+          "gloss": "24.3"
+        }
+      ]
+    },
+    {
+      "number": "24.4",
+      "translation": "A śūdra has one.",
+      "words": [
+        {
+          "deva": "एका",
+          "gloss": "one"
+        },
+        {
+          "deva": "शूद्रस्य",
+          "gloss": "of a śūdra"
+        },
+        {
+          "deva": "२४.४",
+          "gloss": "24.4"
+        }
+      ]
+    },
+    {
+      "number": "24.5",
+      "translation": "Among them, in marriage to a woman of the same class, the hand is to be taken.",
+      "words": [
+        {
+          "deva": "तासां",
+          "gloss": "among them"
+        },
+        {
+          "deva": "सवर्णावेदने",
+          "gloss": "in marriage to one of the same class"
+        },
+        {
+          "deva": "पाणिर्",
+          "gloss": "the hand"
+        },
+        {
+          "deva": "ग्राह्यः",
+          "gloss": "is to be taken"
+        },
+        {
+          "deva": "२४.५",
+          "gloss": "24.5"
+        }
+      ]
+    },
+    {
+      "number": "24.6",
+      "translation": "In marriage to a woman of a different class, an arrow is to be taken by a Kṣatriya maiden.",
+      "words": [
+        {
+          "deva": "असवर्णावेदने",
+          "gloss": "in marriage to one of a different class"
+        },
+        {
+          "deva": "शरः",
+          "gloss": "an arrow"
+        },
+        {
+          "deva": "क्षत्रियकन्यया",
+          "gloss": "by a Kṣatriya maiden"
+        },
+        {
+          "deva": "२४.६",
+          "gloss": "24.6"
+        }
+      ]
+    },
+    {
+      "number": "24.7",
+      "translation": "A goad by a Vaiśya maiden.",
+      "words": [
+        {
+          "deva": "प्रतोदो",
+          "gloss": "a goad"
+        },
+        {
+          "deva": "वैश्यकन्यया",
+          "gloss": "by a Vaiśya maiden"
+        },
+        {
+          "deva": "२४.७",
+          "gloss": "24.7"
+        }
+      ]
+    },
+    {
+      "number": "24.8",
+      "translation": "The hem of a garment by a Śūdra maiden.",
+      "words": [
+        {
+          "deva": "वसनदशान्तः",
+          "gloss": "the hem of a garment"
+        },
+        {
+          "deva": "शूद्रकन्यया",
+          "gloss": "by a Śūdra maiden"
+        },
+        {
+          "deva": "२४.८",
+          "gloss": "24.8"
+        }
+      ]
+    },
+    {
+      "number": "24.9",
+      "translation": "One should not take as a wife a woman of the same gotra or one of the same ṛṣi and pravara.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सगोत्रां",
+          "gloss": "a woman of the same gotra"
+        },
+        {
+          "deva": "न",
+          "gloss": "nor"
+        },
+        {
+          "deva": "समानार्षप्रवरां",
+          "gloss": "one of the same ṛṣi and pravara"
+        },
+        {
+          "deva": "भार्यां",
+          "gloss": "as a wife"
+        },
+        {
+          "deva": "विन्देत",
+          "gloss": "should take"
+        },
+        {
+          "deva": "२४.९",
+          "gloss": "24.9"
+        }
+      ]
+    },
+    {
+      "number": "24.10",
+      "translation": "Nor [one related] on the mother's side up to the fifth person, or on the father's side up to the seventh.",
+      "words": [
+        {
+          "deva": "मातृतस्",
+          "gloss": "from the mother's side"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "आ",
+          "gloss": "up to"
+        },
+        {
+          "deva": "पञ्चमात्",
+          "gloss": "the fifth"
+        },
+        {
+          "deva": "पुरुषात्",
+          "gloss": "person"
+        },
+        {
+          "deva": "पितृतश्",
+          "gloss": "from the father's side"
+        },
+        {
+          "deva": "चा",
+          "gloss": "and up to (uncertain)"
+        },
+        {
+          "deva": "सप्तमात्",
+          "gloss": "the seventh"
+        },
+        {
+          "deva": "२४.१०",
+          "gloss": "24.10"
+        }
+      ]
+    },
+    {
+      "number": "24.11",
+      "translation": "Nor a woman of an ignoble family.",
+      "words": [
+        {
+          "deva": "नाकुलीनाम्",
+          "gloss": "nor one of ignoble family"
+        },
+        {
+          "deva": "२४.११",
+          "gloss": "24.11"
+        }
+      ]
+    },
+    {
+      "number": "24.12",
+      "translation": "Nor one afflicted with disease.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "व्याधिताम्",
+          "gloss": "one afflicted with disease"
+        },
+        {
+          "deva": "२४.१२",
+          "gloss": "24.12"
+        }
+      ]
+    },
+    {
+      "number": "24.13",
+      "translation": "Nor one with an extra limb.",
+      "words": [
+        {
+          "deva": "नाधिकाङ्गीम्",
+          "gloss": "nor one with an extra limb"
+        },
+        {
+          "deva": "२४.१३",
+          "gloss": "24.13"
+        }
+      ]
+    },
+    {
+      "number": "24.14",
+      "translation": "Nor one lacking a limb.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हीनाङ्गीम्",
+          "gloss": "one deficient in a limb"
+        },
+        {
+          "deva": "२४.१४",
+          "gloss": "24.14"
+        }
+      ]
+    },
+    {
+      "number": "24.15",
+      "translation": "Nor one too tawny.",
+      "words": [
+        {
+          "deva": "नातिकपिलाम्",
+          "gloss": "nor one too tawny"
+        },
+        {
+          "deva": "२४.१५",
+          "gloss": "24.15"
+        }
+      ]
+    },
+    {
+      "number": "24.16",
+      "translation": "Nor a garrulous woman.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वाचाटाम्",
+          "gloss": "a garrulous woman"
+        },
+        {
+          "deva": "२४.१६",
+          "gloss": "24.16"
+        }
+      ]
+    },
+    {
+      "number": "24.17",
+      "translation": "Now there are eight forms of marriage.",
+      "words": [
+        {
+          "deva": "अथाष्टौ",
+          "gloss": "now eight"
+        },
+        {
+          "deva": "विवाहा",
+          "gloss": "marriages"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "२४.१७",
+          "gloss": "24.17"
+        }
+      ]
+    },
+    {
+      "number": "24.18",
+      "translation": "The Brāhma, Daiva, Ārṣa, Prājāpatya, Gāndharva, Āsura, Rākṣasa, and Paiśāca.",
+      "words": [
+        {
+          "deva": "ब्राह्मो",
+          "gloss": "the Brāhma"
+        },
+        {
+          "deva": "दैव",
+          "gloss": "the Daiva"
+        },
+        {
+          "deva": "आर्षः",
+          "gloss": "the Ārṣa"
+        },
+        {
+          "deva": "प्राजापत्यो",
+          "gloss": "the Prājāpatya"
+        },
+        {
+          "deva": "गान्धर्व",
+          "gloss": "the Gāndharva"
+        },
+        {
+          "deva": "आसुरो",
+          "gloss": "the Āsura"
+        },
+        {
+          "deva": "राक्षसः",
+          "gloss": "the Rākṣasa"
+        },
+        {
+          "deva": "पैशाचश्",
+          "gloss": "the Paiśāca"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and so forth"
+        },
+        {
+          "deva": "२४.१८",
+          "gloss": "24.18"
+        }
+      ]
+    },
+    {
+      "number": "24.19",
+      "translation": "The Brāhma is the giving of the maiden to a virtuous man after inviting him.",
+      "words": [
+        {
+          "deva": "आहूय",
+          "gloss": "having invited"
+        },
+        {
+          "deva": "गुणवते",
+          "gloss": "to a virtuous man"
+        },
+        {
+          "deva": "कन्यादानं",
+          "gloss": "the giving of the maiden"
+        },
+        {
+          "deva": "ब्राह्मः",
+          "gloss": "the Brāhma [marriage]"
+        },
+        {
+          "deva": "२४.१९",
+          "gloss": "24.19"
+        }
+      ]
+    },
+    {
+      "number": "24.20",
+      "translation": "The Daiva is [the giving of the maiden] to the officiating priest at a sacrifice.",
+      "words": [
+        {
+          "deva": "यज्ञस्थर्त्विजे",
+          "gloss": "to the officiating priest at a sacrifice"
+        },
+        {
+          "deva": "दैवः",
+          "gloss": "the Daiva [marriage]"
+        },
+        {
+          "deva": "२४.२०",
+          "gloss": "24.20"
+        }
+      ]
+    },
+    {
+      "number": "24.21",
+      "translation": "The Ārṣa is [the marriage] by the taking of a pair of cattle.",
+      "words": [
+        {
+          "deva": "गोमिथुनग्रहणेनार्षः",
+          "gloss": "the Ārṣa is by the taking of a pair of cattle"
+        },
+        {
+          "deva": "२४.२१",
+          "gloss": "24.21"
+        }
+      ]
+    },
+    {
+      "number": "24.22",
+      "translation": "The Prājāpatya is [the marriage] by giving [the maiden] when requested.",
+      "words": [
+        {
+          "deva": "प्रार्थितप्रदानेन",
+          "gloss": "by giving when requested"
+        },
+        {
+          "deva": "प्राजापत्यः",
+          "gloss": "the Prājāpatya [marriage]"
+        },
+        {
+          "deva": "२४.२२",
+          "gloss": "24.22"
+        }
+      ]
+    },
+    {
+      "number": "24.23",
+      "translation": "The Gāndharva is the union of two who are mutually desirous, without mother and father.",
+      "words": [
+        {
+          "deva": "द्वयोः",
+          "gloss": "of the two"
+        },
+        {
+          "deva": "सकामयोर्",
+          "gloss": "mutually desirous"
+        },
+        {
+          "deva": "मातापितृरहितो",
+          "gloss": "without mother and father"
+        },
+        {
+          "deva": "योगो",
+          "gloss": "the union"
+        },
+        {
+          "deva": "गान्धर्वः",
+          "gloss": "the Gāndharva"
+        },
+        {
+          "deva": "२४.२३",
+          "gloss": "24.23"
+        }
+      ]
+    },
+    {
+      "number": "24.24",
+      "translation": "The Āsura is [the marriage] by purchase.",
+      "words": [
+        {
+          "deva": "क्रयेणासुरः",
+          "gloss": "the Āsura is by purchase"
+        },
+        {
+          "deva": "२४.२४",
+          "gloss": "24.24"
+        }
+      ]
+    },
+    {
+      "number": "24.25",
+      "translation": "The Rākṣasa is [the marriage] by capture in battle.",
+      "words": [
+        {
+          "deva": "युद्धहरणेन",
+          "gloss": "by capture in battle"
+        },
+        {
+          "deva": "राक्षसः",
+          "gloss": "the Rākṣasa"
+        },
+        {
+          "deva": "२४.२५",
+          "gloss": "24.25"
+        }
+      ]
+    },
+    {
+      "number": "24.26",
+      "translation": "The Paiśāca is [the marriage] by approaching [a woman] asleep or intoxicated.",
+      "words": [
+        {
+          "deva": "सुप्तप्रमत्ताभिगमनात्",
+          "gloss": "by approaching [a woman] asleep or intoxicated"
+        },
+        {
+          "deva": "पैशाचः",
+          "gloss": "the Paiśāca"
+        },
+        {
+          "deva": "२४.२६",
+          "gloss": "24.26"
+        }
+      ]
+    },
+    {
+      "number": "24.27",
+      "translation": "Among these, the first four are lawful.",
+      "words": [
+        {
+          "deva": "एतेष्व्",
+          "gloss": "among these"
+        },
+        {
+          "deva": "आद्याश्",
+          "gloss": "the first"
+        },
+        {
+          "deva": "चत्वारो",
+          "gloss": "four"
+        },
+        {
+          "deva": "धर्म्याः",
+          "gloss": "lawful"
+        },
+        {
+          "deva": "२४.२७",
+          "gloss": "24.27"
+        }
+      ]
+    },
+    {
+      "number": "24.28",
+      "translation": "The Gāndharva is also [lawful] for kṣatriyas (rājanyas).",
+      "words": [
+        {
+          "deva": "गान्धर्वो",
+          "gloss": "the Gāndharva"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "राजन्यानाम्",
+          "gloss": "for kings (rājanyas)"
+        },
+        {
+          "deva": "२४.२८",
+          "gloss": "24.28"
+        }
+      ]
+    },
+    {
+      "number": "24.29",
+      "translation": "A son by a Brāhma marriage purifies twenty-one men.",
+      "words": [
+        {
+          "deva": "ब्राह्मीपुत्रः",
+          "gloss": "a son by a Brāhma marriage"
+        },
+        {
+          "deva": "पुरुषान्",
+          "gloss": "men"
+        },
+        {
+          "deva": "एकविंशतिं",
+          "gloss": "twenty-one"
+        },
+        {
+          "deva": "पुनीते",
+          "gloss": "purifies"
+        },
+        {
+          "deva": "२४.२९",
+          "gloss": "24.29"
+        }
+      ]
+    },
+    {
+      "number": "24.30",
+      "translation": "A son by a Daiva marriage purifies fourteen.",
+      "words": [
+        {
+          "deva": "दैवीपुत्रश्",
+          "gloss": "a son by a Daiva marriage"
+        },
+        {
+          "deva": "चतुर्दश",
+          "gloss": "fourteen"
+        },
+        {
+          "deva": "२४.३०",
+          "gloss": "24.30"
+        }
+      ]
+    },
+    {
+      "number": "24.31",
+      "translation": "A son by an Ārṣa marriage purifies seven.",
+      "words": [
+        {
+          "deva": "आर्षीपुत्रश्",
+          "gloss": "a son by an Ārṣa marriage"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सप्त",
+          "gloss": "seven"
+        },
+        {
+          "deva": "२४.३१",
+          "gloss": "24.31"
+        }
+      ]
+    },
+    {
+      "number": "24.32",
+      "translation": "A son by a Prājāpatya marriage purifies four.",
+      "words": [
+        {
+          "deva": "प्राजापत्यश्",
+          "gloss": "a son by a Prājāpatya marriage"
+        },
+        {
+          "deva": "चतुरः",
+          "gloss": "four"
+        },
+        {
+          "deva": "२४.३२",
+          "gloss": "24.32"
+        }
+      ]
+    },
+    {
+      "number": "24.33",
+      "translation": "Giving a maiden by the Brāhma marriage, he leads [her] to the world of Brahmā.",
+      "words": [
+        {
+          "deva": "ब्राह्मेण",
+          "gloss": "by the Brāhma"
+        },
+        {
+          "deva": "विवाहेन",
+          "gloss": "marriage"
+        },
+        {
+          "deva": "कन्यां",
+          "gloss": "a maiden"
+        },
+        {
+          "deva": "ददत्",
+          "gloss": "giving"
+        },
+        {
+          "deva": "ब्रह्मलोकं",
+          "gloss": "to the world of Brahmā"
+        },
+        {
+          "deva": "गमयति",
+          "gloss": "he leads"
+        },
+        {
+          "deva": "२४.३३",
+          "gloss": "24.33"
+        }
+      ]
+    },
+    {
+      "number": "24.34",
+      "translation": "By the Daiva marriage, [he leads her] to heaven.",
+      "words": [
+        {
+          "deva": "दैवेन",
+          "gloss": "by the Daiva [marriage]"
+        },
+        {
+          "deva": "स्वर्गम्",
+          "gloss": "to heaven"
+        },
+        {
+          "deva": "२४.३४",
+          "gloss": "24.34"
+        }
+      ]
+    },
+    {
+      "number": "24.35",
+      "translation": "By the Ārṣa marriage, [he leads her] to the world of Viṣṇu.",
+      "words": [
+        {
+          "deva": "आर्षेण",
+          "gloss": "by the Ārṣa [marriage]"
+        },
+        {
+          "deva": "वैष्णवम्",
+          "gloss": "to the world of Viṣṇu"
+        },
+        {
+          "deva": "२४.३५",
+          "gloss": "24.35"
+        }
+      ]
+    },
+    {
+      "number": "24.36",
+      "translation": "By the Prājāpatya marriage, [he leads her] to the world of the gods.",
+      "words": [
+        {
+          "deva": "प्राजापत्येन",
+          "gloss": "by the Prājāpatya [marriage]"
+        },
+        {
+          "deva": "देवलोकम्",
+          "gloss": "to the world of the gods"
+        },
+        {
+          "deva": "२४.३६",
+          "gloss": "24.36"
+        }
+      ]
+    },
+    {
+      "number": "24.37",
+      "translation": "By the Gāndharva marriage, he goes to the world of the Gandharvas.",
+      "words": [
+        {
+          "deva": "गान्धर्वेण",
+          "gloss": "by the Gāndharva [marriage]"
+        },
+        {
+          "deva": "गन्धर्वलोकं",
+          "gloss": "to the world of the Gandharvas"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "he goes"
+        },
+        {
+          "deva": "२४.३७",
+          "gloss": "24.37"
+        }
+      ]
+    },
+    {
+      "number": "24.38",
+      "translation": "The father, paternal grandfather, brother, sakulya, maternal grandfather, and mother are the givers of the maiden.",
+      "words": [
+        {
+          "deva": "पिता",
+          "gloss": "the father"
+        },
+        {
+          "deva": "पितामहो",
+          "gloss": "the paternal grandfather"
+        },
+        {
+          "deva": "भ्राता",
+          "gloss": "the brother"
+        },
+        {
+          "deva": "सकुल्यो",
+          "gloss": "a sakulya (agnatic kinsman)"
+        },
+        {
+          "deva": "मातामहो",
+          "gloss": "the maternal grandfather"
+        },
+        {
+          "deva": "माता",
+          "gloss": "the mother"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and these"
+        },
+        {
+          "deva": "कन्याप्रदाः",
+          "gloss": "the givers of the maiden"
+        },
+        {
+          "deva": "२४.३८",
+          "gloss": "24.38"
+        }
+      ]
+    },
+    {
+      "number": "24.39",
+      "translation": "In the absence of the preceding one, the next in the established order, and so on successively.",
+      "words": [
+        {
+          "deva": "पूर्वाभावे",
+          "gloss": "in the absence of the preceding one"
+        },
+        {
+          "deva": "प्रकृतिस्थः",
+          "gloss": "one standing next in the established order"
+        },
+        {
+          "deva": "परः",
+          "gloss": "the next"
+        },
+        {
+          "deva": "पर",
+          "gloss": "the next"
+        },
+        {
+          "deva": "इति",
+          "gloss": "and so on"
+        },
+        {
+          "deva": "२४.३९",
+          "gloss": "24.39"
+        }
+      ]
+    },
+    {
+      "number": "24.40",
+      "translation": "A maiden should choose her own husband after waiting three seasons; but when three seasons have passed, she is always her own mistress.",
+      "words": [
+        {
+          "deva": "ऋतुत्रयम्",
+          "gloss": "three seasons"
+        },
+        {
+          "deva": "उपास्यैव",
+          "gloss": "having waited indeed"
+        },
+        {
+          "deva": "कन्या",
+          "gloss": "a maiden"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should make"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "for herself"
+        },
+        {
+          "deva": "वरम्",
+          "gloss": "a husband"
+        },
+        {
+          "deva": "ऋतुत्रये",
+          "gloss": "when three seasons"
+        },
+        {
+          "deva": "व्यतीते",
+          "gloss": "have passed"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "प्रभवत्य्",
+          "gloss": "she becomes independent"
+        },
+        {
+          "deva": "आत्मनः",
+          "gloss": "over herself"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "२४.४०",
+          "gloss": "24.40"
+        }
+      ]
+    },
+    {
+      "number": "24.41",
+      "translation": "A maiden who, in her father's house, experiences menstruation without being married—that maiden is to be known as a vṛṣalī; he who takes her does not become defiled.",
+      "words": [
+        {
+          "deva": "पितृवेश्मनि",
+          "gloss": "in her father's house"
+        },
+        {
+          "deva": "या",
+          "gloss": "who"
+        },
+        {
+          "deva": "कन्या",
+          "gloss": "maiden"
+        },
+        {
+          "deva": "रजः",
+          "gloss": "menstruation"
+        },
+        {
+          "deva": "पश्यत्य्",
+          "gloss": "sees"
+        },
+        {
+          "deva": "असंस्कृता",
+          "gloss": "unmarried"
+        },
+        {
+          "deva": "सा",
+          "gloss": "that"
+        },
+        {
+          "deva": "कन्या",
+          "gloss": "maiden"
+        },
+        {
+          "deva": "वृषली",
+          "gloss": "a vṛṣalī"
+        },
+        {
+          "deva": "ज्ञेया",
+          "gloss": "is to be known"
+        },
+        {
+          "deva": "हरंस्",
+          "gloss": "taking [her]"
+        },
+        {
+          "deva": "तां",
+          "gloss": "her"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विदुष्यति",
+          "gloss": "becomes defiled (uncertain)"
+        },
+        {
+          "deva": "२४.४१",
+          "gloss": "24.41"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "24.10",
+      "reading": "चा",
+      "note": "The printed token चा appears to represent ca + ā ('and up to'), supplying the second boundary marker parallel to tv ā; it is kept as printed and glossed provisionally as 'and up to'."
+    },
+    {
+      "unit": "24.41",
+      "reading": "विदुष्यति",
+      "note": "Uncommon verb form, apparently vi-duṣyati ('becomes corrupted/defiled'); glossed provisionally as 'becomes defiled' (compare Vyāsa Smṛti 4.49, where the same form is rendered 'perishes')."
+    }
+  ]
+}

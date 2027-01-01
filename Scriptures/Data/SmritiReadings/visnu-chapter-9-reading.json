@@ -1,0 +1,862 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 9",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_9.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-009.txt",
+    "sha256": "214731cabafb63bd913be730198cb8f30a74ba6238a4fd35e6b7171f0e6135e1",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 9; direct mūla p/lg elements with IDs ViS_9.1–ViS_9.33 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "9.1",
+      "translation": "Now, the ordeal procedure.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "समयक्रिया",
+          "gloss": "the ordeal procedure (samayakriyā)"
+        },
+        {
+          "deva": "९.१",
+          "gloss": "9.1"
+        }
+      ]
+    },
+    {
+      "number": "9.2",
+      "translation": "In cases of treason and violence, [ordeals are administered] at will.",
+      "words": [
+        {
+          "deva": "राजद्रोहसाहसेषु",
+          "gloss": "in treason and violence"
+        },
+        {
+          "deva": "यथाकामम्",
+          "gloss": "at will / as desired"
+        },
+        {
+          "deva": "९.२",
+          "gloss": "9.2"
+        }
+      ]
+    },
+    {
+      "number": "9.3",
+      "translation": "In cases of deposits and theft, [the ordeal is determined] by the value of the property.",
+      "words": [
+        {
+          "deva": "निक्षेपस्तेयेष्व्",
+          "gloss": "in deposits and theft"
+        },
+        {
+          "deva": "अर्थप्रमाणं",
+          "gloss": "the measure/value of the property"
+        },
+        {
+          "deva": "९.३",
+          "gloss": "9.3"
+        }
+      ]
+    },
+    {
+      "number": "9.4",
+      "translation": "In all kinds of property, one should determine the value in gold.",
+      "words": [
+        {
+          "deva": "सर्वेष्व्",
+          "gloss": "in all"
+        },
+        {
+          "deva": "एवार्थजातेषु",
+          "gloss": "indeed in kinds of property (eva + arthajāteṣu)"
+        },
+        {
+          "deva": "मूल्यं",
+          "gloss": "the value/price"
+        },
+        {
+          "deva": "कनकं",
+          "gloss": "in gold"
+        },
+        {
+          "deva": "कल्पयेत्",
+          "gloss": "one should fix/determine"
+        },
+        {
+          "deva": "९.४",
+          "gloss": "9.4"
+        }
+      ]
+    },
+    {
+      "number": "9.5",
+      "translation": "There, when [the amount] is less than a kṛṣṇala, one should cause a śūdra to swear holding dūrvā grass.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "कृष्णलोने",
+          "gloss": "when [the amount is] less than a kṛṣṇala (weight/coin)"
+        },
+        {
+          "deva": "शूद्रं",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "दूर्वाकरं",
+          "gloss": "with dūrvā grass in hand"
+        },
+        {
+          "deva": "शापयेत्",
+          "gloss": "one should cause to swear"
+        },
+        {
+          "deva": "९.५",
+          "gloss": "9.5"
+        }
+      ]
+    },
+    {
+      "number": "9.6",
+      "translation": "For less than two kṛṣṇalas, [he should swear] with sesame in hand.",
+      "words": [
+        {
+          "deva": "द्विकृष्णलोने",
+          "gloss": "when [the amount is] less than two kṛṣṇalas"
+        },
+        {
+          "deva": "तिलकरम्",
+          "gloss": "with sesame in hand"
+        },
+        {
+          "deva": "९.६",
+          "gloss": "9.6"
+        }
+      ]
+    },
+    {
+      "number": "9.7",
+      "translation": "For less than three kṛṣṇalas, with silver in hand.",
+      "words": [
+        {
+          "deva": "त्रिकृष्णलोने",
+          "gloss": "when [the amount is] less than three kṛṣṇalas"
+        },
+        {
+          "deva": "रजतकरम्",
+          "gloss": "with silver in hand"
+        },
+        {
+          "deva": "९.७",
+          "gloss": "9.7"
+        }
+      ]
+    },
+    {
+      "number": "9.8",
+      "translation": "For less than four kṛṣṇalas, with gold in hand.",
+      "words": [
+        {
+          "deva": "चतुःकृष्णलोने",
+          "gloss": "when [the amount is] less than four kṛṣṇalas"
+        },
+        {
+          "deva": "सुवर्णकरम्",
+          "gloss": "with gold in hand"
+        },
+        {
+          "deva": "९.८",
+          "gloss": "9.8"
+        }
+      ]
+    },
+    {
+      "number": "9.9",
+      "translation": "For less than five kṛṣṇalas, with earth lifted by a plough in hand.",
+      "words": [
+        {
+          "deva": "पञ्चकृष्णलोने",
+          "gloss": "when [the amount is] less than five kṛṣṇalas"
+        },
+        {
+          "deva": "सीरोद्धृतमहीकरम्",
+          "gloss": "with earth lifted by a plough in hand"
+        },
+        {
+          "deva": "९.९",
+          "gloss": "9.9"
+        }
+      ]
+    },
+    {
+      "number": "9.10",
+      "translation": "When [the amount] is less than half a suvarṇa, the cup [ordeal] is to be given to a śūdra.",
+      "words": [
+        {
+          "deva": "सुवर्णार्धोने",
+          "gloss": "when [the amount is] less than half a suvarṇa"
+        },
+        {
+          "deva": "कोशो",
+          "gloss": "the cup (kośa ordeal)"
+        },
+        {
+          "deva": "देयः",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "शूद्रस्य",
+          "gloss": "to a śūdra"
+        },
+        {
+          "deva": "९.१०",
+          "gloss": "9.10"
+        }
+      ]
+    },
+    {
+      "number": "9.11",
+      "translation": "Beyond that, according to what is fitting, one of the balance, fire, water, or poison [ordeals].",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "after that"
+        },
+        {
+          "deva": "परं",
+          "gloss": "beyond/further"
+        },
+        {
+          "deva": "यथार्हं",
+          "gloss": "according to fitness/worth"
+        },
+        {
+          "deva": "धटाग्न्युदकविषाणाम्",
+          "gloss": "of the balance, fire, water, and poison"
+        },
+        {
+          "deva": "अन्यतमम्",
+          "gloss": "any one (of them)"
+        },
+        {
+          "deva": "९.११",
+          "gloss": "9.11"
+        }
+      ]
+    },
+    {
+      "number": "9.12",
+      "translation": "When the amount is double, the ordeal procedures as stated above [apply] to a vaiśya.",
+      "words": [
+        {
+          "deva": "द्विगुणे",
+          "gloss": "when double"
+        },
+        {
+          "deva": "ऽर्थे",
+          "gloss": "in property/amount"
+        },
+        {
+          "deva": "यथाभिहिताः",
+          "gloss": "as stated above"
+        },
+        {
+          "deva": "समयक्रिया",
+          "gloss": "ordeal procedures (samayakriyāḥ)"
+        },
+        {
+          "deva": "वैश्यस्य",
+          "gloss": "for a vaiśya"
+        },
+        {
+          "deva": "९.१२",
+          "gloss": "9.12"
+        }
+      ]
+    },
+    {
+      "number": "9.13",
+      "translation": "When triple, to a rājanya.",
+      "words": [
+        {
+          "deva": "त्रिगुणे",
+          "gloss": "when triple"
+        },
+        {
+          "deva": "राजन्यस्य",
+          "gloss": "for a rājanya (kṣatriya)"
+        },
+        {
+          "deva": "९.१३",
+          "gloss": "9.13"
+        }
+      ]
+    },
+    {
+      "number": "9.14",
+      "translation": "When quadruple, to a brāhmaṇa, excluding the cup.",
+      "words": [
+        {
+          "deva": "कोशवर्जं",
+          "gloss": "excluding the cup (kośa)"
+        },
+        {
+          "deva": "चतुर्गुणे",
+          "gloss": "when quadruple"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "for a brāhmaṇa"
+        },
+        {
+          "deva": "९.१४",
+          "gloss": "9.14"
+        }
+      ]
+    },
+    {
+      "number": "9.15",
+      "translation": "One should not give the cup to a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "to a brāhmaṇa"
+        },
+        {
+          "deva": "कोशं",
+          "gloss": "the cup"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "९.१५",
+          "gloss": "9.15"
+        }
+      ]
+    },
+    {
+      "number": "9.16",
+      "translation": "Except [in a case] arising from an act conditioned by a future time or agreement.",
+      "words": [
+        {
+          "deva": "अन्यत्रागामिकालसमयनिबन्धनक्रियातः",
+          "gloss": "except from an act conditioned by a future time or agreement (uncertain)"
+        },
+        {
+          "deva": "९.१६",
+          "gloss": "9.16"
+        }
+      ]
+    },
+    {
+      "number": "9.17",
+      "translation": "In place of the cup, one should cause a brāhmaṇa to swear holding earth lifted from a furrow.",
+      "words": [
+        {
+          "deva": "कोशस्थाने",
+          "gloss": "in place of the cup"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "सीतोद्धृतमहीकरम्",
+          "gloss": "with earth lifted from a furrow in hand"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just/indeed (eva)"
+        },
+        {
+          "deva": "शापयेत्",
+          "gloss": "one should cause to swear"
+        },
+        {
+          "deva": "९.१७",
+          "gloss": "9.17"
+        }
+      ]
+    },
+    {
+      "number": "9.18",
+      "translation": "When a fault has been seen previously, even in a small matter, one should cause one of the divine ordeals to be performed.",
+      "words": [
+        {
+          "deva": "प्राग्दृष्टदोषे",
+          "gloss": "when a fault has previously been seen"
+        },
+        {
+          "deva": "स्वल्पे",
+          "gloss": "small"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "even (api)"
+        },
+        {
+          "deva": "अर्थे",
+          "gloss": "in a matter/amount"
+        },
+        {
+          "deva": "दिव्यानाम्",
+          "gloss": "of divine ordeals"
+        },
+        {
+          "deva": "अन्यतमम्",
+          "gloss": "any one"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just/indeed"
+        },
+        {
+          "deva": "कारयेत्",
+          "gloss": "one should cause [to be performed]"
+        },
+        {
+          "deva": "९.१८",
+          "gloss": "9.18"
+        }
+      ]
+    },
+    {
+      "number": "9.19",
+      "translation": "When good men are present, known good conduct [suffices]; not [even] in a great matter [is an ordeal required].",
+      "words": [
+        {
+          "deva": "सत्सु",
+          "gloss": "when good men are present"
+        },
+        {
+          "deva": "विदितं",
+          "gloss": "known"
+        },
+        {
+          "deva": "सच्",
+          "gloss": "good"
+        },
+        {
+          "deva": "चरितं",
+          "gloss": "conduct"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "महत्य्",
+          "gloss": "in a great"
+        },
+        {
+          "deva": "अर्थे",
+          "gloss": "matter/amount"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even (api)"
+        },
+        {
+          "deva": "९.१९",
+          "gloss": "9.19"
+        }
+      ]
+    },
+    {
+      "number": "9.20",
+      "translation": "The accuser should stake his head.",
+      "words": [
+        {
+          "deva": "अभियोक्ता",
+          "gloss": "the accuser/plaintiff"
+        },
+        {
+          "deva": "वर्तयेच्",
+          "gloss": "should stake/wager (causative of vṛt)"
+        },
+        {
+          "deva": "छीर्षम्",
+          "gloss": "the head"
+        },
+        {
+          "deva": "९.२०",
+          "gloss": "9.20"
+        }
+      ]
+    },
+    {
+      "number": "9.21",
+      "translation": "And the accused should perform the ordeal.",
+      "words": [
+        {
+          "deva": "अभियुक्तश्",
+          "gloss": "the accused"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दिव्यं",
+          "gloss": "the ordeal"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "९.२१",
+          "gloss": "9.21"
+        }
+      ]
+    },
+    {
+      "number": "9.22",
+      "translation": "In cases of treason and violence, even without the staking of the head.",
+      "words": [
+        {
+          "deva": "राजद्रोहसाहसेषु",
+          "gloss": "in treason and violence"
+        },
+        {
+          "deva": "विनापि",
+          "gloss": "even without (vinā + api)"
+        },
+        {
+          "deva": "शीर्षवर्तनात्",
+          "gloss": "the staking of the head"
+        },
+        {
+          "deva": "९.२२",
+          "gloss": "9.22"
+        }
+      ]
+    },
+    {
+      "number": "9.23",
+      "translation": "To women, brāhmaṇas, the disabled, the infirm, and the sick, the balance [ordeal] is to be given.",
+      "words": [
+        {
+          "deva": "स्त्रीब्राह्मणविकलासमर्थरोगिणां",
+          "gloss": "of women, brāhmaṇas, the disabled, the infirm, and the sick"
+        },
+        {
+          "deva": "तुला",
+          "gloss": "the balance (ordeal)"
+        },
+        {
+          "deva": "देया",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "९.२३",
+          "gloss": "9.23"
+        }
+      ]
+    },
+    {
+      "number": "9.24",
+      "translation": "And it is not [to be given] when the wind blows.",
+      "words": [
+        {
+          "deva": "सा",
+          "gloss": "it (the balance)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वाति",
+          "gloss": "when [the wind] blows"
+        },
+        {
+          "deva": "वायौ",
+          "gloss": "in the wind"
+        },
+        {
+          "deva": "९.२४",
+          "gloss": "9.24"
+        }
+      ]
+    },
+    {
+      "number": "9.25",
+      "translation": "Fire is not to be given to lepers, the infirm, or blacksmiths.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुष्ठ्यसमर्थलोहकाराणाम्",
+          "gloss": "to lepers, the infirm, and blacksmiths"
+        },
+        {
+          "deva": "अग्निर्",
+          "gloss": "fire"
+        },
+        {
+          "deva": "देयः",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "९.२५",
+          "gloss": "9.25"
+        }
+      ]
+    },
+    {
+      "number": "9.26",
+      "translation": "And in autumn and summer [not].",
+      "words": [
+        {
+          "deva": "शरद्ग्रीष्मयोश्",
+          "gloss": "in autumn and summer"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९.२६",
+          "gloss": "9.26"
+        }
+      ]
+    },
+    {
+      "number": "9.27",
+      "translation": "Poison is not to be given to lepers, the bilious, or brāhmaṇas.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुष्ठिपैत्तिकब्राह्मणानां",
+          "gloss": "to lepers, the bilious, and brāhmaṇas"
+        },
+        {
+          "deva": "विषं",
+          "gloss": "poison"
+        },
+        {
+          "deva": "देयम्",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "९.२७",
+          "gloss": "9.27"
+        }
+      ]
+    },
+    {
+      "number": "9.28",
+      "translation": "And in the rainy season [not].",
+      "words": [
+        {
+          "deva": "प्रावृषि",
+          "gloss": "in the rainy season"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९.२८",
+          "gloss": "9.28"
+        }
+      ]
+    },
+    {
+      "number": "9.29",
+      "translation": "And water is not to be given to those afflicted with phlegmatic disease, the timid, those suffering from asthma and cough, or those living on water.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "श्लेष्मव्याध्यर्दितानां",
+          "gloss": "to those afflicted with phlegmatic disease"
+        },
+        {
+          "deva": "भीरूणां",
+          "gloss": "to cowards/timid persons"
+        },
+        {
+          "deva": "श्वासकासिनाम्",
+          "gloss": "to those suffering from asthma and cough"
+        },
+        {
+          "deva": "अम्बुजीविनां",
+          "gloss": "to water-dwellers / those living on water (uncertain)"
+        },
+        {
+          "deva": "चोदकम्",
+          "gloss": "and water (ca + udakam)"
+        },
+        {
+          "deva": "९.२९",
+          "gloss": "9.29"
+        }
+      ]
+    },
+    {
+      "number": "9.30",
+      "translation": "And in winter and the cold season [not].",
+      "words": [
+        {
+          "deva": "हेमन्तशिशिरयोश्",
+          "gloss": "in winter and the cold season"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "९.३०",
+          "gloss": "9.30"
+        }
+      ]
+    },
+    {
+      "number": "9.31",
+      "translation": "The cup [ordeal] is not to be given to atheists.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नास्तिकेभ्यः",
+          "gloss": "to atheists/unbelievers"
+        },
+        {
+          "deva": "कोशो",
+          "gloss": "the cup (kośa ordeal)"
+        },
+        {
+          "deva": "देयः",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "९.३१",
+          "gloss": "9.31"
+        }
+      ]
+    },
+    {
+      "number": "9.32",
+      "translation": "And not in a country afflicted by disease, death, or calamity.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "देशे",
+          "gloss": "in a country/land"
+        },
+        {
+          "deva": "व्याधिमरकोपसृष्टे",
+          "gloss": "afflicted by disease, death, and calamity"
+        },
+        {
+          "deva": "चे",
+          "gloss": "and (irregular चे for च; uncertain)"
+        },
+        {
+          "deva": "९.३२",
+          "gloss": "9.32"
+        }
+      ]
+    },
+    {
+      "number": "9.33",
+      "translation": "Having summoned at sunrise one who has bathed wearing clothes and fasted, he should cause all the divine ordeals [to be performed] in the presence of gods and brāhmaṇas.",
+      "words": [
+        {
+          "deva": "सचैलस्नातम्",
+          "gloss": "one who has bathed wearing clothes"
+        },
+        {
+          "deva": "आहूय",
+          "gloss": "having summoned"
+        },
+        {
+          "deva": "सूर्योदय",
+          "gloss": "at sunrise (printed stem for locative)"
+        },
+        {
+          "deva": "उपोषितम्",
+          "gloss": "one who has fasted"
+        },
+        {
+          "deva": "कारयेत्",
+          "gloss": "he should cause [to perform]"
+        },
+        {
+          "deva": "सर्वदिव्यानि",
+          "gloss": "all divine ordeals"
+        },
+        {
+          "deva": "देवब्राह्मणसंनिधौ",
+          "gloss": "in the presence of gods and brāhmaṇas"
+        },
+        {
+          "deva": "९.३३",
+          "gloss": "9.33"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "9.16",
+      "reading": "अन्यत्रागामिकालसमयनिबन्धनक्रियातः",
+      "note": "The long compound is obscure: the sense of आगामिकालसमयनिबन्धनक्रिया ('an act conditioned by a future time or agreement') and its exception clause is uncertain; rendered provisionally."
+    },
+    {
+      "unit": "9.29",
+      "reading": "अम्बुजीविनां",
+      "note": "अम्बुजीविन् may denote aquatic creatures or people living on water (e.g. fishermen/boatmen); the latter is adopted provisionally in context."
+    },
+    {
+      "unit": "9.32",
+      "reading": "चे",
+      "note": "Printed चे is irregular for च ('and'); retained as printed and glossed as 'and' with uncertainty."
+    },
+    {
+      "unit": "9.33",
+      "reading": "सूर्योदय",
+      "note": "Printed सूर्योदय lacks the expected locative ending -ए (सूर्योदये); construed adverbially with आहूय as 'at sunrise'."
+    }
+  ]
+}

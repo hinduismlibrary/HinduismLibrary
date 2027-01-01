@@ -1,0 +1,642 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 57",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_57.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-057.txt",
+    "sha256": "e80420f58c39e47a5393ef85046b7e9afec6e4f869dab9923b4d1e77d6a96552",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 57; direct mūla p/lg elements with IDs ViS_57.1–ViS_57.16 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "57.1",
+      "translation": "Now (those) to be shunned (are stated).",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "त्याज्याः",
+          "gloss": "to be shunned (avoided)"
+        },
+        {
+          "deva": "५७.१",
+          "gloss": "57.1"
+        }
+      ]
+    },
+    {
+      "number": "57.2",
+      "translation": "The Vrātyas.",
+      "words": [
+        {
+          "deva": "व्रात्याः",
+          "gloss": "the Vrātyas"
+        },
+        {
+          "deva": "५७.२",
+          "gloss": "57.2"
+        }
+      ]
+    },
+    {
+      "number": "57.3",
+      "translation": "The fallen.",
+      "words": [
+        {
+          "deva": "पतिताः",
+          "gloss": "the fallen (outcastes)"
+        },
+        {
+          "deva": "५७.३",
+          "gloss": "57.3"
+        }
+      ]
+    },
+    {
+      "number": "57.4",
+      "translation": "Those impure for three generations on the mother's and the father's side.",
+      "words": [
+        {
+          "deva": "त्रिपुरुषं",
+          "gloss": "for three generations"
+        },
+        {
+          "deva": "मातृतः",
+          "gloss": "on the mother's side"
+        },
+        {
+          "deva": "पितृतश्",
+          "gloss": "on the father's side"
+        },
+        {
+          "deva": "चाशुद्धाः",
+          "gloss": "and impure (ca + aśuddhāḥ)"
+        },
+        {
+          "deva": "५७.४",
+          "gloss": "57.4"
+        }
+      ]
+    },
+    {
+      "number": "57.5",
+      "translation": "All of them are indeed not to be eaten with, and their gifts are not to be accepted.",
+      "words": [
+        {
+          "deva": "सर्व",
+          "gloss": "all"
+        },
+        {
+          "deva": "एवाभोज्याश्",
+          "gloss": "indeed not to be eaten with (eva + abhojyāḥ)"
+        },
+        {
+          "deva": "चाप्रतिग्राह्याः",
+          "gloss": "and not to be accepted (ca + apratigrāhyāḥ)"
+        },
+        {
+          "deva": "५७.५",
+          "gloss": "57.5"
+        }
+      ]
+    },
+    {
+      "number": "57.6",
+      "translation": "And one should avoid the occasion of accepting gifts from those whose gifts are not to be accepted.",
+      "words": [
+        {
+          "deva": "अप्रतिग्राह्येभ्यश्",
+          "gloss": "from those not to be accepted"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रतिग्रहप्रसङ्गं",
+          "gloss": "the occasion of accepting a gift"
+        },
+        {
+          "deva": "वर्जयेत्",
+          "gloss": "one should avoid"
+        },
+        {
+          "deva": "५७.६",
+          "gloss": "57.6"
+        }
+      ]
+    },
+    {
+      "number": "57.7",
+      "translation": "By accepting gifts the Brahmanical radiance of Brahmins perishes.",
+      "words": [
+        {
+          "deva": "प्रतिग्रहेण",
+          "gloss": "by accepting gifts"
+        },
+        {
+          "deva": "ब्राह्मणानां",
+          "gloss": "of Brahmins"
+        },
+        {
+          "deva": "ब्राह्मं",
+          "gloss": "Brahmanical"
+        },
+        {
+          "deva": "तेजः",
+          "gloss": "radiance (tejas)"
+        },
+        {
+          "deva": "प्रणश्यति",
+          "gloss": "perishes"
+        },
+        {
+          "deva": "५७.७",
+          "gloss": "57.7"
+        }
+      ]
+    },
+    {
+      "number": "57.8",
+      "translation": "Whoever accepts a gift without knowing the rule for accepting gifts of goods, he sinks together with the giver.",
+      "words": [
+        {
+          "deva": "द्रव्याणां",
+          "gloss": "of goods"
+        },
+        {
+          "deva": "वाविज्ञाय",
+          "gloss": "not knowing (vā + avijñāya; uncertain)"
+        },
+        {
+          "deva": "प्रतिग्रहविधिं",
+          "gloss": "the rule for accepting gifts"
+        },
+        {
+          "deva": "यः",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "प्रतिग्रहं",
+          "gloss": "acceptance (of a gift)"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "would make"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "दात्रा",
+          "gloss": "with the donor"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together with"
+        },
+        {
+          "deva": "निमज्जति",
+          "gloss": "sinks"
+        },
+        {
+          "deva": "५७.८",
+          "gloss": "57.8"
+        }
+      ]
+    },
+    {
+      "number": "57.9",
+      "translation": "And he who, being able to accept gifts, avoids accepting a gift, obtains the world of donors.",
+      "words": [
+        {
+          "deva": "प्रतिग्रहसमर्थश्",
+          "gloss": "able to accept gifts"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यः",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "प्रतिग्रहं",
+          "gloss": "acceptance of a gift"
+        },
+        {
+          "deva": "वर्जयेत्",
+          "gloss": "should avoid"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "दातृलोकम्",
+          "gloss": "the world of donors"
+        },
+        {
+          "deva": "अवाप्नोति",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "५७.९",
+          "gloss": "57.9"
+        }
+      ]
+    },
+    {
+      "number": "57.10",
+      "translation": "He should not reject presents offered of fuel, water, roots, fruits, an assurance of safety, meat, honey, a bed, a seat, a house, flowers, curds, and vegetables.",
+      "words": [
+        {
+          "deva": "एधोदकमूलफलाभयामिषमधुशय्यासनगृहपुष्पदधिशाकंश्",
+          "gloss": "fuel, water, roots, fruits, abhaya (assurance of safety?) (uncertain), meat, honey, bed, seat, house, flowers, curds, and vegetables"
+        },
+        {
+          "deva": "चाभ्युद्यतान्",
+          "gloss": "and offered (ca + abhyudyatān)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "निर्णुदेत्",
+          "gloss": "should reject"
+        },
+        {
+          "deva": "५७.१०",
+          "gloss": "57.10"
+        }
+      ]
+    },
+    {
+      "number": "57.11",
+      "translation": "Prajāpati held that alms offered after being summoned, not solicited beforehand, are to be accepted even from a wrongdoer.",
+      "words": [
+        {
+          "deva": "आहूयाभ्युद्यतां",
+          "gloss": "offered after being summoned (āhūya + abhyudyatām)"
+        },
+        {
+          "deva": "भिक्षां",
+          "gloss": "alms"
+        },
+        {
+          "deva": "पुरस्ताद्",
+          "gloss": "beforehand"
+        },
+        {
+          "deva": "अनुचोदिताम्",
+          "gloss": "not solicited"
+        },
+        {
+          "deva": "ग्राह्यां",
+          "gloss": "to be accepted"
+        },
+        {
+          "deva": "प्रजापतिर्",
+          "gloss": "Prajāpati"
+        },
+        {
+          "deva": "मेने",
+          "gloss": "held (considered)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "दुष्कृतकर्मणः",
+          "gloss": "of one who has committed evil"
+        },
+        {
+          "deva": "५७.११",
+          "gloss": "57.11"
+        }
+      ]
+    },
+    {
+      "number": "57.12",
+      "translation": "His ancestors do not eat for ten and five years, and the fire does not convey the oblation, for whoever despises that (alms).",
+      "words": [
+        {
+          "deva": "नाश्नन्ति",
+          "gloss": "do not eat (na + aśnanti)"
+        },
+        {
+          "deva": "पितरस्",
+          "gloss": "the ancestors"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "दश",
+          "gloss": "ten"
+        },
+        {
+          "deva": "वर्षाणि",
+          "gloss": "years"
+        },
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हव्यं",
+          "gloss": "oblation"
+        },
+        {
+          "deva": "वहत्य्",
+          "gloss": "carries (conveys)"
+        },
+        {
+          "deva": "अग्निर्",
+          "gloss": "fire"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "ताम्",
+          "gloss": "it (that alms)"
+        },
+        {
+          "deva": "अभ्यवमन्यते",
+          "gloss": "despises"
+        },
+        {
+          "deva": "५७.१२",
+          "gloss": "57.12"
+        }
+      ]
+    },
+    {
+      "number": "57.13",
+      "translation": "Wishing to maintain elders and dependents, and to honor the ancestors and gods, he should accept gifts from all sides; but he should not thereby satisfy himself.",
+      "words": [
+        {
+          "deva": "गुरून्",
+          "gloss": "elders"
+        },
+        {
+          "deva": "भृत्यान्",
+          "gloss": "dependents"
+        },
+        {
+          "deva": "उज्जिहीर्षुर्",
+          "gloss": "wishing to maintain (support)"
+        },
+        {
+          "deva": "अर्चिष्यन्",
+          "gloss": "wishing to honor"
+        },
+        {
+          "deva": "पितृदेवताः",
+          "gloss": "the ancestors and gods"
+        },
+        {
+          "deva": "सर्वतः",
+          "gloss": "from all sides"
+        },
+        {
+          "deva": "प्रतिगृह्णीयान्",
+          "gloss": "should accept"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "तृप्येत्",
+          "gloss": "should be satisfied"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "thereby"
+        },
+        {
+          "deva": "५७.१३",
+          "gloss": "57.13"
+        }
+      ]
+    },
+    {
+      "number": "57.14",
+      "translation": "But even when capable of accepting gifts for these purposes, he should not accept from a wanton woman, a eunuch, a fallen person, or similarly from an enemy.",
+      "words": [
+        {
+          "deva": "एतेष्व्",
+          "gloss": "in these"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कार्येषु",
+          "gloss": "purposes"
+        },
+        {
+          "deva": "समर्थस्",
+          "gloss": "being able"
+        },
+        {
+          "deva": "तत्प्रतिग्रहे",
+          "gloss": "in that acceptance (of gifts)"
+        },
+        {
+          "deva": "नादद्यात्",
+          "gloss": "he should not take (na + ādad yāt)"
+        },
+        {
+          "deva": "कुलटाषण्ढपतितेभ्यस्",
+          "gloss": "from a wanton woman, a eunuch, a fallen person"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "similarly"
+        },
+        {
+          "deva": "द्विषः",
+          "gloss": "from an enemy (hater)"
+        },
+        {
+          "deva": "५७.१४",
+          "gloss": "57.14"
+        }
+      ]
+    },
+    {
+      "number": "57.15",
+      "translation": "But after the elders have passed away, or while dwelling in the house without them, seeking a livelihood for himself, he should always accept gifts from the virtuous.",
+      "words": [
+        {
+          "deva": "गुरुषु",
+          "gloss": "when the elders"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "अभ्यतीतेषु",
+          "gloss": "have passed away"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "तैर्",
+          "gloss": "them"
+        },
+        {
+          "deva": "गृहे",
+          "gloss": "in the house"
+        },
+        {
+          "deva": "वसन्",
+          "gloss": "dwelling"
+        },
+        {
+          "deva": "आत्मनो",
+          "gloss": "of himself"
+        },
+        {
+          "deva": "वृत्तिम्",
+          "gloss": "livelihood"
+        },
+        {
+          "deva": "अन्विच्छन्",
+          "gloss": "seeking"
+        },
+        {
+          "deva": "गृह्णीयात्",
+          "gloss": "should accept"
+        },
+        {
+          "deva": "साधुतः",
+          "gloss": "from good people"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "५७.१५",
+          "gloss": "57.15"
+        }
+      ]
+    },
+    {
+      "number": "57.16",
+      "translation": "A share-cropper, a family friend, slaves, cowherds, and barbers—these among Śūdras are ones whose food may be eaten, and also one who offers himself.",
+      "words": [
+        {
+          "deva": "अर्धिकः",
+          "gloss": "a share-cropper (ardhika)"
+        },
+        {
+          "deva": "कुलमित्रं",
+          "gloss": "a family friend"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दासगोपालनापिताः",
+          "gloss": "slaves, cowherds, and barbers"
+        },
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "शूद्रेषु",
+          "gloss": "among Śūdras"
+        },
+        {
+          "deva": "भोज्यान्ना",
+          "gloss": "whose food may be eaten"
+        },
+        {
+          "deva": "यश्",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "चात्मानं",
+          "gloss": "and himself (ca + ātmānam)"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "offers (surrenders)"
+        },
+        {
+          "deva": "५७.१६",
+          "gloss": "57.16"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "57.8",
+      "reading": "वाविज्ञाय",
+      "note": "Analyzed as vā + avijñāya; the force of the particle vā is unclear (emphatic or 'or'), so glossed provisionally as 'not knowing'."
+    },
+    {
+      "unit": "57.10",
+      "reading": "अभय",
+      "note": "The item abhaya in the list of gifts may mean 'an assurance of safety' or a food/vegetable item; glossed provisionally as 'an assurance of safety'."
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 77",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_77.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-077.txt",
+    "sha256": "fd560552fc1c24395a3618508cca65492a440c87ccfdd9fbe067d308a7ef9464",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 77; direct mūla p/lg elements with IDs ViS_77.1–ViS_77.9 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "77.1",
+      "translation": "The sun's transit.",
+      "words": [
+        {
+          "deva": "आदित्यसंक्रमणम्",
+          "gloss": "the sun's transit (saṅkrāmaṇa)"
+        },
+        {
+          "deva": "७७.१",
+          "gloss": "77.1"
+        }
+      ]
+    },
+    {
+      "number": "77.2",
+      "translation": "The two equinoxes.",
+      "words": [
+        {
+          "deva": "विषुवद्द्वयम्",
+          "gloss": "the pair of equinoxes (viṣuvat)"
+        },
+        {
+          "deva": "७७.२",
+          "gloss": "77.2"
+        }
+      ]
+    },
+    {
+      "number": "77.3",
+      "translation": "Especially the two solstices.",
+      "words": [
+        {
+          "deva": "विशेषेणायनद्वयम्",
+          "gloss": "especially the two solstices (ayana)"
+        },
+        {
+          "deva": "७७.३",
+          "gloss": "77.3"
+        }
+      ]
+    },
+    {
+      "number": "77.4",
+      "translation": "Vyatīpāta.",
+      "words": [
+        {
+          "deva": "व्यतीपातः",
+          "gloss": "Vyatīpāta (astrological conjunction)"
+        },
+        {
+          "deva": "७७.४",
+          "gloss": "77.4"
+        }
+      ]
+    },
+    {
+      "number": "77.5",
+      "translation": "One's birth asterism.",
+      "words": [
+        {
+          "deva": "जन्मर्क्षम्",
+          "gloss": "birth asterism"
+        },
+        {
+          "deva": "७७.५",
+          "gloss": "77.5"
+        }
+      ]
+    },
+    {
+      "number": "77.6",
+      "translation": "And Abhyudaya.",
+      "words": [
+        {
+          "deva": "अभ्युदयश्",
+          "gloss": "Abhyudaya (auspicious day)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७७.६",
+          "gloss": "77.6"
+        }
+      ]
+    },
+    {
+      "number": "77.7",
+      "translation": "Prajāpati declares these to be optional śrāddha times; whatever śrāddha is given on these serves for endlessness.",
+      "words": [
+        {
+          "deva": "एतांस्",
+          "gloss": "these"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "श्राद्धकालान्",
+          "gloss": "śrāddha times"
+        },
+        {
+          "deva": "वै",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "काम्यान्",
+          "gloss": "optional (kāmya)"
+        },
+        {
+          "deva": "आह",
+          "gloss": "declares"
+        },
+        {
+          "deva": "प्रजापतिः",
+          "gloss": "Prajāpati"
+        },
+        {
+          "deva": "श्राद्धम्",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "एतेषु",
+          "gloss": "on these"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "दत्तं",
+          "gloss": "given"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "आनन्त्याय",
+          "gloss": "for endlessness"
+        },
+        {
+          "deva": "कल्पते",
+          "gloss": "is fit"
+        },
+        {
+          "deva": "७७.७",
+          "gloss": "77.7"
+        }
+      ]
+    },
+    {
+      "number": "77.8",
+      "translation": "At twilight and at night śrāddha should not be performed by discerning men; but at those two it is to be performed if there should be an appearance of Rāhu.",
+      "words": [
+        {
+          "deva": "संध्यारात्र्योर्",
+          "gloss": "at twilight and night"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कर्तव्यं",
+          "gloss": "to be performed"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "खलु",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "विचक्षणैः",
+          "gloss": "by discerning men"
+        },
+        {
+          "deva": "तयोर्",
+          "gloss": "at those two"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कर्तव्यं",
+          "gloss": "to be performed"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "स्याद्",
+          "gloss": "there should be"
+        },
+        {
+          "deva": "राहुदर्शनम्",
+          "gloss": "appearance of Rāhu"
+        },
+        {
+          "deva": "७७.८",
+          "gloss": "77.8"
+        }
+      ]
+    },
+    {
+      "number": "77.9",
+      "translation": "Śrāddha given at the appearance of Rāhu, verily, endures as long as moon and stars, is full of merit and grants all desires, and reaches the ancestors.",
+      "words": [
+        {
+          "deva": "राहुदर्शनदत्तं",
+          "gloss": "given at the appearance of Rāhu"
+        },
+        {
+          "deva": "हि",
+          "gloss": "verily"
+        },
+        {
+          "deva": "श्राद्धम्",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "आचन्द्रतारकम्",
+          "gloss": "as long as moon and stars"
+        },
+        {
+          "deva": "गुणवत्सर्वकामीयं",
+          "gloss": "possessing virtue and granting all desires"
+        },
+        {
+          "deva": "पितॄणाम्",
+          "gloss": "of the ancestors"
+        },
+        {
+          "deva": "उपतिष्ठते",
+          "gloss": "reaches"
+        },
+        {
+          "deva": "७७.९",
+          "gloss": "77.9"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

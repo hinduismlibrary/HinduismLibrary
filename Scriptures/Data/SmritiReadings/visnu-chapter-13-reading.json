@@ -1,0 +1,308 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 13",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_13.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-013.txt",
+    "sha256": "f2a349cfe03ca85d6cc031ddf1f857a2865e79fa73a1c01b1d21c29f0c696bc8",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 13; direct mūla p/lg elements with IDs ViS_13.1–ViS_13.7 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "13.1",
+      "translation": "Now, the poison [ordeal].",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "विषम्",
+          "gloss": "the poison (ordeal)"
+        },
+        {
+          "deva": "१३.१",
+          "gloss": "13.1"
+        }
+      ]
+    },
+    {
+      "number": "13.2",
+      "translation": "All poisons are not to be administered,",
+      "words": [
+        {
+          "deva": "विषान्य्",
+          "gloss": "poisons (printed sandhi form)"
+        },
+        {
+          "deva": "अदेयानि",
+          "gloss": "not to be given/administered"
+        },
+        {
+          "deva": "सार्वाणि",
+          "gloss": "all (printed सार्वाणि; uncertain)"
+        },
+        {
+          "deva": "१३.२",
+          "gloss": "13.2"
+        }
+      ]
+    },
+    {
+      "number": "13.3",
+      "translation": "except the Śārṅga originating in the Himālaya.",
+      "words": [
+        {
+          "deva": "ऋते",
+          "gloss": "except"
+        },
+        {
+          "deva": "हिमाचलोद्भवात्",
+          "gloss": "originating in the Himālaya"
+        },
+        {
+          "deva": "शार्ङ्गात्",
+          "gloss": "the Śārṅga (poison) (uncertain)"
+        },
+        {
+          "deva": "१३.३",
+          "gloss": "13.3"
+        }
+      ]
+    },
+    {
+      "number": "13.4",
+      "translation": "And he should give the accused seven barley grains of it, dipped in ghee.",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "of it (the poison)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यवसप्तकं",
+          "gloss": "seven barley grains"
+        },
+        {
+          "deva": "घृतप्लुतम्",
+          "gloss": "dipped in ghee"
+        },
+        {
+          "deva": "अभिशस्ताय",
+          "gloss": "to the accused"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "१३.४",
+          "gloss": "13.4"
+        }
+      ]
+    },
+    {
+      "number": "13.5",
+      "translation": "If the poison is digested easily, without violent impulses or exhaustion, then, knowing him to be pure, he should release him at the end of the day.",
+      "words": [
+        {
+          "deva": "विषं",
+          "gloss": "the poison"
+        },
+        {
+          "deva": "वेगक्लमापेतं",
+          "gloss": "free from violent impulses and exhaustion"
+        },
+        {
+          "deva": "सुखेन",
+          "gloss": "easily/comfortably"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "जीर्यते",
+          "gloss": "it is digested"
+        },
+        {
+          "deva": "विशुद्धं",
+          "gloss": "pure"
+        },
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ज्ञात्वा",
+          "gloss": "having known"
+        },
+        {
+          "deva": "दिवसान्ते",
+          "gloss": "at the end of the day"
+        },
+        {
+          "deva": "विसर्जयेत्",
+          "gloss": "he should release"
+        },
+        {
+          "deva": "१३.५",
+          "gloss": "13.5"
+        }
+      ]
+    },
+    {
+      "number": "13.6",
+      "translation": "Because you are poison and because you are terrible, you are cruel to all embodied beings; O Poison, you alone know those things which humans do not know.",
+      "words": [
+        {
+          "deva": "विषत्वाद्",
+          "gloss": "because of being poison"
+        },
+        {
+          "deva": "विषमत्वाच्",
+          "gloss": "and because of being terrible/uneven"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "क्रूरं",
+          "gloss": "cruel/harsh"
+        },
+        {
+          "deva": "त्वं",
+          "gloss": "you"
+        },
+        {
+          "deva": "सर्वदेहिनाम्",
+          "gloss": "to all embodied beings"
+        },
+        {
+          "deva": "त्वम्",
+          "gloss": "you"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone/indeed"
+        },
+        {
+          "deva": "विष",
+          "gloss": "O Poison"
+        },
+        {
+          "deva": "जानीषे",
+          "gloss": "you know/discern"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विदुर्",
+          "gloss": "they know"
+        },
+        {
+          "deva": "यानि",
+          "gloss": "which"
+        },
+        {
+          "deva": "मानुषाः",
+          "gloss": "humans"
+        },
+        {
+          "deva": "१३.६",
+          "gloss": "13.6"
+        }
+      ]
+    },
+    {
+      "number": "13.7",
+      "translation": "This man, accused in a legal proceeding, wishes purity; therefore you ought to rescue him from this doubt according to dharma.",
+      "words": [
+        {
+          "deva": "व्यवहाराभिशस्तो",
+          "gloss": "accused in a legal proceeding"
+        },
+        {
+          "deva": "ऽयं",
+          "gloss": "this"
+        },
+        {
+          "deva": "मानुषः",
+          "gloss": "man"
+        },
+        {
+          "deva": "शुद्धिम्",
+          "gloss": "purity"
+        },
+        {
+          "deva": "इच्छति",
+          "gloss": "wishes"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "एनं",
+          "gloss": "him"
+        },
+        {
+          "deva": "संशयाद्",
+          "gloss": "from doubt"
+        },
+        {
+          "deva": "अस्माद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "धर्मतस्",
+          "gloss": "according to dharma"
+        },
+        {
+          "deva": "त्रातुम्",
+          "gloss": "to rescue"
+        },
+        {
+          "deva": "अर्हसि",
+          "gloss": "you ought"
+        },
+        {
+          "deva": "१३.७",
+          "gloss": "13.7"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "13.2",
+      "reading": "सार्वाणि",
+      "note": "The source prints सार्वाणि where सर्वाणि ('all') is expected (or an unusual sārva, 'universal'); the reading is retained and glossed provisionally."
+    },
+    {
+      "unit": "13.3",
+      "reading": "शार्ङ्गात्",
+      "note": "Śārṅga is retained as the name of a poison from the Himālaya; its precise botanical identification is not specified in the source."
+    }
+  ]
+}

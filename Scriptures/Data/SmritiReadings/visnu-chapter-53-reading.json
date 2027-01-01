@@ -1,0 +1,317 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 53",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_53.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-053.txt",
+    "sha256": "a9bfce054f8255ff1b540f918d42540b6b0b29c70b93b09a5461d9192043b960",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 53; direct mūla p/lg elements with IDs ViS_53.1–ViS_53.9 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "53.1",
+      "translation": "Now, for approaching one who should not be approached, he should perform the prājāpatya [penance] for a year according to the rule of the Great Vow, wearing bark garments in the forest.",
+      "words": [
+        {
+          "deva": "अथागम्यागमने",
+          "gloss": "now, in approaching the unapproachable"
+        },
+        {
+          "deva": "महाव्रतविधानेनाब्दं",
+          "gloss": "for a year according to the rule of the Great Vow"
+        },
+        {
+          "deva": "चीरवासा",
+          "gloss": "wearing bark garments"
+        },
+        {
+          "deva": "वने",
+          "gloss": "in the forest"
+        },
+        {
+          "deva": "प्राजापत्यं",
+          "gloss": "the prājāpatya penance"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५३.१",
+          "gloss": "53.1"
+        }
+      ]
+    },
+    {
+      "number": "53.2",
+      "translation": "And in approaching another's wife.",
+      "words": [
+        {
+          "deva": "परदारगमने",
+          "gloss": "in approaching another's wife"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५३.२",
+          "gloss": "53.2"
+        }
+      ]
+    },
+    {
+      "number": "53.3",
+      "translation": "And in approaching a cow, the cow-vow (govrata).",
+      "words": [
+        {
+          "deva": "गोव्रतं",
+          "gloss": "the cow-vow (govrata)"
+        },
+        {
+          "deva": "गोगमने",
+          "gloss": "in approaching a cow"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५३.३",
+          "gloss": "53.3"
+        }
+      ]
+    },
+    {
+      "number": "53.4",
+      "translation": "For [intercourse] with a male, in a non-vaginal orifice, in the open air, in water, by day, or in an ox-cart, he should bathe with his clothes on.",
+      "words": [
+        {
+          "deva": "पुंस्य्",
+          "gloss": "in a male"
+        },
+        {
+          "deva": "अयोनाव्",
+          "gloss": "in a non-vaginal orifice"
+        },
+        {
+          "deva": "आकाशे",
+          "gloss": "in the open air"
+        },
+        {
+          "deva": "ऽप्सु",
+          "gloss": "in water"
+        },
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "गोयाने",
+          "gloss": "in an ox-cart"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सवासाः",
+          "gloss": "with clothes on"
+        },
+        {
+          "deva": "स्नानम्",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५३.४",
+          "gloss": "53.4"
+        }
+      ]
+    },
+    {
+      "number": "53.5",
+      "translation": "In approaching a caṇḍālī woman, he would attain equality with her.",
+      "words": [
+        {
+          "deva": "चण्डालीगमने",
+          "gloss": "in approaching a caṇḍālī woman"
+        },
+        {
+          "deva": "तत्साम्यम्",
+          "gloss": "equality with her"
+        },
+        {
+          "deva": "आप्नुयात्",
+          "gloss": "he would attain"
+        },
+        {
+          "deva": "५३.५",
+          "gloss": "53.5"
+        }
+      ]
+    },
+    {
+      "number": "53.6",
+      "translation": "And if through ignorance, he should perform two cāndrāyaṇa [penances].",
+      "words": [
+        {
+          "deva": "अज्ञानतश्",
+          "gloss": "through ignorance"
+        },
+        {
+          "deva": "चान्द्रायणद्वयं",
+          "gloss": "two cāndrāyaṇa penances"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५३.६",
+          "gloss": "53.6"
+        }
+      ]
+    },
+    {
+      "number": "53.7",
+      "translation": "And in approaching a beast or a prostitute, the prājāpatya [penance].",
+      "words": [
+        {
+          "deva": "पशुवेश्यागमने",
+          "gloss": "in approaching a beast or a prostitute"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्राजापत्यम्",
+          "gloss": "the prājāpatya penance"
+        },
+        {
+          "deva": "५३.७",
+          "gloss": "53.7"
+        }
+      ]
+    },
+    {
+      "number": "53.8",
+      "translation": "And a woman who has transgressed once should perform that vow which [is prescribed] for a man in the case of another's wife.",
+      "words": [
+        {
+          "deva": "सकृद्",
+          "gloss": "once"
+        },
+        {
+          "deva": "दुष्टा",
+          "gloss": "having transgressed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्त्री",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "which"
+        },
+        {
+          "deva": "पुरुषस्य",
+          "gloss": "of a man"
+        },
+        {
+          "deva": "परदारे",
+          "gloss": "in another's wife"
+        },
+        {
+          "deva": "तद्व्रतं",
+          "gloss": "that vow"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "she should perform"
+        },
+        {
+          "deva": "५३.८",
+          "gloss": "53.8"
+        }
+      ]
+    },
+    {
+      "number": "53.9",
+      "translation": "Whatever a twice-born man commits in one night through consorting with a vṛṣalī woman, he removes by eating alms and muttering [prayers] daily for three years.",
+      "words": [
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "करोत्य्",
+          "gloss": "he does"
+        },
+        {
+          "deva": "एकरात्रेण",
+          "gloss": "in a single night"
+        },
+        {
+          "deva": "वृषलीसेवनाद्",
+          "gloss": "from consorting with a vṛṣalī woman"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "भैक्ष्यभुग्",
+          "gloss": "eating alms"
+        },
+        {
+          "deva": "जपन्",
+          "gloss": "muttering [prayers]"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "त्रिभिर्",
+          "gloss": "three"
+        },
+        {
+          "deva": "वर्षैर्",
+          "gloss": "years"
+        },
+        {
+          "deva": "व्यपोहति",
+          "gloss": "he removes"
+        },
+        {
+          "deva": "५३.९",
+          "gloss": "53.9"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

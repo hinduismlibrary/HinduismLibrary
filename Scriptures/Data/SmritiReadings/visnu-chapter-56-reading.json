@@ -1,0 +1,519 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 56",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_56.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-056.txt",
+    "sha256": "8101c0085eca7af1e95198b7ee443e068e575f87d755165b1e4e8049a38f9396",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 56; direct mūla p/lg elements with IDs ViS_56.1–ViS_56.27 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "56.1",
+      "translation": "Now therefore the purifiers of all the Vedas (are stated).",
+      "words": [
+        {
+          "deva": "अथाथः",
+          "gloss": "now therefore (printed athāthaḥ; uncertain)"
+        },
+        {
+          "deva": "सर्ववेदपवित्राणि",
+          "gloss": "the purifiers of all the Vedas"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are (stated)"
+        },
+        {
+          "deva": "५६.१",
+          "gloss": "56.1"
+        }
+      ]
+    },
+    {
+      "number": "56.2",
+      "translation": "By the recitations and fire-offerings of which, twice-born persons are purified from sins.",
+      "words": [
+        {
+          "deva": "येषां",
+          "gloss": "of which"
+        },
+        {
+          "deva": "जप्यैश्",
+          "gloss": "by recitations"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "होमैश्",
+          "gloss": "by fire-offerings"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "द्विजातयः",
+          "gloss": "twice-born persons"
+        },
+        {
+          "deva": "पापेभ्यः",
+          "gloss": "from sins"
+        },
+        {
+          "deva": "पूयन्ते",
+          "gloss": "are purified"
+        },
+        {
+          "deva": "५६.२",
+          "gloss": "56.2"
+        }
+      ]
+    },
+    {
+      "number": "56.3",
+      "translation": "The Aghamarṣaṇa.",
+      "words": [
+        {
+          "deva": "अघमर्षणम्",
+          "gloss": "the Aghamarṣaṇa (hymn)"
+        },
+        {
+          "deva": "५६.३",
+          "gloss": "56.3"
+        }
+      ]
+    },
+    {
+      "number": "56.4",
+      "translation": "The Devakṛta.",
+      "words": [
+        {
+          "deva": "देवकृतम्",
+          "gloss": "the Devakṛta ('made by the gods')"
+        },
+        {
+          "deva": "५६.४",
+          "gloss": "56.4"
+        }
+      ]
+    },
+    {
+      "number": "56.5",
+      "translation": "The Śuddhavatīs.",
+      "words": [
+        {
+          "deva": "शुद्धवत्यः",
+          "gloss": "the Śuddhavatī hymns"
+        },
+        {
+          "deva": "५६.५",
+          "gloss": "56.5"
+        }
+      ]
+    },
+    {
+      "number": "56.6",
+      "translation": "The Taratsamandīya.",
+      "words": [
+        {
+          "deva": "तरत्समन्दीयम्",
+          "gloss": "the Taratsamandīya"
+        },
+        {
+          "deva": "५६.६",
+          "gloss": "56.6"
+        }
+      ]
+    },
+    {
+      "number": "56.7",
+      "translation": "The Kūṣmāṇḍyas.",
+      "words": [
+        {
+          "deva": "कूश्माण्ड्यः",
+          "gloss": "the Kūṣmāṇḍya hymns"
+        },
+        {
+          "deva": "५६.७",
+          "gloss": "56.7"
+        }
+      ]
+    },
+    {
+      "number": "56.8",
+      "translation": "The Pāvamānyas.",
+      "words": [
+        {
+          "deva": "पावमान्यः",
+          "gloss": "the Pāvamānya (purifying) hymns"
+        },
+        {
+          "deva": "५६.८",
+          "gloss": "56.8"
+        }
+      ]
+    },
+    {
+      "number": "56.9",
+      "translation": "The Durgā-Sāvitrī.",
+      "words": [
+        {
+          "deva": "दुर्गासावित्री",
+          "gloss": "the Durgā-Sāvitrī"
+        },
+        {
+          "deva": "५६.९",
+          "gloss": "56.9"
+        }
+      ]
+    },
+    {
+      "number": "56.10",
+      "translation": "The Atīṣaṅgas.",
+      "words": [
+        {
+          "deva": "अतीषङ्गाः",
+          "gloss": "the Atīṣaṅga hymns"
+        },
+        {
+          "deva": "५६.१०",
+          "gloss": "56.10"
+        }
+      ]
+    },
+    {
+      "number": "56.11",
+      "translation": "The Padastomas.",
+      "words": [
+        {
+          "deva": "पदस्तोमाः",
+          "gloss": "the Padastoma hymns"
+        },
+        {
+          "deva": "५६.११",
+          "gloss": "56.11"
+        }
+      ]
+    },
+    {
+      "number": "56.12",
+      "translation": "The same vyāhṛtis.",
+      "words": [
+        {
+          "deva": "समानि",
+          "gloss": "the same"
+        },
+        {
+          "deva": "व्याहृतयः",
+          "gloss": "vyāhṛtis"
+        },
+        {
+          "deva": "५६.१२",
+          "gloss": "56.12"
+        }
+      ]
+    },
+    {
+      "number": "56.13",
+      "translation": "The Bhāruṇḍas.",
+      "words": [
+        {
+          "deva": "भारुण्डाणि",
+          "gloss": "the Bhāruṇḍa hymns"
+        },
+        {
+          "deva": "५६.१३",
+          "gloss": "56.13"
+        }
+      ]
+    },
+    {
+      "number": "56.14",
+      "translation": "The Candra-sāman.",
+      "words": [
+        {
+          "deva": "चन्द्रसाम",
+          "gloss": "the Candra-sāman"
+        },
+        {
+          "deva": "५६.१४",
+          "gloss": "56.14"
+        }
+      ]
+    },
+    {
+      "number": "56.15",
+      "translation": "The two Sāmans of the Puruṣa-vrata.",
+      "words": [
+        {
+          "deva": "पुरुषव्रते",
+          "gloss": "in the Puruṣa-vrata"
+        },
+        {
+          "deva": "सामनी",
+          "gloss": "the two Sāmans"
+        },
+        {
+          "deva": "५६.१५",
+          "gloss": "56.15"
+        }
+      ]
+    },
+    {
+      "number": "56.16",
+      "translation": "The Abliṅga.",
+      "words": [
+        {
+          "deva": "अब्लिङ्गम्",
+          "gloss": "the Abliṅga"
+        },
+        {
+          "deva": "५६.१६",
+          "gloss": "56.16"
+        }
+      ]
+    },
+    {
+      "number": "56.17",
+      "translation": "The Bārhaspatya.",
+      "words": [
+        {
+          "deva": "बार्हस्पत्यम्",
+          "gloss": "the Bārhaspatya"
+        },
+        {
+          "deva": "५६.१७",
+          "gloss": "56.17"
+        }
+      ]
+    },
+    {
+      "number": "56.18",
+      "translation": "The Go-sūkta.",
+      "words": [
+        {
+          "deva": "गोसूक्तम्",
+          "gloss": "the Go-sūkta (cow hymn)"
+        },
+        {
+          "deva": "५६.१८",
+          "gloss": "56.18"
+        }
+      ]
+    },
+    {
+      "number": "56.19",
+      "translation": "The Aśva-sūkta.",
+      "words": [
+        {
+          "deva": "अश्वसूक्तम्",
+          "gloss": "the Aśva-sūkta (horse hymn)"
+        },
+        {
+          "deva": "५६.१९",
+          "gloss": "56.19"
+        }
+      ]
+    },
+    {
+      "number": "56.20",
+      "translation": "The two Sāmans and the two Candra-sūktas.",
+      "words": [
+        {
+          "deva": "सामनी",
+          "gloss": "the two Sāmans"
+        },
+        {
+          "deva": "चन्द्रसूक्ते",
+          "gloss": "the two Candra-sūktas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५६.२०",
+          "gloss": "56.20"
+        }
+      ]
+    },
+    {
+      "number": "56.21",
+      "translation": "The Śatarudriya.",
+      "words": [
+        {
+          "deva": "शतरुद्रियम्",
+          "gloss": "the Śatarudriya"
+        },
+        {
+          "deva": "५६.२१",
+          "gloss": "56.21"
+        }
+      ]
+    },
+    {
+      "number": "56.22",
+      "translation": "The Atharvaśiras.",
+      "words": [
+        {
+          "deva": "अथर्वशिरः",
+          "gloss": "the Atharvaśiras"
+        },
+        {
+          "deva": "५६.२२",
+          "gloss": "56.22"
+        }
+      ]
+    },
+    {
+      "number": "56.23",
+      "translation": "The Trisuparṇa.",
+      "words": [
+        {
+          "deva": "त्रिसुपर्णम्",
+          "gloss": "the Trisuparṇa"
+        },
+        {
+          "deva": "५६.२३",
+          "gloss": "56.23"
+        }
+      ]
+    },
+    {
+      "number": "56.24",
+      "translation": "The Mahāvrata.",
+      "words": [
+        {
+          "deva": "महाव्रतम्",
+          "gloss": "the Mahāvrata"
+        },
+        {
+          "deva": "५६.२४",
+          "gloss": "56.24"
+        }
+      ]
+    },
+    {
+      "number": "56.25",
+      "translation": "The Nārāyaṇīya.",
+      "words": [
+        {
+          "deva": "नारायणीयम्",
+          "gloss": "the Nārāyaṇīya"
+        },
+        {
+          "deva": "५६.२५",
+          "gloss": "56.25"
+        }
+      ]
+    },
+    {
+      "number": "56.26",
+      "translation": "And the Puruṣa-sūkta.",
+      "words": [
+        {
+          "deva": "पुरुषसूक्तं",
+          "gloss": "the Puruṣa-sūkta"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५६.२६",
+          "gloss": "56.26"
+        }
+      ]
+    },
+    {
+      "number": "56.27",
+      "translation": "The three Ājyadohas, Rathantara, Agnivrata, Vāmadevya, and Bṛhat—these chants purify beings; he obtains recollection of former births if he wishes.",
+      "words": [
+        {
+          "deva": "त्रीण्य्",
+          "gloss": "three"
+        },
+        {
+          "deva": "आज्यदोहानि",
+          "gloss": "Ājyadoha (Sāmans)"
+        },
+        {
+          "deva": "रथन्तरं",
+          "gloss": "Rathantara"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अग्निव्रतं",
+          "gloss": "Agnivrata"
+        },
+        {
+          "deva": "वामदेव्यं",
+          "gloss": "Vāmadevya"
+        },
+        {
+          "deva": "बृहच्",
+          "gloss": "Bṛhat"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "एतानि",
+          "gloss": "these"
+        },
+        {
+          "deva": "गीतानि",
+          "gloss": "chants (sung Sāmans)"
+        },
+        {
+          "deva": "पुनाति",
+          "gloss": "purify"
+        },
+        {
+          "deva": "जन्तून्",
+          "gloss": "beings"
+        },
+        {
+          "deva": "जातिस्मरत्वं",
+          "gloss": "recollection of former births"
+        },
+        {
+          "deva": "लभते",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "यदीच्छेत्",
+          "gloss": "if he wishes"
+        },
+        {
+          "deva": "५६.२७",
+          "gloss": "56.27"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "56.1",
+      "reading": "अथाथः",
+      "note": "Irregular printed form, probably for अथातः ('now therefore') or a doubled atha; retained as printed and glossed 'now therefore'."
+    }
+  ]
+}

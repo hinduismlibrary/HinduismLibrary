@@ -1,0 +1,1365 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 15",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_15.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-015.txt",
+    "sha256": "e5ffae138653927d418ac89fd30c916909ecff39de2a40e59f7a1a8ff2f04473",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 15; direct mūla p/lg elements with IDs ViS_15.1–ViS_15.47 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "15.1",
+      "translation": "Now there are twelve kinds of sons.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "द्वादश",
+          "gloss": "twelve"
+        },
+        {
+          "deva": "पुत्रा",
+          "gloss": "sons"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are / come to be"
+        },
+        {
+          "deva": "१५.१",
+          "gloss": "15.1"
+        }
+      ]
+    },
+    {
+      "number": "15.2",
+      "translation": "One produced by himself on his own consecrated wife is the first, the aurasa (own-born) son.",
+      "words": [
+        {
+          "deva": "स्वक्षेत्रे",
+          "gloss": "on his own field (wife)"
+        },
+        {
+          "deva": "संस्कृतायाम्",
+          "gloss": "on the consecrated (married) woman"
+        },
+        {
+          "deva": "उत्पादितः",
+          "gloss": "produced / begotten"
+        },
+        {
+          "deva": "स्वयम्",
+          "gloss": "by himself"
+        },
+        {
+          "deva": "औरसः",
+          "gloss": "the aurasa (own-born) son"
+        },
+        {
+          "deva": "प्रथमः",
+          "gloss": "first"
+        },
+        {
+          "deva": "१५.२",
+          "gloss": "15.2"
+        }
+      ]
+    },
+    {
+      "number": "15.3",
+      "translation": "One begotten on a woman appointed [for the purpose] by a sapiṇḍa kinsman or by a man of the highest varṇa is the second, the kṣetraja (field-born) son.",
+      "words": [
+        {
+          "deva": "नियुक्तायां",
+          "gloss": "on one appointed/commissioned [for the purpose]"
+        },
+        {
+          "deva": "सपिण्डेनोत्तमवर्णेन",
+          "gloss": "by a sapiṇḍa (kinsman); by one of the highest varṇa (fused सपिण्डेन + उत्तमवर्णेन)"
+        },
+        {
+          "deva": "वोत्पादितः",
+          "gloss": "or produced / begotten (fused वा + उत्पादितः)"
+        },
+        {
+          "deva": "क्षेत्रजो",
+          "gloss": "the kṣetraja (field-born) son (क्षेत्रजः)"
+        },
+        {
+          "deva": "द्वितीयः",
+          "gloss": "second"
+        },
+        {
+          "deva": "१५.३",
+          "gloss": "15.3"
+        }
+      ]
+    },
+    {
+      "number": "15.4",
+      "translation": "The son of a putrikā (appointed daughter) is the third.",
+      "words": [
+        {
+          "deva": "पुत्रीकापुत्रस्",
+          "gloss": "the son of a putrikā (fused पुत्रीका + पुत्रः)"
+        },
+        {
+          "deva": "तृतीयः",
+          "gloss": "third"
+        },
+        {
+          "deva": "१५.४",
+          "gloss": "15.4"
+        }
+      ]
+    },
+    {
+      "number": "15.5",
+      "translation": "But she who is given by her father with the declaration, ‘Whoever is her son shall be my son,’ is a putrikā.",
+      "words": [
+        {
+          "deva": "यस्",
+          "gloss": "who (यः, sandhi form)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but/indeed (तु, sandhi form)"
+        },
+        {
+          "deva": "अस्याः",
+          "gloss": "of her"
+        },
+        {
+          "deva": "पुत्रः",
+          "gloss": "son"
+        },
+        {
+          "deva": "स",
+          "gloss": "he (सः)"
+        },
+        {
+          "deva": "मे",
+          "gloss": "my"
+        },
+        {
+          "deva": "पुत्रो",
+          "gloss": "son (पुत्रः)"
+        },
+        {
+          "deva": "भवेद्",
+          "gloss": "shall be/become (भवेत्)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "या",
+          "gloss": "she who"
+        },
+        {
+          "deva": "पित्रा",
+          "gloss": "by the father"
+        },
+        {
+          "deva": "दत्ता",
+          "gloss": "given"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "पुत्रिका",
+          "gloss": "putrikā (appointed daughter)"
+        },
+        {
+          "deva": "१५.५",
+          "gloss": "15.5"
+        }
+      ]
+    },
+    {
+      "number": "15.6",
+      "translation": "Even one handed over without the putrikā rite, being without a brother, is a putrikā.",
+      "words": [
+        {
+          "deva": "पुत्रिकाविधिं",
+          "gloss": "the putrikā rite"
+        },
+        {
+          "deva": "विनापि",
+          "gloss": "even without (fused विना + अपि)"
+        },
+        {
+          "deva": "प्रतिपादिता",
+          "gloss": "handed over / given"
+        },
+        {
+          "deva": "भ्रातृविहीना",
+          "gloss": "without a brother (fused भ्रातृ + विहीना)"
+        },
+        {
+          "deva": "पुत्रिकैव",
+          "gloss": "a putrikā indeed (fused पुत्रिका + एव)"
+        },
+        {
+          "deva": "१५.६",
+          "gloss": "15.6"
+        }
+      ]
+    },
+    {
+      "number": "15.7",
+      "translation": "The paunarbhava (son of a remarried woman) is the fourth.",
+      "words": [
+        {
+          "deva": "पौनर्भवश्",
+          "gloss": "the paunarbhava (son of a remarried woman) (पौनर्भवः)"
+        },
+        {
+          "deva": "चतुर्थः",
+          "gloss": "fourth"
+        },
+        {
+          "deva": "१५.७",
+          "gloss": "15.7"
+        }
+      ]
+    },
+    {
+      "number": "15.8",
+      "translation": "One who is unviolated and married again is a punarbhū (remarried woman).",
+      "words": [
+        {
+          "deva": "अक्षता",
+          "gloss": "unspoiled / unviolated (a virgin)"
+        },
+        {
+          "deva": "भूयः",
+          "gloss": "again"
+        },
+        {
+          "deva": "संस्कृता",
+          "gloss": "consecrated (married)"
+        },
+        {
+          "deva": "पुनर्भूः",
+          "gloss": "punarbhū (a remarried woman)"
+        },
+        {
+          "deva": "१५.८",
+          "gloss": "15.8"
+        }
+      ]
+    },
+    {
+      "number": "15.9",
+      "translation": "But one who previously belonged to another, even if not married again, [is likewise a punarbhū].",
+      "words": [
+        {
+          "deva": "भूयस्",
+          "gloss": "again (भूयः)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (तु)"
+        },
+        {
+          "deva": "असंस्कृतापि",
+          "gloss": "even if not consecrated/married (fused असंस्कृता + अपि)"
+        },
+        {
+          "deva": "परपूर्वा",
+          "gloss": "previously belonging to another"
+        },
+        {
+          "deva": "१५.९",
+          "gloss": "15.9"
+        }
+      ]
+    },
+    {
+      "number": "15.10",
+      "translation": "The kānīna (son of an unmarried woman) is the fifth.",
+      "words": [
+        {
+          "deva": "कानीनः",
+          "gloss": "the kānīna (son of an unmarried woman)"
+        },
+        {
+          "deva": "पञ्चमः",
+          "gloss": "fifth"
+        },
+        {
+          "deva": "१५.१०",
+          "gloss": "15.10"
+        }
+      ]
+    },
+    {
+      "number": "15.11",
+      "translation": "[One] begotten in the father’s house by one not yet married.",
+      "words": [
+        {
+          "deva": "पितृगृहे",
+          "gloss": "in the father’s house"
+        },
+        {
+          "deva": "असंस्कृतयैवोत्पादितः",
+          "gloss": "begotten by one not consecrated/married indeed (fused असंस्कृतया + एव + उत्पादितः)"
+        },
+        {
+          "deva": "१५.११",
+          "gloss": "15.11"
+        }
+      ]
+    },
+    {
+      "number": "15.12",
+      "translation": "And he belongs to the one who took her hand (her husband).",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पाणिग्राहस्य",
+          "gloss": "of the hand-taker (husband)"
+        },
+        {
+          "deva": "१५.१२",
+          "gloss": "15.12"
+        }
+      ]
+    },
+    {
+      "number": "15.13",
+      "translation": "And one born secretly in the house is the sixth, the gūḍhotpanna.",
+      "words": [
+        {
+          "deva": "गृहे",
+          "gloss": "in the house"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गूढोत्पन्नः",
+          "gloss": "secretly born (gūḍhotpanna)"
+        },
+        {
+          "deva": "षष्ठः",
+          "gloss": "sixth"
+        },
+        {
+          "deva": "१५.१३",
+          "gloss": "15.13"
+        }
+      ]
+    },
+    {
+      "number": "15.14",
+      "translation": "He belongs to the one on whose bed he was born.",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "of whom"
+        },
+        {
+          "deva": "तल्पजस्",
+          "gloss": "born on the bed (तल्पजः)"
+        },
+        {
+          "deva": "तस्यासौ",
+          "gloss": "of him is he (fused तस्य + असौ)"
+        },
+        {
+          "deva": "१५.१४",
+          "gloss": "15.14"
+        }
+      ]
+    },
+    {
+      "number": "15.15",
+      "translation": "The sahoḍha (child born along with the bride) is the seventh.",
+      "words": [
+        {
+          "deva": "सहोढः",
+          "gloss": "the sahoḍha (born/brought along with the bride)"
+        },
+        {
+          "deva": "सप्तमः",
+          "gloss": "seventh"
+        },
+        {
+          "deva": "१५.१५",
+          "gloss": "15.15"
+        }
+      ]
+    },
+    {
+      "number": "15.16",
+      "translation": "The son of her who is married while pregnant [is the sahoḍha].",
+      "words": [
+        {
+          "deva": "या",
+          "gloss": "she who"
+        },
+        {
+          "deva": "गर्भिणी",
+          "gloss": "pregnant"
+        },
+        {
+          "deva": "संस्क्रियते",
+          "gloss": "is married/consecrated"
+        },
+        {
+          "deva": "तस्याः",
+          "gloss": "of her"
+        },
+        {
+          "deva": "पुत्रः",
+          "gloss": "son"
+        },
+        {
+          "deva": "१५.१६",
+          "gloss": "15.16"
+        }
+      ]
+    },
+    {
+      "number": "15.17",
+      "translation": "And he belongs to the one who took her hand (her husband).",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पाणिग्राहस्य",
+          "gloss": "of the hand-taker (husband)"
+        },
+        {
+          "deva": "१५.१७",
+          "gloss": "15.17"
+        }
+      ]
+    },
+    {
+      "number": "15.18",
+      "translation": "And the dattaka (adopted son) is the eighth.",
+      "words": [
+        {
+          "deva": "दत्तकश्",
+          "gloss": "the dattaka (adopted son) (दत्तकः)"
+        },
+        {
+          "deva": "चाष्टमः",
+          "gloss": "and eighth (fused च + अष्टमः)"
+        },
+        {
+          "deva": "१५.१८",
+          "gloss": "15.18"
+        }
+      ]
+    },
+    {
+      "number": "15.19",
+      "translation": "And he belongs to him to whom he is given by his mother and father.",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मातापितृभ्यां",
+          "gloss": "by mother and father"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "to whom / whose"
+        },
+        {
+          "deva": "दत्तः",
+          "gloss": "given"
+        },
+        {
+          "deva": "१५.१९",
+          "gloss": "15.19"
+        }
+      ]
+    },
+    {
+      "number": "15.20",
+      "translation": "And the krīta (purchased son) is the ninth.",
+      "words": [
+        {
+          "deva": "क्रीतश्",
+          "gloss": "the krīta (purchased son) (क्रीतः)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नवमः",
+          "gloss": "ninth"
+        },
+        {
+          "deva": "१५.२०",
+          "gloss": "15.20"
+        }
+      ]
+    },
+    {
+      "number": "15.21",
+      "translation": "And he belongs to him by whom he was bought.",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "येन",
+          "gloss": "by whom"
+        },
+        {
+          "deva": "क्रीतः",
+          "gloss": "bought"
+        },
+        {
+          "deva": "१५.२१",
+          "gloss": "15.21"
+        }
+      ]
+    },
+    {
+      "number": "15.22",
+      "translation": "One who has come of himself is the tenth.",
+      "words": [
+        {
+          "deva": "स्वयम्",
+          "gloss": "of himself"
+        },
+        {
+          "deva": "उपगतो",
+          "gloss": "approached / come (उपगतः)"
+        },
+        {
+          "deva": "दशमः",
+          "gloss": "tenth"
+        },
+        {
+          "deva": "१५.२२",
+          "gloss": "15.22"
+        }
+      ]
+    },
+    {
+      "number": "15.23",
+      "translation": "And he belongs to him to whom he has come.",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यस्योपगतः",
+          "gloss": "to whom he has come (fused यस्य + उपगतः)"
+        },
+        {
+          "deva": "१५.२३",
+          "gloss": "15.23"
+        }
+      ]
+    },
+    {
+      "number": "15.24",
+      "translation": "But the apaviddha (cast-off son) is the eleventh.",
+      "words": [
+        {
+          "deva": "अपविद्धस्",
+          "gloss": "the apaviddha (cast-off son) (अपविद्धः)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (तु)"
+        },
+        {
+          "deva": "एकादशः",
+          "gloss": "eleventh"
+        },
+        {
+          "deva": "१५.२४",
+          "gloss": "15.24"
+        }
+      ]
+    },
+    {
+      "number": "15.25",
+      "translation": "[One] abandoned by father and mother.",
+      "words": [
+        {
+          "deva": "पित्रा",
+          "gloss": "by father"
+        },
+        {
+          "deva": "मात्रा",
+          "gloss": "by mother"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "परित्यक्तः",
+          "gloss": "abandoned"
+        },
+        {
+          "deva": "१५.२५",
+          "gloss": "15.25"
+        }
+      ]
+    },
+    {
+      "number": "15.26",
+      "translation": "And he belongs to him by whom he is taken in.",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "येन",
+          "gloss": "by whom"
+        },
+        {
+          "deva": "गृहीतः",
+          "gloss": "taken / received"
+        },
+        {
+          "deva": "१५.२६",
+          "gloss": "15.26"
+        }
+      ]
+    },
+    {
+      "number": "15.27",
+      "translation": "And one begotten anywhere whatsoever is the twelfth.",
+      "words": [
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "क्वचनोत्पादितश्",
+          "gloss": "begotten anywhere whatsoever (fused क्वचन + उत्पादितः)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "द्वादशः",
+          "gloss": "twelfth"
+        },
+        {
+          "deva": "१५.२७",
+          "gloss": "15.27"
+        }
+      ]
+    },
+    {
+      "number": "15.28",
+      "translation": "Of these, each earlier [one] is superior.",
+      "words": [
+        {
+          "deva": "एतेषां",
+          "gloss": "of these"
+        },
+        {
+          "deva": "पूर्वः",
+          "gloss": "earlier"
+        },
+        {
+          "deva": "पूर्वः",
+          "gloss": "earlier (repeated: each preceding one)"
+        },
+        {
+          "deva": "श्रेयान्",
+          "gloss": "superior / preferable"
+        },
+        {
+          "deva": "१५.२८",
+          "gloss": "15.28"
+        }
+      ]
+    },
+    {
+      "number": "15.29",
+      "translation": "He alone is the heir (taker of the inheritance).",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone / indeed"
+        },
+        {
+          "deva": "दायहरः",
+          "gloss": "inheritance-taker / heir"
+        },
+        {
+          "deva": "१५.२९",
+          "gloss": "15.29"
+        }
+      ]
+    },
+    {
+      "number": "15.30",
+      "translation": "And he should maintain the others.",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "चान्यान्",
+          "gloss": "and the others (fused च + अन्यान्)"
+        },
+        {
+          "deva": "बिभृयात्",
+          "gloss": "should maintain / support"
+        },
+        {
+          "deva": "१५.३०",
+          "gloss": "15.30"
+        }
+      ]
+    },
+    {
+      "number": "15.31",
+      "translation": "He should perform the marriage rite for the unmarried according to his own means.",
+      "words": [
+        {
+          "deva": "अनूढानां",
+          "gloss": "of the unmarried [women]"
+        },
+        {
+          "deva": "स्ववित्तानुरूपेण",
+          "gloss": "according to his own wealth/means (fused स्ववित्त + अनुरूपेण)"
+        },
+        {
+          "deva": "संस्कारं",
+          "gloss": "consecration / marriage rite"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "१५.३१",
+          "gloss": "15.31"
+        }
+      ]
+    },
+    {
+      "number": "15.32",
+      "translation": "But the fallen, the impotent, the incurably diseased, and the disabled are not sharers of the inheritance.",
+      "words": [
+        {
+          "deva": "पतितक्लीबाचिकित्स्यरोगविकलास्",
+          "gloss": "the fallen, impotent, incurably diseased, and disabled (fused compound)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (तु)"
+        },
+        {
+          "deva": "अभागहारिणः",
+          "gloss": "not share-takers / excluded from the inheritance"
+        },
+        {
+          "deva": "१५.३२",
+          "gloss": "15.32"
+        }
+      ]
+    },
+    {
+      "number": "15.33",
+      "translation": "They are to be maintained by those who take the inheritance.",
+      "words": [
+        {
+          "deva": "रिक्थग्राहिभिस्",
+          "gloss": "by inheritance-takers"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "भर्तव्याः",
+          "gloss": "to be maintained"
+        },
+        {
+          "deva": "१५.३३",
+          "gloss": "15.33"
+        }
+      ]
+    },
+    {
+      "number": "15.34",
+      "translation": "And their aurasa sons are sharers of the share.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "चौरसाः",
+          "gloss": "and the aurasa (own-born) (fused च + औरसाः)"
+        },
+        {
+          "deva": "पुत्रा",
+          "gloss": "sons (पुत्राः)"
+        },
+        {
+          "deva": "भागहारिणः",
+          "gloss": "share-takers"
+        },
+        {
+          "deva": "१५.३४",
+          "gloss": "15.34"
+        }
+      ]
+    },
+    {
+      "number": "15.35",
+      "translation": "But not [the sons] of the fallen man.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पतितस्य",
+          "gloss": "of the fallen / outcaste"
+        },
+        {
+          "deva": "१५.३५",
+          "gloss": "15.35"
+        }
+      ]
+    },
+    {
+      "number": "15.36",
+      "translation": "But [those] born after a degrading act has been committed.",
+      "words": [
+        {
+          "deva": "पतनीये",
+          "gloss": "in a degrading / causing-fall"
+        },
+        {
+          "deva": "कर्मणि",
+          "gloss": "act / deed"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when committed / done"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (तु)"
+        },
+        {
+          "deva": "अनन्तरोत्पन्नाः",
+          "gloss": "those born immediately thereafter (fused अनन्तर + उत्पन्नाः)"
+        },
+        {
+          "deva": "१५.३६",
+          "gloss": "15.36"
+        }
+      ]
+    },
+    {
+      "number": "15.37",
+      "translation": "And those born of reverse-order women are not sharers of a share.",
+      "words": [
+        {
+          "deva": "प्रतिलोमासु",
+          "gloss": "in / from reverse-order women"
+        },
+        {
+          "deva": "स्त्रीषु",
+          "gloss": "women"
+        },
+        {
+          "deva": "चोत्पन्नाश्",
+          "gloss": "and born (fused च + उत्पन्नाः)"
+        },
+        {
+          "deva": "चाभागिनः",
+          "gloss": "and not share-takers (fused च + अभागिनः)"
+        },
+        {
+          "deva": "१५.३७",
+          "gloss": "15.37"
+        }
+      ]
+    },
+    {
+      "number": "15.38",
+      "translation": "Their sons [are excluded] even from the paternal grandfather’s estate.",
+      "words": [
+        {
+          "deva": "तत्पुत्राः",
+          "gloss": "their sons (uncertain: exclusion carried over)"
+        },
+        {
+          "deva": "पैतामहे",
+          "gloss": "in the paternal grandfather’s"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "also (अपि, sandhi form)"
+        },
+        {
+          "deva": "अर्थे",
+          "gloss": "estate / property"
+        },
+        {
+          "deva": "१५.३८",
+          "gloss": "15.38"
+        }
+      ]
+    },
+    {
+      "number": "15.39",
+      "translation": "They are to be maintained by the share-takers.",
+      "words": [
+        {
+          "deva": "अंशग्राहिभिस्",
+          "gloss": "by share-takers"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "भरणीयाः",
+          "gloss": "to be maintained / supported"
+        },
+        {
+          "deva": "१५.३९",
+          "gloss": "15.39"
+        }
+      ]
+    },
+    {
+      "number": "15.40",
+      "translation": "And he who takes the estate is the giver of the piṇḍa.",
+      "words": [
+        {
+          "deva": "यश्",
+          "gloss": "he who (यः)"
+        },
+        {
+          "deva": "चार्थहरः",
+          "gloss": "and the estate-taker (fused च + अर्थहरः)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he (सः)"
+        },
+        {
+          "deva": "पिण्डदायी",
+          "gloss": "giver of the piṇḍa (funeral offering)"
+        },
+        {
+          "deva": "१५.४०",
+          "gloss": "15.40"
+        }
+      ]
+    },
+    {
+      "number": "15.41",
+      "translation": "Even among [wives] married to one husband, the son of one is indeed the son of all.",
+      "words": [
+        {
+          "deva": "एकोढानाम्",
+          "gloss": "of those married to one [husband] (fused एक + ऊढानाम्)"
+        },
+        {
+          "deva": "अप्य्",
+          "gloss": "even (अपि, sandhi form)"
+        },
+        {
+          "deva": "एकस्याः",
+          "gloss": "of one"
+        },
+        {
+          "deva": "पुत्रः",
+          "gloss": "son"
+        },
+        {
+          "deva": "सर्वासां",
+          "gloss": "of all"
+        },
+        {
+          "deva": "पुत्र",
+          "gloss": "son (पुत्रः)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "१५.४१",
+          "gloss": "15.41"
+        }
+      ]
+    },
+    {
+      "number": "15.42",
+      "translation": "And [so among] brothers born of one [birth/mother].",
+      "words": [
+        {
+          "deva": "भ्रातॄणाम्",
+          "gloss": "of brothers"
+        },
+        {
+          "deva": "एकजातानां",
+          "gloss": "of those born once / of one birth (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "१५.४२",
+          "gloss": "15.42"
+        }
+      ]
+    },
+    {
+      "number": "15.43",
+      "translation": "A son should offer the piṇḍa even when he does not receive his father’s estate.",
+      "words": [
+        {
+          "deva": "पुत्रः",
+          "gloss": "a son"
+        },
+        {
+          "deva": "पितृवित्तालाभे",
+          "gloss": "in the non-receipt of the father’s estate (fused पितृवित्त + अलाभे)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even (अपि)"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "the piṇḍa (funeral offering)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give / offer"
+        },
+        {
+          "deva": "१५.४३",
+          "gloss": "15.43"
+        }
+      ]
+    },
+    {
+      "number": "15.44",
+      "translation": "Because a son saves his father from the hell named Put, therefore he is declared puttra by Svayaṃbhū himself.",
+      "words": [
+        {
+          "deva": "पुन्नाम्नो",
+          "gloss": "of the one named Put (पुः नाम्नः)"
+        },
+        {
+          "deva": "नरकाद्",
+          "gloss": "from hell (नरकात्)"
+        },
+        {
+          "deva": "यस्मात्",
+          "gloss": "because"
+        },
+        {
+          "deva": "पितरं",
+          "gloss": "father"
+        },
+        {
+          "deva": "त्रायते",
+          "gloss": "saves / protects"
+        },
+        {
+          "deva": "सुतः",
+          "gloss": "son"
+        },
+        {
+          "deva": "तस्मात्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "पुत्त्र",
+          "gloss": "puttra (son)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "प्रोक्तः",
+          "gloss": "declared / called"
+        },
+        {
+          "deva": "स्वयम्",
+          "gloss": "himself"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "स्वयंभुवा",
+          "gloss": "by Svayaṃbhū (the Self-born)"
+        },
+        {
+          "deva": "१५.४४",
+          "gloss": "15.44"
+        }
+      ]
+    },
+    {
+      "number": "15.45",
+      "translation": "He settles the debt in him and attains immortality, if the father sees the face of his son born alive.",
+      "words": [
+        {
+          "deva": "ऋणम्",
+          "gloss": "debt"
+        },
+        {
+          "deva": "अस्मिन्",
+          "gloss": "in him"
+        },
+        {
+          "deva": "संनयत्य्",
+          "gloss": "settles / discharges (संनयति)"
+        },
+        {
+          "deva": "अमृतत्वं",
+          "gloss": "immortality"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "he goes / attains"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "the father"
+        },
+        {
+          "deva": "पुत्रस्य",
+          "gloss": "of the son"
+        },
+        {
+          "deva": "जातस्य",
+          "gloss": "born"
+        },
+        {
+          "deva": "पश्येच्",
+          "gloss": "if he sees (पश्येत्)"
+        },
+        {
+          "deva": "चेज्",
+          "gloss": "if (चेत्)"
+        },
+        {
+          "deva": "जीवतो",
+          "gloss": "of the living / alive (uncertain referent)"
+        },
+        {
+          "deva": "मुखम्",
+          "gloss": "face"
+        },
+        {
+          "deva": "१५.४५",
+          "gloss": "15.45"
+        }
+      ]
+    },
+    {
+      "number": "15.46",
+      "translation": "Through a son he conquers the worlds; through a grandson he attains infinitude; then through his son’s grandson he reaches the world of Bradhna (the sun).",
+      "words": [
+        {
+          "deva": "पुत्रेण",
+          "gloss": "by / through a son"
+        },
+        {
+          "deva": "लोकान्",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "जयति",
+          "gloss": "he conquers"
+        },
+        {
+          "deva": "पौत्रेणानन्त्यम्",
+          "gloss": "by a grandson, infinitude (fused पौत्रेण + आनन्त्यम्)"
+        },
+        {
+          "deva": "अश्नुते",
+          "gloss": "he attains"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "पुत्रस्य",
+          "gloss": "of the son"
+        },
+        {
+          "deva": "पौत्रेण",
+          "gloss": "by the grandson"
+        },
+        {
+          "deva": "ब्रध्नस्याप्नोति",
+          "gloss": "of Bradhna he reaches (fused ब्रध्नस्य + आप्नोति)"
+        },
+        {
+          "deva": "विष्टपम्",
+          "gloss": "world / sphere"
+        },
+        {
+          "deva": "१५.४६",
+          "gloss": "15.46"
+        }
+      ]
+    },
+    {
+      "number": "15.47",
+      "translation": "In the world there is no distinction between a son’s son and a daughter’s son; for the daughter’s son also carries the sonless man across, like a son’s son.",
+      "words": [
+        {
+          "deva": "पौत्रदौहित्रयोर्",
+          "gloss": "of the son’s son and the daughter’s son (fused पौत्र + दौहित्रयोः)"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "विशेषो",
+          "gloss": "distinction (विशेषः)"
+        },
+        {
+          "deva": "नोपपद्यते",
+          "gloss": "is not found / applies (fused न + उपपद्यते)"
+        },
+        {
+          "deva": "दौहित्रो",
+          "gloss": "the daughter’s son (दौहित्रः)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also (अपि)"
+        },
+        {
+          "deva": "ह्य्",
+          "gloss": "for / indeed (हि)"
+        },
+        {
+          "deva": "अपुत्रं",
+          "gloss": "the sonless [man]"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "संतारयति",
+          "gloss": "causes to cross over / saves"
+        },
+        {
+          "deva": "पौत्रवत्",
+          "gloss": "like a grandson (son’s son)"
+        },
+        {
+          "deva": "१५.४७",
+          "gloss": "15.47"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "15.38",
+      "reading": "तत्पुत्राः पैतामहे ऽप्यर्थे",
+      "note": "Elliptical clause with no expressed predicate; the exclusion (अभागिनः) from 15.37 is carried over. It could alternatively be read as 'their sons [have a share] also in the paternal grandfather's estate', but the force of अपि and the context favor continued exclusion."
+    },
+    {
+      "unit": "15.42",
+      "reading": "भ्रातॄणाम् एकजातानां च",
+      "note": "Elliptical unit dependent on 15.41: it supplies no verb or predicate of its own and is understood either as extending the 'son of one is son of all' rule to brothers of one birth (cf. Manu 9.182) or as a compressed statement that through one son all such brothers are soned. Translation leaves the carried-over predicate implicit."
+    },
+    {
+      "unit": "15.45",
+      "reading": "जीवतो मुखम्",
+      "note": "The genitive जीवतः could modify the son ('born alive/living') or, less naturally, the father ('while living'); the translation follows the agreement with पुत्रस्य जातस्य."
+    }
+  ]
+}

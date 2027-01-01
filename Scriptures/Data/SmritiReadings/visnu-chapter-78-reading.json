@@ -1,0 +1,1157 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 78",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_78.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-078.txt",
+    "sha256": "60072c56a5ff7ca68bb36524a57559400f67fa22dedd0577af3a5a7fe7833e47",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 78; direct mūla p/lg elements with IDs ViS_78.1–ViS_78.53 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "78.1",
+      "translation": "Constantly performing śrāddha on the day of the Sun (Sunday), he obtains health.",
+      "words": [
+        {
+          "deva": "सततम्",
+          "gloss": "constantly"
+        },
+        {
+          "deva": "आदित्ये",
+          "gloss": "of the Sun (Sunday)"
+        },
+        {
+          "deva": "ऽह्नि",
+          "gloss": "on the day"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कुर्वन्न्",
+          "gloss": "performing"
+        },
+        {
+          "deva": "आरोग्यम्",
+          "gloss": "health"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "७८.१",
+          "gloss": "78.1"
+        }
+      ]
+    },
+    {
+      "number": "78.2",
+      "translation": "Good fortune on the day of the Moon (Monday).",
+      "words": [
+        {
+          "deva": "सौभाग्यं",
+          "gloss": "good fortune"
+        },
+        {
+          "deva": "चान्द्रे",
+          "gloss": "on the lunar day (Monday)"
+        },
+        {
+          "deva": "७८.२",
+          "gloss": "78.2"
+        }
+      ]
+    },
+    {
+      "number": "78.3",
+      "translation": "Victory in battle on the day of Mars (Tuesday).",
+      "words": [
+        {
+          "deva": "समरविजयं",
+          "gloss": "victory in battle"
+        },
+        {
+          "deva": "कौजे",
+          "gloss": "on the day of Mars (Tuesday)"
+        },
+        {
+          "deva": "७८.३",
+          "gloss": "78.3"
+        }
+      ]
+    },
+    {
+      "number": "78.4",
+      "translation": "All desires on the day of Mercury (Wednesday).",
+      "words": [
+        {
+          "deva": "सर्वान्",
+          "gloss": "all"
+        },
+        {
+          "deva": "कामान्",
+          "gloss": "desires"
+        },
+        {
+          "deva": "बौधे",
+          "gloss": "on the day of Mercury (Wednesday)"
+        },
+        {
+          "deva": "७८.४",
+          "gloss": "78.4"
+        }
+      ]
+    },
+    {
+      "number": "78.5",
+      "translation": "Desired knowledge on the day of Jupiter (Thursday).",
+      "words": [
+        {
+          "deva": "विद्याम्",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "अभीष्टां",
+          "gloss": "desired"
+        },
+        {
+          "deva": "जैवे",
+          "gloss": "on the day of Jupiter (Thursday)"
+        },
+        {
+          "deva": "७८.५",
+          "gloss": "78.5"
+        }
+      ]
+    },
+    {
+      "number": "78.6",
+      "translation": "Wealth on the day of Venus (Friday).",
+      "words": [
+        {
+          "deva": "धनं",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "शौक्रे",
+          "gloss": "on the day of Venus (Friday)"
+        },
+        {
+          "deva": "७८.६",
+          "gloss": "78.6"
+        }
+      ]
+    },
+    {
+      "number": "78.7",
+      "translation": "Life on the day of Saturn (Saturday).",
+      "words": [
+        {
+          "deva": "जीवितं",
+          "gloss": "life"
+        },
+        {
+          "deva": "शनैश्चरे",
+          "gloss": "on the day of Saturn (Saturday)"
+        },
+        {
+          "deva": "७८.७",
+          "gloss": "78.7"
+        }
+      ]
+    },
+    {
+      "number": "78.8",
+      "translation": "Heaven under the Kṛttikās.",
+      "words": [
+        {
+          "deva": "स्वर्गं",
+          "gloss": "heaven"
+        },
+        {
+          "deva": "कृत्तिकासु",
+          "gloss": "under the Kṛttikās"
+        },
+        {
+          "deva": "७८.८",
+          "gloss": "78.8"
+        }
+      ]
+    },
+    {
+      "number": "78.9",
+      "translation": "Offspring under Rohiṇī.",
+      "words": [
+        {
+          "deva": "अपत्यं",
+          "gloss": "offspring"
+        },
+        {
+          "deva": "रोहिणीषु",
+          "gloss": "under Rohiṇī"
+        },
+        {
+          "deva": "७८.९",
+          "gloss": "78.9"
+        }
+      ]
+    },
+    {
+      "number": "78.10",
+      "translation": "Brahmic splendor under Saumya (Mṛgaśiras).",
+      "words": [
+        {
+          "deva": "ब्रह्मवर्चस्यं",
+          "gloss": "brahmic splendor"
+        },
+        {
+          "deva": "सौम्ये",
+          "gloss": "under Saumya (Mṛgaśiras)"
+        },
+        {
+          "deva": "७८.१०",
+          "gloss": "78.10"
+        }
+      ]
+    },
+    {
+      "number": "78.11",
+      "translation": "Success in action under Raudra (Ārdrā).",
+      "words": [
+        {
+          "deva": "कर्मसिद्धिं",
+          "gloss": "success in action"
+        },
+        {
+          "deva": "रौद्रे",
+          "gloss": "under Raudra (Ārdrā)"
+        },
+        {
+          "deva": "७८.११",
+          "gloss": "78.11"
+        }
+      ]
+    },
+    {
+      "number": "78.12",
+      "translation": "The earth under Punarvasu.",
+      "words": [
+        {
+          "deva": "भुवं",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "पुनर्वसौ",
+          "gloss": "under Punarvasu"
+        },
+        {
+          "deva": "७८.१२",
+          "gloss": "78.12"
+        }
+      ]
+    },
+    {
+      "number": "78.13",
+      "translation": "Prosperity under Puṣya.",
+      "words": [
+        {
+          "deva": "पुष्टिं",
+          "gloss": "prosperity"
+        },
+        {
+          "deva": "पुष्ये",
+          "gloss": "under Puṣya"
+        },
+        {
+          "deva": "७८.१३",
+          "gloss": "78.13"
+        }
+      ]
+    },
+    {
+      "number": "78.14",
+      "translation": "Fortune under Sārpa (Āśleṣā).",
+      "words": [
+        {
+          "deva": "श्रियं",
+          "gloss": "fortune"
+        },
+        {
+          "deva": "सार्पे",
+          "gloss": "under Sārpa (Āśleṣā)"
+        },
+        {
+          "deva": "७८.१४",
+          "gloss": "78.14"
+        }
+      ]
+    },
+    {
+      "number": "78.15",
+      "translation": "All desires under Paitrya (Maghā).",
+      "words": [
+        {
+          "deva": "सर्वान्",
+          "gloss": "all"
+        },
+        {
+          "deva": "कामान्",
+          "gloss": "desires"
+        },
+        {
+          "deva": "पैत्र्ये",
+          "gloss": "under Paitrya (Maghā)"
+        },
+        {
+          "deva": "७८.१५",
+          "gloss": "78.15"
+        }
+      ]
+    },
+    {
+      "number": "78.16",
+      "translation": "Good fortune under Bhāgya (Pūrvaphalgunī).",
+      "words": [
+        {
+          "deva": "सौभाग्यं",
+          "gloss": "good fortune"
+        },
+        {
+          "deva": "भाग्ये",
+          "gloss": "under Bhāgya (Pūrvaphalgunī)"
+        },
+        {
+          "deva": "७८.१६",
+          "gloss": "78.16"
+        }
+      ]
+    },
+    {
+      "number": "78.17",
+      "translation": "Wealth under Ayamana (Uttaraphalgunī).",
+      "words": [
+        {
+          "deva": "धनम्",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "आयमणे",
+          "gloss": "under Ayamana (Uttaraphalgunī)"
+        },
+        {
+          "deva": "७८.१७",
+          "gloss": "78.17"
+        }
+      ]
+    },
+    {
+      "number": "78.18",
+      "translation": "Preeminence among kinsmen under Hasta.",
+      "words": [
+        {
+          "deva": "ज्ञातिश्रैष्ठ्यं",
+          "gloss": "preeminence among kinsmen"
+        },
+        {
+          "deva": "हस्ते",
+          "gloss": "under Hasta"
+        },
+        {
+          "deva": "७८.१८",
+          "gloss": "78.18"
+        }
+      ]
+    },
+    {
+      "number": "78.19",
+      "translation": "Beautiful sons under Tvāṣṭra (Citrā).",
+      "words": [
+        {
+          "deva": "रूपवतः",
+          "gloss": "beautiful"
+        },
+        {
+          "deva": "सुतांस्",
+          "gloss": "sons"
+        },
+        {
+          "deva": "त्वाष्ट्रे",
+          "gloss": "under Tvāṣṭra (Citrā)"
+        },
+        {
+          "deva": "७८.१९",
+          "gloss": "78.19"
+        }
+      ]
+    },
+    {
+      "number": "78.20",
+      "translation": "Success in trade under Svāti.",
+      "words": [
+        {
+          "deva": "वाणिज्यसिद्धिं",
+          "gloss": "success in trade"
+        },
+        {
+          "deva": "स्वातौ",
+          "gloss": "under Svāti"
+        },
+        {
+          "deva": "७८.२०",
+          "gloss": "78.20"
+        }
+      ]
+    },
+    {
+      "number": "78.21",
+      "translation": "Gold under Viśākhā.",
+      "words": [
+        {
+          "deva": "कनकं",
+          "gloss": "gold"
+        },
+        {
+          "deva": "विशाखासु",
+          "gloss": "under Viśākhā"
+        },
+        {
+          "deva": "७८.२१",
+          "gloss": "78.21"
+        }
+      ]
+    },
+    {
+      "number": "78.22",
+      "translation": "Friends under Maitra (Anurādhā).",
+      "words": [
+        {
+          "deva": "मित्राणि",
+          "gloss": "friends"
+        },
+        {
+          "deva": "मैत्रे",
+          "gloss": "under Maitra (Anurādhā)"
+        },
+        {
+          "deva": "७८.२२",
+          "gloss": "78.22"
+        }
+      ]
+    },
+    {
+      "number": "78.23",
+      "translation": "Kingship under Śākra (Jyeṣṭhā).",
+      "words": [
+        {
+          "deva": "राज्यं",
+          "gloss": "kingship"
+        },
+        {
+          "deva": "शाक्रे",
+          "gloss": "under Śākra (Jyeṣṭhā)"
+        },
+        {
+          "deva": "७८.२३",
+          "gloss": "78.23"
+        }
+      ]
+    },
+    {
+      "number": "78.24",
+      "translation": "Ploughing under Mūla.",
+      "words": [
+        {
+          "deva": "कृषिं",
+          "gloss": "ploughing"
+        },
+        {
+          "deva": "मूले",
+          "gloss": "under Mūla"
+        },
+        {
+          "deva": "७८.२४",
+          "gloss": "78.24"
+        }
+      ]
+    },
+    {
+      "number": "78.25",
+      "translation": "Success in sea voyage under Āpya (Pūrvāṣāḍhā).",
+      "words": [
+        {
+          "deva": "समुद्रयानसिद्धिम्",
+          "gloss": "success in sea voyage"
+        },
+        {
+          "deva": "आप्ये",
+          "gloss": "under Āpya (Pūrvāṣāḍhā)"
+        },
+        {
+          "deva": "७८.२५",
+          "gloss": "78.25"
+        }
+      ]
+    },
+    {
+      "number": "78.26",
+      "translation": "All desires under Vaiśvadeva (Uttarāṣāḍhā).",
+      "words": [
+        {
+          "deva": "सर्वान्",
+          "gloss": "all"
+        },
+        {
+          "deva": "कामान्",
+          "gloss": "desires"
+        },
+        {
+          "deva": "वैश्वदेवे",
+          "gloss": "under Vaiśvadeva (Uttarāṣāḍhā)"
+        },
+        {
+          "deva": "७८.२६",
+          "gloss": "78.26"
+        }
+      ]
+    },
+    {
+      "number": "78.27",
+      "translation": "Preeminence under Abhijit.",
+      "words": [
+        {
+          "deva": "श्रैष्ठ्यम्",
+          "gloss": "preeminence"
+        },
+        {
+          "deva": "अभिजिति",
+          "gloss": "under Abhijit"
+        },
+        {
+          "deva": "७८.२७",
+          "gloss": "78.27"
+        }
+      ]
+    },
+    {
+      "number": "78.28",
+      "translation": "All desires under Śravaṇa.",
+      "words": [
+        {
+          "deva": "सर्वान्",
+          "gloss": "all"
+        },
+        {
+          "deva": "कामान्",
+          "gloss": "desires"
+        },
+        {
+          "deva": "श्रवणे",
+          "gloss": "under Śravaṇa"
+        },
+        {
+          "deva": "७८.२८",
+          "gloss": "78.28"
+        }
+      ]
+    },
+    {
+      "number": "78.29",
+      "translation": "Salt under Vāsava (Dhaniṣṭhā).",
+      "words": [
+        {
+          "deva": "लवणं",
+          "gloss": "salt"
+        },
+        {
+          "deva": "वासवे",
+          "gloss": "under Vāsava (Dhaniṣṭhā)"
+        },
+        {
+          "deva": "७८.२९",
+          "gloss": "78.29"
+        }
+      ]
+    },
+    {
+      "number": "78.30",
+      "translation": "Health under Vāruṇa (Śatabhiṣaj).",
+      "words": [
+        {
+          "deva": "आरोग्यं",
+          "gloss": "health"
+        },
+        {
+          "deva": "वारुणे",
+          "gloss": "under Vāruṇa (Śatabhiṣaj)"
+        },
+        {
+          "deva": "७८.३०",
+          "gloss": "78.30"
+        }
+      ]
+    },
+    {
+      "number": "78.31",
+      "translation": "Base-metal goods under Āja (Pūrvabhādrapadā).",
+      "words": [
+        {
+          "deva": "कुप्यद्रव्यम्",
+          "gloss": "base-metal goods (kupya)"
+        },
+        {
+          "deva": "आजे",
+          "gloss": "under Āja (Pūrvabhādrapadā)"
+        },
+        {
+          "deva": "७८.३१",
+          "gloss": "78.31"
+        }
+      ]
+    },
+    {
+      "number": "78.32",
+      "translation": "A house under Āhirbudhnya (Uttarabhādrapadā).",
+      "words": [
+        {
+          "deva": "गृहमाहिर्",
+          "gloss": "a house (gṛham + āhir-; uncertain)"
+        },
+        {
+          "deva": "बुध्न्ये",
+          "gloss": "under Budhnya [= Āhirbudhnya]"
+        },
+        {
+          "deva": "७८.३२",
+          "gloss": "78.32"
+        }
+      ]
+    },
+    {
+      "number": "78.33",
+      "translation": "Cattle under Pauṣṇa (Revatī).",
+      "words": [
+        {
+          "deva": "गाः",
+          "gloss": "cattle"
+        },
+        {
+          "deva": "पौष्णे",
+          "gloss": "under Pauṣṇa (Revatī)"
+        },
+        {
+          "deva": "७८.३३",
+          "gloss": "78.33"
+        }
+      ]
+    },
+    {
+      "number": "78.34",
+      "translation": "Horses under Āśvina (Aśvinī).",
+      "words": [
+        {
+          "deva": "तुरङ्गमान्",
+          "gloss": "horses"
+        },
+        {
+          "deva": "आश्विने",
+          "gloss": "under Āśvina (Aśvinī)"
+        },
+        {
+          "deva": "७८.३४",
+          "gloss": "78.34"
+        }
+      ]
+    },
+    {
+      "number": "78.35",
+      "translation": "Life under Yāmya (Bharaṇī).",
+      "words": [
+        {
+          "deva": "जीवितं",
+          "gloss": "life"
+        },
+        {
+          "deva": "याम्ये",
+          "gloss": "under Yāmya (Bharaṇī)"
+        },
+        {
+          "deva": "७८.३५",
+          "gloss": "78.35"
+        }
+      ]
+    },
+    {
+      "number": "78.36",
+      "translation": "A house and beautiful women on the first [tithi].",
+      "words": [
+        {
+          "deva": "गृहं",
+          "gloss": "a house"
+        },
+        {
+          "deva": "सुरूपाः",
+          "gloss": "beautiful"
+        },
+        {
+          "deva": "स्त्रियः",
+          "gloss": "women"
+        },
+        {
+          "deva": "प्रतिपदि",
+          "gloss": "on the first [tithi]"
+        },
+        {
+          "deva": "७८.३६",
+          "gloss": "78.36"
+        }
+      ]
+    },
+    {
+      "number": "78.37",
+      "translation": "A boon-granting maiden on the second [tithi].",
+      "words": [
+        {
+          "deva": "कन्यां",
+          "gloss": "a maiden"
+        },
+        {
+          "deva": "वरदां",
+          "gloss": "boon-granting"
+        },
+        {
+          "deva": "द्वितीयायाम्",
+          "gloss": "on the second [tithi]"
+        },
+        {
+          "deva": "७८.३७",
+          "gloss": "78.37"
+        }
+      ]
+    },
+    {
+      "number": "78.38",
+      "translation": "All desires on the third [tithi].",
+      "words": [
+        {
+          "deva": "सर्वान्",
+          "gloss": "all"
+        },
+        {
+          "deva": "कामांस्",
+          "gloss": "desires"
+        },
+        {
+          "deva": "तृतीयायाम्",
+          "gloss": "on the third [tithi]"
+        },
+        {
+          "deva": "७८.३८",
+          "gloss": "78.38"
+        }
+      ]
+    },
+    {
+      "number": "78.39",
+      "translation": "Cattle on the fourth [tithi].",
+      "words": [
+        {
+          "deva": "पशूंश्",
+          "gloss": "cattle"
+        },
+        {
+          "deva": "चतुर्थ्याम्",
+          "gloss": "on the fourth [tithi]"
+        },
+        {
+          "deva": "७८.३९",
+          "gloss": "78.39"
+        }
+      ]
+    },
+    {
+      "number": "78.40",
+      "translation": "Beautiful sons on the fifth [tithi].",
+      "words": [
+        {
+          "deva": "सुरूपान्",
+          "gloss": "beautiful"
+        },
+        {
+          "deva": "सुतान्",
+          "gloss": "sons"
+        },
+        {
+          "deva": "पञ्चम्याम्",
+          "gloss": "on the fifth [tithi]"
+        },
+        {
+          "deva": "७८.४०",
+          "gloss": "78.40"
+        }
+      ]
+    },
+    {
+      "number": "78.41",
+      "translation": "Victory in gambling on the sixth [tithi].",
+      "words": [
+        {
+          "deva": "द्यूतविजयं",
+          "gloss": "victory in gambling"
+        },
+        {
+          "deva": "षष्ठ्याम्",
+          "gloss": "on the sixth [tithi]"
+        },
+        {
+          "deva": "७८.४१",
+          "gloss": "78.41"
+        }
+      ]
+    },
+    {
+      "number": "78.42",
+      "translation": "Ploughing on the seventh [tithi].",
+      "words": [
+        {
+          "deva": "कृषिं",
+          "gloss": "ploughing"
+        },
+        {
+          "deva": "सप्तम्याम्",
+          "gloss": "on the seventh [tithi]"
+        },
+        {
+          "deva": "७८.४२",
+          "gloss": "78.42"
+        }
+      ]
+    },
+    {
+      "number": "78.43",
+      "translation": "Trade on the eighth [tithi].",
+      "words": [
+        {
+          "deva": "वाणिज्यम्",
+          "gloss": "trade"
+        },
+        {
+          "deva": "अष्टम्याम्",
+          "gloss": "on the eighth [tithi]"
+        },
+        {
+          "deva": "७८.४३",
+          "gloss": "78.43"
+        }
+      ]
+    },
+    {
+      "number": "78.44",
+      "translation": "Cattle on the ninth [tithi].",
+      "words": [
+        {
+          "deva": "पशून्",
+          "gloss": "cattle"
+        },
+        {
+          "deva": "नवम्याम्",
+          "gloss": "on the ninth [tithi]"
+        },
+        {
+          "deva": "७८.४४",
+          "gloss": "78.44"
+        }
+      ]
+    },
+    {
+      "number": "78.45",
+      "translation": "Horses on the tenth [tithi].",
+      "words": [
+        {
+          "deva": "वाजिनो",
+          "gloss": "horses"
+        },
+        {
+          "deva": "दशम्याम्",
+          "gloss": "on the tenth [tithi]"
+        },
+        {
+          "deva": "७८.४५",
+          "gloss": "78.45"
+        }
+      ]
+    },
+    {
+      "number": "78.46",
+      "translation": "Sons possessing brahmic splendor on the eleventh [tithi].",
+      "words": [
+        {
+          "deva": "पुत्रान्",
+          "gloss": "sons"
+        },
+        {
+          "deva": "ब्रह्मवर्चस्विन",
+          "gloss": "possessing brahmic splendor"
+        },
+        {
+          "deva": "एकादश्याम्",
+          "gloss": "on the eleventh [tithi]"
+        },
+        {
+          "deva": "७८.४६",
+          "gloss": "78.46"
+        }
+      ]
+    },
+    {
+      "number": "78.47",
+      "translation": "Gold and silver on the twelfth [tithi].",
+      "words": [
+        {
+          "deva": "कनकरजतं",
+          "gloss": "gold and silver"
+        },
+        {
+          "deva": "द्वादश्याम्",
+          "gloss": "on the twelfth [tithi]"
+        },
+        {
+          "deva": "७८.४७",
+          "gloss": "78.47"
+        }
+      ]
+    },
+    {
+      "number": "78.48",
+      "translation": "Good fortune on the thirteenth [tithi].",
+      "words": [
+        {
+          "deva": "साउभाग्यं",
+          "gloss": "good fortune (uncertain; source साउभाग्यं for सौभाग्यं)"
+        },
+        {
+          "deva": "त्रयोदश्याम्",
+          "gloss": "on the thirteenth [tithi]"
+        },
+        {
+          "deva": "७८.४८",
+          "gloss": "78.48"
+        }
+      ]
+    },
+    {
+      "number": "78.49",
+      "translation": "All desires on the fifteenth [tithi].",
+      "words": [
+        {
+          "deva": "सर्वान्",
+          "gloss": "all"
+        },
+        {
+          "deva": "कामान्",
+          "gloss": "desires"
+        },
+        {
+          "deva": "पञ्चदश्याम्",
+          "gloss": "on the fifteenth [tithi]"
+        },
+        {
+          "deva": "७८.४९",
+          "gloss": "78.49"
+        }
+      ]
+    },
+    {
+      "number": "78.50",
+      "translation": "The fourteenth [tithi] is recommended in the śrāddha rite for those slain by weapons.",
+      "words": [
+        {
+          "deva": "शस्त्रहतानां",
+          "gloss": "of those slain by weapons"
+        },
+        {
+          "deva": "श्राद्धकर्मणि",
+          "gloss": "in the śrāddha rite"
+        },
+        {
+          "deva": "चतुर्दशी",
+          "gloss": "the fourteenth [tithi]"
+        },
+        {
+          "deva": "शस्ता",
+          "gloss": "recommended"
+        },
+        {
+          "deva": "७८.५०",
+          "gloss": "78.50"
+        }
+      ]
+    },
+    {
+      "number": "78.51",
+      "translation": "Moreover, two gāthās sung by the ancestors exist:",
+      "words": [
+        {
+          "deva": "अपि",
+          "gloss": "moreover"
+        },
+        {
+          "deva": "पितृगीते",
+          "gloss": "sung by the ancestors (dual)"
+        },
+        {
+          "deva": "गाथे",
+          "gloss": "gāthās (dual)"
+        },
+        {
+          "deva": "भवतः",
+          "gloss": "exist"
+        },
+        {
+          "deva": "७८.५१",
+          "gloss": "78.51"
+        }
+      ]
+    },
+    {
+      "number": "78.52",
+      "translation": "May some best of men, attentive, be born in our family in the rainy season, in the dark fortnight, on the thirteenth [tithi].",
+      "words": [
+        {
+          "deva": "अपि",
+          "gloss": "may / would that"
+        },
+        {
+          "deva": "जायेत",
+          "gloss": "be born"
+        },
+        {
+          "deva": "सो",
+          "gloss": "he"
+        },
+        {
+          "deva": "ऽस्माकं",
+          "gloss": "our"
+        },
+        {
+          "deva": "कुले",
+          "gloss": "in the family"
+        },
+        {
+          "deva": "कश्चिन्",
+          "gloss": "someone"
+        },
+        {
+          "deva": "नरोत्तमः",
+          "gloss": "best of men"
+        },
+        {
+          "deva": "प्रावृट्काले",
+          "gloss": "in the rainy season"
+        },
+        {
+          "deva": "ऽसिते",
+          "gloss": "in the dark"
+        },
+        {
+          "deva": "पक्षे",
+          "gloss": "fortnight"
+        },
+        {
+          "deva": "त्रयोदश्यां",
+          "gloss": "on the thirteenth [tithi]"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "attentive"
+        },
+        {
+          "deva": "७८.५२",
+          "gloss": "78.52"
+        }
+      ]
+    },
+    {
+      "number": "78.53",
+      "translation": "Whoever performs śrāddha with madhūtkaṭa and with milk-rice throughout the entire month of Kārttika, and in the eastern shade of an elephant.",
+      "words": [
+        {
+          "deva": "मधूत्कटेन",
+          "gloss": "with madhūtkaṭa (honey preparation)"
+        },
+        {
+          "deva": "यः",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "पायसेन",
+          "gloss": "with milk-rice"
+        },
+        {
+          "deva": "समाचरेत्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "कार्त्तिकं",
+          "gloss": "of Kārttika"
+        },
+        {
+          "deva": "सकलं",
+          "gloss": "entire"
+        },
+        {
+          "deva": "मासं",
+          "gloss": "month"
+        },
+        {
+          "deva": "प्राक्छाये",
+          "gloss": "in the eastern shade (uncertain)"
+        },
+        {
+          "deva": "कुञ्जरस्य",
+          "gloss": "of an elephant"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७८.५३",
+          "gloss": "78.53"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "78.32",
+      "reading": "गृहमाहिर् बुध्न्ये",
+      "note": "The source splits the asterism name Āhirbudhnya across the printed tokens as गृहमाहिर् बुध्न्ये; understood as 'a house under Āhirbudhnya' and marked uncertain in the gloss."
+    },
+    {
+      "unit": "78.48",
+      "reading": "साउभाग्यं",
+      "note": "Irregular spelling for expected सौभाग्यं (saubhāgya, 'good fortune'); retained as printed and marked uncertain in the gloss."
+    },
+    {
+      "unit": "78.53",
+      "reading": "प्राक्छाये",
+      "note": "The precise sense of प्राक्छाये is obscure; rendered literally as 'in the eastern shade' and marked uncertain."
+    }
+  ]
+}

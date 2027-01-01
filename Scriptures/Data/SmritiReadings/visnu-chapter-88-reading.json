@@ -1,0 +1,151 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 88",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_88.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-088.txt",
+    "sha256": "ed59dc2fbaeacbabf4d5e3df3fa9e8acdcba83cdfa2b0f5ddb51a205f8a81f43",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 88; direct mūla p/lg elements with IDs ViS_88.1–ViS_88.4 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "88.1",
+      "translation": "Now, a cow that is calving is the Earth.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "प्रसूयमाना",
+          "gloss": "calving (giving birth)"
+        },
+        {
+          "deva": "गौः",
+          "gloss": "cow"
+        },
+        {
+          "deva": "पृथिवी",
+          "gloss": "Earth"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "is/becomes"
+        },
+        {
+          "deva": "८८.१",
+          "gloss": "88.1"
+        }
+      ]
+    },
+    {
+      "number": "88.2",
+      "translation": "Having given her, adorned, to a Brāhmaṇa, one obtains the fruit of the gift of the Earth.",
+      "words": [
+        {
+          "deva": "ताम्",
+          "gloss": "her"
+        },
+        {
+          "deva": "अलंकृतां",
+          "gloss": "adorned"
+        },
+        {
+          "deva": "ब्राह्मणाय",
+          "gloss": "to a Brāhmaṇa"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "पृथिवीदानफलम्",
+          "gloss": "fruit of the gift of the Earth"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "८८.२",
+          "gloss": "88.2"
+        }
+      ]
+    },
+    {
+      "number": "88.3",
+      "translation": "Here there is a verse.",
+      "words": [
+        {
+          "deva": "अत्र",
+          "gloss": "here"
+        },
+        {
+          "deva": "गाथा",
+          "gloss": "verse"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "is"
+        },
+        {
+          "deva": "८८.३",
+          "gloss": "88.3"
+        }
+      ]
+    },
+    {
+      "number": "88.4",
+      "translation": "Having given a two-faced cow with her calf, the faithful and composed man obtains heaven for as many yugas as the hairs on her.",
+      "words": [
+        {
+          "deva": "सवत्सारोमतुल्यानि",
+          "gloss": "equal to the hairs of her with calf"
+        },
+        {
+          "deva": "युगान्य्",
+          "gloss": "yugas (ages)"
+        },
+        {
+          "deva": "उभयतोमुखीम्",
+          "gloss": "two-faced (i.e., a cow in labor)"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "स्वर्गम्",
+          "gloss": "heaven"
+        },
+        {
+          "deva": "अवाप्नोति",
+          "gloss": "he obtains"
+        },
+        {
+          "deva": "श्रद्दधानः",
+          "gloss": "faithful"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "composed/concentrated"
+        },
+        {
+          "deva": "८८.४",
+          "gloss": "88.4"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

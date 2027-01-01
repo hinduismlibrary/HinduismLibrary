@@ -1,0 +1,2663 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 51",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_51.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-051.txt",
+    "sha256": "87ff8d9275eca9e89ba30cd72c857d7e4764d57d2ce25b38857de9f681cfa244",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 51; direct mūla p/lg elements with IDs ViS_51.1–ViS_51.78 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "51.1",
+      "translation": "A liquor-drinker, excluded from all rites, should eat barley grains for a year.",
+      "words": [
+        {
+          "deva": "सुरापः",
+          "gloss": "a liquor-drinker"
+        },
+        {
+          "deva": "सर्वकर्मवर्जितः",
+          "gloss": "excluded from all rites"
+        },
+        {
+          "deva": "कणान्",
+          "gloss": "barley grains"
+        },
+        {
+          "deva": "वर्षम्",
+          "gloss": "for a year"
+        },
+        {
+          "deva": "अश्नीयात्",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "५१.१",
+          "gloss": "51.1"
+        }
+      ]
+    },
+    {
+      "number": "51.2",
+      "translation": "On drinking any one of the impure intoxicating liquors, he should perform the cāndrāyaṇa fast.",
+      "words": [
+        {
+          "deva": "मलानां",
+          "gloss": "of the impure"
+        },
+        {
+          "deva": "मद्यानां",
+          "gloss": "intoxicating liquors"
+        },
+        {
+          "deva": "चान्यतमस्य",
+          "gloss": "and of any one (of them)"
+        },
+        {
+          "deva": "प्राशने",
+          "gloss": "on drinking"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "the cāndrāyaṇa fast"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५१.२",
+          "gloss": "51.2"
+        }
+      ]
+    },
+    {
+      "number": "51.3",
+      "translation": "And on eating garlic, onion, leek, things smelling of these, village boar, village cock, monkey, and cow's flesh.",
+      "words": [
+        {
+          "deva": "लशुनपलाण्डुगृञ्जनैतद्गन्धिविड्वराहग्रामकुक्कुटवानरगोमांसभक्षणे",
+          "gloss": "on eating garlic, onion, leek, things smelling of these, village boar, village cock, monkey, and cow's flesh (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.३",
+          "gloss": "51.3"
+        }
+      ]
+    },
+    {
+      "number": "51.4",
+      "translation": "In all these cases, for the twice-born, after the expiation he should again perform the consecration.",
+      "words": [
+        {
+          "deva": "सर्वेष्व्",
+          "gloss": "in all"
+        },
+        {
+          "deva": "एतेषु",
+          "gloss": "these"
+        },
+        {
+          "deva": "द्विजानां",
+          "gloss": "for the twice-born"
+        },
+        {
+          "deva": "प्रायश्चित्तान्ते",
+          "gloss": "at the end of the expiation"
+        },
+        {
+          "deva": "भूयः",
+          "gloss": "again"
+        },
+        {
+          "deva": "संस्कारं",
+          "gloss": "consecration"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५१.४",
+          "gloss": "51.4"
+        }
+      ]
+    },
+    {
+      "number": "51.5",
+      "translation": "In the rite of re-consecration, shaving, the girdle, the staff, mendicancy, and vows are to be avoided.",
+      "words": [
+        {
+          "deva": "वपनमेखलादण्डभैक्ष्यचर्याव्रतानि",
+          "gloss": "shaving, the girdle, the staff, mendicancy, and vows"
+        },
+        {
+          "deva": "पुनःसंस्कारकर्मणि",
+          "gloss": "in the rite of re-consecration"
+        },
+        {
+          "deva": "वर्जनीयानि",
+          "gloss": "are to be avoided"
+        },
+        {
+          "deva": "५१.५",
+          "gloss": "51.5"
+        }
+      ]
+    },
+    {
+      "number": "51.6",
+      "translation": "Except for hare, porcupine, iguana, rhinoceros, and tortoise, on eating the flesh of five-nailed animals he should fast for seven nights.",
+      "words": [
+        {
+          "deva": "शशकशल्यकगोधाखड्गकूर्मवर्जं",
+          "gloss": "except hare, porcupine, iguana, rhinoceros, and tortoise"
+        },
+        {
+          "deva": "पञ्चनखमांसाशने",
+          "gloss": "on eating the flesh of five-nailed animals"
+        },
+        {
+          "deva": "सप्तरात्रम्",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५१.६",
+          "gloss": "51.6"
+        }
+      ]
+    },
+    {
+      "number": "51.7",
+      "translation": "Having eaten the food of a guild, a courtesan, a thief, or a singer, he should subsist on milk for seven nights.",
+      "words": [
+        {
+          "deva": "गणगणिकास्तेनगायनान्नानि",
+          "gloss": "the foods of a guild, a courtesan, a thief, and a singer"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "सप्तरात्रं",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "on milk"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should subsist"
+        },
+        {
+          "deva": "५१.७",
+          "gloss": "51.7"
+        }
+      ]
+    },
+    {
+      "number": "51.8",
+      "translation": "And the food of a carpenter and of a leather-worker.",
+      "words": [
+        {
+          "deva": "तक्षकान्नं",
+          "gloss": "the food of a carpenter"
+        },
+        {
+          "deva": "चर्मकर्तुश्",
+          "gloss": "of a leather-worker"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.८",
+          "gloss": "51.8"
+        }
+      ]
+    },
+    {
+      "number": "51.9",
+      "translation": "And of usurers, misers, initiated men, those bound in fetters, the accused, and eunuchs.",
+      "words": [
+        {
+          "deva": "वार्धुषिककदर्यदीक्षितबद्धनिगडाभिशस्तषण्ढानां",
+          "gloss": "of usurers, misers, initiated men, those bound in fetters, the accused, and eunuchs"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.९",
+          "gloss": "51.9"
+        }
+      ]
+    },
+    {
+      "number": "51.10",
+      "translation": "And of unchaste women, hypocrites, physicians, hunters, cruel men, fierce men, and eaters of leftovers.",
+      "words": [
+        {
+          "deva": "पुंश्चलीदाम्भिकचिकित्सकलुब्धकक्रूरोग्रोच्छिष्टभोजिनां",
+          "gloss": "of unchaste women, hypocrites, physicians, hunters, cruel men, fierce men, and eaters of leftovers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१०",
+          "gloss": "51.10"
+        }
+      ]
+    },
+    {
+      "number": "51.11",
+      "translation": "And of a husbandless woman, goldsmiths, enemies, and the fallen.",
+      "words": [
+        {
+          "deva": "अवीरस्त्री",
+          "gloss": "of a husbandless woman"
+        },
+        {
+          "deva": "सुवर्णकारसपत्नपतितानां",
+          "gloss": "of goldsmiths, enemies, and the fallen"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.११",
+          "gloss": "51.11"
+        }
+      ]
+    },
+    {
+      "number": "51.12",
+      "translation": "And of slanderers, liars, destroyers of dharma, and sellers of their own vital essence.",
+      "words": [
+        {
+          "deva": "पिशुनानृतवादिक्षतधर्मात्मरसविक्रयिणां",
+          "gloss": "of slanderers, liars, destroyers of dharma, and sellers of their own vital essence (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१२",
+          "gloss": "51.12"
+        }
+      ]
+    },
+    {
+      "number": "51.13",
+      "translation": "And of actors, weavers, ingrates, and washermen.",
+      "words": [
+        {
+          "deva": "शैलूषतन्तुवायकृतघ्नरजकानां",
+          "gloss": "of actors, weavers, ingrates, and washermen"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१३",
+          "gloss": "51.13"
+        }
+      ]
+    },
+    {
+      "number": "51.14",
+      "translation": "And of artisans, niṣādas, stage actors, bamboo-workers, and weapon-sellers.",
+      "words": [
+        {
+          "deva": "कर्मकारनिषादरङ्गावतारिवैणशस्त्रविक्रयिणां",
+          "gloss": "of artisans, niṣādas, stage actors, bamboo-workers, and weapon-sellers (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१४",
+          "gloss": "51.14"
+        }
+      ]
+    },
+    {
+      "number": "51.15",
+      "translation": "And of dog-keepers, liquor-sellers, oilmen, and cloth-washers.",
+      "words": [
+        {
+          "deva": "श्वजीविशौण्डिकतैलिकचैलनिर्णेजकानां",
+          "gloss": "of dog-keepers, liquor-sellers, oilmen, and cloth-washers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१५",
+          "gloss": "51.15"
+        }
+      ]
+    },
+    {
+      "number": "51.16",
+      "translation": "And of the houses of menstruating women together with their paramours.",
+      "words": [
+        {
+          "deva": "रजस्वलासहोपपतिवेश्मानां",
+          "gloss": "of the houses of menstruating women together with a paramour (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१६",
+          "gloss": "51.16"
+        }
+      ]
+    },
+    {
+      "number": "51.17",
+      "translation": "Food looked at by a killer of embryos, touched by a menstruating woman, tasted by a bird, touched by a dog, and smelled by a cow.",
+      "words": [
+        {
+          "deva": "भ्रूणघ्नावेक्षितम्",
+          "gloss": "looked at by a killer of embryos"
+        },
+        {
+          "deva": "उदक्यासंस्पृष्टं",
+          "gloss": "touched by a menstruating woman"
+        },
+        {
+          "deva": "पतत्रिणावलीढं",
+          "gloss": "tasted by a bird"
+        },
+        {
+          "deva": "शुना",
+          "gloss": "by a dog"
+        },
+        {
+          "deva": "संस्पृष्टं",
+          "gloss": "touched"
+        },
+        {
+          "deva": "गवाघ्रातं",
+          "gloss": "smelled by a cow"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१७",
+          "gloss": "51.17"
+        }
+      ]
+    },
+    {
+      "number": "51.18",
+      "translation": "Touched by the foot intentionally, or sneezed upon.",
+      "words": [
+        {
+          "deva": "कामतः",
+          "gloss": "intentionally"
+        },
+        {
+          "deva": "पदा",
+          "gloss": "by the foot"
+        },
+        {
+          "deva": "स्पृष्टम्",
+          "gloss": "touched"
+        },
+        {
+          "deva": "अवक्षुतम्",
+          "gloss": "sneezed upon"
+        },
+        {
+          "deva": "५१.१८",
+          "gloss": "51.18"
+        }
+      ]
+    },
+    {
+      "number": "51.19",
+      "translation": "And of the intoxicated, the angry, and the sick.",
+      "words": [
+        {
+          "deva": "मत्तक्रुद्धातुराणां",
+          "gloss": "of the intoxicated, the angry, and the sick"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.१९",
+          "gloss": "51.19"
+        }
+      ]
+    },
+    {
+      "number": "51.20",
+      "translation": "And flesh not offered in worship, or eaten in vain.",
+      "words": [
+        {
+          "deva": "अनर्चितं",
+          "gloss": "not offered in worship"
+        },
+        {
+          "deva": "वृथा",
+          "gloss": "in vain"
+        },
+        {
+          "deva": "मांसं",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.२०",
+          "gloss": "51.20"
+        }
+      ]
+    },
+    {
+      "number": "51.21",
+      "translation": "Except for pāṭhīna, rohita, rājīva, siṃhatuṇḍa, and śakula fish, on eating the flesh of any fish he should fast for three nights.",
+      "words": [
+        {
+          "deva": "पाठीनरोहितराजीवसिंहतुण्डशकुलवर्जं",
+          "gloss": "except pāṭhīna, rohita, rājīva, siṃhatuṇḍa, and śakula fish"
+        },
+        {
+          "deva": "सर्वमत्स्यमांसाशने",
+          "gloss": "on eating the flesh of any fish"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५१.२१",
+          "gloss": "51.21"
+        }
+      ]
+    },
+    {
+      "number": "51.22",
+      "translation": "And on eating the flesh of any water-born creature.",
+      "words": [
+        {
+          "deva": "सर्वजलजमांसाशने",
+          "gloss": "on eating the flesh of any water-born creature"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.२२",
+          "gloss": "51.22"
+        }
+      ]
+    },
+    {
+      "number": "51.23",
+      "translation": "Having drunk water standing in a liquor vessel, he should drink milk boiled with śaṅkhapuṣpī for seven nights.",
+      "words": [
+        {
+          "deva": "आपः",
+          "gloss": "waters"
+        },
+        {
+          "deva": "सुराभाण्डस्थाः",
+          "gloss": "standing in a liquor vessel"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "सप्तरात्रं",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "शङ्खपुष्पीशृतं",
+          "gloss": "boiled with śaṅkhapuṣpī"
+        },
+        {
+          "deva": "पयः",
+          "gloss": "milk"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "he should drink"
+        },
+        {
+          "deva": "५१.२३",
+          "gloss": "51.23"
+        }
+      ]
+    },
+    {
+      "number": "51.24",
+      "translation": "And water standing in an intoxicating-liquor vessel, for five nights.",
+      "words": [
+        {
+          "deva": "मद्यभाण्डस्थाश्",
+          "gloss": "standing in an intoxicating-liquor vessel"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पञ्चरात्रम्",
+          "gloss": "for five nights"
+        },
+        {
+          "deva": "५१.२४",
+          "gloss": "51.24"
+        }
+      ]
+    },
+    {
+      "number": "51.25",
+      "translation": "A Soma-drinker who has smelled the smell of a liquor-drinker, bathed in water, and recited the Aghamarṣaṇa hymn three times should perform the drinking of ghee.",
+      "words": [
+        {
+          "deva": "सोमपः",
+          "gloss": "a Soma-drinker"
+        },
+        {
+          "deva": "सुरापस्याघ्राय",
+          "gloss": "having smelled (the smell) of a liquor-drinker"
+        },
+        {
+          "deva": "गन्धम्",
+          "gloss": "the smell"
+        },
+        {
+          "deva": "उदकमग्नस्",
+          "gloss": "bathed in water"
+        },
+        {
+          "deva": "त्रिर्",
+          "gloss": "three times"
+        },
+        {
+          "deva": "अघमर्षणं",
+          "gloss": "the Aghamarṣaṇa hymn"
+        },
+        {
+          "deva": "जप्त्वा",
+          "gloss": "having recited"
+        },
+        {
+          "deva": "घृतप्राशनम्",
+          "gloss": "the drinking of ghee"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५१.२५",
+          "gloss": "51.25"
+        }
+      ]
+    },
+    {
+      "number": "51.26",
+      "translation": "On eating the flesh of donkey, camel, or crow, he should perform the cāndrāyaṇa fast.",
+      "words": [
+        {
+          "deva": "खरोष्ट्रकाकमांसाशने",
+          "gloss": "on eating the flesh of donkey, camel, or crow"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "the cāndrāyaṇa fast"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५१.२६",
+          "gloss": "51.26"
+        }
+      ]
+    },
+    {
+      "number": "51.27",
+      "translation": "Having unknowingly eaten meat from a slaughterhouse or dried flesh, [he should perform the expiation].",
+      "words": [
+        {
+          "deva": "प्राश्याज्ञातं",
+          "gloss": "having eaten unknowingly (elliptical; uncertain)"
+        },
+        {
+          "deva": "सूनास्थं",
+          "gloss": "meat from a slaughterhouse"
+        },
+        {
+          "deva": "शुष्कमांसं",
+          "gloss": "dried flesh"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.२७",
+          "gloss": "51.27"
+        }
+      ]
+    },
+    {
+      "number": "51.28",
+      "translation": "On eating the flesh of carnivorous beasts and birds, the taptakṛcchra penance.",
+      "words": [
+        {
+          "deva": "क्रव्यादमृगपक्षिमांसाशने",
+          "gloss": "on eating the flesh of carnivorous beasts and birds"
+        },
+        {
+          "deva": "तप्तकृच्छ्रम्",
+          "gloss": "the taptakṛcchra penance"
+        },
+        {
+          "deva": "५१.२८",
+          "gloss": "51.28"
+        }
+      ]
+    },
+    {
+      "number": "51.29",
+      "translation": "On eating the kalaviṅka, plava, cakravāka, haṃsa, rajjudāla, sārasa, dātyūha, śuka, sārikā, baka, balākā, kokila, and khañjarīṭa birds, he should fast for three nights.",
+      "words": [
+        {
+          "deva": "कलविङ्कप्लवचक्रवाकहंसरज्जुदालसारसदात्यूहशुकसारिकाबकबलाकाकोकिलखञ्जरीटाशने",
+          "gloss": "on eating the kalaviṅka, plava, cakravāka, haṃsa, rajjudāla, sārasa, dātyūha, śuka, sārikā, baka, balākā, kokila, and khañjarīṭa birds"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५१.२९",
+          "gloss": "51.29"
+        }
+      ]
+    },
+    {
+      "number": "51.30",
+      "translation": "And on eating the flesh of one-hoofed animals or those with teeth in both jaws.",
+      "words": [
+        {
+          "deva": "एकशफोभयदन्ताशने",
+          "gloss": "on eating [the flesh of] one-hoofed animals or those with teeth in both jaws"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.३०",
+          "gloss": "51.30"
+        }
+      ]
+    },
+    {
+      "number": "51.31",
+      "translation": "Except for tittiri, kapiñjala, lāvaka, vartikā, and mayūra, on eating the flesh of any bird, [he should fast] for a day and a night.",
+      "words": [
+        {
+          "deva": "तित्तिरिकपिञ्जललावकवर्तिकामयूरवर्जं",
+          "gloss": "except tittiri, kapiñjala, lāvaka, vartikā, and mayūra"
+        },
+        {
+          "deva": "सर्वपक्षिमांसाशने",
+          "gloss": "on eating the flesh of any bird"
+        },
+        {
+          "deva": "चाहोरात्रम्",
+          "gloss": "and a day and a night"
+        },
+        {
+          "deva": "५१.३१",
+          "gloss": "51.31"
+        }
+      ]
+    },
+    {
+      "number": "51.32",
+      "translation": "On eating insects, he should drink brahmasuvarcalā for one day.",
+      "words": [
+        {
+          "deva": "कीटाशने",
+          "gloss": "on eating insects"
+        },
+        {
+          "deva": "दिनम्",
+          "gloss": "for a day"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "ब्रह्मसुवर्चलां",
+          "gloss": "brahmasuvarcalā"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "he should drink"
+        },
+        {
+          "deva": "५१.३२",
+          "gloss": "51.32"
+        }
+      ]
+    },
+    {
+      "number": "51.33",
+      "translation": "And on eating the flesh of dogs.",
+      "words": [
+        {
+          "deva": "शुनां",
+          "gloss": "of dogs"
+        },
+        {
+          "deva": "मांसाशने",
+          "gloss": "on eating flesh"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.३३",
+          "gloss": "51.33"
+        }
+      ]
+    },
+    {
+      "number": "51.34",
+      "translation": "On eating mushrooms, the sāṃtapana penance.",
+      "words": [
+        {
+          "deva": "छत्राककवकाशने",
+          "gloss": "on eating mushrooms (chatrāka and kavaka)"
+        },
+        {
+          "deva": "सांतपनम्",
+          "gloss": "the sāṃtapana penance"
+        },
+        {
+          "deva": "५१.३४",
+          "gloss": "51.34"
+        }
+      ]
+    },
+    {
+      "number": "51.35",
+      "translation": "Excepting preparations of barley, wheat, and milk smeared with oil, sour/fermented food, and khāṇḍava sweets, whatever is stale—having eaten that, he should fast.",
+      "words": [
+        {
+          "deva": "यवगोधूमपयोविकारं",
+          "gloss": "preparations of barley, wheat, and milk"
+        },
+        {
+          "deva": "स्नेहाक्तं",
+          "gloss": "smeared with oil/ghee"
+        },
+        {
+          "deva": "शुक्तं",
+          "gloss": "sour/fermented food"
+        },
+        {
+          "deva": "खाण्डवं",
+          "gloss": "khāṇḍava sweet"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वर्जयित्वा",
+          "gloss": "excluding"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "पर्युषितं",
+          "gloss": "stale"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "प्राश्योपवसेत्",
+          "gloss": "having eaten, he should fast"
+        },
+        {
+          "deva": "५१.३५",
+          "gloss": "51.35"
+        }
+      ]
+    },
+    {
+      "number": "51.36",
+      "translation": "And red tree exudations arising from an impure cut [are to be avoided].",
+      "words": [
+        {
+          "deva": "व्रश्चनामेध्यप्रभवान्",
+          "gloss": "arising from an impure cut (verb implicit; uncertain)"
+        },
+        {
+          "deva": "लोहितांश्",
+          "gloss": "red"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वृक्षनिर्यासान्",
+          "gloss": "tree saps/exudations"
+        },
+        {
+          "deva": "५१.३६",
+          "gloss": "51.36"
+        }
+      ]
+    },
+    {
+      "number": "51.37",
+      "translation": "śālūka, food prepared in vain—kṛsara, saṃyāva, pāyasa, apūpa, and śaṣkulī—divine foods, and oblations [are also to be avoided].",
+      "words": [
+        {
+          "deva": "शालूकवृथाकृसरसंयावपायसापूपशष्कुलीदेवान्नानि",
+          "gloss": "śālūka, food prepared in vain (kṛsara, saṃyāva, pāyasa, apūpa, śaṣkulī), and divine foods (verb implicit; uncertain)"
+        },
+        {
+          "deva": "हवींषि",
+          "gloss": "oblations"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.३७",
+          "gloss": "51.37"
+        }
+      ]
+    },
+    {
+      "number": "51.38",
+      "translation": "And all milks except those of cow, goat, and buffalo [are to be avoided].",
+      "words": [
+        {
+          "deva": "गोअजामहिषीवर्जं",
+          "gloss": "except cow, goat, and buffalo"
+        },
+        {
+          "deva": "सर्वपयांसि",
+          "gloss": "all milks"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.३८",
+          "gloss": "51.38"
+        }
+      ]
+    },
+    {
+      "number": "51.39",
+      "translation": "Even those that are within ten days [of calving].",
+      "words": [
+        {
+          "deva": "अनिर्दशाहानि",
+          "gloss": "those within ten days (of calving)"
+        },
+        {
+          "deva": "तान्य्",
+          "gloss": "they/those"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "५१.३९",
+          "gloss": "51.39"
+        }
+      ]
+    },
+    {
+      "number": "51.40",
+      "translation": "And the milk of a syandinī cow, a sandhinī cow, and a cow without a calf.",
+      "words": [
+        {
+          "deva": "स्यन्दिनीसन्धिनीविवत्साक्षीरं",
+          "gloss": "the milk of a syandinī, a sandhinī, and a vivatsā cow (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.४०",
+          "gloss": "51.40"
+        }
+      ]
+    },
+    {
+      "number": "51.41",
+      "translation": "And [the food] of one who eats impure food.",
+      "words": [
+        {
+          "deva": "अमेध्यभुजश्",
+          "gloss": "of one who eats impure food"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५१.४१",
+          "gloss": "51.41"
+        }
+      ]
+    },
+    {
+      "number": "51.42",
+      "translation": "And sour things by themselves, except curds [are to be avoided].",
+      "words": [
+        {
+          "deva": "दधिवर्जं",
+          "gloss": "except curds"
+        },
+        {
+          "deva": "केवलानि",
+          "gloss": "by themselves / plain"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शुक्तानि",
+          "gloss": "sour things"
+        },
+        {
+          "deva": "५१.४२",
+          "gloss": "51.42"
+        }
+      ]
+    },
+    {
+      "number": "51.43",
+      "translation": "A student in the brahmacarya stage, on eating at a śrāddha, should fast for three nights.",
+      "words": [
+        {
+          "deva": "ब्रह्मचर्याश्रमी",
+          "gloss": "one in the brahmacarya stage"
+        },
+        {
+          "deva": "श्राद्धभोजने",
+          "gloss": "on eating at a śrāddha"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५१.४३",
+          "gloss": "51.43"
+        }
+      ]
+    },
+    {
+      "number": "51.44",
+      "translation": "And he should dwell in water for one day.",
+      "words": [
+        {
+          "deva": "दिनम्",
+          "gloss": "a day"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "चोदके",
+          "gloss": "and in water"
+        },
+        {
+          "deva": "वसेत्",
+          "gloss": "he should dwell"
+        },
+        {
+          "deva": "५१.४४",
+          "gloss": "51.44"
+        }
+      ]
+    },
+    {
+      "number": "51.45",
+      "translation": "On eating honey and flesh, the prājāpatya penance.",
+      "words": [
+        {
+          "deva": "मधुमांसाशने",
+          "gloss": "on eating honey and flesh"
+        },
+        {
+          "deva": "प्राजापत्यम्",
+          "gloss": "the prājāpatya penance"
+        },
+        {
+          "deva": "५१.४५",
+          "gloss": "51.45"
+        }
+      ]
+    },
+    {
+      "number": "51.46",
+      "translation": "On eating the leftovers of a cat, crow, mongoose, or rat, he should drink brahmasuvarcalā.",
+      "words": [
+        {
+          "deva": "बिडालकाकनकुलाखूच्छिष्टभक्षणे",
+          "gloss": "on eating the leftovers of a cat, crow, mongoose, or rat"
+        },
+        {
+          "deva": "ब्रह्मसुवर्चलां",
+          "gloss": "brahmasuvarcalā"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "he should drink"
+        },
+        {
+          "deva": "५१.४६",
+          "gloss": "51.46"
+        }
+      ]
+    },
+    {
+      "number": "51.47",
+      "translation": "On eating a dog's leftovers, having fasted for one day, he should drink pañcagavya.",
+      "words": [
+        {
+          "deva": "श्वोच्छिष्टाशने",
+          "gloss": "on eating a dog's leftovers"
+        },
+        {
+          "deva": "दिनम्",
+          "gloss": "a day"
+        },
+        {
+          "deva": "एकम्",
+          "gloss": "one"
+        },
+        {
+          "deva": "उपोषितः",
+          "gloss": "having fasted"
+        },
+        {
+          "deva": "पञ्चगव्यं",
+          "gloss": "pañcagavya"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "he should drink"
+        },
+        {
+          "deva": "५१.४७",
+          "gloss": "51.47"
+        }
+      ]
+    },
+    {
+      "number": "51.48",
+      "translation": "On eating the dung or urine of five-nailed animals, [he should fast] for seven nights.",
+      "words": [
+        {
+          "deva": "पञ्चनखविण्मूत्राशने",
+          "gloss": "on eating the dung or urine of five-nailed animals"
+        },
+        {
+          "deva": "सप्तरात्रम्",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "५१.४८",
+          "gloss": "51.48"
+        }
+      ]
+    },
+    {
+      "number": "51.49",
+      "translation": "On eating an uncooked śrāddha meal, he should subsist on milk for three nights.",
+      "words": [
+        {
+          "deva": "आमश्राद्धाशने",
+          "gloss": "on eating an uncooked śrāddha meal"
+        },
+        {
+          "deva": "त्रिरात्रं",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "on milk"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should subsist"
+        },
+        {
+          "deva": "५१.४९",
+          "gloss": "51.49"
+        }
+      ]
+    },
+    {
+      "number": "51.50",
+      "translation": "A brāhmaṇa, on eating a śūdra's leftovers, [should fast] for seven nights.",
+      "words": [
+        {
+          "deva": "ब्राह्मणः",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "शूद्रोच्छिष्टाशने",
+          "gloss": "on eating a śūdra's leftovers"
+        },
+        {
+          "deva": "सप्तरात्रम्",
+          "gloss": "for seven nights"
+        },
+        {
+          "deva": "५१.५०",
+          "gloss": "51.50"
+        }
+      ]
+    },
+    {
+      "number": "51.51",
+      "translation": "On eating a vaiśya's leftovers, [he should fast] for five nights.",
+      "words": [
+        {
+          "deva": "वैश्योच्छिष्टाशने",
+          "gloss": "on eating a vaiśya's leftovers"
+        },
+        {
+          "deva": "पञ्चरात्रम्",
+          "gloss": "for five nights"
+        },
+        {
+          "deva": "५१.५१",
+          "gloss": "51.51"
+        }
+      ]
+    },
+    {
+      "number": "51.52",
+      "translation": "On eating a kṣatriya's leftovers, [he should fast] for three nights.",
+      "words": [
+        {
+          "deva": "राजन्योच्छिष्टाशने",
+          "gloss": "on eating a kṣatriya's leftovers"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "५१.५२",
+          "gloss": "51.52"
+        }
+      ]
+    },
+    {
+      "number": "51.53",
+      "translation": "But on eating a brāhmaṇa's leftovers, [he should fast] for one day.",
+      "words": [
+        {
+          "deva": "ब्राह्मणोच्छिष्टाशने",
+          "gloss": "on eating a brāhmaṇa's leftovers"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एकाहम्",
+          "gloss": "one day"
+        },
+        {
+          "deva": "५१.५३",
+          "gloss": "51.53"
+        }
+      ]
+    },
+    {
+      "number": "51.54",
+      "translation": "A kṣatriya eating a śūdra's leftovers, [should fast] for five nights.",
+      "words": [
+        {
+          "deva": "राजन्यः",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "शूद्रोच्छिष्टाशी",
+          "gloss": "eating a śūdra's leftovers"
+        },
+        {
+          "deva": "पञ्चरात्रम्",
+          "gloss": "for five nights"
+        },
+        {
+          "deva": "५१.५४",
+          "gloss": "51.54"
+        }
+      ]
+    },
+    {
+      "number": "51.55",
+      "translation": "[A kṣatriya] eating a vaiśya's leftovers, [should fast] for three nights.",
+      "words": [
+        {
+          "deva": "वैश्योच्छिष्टाशी",
+          "gloss": "one eating a vaiśya's leftovers"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "५१.५५",
+          "gloss": "51.55"
+        }
+      ]
+    },
+    {
+      "number": "51.56",
+      "translation": "And a vaiśya eating a śūdra's leftovers.",
+      "words": [
+        {
+          "deva": "वैश्यः",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "शूद्रोच्छिष्टाशी",
+          "gloss": "eating a śūdra's leftovers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (penance unspecified; uncertain)"
+        },
+        {
+          "deva": "५१.५६",
+          "gloss": "51.56"
+        }
+      ]
+    },
+    {
+      "number": "51.57",
+      "translation": "Having eaten a caṇḍāla's food, he should fast for three nights.",
+      "words": [
+        {
+          "deva": "चण्डालान्नं",
+          "gloss": "a caṇḍāla's food"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५१.५७",
+          "gloss": "51.57"
+        }
+      ]
+    },
+    {
+      "number": "51.58",
+      "translation": "Having eaten cooked food, [he should perform] the parāka penance.",
+      "words": [
+        {
+          "deva": "सिद्धं",
+          "gloss": "cooked food (siddha; uncertain)"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "पराकः",
+          "gloss": "the parāka penance"
+        },
+        {
+          "deva": "५१.५८",
+          "gloss": "51.58"
+        }
+      ]
+    },
+    {
+      "number": "51.59",
+      "translation": "A twice-born should never eat animals unconsecrated with mantras; but following the eternal ordinance, he may eat those consecrated with mantras.",
+      "words": [
+        {
+          "deva": "असंस्कृतान्",
+          "gloss": "unconsecrated"
+        },
+        {
+          "deva": "पशून्",
+          "gloss": "animals"
+        },
+        {
+          "deva": "मन्त्रैर्",
+          "gloss": "with mantras"
+        },
+        {
+          "deva": "नाद्याद्",
+          "gloss": "he should not eat"
+        },
+        {
+          "deva": "विप्रः",
+          "gloss": "a twice-born (brāhmaṇa)"
+        },
+        {
+          "deva": "कथंचन",
+          "gloss": "in any way"
+        },
+        {
+          "deva": "मन्त्रैस्",
+          "gloss": "with mantras"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "संस्कृतान्",
+          "gloss": "consecrated"
+        },
+        {
+          "deva": "अद्याच्",
+          "gloss": "he may eat"
+        },
+        {
+          "deva": "छाश्वतं",
+          "gloss": "and the eternal"
+        },
+        {
+          "deva": "विधिम्",
+          "gloss": "ordinance"
+        },
+        {
+          "deva": "आस्थितः",
+          "gloss": "following"
+        },
+        {
+          "deva": "५१.५९",
+          "gloss": "51.59"
+        }
+      ]
+    },
+    {
+      "number": "51.60",
+      "translation": "As many as are the hairs of an animal, so many killings has he performed here; the man who kills an animal in vain obtains retribution both after death and here.",
+      "words": [
+        {
+          "deva": "यावन्ति",
+          "gloss": "as many"
+        },
+        {
+          "deva": "पशुरोमाणि",
+          "gloss": "hairs of an animal"
+        },
+        {
+          "deva": "तावत्",
+          "gloss": "so many"
+        },
+        {
+          "deva": "कृत्वेह",
+          "gloss": "having done here"
+        },
+        {
+          "deva": "मारणम्",
+          "gloss": "killings"
+        },
+        {
+          "deva": "वृथा",
+          "gloss": "in vain"
+        },
+        {
+          "deva": "पशुघ्नः",
+          "gloss": "the animal-killer"
+        },
+        {
+          "deva": "प्राप्नोति",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "प्रेत्य",
+          "gloss": "after death"
+        },
+        {
+          "deva": "चेह",
+          "gloss": "and here"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "निष्कृतिम्",
+          "gloss": "retribution"
+        },
+        {
+          "deva": "५१.६०",
+          "gloss": "51.60"
+        }
+      ]
+    },
+    {
+      "number": "51.61",
+      "translation": "Animals were created by the Self-Born himself for sacrifice; for sacrifice is for the welfare of all; therefore killing in sacrifice is non-killing.",
+      "words": [
+        {
+          "deva": "यज्ञार्थं",
+          "gloss": "for sacrifice"
+        },
+        {
+          "deva": "पशवः",
+          "gloss": "animals"
+        },
+        {
+          "deva": "सृष्टाः",
+          "gloss": "created"
+        },
+        {
+          "deva": "स्वयम्",
+          "gloss": "himself"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "स्वयंभुवा",
+          "gloss": "by the Self-Born"
+        },
+        {
+          "deva": "यज्ञो",
+          "gloss": "sacrifice"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "भूत्यै",
+          "gloss": "for the welfare"
+        },
+        {
+          "deva": "सर्वस्य",
+          "gloss": "of all"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "यज्ञे",
+          "gloss": "in sacrifice"
+        },
+        {
+          "deva": "वधो",
+          "gloss": "killing"
+        },
+        {
+          "deva": "ऽवधः",
+          "gloss": "is non-killing"
+        },
+        {
+          "deva": "५१.६१",
+          "gloss": "51.61"
+        }
+      ]
+    },
+    {
+      "number": "51.62",
+      "translation": "Such guilt does not accrue to a hunter of animals for the sake of wealth as accrues after death to one who eats flesh in vain.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तादृशं",
+          "gloss": "such"
+        },
+        {
+          "deva": "भवत्य्",
+          "gloss": "accrues"
+        },
+        {
+          "deva": "एनो",
+          "gloss": "guilt"
+        },
+        {
+          "deva": "मृगहन्तुर्",
+          "gloss": "for a hunter of animals"
+        },
+        {
+          "deva": "धनार्थिनः",
+          "gloss": "for one seeking wealth"
+        },
+        {
+          "deva": "यादृशं",
+          "gloss": "such as"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "accrues"
+        },
+        {
+          "deva": "प्रेत्य",
+          "gloss": "after death"
+        },
+        {
+          "deva": "वृथा",
+          "gloss": "in vain"
+        },
+        {
+          "deva": "मांसानि",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "खादतः",
+          "gloss": "for one eating"
+        },
+        {
+          "deva": "५१.६२",
+          "gloss": "51.62"
+        }
+      ]
+    },
+    {
+      "number": "51.63",
+      "translation": "Herbs, animals, trees, beasts, and birds, having met death for sacrifice, attain exaltation again.",
+      "words": [
+        {
+          "deva": "ओषध्यः",
+          "gloss": "herbs"
+        },
+        {
+          "deva": "पशवो",
+          "gloss": "animals"
+        },
+        {
+          "deva": "वृक्षास्",
+          "gloss": "trees"
+        },
+        {
+          "deva": "तिर्यञ्चः",
+          "gloss": "beasts"
+        },
+        {
+          "deva": "पक्षिणस्",
+          "gloss": "birds"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and likewise"
+        },
+        {
+          "deva": "यज्ञार्थं",
+          "gloss": "for sacrifice"
+        },
+        {
+          "deva": "निधनम्",
+          "gloss": "death"
+        },
+        {
+          "deva": "प्राप्ताः",
+          "gloss": "having met"
+        },
+        {
+          "deva": "प्राप्नुवन्त्य्",
+          "gloss": "they attain"
+        },
+        {
+          "deva": "उच्छ्रितीः",
+          "gloss": "exaltations"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "५१.६३",
+          "gloss": "51.63"
+        }
+      ]
+    },
+    {
+      "number": "51.64",
+      "translation": "In the madhuparka reception, in sacrifice, and in rites for ancestors and deities—only here may animals be killed, never elsewhere, in any case.",
+      "words": [
+        {
+          "deva": "मधुपर्के",
+          "gloss": "in madhuparka (guest reception)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यज्ञे",
+          "gloss": "in sacrifice"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पितृदैवतकर्मणि",
+          "gloss": "in rites for ancestors and deities"
+        },
+        {
+          "deva": "अत्रैव",
+          "gloss": "only here"
+        },
+        {
+          "deva": "पशवो",
+          "gloss": "animals"
+        },
+        {
+          "deva": "हिंस्या",
+          "gloss": "to be killed"
+        },
+        {
+          "deva": "नान्यत्रेति",
+          "gloss": "not elsewhere, thus"
+        },
+        {
+          "deva": "कथंचन",
+          "gloss": "in any case"
+        },
+        {
+          "deva": "५१.६४",
+          "gloss": "51.64"
+        }
+      ]
+    },
+    {
+      "number": "51.65",
+      "translation": "A twice-born who knows the truth and meaning of the Veda, killing animals for sacrificial purposes, leads himself and the animals to the highest goal.",
+      "words": [
+        {
+          "deva": "यज्ञार्थेषु",
+          "gloss": "for sacrificial purposes"
+        },
+        {
+          "deva": "पशून्",
+          "gloss": "animals"
+        },
+        {
+          "deva": "हिंसन्",
+          "gloss": "killing"
+        },
+        {
+          "deva": "वेदतत्त्वार्थविद्",
+          "gloss": "knowing the truth and meaning of the Veda"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "आत्मानं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पशूंश्",
+          "gloss": "animals"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "गमयत्य्",
+          "gloss": "leads"
+        },
+        {
+          "deva": "उत्तमां",
+          "gloss": "to the highest"
+        },
+        {
+          "deva": "गतिम्",
+          "gloss": "goal"
+        },
+        {
+          "deva": "५१.६५",
+          "gloss": "51.65"
+        }
+      ]
+    },
+    {
+      "number": "51.66",
+      "translation": "A self-controlled twice-born, dwelling at home, with his guru, or in the forest, should never practice violence not prescribed by the Veda, even in calamity.",
+      "words": [
+        {
+          "deva": "गृहे",
+          "gloss": "at home"
+        },
+        {
+          "deva": "गुराव्",
+          "gloss": "with the guru"
+        },
+        {
+          "deva": "अरण्ये",
+          "gloss": "in the forest"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "निवसन्न्",
+          "gloss": "dwelling"
+        },
+        {
+          "deva": "आत्मवान्",
+          "gloss": "self-controlled"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "नावेदविहितां",
+          "gloss": "not prescribed by the Veda (na + a-veda-vihitām)"
+        },
+        {
+          "deva": "हिंसाम्",
+          "gloss": "violence"
+        },
+        {
+          "deva": "आपद्य्",
+          "gloss": "in calamity"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "समाचरेत्",
+          "gloss": "he should practice"
+        },
+        {
+          "deva": "५१.६६",
+          "gloss": "51.66"
+        }
+      ]
+    },
+    {
+      "number": "51.67",
+      "translation": "That violence which is prescribed by the Veda and fixed in this world of moving and unmoving beings—know that to be non-violence; for dharma has shone forth from the Veda.",
+      "words": [
+        {
+          "deva": "या",
+          "gloss": "which"
+        },
+        {
+          "deva": "वेदविहिता",
+          "gloss": "prescribed by the Veda"
+        },
+        {
+          "deva": "हिंसा",
+          "gloss": "violence"
+        },
+        {
+          "deva": "नियतास्मिंश्",
+          "gloss": "fixed in this"
+        },
+        {
+          "deva": "चराचरे",
+          "gloss": "world of moving and unmoving beings"
+        },
+        {
+          "deva": "अहिंसाम्",
+          "gloss": "non-violence"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "तां",
+          "gloss": "that"
+        },
+        {
+          "deva": "विद्याद्",
+          "gloss": "one should know"
+        },
+        {
+          "deva": "वेदाद्",
+          "gloss": "from the Veda"
+        },
+        {
+          "deva": "धर्मो",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "निर्बभौ",
+          "gloss": "has shone forth"
+        },
+        {
+          "deva": "५१.६७",
+          "gloss": "51.67"
+        }
+      ]
+    },
+    {
+      "number": "51.68",
+      "translation": "He who harms harmless beings out of desire for his own pleasure, whether living or dead, never attains happiness anywhere.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "he who"
+        },
+        {
+          "deva": "ऽहिंसकानि",
+          "gloss": "harmless"
+        },
+        {
+          "deva": "भूतानि",
+          "gloss": "beings"
+        },
+        {
+          "deva": "हिनस्त्य्",
+          "gloss": "harms"
+        },
+        {
+          "deva": "आत्मसुखेच्छया",
+          "gloss": "out of desire for his own pleasure"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "जीवंश्",
+          "gloss": "living"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मृतश्",
+          "gloss": "dead"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "anywhere/ever"
+        },
+        {
+          "deva": "सुखम्",
+          "gloss": "happiness"
+        },
+        {
+          "deva": "एधते",
+          "gloss": "attains"
+        },
+        {
+          "deva": "५१.६८",
+          "gloss": "51.68"
+        }
+      ]
+    },
+    {
+      "number": "51.69",
+      "translation": "He who does not wish to inflict bondage, killing, and suffering on living beings—desiring the welfare of all, he attains supreme happiness.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "he who"
+        },
+        {
+          "deva": "बन्धनवधक्लेशान्",
+          "gloss": "bondage, killing, and suffering"
+        },
+        {
+          "deva": "प्राणिनां",
+          "gloss": "of living beings"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चिकीर्षति",
+          "gloss": "wishes to do"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "सर्वस्य",
+          "gloss": "of all"
+        },
+        {
+          "deva": "हितप्रेप्सुः",
+          "gloss": "desiring the welfare"
+        },
+        {
+          "deva": "सुखम्",
+          "gloss": "happiness"
+        },
+        {
+          "deva": "अत्यन्तम्",
+          "gloss": "supreme/endless"
+        },
+        {
+          "deva": "अश्नुते",
+          "gloss": "attains"
+        },
+        {
+          "deva": "५१.६९",
+          "gloss": "51.69"
+        }
+      ]
+    },
+    {
+      "number": "51.70",
+      "translation": "Whatever he thinks of, whatever he does, and wherever he attaches his delight, that very thing he obtains without effort—he who harms nothing at all.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "ध्यायति",
+          "gloss": "he thinks"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "he does"
+        },
+        {
+          "deva": "रतिं",
+          "gloss": "delight"
+        },
+        {
+          "deva": "बध्नाति",
+          "gloss": "he attaches"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "एवाप्नोत्य्",
+          "gloss": "very thing he obtains"
+        },
+        {
+          "deva": "अयत्नेन",
+          "gloss": "without effort"
+        },
+        {
+          "deva": "यो",
+          "gloss": "he who"
+        },
+        {
+          "deva": "हिनस्ति",
+          "gloss": "harms"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "किंचन",
+          "gloss": "anything at all"
+        },
+        {
+          "deva": "५१.७०",
+          "gloss": "51.70"
+        }
+      ]
+    },
+    {
+      "number": "51.71",
+      "translation": "Flesh never arises without doing violence to living beings; and the killing of living beings does not lead to heaven; therefore one should avoid flesh.",
+      "words": [
+        {
+          "deva": "नाकृत्वा",
+          "gloss": "without having done"
+        },
+        {
+          "deva": "प्राणिनां",
+          "gloss": "of living beings"
+        },
+        {
+          "deva": "हिंसां",
+          "gloss": "violence"
+        },
+        {
+          "deva": "मांसम्",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "उत्पद्यते",
+          "gloss": "arises"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "ever/anywhere"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्राणिवधः",
+          "gloss": "killing of living beings"
+        },
+        {
+          "deva": "स्वर्ग्यस्",
+          "gloss": "leading to heaven"
+        },
+        {
+          "deva": "तस्मान्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "मांसं",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "विवर्जयेत्",
+          "gloss": "one should avoid"
+        },
+        {
+          "deva": "५१.७१",
+          "gloss": "51.71"
+        }
+      ]
+    },
+    {
+      "number": "51.72",
+      "translation": "Having considered thoroughly the origin of flesh and the killing and bondage of embodied beings, one should desist from eating all flesh.",
+      "words": [
+        {
+          "deva": "समुत्पत्तिं",
+          "gloss": "the origin"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मांसस्य",
+          "gloss": "of flesh"
+        },
+        {
+          "deva": "वधबन्धौ",
+          "gloss": "the killing and bondage"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "देहिनाम्",
+          "gloss": "of embodied beings"
+        },
+        {
+          "deva": "प्रसमीक्ष्य",
+          "gloss": "having considered thoroughly"
+        },
+        {
+          "deva": "निवर्तेत",
+          "gloss": "he should desist"
+        },
+        {
+          "deva": "सर्वमांसस्य",
+          "gloss": "from all flesh"
+        },
+        {
+          "deva": "भक्षणात्",
+          "gloss": "from eating"
+        },
+        {
+          "deva": "५१.७२",
+          "gloss": "51.72"
+        }
+      ]
+    },
+    {
+      "number": "51.73",
+      "translation": "He who does not eat flesh like a piśāca who has abandoned the rule—he attains affection in the world and is not afflicted by diseases.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भक्षयति",
+          "gloss": "eats"
+        },
+        {
+          "deva": "यो",
+          "gloss": "he who"
+        },
+        {
+          "deva": "मांसं",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "विधिं",
+          "gloss": "the rule"
+        },
+        {
+          "deva": "हित्वा",
+          "gloss": "having abandoned"
+        },
+        {
+          "deva": "पिशाचवत्",
+          "gloss": "like a piśāca (syntax uncertain)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "प्रियतां",
+          "gloss": "affection"
+        },
+        {
+          "deva": "याति",
+          "gloss": "attains"
+        },
+        {
+          "deva": "व्याधिभिश्",
+          "gloss": "by diseases"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पीड्यते",
+          "gloss": "is afflicted"
+        },
+        {
+          "deva": "५१.७३",
+          "gloss": "51.73"
+        }
+      ]
+    },
+    {
+      "number": "51.74",
+      "translation": "The consenting one, the slaughterer, the killer, the buyer and seller, the cook, the server, and the eater—these are the killers.",
+      "words": [
+        {
+          "deva": "अनुमन्ता",
+          "gloss": "the consenting one"
+        },
+        {
+          "deva": "विशसिता",
+          "gloss": "the slaughterer"
+        },
+        {
+          "deva": "निहन्ता",
+          "gloss": "the killer"
+        },
+        {
+          "deva": "क्रयविक्रयी",
+          "gloss": "the buyer and seller"
+        },
+        {
+          "deva": "संस्कर्ता",
+          "gloss": "the cook/preparer"
+        },
+        {
+          "deva": "चोपहर्ता",
+          "gloss": "and the server"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "खादकश्",
+          "gloss": "the eater"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and thus"
+        },
+        {
+          "deva": "घातकाः",
+          "gloss": "are the killers"
+        },
+        {
+          "deva": "५१.७४",
+          "gloss": "51.74"
+        }
+      ]
+    },
+    {
+      "number": "51.75",
+      "translation": "Whoever wishes to increase his own flesh by another's flesh, without honoring the ancestors and gods—there is no other evildoer than he.",
+      "words": [
+        {
+          "deva": "स्वमांसं",
+          "gloss": "his own flesh"
+        },
+        {
+          "deva": "परमांसेन",
+          "gloss": "by another's flesh"
+        },
+        {
+          "deva": "यो",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "वर्धयितुम्",
+          "gloss": "to increase"
+        },
+        {
+          "deva": "इच्छति",
+          "gloss": "wishes"
+        },
+        {
+          "deva": "अनभ्यर्च्य",
+          "gloss": "without honoring"
+        },
+        {
+          "deva": "पितॄन्",
+          "gloss": "the ancestors"
+        },
+        {
+          "deva": "देवान्",
+          "gloss": "the gods"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ततो",
+          "gloss": "than him"
+        },
+        {
+          "deva": "ऽन्यो",
+          "gloss": "another"
+        },
+        {
+          "deva": "ऽस्त्य्",
+          "gloss": "is"
+        },
+        {
+          "deva": "अपुण्यकृत्",
+          "gloss": "evildoer"
+        },
+        {
+          "deva": "५१.७५",
+          "gloss": "51.75"
+        }
+      ]
+    },
+    {
+      "number": "51.76",
+      "translation": "Whoever would sacrifice with the aśvamedha year after year for a hundred years, and whoever does not eat flesh—the meritorious fruit of the two is equal.",
+      "words": [
+        {
+          "deva": "वर्षे",
+          "gloss": "year"
+        },
+        {
+          "deva": "वर्षे",
+          "gloss": "after year"
+        },
+        {
+          "deva": "ऽश्वमेधेन",
+          "gloss": "with the aśvamedha"
+        },
+        {
+          "deva": "यो",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "यजेत",
+          "gloss": "would sacrifice"
+        },
+        {
+          "deva": "शतं",
+          "gloss": "a hundred"
+        },
+        {
+          "deva": "समाः",
+          "gloss": "years"
+        },
+        {
+          "deva": "मांसानि",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "खादेद्",
+          "gloss": "would eat"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "तयोः",
+          "gloss": "of the two"
+        },
+        {
+          "deva": "पुण्यफलं",
+          "gloss": "meritorious fruit"
+        },
+        {
+          "deva": "समम्",
+          "gloss": "equal"
+        },
+        {
+          "deva": "५१.७६",
+          "gloss": "51.76"
+        }
+      ]
+    },
+    {
+      "number": "51.77",
+      "translation": "By divine meals of fruits and roots, and by meals of the sages' food, one does not obtain that fruit which one obtains from avoiding flesh.",
+      "words": [
+        {
+          "deva": "फलमूलाशनैर्",
+          "gloss": "by meals of fruits and roots"
+        },
+        {
+          "deva": "दिव्यैर्",
+          "gloss": "divine"
+        },
+        {
+          "deva": "मुन्यन्नानां",
+          "gloss": "of the sages' foods"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भोजनैः",
+          "gloss": "by meals"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "फलम्",
+          "gloss": "fruit"
+        },
+        {
+          "deva": "अवाप्नोति",
+          "gloss": "one obtains"
+        },
+        {
+          "deva": "यन्",
+          "gloss": "which"
+        },
+        {
+          "deva": "मांसपरिवर्जनात्",
+          "gloss": "from avoiding flesh"
+        },
+        {
+          "deva": "५१.७७",
+          "gloss": "51.77"
+        }
+      ]
+    },
+    {
+      "number": "51.78",
+      "translation": "He will devour me in the next world whose flesh I eat here; this is the fleshhood of flesh, declare the wise.",
+      "words": [
+        {
+          "deva": "मां",
+          "gloss": "me"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "भक्षयितामुत्र",
+          "gloss": "will devour in the next world"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "मांसम्",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "इहाद्म्य्",
+          "gloss": "here I eat"
+        },
+        {
+          "deva": "अहम्",
+          "gloss": "I"
+        },
+        {
+          "deva": "एतन्",
+          "gloss": "this"
+        },
+        {
+          "deva": "मांसस्य",
+          "gloss": "of flesh"
+        },
+        {
+          "deva": "मांसत्वं",
+          "gloss": "fleshhood"
+        },
+        {
+          "deva": "प्रवदन्ति",
+          "gloss": "declare"
+        },
+        {
+          "deva": "मनीषिणः",
+          "gloss": "the wise"
+        },
+        {
+          "deva": "५१.७८",
+          "gloss": "51.78"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "51.3",
+      "reading": "लशुनपलाण्डुगृञ्जनैतद्गन्धिविड्वराहग्रामकुक्कुटवानरगोमांसभक्षणे",
+      "note": "Long compound; gṛñjana is rendered 'leek' following Manu 5.5/5.19, and etad-gandhi is taken as 'smelling of these' (the preceding bulbs); the exact segmentation of the middle members is somewhat uncertain."
+    },
+    {
+      "unit": "51.12",
+      "reading": "पिशुनानृतवादिक्षतधर्मात्मरसविक्रयिणां",
+      "note": "The compound is difficult to segment; ātma-rasa-vikrayin is rendered literally as 'seller of one's own vital essence/sap', but the intended sense (possibly a corrupt form of kratu-vikrayin, 'seller of sacrifice') is uncertain."
+    },
+    {
+      "unit": "51.14",
+      "reading": "कर्मकारनिषादरङ्गावतारिवैणशस्त्रविक्रयिणां",
+      "note": "Vaiṇa is rendered 'bamboo-worker' in the light of Manu 4.215 (worker in reeds), but the form and sense are uncertain."
+    },
+    {
+      "unit": "51.16",
+      "reading": "रजस्वलासहोपपतिवेश्मानां",
+      "note": "The long compound is rendered 'houses of menstruating women together with a paramour'; the exact relation among raj asvalā, saha, upapati, and veśman is uncertain."
+    },
+    {
+      "unit": "51.27",
+      "reading": "प्राश्याज्ञातं सूनास्थं शुष्कमांसं च",
+      "note": "The verse is syntactically incomplete without a penance verb; the translation leaves the expiation implicit."
+    },
+    {
+      "unit": "51.36",
+      "reading": "व्रश्चनामेध्यप्रभवान् लोहितांश् च वृक्षनिर्यासान्",
+      "note": "No finite verb is expressed; the accusative list is taken as continuing the prohibitions in the preceding verse and following list."
+    },
+    {
+      "unit": "51.37",
+      "reading": "शालूकवृथाकृसरसंयावपायसापूपशष्कुलीदेवान्नानि हवींषि च",
+      "note": "No finite verb is expressed; śālūka is also of uncertain exact referent (lotus root or another edible root), and its relation to the list is taken from context."
+    },
+    {
+      "unit": "51.40",
+      "reading": "स्यन्दिनीसन्धिनीविवत्साक्षीरं",
+      "note": "Syandinī and sandhinī are technical terms for cows in particular conditions; the glosses 'freshly calved/flowing milk' and 'with calf tethered' are provisional."
+    },
+    {
+      "unit": "51.56",
+      "reading": "वैश्यः शूद्रोच्छिष्टाशी च",
+      "note": "The verse names a vaiśya eating a śūdra's leftovers but gives no penance or duration; it is left unspecified rather than supplied from the preceding rules."
+    },
+    {
+      "unit": "51.58",
+      "reading": "सिद्धं भुक्त्वा पराकः",
+      "note": "Siddham is rendered 'cooked food', but the exact referent (cooked food, possibly food cooked by a śūdra, or some other prepared item) is uncertain in this two-word rule."
+    },
+    {
+      "unit": "51.73",
+      "reading": "विधिं हित्वा पिशाचवत्",
+      "note": "The phrase is syntactically compressed: 'like a piśāca' is taken as describing the flesh-eater who has abandoned the rule, whom the verse contrasts with the one who does not eat flesh."
+    }
+  ]
+}

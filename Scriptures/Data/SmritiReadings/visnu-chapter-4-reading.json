@@ -1,0 +1,349 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 4",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_4.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-004.txt",
+    "sha256": "b3e09551e769c5344d43f091ced76ed5d35efe9c1fd31b6ce5ec2afdc0fa906b",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 4; direct mūla p/lg elements with IDs ViS_4.1–ViS_4.14 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "4.1",
+      "translation": "Dust lying in a sunbeam through a window is called a trasareṇu.",
+      "words": [
+        {
+          "deva": "जालस्थार्कमरीचिगतं",
+          "gloss": "standing in a window-lattice, come in the sun's rays"
+        },
+        {
+          "deva": "रजः",
+          "gloss": "dust"
+        },
+        {
+          "deva": "त्रसरेणुसंज्ञकम्",
+          "gloss": "designated as trasareṇu"
+        },
+        {
+          "deva": "४.१",
+          "gloss": "4.1"
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "translation": "Eight of those make a likṣā.",
+      "words": [
+        {
+          "deva": "तदष्टकं",
+          "gloss": "eight of that"
+        },
+        {
+          "deva": "लिक्षा",
+          "gloss": "likṣā"
+        },
+        {
+          "deva": "४.२",
+          "gloss": "4.2"
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "translation": "Three of those make a rājasarsapa.",
+      "words": [
+        {
+          "deva": "तत्त्रयं",
+          "gloss": "three of that"
+        },
+        {
+          "deva": "राजसर्षपः",
+          "gloss": "black mustard seed"
+        },
+        {
+          "deva": "४.३",
+          "gloss": "4.3"
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "translation": "Three of those make a gaurasarṣapa.",
+      "words": [
+        {
+          "deva": "तत्त्रयं",
+          "gloss": "three of that"
+        },
+        {
+          "deva": "गौरसर्षपः",
+          "gloss": "white mustard seed"
+        },
+        {
+          "deva": "४.४",
+          "gloss": "4.4"
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "translation": "Six of those make a yava.",
+      "words": [
+        {
+          "deva": "तत्षट्कं",
+          "gloss": "six of that"
+        },
+        {
+          "deva": "यवः",
+          "gloss": "barley grain"
+        },
+        {
+          "deva": "४.५",
+          "gloss": "4.5"
+        }
+      ]
+    },
+    {
+      "number": "4.6",
+      "translation": "Three of those make a kṛṣṇala.",
+      "words": [
+        {
+          "deva": "तत्त्रयं",
+          "gloss": "three of that"
+        },
+        {
+          "deva": "कृष्णलम्",
+          "gloss": "kṛṣṇala grain"
+        },
+        {
+          "deva": "४.६",
+          "gloss": "4.6"
+        }
+      ]
+    },
+    {
+      "number": "4.7",
+      "translation": "Five of those make a māṣa.",
+      "words": [
+        {
+          "deva": "तत्पञ्चकं",
+          "gloss": "five of that"
+        },
+        {
+          "deva": "माषः",
+          "gloss": "māṣa bean"
+        },
+        {
+          "deva": "४.७",
+          "gloss": "4.7"
+        }
+      ]
+    },
+    {
+      "number": "4.8",
+      "translation": "Twelve of those make an akṣārdha.",
+      "words": [
+        {
+          "deva": "तद्द्वादशकम्",
+          "gloss": "twelve of that"
+        },
+        {
+          "deva": "अक्षार्धम्",
+          "gloss": "half-akṣa"
+        },
+        {
+          "deva": "४.८",
+          "gloss": "4.8"
+        }
+      ]
+    },
+    {
+      "number": "4.9",
+      "translation": "That same akṣārdha together with four māṣas is a suvarṇa.",
+      "words": [
+        {
+          "deva": "अक्षार्धम्",
+          "gloss": "half-akṣa"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just"
+        },
+        {
+          "deva": "सचतुर्माषकं",
+          "gloss": "together with four māṣas"
+        },
+        {
+          "deva": "सुवर्णः",
+          "gloss": "suvarṇa"
+        },
+        {
+          "deva": "४.९",
+          "gloss": "4.9"
+        }
+      ]
+    },
+    {
+      "number": "4.10",
+      "translation": "A niṣka is four suvarṇas.",
+      "words": [
+        {
+          "deva": "चतुःसुवर्णको",
+          "gloss": "four-suvarṇa one"
+        },
+        {
+          "deva": "निष्कः",
+          "gloss": "niṣka"
+        },
+        {
+          "deva": "४.१०",
+          "gloss": "4.10"
+        }
+      ]
+    },
+    {
+      "number": "4.11",
+      "translation": "Two kṛṣṇala grains of equal weight make a silver māṣaka.",
+      "words": [
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "कृष्णले",
+          "gloss": "kṛṣṇala grains"
+        },
+        {
+          "deva": "समधृते",
+          "gloss": "equally weighted"
+        },
+        {
+          "deva": "रूप्यमाषकः",
+          "gloss": "silver māṣaka"
+        },
+        {
+          "deva": "४.११",
+          "gloss": "4.11"
+        }
+      ]
+    },
+    {
+      "number": "4.12",
+      "translation": "Sixteen of those make a dharaṇa.",
+      "words": [
+        {
+          "deva": "तत्षोडशकं",
+          "gloss": "sixteen of that"
+        },
+        {
+          "deva": "धरणम्",
+          "gloss": "dharaṇa"
+        },
+        {
+          "deva": "४.१२",
+          "gloss": "4.12"
+        }
+      ]
+    },
+    {
+      "number": "4.13",
+      "translation": "A copper karṣa-weight coin is a kārṣāpaṇa.",
+      "words": [
+        {
+          "deva": "ताम्रकार्षिकः",
+          "gloss": "copper karṣa-weight one"
+        },
+        {
+          "deva": "कार्षापणः",
+          "gloss": "kārṣāpaṇa"
+        },
+        {
+          "deva": "४.१३",
+          "gloss": "4.13"
+        }
+      ]
+    },
+    {
+      "number": "4.14",
+      "translation": "Two hundred and a half paṇas is remembered as the first sāhasa; the middle is to be understood as five (hundred); but this thousand is the highest (uncertain).",
+      "words": [
+        {
+          "deva": "पणानां",
+          "gloss": "of paṇas"
+        },
+        {
+          "deva": "द्वे",
+          "gloss": "two"
+        },
+        {
+          "deva": "शते",
+          "gloss": "hundreds"
+        },
+        {
+          "deva": "सार्धे",
+          "gloss": "and a half"
+        },
+        {
+          "deva": "प्रथमः",
+          "gloss": "first"
+        },
+        {
+          "deva": "साहसः",
+          "gloss": "sāhasa"
+        },
+        {
+          "deva": "स्मृतः",
+          "gloss": "remembered"
+        },
+        {
+          "deva": "मध्यमः",
+          "gloss": "middle"
+        },
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "विज्ञेयः",
+          "gloss": "to be understood"
+        },
+        {
+          "deva": "सहस्रं",
+          "gloss": "thousand"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एष",
+          "gloss": "this"
+        },
+        {
+          "deva": "चोत्तमः",
+          "gloss": "and highest (uncertain)"
+        },
+        {
+          "deva": "४.१४",
+          "gloss": "4.14"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "4.14",
+      "reading": "मध्यमः पञ्च विज्ञेयः सहस्रं त्व् एष चोत्तमः",
+      "note": "The numeral पञ्च is elliptical (the noun शतानि, 'hundreds', is not expressed), and the relation of एष सहस्रम् to the three grades is compressed; the translation supplies the ellipsis provisionally."
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 65",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_65.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-065.txt",
+    "sha256": "065d877e423b2e6ad95c362c80c50f92a4e415a25bb34e40b05db25b04914b56",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 65; direct mūla p/lg elements with IDs ViS_65.1–ViS_65.15 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "65.1",
+      "translation": "Now then, having bathed well, with hands and feet well washed, and having sipped water, he should worship the blessed Vāsudeva, who is without beginning or end, in a place for worship of the deity or on a spot.",
+      "words": [
+        {
+          "deva": "अथातः",
+          "gloss": "now then"
+        },
+        {
+          "deva": "सुस्नातः",
+          "gloss": "having bathed well"
+        },
+        {
+          "deva": "सुप्रक्षालितपाणिपादः",
+          "gloss": "with hands and feet well washed"
+        },
+        {
+          "deva": "स्वाचान्तो",
+          "gloss": "having sipped water (ācamana)"
+        },
+        {
+          "deva": "देवतार्चायां",
+          "gloss": "in a place for worship of the deity"
+        },
+        {
+          "deva": "स्थले",
+          "gloss": "on a spot"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "भगवन्तम्",
+          "gloss": "the blessed one"
+        },
+        {
+          "deva": "अनादिनिधनं",
+          "gloss": "without beginning or end"
+        },
+        {
+          "deva": "वासुदेवम्",
+          "gloss": "Vāsudeva"
+        },
+        {
+          "deva": "अभ्यर्चयेत्",
+          "gloss": "he should worship"
+        },
+        {
+          "deva": "६५.१",
+          "gloss": "65.1"
+        }
+      ]
+    },
+    {
+      "number": "65.2",
+      "translation": "Having given the life-offering with [the formula] 'aśvinoḥ prāṇas tau ta iti,' and having performed the invocation with the anuvāka [beginning] 'yuñjate mana,' he should make obeisance with his knees, his hands, and his head.",
+      "words": [
+        {
+          "deva": "अश्विनोः",
+          "gloss": "of the Aśvins"
+        },
+        {
+          "deva": "प्राणस्",
+          "gloss": "the breath"
+        },
+        {
+          "deva": "तौ",
+          "gloss": "those two"
+        },
+        {
+          "deva": "त",
+          "gloss": "that (uncertain)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "जीवादानं",
+          "gloss": "the life-offering"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "युञ्जते",
+          "gloss": "'yuñjate' (quoted opener)"
+        },
+        {
+          "deva": "मन",
+          "gloss": "'manaḥ' (mind, in the quoted mantra)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "अनुवाकेनावाहनं",
+          "gloss": "invocation by the anuvāka"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having performed"
+        },
+        {
+          "deva": "जानुभ्यां",
+          "gloss": "with the knees"
+        },
+        {
+          "deva": "पाणिभ्यां",
+          "gloss": "with the hands"
+        },
+        {
+          "deva": "शिरसा",
+          "gloss": "with the head"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नमस्कारं",
+          "gloss": "obeisance"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "६५.२",
+          "gloss": "65.2"
+        }
+      ]
+    },
+    {
+      "number": "65.3",
+      "translation": "With the three [verses] beginning 'āpo hi ṣṭhā' he should offer the arghya water.",
+      "words": [
+        {
+          "deva": "आपो",
+          "gloss": "waters (āpaḥ)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "ष्ठेति",
+          "gloss": "'āpo hi ṣṭhā'—iti (quoted mantra, fused)"
+        },
+        {
+          "deva": "तिसृभिर्",
+          "gloss": "with three"
+        },
+        {
+          "deva": "अर्घ्यं",
+          "gloss": "the arghya water-offering"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "६५.३",
+          "gloss": "65.3"
+        }
+      ]
+    },
+    {
+      "number": "65.4",
+      "translation": "With the four [verses] beginning 'hiraṇyavarṇāḥ' he should offer the pādya water.",
+      "words": [
+        {
+          "deva": "हिरण्यवर्णा",
+          "gloss": "golden-colored (hiraṇyavarṇāḥ)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "चतसृभिः",
+          "gloss": "with four"
+        },
+        {
+          "deva": "पाद्यम्",
+          "gloss": "the pādya water for the feet"
+        },
+        {
+          "deva": "६५.४",
+          "gloss": "65.4"
+        }
+      ]
+    },
+    {
+      "number": "65.5",
+      "translation": "With [the verse] 'śaṃ na āpo dhānvanyāḥ' he should offer the water for sipping.",
+      "words": [
+        {
+          "deva": "शं",
+          "gloss": "weal (śam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "for us (naḥ, sandhi form)"
+        },
+        {
+          "deva": "आपो",
+          "gloss": "waters (āpaḥ)"
+        },
+        {
+          "deva": "धन्वन्या",
+          "gloss": "of the arid land (dhānvanyāḥ)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "आचमनीयम्",
+          "gloss": "the water for sipping (ācamana)"
+        },
+        {
+          "deva": "६५.५",
+          "gloss": "65.5"
+        }
+      ]
+    },
+    {
+      "number": "65.6",
+      "translation": "With [the formula] 'idam āpaḥ pravahate' he should [offer] the water for bathing.",
+      "words": [
+        {
+          "deva": "इदम्",
+          "gloss": "this"
+        },
+        {
+          "deva": "आपः",
+          "gloss": "waters"
+        },
+        {
+          "deva": "प्रवहतेति",
+          "gloss": "'pravahate'—iti (quoted formula, fused)"
+        },
+        {
+          "deva": "स्नानीयम्",
+          "gloss": "the water for bathing"
+        },
+        {
+          "deva": "६५.६",
+          "gloss": "65.6"
+        }
+      ]
+    },
+    {
+      "number": "65.7",
+      "translation": "With [the verse] 'rathe akṣeṣu vṛṣabhasya vāje' he should [offer] the anointing and ornament.",
+      "words": [
+        {
+          "deva": "रथे",
+          "gloss": "on the chariot"
+        },
+        {
+          "deva": "अक्षेषु",
+          "gloss": "in the axles"
+        },
+        {
+          "deva": "व्र्षभस्य",
+          "gloss": "of the bull (uncertain; expected वृषभस्य)"
+        },
+        {
+          "deva": "वाजे",
+          "gloss": "in the might (vāja)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "अनुलेपनालंकारौ",
+          "gloss": "anointing and ornament (dual)"
+        },
+        {
+          "deva": "६५.७",
+          "gloss": "65.7"
+        }
+      ]
+    },
+    {
+      "number": "65.8",
+      "translation": "With [the formula] 'yuvā suvāsāḥ' he should [offer] the garment.",
+      "words": [
+        {
+          "deva": "युवा",
+          "gloss": "young"
+        },
+        {
+          "deva": "सुवासा",
+          "gloss": "well-clad (suvāsāḥ)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "वासः",
+          "gloss": "the garment"
+        },
+        {
+          "deva": "६५.८",
+          "gloss": "65.8"
+        }
+      ]
+    },
+    {
+      "number": "65.9",
+      "translation": "With [the formula] 'puṣpāvatīḥ' he should [offer] the flowers.",
+      "words": [
+        {
+          "deva": "पुष्पावतीर्",
+          "gloss": "abounding in flowers (puṣpavatīḥ)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "पुष्पम्",
+          "gloss": "flowers"
+        },
+        {
+          "deva": "६५.९",
+          "gloss": "65.9"
+        }
+      ]
+    },
+    {
+      "number": "65.10",
+      "translation": "With [the formula] 'dhūr asi dhūḥ' he should [offer] the incense.",
+      "words": [
+        {
+          "deva": "धूर्",
+          "gloss": "smoke (dhūḥ)"
+        },
+        {
+          "deva": "असि",
+          "gloss": "you are"
+        },
+        {
+          "deva": "धूर्वेति",
+          "gloss": "'dhūḥ'—iti (fused quotation)"
+        },
+        {
+          "deva": "धूपम्",
+          "gloss": "the incense"
+        },
+        {
+          "deva": "६५.१०",
+          "gloss": "65.10"
+        }
+      ]
+    },
+    {
+      "number": "65.11",
+      "translation": "With [the formula] 'tejo 'si śukram' he should [offer] the lamp.",
+      "words": [
+        {
+          "deva": "तेजो",
+          "gloss": "radiance (tejaḥ)"
+        },
+        {
+          "deva": "ऽसि",
+          "gloss": "you are (asi, avagraha form)"
+        },
+        {
+          "deva": "शुक्रम्",
+          "gloss": "bright"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "दीपम्",
+          "gloss": "the lamp"
+        },
+        {
+          "deva": "६५.११",
+          "gloss": "65.11"
+        }
+      ]
+    },
+    {
+      "number": "65.12",
+      "translation": "With [the formula] 'dadhikrāvṇ' he should [offer] the madhuparka.",
+      "words": [
+        {
+          "deva": "दधिक्राव्ण",
+          "gloss": "Dadhikrāvan (quoted deity name)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "मधुपर्कम्",
+          "gloss": "the madhuparka offering"
+        },
+        {
+          "deva": "६५.१२",
+          "gloss": "65.12"
+        }
+      ]
+    },
+    {
+      "number": "65.13",
+      "translation": "With the eight [verses] beginning 'hiraṇyagarbha' he should offer the naivedya food offering.",
+      "words": [
+        {
+          "deva": "हिरण्यगर्भ",
+          "gloss": "Hiraṇyagarbha (quoted mantra opener)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation marker)"
+        },
+        {
+          "deva": "अष्टाभिर्",
+          "gloss": "with eight"
+        },
+        {
+          "deva": "नैवेद्यम्",
+          "gloss": "the naivedya food offering"
+        },
+        {
+          "deva": "६५.१३",
+          "gloss": "65.13"
+        }
+      ]
+    },
+    {
+      "number": "65.14",
+      "translation": "He should present to the deity all of that—yak-tail fan, fan, mātrā, umbrella, and vehicle and seat—with the Sāvitrī [verse] alone.",
+      "words": [
+        {
+          "deva": "चामरं",
+          "gloss": "a yak-tail fan (cāmara)"
+        },
+        {
+          "deva": "व्यजनं",
+          "gloss": "a fan"
+        },
+        {
+          "deva": "मात्रां",
+          "gloss": "mātrā (uncertain ritual item)"
+        },
+        {
+          "deva": "छत्रं",
+          "gloss": "an umbrella"
+        },
+        {
+          "deva": "यानासने",
+          "gloss": "a vehicle and seat (dual)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and so forth"
+        },
+        {
+          "deva": "सावित्रेणैव",
+          "gloss": "with the Sāvitrī [verse] alone"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "all"
+        },
+        {
+          "deva": "देवाय",
+          "gloss": "to the deity"
+        },
+        {
+          "deva": "विनिवेदयेत्",
+          "gloss": "he should present"
+        },
+        {
+          "deva": "६५.१४",
+          "gloss": "65.14"
+        }
+      ]
+    },
+    {
+      "number": "65.15",
+      "translation": "Having worshiped thus, he should recite the Puruṣa hymn; then with that same [hymn] he should pour ghee as an oblation if he wishes for the eternal abode.",
+      "words": [
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "अभ्यर्च्य",
+          "gloss": "having worshiped"
+        },
+        {
+          "deva": "तु",
+          "gloss": "then (particle)"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should recite"
+        },
+        {
+          "deva": "सूक्तं",
+          "gloss": "the hymn (sūkta)"
+        },
+        {
+          "deva": "वै",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "पौरुषं",
+          "gloss": "of Puruṣa (Puruṣa-sūkta)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "तेनैव",
+          "gloss": "with that same [hymn]"
+        },
+        {
+          "deva": "चाज्यं",
+          "gloss": "and ghee (ca + ājyam)"
+        },
+        {
+          "deva": "जुहुयाद्",
+          "gloss": "he should pour as oblation"
+        },
+        {
+          "deva": "यदीच्छेच्",
+          "gloss": "if he wishes (yadi + icchet)"
+        },
+        {
+          "deva": "छाश्वतं",
+          "gloss": "the eternal (śāśvatam, sandhi form)"
+        },
+        {
+          "deva": "पदम्",
+          "gloss": "abode"
+        },
+        {
+          "deva": "६५.१५",
+          "gloss": "65.15"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "65.2",
+      "reading": "अश्विनोः प्राणस् तौ त इति",
+      "note": "The form त in the quoted formula is transmitted as printed; it is probably a sandhi form (possibly of ते), and its precise syntax in the formula is uncertain."
+    },
+    {
+      "unit": "65.7",
+      "reading": "रथे अक्षेषु व्र्षभस्य वाजे",
+      "note": "व्र्षभस्य is an irregular source spelling, probably for वृषभस्य ('of the bull')."
+    },
+    {
+      "unit": "65.14",
+      "reading": "चामरं व्यजनं मात्रां",
+      "note": "मात्रां is an obscure item in this list; its exact sense is uncertain and it is left untranslated as mātrā."
+    }
+  ]
+}

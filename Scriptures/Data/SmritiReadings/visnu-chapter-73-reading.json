@@ -1,0 +1,1732 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 73",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_73.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-073.txt",
+    "sha256": "d3f8a51d31d627cf74fa94cda619747ef0c78e225d08ec1410629266dd41ec2c",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 73; direct mūla p/lg elements with IDs ViS_73.1–ViS_73.32 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "73.1",
+      "translation": "Now, one desiring a śrāddha should invite the brāhmaṇas on the preceding day.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "श्राद्धेप्सुः",
+          "gloss": "one desiring a śrāddha"
+        },
+        {
+          "deva": "पूर्वेद्युर्",
+          "gloss": "on the preceding day"
+        },
+        {
+          "deva": "ब्राह्मणान्",
+          "gloss": "the brāhmaṇas"
+        },
+        {
+          "deva": "आमन्त्रयेत्",
+          "gloss": "he should invite"
+        },
+        {
+          "deva": "७३.१",
+          "gloss": "73.1"
+        }
+      ]
+    },
+    {
+      "number": "73.2",
+      "translation": "On the second day, in the forenoon of the bright fortnight or in the afternoon of the dark fortnight, he should seat brāhmaṇas who are well bathed and have sipped water, in order of precedence and age, on seats topped with kuśa grass.",
+      "words": [
+        {
+          "deva": "द्वितीये",
+          "gloss": "on the second"
+        },
+        {
+          "deva": "ऽह्नि",
+          "gloss": "day"
+        },
+        {
+          "deva": "शुक्लपक्षस्य",
+          "gloss": "of the bright fortnight"
+        },
+        {
+          "deva": "पूर्वाह्णे",
+          "gloss": "in the forenoon"
+        },
+        {
+          "deva": "कृष्णपक्षस्यापराह्णे",
+          "gloss": "of the dark fortnight, in the afternoon"
+        },
+        {
+          "deva": "विप्रान्",
+          "gloss": "the brāhmaṇas"
+        },
+        {
+          "deva": "सुस्नातान्",
+          "gloss": "well bathed"
+        },
+        {
+          "deva": "स्वाचान्तान्",
+          "gloss": "self-purified (having sipped water)"
+        },
+        {
+          "deva": "यथाभूयो",
+          "gloss": "according to precedence"
+        },
+        {
+          "deva": "वयःक्रमेण",
+          "gloss": "in order of age"
+        },
+        {
+          "deva": "कुशोत्तरेष्व्",
+          "gloss": "topped with kuśa grass"
+        },
+        {
+          "deva": "आसनेषूपवेशयेत्",
+          "gloss": "on seats, he should seat (them)"
+        },
+        {
+          "deva": "७३.२",
+          "gloss": "73.2"
+        }
+      ]
+    },
+    {
+      "number": "73.3",
+      "translation": "Two facing east for the divine rite, and three facing north for the ancestral rite.",
+      "words": [
+        {
+          "deva": "द्वौ",
+          "gloss": "two"
+        },
+        {
+          "deva": "दैवे",
+          "gloss": "in the divine rite"
+        },
+        {
+          "deva": "प्राङ्मुखौ",
+          "gloss": "facing east"
+        },
+        {
+          "deva": "त्रींश्",
+          "gloss": "three"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पित्र्ये",
+          "gloss": "in the ancestral rite"
+        },
+        {
+          "deva": "उदङ्मुखान्",
+          "gloss": "facing north"
+        },
+        {
+          "deva": "७३.३",
+          "gloss": "73.3"
+        }
+      ]
+    },
+    {
+      "number": "73.4",
+      "translation": "Or one each in both rites.",
+      "words": [
+        {
+          "deva": "एकैकम्",
+          "gloss": "one each"
+        },
+        {
+          "deva": "उभयत्र",
+          "gloss": "in both"
+        },
+        {
+          "deva": "वेति",
+          "gloss": "or, thus (vā + iti)"
+        },
+        {
+          "deva": "७३.४",
+          "gloss": "73.4"
+        }
+      ]
+    },
+    {
+      "number": "73.5",
+      "translation": "In raw-food and optional śrāddhas, having offered into the fire with the first pentad,",
+      "words": [
+        {
+          "deva": "आमश्राद्धेषु",
+          "gloss": "in raw-food śrāddhas"
+        },
+        {
+          "deva": "काम्येषु",
+          "gloss": "in optional (kāmya) [śrāddhas]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रथमपञ्चकेनाग्निं",
+          "gloss": "into the fire with the first pentad"
+        },
+        {
+          "deva": "हुत्वा",
+          "gloss": "having offered (homa)"
+        },
+        {
+          "deva": "७३.५",
+          "gloss": "73.5"
+        }
+      ]
+    },
+    {
+      "number": "73.6",
+      "translation": "in animal śrāddhas, with the middle pentad,",
+      "words": [
+        {
+          "deva": "पशुश्राद्धेषु",
+          "gloss": "in animal śrāddhas"
+        },
+        {
+          "deva": "मध्यमपञ्चकेन",
+          "gloss": "with the middle pentad"
+        },
+        {
+          "deva": "७३.६",
+          "gloss": "73.6"
+        }
+      ]
+    },
+    {
+      "number": "73.7",
+      "translation": "on new-moon days, with the highest pentad,",
+      "words": [
+        {
+          "deva": "अमावास्यासूत्तमपञ्चकेन",
+          "gloss": "on new-moon days, with the highest pentad"
+        },
+        {
+          "deva": "७३.७",
+          "gloss": "73.7"
+        }
+      ]
+    },
+    {
+      "number": "73.8",
+      "translation": "from Āgrahāyaṇa onward, and on the dark eighth (Kṛṣṇāṣṭakā) days, in due order with the first, middle, and highest pentads.",
+      "words": [
+        {
+          "deva": "आग्रहायण्या",
+          "gloss": "from Āgrahāyaṇa"
+        },
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "onward, after"
+        },
+        {
+          "deva": "कृष्णाष्टकासु",
+          "gloss": "on the dark eighth (Kṛṣṇāṣṭakā) days"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "क्रमेणैव",
+          "gloss": "in due order"
+        },
+        {
+          "deva": "प्रथममध्यमोत्तमपञ्चकैः",
+          "gloss": "with the first, middle, and highest pentads"
+        },
+        {
+          "deva": "७३.८",
+          "gloss": "73.8"
+        }
+      ]
+    },
+    {
+      "number": "73.9",
+      "translation": "and on the Anvaṣṭakā days.",
+      "words": [
+        {
+          "deva": "अन्वष्टकासु",
+          "gloss": "on the Anvaṣṭakā days"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७३.९",
+          "gloss": "73.9"
+        }
+      ]
+    },
+    {
+      "number": "73.10",
+      "translation": "Then, permitted by the brāhmaṇas, he should invoke the ancestors.",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "ब्राह्मणानुज्ञातः",
+          "gloss": "permitted by the brāhmaṇas"
+        },
+        {
+          "deva": "पितॄन्",
+          "gloss": "the ancestors"
+        },
+        {
+          "deva": "आवाहयेत्",
+          "gloss": "he should invoke"
+        },
+        {
+          "deva": "७३.१०",
+          "gloss": "73.10"
+        }
+      ]
+    },
+    {
+      "number": "73.11",
+      "translation": "Having dismissed the Yātudhānas with sesame seeds and the two [verses] 'May the asuras depart,'",
+      "words": [
+        {
+          "deva": "अपयन्त्व्",
+          "gloss": "may they depart"
+        },
+        {
+          "deva": "असुरा",
+          "gloss": "the asuras"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "द्वाभ्यां",
+          "gloss": "with two [verses]"
+        },
+        {
+          "deva": "तिलैः",
+          "gloss": "with sesame seeds"
+        },
+        {
+          "deva": "यातुधानानां",
+          "gloss": "of the Yātudhānas"
+        },
+        {
+          "deva": "विसर्जनं",
+          "gloss": "dismissal"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "७३.११",
+          "gloss": "73.11"
+        }
+      ]
+    },
+    {
+      "number": "73.12",
+      "translation": "Having made the invocation with 'Come, O fathers; may they all come first to me' and 'This is yours, O fathers'; having offered the water for the feet with kuśa-and-sesame-mixed scented water and with 'the immortal speech that abides' and 'yan me mātā'; having made and offered the arghya; having made the anointment; having honored the brāhmaṇas as far as able with kuśa grass, sesame, garments, flowers, ornaments, incense, and lamps; having taken food dipped in ghee; having looked at it with 'O Ādityas, Rudras, and Vasus'; having said 'I will make the offering in the fire'; and when the brāhmaṇas have said 'Do it,' he should make three oblations.",
+      "words": [
+        {
+          "deva": "एत",
+          "gloss": "come! (2pl. imperative)"
+        },
+        {
+          "deva": "पितरः",
+          "gloss": "O fathers"
+        },
+        {
+          "deva": "सर्वांस्",
+          "gloss": "all"
+        },
+        {
+          "deva": "तान्",
+          "gloss": "those"
+        },
+        {
+          "deva": "अग्र",
+          "gloss": "first"
+        },
+        {
+          "deva": "आ",
+          "gloss": "hither"
+        },
+        {
+          "deva": "मे",
+          "gloss": "to me"
+        },
+        {
+          "deva": "यन्त्व्",
+          "gloss": "may they come"
+        },
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "वः",
+          "gloss": "yours"
+        },
+        {
+          "deva": "पितर",
+          "gloss": "O fathers"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "आवाहनं",
+          "gloss": "invocation"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "कुशतिलमिश्रेण",
+          "gloss": "mixed with kuśa grass and sesame"
+        },
+        {
+          "deva": "गन्धोदकेन",
+          "gloss": "with scented water"
+        },
+        {
+          "deva": "यास्",
+          "gloss": "which (fem. pl.)"
+        },
+        {
+          "deva": "तिष्ठन्त्य्",
+          "gloss": "abide"
+        },
+        {
+          "deva": "अमृता",
+          "gloss": "immortal"
+        },
+        {
+          "deva": "वाग्",
+          "gloss": "speech (uncertain)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "यन्",
+          "gloss": "that which (incipit 'yan me mātā')"
+        },
+        {
+          "deva": "मे",
+          "gloss": "my"
+        },
+        {
+          "deva": "मातेति",
+          "gloss": "mother, thus (mātā + iti)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पाद्यं",
+          "gloss": "water for the feet (pādya)"
+        },
+        {
+          "deva": "निवेद्य",
+          "gloss": "having offered"
+        },
+        {
+          "deva": "अर्घ्यं",
+          "gloss": "water for welcome (arghya)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "निवेद्य",
+          "gloss": "having offered"
+        },
+        {
+          "deva": "चानुलेपनं",
+          "gloss": "and anointment"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "कुशतिलवस्त्रपुष्पालंकारधूपदीपैर्",
+          "gloss": "with kuśa, sesame, garments, flowers, ornaments, incense, and lamps"
+        },
+        {
+          "deva": "यथाशक्त्या",
+          "gloss": "as far as able"
+        },
+        {
+          "deva": "विप्रान्",
+          "gloss": "the brāhmaṇas"
+        },
+        {
+          "deva": "समभ्यर्च्य",
+          "gloss": "having honored"
+        },
+        {
+          "deva": "घृतप्लुतम्",
+          "gloss": "dipped in ghee"
+        },
+        {
+          "deva": "अन्नम्",
+          "gloss": "food"
+        },
+        {
+          "deva": "आदाय",
+          "gloss": "having taken"
+        },
+        {
+          "deva": "आदित्या",
+          "gloss": "O Ādityas"
+        },
+        {
+          "deva": "रुद्रा",
+          "gloss": "O Rudras"
+        },
+        {
+          "deva": "वसव",
+          "gloss": "O Vasus"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "वीक्ष्य",
+          "gloss": "having looked at"
+        },
+        {
+          "deva": "अग्नौ",
+          "gloss": "in the fire"
+        },
+        {
+          "deva": "करवाणीत्य्",
+          "gloss": "'I will make (it)', thus (karavāṇi + iti)"
+        },
+        {
+          "deva": "उक्त्वा",
+          "gloss": "having said"
+        },
+        {
+          "deva": "तच्",
+          "gloss": "that"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विप्रैः",
+          "gloss": "by the brāhmaṇas"
+        },
+        {
+          "deva": "कुर्व्",
+          "gloss": "do! (kurv)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "उक्ते",
+          "gloss": "when said"
+        },
+        {
+          "deva": "आहुतित्रयं",
+          "gloss": "three oblations"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give or make"
+        },
+        {
+          "deva": "७३.१२",
+          "gloss": "73.12"
+        }
+      ]
+    },
+    {
+      "number": "73.13",
+      "translation": "Having blessed the oblation with 'The fathers who are mine—this is yours, O fathers—this sacrifice,' he should first offer the food with 'Homage to all the gods' in available vessels, especially those made of silver, to the two facing east.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "मामकाः",
+          "gloss": "my (māmakāḥ)"
+        },
+        {
+          "deva": "पितर",
+          "gloss": "O fathers"
+        },
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "वः",
+          "gloss": "yours"
+        },
+        {
+          "deva": "पितरो",
+          "gloss": "O fathers"
+        },
+        {
+          "deva": "ऽयं",
+          "gloss": "this (ayam)"
+        },
+        {
+          "deva": "यज्ञ",
+          "gloss": "sacrifice"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हविर्",
+          "gloss": "the oblation (havis)"
+        },
+        {
+          "deva": "अनुमन्त्रणं",
+          "gloss": "sanctioning recitation"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "यथोपपन्नेषु",
+          "gloss": "in such as are available"
+        },
+        {
+          "deva": "पात्रेषु",
+          "gloss": "vessels"
+        },
+        {
+          "deva": "विशेषाद्",
+          "gloss": "especially"
+        },
+        {
+          "deva": "रजतमयेष्व्",
+          "gloss": "made of silver"
+        },
+        {
+          "deva": "अन्नं",
+          "gloss": "food"
+        },
+        {
+          "deva": "नमो",
+          "gloss": "homage (namas)"
+        },
+        {
+          "deva": "विश्वेभ्यो",
+          "gloss": "to all"
+        },
+        {
+          "deva": "देवेभ्य",
+          "gloss": "to the gods"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "अन्नम्",
+          "gloss": "the food"
+        },
+        {
+          "deva": "आदौ",
+          "gloss": "first"
+        },
+        {
+          "deva": "प्राङ्मुखयोर्",
+          "gloss": "to the two facing east"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "७३.१३",
+          "gloss": "73.13"
+        }
+      ]
+    },
+    {
+      "number": "73.14",
+      "translation": "To the father, grandfather, and great-grandfather, by name and lineage, among those facing north.",
+      "words": [
+        {
+          "deva": "पित्रे",
+          "gloss": "to the father"
+        },
+        {
+          "deva": "पितामहाय",
+          "gloss": "to the grandfather"
+        },
+        {
+          "deva": "प्रपितामहाय",
+          "gloss": "to the great-grandfather"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नामगोत्राभ्याम्",
+          "gloss": "with name and lineage"
+        },
+        {
+          "deva": "उदङ्मुखेषु",
+          "gloss": "among those facing north"
+        },
+        {
+          "deva": "७३.१४",
+          "gloss": "73.14"
+        }
+      ]
+    },
+    {
+      "number": "73.15",
+      "translation": "While the brāhmaṇas are eating that, he should mutter: 'What of mine [was given] out of desire by day and night, what of yours, O flesh-eater (uncertain).'",
+      "words": [
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "अदत्सु",
+          "gloss": "while eating"
+        },
+        {
+          "deva": "ब्राह्मणेषु",
+          "gloss": "the brāhmaṇas"
+        },
+        {
+          "deva": "यन्",
+          "gloss": "what"
+        },
+        {
+          "deva": "मे",
+          "gloss": "of mine"
+        },
+        {
+          "deva": "प्रकामाद्",
+          "gloss": "out of desire"
+        },
+        {
+          "deva": "अहोरात्रैर्",
+          "gloss": "by day and night"
+        },
+        {
+          "deva": "यद्",
+          "gloss": "what"
+        },
+        {
+          "deva": "वः",
+          "gloss": "of yours"
+        },
+        {
+          "deva": "क्रव्याद्",
+          "gloss": "O flesh-eater (uncertain)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "जपेत्",
+          "gloss": "he should mutter"
+        },
+        {
+          "deva": "७३.१५",
+          "gloss": "73.15"
+        }
+      ]
+    },
+    {
+      "number": "73.16",
+      "translation": "And [he should recite] the Itihāsas, Purāṇas, and Dharmaśāstras.",
+      "words": [
+        {
+          "deva": "इतिहासपुराणधर्मशास्त्राणि",
+          "gloss": "Itihāsas, Purāṇas, and Dharmaśāstras"
+        },
+        {
+          "deva": "चेति",
+          "gloss": "and, thus (ca + iti)"
+        },
+        {
+          "deva": "७३.१६",
+          "gloss": "73.16"
+        }
+      ]
+    },
+    {
+      "number": "73.17",
+      "translation": "In the presence of the leavings, on kuśa grass with tips pointing south, he should place one ball for the father with 'The earth is the ladle, inexhaustible.'",
+      "words": [
+        {
+          "deva": "उच्छिष्टसंनिधौ",
+          "gloss": "in the presence of the leftovers"
+        },
+        {
+          "deva": "दक्षिनाग्रेषु",
+          "gloss": "with tips pointing south (printed दक्षिन, uncertain)"
+        },
+        {
+          "deva": "कुशेषु",
+          "gloss": "on kuśa grass"
+        },
+        {
+          "deva": "पृथिवी",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "दर्विर्",
+          "gloss": "the ladle (darvis)"
+        },
+        {
+          "deva": "अक्षिता",
+          "gloss": "inexhaustible"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "ball (piṇḍa)"
+        },
+        {
+          "deva": "पित्रे",
+          "gloss": "for the father"
+        },
+        {
+          "deva": "निदध्यात्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "७३.१७",
+          "gloss": "73.17"
+        }
+      ]
+    },
+    {
+      "number": "73.18",
+      "translation": "With 'The atmosphere is the ladle, inexhaustible,' a second ball for the grandfather.",
+      "words": [
+        {
+          "deva": "अन्तरिक्षं",
+          "gloss": "the atmosphere"
+        },
+        {
+          "deva": "दर्विर्",
+          "gloss": "the ladle (darvis)"
+        },
+        {
+          "deva": "अक्षिता",
+          "gloss": "inexhaustible"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "द्वितीयं",
+          "gloss": "second"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "ball (piṇḍa)"
+        },
+        {
+          "deva": "पितामहाय",
+          "gloss": "for the grandfather"
+        },
+        {
+          "deva": "७३.१८",
+          "gloss": "73.18"
+        }
+      ]
+    },
+    {
+      "number": "73.19",
+      "translation": "With 'Heaven is the ladle, inexhaustible,' a third [ball] for the great-grandfather.",
+      "words": [
+        {
+          "deva": "द्यौर्",
+          "gloss": "heaven"
+        },
+        {
+          "deva": "दर्विर्",
+          "gloss": "the ladle (darvis)"
+        },
+        {
+          "deva": "अक्षिता",
+          "gloss": "inexhaustible"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "तृतीयं",
+          "gloss": "third"
+        },
+        {
+          "deva": "प्रपितामहाय",
+          "gloss": "for the great-grandfather"
+        },
+        {
+          "deva": "७३.१९",
+          "gloss": "73.19"
+        }
+      ]
+    },
+    {
+      "number": "73.20",
+      "translation": "With 'The fathers who have departed here,' clothing is to be given.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "अत्र",
+          "gloss": "here"
+        },
+        {
+          "deva": "पितरः",
+          "gloss": "the fathers"
+        },
+        {
+          "deva": "प्रेता",
+          "gloss": "departed"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "वासो",
+          "gloss": "clothing (vāsaḥ)"
+        },
+        {
+          "deva": "देयम्",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "७३.२०",
+          "gloss": "73.20"
+        }
+      ]
+    },
+    {
+      "number": "73.21",
+      "translation": "With 'O fathers, bestow heroes on us,' food [is to be given].",
+      "words": [
+        {
+          "deva": "वीरान्नः",
+          "gloss": "heroes (vīrān) to us (naḥ)"
+        },
+        {
+          "deva": "पितरो",
+          "gloss": "O fathers"
+        },
+        {
+          "deva": "धत्त",
+          "gloss": "bestow!"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "अन्नम्",
+          "gloss": "food"
+        },
+        {
+          "deva": "७३.२१",
+          "gloss": "73.21"
+        }
+      ]
+    },
+    {
+      "number": "73.22",
+      "translation": "With 'Here, O fathers, delight yourselves each according to his share,' the rubbing of the hands at the root of the darbha grass.",
+      "words": [
+        {
+          "deva": "अत्र",
+          "gloss": "here"
+        },
+        {
+          "deva": "पितरो",
+          "gloss": "O fathers"
+        },
+        {
+          "deva": "मादयध्वं",
+          "gloss": "delight yourselves"
+        },
+        {
+          "deva": "यथाभागम्",
+          "gloss": "according to share"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "दर्भमूले",
+          "gloss": "at the root of the darbha grass"
+        },
+        {
+          "deva": "करावघर्षणम्",
+          "gloss": "rubbing of the hands"
+        },
+        {
+          "deva": "७३.२२",
+          "gloss": "73.22"
+        }
+      ]
+    },
+    {
+      "number": "73.23",
+      "translation": "With [the formula] 'Bearing strength,' having scattered the balls in circumambulation with this water, he should offer arghya, flowers, incense, anointment, food, and other things to be chewed and eaten.",
+      "words": [
+        {
+          "deva": "ऊर्जं",
+          "gloss": "strength, nourishment (ūrj)"
+        },
+        {
+          "deva": "वहन्तीर्",
+          "gloss": "bearing (fem. pl.)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "अनेन",
+          "gloss": "with this"
+        },
+        {
+          "deva": "सोदकेन",
+          "gloss": "with water"
+        },
+        {
+          "deva": "प्रदक्षिणं",
+          "gloss": "circumambulation (clockwise)"
+        },
+        {
+          "deva": "पिण्डानां",
+          "gloss": "of the balls"
+        },
+        {
+          "deva": "विकिरणं",
+          "gloss": "scattering"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "अर्घपुष्पधूपालेपनान्नादिभक्ष्यभोज्यानि",
+          "gloss": "arghya, flowers, incense, anointment, food, and other bhakṣya and bhojya offerings"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "७३.२३",
+          "gloss": "73.23"
+        }
+      ]
+    },
+    {
+      "number": "73.24",
+      "translation": "And [he should offer] a water vessel mixed with honey, ghee, and sesame.",
+      "words": [
+        {
+          "deva": "उदकपात्रं",
+          "gloss": "water vessel"
+        },
+        {
+          "deva": "मधुघृततिलैः",
+          "gloss": "with honey, ghee, and sesame"
+        },
+        {
+          "deva": "संयुक्तं",
+          "gloss": "mixed, joined"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७३.२४",
+          "gloss": "73.24"
+        }
+      ]
+    },
+    {
+      "number": "73.25",
+      "translation": "When the brāhmaṇas have eaten and reached satisfaction, having sprinkled the food together with blades of grass with ['May you] not exhaust [what is] mine,' and having placed the food-scattering in front of the leavings, and having asked, 'Are you satisfied? Is it completed?', having first given water for sipping to those facing north, then given it to those facing east, then having sprinkled the śrāddha place with 'well sprinkled,' with darbha in hand he should perform everything.",
+      "words": [
+        {
+          "deva": "भुक्तवत्सु",
+          "gloss": "when [they] have eaten"
+        },
+        {
+          "deva": "ब्राह्मणेषु",
+          "gloss": "the brāhmaṇas"
+        },
+        {
+          "deva": "तृप्तिम्",
+          "gloss": "satisfaction"
+        },
+        {
+          "deva": "आगतेषु",
+          "gloss": "having reached"
+        },
+        {
+          "deva": "मा",
+          "gloss": "may not"
+        },
+        {
+          "deva": "मे",
+          "gloss": "of me"
+        },
+        {
+          "deva": "क्षेष्थेत्य्",
+          "gloss": "you exhaust (kṣeṣṭha), thus (iti)"
+        },
+        {
+          "deva": "अन्नं",
+          "gloss": "the food"
+        },
+        {
+          "deva": "सतृणम्",
+          "gloss": "along with blades of grass"
+        },
+        {
+          "deva": "अभ्युक्ष्यान्नविकिरम्",
+          "gloss": "having sprinkled; the food-scattering"
+        },
+        {
+          "deva": "उच्छिष्टाग्रतः",
+          "gloss": "in front of the leavings"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "तृप्ता",
+          "gloss": "satisfied"
+        },
+        {
+          "deva": "भवन्तः",
+          "gloss": "you (honorific)"
+        },
+        {
+          "deva": "संपन्नम्",
+          "gloss": "accomplished"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पृष्ट्वा",
+          "gloss": "having asked"
+        },
+        {
+          "deva": "उदङ्मुखेष्व्",
+          "gloss": "to those facing north"
+        },
+        {
+          "deva": "आचमनम्",
+          "gloss": "water for sipping (ācamana)"
+        },
+        {
+          "deva": "आदौ",
+          "gloss": "first"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "प्राङ्मुखेषु",
+          "gloss": "to those facing east"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "ततश्",
+          "gloss": "then"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुप्रोक्षितम्",
+          "gloss": "well sprinkled (suprokṣita)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "श्राद्धदेशं",
+          "gloss": "the śrāddha place"
+        },
+        {
+          "deva": "संप्रोक्ष्य",
+          "gloss": "having sprinkled"
+        },
+        {
+          "deva": "दर्भपाणिः",
+          "gloss": "darbha in hand"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "everything"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "७३.२५",
+          "gloss": "73.25"
+        }
+      ]
+    },
+    {
+      "number": "73.26",
+      "translation": "Then, having circumambulated in front of the east-facing [brāhmaṇas] with 'yan me rāma' (uncertain), and having returned, having honored them with gifts as able, having said, 'May your honors be pleased,' and when they have said, 'We are pleased,' he should mutter, 'The gods and the fathers.'",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "प्राङ्मुखाग्रतो",
+          "gloss": "in front of the east-facing [brāhmaṇas]"
+        },
+        {
+          "deva": "यन्",
+          "gloss": "yan (formula incipit; uncertain)"
+        },
+        {
+          "deva": "मे",
+          "gloss": "of me, my"
+        },
+        {
+          "deva": "राम",
+          "gloss": "rāma (uncertain; variant nāma)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "प्रदक्षिणं",
+          "gloss": "circumambulation"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "प्रत्येत्य",
+          "gloss": "having returned"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यथाशक्तिदक्षिणाभिः",
+          "gloss": "with dakṣiṇās according to ability"
+        },
+        {
+          "deva": "समभ्यर्च्य",
+          "gloss": "having honored"
+        },
+        {
+          "deva": "अभिरमन्तु",
+          "gloss": "may they be pleased"
+        },
+        {
+          "deva": "भवन्त",
+          "gloss": "your honors (bhavantaḥ)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "उक्त्वा",
+          "gloss": "having said"
+        },
+        {
+          "deva": "तैर्",
+          "gloss": "by them"
+        },
+        {
+          "deva": "उक्ते",
+          "gloss": "when said"
+        },
+        {
+          "deva": "ऽभिरताः",
+          "gloss": "pleased"
+        },
+        {
+          "deva": "स्म",
+          "gloss": "we are (sma)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "देवाश्",
+          "gloss": "the gods"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पितरश्",
+          "gloss": "the fathers"
+        },
+        {
+          "deva": "चेत्य्",
+          "gloss": "and, thus (ca + iti)"
+        },
+        {
+          "deva": "अभिजपेत्",
+          "gloss": "he should mutter"
+        },
+        {
+          "deva": "७३.२६",
+          "gloss": "73.26"
+        }
+      ]
+    },
+    {
+      "number": "73.27",
+      "translation": "And having given inexhaustible water with name and lineage, with 'May the Viśve Devas be pleased,' he should then entreat the east-facing [brāhmaṇas] for this, with joined palms, his mind fixed on it and gracious.",
+      "words": [
+        {
+          "deva": "अक्षय्योदकं",
+          "gloss": "inexhaustible water (akṣayya-udaka)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नामगोत्राभ्यां",
+          "gloss": "with name and lineage"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "विश्वे",
+          "gloss": "all (Viśve)"
+        },
+        {
+          "deva": "देवाः",
+          "gloss": "gods"
+        },
+        {
+          "deva": "प्रीयन्ताम्",
+          "gloss": "may they be pleased"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "प्राङ्मुखेभ्यस्",
+          "gloss": "to those facing east"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "प्राञ्जलिर्",
+          "gloss": "with joined palms (prāñjaliḥ)"
+        },
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "तन्मनाः",
+          "gloss": "with mind fixed on that (tan-manāḥ)"
+        },
+        {
+          "deva": "सुमना",
+          "gloss": "gracious (sumanāḥ)"
+        },
+        {
+          "deva": "याचेत",
+          "gloss": "he should entreat"
+        },
+        {
+          "deva": "७३.२७",
+          "gloss": "73.27"
+        }
+      ]
+    },
+    {
+      "number": "73.28",
+      "translation": "'May our donors increase; may the Vedas and lineage [endure]; and may faith not depart from us; and may we give much.'",
+      "words": [
+        {
+          "deva": "दातारो",
+          "gloss": "donors (dātāraḥ)"
+        },
+        {
+          "deva": "नो",
+          "gloss": "our"
+        },
+        {
+          "deva": "ऽभिवर्धन्तां",
+          "gloss": "may they increase"
+        },
+        {
+          "deva": "वेदाः",
+          "gloss": "the Vedas"
+        },
+        {
+          "deva": "संततिर्",
+          "gloss": "lineage (saṃtatiḥ)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "also, indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "श्रद्धा",
+          "gloss": "faith"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नो",
+          "gloss": "from us"
+        },
+        {
+          "deva": "मा",
+          "gloss": "may not"
+        },
+        {
+          "deva": "व्यगमद्",
+          "gloss": "depart (vyagamat)"
+        },
+        {
+          "deva": "बहु",
+          "gloss": "much"
+        },
+        {
+          "deva": "देयं",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नो",
+          "gloss": "by us"
+        },
+        {
+          "deva": "ऽस्त्व्",
+          "gloss": "may it be (astu)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "७३.२८",
+          "gloss": "73.28"
+        }
+      ]
+    },
+    {
+      "number": "73.29",
+      "translation": "'So be it,' they should say.",
+      "words": [
+        {
+          "deva": "तथास्त्व्",
+          "gloss": "so be it (tathā astu)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "ब्रूयुः",
+          "gloss": "they should say"
+        },
+        {
+          "deva": "७३.२९",
+          "gloss": "73.29"
+        }
+      ]
+    },
+    {
+      "number": "73.30",
+      "translation": "'And may our food be abundant, and may we obtain guests; and may there be suppliants to us, and may we not entreat anyone.'",
+      "words": [
+        {
+          "deva": "अन्नं",
+          "gloss": "food"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नो",
+          "gloss": "our"
+        },
+        {
+          "deva": "बहु",
+          "gloss": "abundant"
+        },
+        {
+          "deva": "भवेद्",
+          "gloss": "may it be"
+        },
+        {
+          "deva": "अतिथींश्",
+          "gloss": "guests (atithīn)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "लभेमहि",
+          "gloss": "may we obtain"
+        },
+        {
+          "deva": "याचितारश्",
+          "gloss": "suppliants (yācitāraḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नः",
+          "gloss": "to us"
+        },
+        {
+          "deva": "सन्तु",
+          "gloss": "may they be"
+        },
+        {
+          "deva": "मा",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "याचिष्म",
+          "gloss": "may we entreat"
+        },
+        {
+          "deva": "कंचन",
+          "gloss": "anyone (kaṃ cana)"
+        },
+        {
+          "deva": "७३.३०",
+          "gloss": "73.30"
+        }
+      ]
+    },
+    {
+      "number": "73.31",
+      "translation": "Having received the blessings through these two [formulas].",
+      "words": [
+        {
+          "deva": "इत्य्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "एताभ्याम्",
+          "gloss": "by these two"
+        },
+        {
+          "deva": "आशिषः",
+          "gloss": "blessings"
+        },
+        {
+          "deva": "प्रतिगृह्य",
+          "gloss": "having received"
+        },
+        {
+          "deva": "७३.३१",
+          "gloss": "73.31"
+        }
+      ]
+    },
+    {
+      "number": "73.32",
+      "translation": "And then he should dismiss the brāhmaṇas with 'vāje vāja,' having honored them, followed them, and bowed to them, according to rule.",
+      "words": [
+        {
+          "deva": "वाजे",
+          "gloss": "vāje (formula)"
+        },
+        {
+          "deva": "वाज",
+          "gloss": "vāja (formula)"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (quotation)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "ब्राह्मणांश्",
+          "gloss": "the brāhmaṇas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विसर्जयेत्",
+          "gloss": "he should dismiss"
+        },
+        {
+          "deva": "पूजयित्वा",
+          "gloss": "having honored"
+        },
+        {
+          "deva": "यथान्यायम्",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "अनुव्रज्याभिवाद्य",
+          "gloss": "having followed and bowed to"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७३.३२",
+          "gloss": "73.32"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "73.12",
+      "reading": "यास् तिष्ठन्त्य् अमृता वाग्",
+      "note": "The plural relative and verb (यास् ... तिष्ठन्ति) stand with singular वाग्; the reading and exact syntax of this mantra are uncertain, so the gloss is provisional."
+    },
+    {
+      "unit": "73.15",
+      "reading": "यन् मे प्रकामाद् अहोरात्रैर् यद् वः क्रव्याद्",
+      "note": "The mantra formula is obscure, especially क्रव्याद् (nominative or vocative 'flesh-eater'?); its construction and sense are uncertain."
+    },
+    {
+      "unit": "73.17",
+      "reading": "दक्षिनाग्रेषु",
+      "note": "Printed दक्षिन (short i) for expected दक्षिण; the intended sense 'with tips pointing south' is clear, but the spelling is irregular."
+    },
+    {
+      "unit": "73.26",
+      "reading": "यन् मे राम",
+      "note": "A parallel witness (Smṛtisaṃdarbha) reads यन्मे नाम; the reading राम is likely corrupt and the formula's sense is uncertain."
+    }
+  ]
+}

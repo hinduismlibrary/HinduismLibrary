@@ -1,0 +1,117 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 40",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_40.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-040.txt",
+    "sha256": "361c4f3ef5c8b5d849ee1e8b18b93597e63a8728b71f70d4ad49d70185c9665c",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 40; direct mūla p/lg elements with IDs ViS_40.1–ViS_40.2 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "40.1",
+      "translation": "Accepting wealth from condemned persons, trade, living by usury, speaking falsehood, and serving a Śūdra — this is apātrīkaraṇa (rendering one unfit).",
+      "words": [
+        {
+          "deva": "निन्दितेभ्यो",
+          "gloss": "from condemned/blameworthy persons"
+        },
+        {
+          "deva": "घनादानं",
+          "gloss": "acceptance of wealth (printed घन, uncertain for धन) (uncertain)"
+        },
+        {
+          "deva": "वाणिज्यं",
+          "gloss": "trade/commerce"
+        },
+        {
+          "deva": "कुसीदजीवनम्",
+          "gloss": "living by usury/moneylending"
+        },
+        {
+          "deva": "असत्यभाषणं",
+          "gloss": "speaking falsehood"
+        },
+        {
+          "deva": "शूद्रसेवनम्",
+          "gloss": "serving a Śūdra"
+        },
+        {
+          "deva": "इत्य्",
+          "gloss": "these are/thus"
+        },
+        {
+          "deva": "अपात्रीकरणम्",
+          "gloss": "apātrīkaraṇa (rendering unfit to receive gifts)"
+        },
+        {
+          "deva": "४०.१",
+          "gloss": "40.1"
+        }
+      ]
+    },
+    {
+      "number": "40.2",
+      "translation": "Having committed apātrīkaraṇa, he becomes pure by the Taptakṛcchra penance, or by the Śītakṛcchra, or again by the Mahāsāntapana.",
+      "words": [
+        {
+          "deva": "अपात्रीकरणं",
+          "gloss": "apātrīkaraṇa"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "तप्तकृच्छ्रेण",
+          "gloss": "by the Taptakṛcchra penance"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "becomes pure"
+        },
+        {
+          "deva": "शीतकृच्छ्रेण",
+          "gloss": "by the Śītakṛcchra penance"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "भूयो",
+          "gloss": "again/furthermore"
+        },
+        {
+          "deva": "महासांतपनेन",
+          "gloss": "by the Mahāsāntapana penance"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "४०.२",
+          "gloss": "40.2"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "40.1",
+      "reading": "घनादानं",
+      "note": "Printed घन- is likely for धन- 'wealth'; the parallel reads निन्दितेभ्यो धनादानं."
+    }
+  ]
+}

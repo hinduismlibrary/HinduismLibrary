@@ -1,0 +1,417 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 61",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_61.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-061.txt",
+    "sha256": "3b3a10a5fbeeeca69db7129707e61792004c9a99f5ff688757a65eacd869fd20",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 61; direct mūla p/lg elements with IDs ViS_61.1–ViS_61.17 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "61.1",
+      "translation": "Now he should not chew a palāśa tooth-stick.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पालाशं",
+          "gloss": "palāśa (made of palāśa wood)"
+        },
+        {
+          "deva": "दन्तधावनं",
+          "gloss": "tooth-cleansing stick"
+        },
+        {
+          "deva": "नाद्यात्",
+          "gloss": "he should not chew (fused: na + adyāt)"
+        },
+        {
+          "deva": "६१.१",
+          "gloss": "61.1"
+        }
+      ]
+    },
+    {
+      "number": "61.2",
+      "translation": "Nor indeed one made of śleṣmātaka, ariṣṭa, vibhītaka, dhava, or dhanvana.",
+      "words": [
+        {
+          "deva": "नैव",
+          "gloss": "nor indeed (fused: na + eva)"
+        },
+        {
+          "deva": "श्लेष्मातकारिष्टविभीतकधवधन्वनजम्",
+          "gloss": "made of śleṣmātaka, ariṣṭa, vibhītaka, dhava, and dhanvana"
+        },
+        {
+          "deva": "६१.२",
+          "gloss": "61.2"
+        }
+      ]
+    },
+    {
+      "number": "61.3",
+      "translation": "And not one made of bandhūka, nirguṇḍī, śigru, tilva, or tinduka.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बन्धूकनिर्गुण्डीशिग्रुतिल्वतिन्दुकजम्",
+          "gloss": "made of bandhūka, nirguṇḍī, śigru, tilva, and tinduka"
+        },
+        {
+          "deva": "६१.३",
+          "gloss": "61.3"
+        }
+      ]
+    },
+    {
+      "number": "61.4",
+      "translation": "And not one made of kovidāra, śamī, pīlu, pippala, iṅguda, or guggulu.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कोविदारशमीपीलुपिप्पलेङ्गुदगुग्गुलुजम्",
+          "gloss": "made of kovidāra, śamī, pīlu, pippala, iṅguda, and guggulu"
+        },
+        {
+          "deva": "६१.४",
+          "gloss": "61.4"
+        }
+      ]
+    },
+    {
+      "number": "61.5",
+      "translation": "Not one made of pāribhadraka, amlikā, mocaka, śālmalī, or śaṇa.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पारिभद्रकाम्लिकामोचकशाल्मलीशणजम्",
+          "gloss": "made of pāribhadraka, amlikā, mocaka, śālmalī, and śaṇa"
+        },
+        {
+          "deva": "६१.५",
+          "gloss": "61.5"
+        }
+      ]
+    },
+    {
+      "number": "61.6",
+      "translation": "Not sweet.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मधुरम्",
+          "gloss": "sweet"
+        },
+        {
+          "deva": "६१.६",
+          "gloss": "61.6"
+        }
+      ]
+    },
+    {
+      "number": "61.7",
+      "translation": "Not sour.",
+      "words": [
+        {
+          "deva": "नाम्लम्",
+          "gloss": "not sour (fused: na + amlam)"
+        },
+        {
+          "deva": "६१.७",
+          "gloss": "61.7"
+        }
+      ]
+    },
+    {
+      "number": "61.8",
+      "translation": "Not dried at the top.",
+      "words": [
+        {
+          "deva": "नोर्ध्वशुष्कम्",
+          "gloss": "not dried at the top (fused: na + ūrdhvaśuṣkam)"
+        },
+        {
+          "deva": "६१.८",
+          "gloss": "61.8"
+        }
+      ]
+    },
+    {
+      "number": "61.9",
+      "translation": "Not hollow.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सुषिरम्",
+          "gloss": "hollow"
+        },
+        {
+          "deva": "६१.९",
+          "gloss": "61.9"
+        }
+      ]
+    },
+    {
+      "number": "61.10",
+      "translation": "Not foul-smelling.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पूतिगन्धि",
+          "gloss": "foul-smelling"
+        },
+        {
+          "deva": "६१.१०",
+          "gloss": "61.10"
+        }
+      ]
+    },
+    {
+      "number": "61.11",
+      "translation": "Not slippery.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पिच्छिलम्",
+          "gloss": "slippery"
+        },
+        {
+          "deva": "६१.११",
+          "gloss": "61.11"
+        }
+      ]
+    },
+    {
+      "number": "61.12",
+      "translation": "Not facing south or west.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दक्षिणापराभिमुखः",
+          "gloss": "facing south or west"
+        },
+        {
+          "deva": "६१.१२",
+          "gloss": "61.12"
+        }
+      ]
+    },
+    {
+      "number": "61.13",
+      "translation": "But he should chew it facing north or facing east.",
+      "words": [
+        {
+          "deva": "अद्याच्",
+          "gloss": "he should chew (sandhi form of adyāt)"
+        },
+        {
+          "deva": "चोदङ्मुखः",
+          "gloss": "and facing north (fused: ca + udaṅmukhaḥ)"
+        },
+        {
+          "deva": "प्राङ्मुखो",
+          "gloss": "facing east"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "६१.१३",
+          "gloss": "61.13"
+        }
+      ]
+    },
+    {
+      "number": "61.14",
+      "translation": "One of the following: vaṭa, asana, arka, khadira, karañja, badara, sarja, nimba, ārimeda, apāmārga, mālatī, kakubha, or bilva.",
+      "words": [
+        {
+          "deva": "वटासनार्कखदिरकरञ्जबदरसर्जनिम्बारिमेदापामार्गमालतीककुभबिल्वानाम्",
+          "gloss": "of vaṭa, asana, arka, khadira, karañja, badara, sarja, nimba, ārimeda, apāmārga, mālatī, kakubha, and bilva"
+        },
+        {
+          "deva": "अन्यतमम्",
+          "gloss": "any one"
+        },
+        {
+          "deva": "६१.१४",
+          "gloss": "61.14"
+        }
+      ]
+    },
+    {
+      "number": "61.15",
+      "translation": "Astringent, bitter, and pungent.",
+      "words": [
+        {
+          "deva": "कषायं",
+          "gloss": "astringent"
+        },
+        {
+          "deva": "तिक्तं",
+          "gloss": "bitter"
+        },
+        {
+          "deva": "कटुकं",
+          "gloss": "pungent"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६१.१५",
+          "gloss": "61.15"
+        }
+      ]
+    },
+    {
+      "number": "61.16",
+      "translation": "The tooth-stick should be equal in thickness to the tip of the little finger, with a tip, and twelve fingers long; having risen in the morning and restrained his speech, he should chew it.",
+      "words": [
+        {
+          "deva": "कनीन्यग्रसमस्थौल्यं",
+          "gloss": "equal in thickness to the tip of the little finger"
+        },
+        {
+          "deva": "सकूर्चं",
+          "gloss": "with a tip"
+        },
+        {
+          "deva": "द्वादशाङ्गुलम्",
+          "gloss": "twelve fingers long"
+        },
+        {
+          "deva": "प्रातर्भूत्वा",
+          "gloss": "having risen in the morning"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यतवाग्",
+          "gloss": "with speech restrained"
+        },
+        {
+          "deva": "भक्षयेद्",
+          "gloss": "he should chew"
+        },
+        {
+          "deva": "दन्तधावनम्",
+          "gloss": "the tooth-stick"
+        },
+        {
+          "deva": "६१.१६",
+          "gloss": "61.16"
+        }
+      ]
+    },
+    {
+      "number": "61.17",
+      "translation": "Having washed and broken it, he should throw it away carefully in a clean place; and he should never chew a tooth-stick on the new-moon day.",
+      "words": [
+        {
+          "deva": "प्रक्षाल्य",
+          "gloss": "having washed"
+        },
+        {
+          "deva": "भङ्क्त्वा",
+          "gloss": "having broken"
+        },
+        {
+          "deva": "तज्",
+          "gloss": "that"
+        },
+        {
+          "deva": "जह्याच्",
+          "gloss": "he should throw away (sandhi form of jahyāt)"
+        },
+        {
+          "deva": "छुचौ",
+          "gloss": "in a clean (sandhi form of śucau)"
+        },
+        {
+          "deva": "देशे",
+          "gloss": "place"
+        },
+        {
+          "deva": "प्रयत्नतः",
+          "gloss": "carefully"
+        },
+        {
+          "deva": "अमावास्यां",
+          "gloss": "on the new-moon day"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चाश्नीयाद्",
+          "gloss": "and he should chew (fused: ca + aśnīyāt)"
+        },
+        {
+          "deva": "दन्तकाष्ठं",
+          "gloss": "tooth-stick"
+        },
+        {
+          "deva": "कदाचन",
+          "gloss": "ever"
+        },
+        {
+          "deva": "६१.१७",
+          "gloss": "61.17"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

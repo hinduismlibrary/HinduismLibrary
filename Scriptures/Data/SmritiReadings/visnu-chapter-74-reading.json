@@ -1,0 +1,299 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 74",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_74.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-074.txt",
+    "sha256": "02ed16e7d875e73b68c79750924b16aaf890c7802079be98ac4f0ace5deeaf54",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 74; direct mūla p/lg elements with IDs ViS_74.1–ViS_74.8 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "74.1",
+      "translation": "On the Aṣṭakā days, having performed the śrāddha with vegetables, meat, and cakes, with the divine offering first, and on the Anvaṣṭakā days having offered in the fire as at Aṣṭakā, with the divine offering first, he should feed the brāhmaṇas for the mother, paternal grandmother, and great-grandmother as before, honor them with dakṣiṇās, follow them, and dismiss them.",
+      "words": [
+        {
+          "deva": "अष्टकासु",
+          "gloss": "on the Aṣṭakā days"
+        },
+        {
+          "deva": "दैवपूर्वं",
+          "gloss": "with the divine [offering] first"
+        },
+        {
+          "deva": "शाकमांसापूपैः",
+          "gloss": "with vegetables, meat, and cakes (apūpa)"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "the śrāddha"
+        },
+        {
+          "deva": "कृत्वान्वष्टकास्व्",
+          "gloss": "having performed; on the Anvaṣṭakā days"
+        },
+        {
+          "deva": "अष्टकावद्",
+          "gloss": "as at Aṣṭakā"
+        },
+        {
+          "deva": "वह्नौ",
+          "gloss": "in the fire"
+        },
+        {
+          "deva": "हुत्वा",
+          "gloss": "having offered"
+        },
+        {
+          "deva": "दैवपूर्वम्",
+          "gloss": "with the divine [offering] first"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "मात्रे",
+          "gloss": "for the mother"
+        },
+        {
+          "deva": "पितामह्यै",
+          "gloss": "for the paternal grandmother"
+        },
+        {
+          "deva": "प्रपितामह्यै",
+          "gloss": "for the great-grandmother"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पूर्ववद्",
+          "gloss": "as before"
+        },
+        {
+          "deva": "ब्राह्मणान्",
+          "gloss": "the brāhmaṇas"
+        },
+        {
+          "deva": "भोजयित्वा",
+          "gloss": "having fed"
+        },
+        {
+          "deva": "दक्षिणाभिश्",
+          "gloss": "with dakṣiṇās"
+        },
+        {
+          "deva": "चाभ्यर्च्यानुव्रज्य",
+          "gloss": "and having honored, followed"
+        },
+        {
+          "deva": "विसर्जयेत्",
+          "gloss": "he should dismiss"
+        },
+        {
+          "deva": "७४.१",
+          "gloss": "74.1"
+        }
+      ]
+    },
+    {
+      "number": "74.2",
+      "translation": "Then he should make the karshūs.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "कर्षूः",
+          "gloss": "the karshūs (trenches)"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should make"
+        },
+        {
+          "deva": "७४.२",
+          "gloss": "74.2"
+        }
+      ]
+    },
+    {
+      "number": "74.3",
+      "translation": "At its base, having kindled the fire toward the east or north, [he should perform] the offering of piṇḍas.",
+      "words": [
+        {
+          "deva": "तन्मूले",
+          "gloss": "at its base"
+        },
+        {
+          "deva": "प्रागुदगग्न्युपसमाधानं",
+          "gloss": "the kindling of the fire toward the east or north"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "पिण्डनिर्वपणम्",
+          "gloss": "the offering of piṇḍas"
+        },
+        {
+          "deva": "७४.३",
+          "gloss": "74.3"
+        }
+      ]
+    },
+    {
+      "number": "74.4",
+      "translation": "At the base of three karshūs for men; at the base of three karshūs for women.",
+      "words": [
+        {
+          "deva": "कर्षूत्रयमूले",
+          "gloss": "at the base of three karshūs"
+        },
+        {
+          "deva": "पुरुषाणां",
+          "gloss": "for men"
+        },
+        {
+          "deva": "कर्षूत्रयमूले",
+          "gloss": "at the base of three karshūs"
+        },
+        {
+          "deva": "स्त्रीणाम्",
+          "gloss": "for women"
+        },
+        {
+          "deva": "७४.४",
+          "gloss": "74.4"
+        }
+      ]
+    },
+    {
+      "number": "74.5",
+      "translation": "He should fill the three karshūs for men with water containing food.",
+      "words": [
+        {
+          "deva": "पुरुषकर्षूत्रयं",
+          "gloss": "the three karshūs for men"
+        },
+        {
+          "deva": "सान्नेनोदकेन",
+          "gloss": "with water containing food (rice)"
+        },
+        {
+          "deva": "पूरयेत्",
+          "gloss": "he should fill"
+        },
+        {
+          "deva": "७४.५",
+          "gloss": "74.5"
+        }
+      ]
+    },
+    {
+      "number": "74.6",
+      "translation": "[He should fill] the three karshūs for women with milk containing food.",
+      "words": [
+        {
+          "deva": "स्त्रीकर्षूत्रयं",
+          "gloss": "the three karshūs for women"
+        },
+        {
+          "deva": "सान्नेन",
+          "gloss": "with food"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "with milk"
+        },
+        {
+          "deva": "७४.६",
+          "gloss": "74.6"
+        }
+      ]
+    },
+    {
+      "number": "74.7",
+      "translation": "With curds, meat, and milk, [he should fill] each set of three karshūs.",
+      "words": [
+        {
+          "deva": "दध्ना",
+          "gloss": "with curds"
+        },
+        {
+          "deva": "मांसेन",
+          "gloss": "with meat"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "with milk"
+        },
+        {
+          "deva": "प्रत्येकं",
+          "gloss": "each"
+        },
+        {
+          "deva": "कर्षूत्रयम्",
+          "gloss": "set of three karshūs"
+        },
+        {
+          "deva": "७४.७",
+          "gloss": "74.7"
+        }
+      ]
+    },
+    {
+      "number": "74.8",
+      "translation": "Having filled them, he should mutter this: 'May this be inexhaustible for the honorable men and women.'",
+      "words": [
+        {
+          "deva": "पूरयित्वा",
+          "gloss": "having filled"
+        },
+        {
+          "deva": "जपेद्",
+          "gloss": "he should mutter"
+        },
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "भवद्भ्यो",
+          "gloss": "for the honorable men (bhavat-)"
+        },
+        {
+          "deva": "भवतीब्यो",
+          "gloss": "for the honorable women (bhavatī-)"
+        },
+        {
+          "deva": "ऽस्तु",
+          "gloss": "may it be (astu)"
+        },
+        {
+          "deva": "चाक्षयम्",
+          "gloss": "and inexhaustible (ca + akṣayam)"
+        },
+        {
+          "deva": "७४.८",
+          "gloss": "74.8"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

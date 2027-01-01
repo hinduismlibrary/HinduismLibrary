@@ -1,0 +1,1001 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 44",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_44.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-044.txt",
+    "sha256": "fb0055e8367c1faa6491424003d48b0b4a9d8a3df0adda6139418f97ec0b1512",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 44; direct mūla p/lg elements with IDs ViS_44.1–ViS_44.45 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "44.1",
+      "translation": "Now, for sinful souls who have experienced suffering in the hells, animal wombs come to be.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पापात्मनां",
+          "gloss": "of sinful souls"
+        },
+        {
+          "deva": "नरकेष्व्",
+          "gloss": "in the hells"
+        },
+        {
+          "deva": "अनुभूतदुःखानां",
+          "gloss": "of those who have experienced suffering"
+        },
+        {
+          "deva": "तिर्यग्योनयो",
+          "gloss": "animal wombs"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "come to be"
+        },
+        {
+          "deva": "४४.१",
+          "gloss": "44.1"
+        }
+      ]
+    },
+    {
+      "number": "44.2",
+      "translation": "The atipātakins, in turn, [pass through] all stationary wombs.",
+      "words": [
+        {
+          "deva": "अतिपातकिनां",
+          "gloss": "of the atipātakins"
+        },
+        {
+          "deva": "पर्यायेण",
+          "gloss": "in turn (alternately)"
+        },
+        {
+          "deva": "सर्वाः",
+          "gloss": "all"
+        },
+        {
+          "deva": "स्थावरयोनयः",
+          "gloss": "stationary wombs (immobile births)"
+        },
+        {
+          "deva": "४४.२",
+          "gloss": "44.2"
+        }
+      ]
+    },
+    {
+      "number": "44.3",
+      "translation": "And the mahāpātakins [pass through] worm-wombs.",
+      "words": [
+        {
+          "deva": "महापातकिनां",
+          "gloss": "of the mahāpātakins"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "क्रिमियोनयः",
+          "gloss": "worm-wombs"
+        },
+        {
+          "deva": "४४.३",
+          "gloss": "44.3"
+        }
+      ]
+    },
+    {
+      "number": "44.4",
+      "translation": "The anupātakins [pass through] bird-wombs.",
+      "words": [
+        {
+          "deva": "अनुपातकिनां",
+          "gloss": "of the anupātakins"
+        },
+        {
+          "deva": "पक्षियोनयः",
+          "gloss": "bird-wombs"
+        },
+        {
+          "deva": "४४.४",
+          "gloss": "44.4"
+        }
+      ]
+    },
+    {
+      "number": "44.5",
+      "translation": "The upapātakins [pass through] water-born wombs.",
+      "words": [
+        {
+          "deva": "उपपातकिनां",
+          "gloss": "of the upapātakins"
+        },
+        {
+          "deva": "जलजयोनयः",
+          "gloss": "water-born wombs"
+        },
+        {
+          "deva": "४४.५",
+          "gloss": "44.5"
+        }
+      ]
+    },
+    {
+      "number": "44.6",
+      "translation": "Those who cause loss of caste [pass through] water-dwelling wombs.",
+      "words": [
+        {
+          "deva": "कृतजातिभ्रंशकराणां",
+          "gloss": "of those who cause loss of caste (jātibhraṃśa)"
+        },
+        {
+          "deva": "जलचरयोनयः",
+          "gloss": "water-dwelling wombs (aquatic creatures)"
+        },
+        {
+          "deva": "४४.६",
+          "gloss": "44.6"
+        }
+      ]
+    },
+    {
+      "number": "44.7",
+      "translation": "Those whose deed is saṃkarīkaraṇa [pass through] beast-wombs.",
+      "words": [
+        {
+          "deva": "कृतसंकरीकरणकर्मणां",
+          "gloss": "of those whose deed is saṃkarīkaraṇa (caste-mixing)"
+        },
+        {
+          "deva": "मृगयोनयः",
+          "gloss": "beast-wombs (wild-animal wombs)"
+        },
+        {
+          "deva": "४४.७",
+          "gloss": "44.7"
+        }
+      ]
+    },
+    {
+      "number": "44.8",
+      "translation": "Those whose deed is apātrīkaraṇa [pass through] animal-wombs.",
+      "words": [
+        {
+          "deva": "कृतापात्रीकरणकर्मणां",
+          "gloss": "of those whose deed is apātrīkaraṇa (making unworthy)"
+        },
+        {
+          "deva": "पशुयोनयः",
+          "gloss": "animal-wombs (cattle-wombs)"
+        },
+        {
+          "deva": "४४.८",
+          "gloss": "44.8"
+        }
+      ]
+    },
+    {
+      "number": "44.9",
+      "translation": "Those whose deed is malinīkaraṇa [pass through] untouchable wombs among humans.",
+      "words": [
+        {
+          "deva": "कृतमलिनीकरणकर्मणां",
+          "gloss": "of those whose deed is malinīkaraṇa (defilement)"
+        },
+        {
+          "deva": "मनुष्येष्व्",
+          "gloss": "among humans"
+        },
+        {
+          "deva": "अस्पृश्ययोनयः",
+          "gloss": "untouchable wombs"
+        },
+        {
+          "deva": "४४.९",
+          "gloss": "44.9"
+        }
+      ]
+    },
+    {
+      "number": "44.10",
+      "translation": "Among the miscellaneous sins, the miscellaneous sinners become predatory, flesh-eating creatures.",
+      "words": [
+        {
+          "deva": "प्रकीर्णकेषु",
+          "gloss": "among the miscellaneous (prakīrṇa) sins"
+        },
+        {
+          "deva": "प्रकीर्णा",
+          "gloss": "the miscellaneous ones (prakīrṇa sinners)"
+        },
+        {
+          "deva": "हिंस्राः",
+          "gloss": "predatory (violent)"
+        },
+        {
+          "deva": "क्रव्यादा",
+          "gloss": "flesh-eaters"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "become"
+        },
+        {
+          "deva": "४४.१०",
+          "gloss": "44.10"
+        }
+      ]
+    },
+    {
+      "number": "44.11",
+      "translation": "An eater of forbidden food and of the food of those whose food is not to be eaten [becomes] a worm.",
+      "words": [
+        {
+          "deva": "अभोज्यान्नाभक्ष्याशी",
+          "gloss": "eater of forbidden food and of food not to be eaten (fused abhojyānna-abhakṣyāśin)"
+        },
+        {
+          "deva": "क्रिमिः",
+          "gloss": "a worm"
+        },
+        {
+          "deva": "४४.११",
+          "gloss": "44.11"
+        }
+      ]
+    },
+    {
+      "number": "44.12",
+      "translation": "A thief [becomes] a hawk.",
+      "words": [
+        {
+          "deva": "स्तेनः",
+          "gloss": "thief"
+        },
+        {
+          "deva": "श्येनः",
+          "gloss": "hawk (śyena)"
+        },
+        {
+          "deva": "४४.१२",
+          "gloss": "44.12"
+        }
+      ]
+    },
+    {
+      "number": "44.13",
+      "translation": "A highway robber [becomes] a burrow-dweller.",
+      "words": [
+        {
+          "deva": "प्रकृष्टवर्त्मापहारी",
+          "gloss": "highway robber (taker of the high road)"
+        },
+        {
+          "deva": "बिलेशयः",
+          "gloss": "burrow-dweller (bileśaya)"
+        },
+        {
+          "deva": "४४.१३",
+          "gloss": "44.13"
+        }
+      ]
+    },
+    {
+      "number": "44.14",
+      "translation": "A grain-thief [becomes] a mouse.",
+      "words": [
+        {
+          "deva": "आखुर्",
+          "gloss": "mouse (ākhu)"
+        },
+        {
+          "deva": "धान्यहारी",
+          "gloss": "grain-thief"
+        },
+        {
+          "deva": "४४.१४",
+          "gloss": "44.14"
+        }
+      ]
+    },
+    {
+      "number": "44.15",
+      "translation": "A bronze-thief [becomes] a swan.",
+      "words": [
+        {
+          "deva": "हंसः",
+          "gloss": "swan (haṃsa)"
+        },
+        {
+          "deva": "कांस्यापहारी",
+          "gloss": "bronze-thief"
+        },
+        {
+          "deva": "४४.१५",
+          "gloss": "44.15"
+        }
+      ]
+    },
+    {
+      "number": "44.16",
+      "translation": "A water-thief [becomes] a water bird.",
+      "words": [
+        {
+          "deva": "जलहृज्",
+          "gloss": "water-thief"
+        },
+        {
+          "deva": "जलाभिप्लवः",
+          "gloss": "water-floater (a water bird, jalābhiplava)"
+        },
+        {
+          "deva": "४४.१६",
+          "gloss": "44.16"
+        }
+      ]
+    },
+    {
+      "number": "44.17",
+      "translation": "One who steals honey [becomes] a gadfly.",
+      "words": [
+        {
+          "deva": "मधु",
+          "gloss": "honey"
+        },
+        {
+          "deva": "दंशः",
+          "gloss": "gadfly (daṃśa)"
+        },
+        {
+          "deva": "४४.१७",
+          "gloss": "44.17"
+        }
+      ]
+    },
+    {
+      "number": "44.18",
+      "translation": "One who steals milk [becomes] a crow.",
+      "words": [
+        {
+          "deva": "पयः",
+          "gloss": "milk"
+        },
+        {
+          "deva": "काकः",
+          "gloss": "crow"
+        },
+        {
+          "deva": "४४.१८",
+          "gloss": "44.18"
+        }
+      ]
+    },
+    {
+      "number": "44.19",
+      "translation": "One who steals juice [becomes] a dog.",
+      "words": [
+        {
+          "deva": "रसं",
+          "gloss": "juice (sap)"
+        },
+        {
+          "deva": "श्वा",
+          "gloss": "dog"
+        },
+        {
+          "deva": "४४.१९",
+          "gloss": "44.19"
+        }
+      ]
+    },
+    {
+      "number": "44.20",
+      "translation": "One who steals ghee [becomes] a mongoose.",
+      "words": [
+        {
+          "deva": "घृतं",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "नकुलः",
+          "gloss": "mongoose"
+        },
+        {
+          "deva": "४४.२०",
+          "gloss": "44.20"
+        }
+      ]
+    },
+    {
+      "number": "44.21",
+      "translation": "One who steals meat [becomes] a vulture.",
+      "words": [
+        {
+          "deva": "मांसं",
+          "gloss": "meat"
+        },
+        {
+          "deva": "गृध्रः",
+          "gloss": "vulture"
+        },
+        {
+          "deva": "४४.२१",
+          "gloss": "44.21"
+        }
+      ]
+    },
+    {
+      "number": "44.22",
+      "translation": "One who steals fat [becomes] a madgu bird.",
+      "words": [
+        {
+          "deva": "वसां",
+          "gloss": "fat (marrow)"
+        },
+        {
+          "deva": "मद्गुः",
+          "gloss": "madgu bird"
+        },
+        {
+          "deva": "४४.२२",
+          "gloss": "44.22"
+        }
+      ]
+    },
+    {
+      "number": "44.23",
+      "translation": "One who steals oil [becomes] an oil-drinker.",
+      "words": [
+        {
+          "deva": "तैलं",
+          "gloss": "oil"
+        },
+        {
+          "deva": "तैलपायिकः",
+          "gloss": "oil-drinker (tailapāyika, a bird or insect)"
+        },
+        {
+          "deva": "४४.२३",
+          "gloss": "44.23"
+        }
+      ]
+    },
+    {
+      "number": "44.24",
+      "translation": "One who steals salt [becomes] a cīvivāk bird.",
+      "words": [
+        {
+          "deva": "लवणं",
+          "gloss": "salt"
+        },
+        {
+          "deva": "चीविवाक्",
+          "gloss": "cīvivāk (uncertain bird name)"
+        },
+        {
+          "deva": "४४.२४",
+          "gloss": "44.24"
+        }
+      ]
+    },
+    {
+      "number": "44.25",
+      "translation": "One who steals curds [becomes] a balākā bird.",
+      "words": [
+        {
+          "deva": "दधि",
+          "gloss": "curds"
+        },
+        {
+          "deva": "बलाका",
+          "gloss": "balākā (a crane or heron)"
+        },
+        {
+          "deva": "४४.२५",
+          "gloss": "44.25"
+        }
+      ]
+    },
+    {
+      "number": "44.26",
+      "translation": "Having stolen silk, he becomes a tittiri partridge.",
+      "words": [
+        {
+          "deva": "कौशेयं",
+          "gloss": "silk (kauśeya)"
+        },
+        {
+          "deva": "हृत्वा",
+          "gloss": "having stolen"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "तित्तिरिः",
+          "gloss": "tittiri partridge"
+        },
+        {
+          "deva": "४४.२६",
+          "gloss": "44.26"
+        }
+      ]
+    },
+    {
+      "number": "44.27",
+      "translation": "One who steals linen [becomes] a frog.",
+      "words": [
+        {
+          "deva": "क्षौमं",
+          "gloss": "linen (kṣauma)"
+        },
+        {
+          "deva": "दर्दुरः",
+          "gloss": "frog (dardura)"
+        },
+        {
+          "deva": "४४.२७",
+          "gloss": "44.27"
+        }
+      ]
+    },
+    {
+      "number": "44.28",
+      "translation": "One who steals cotton cloth [becomes] a krauñca bird.",
+      "words": [
+        {
+          "deva": "कार्पासतान्तवं",
+          "gloss": "cotton cloth (kārpāsa-tāntava)"
+        },
+        {
+          "deva": "क्रौञ्चः",
+          "gloss": "krauñca bird"
+        },
+        {
+          "deva": "४४.२८",
+          "gloss": "44.28"
+        }
+      ]
+    },
+    {
+      "number": "44.29",
+      "translation": "One who steals a cow [becomes] a godhā lizard.",
+      "words": [
+        {
+          "deva": "गोधा",
+          "gloss": "godhā lizard (monitor lizard)"
+        },
+        {
+          "deva": "गाम्",
+          "gloss": "cow"
+        },
+        {
+          "deva": "४४.२९",
+          "gloss": "44.29"
+        }
+      ]
+    },
+    {
+      "number": "44.30",
+      "translation": "One who steals jaggery [becomes] a vālguḍa bird.",
+      "words": [
+        {
+          "deva": "वाल्गुदो",
+          "gloss": "vālguḍa bird"
+        },
+        {
+          "deva": "गुडम्",
+          "gloss": "jaggery (guḍa)"
+        },
+        {
+          "deva": "४४.३०",
+          "gloss": "44.30"
+        }
+      ]
+    },
+    {
+      "number": "44.31",
+      "translation": "One who steals fragrances [becomes] a chuñchundari rodent.",
+      "words": [
+        {
+          "deva": "छुछुन्दरिर्",
+          "gloss": "chuñchundari (a musk-rat)"
+        },
+        {
+          "deva": "गन्धान्",
+          "gloss": "fragrances (perfumes)"
+        },
+        {
+          "deva": "४४.३१",
+          "gloss": "44.31"
+        }
+      ]
+    },
+    {
+      "number": "44.32",
+      "translation": "One who steals leafy vegetables [becomes] a peacock.",
+      "words": [
+        {
+          "deva": "पत्रशाकं",
+          "gloss": "leafy vegetables (patraśāka)"
+        },
+        {
+          "deva": "बर्ही",
+          "gloss": "peacock (barhī)"
+        },
+        {
+          "deva": "४४.३२",
+          "gloss": "44.32"
+        }
+      ]
+    },
+    {
+      "number": "44.33",
+      "translation": "One who steals cooked food [becomes] a sedhā animal.",
+      "words": [
+        {
+          "deva": "कृतान्नं",
+          "gloss": "cooked food"
+        },
+        {
+          "deva": "सेधा",
+          "gloss": "sedhā (uncertain animal name)"
+        },
+        {
+          "deva": "४४.३३",
+          "gloss": "44.33"
+        }
+      ]
+    },
+    {
+      "number": "44.34",
+      "translation": "One who steals uncooked food [becomes] a śalyaka porcupine.",
+      "words": [
+        {
+          "deva": "अकृतान्नं",
+          "gloss": "uncooked food"
+        },
+        {
+          "deva": "शल्यकः",
+          "gloss": "śalyaka porcupine"
+        },
+        {
+          "deva": "४४.३४",
+          "gloss": "44.34"
+        }
+      ]
+    },
+    {
+      "number": "44.35",
+      "translation": "One who steals fire [becomes] a baka heron.",
+      "words": [
+        {
+          "deva": "अग्निं",
+          "gloss": "fire"
+        },
+        {
+          "deva": "बकः",
+          "gloss": "baka heron"
+        },
+        {
+          "deva": "४४.३५",
+          "gloss": "44.35"
+        }
+      ]
+    },
+    {
+      "number": "44.36",
+      "translation": "One who steals household utensils [becomes] a gṛhakārī bird.",
+      "words": [
+        {
+          "deva": "गृहकार्य्",
+          "gloss": "gṛhakārī bird (house-maker)"
+        },
+        {
+          "deva": "उपस्करम्",
+          "gloss": "household utensils"
+        },
+        {
+          "deva": "४४.३६",
+          "gloss": "44.36"
+        }
+      ]
+    },
+    {
+      "number": "44.37",
+      "translation": "One who steals red garments [becomes] a jīvajīvaka bird.",
+      "words": [
+        {
+          "deva": "रक्तवासांसि",
+          "gloss": "red garments"
+        },
+        {
+          "deva": "जीवजीवकः",
+          "gloss": "jīvajīvaka bird"
+        },
+        {
+          "deva": "४४.३७",
+          "gloss": "44.37"
+        }
+      ]
+    },
+    {
+      "number": "44.38",
+      "translation": "One who steals an elephant [becomes] a tortoise.",
+      "words": [
+        {
+          "deva": "गजं",
+          "gloss": "elephant"
+        },
+        {
+          "deva": "कूर्मः",
+          "gloss": "tortoise"
+        },
+        {
+          "deva": "४४.३८",
+          "gloss": "44.38"
+        }
+      ]
+    },
+    {
+      "number": "44.39",
+      "translation": "One who steals a horse [becomes] a tiger.",
+      "words": [
+        {
+          "deva": "अश्वं",
+          "gloss": "horse"
+        },
+        {
+          "deva": "व्याघ्रः",
+          "gloss": "tiger"
+        },
+        {
+          "deva": "४४.३९",
+          "gloss": "44.39"
+        }
+      ]
+    },
+    {
+      "number": "44.40",
+      "translation": "One who steals fruit or flowers [becomes] a monkey.",
+      "words": [
+        {
+          "deva": "फलं",
+          "gloss": "fruit"
+        },
+        {
+          "deva": "पुष्पं",
+          "gloss": "flower"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "मर्कटः",
+          "gloss": "monkey"
+        },
+        {
+          "deva": "४४.४०",
+          "gloss": "44.40"
+        }
+      ]
+    },
+    {
+      "number": "44.41",
+      "translation": "One who takes a woman [becomes] a bear.",
+      "words": [
+        {
+          "deva": "ऋक्षः",
+          "gloss": "bear (ṛkṣa)"
+        },
+        {
+          "deva": "स्त्रियम्",
+          "gloss": "woman"
+        },
+        {
+          "deva": "४४.४१",
+          "gloss": "44.41"
+        }
+      ]
+    },
+    {
+      "number": "44.42",
+      "translation": "One who steals a vehicle [becomes] a camel.",
+      "words": [
+        {
+          "deva": "यानम्",
+          "gloss": "vehicle"
+        },
+        {
+          "deva": "उष्ट्रः",
+          "gloss": "camel"
+        },
+        {
+          "deva": "४४.४२",
+          "gloss": "44.42"
+        }
+      ]
+    },
+    {
+      "number": "44.43",
+      "translation": "One who steals cattle [becomes] a vulture.",
+      "words": [
+        {
+          "deva": "पशून्",
+          "gloss": "cattle (animals)"
+        },
+        {
+          "deva": "गृध्रः",
+          "gloss": "vulture"
+        },
+        {
+          "deva": "४४.४३",
+          "gloss": "44.43"
+        }
+      ]
+    },
+    {
+      "number": "44.44",
+      "translation": "Whatever other property a man steals by force, he inevitably goes to animality, and having eaten the offered oblation as well.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "परद्रव्यम्",
+          "gloss": "another's property"
+        },
+        {
+          "deva": "अपहृत्य",
+          "gloss": "having taken away"
+        },
+        {
+          "deva": "बलान्",
+          "gloss": "by force (balāt, sandhi form)"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "a man"
+        },
+        {
+          "deva": "अवश्यम्",
+          "gloss": "inevitably"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "तिर्यक्त्वं",
+          "gloss": "to animality"
+        },
+        {
+          "deva": "जग्ध्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "चैवाहुतं",
+          "gloss": "and indeed the offered (ca eva āhutam)"
+        },
+        {
+          "deva": "हविः",
+          "gloss": "oblation"
+        },
+        {
+          "deva": "४४.४४",
+          "gloss": "44.44"
+        }
+      ]
+    },
+    {
+      "number": "44.45",
+      "translation": "Women too, having stolen by this method, incur the fault; they enter the wifehood of those very creatures.",
+      "words": [
+        {
+          "deva": "स्त्रियो",
+          "gloss": "women"
+        },
+        {
+          "deva": "ऽप्य्",
+          "gloss": "too (api, sandhi form)"
+        },
+        {
+          "deva": "एतेन",
+          "gloss": "by this"
+        },
+        {
+          "deva": "कल्पेन",
+          "gloss": "method (rule)"
+        },
+        {
+          "deva": "हृत्वा",
+          "gloss": "having stolen"
+        },
+        {
+          "deva": "दोषम्",
+          "gloss": "fault"
+        },
+        {
+          "deva": "अवाप्नुयुः",
+          "gloss": "they would incur (obtain)"
+        },
+        {
+          "deva": "एतेषाम्",
+          "gloss": "of these"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very"
+        },
+        {
+          "deva": "जन्तूनां",
+          "gloss": "creatures"
+        },
+        {
+          "deva": "भार्यात्वम्",
+          "gloss": "wifehood"
+        },
+        {
+          "deva": "उपयान्ति",
+          "gloss": "they enter (go to)"
+        },
+        {
+          "deva": "ताः",
+          "gloss": "they (feminine)"
+        },
+        {
+          "deva": "४४.४५",
+          "gloss": "44.45"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "44.24",
+      "reading": "चीविवाक्",
+      "note": "Obscure bird name; the printed form differs from the more usual cīrīvāka and is glossed provisionally as a bird."
+    },
+    {
+      "unit": "44.30",
+      "reading": "वाल्गुदो",
+      "note": "Obscure bird name (vālguḍa), glossed provisionally; the parallel Manu text reads vāgguda."
+    },
+    {
+      "unit": "44.33",
+      "reading": "सेधा",
+      "note": "Uncertain animal name (sedhā); the parallel Manu text has śvāvit. Glossed provisionally as an animal."
+    }
+  ]
+}

@@ -1,0 +1,2391 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 20",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_20.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-020.txt",
+    "sha256": "e30feb46bb57d8efb3ea459d83618d525d69169d350e2d5a5c6ff0797261fbf3",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 20; direct mūla p/lg elements with IDs ViS_20.1–ViS_20.53 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "20.1",
+      "translation": "That which is the northern progress is the day of the gods.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "which"
+        },
+        {
+          "deva": "उत्तरायणं",
+          "gloss": "northern progress (uttarāyaṇa)"
+        },
+        {
+          "deva": "तद्",
+          "gloss": "that"
+        },
+        {
+          "deva": "अहर्",
+          "gloss": "day"
+        },
+        {
+          "deva": "देवानाम्",
+          "gloss": "of the gods"
+        },
+        {
+          "deva": "२०.१",
+          "gloss": "20.1"
+        }
+      ]
+    },
+    {
+      "number": "20.2",
+      "translation": "The southern progress is night.",
+      "words": [
+        {
+          "deva": "दक्षिणायनं",
+          "gloss": "southern progress (dakṣiṇāyana)"
+        },
+        {
+          "deva": "रात्रिः",
+          "gloss": "night"
+        },
+        {
+          "deva": "२०.२",
+          "gloss": "20.2"
+        }
+      ]
+    },
+    {
+      "number": "20.3",
+      "translation": "The year is a day-and-night.",
+      "words": [
+        {
+          "deva": "संवत्सरो",
+          "gloss": "year (saṃvatsara)"
+        },
+        {
+          "deva": "ऽहोरात्रः",
+          "gloss": "is a day-and-night (ahorātra)"
+        },
+        {
+          "deva": "२०.३",
+          "gloss": "20.3"
+        }
+      ]
+    },
+    {
+      "number": "20.4",
+      "translation": "That [year has] months of thirty [days].",
+      "words": [
+        {
+          "deva": "तत्त्रिंशता",
+          "gloss": "that [year] by thirty [days] (elliptical; uncertain)"
+        },
+        {
+          "deva": "मासाः",
+          "gloss": "months"
+        },
+        {
+          "deva": "२०.४",
+          "gloss": "20.4"
+        }
+      ]
+    },
+    {
+      "number": "20.5",
+      "translation": "Twelve months [make] a year.",
+      "words": [
+        {
+          "deva": "मासा",
+          "gloss": "months"
+        },
+        {
+          "deva": "द्वादश",
+          "gloss": "twelve"
+        },
+        {
+          "deva": "वर्षम्",
+          "gloss": "year"
+        },
+        {
+          "deva": "२०.५",
+          "gloss": "20.5"
+        }
+      ]
+    },
+    {
+      "number": "20.6",
+      "translation": "Twelve hundred divine years [are] the Kali age.",
+      "words": [
+        {
+          "deva": "द्वादश",
+          "gloss": "twelve"
+        },
+        {
+          "deva": "वर्षशतानि",
+          "gloss": "hundreds of years"
+        },
+        {
+          "deva": "दिव्यानि",
+          "gloss": "divine"
+        },
+        {
+          "deva": "कलियुगम्",
+          "gloss": "the Kali age (kaliyuga)"
+        },
+        {
+          "deva": "२०.६",
+          "gloss": "20.6"
+        }
+      ]
+    },
+    {
+      "number": "20.7",
+      "translation": "Twofold [is] the Dvāpara [age].",
+      "words": [
+        {
+          "deva": "द्विगुणानि",
+          "gloss": "twofold / doubled"
+        },
+        {
+          "deva": "द्वापरम्",
+          "gloss": "the Dvāpara [age]"
+        },
+        {
+          "deva": "२०.७",
+          "gloss": "20.7"
+        }
+      ]
+    },
+    {
+      "number": "20.8",
+      "translation": "Threefold [is] the Tretā [age].",
+      "words": [
+        {
+          "deva": "त्रिगुणानि",
+          "gloss": "threefold / tripled"
+        },
+        {
+          "deva": "त्रेता",
+          "gloss": "the Tretā [age]"
+        },
+        {
+          "deva": "२०.८",
+          "gloss": "20.8"
+        }
+      ]
+    },
+    {
+      "number": "20.9",
+      "translation": "Fourfold [is] the Kṛta age.",
+      "words": [
+        {
+          "deva": "चतुर्गुणानि",
+          "gloss": "fourfold / quadrupled"
+        },
+        {
+          "deva": "कृतयुगम्",
+          "gloss": "the Kṛta age (kṛtayuga)"
+        },
+        {
+          "deva": "२०.९",
+          "gloss": "20.9"
+        }
+      ]
+    },
+    {
+      "number": "20.10",
+      "translation": "Twelve thousand divine years [are] a four-yuga cycle.",
+      "words": [
+        {
+          "deva": "द्वादशवर्षसहस्राणि",
+          "gloss": "twelve thousand years"
+        },
+        {
+          "deva": "दिव्यानि",
+          "gloss": "divine"
+        },
+        {
+          "deva": "चतुर्युगम्",
+          "gloss": "four-yuga cycle (catur-yuga)"
+        },
+        {
+          "deva": "२०.१०",
+          "gloss": "20.10"
+        }
+      ]
+    },
+    {
+      "number": "20.11",
+      "translation": "Seventy-one four-yuga cycles [make] a Manvantara.",
+      "words": [
+        {
+          "deva": "चतुर्युगाणाम्",
+          "gloss": "of four-yuga cycles"
+        },
+        {
+          "deva": "एकसप्ततिर्",
+          "gloss": "seventy-one"
+        },
+        {
+          "deva": "मन्वन्तरम्",
+          "gloss": "a Manvantara"
+        },
+        {
+          "deva": "२०.११",
+          "gloss": "20.11"
+        }
+      ]
+    },
+    {
+      "number": "20.12",
+      "translation": "And a thousand four-yuga cycles [make] a kalpa.",
+      "words": [
+        {
+          "deva": "चतुर्युगसहस्रम्",
+          "gloss": "a thousand four-yuga cycles"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कल्पः",
+          "gloss": "a kalpa"
+        },
+        {
+          "deva": "२०.१२",
+          "gloss": "20.12"
+        }
+      ]
+    },
+    {
+      "number": "20.13",
+      "translation": "And that is the day of the Grandfather.",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पितामहस्याहः",
+          "gloss": "of the Grandfather (Pitāmaha, Brahmā)"
+        },
+        {
+          "deva": "२०.१३",
+          "gloss": "20.13"
+        }
+      ]
+    },
+    {
+      "number": "20.14",
+      "translation": "And his night is of that measure.",
+      "words": [
+        {
+          "deva": "तावती",
+          "gloss": "of that measure / so great"
+        },
+        {
+          "deva": "चास्य",
+          "gloss": "and his (ca + asya)"
+        },
+        {
+          "deva": "रात्रिः",
+          "gloss": "night"
+        },
+        {
+          "deva": "२०.१४",
+          "gloss": "20.14"
+        }
+      ]
+    },
+    {
+      "number": "20.15",
+      "translation": "By such a day-and-night, by the reckoning of months and years, the lifespan of Brahmā himself is a hundred years.",
+      "words": [
+        {
+          "deva": "एवंविधेनाहोरात्रेण",
+          "gloss": "by such a day-and-night (evaṃvidhena ahorātreṇa)"
+        },
+        {
+          "deva": "मासवर्षगणनया",
+          "gloss": "by the reckoning of months and years"
+        },
+        {
+          "deva": "सर्वस्यैव",
+          "gloss": "of the whole / of himself indeed (sarvasya + eva)"
+        },
+        {
+          "deva": "ब्रह्मणो",
+          "gloss": "of Brahmā"
+        },
+        {
+          "deva": "वर्षशतम्",
+          "gloss": "a hundred years"
+        },
+        {
+          "deva": "आयुः",
+          "gloss": "lifespan"
+        },
+        {
+          "deva": "२०.१५",
+          "gloss": "20.15"
+        }
+      ]
+    },
+    {
+      "number": "20.16",
+      "translation": "And the day of Puruṣa is delimited by the lifespan of Brahmā.",
+      "words": [
+        {
+          "deva": "ब्रह्मायुषा",
+          "gloss": "by the lifespan of Brahmā"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "परिच्छिन्नः",
+          "gloss": "delimited / bounded"
+        },
+        {
+          "deva": "पौरुषो",
+          "gloss": "of Puruṣa (pauruṣa)"
+        },
+        {
+          "deva": "दिवसः",
+          "gloss": "day"
+        },
+        {
+          "deva": "२०.१६",
+          "gloss": "20.16"
+        }
+      ]
+    },
+    {
+      "number": "20.17",
+      "translation": "At its end is the Mahākalpa.",
+      "words": [
+        {
+          "deva": "तस्यान्ते",
+          "gloss": "at its end (tasya + ante)"
+        },
+        {
+          "deva": "महाकल्पः",
+          "gloss": "the Mahākalpa (great kalpa)"
+        },
+        {
+          "deva": "२०.१७",
+          "gloss": "20.17"
+        }
+      ]
+    },
+    {
+      "number": "20.18",
+      "translation": "His night is of that very measure.",
+      "words": [
+        {
+          "deva": "तावत्य्",
+          "gloss": "of that measure (tāvatī, sandhi form)"
+        },
+        {
+          "deva": "एवास्य",
+          "gloss": "indeed his (eva + asya)"
+        },
+        {
+          "deva": "निशा",
+          "gloss": "night"
+        },
+        {
+          "deva": "२०.१८",
+          "gloss": "20.18"
+        }
+      ]
+    },
+    {
+      "number": "20.19",
+      "translation": "Of the Puruṣa day-and-nights that have passed there is no count at all.",
+      "words": [
+        {
+          "deva": "पौरूषेयाणाम्",
+          "gloss": "of Puruṣa (printed पौरूषेयाणाम् with long ū; uncertain)"
+        },
+        {
+          "deva": "अहोरात्राणाम्",
+          "gloss": "of day-and-nights"
+        },
+        {
+          "deva": "अतीतानां",
+          "gloss": "of those that have passed"
+        },
+        {
+          "deva": "संख्यैव",
+          "gloss": "number indeed (saṃkhyā + eva)"
+        },
+        {
+          "deva": "नास्ति",
+          "gloss": "there is not (na + asti)"
+        },
+        {
+          "deva": "२०.१९",
+          "gloss": "20.19"
+        }
+      ]
+    },
+    {
+      "number": "20.20",
+      "translation": "Nor of those that will be.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भविष्याणाम्",
+          "gloss": "of future [ones]"
+        },
+        {
+          "deva": "२०.२०",
+          "gloss": "20.20"
+        }
+      ]
+    },
+    {
+      "number": "20.21",
+      "translation": "Because of the beginninglessness and endlessness of time.",
+      "words": [
+        {
+          "deva": "अनाद्यन्तत्वात्",
+          "gloss": "because of having no beginning or end"
+        },
+        {
+          "deva": "कालस्य",
+          "gloss": "of time"
+        },
+        {
+          "deva": "२०.२१",
+          "gloss": "20.21"
+        }
+      ]
+    },
+    {
+      "number": "20.22",
+      "translation": "Thus in this supportless, ever-moving time I see no such being whose standing would be permanent.",
+      "words": [
+        {
+          "deva": "एवम्",
+          "gloss": "thus"
+        },
+        {
+          "deva": "अस्मिन्",
+          "gloss": "in this"
+        },
+        {
+          "deva": "निरालम्बे",
+          "gloss": "supportless / without support"
+        },
+        {
+          "deva": "काले",
+          "gloss": "time"
+        },
+        {
+          "deva": "सततयायिनि",
+          "gloss": "ever-moving / constantly proceeding"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तद्भूतं",
+          "gloss": "such a being / that which has become"
+        },
+        {
+          "deva": "प्रपश्यामि",
+          "gloss": "I see / perceive"
+        },
+        {
+          "deva": "स्थितिर्",
+          "gloss": "standing / stability"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose / of which"
+        },
+        {
+          "deva": "भवेद्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "ध्रुवा",
+          "gloss": "permanent / fixed"
+        },
+        {
+          "deva": "२०.२२",
+          "gloss": "20.22"
+        }
+      ]
+    },
+    {
+      "number": "20.23",
+      "translation": "The sands of the Ganges and the streams when Vāsava rains can be counted in the world; the Pitāmahas that have passed away cannot.",
+      "words": [
+        {
+          "deva": "गङ्गायाः",
+          "gloss": "of the Ganges"
+        },
+        {
+          "deva": "सिकता",
+          "gloss": "sands / grains of sand"
+        },
+        {
+          "deva": "धारास्",
+          "gloss": "streams"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and likewise / thus"
+        },
+        {
+          "deva": "वर्षति",
+          "gloss": "when raining (loc. of varṣant)"
+        },
+        {
+          "deva": "वासवे",
+          "gloss": "when Vāsava (Indra) [rains] (loc.)"
+        },
+        {
+          "deva": "शक्या",
+          "gloss": "countable / able [to be counted]"
+        },
+        {
+          "deva": "गणयितुं",
+          "gloss": "to count"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "व्यतीताः",
+          "gloss": "those that have passed away"
+        },
+        {
+          "deva": "पितामहाः",
+          "gloss": "Pitāmahas (Brahmās)"
+        },
+        {
+          "deva": "२०.२३",
+          "gloss": "20.23"
+        }
+      ]
+    },
+    {
+      "number": "20.24",
+      "translation": "Fourteen lords of the gods perish in every kalpa, and the Manus, the chiefs of all worlds, fourteen [of them].",
+      "words": [
+        {
+          "deva": "चतुर्दश",
+          "gloss": "fourteen"
+        },
+        {
+          "deva": "विनश्यन्ति",
+          "gloss": "perish"
+        },
+        {
+          "deva": "कल्पे",
+          "gloss": "in each kalpa"
+        },
+        {
+          "deva": "कल्पे",
+          "gloss": "in each kalpa"
+        },
+        {
+          "deva": "सुरेश्वराः",
+          "gloss": "lords of the gods (Indras)"
+        },
+        {
+          "deva": "सर्वलोकप्रधानाश्",
+          "gloss": "chiefs of all worlds"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मनवश्",
+          "gloss": "the Manus"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "चतुर्दश",
+          "gloss": "fourteen"
+        },
+        {
+          "deva": "२०.२४",
+          "gloss": "20.24"
+        }
+      ]
+    },
+    {
+      "number": "20.25",
+      "translation": "Many thousands of Indras and myriads of Daitya lords have perished here through time; then what of mortals?",
+      "words": [
+        {
+          "deva": "बहूनीन्द्रसहस्राणि",
+          "gloss": "many thousands of Indras (bahūni + indrasahasrāṇi)"
+        },
+        {
+          "deva": "दैत्येन्द्रनियुतानि",
+          "gloss": "myriads of Daitya lords"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विनष्तानीह",
+          "gloss": "have perished here (printed विनष्तानि for विनष्टानि; uncertain)"
+        },
+        {
+          "deva": "कालेन",
+          "gloss": "by time"
+        },
+        {
+          "deva": "मनुजेष्व्",
+          "gloss": "among mortals"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "का",
+          "gloss": "what"
+        },
+        {
+          "deva": "कथा",
+          "gloss": "talk / question"
+        },
+        {
+          "deva": "२०.२५",
+          "gloss": "20.25"
+        }
+      ]
+    },
+    {
+      "number": "20.26",
+      "translation": "And many royal sages, endowed with all virtues, and gods and Brahman-sages as well, have gone to destruction through time.",
+      "words": [
+        {
+          "deva": "राजर्षयश्",
+          "gloss": "royal sages (rājarṣis)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बहवः",
+          "gloss": "many"
+        },
+        {
+          "deva": "सर्वैः",
+          "gloss": "with all"
+        },
+        {
+          "deva": "समुदिता",
+          "gloss": "endowed / furnished"
+        },
+        {
+          "deva": "गुणैः",
+          "gloss": "qualities / virtues"
+        },
+        {
+          "deva": "देवा",
+          "gloss": "gods"
+        },
+        {
+          "deva": "ब्रह्मर्षयश्",
+          "gloss": "Brahman-sages (brahmarṣis)"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed / and also"
+        },
+        {
+          "deva": "कालेन",
+          "gloss": "by time"
+        },
+        {
+          "deva": "निधनं",
+          "gloss": "destruction / death"
+        },
+        {
+          "deva": "गताः",
+          "gloss": "gone (to)"
+        },
+        {
+          "deva": "२०.२६",
+          "gloss": "20.26"
+        }
+      ]
+    },
+    {
+      "number": "20.27",
+      "translation": "Those who are capable in this world of [effecting] creation and dissolution are also led by time; for time is hard to overcome.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "समर्था",
+          "gloss": "capable / able"
+        },
+        {
+          "deva": "जगत्य्",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "अस्मिन्",
+          "gloss": "this"
+        },
+        {
+          "deva": "सृष्टिसंहारकारणे",
+          "gloss": "in the cause of creation and dissolution"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also / even"
+        },
+        {
+          "deva": "कालेन",
+          "gloss": "by time"
+        },
+        {
+          "deva": "नीयन्ते",
+          "gloss": "are led"
+        },
+        {
+          "deva": "कालो",
+          "gloss": "time"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "दुरतिक्रमः",
+          "gloss": "hard to overcome / irresistible"
+        },
+        {
+          "deva": "२०.२७",
+          "gloss": "20.27"
+        }
+      ]
+    },
+    {
+      "number": "20.28",
+      "translation": "Every creature, assailed by time and subject to the bonds of karma, is led to the other world; what lamentation is there in that?",
+      "words": [
+        {
+          "deva": "आक्रम्य",
+          "gloss": "having assailed / overpowered"
+        },
+        {
+          "deva": "सर्वः",
+          "gloss": "every"
+        },
+        {
+          "deva": "कालेन",
+          "gloss": "by time"
+        },
+        {
+          "deva": "परलोकं",
+          "gloss": "to the other world"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नीयते",
+          "gloss": "is led"
+        },
+        {
+          "deva": "कर्मपाशवशो",
+          "gloss": "subject to the power of the bonds of karma"
+        },
+        {
+          "deva": "जन्तुस्",
+          "gloss": "creature"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there / in that"
+        },
+        {
+          "deva": "का",
+          "gloss": "what"
+        },
+        {
+          "deva": "परिदेवना",
+          "gloss": "lamentation"
+        },
+        {
+          "deva": "२०.२८",
+          "gloss": "20.28"
+        }
+      ]
+    },
+    {
+      "number": "20.29",
+      "translation": "For of one born, death is certain; and of one dead, birth is certain. In this unavoidable matter there is no help in the world.",
+      "words": [
+        {
+          "deva": "जातस्य",
+          "gloss": "of one born"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "ध्रुवो",
+          "gloss": "certain / fixed"
+        },
+        {
+          "deva": "मृत्युर्",
+          "gloss": "death"
+        },
+        {
+          "deva": "ध्रुवं",
+          "gloss": "certain"
+        },
+        {
+          "deva": "जन्म",
+          "gloss": "birth"
+        },
+        {
+          "deva": "मृतस्य",
+          "gloss": "of one dead"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अर्थे",
+          "gloss": "in the matter"
+        },
+        {
+          "deva": "दुष्परिहार्ये",
+          "gloss": "hard to avoid / unavoidable"
+        },
+        {
+          "deva": "ऽस्मिन्",
+          "gloss": "this"
+        },
+        {
+          "deva": "नास्ति",
+          "gloss": "there is not"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "सहायता",
+          "gloss": "help / companionship"
+        },
+        {
+          "deva": "२०.२९",
+          "gloss": "20.29"
+        }
+      ]
+    },
+    {
+      "number": "20.30",
+      "translation": "Since grieving people here do not help the dead, therefore one should not weep; the rite should be performed according to one's ability.",
+      "words": [
+        {
+          "deva": "शोचन्तो",
+          "gloss": "those who grieve"
+        },
+        {
+          "deva": "नोपकुर्वन्ति",
+          "gloss": "do not help / benefit"
+        },
+        {
+          "deva": "मृतस्येह",
+          "gloss": "of the dead here (mṛtasya + iha)"
+        },
+        {
+          "deva": "जना",
+          "gloss": "people"
+        },
+        {
+          "deva": "यतः",
+          "gloss": "since / because"
+        },
+        {
+          "deva": "अतो",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "रोदितव्यं",
+          "gloss": "one should weep"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed / for"
+        },
+        {
+          "deva": "क्रिया",
+          "gloss": "rite / action"
+        },
+        {
+          "deva": "कार्या",
+          "gloss": "is to be performed"
+        },
+        {
+          "deva": "स्वशक्तितः",
+          "gloss": "according to one's ability"
+        },
+        {
+          "deva": "२०.३०",
+          "gloss": "20.30"
+        }
+      ]
+    },
+    {
+      "number": "20.31",
+      "translation": "When his good and evil deeds both go with him as companions, what have relatives to do—grieving, or not?",
+      "words": [
+        {
+          "deva": "सुकृतं",
+          "gloss": "good deed (sukṛta)"
+        },
+        {
+          "deva": "दुष्कृतं",
+          "gloss": "evil deed (duṣkṛta)"
+        },
+        {
+          "deva": "चोभौ",
+          "gloss": "and both (ca + ubhau)"
+        },
+        {
+          "deva": "सहायौ",
+          "gloss": "companions / helpers"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whom / whose"
+        },
+        {
+          "deva": "गच्छतः",
+          "gloss": "go (dual)"
+        },
+        {
+          "deva": "बान्धवैस्",
+          "gloss": "by relatives"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "किं",
+          "gloss": "what"
+        },
+        {
+          "deva": "कार्यं",
+          "gloss": "to be done / what use"
+        },
+        {
+          "deva": "शोचद्भिर्",
+          "gloss": "by those who grieve"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "or / then"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "२०.३१",
+          "gloss": "20.31"
+        }
+      ]
+    },
+    {
+      "number": "20.32",
+      "translation": "But during the relatives' impurity, the departed spirit finds no place; therefore it goes to those very relatives who offer the rice ball and water.",
+      "words": [
+        {
+          "deva": "बान्धवानाम्",
+          "gloss": "of the relatives"
+        },
+        {
+          "deva": "अशौचे",
+          "gloss": "in the impurity / during mourning impurity"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "स्थितिं",
+          "gloss": "standing / place / abode"
+        },
+        {
+          "deva": "प्रेतो",
+          "gloss": "the departed spirit (preta)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विन्दति",
+          "gloss": "finds / obtains"
+        },
+        {
+          "deva": "अतस्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but / indeed (tu)"
+        },
+        {
+          "deva": "अभ्येति",
+          "gloss": "approaches / goes to"
+        },
+        {
+          "deva": "तान्",
+          "gloss": "those"
+        },
+        {
+          "deva": "एव",
+          "gloss": "very / indeed"
+        },
+        {
+          "deva": "पिण्डतोयप्रदायिनः",
+          "gloss": "who offer the rice ball and water (piṇḍa and toya)"
+        },
+        {
+          "deva": "२०.३२",
+          "gloss": "20.32"
+        }
+      ]
+    },
+    {
+      "number": "20.33",
+      "translation": "Before the sapindīkaraṇa, one who has died becomes a preta; give food together with a water-pot to one gone to the preta world.",
+      "words": [
+        {
+          "deva": "अर्वाक्",
+          "gloss": "before / prior to"
+        },
+        {
+          "deva": "सपिण्दीकरणात्",
+          "gloss": "the sapindīkaraṇa (printed ण्द for ण्ड; uncertain)"
+        },
+        {
+          "deva": "प्रेतो",
+          "gloss": "a preta (departed spirit)"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "मृतः",
+          "gloss": "having died / dead"
+        },
+        {
+          "deva": "प्रेतलोकगतस्यान्नं",
+          "gloss": "food for one gone to the preta world (pretalokagatasya + annam)"
+        },
+        {
+          "deva": "सोदकुम्भं",
+          "gloss": "with a water-pot (sa + udakumbha)"
+        },
+        {
+          "deva": "प्रयच्छत",
+          "gloss": "give / offer"
+        },
+        {
+          "deva": "२०.३३",
+          "gloss": "20.33"
+        }
+      ]
+    },
+    {
+      "number": "20.34",
+      "translation": "And one gone to the world of the fathers partakes of food at the śrāddha, equal to his own svadhā; therefore give śrāddha to this one gone to the world of the fathers.",
+      "words": [
+        {
+          "deva": "पितृलोकगतश्",
+          "gloss": "one gone to the world of the fathers (pitṛloka)"
+        },
+        {
+          "deva": "चान्नं",
+          "gloss": "and food (ca + annam)"
+        },
+        {
+          "deva": "श्राद्धे",
+          "gloss": "at the śrāddha"
+        },
+        {
+          "deva": "भुङ्क्ते",
+          "gloss": "eats / partakes"
+        },
+        {
+          "deva": "स्वधासमम्",
+          "gloss": "equal to his own svadhā"
+        },
+        {
+          "deva": "पितृलोकगतस्यास्य",
+          "gloss": "to this one gone to the pitṛ world"
+        },
+        {
+          "deva": "तस्माच्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "छ्राद्धं",
+          "gloss": "śrāddha (sandhi form of śrāddham)"
+        },
+        {
+          "deva": "प्रयच्छत",
+          "gloss": "give / offer"
+        },
+        {
+          "deva": "२०.३४",
+          "gloss": "20.34"
+        }
+      ]
+    },
+    {
+      "number": "20.35",
+      "translation": "In godhood, in the place of torments, in the animal womb, and likewise in the human state, so he receives the śrāddha given by his own relatives.",
+      "words": [
+        {
+          "deva": "देवत्वे",
+          "gloss": "in godhood / divine state"
+        },
+        {
+          "deva": "यातनास्थाने",
+          "gloss": "in the place of torments (hell)"
+        },
+        {
+          "deva": "तिर्यग्योनौ",
+          "gloss": "in the animal womb / animal realm"
+        },
+        {
+          "deva": "तथैव",
+          "gloss": "and likewise / just so"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मानुष्ये",
+          "gloss": "in the human [state]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथाप्नोति",
+          "gloss": "so he receives / attains (tathā + āpnoti)"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "दत्तं",
+          "gloss": "given"
+        },
+        {
+          "deva": "स्वबान्धवैः",
+          "gloss": "by his own relatives"
+        },
+        {
+          "deva": "२०.३५",
+          "gloss": "20.35"
+        }
+      ]
+    },
+    {
+      "number": "20.36",
+      "translation": "When the śrāddha is performed, there is assuredly nourishment for the preta and for the performer of the śrāddha; therefore the śrāddha should always be performed, abandoning useless grief.",
+      "words": [
+        {
+          "deva": "प्रेतस्य",
+          "gloss": "of the preta"
+        },
+        {
+          "deva": "श्राद्धकर्तुश्",
+          "gloss": "of the performer of the śrāddha"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुष्टिः",
+          "gloss": "nourishment / prosperity"
+        },
+        {
+          "deva": "श्राद्धे",
+          "gloss": "when the śrāddha"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "has been performed"
+        },
+        {
+          "deva": "ध्रुवम्",
+          "gloss": "certainly / assuredly"
+        },
+        {
+          "deva": "तस्माच्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "छ्राद्धं",
+          "gloss": "śrāddha (sandhi form)"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "कार्यं",
+          "gloss": "to be performed"
+        },
+        {
+          "deva": "शोकं",
+          "gloss": "grief"
+        },
+        {
+          "deva": "त्यक्त्वा",
+          "gloss": "having abandoned"
+        },
+        {
+          "deva": "निरर्थकम्",
+          "gloss": "unprofitable / pointless"
+        },
+        {
+          "deva": "२०.३६",
+          "gloss": "20.36"
+        }
+      ]
+    },
+    {
+      "number": "20.37",
+      "translation": "This much alone is always to be done by the relatives of the preta; a grieving man does not benefit the preta or his own self.",
+      "words": [
+        {
+          "deva": "एतावद्",
+          "gloss": "this much"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone / just"
+        },
+        {
+          "deva": "कर्तव्यं",
+          "gloss": "to be done"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "प्रेतस्य",
+          "gloss": "of the preta"
+        },
+        {
+          "deva": "बन्धुभिः",
+          "gloss": "by relatives"
+        },
+        {
+          "deva": "नोपकुर्यान्",
+          "gloss": "would not benefit / help (na + upakuryāt)"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "a man"
+        },
+        {
+          "deva": "शोचन्",
+          "gloss": "grieving"
+        },
+        {
+          "deva": "प्रेतस्यात्मन",
+          "gloss": "of the preta, of his own self (pretasya + ātmanaḥ)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed / very"
+        },
+        {
+          "deva": "च",
+          "gloss": "and / also"
+        },
+        {
+          "deva": "२०.३७",
+          "gloss": "20.37"
+        }
+      ]
+    },
+    {
+      "number": "20.38",
+      "translation": "Seeing the world without a protector and your relatives dying, O men, always choose dharma alone as your help.",
+      "words": [
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen"
+        },
+        {
+          "deva": "लोकम्",
+          "gloss": "the world"
+        },
+        {
+          "deva": "अनाक्रन्दं",
+          "gloss": "without a protector / helpless (anākranda)"
+        },
+        {
+          "deva": "म्रियमाणांश्",
+          "gloss": "dying"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बान्धवान्",
+          "gloss": "relatives"
+        },
+        {
+          "deva": "धर्मम्",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "alone / one"
+        },
+        {
+          "deva": "सहायार्थं",
+          "gloss": "as help / for companionship (sahāya-artha)"
+        },
+        {
+          "deva": "वरयध्वं",
+          "gloss": "choose / elect"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "नराः",
+          "gloss": "O men"
+        },
+        {
+          "deva": "२०.३८",
+          "gloss": "20.38"
+        }
+      ]
+    },
+    {
+      "number": "20.39",
+      "translation": "Even a dead relative cannot follow a dead man; for, except a wife, the path of Yama is barred to everyone.",
+      "words": [
+        {
+          "deva": "मृतो",
+          "gloss": "dead"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even / also"
+        },
+        {
+          "deva": "बान्धवः",
+          "gloss": "a relative"
+        },
+        {
+          "deva": "शक्तो",
+          "gloss": "able"
+        },
+        {
+          "deva": "नानुगन्तुं",
+          "gloss": "not to follow (na + anugantum)"
+        },
+        {
+          "deva": "नरं",
+          "gloss": "a man"
+        },
+        {
+          "deva": "मृतम्",
+          "gloss": "dead"
+        },
+        {
+          "deva": "जायावर्जं",
+          "gloss": "except a wife (jāyā-varjam)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "सर्वस्य",
+          "gloss": "for everyone"
+        },
+        {
+          "deva": "याम्यः",
+          "gloss": "of Yama / belonging to Yama"
+        },
+        {
+          "deva": "पन्था",
+          "gloss": "path"
+        },
+        {
+          "deva": "विरुध्यते",
+          "gloss": "is obstructed / barred"
+        },
+        {
+          "deva": "२०.३९",
+          "gloss": "20.39"
+        }
+      ]
+    },
+    {
+      "number": "20.40",
+      "translation": "Dharma alone follows him as he goes wherever; surely, in this insubstantial human world, practice dharma without delay.",
+      "words": [
+        {
+          "deva": "धर्म",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "एको",
+          "gloss": "alone"
+        },
+        {
+          "deva": "ऽनुयात्य्",
+          "gloss": "follows (anuyāti)"
+        },
+        {
+          "deva": "एनं",
+          "gloss": "him"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "क्वचन",
+          "gloss": "ever / anywhere"
+        },
+        {
+          "deva": "गामिनम्",
+          "gloss": "going"
+        },
+        {
+          "deva": "नन्व्",
+          "gloss": "surely / indeed (nanu)"
+        },
+        {
+          "deva": "असारे",
+          "gloss": "in the insubstantial / worthless"
+        },
+        {
+          "deva": "नृलोके",
+          "gloss": "human world"
+        },
+        {
+          "deva": "ऽस्मिन्",
+          "gloss": "this"
+        },
+        {
+          "deva": "धर्मं",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "कुरुत",
+          "gloss": "practice / do"
+        },
+        {
+          "deva": "मा",
+          "gloss": "not"
+        },
+        {
+          "deva": "चिरम्",
+          "gloss": "long / delay"
+        },
+        {
+          "deva": "२०.४०",
+          "gloss": "20.40"
+        }
+      ]
+    },
+    {
+      "number": "20.41",
+      "translation": "One should do today what is to be done tomorrow, and in the forenoon what is to be done in the afternoon; for death does not wait whether one's work is done or not done.",
+      "words": [
+        {
+          "deva": "श्वः",
+          "gloss": "tomorrow"
+        },
+        {
+          "deva": "कार्यम्",
+          "gloss": "what is to be done"
+        },
+        {
+          "deva": "अद्य",
+          "gloss": "today"
+        },
+        {
+          "deva": "कुर्वीत",
+          "gloss": "one should do"
+        },
+        {
+          "deva": "पूर्वाह्णे",
+          "gloss": "in the forenoon"
+        },
+        {
+          "deva": "चापराह्णिकम्",
+          "gloss": "and what is to be done in the afternoon (ca + āparāhṇikam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "प्रतीक्षते",
+          "gloss": "waits for"
+        },
+        {
+          "deva": "मृत्युः",
+          "gloss": "death"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "done"
+        },
+        {
+          "deva": "वास्य",
+          "gloss": "or his (vā + asya)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वाकृतम्",
+          "gloss": "or not done (vā + akṛtam)"
+        },
+        {
+          "deva": "२०.४१",
+          "gloss": "20.41"
+        }
+      ]
+    },
+    {
+      "number": "20.42",
+      "translation": "Death, coming upon one attached to fields, shops, and houses, with his mind gone elsewhere, takes him away like a she-wolf [seizing] a ram.",
+      "words": [
+        {
+          "deva": "क्षेत्रापणगृहासक्तम्",
+          "gloss": "attached to fields, shops, and houses (kṣetra-āpaṇa-gṛha-āsaktam)"
+        },
+        {
+          "deva": "अन्यत्र",
+          "gloss": "elsewhere"
+        },
+        {
+          "deva": "गतमानसम्",
+          "gloss": "whose mind has gone (elsewhere)"
+        },
+        {
+          "deva": "वृकीवोरणम्",
+          "gloss": "like a she-wolf [seizing] a ram (vṛkī iva uraṇam)"
+        },
+        {
+          "deva": "आसाद्य",
+          "gloss": "having approached / come upon"
+        },
+        {
+          "deva": "मृत्युर्",
+          "gloss": "death"
+        },
+        {
+          "deva": "आदाय",
+          "gloss": "having taken / taking"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "goes [away] / carries off"
+        },
+        {
+          "deva": "२०.४२",
+          "gloss": "20.42"
+        }
+      ]
+    },
+    {
+      "number": "20.43",
+      "translation": "Time has no one dear to it, nor does it have anyone hateful; when the lifespan karma is exhausted, it forcibly carries off the person.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not / no"
+        },
+        {
+          "deva": "कालस्य",
+          "gloss": "of time"
+        },
+        {
+          "deva": "प्रियः",
+          "gloss": "dear one"
+        },
+        {
+          "deva": "कश्चिद्",
+          "gloss": "anyone"
+        },
+        {
+          "deva": "द्वेष्यश्",
+          "gloss": "hateful / disliked"
+        },
+        {
+          "deva": "चास्य",
+          "gloss": "and of it (ca + asya)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists / is found"
+        },
+        {
+          "deva": "आयुष्ये",
+          "gloss": "relating to lifespan (āyuṣya)"
+        },
+        {
+          "deva": "कर्मणि",
+          "gloss": "when the karman"
+        },
+        {
+          "deva": "क्षीणे",
+          "gloss": "has been exhausted / diminished"
+        },
+        {
+          "deva": "प्रसह्य",
+          "gloss": "forcibly / by force"
+        },
+        {
+          "deva": "हरते",
+          "gloss": "carries off / seizes"
+        },
+        {
+          "deva": "जनम्",
+          "gloss": "a person"
+        },
+        {
+          "deva": "२०.४३",
+          "gloss": "20.43"
+        }
+      ]
+    },
+    {
+      "number": "20.44",
+      "translation": "One whose time has not come does not die, even pierced by hundreds of arrows; one whose time has come does not live, even touched by the tip of a kuśa blade.",
+      "words": [
+        {
+          "deva": "नाप्राप्तकालो",
+          "gloss": "one whose time has not come (na + aprāptakālaḥ)"
+        },
+        {
+          "deva": "म्रियते",
+          "gloss": "dies"
+        },
+        {
+          "deva": "विद्धः",
+          "gloss": "pierced / struck"
+        },
+        {
+          "deva": "शरशतैर्",
+          "gloss": "by hundreds of arrows"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "कुशाग्रेणापि",
+          "gloss": "even by the tip of kuśa grass (kuśāgreṇa + api)"
+        },
+        {
+          "deva": "संष्पृष्टः",
+          "gloss": "touched (printed ṣp for sp; uncertain)"
+        },
+        {
+          "deva": "प्राप्तकालो",
+          "gloss": "one whose time has come"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "lives"
+        },
+        {
+          "deva": "२०.४४",
+          "gloss": "20.44"
+        }
+      ]
+    },
+    {
+      "number": "20.45",
+      "translation": "Neither medicines, nor mantras, nor oblations, nor again recitations protect a human being seized by death or by old age.",
+      "words": [
+        {
+          "deva": "नौशधानि",
+          "gloss": "medicines (na + auṣadhāni; printed श for ष; uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not / nor"
+        },
+        {
+          "deva": "मन्त्राश्",
+          "gloss": "mantras"
+        },
+        {
+          "deva": "च",
+          "gloss": "and / nor"
+        },
+        {
+          "deva": "न",
+          "gloss": "not / nor"
+        },
+        {
+          "deva": "होमा",
+          "gloss": "oblations (homas)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not / nor"
+        },
+        {
+          "deva": "पुनर्",
+          "gloss": "again"
+        },
+        {
+          "deva": "जपाः",
+          "gloss": "recitations / japas"
+        },
+        {
+          "deva": "त्रायन्ते",
+          "gloss": "protect / save"
+        },
+        {
+          "deva": "मृत्युनोपेतं",
+          "gloss": "seized by death (mṛtyunā + upetam)"
+        },
+        {
+          "deva": "जरया",
+          "gloss": "by old age"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or even (vā + api)"
+        },
+        {
+          "deva": "मानवम्",
+          "gloss": "a human being"
+        },
+        {
+          "deva": "२०.४५",
+          "gloss": "20.45"
+        }
+      ]
+    },
+    {
+      "number": "20.46",
+      "translation": "For no one is able to ward off an approaching misfortune even with hundreds of devices; what lamentation is there then?",
+      "words": [
+        {
+          "deva": "आगामिनम्",
+          "gloss": "approaching / coming"
+        },
+        {
+          "deva": "अनर्थं",
+          "gloss": "misfortune"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "प्रविधानशतैर्",
+          "gloss": "by hundreds of devices / measures"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "निवारयितुं",
+          "gloss": "to ward off / prevent"
+        },
+        {
+          "deva": "शक्तस्",
+          "gloss": "able"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there / in that"
+        },
+        {
+          "deva": "का",
+          "gloss": "what"
+        },
+        {
+          "deva": "परिदेवना",
+          "gloss": "lamentation"
+        },
+        {
+          "deva": "२०.४६",
+          "gloss": "20.46"
+        }
+      ]
+    },
+    {
+      "number": "20.47",
+      "translation": "Just as among thousands of cows a calf finds its mother, so previously done karman finds its doer, assuredly.",
+      "words": [
+        {
+          "deva": "यथा",
+          "gloss": "just as"
+        },
+        {
+          "deva": "धेनुसहस्रेषु",
+          "gloss": "among thousands of cows"
+        },
+        {
+          "deva": "वत्सो",
+          "gloss": "a calf"
+        },
+        {
+          "deva": "विन्दति",
+          "gloss": "finds"
+        },
+        {
+          "deva": "मातरम्",
+          "gloss": "its mother"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so"
+        },
+        {
+          "deva": "पूर्वकृतं",
+          "gloss": "previously done"
+        },
+        {
+          "deva": "कर्म",
+          "gloss": "karman"
+        },
+        {
+          "deva": "कर्तारं",
+          "gloss": "its doer"
+        },
+        {
+          "deva": "विन्दते",
+          "gloss": "finds"
+        },
+        {
+          "deva": "ध्रुवम्",
+          "gloss": "assuredly / certainly"
+        },
+        {
+          "deva": "२०.४७",
+          "gloss": "20.47"
+        }
+      ]
+    },
+    {
+      "number": "20.48",
+      "translation": "Beings are unmanifest at the start, manifest in the middle, and then unmanifest at death; what lamentation is there in that?",
+      "words": [
+        {
+          "deva": "अव्यक्तादीनि",
+          "gloss": "having unmanifest beginnings"
+        },
+        {
+          "deva": "भूतानि",
+          "gloss": "beings"
+        },
+        {
+          "deva": "व्यक्तमध्यानि",
+          "gloss": "having manifest middles"
+        },
+        {
+          "deva": "चाप्य्",
+          "gloss": "and also (ca + api) (uncertain; Gītā parallel has 'O Bhārata')"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "अव्यक्तनिधनान्य्",
+          "gloss": "having unmanifest endings / deaths"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there / in that"
+        },
+        {
+          "deva": "का",
+          "gloss": "what"
+        },
+        {
+          "deva": "परिदेवना",
+          "gloss": "lamentation"
+        },
+        {
+          "deva": "२०.४८",
+          "gloss": "20.48"
+        }
+      ]
+    },
+    {
+      "number": "20.49",
+      "translation": "Just as for the embodied one in this body [there are] childhood, youth, and old age, so is the attainment of another body; the steadfast one is not bewildered by that.",
+      "words": [
+        {
+          "deva": "देहिनो",
+          "gloss": "of the embodied one (dehinaḥ)"
+        },
+        {
+          "deva": "ऽस्मिन्",
+          "gloss": "in this"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "just as"
+        },
+        {
+          "deva": "देहे",
+          "gloss": "body"
+        },
+        {
+          "deva": "कौमारं",
+          "gloss": "childhood"
+        },
+        {
+          "deva": "यौवनं",
+          "gloss": "youth"
+        },
+        {
+          "deva": "जरा",
+          "gloss": "old age"
+        },
+        {
+          "deva": "तह्ता",
+          "gloss": "so / thus (printed ह्त for थ; uncertain)"
+        },
+        {
+          "deva": "देहान्तरप्राप्तिर्",
+          "gloss": "attainment of another body (deha-antara-prāptiḥ)"
+        },
+        {
+          "deva": "धीरस्",
+          "gloss": "the steadfast / wise one"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "therein / at that"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मुह्यति",
+          "gloss": "is bewildered / deluded"
+        },
+        {
+          "deva": "२०.४९",
+          "gloss": "20.49"
+        }
+      ]
+    },
+    {
+      "number": "20.50",
+      "translation": "Just as a man here takes a garment after discarding a previously worn one, so the embodied one takes a new body bound by karman.",
+      "words": [
+        {
+          "deva": "गृह्णातीह",
+          "gloss": "takes here (gṛhṇāti + iha)"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "just as"
+        },
+        {
+          "deva": "वस्त्रं",
+          "gloss": "a garment"
+        },
+        {
+          "deva": "त्यक्त्वा",
+          "gloss": "having discarded"
+        },
+        {
+          "deva": "पूर्वधृतं",
+          "gloss": "previously worn / previously held"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "a man"
+        },
+        {
+          "deva": "गृह्णात्य्",
+          "gloss": "takes (gṛhṇāti)"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "so / thus"
+        },
+        {
+          "deva": "नवं",
+          "gloss": "new"
+        },
+        {
+          "deva": "देही",
+          "gloss": "the embodied one (dehin)"
+        },
+        {
+          "deva": "देहं",
+          "gloss": "body"
+        },
+        {
+          "deva": "कर्मनिबन्धनम्",
+          "gloss": "bound by karman / having karman as bond"
+        },
+        {
+          "deva": "२०.५०",
+          "gloss": "20.50"
+        }
+      ]
+    },
+    {
+      "number": "20.51",
+      "translation": "Weapons do not cut this one; fire does not burn this one; waters do not wet this one; the wind does not dry it.",
+      "words": [
+        {
+          "deva": "नैनं",
+          "gloss": "not this one (na + enam)"
+        },
+        {
+          "deva": "छिन्दन्ति",
+          "gloss": "cut / cleave"
+        },
+        {
+          "deva": "शस्त्राणि",
+          "gloss": "weapons"
+        },
+        {
+          "deva": "नैनं",
+          "gloss": "not this one (na + enam)"
+        },
+        {
+          "deva": "दहति",
+          "gloss": "burns"
+        },
+        {
+          "deva": "पावकः",
+          "gloss": "fire"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चैनं",
+          "gloss": "and this one (ca + enam)"
+        },
+        {
+          "deva": "क्लेदयन्त्य्",
+          "gloss": "wet / moisten"
+        },
+        {
+          "deva": "आपो",
+          "gloss": "waters"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शोषयति",
+          "gloss": "dries"
+        },
+        {
+          "deva": "मारुतः",
+          "gloss": "wind"
+        },
+        {
+          "deva": "२०.५१",
+          "gloss": "20.51"
+        }
+      ]
+    },
+    {
+      "number": "20.52",
+      "translation": "This one is uncleavable, this one is unburnable, this one is unwettable and undryable too; eternal, ever-moving, fixed, immovable is this one, primeval.",
+      "words": [
+        {
+          "deva": "अच्छेद्यो",
+          "gloss": "uncleavable / cannot be cut"
+        },
+        {
+          "deva": "ऽयम्",
+          "gloss": "this one"
+        },
+        {
+          "deva": "अदाह्यो",
+          "gloss": "unburnable / cannot be burned"
+        },
+        {
+          "deva": "ऽयम्",
+          "gloss": "this one"
+        },
+        {
+          "deva": "अक्लेद्यो",
+          "gloss": "unwettable / cannot be moistened"
+        },
+        {
+          "deva": "ऽशोष्य",
+          "gloss": "undryable / cannot be dried"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नित्यः",
+          "gloss": "eternal"
+        },
+        {
+          "deva": "सततगः",
+          "gloss": "always moving (printed; Gītā parallel has sarvagataḥ; uncertain)"
+        },
+        {
+          "deva": "स्थाणुर्",
+          "gloss": "fixed / stable (sthāṇuḥ)"
+        },
+        {
+          "deva": "अचलो",
+          "gloss": "immovable"
+        },
+        {
+          "deva": "ऽयं",
+          "gloss": "this one"
+        },
+        {
+          "deva": "सनातनः",
+          "gloss": "primeval / everlasting"
+        },
+        {
+          "deva": "२०.५२",
+          "gloss": "20.52"
+        }
+      ]
+    },
+    {
+      "number": "20.53",
+      "translation": "This one is said to be unmanifest, this one unthinkable, this one unalterable; therefore, having thus known this one, you should not grieve.",
+      "words": [
+        {
+          "deva": "अव्यक्तो",
+          "gloss": "unmanifest"
+        },
+        {
+          "deva": "ऽयम्",
+          "gloss": "this one"
+        },
+        {
+          "deva": "अचिन्त्यो",
+          "gloss": "unthinkable"
+        },
+        {
+          "deva": "ऽयम्",
+          "gloss": "this one"
+        },
+        {
+          "deva": "अविकार्यो",
+          "gloss": "unalterable / immutable"
+        },
+        {
+          "deva": "ऽयम्",
+          "gloss": "this one"
+        },
+        {
+          "deva": "उच्यते",
+          "gloss": "is said / declared"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "विदित्वैनं",
+          "gloss": "having known this one (viditvā + enam)"
+        },
+        {
+          "deva": "नानुशोचितुम्",
+          "gloss": "not to grieve (na + anuśocitum)"
+        },
+        {
+          "deva": "अर्हथ",
+          "gloss": "you ought / should"
+        },
+        {
+          "deva": "२०.५३",
+          "gloss": "20.53"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "20.4",
+      "reading": "तत्त्रिंशता मासाः",
+      "note": "The line is extremely elliptical: literally 'that by thirty—months.' The translation takes tat as referring to the year and supplies '[days]' with the instrumental triṃśatā; the syntax is terse and uncertain."
+    },
+    {
+      "unit": "20.19",
+      "reading": "पौरूषेयाणाम्",
+      "note": "Printed with long ū (paurūṣeyāṇām) where the usual adjective from Puruṣa is pauruṣeya (cf. पौरुषो at 20.16); retained as printed and glossed 'of Puruṣa (uncertain)'."
+    },
+    {
+      "unit": "20.25",
+      "reading": "विनष्तानीह",
+      "note": "Printed विनष्तानीह with dental त for expected विनष्टानीह (vinaṣṭāni + iha, 'have perished here'); retained as printed."
+    },
+    {
+      "unit": "20.33",
+      "reading": "सपिण्दीकरणात्",
+      "note": "Printed सपिण्दीकरणात् with dental द (ṇd) for expected सपिण्डीकरणात् (sapiṇḍīkaraṇāt, 'from the sapindīkaraṇa rite'); retained as printed."
+    },
+    {
+      "unit": "20.44",
+      "reading": "संष्पृष्टः",
+      "note": "Printed संष्पृष्टः with ष् for expected संस्पृष्टः (saṃspṛṣṭaḥ, 'touched'); retained as printed."
+    },
+    {
+      "unit": "20.45",
+      "reading": "नौशधानि",
+      "note": "Printed नौशधानि with श for expected नौषधानि (nauṣadhāni, na + auṣadhāni, 'no medicines'); retained as printed."
+    },
+    {
+      "unit": "20.48",
+      "reading": "चाप्य् अथ",
+      "note": "The printed चाप्य् अथ (ca api atha, 'and also then') stands where the Bhagavad Gītā parallel (2.28) reads भारत (bhārata); glossed literally, though the connective is somewhat awkward."
+    },
+    {
+      "unit": "20.49",
+      "reading": "तह्ता",
+      "note": "Printed तह्ता with ह्त for expected तथा (tathā, 'so/thus'); retained as printed."
+    },
+    {
+      "unit": "20.52",
+      "reading": "सततगः",
+      "note": "Printed सततगः (satatagaḥ, 'always moving') where the Bhagavad Gītā parallel (2.24) reads सर्वगतः (sarvagataḥ, 'all-pervading'); glossed literally from the printed reading."
+    }
+  ]
+}

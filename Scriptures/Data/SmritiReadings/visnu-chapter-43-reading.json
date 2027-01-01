@@ -1,0 +1,1265 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 43",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_43.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-043.txt",
+    "sha256": "1fde08cebdfbb1e764c76b00ff22abbd900e6f6fac87e3c9c2fc5e3086e1c737",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 43; direct mūla p/lg elements with IDs ViS_43.1–ViS_43.45 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "43.1",
+      "translation": "Now the hells.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "नरकाः",
+          "gloss": "the hells"
+        },
+        {
+          "deva": "४३.१",
+          "gloss": "43.1"
+        }
+      ]
+    },
+    {
+      "number": "43.2",
+      "translation": "Tāmisra.",
+      "words": [
+        {
+          "deva": "तामिस्रम्",
+          "gloss": "Tāmisra (the Tāmisra hell)"
+        },
+        {
+          "deva": "४३.२",
+          "gloss": "43.2"
+        }
+      ]
+    },
+    {
+      "number": "43.3",
+      "translation": "Andhatāmisra.",
+      "words": [
+        {
+          "deva": "अन्धतामिस्रम्",
+          "gloss": "Andhatāmisra (the Andhatāmisra hell)"
+        },
+        {
+          "deva": "४३.३",
+          "gloss": "43.3"
+        }
+      ]
+    },
+    {
+      "number": "43.4",
+      "translation": "Raurava.",
+      "words": [
+        {
+          "deva": "रौरवम्",
+          "gloss": "Raurava (the Raurava hell)"
+        },
+        {
+          "deva": "४३.४",
+          "gloss": "43.4"
+        }
+      ]
+    },
+    {
+      "number": "43.5",
+      "translation": "Mahāraurava.",
+      "words": [
+        {
+          "deva": "महारौरवम्",
+          "gloss": "Mahāraurava (the Mahāraurava hell)"
+        },
+        {
+          "deva": "४३.५",
+          "gloss": "43.5"
+        }
+      ]
+    },
+    {
+      "number": "43.6",
+      "translation": "Kālasūtra.",
+      "words": [
+        {
+          "deva": "कालसूत्रम्",
+          "gloss": "Kālasūtra (the Kālasūtra hell)"
+        },
+        {
+          "deva": "४३.६",
+          "gloss": "43.6"
+        }
+      ]
+    },
+    {
+      "number": "43.7",
+      "translation": "Mahānaraka.",
+      "words": [
+        {
+          "deva": "महानरकम्",
+          "gloss": "Mahānaraka (the Mahānaraka hell)"
+        },
+        {
+          "deva": "४३.७",
+          "gloss": "43.7"
+        }
+      ]
+    },
+    {
+      "number": "43.8",
+      "translation": "Saṃjīvana.",
+      "words": [
+        {
+          "deva": "संजीवनम्",
+          "gloss": "Saṃjīvana (the Saṃjīvana hell)"
+        },
+        {
+          "deva": "४३.८",
+          "gloss": "43.8"
+        }
+      ]
+    },
+    {
+      "number": "43.9",
+      "translation": "Avīci.",
+      "words": [
+        {
+          "deva": "अवीचि",
+          "gloss": "Avīci (the Avīci hell)"
+        },
+        {
+          "deva": "४३.९",
+          "gloss": "43.9"
+        }
+      ]
+    },
+    {
+      "number": "43.10",
+      "translation": "Tapana.",
+      "words": [
+        {
+          "deva": "तपनम्",
+          "gloss": "Tapana (the Tapana hell)"
+        },
+        {
+          "deva": "४३.१०",
+          "gloss": "43.10"
+        }
+      ]
+    },
+    {
+      "number": "43.11",
+      "translation": "Saṃpratāpana.",
+      "words": [
+        {
+          "deva": "संप्रतापनम्",
+          "gloss": "Saṃpratāpana (the Saṃpratāpana hell)"
+        },
+        {
+          "deva": "४३.११",
+          "gloss": "43.11"
+        }
+      ]
+    },
+    {
+      "number": "43.12",
+      "translation": "Saṃghātaka.",
+      "words": [
+        {
+          "deva": "संघातकम्",
+          "gloss": "Saṃghātaka (the Saṃghātaka hell)"
+        },
+        {
+          "deva": "४३.१२",
+          "gloss": "43.12"
+        }
+      ]
+    },
+    {
+      "number": "43.13",
+      "translation": "Kākola.",
+      "words": [
+        {
+          "deva": "काकोलम्",
+          "gloss": "Kākola (the Kākola hell)"
+        },
+        {
+          "deva": "४३.१३",
+          "gloss": "43.13"
+        }
+      ]
+    },
+    {
+      "number": "43.14",
+      "translation": "Kuḍmala.",
+      "words": [
+        {
+          "deva": "कुड्मलम्",
+          "gloss": "Kuḍmala (the Kuḍmala hell)"
+        },
+        {
+          "deva": "४३.१४",
+          "gloss": "43.14"
+        }
+      ]
+    },
+    {
+      "number": "43.15",
+      "translation": "Pūtimṛttika.",
+      "words": [
+        {
+          "deva": "पूतिमृत्तिकम्",
+          "gloss": "Pūtimṛttika (the Pūtimṛttika hell)"
+        },
+        {
+          "deva": "४३.१५",
+          "gloss": "43.15"
+        }
+      ]
+    },
+    {
+      "number": "43.16",
+      "translation": "Lohaśaṅku.",
+      "words": [
+        {
+          "deva": "लोहशङ्कुः",
+          "gloss": "Lohaśaṅku (the Lohaśaṅku hell)"
+        },
+        {
+          "deva": "४३.१६",
+          "gloss": "43.16"
+        }
+      ]
+    },
+    {
+      "number": "43.17",
+      "translation": "Ṛbīsa.",
+      "words": [
+        {
+          "deva": "ऋबीसम्",
+          "gloss": "Ṛbīsa (the Ṛbīsa hell)"
+        },
+        {
+          "deva": "४३.१७",
+          "gloss": "43.17"
+        }
+      ]
+    },
+    {
+      "number": "43.18",
+      "translation": "Viṣamapanthā.",
+      "words": [
+        {
+          "deva": "विषमपन्थाः",
+          "gloss": "Viṣamapanthā (the Viṣamapanthā hell)"
+        },
+        {
+          "deva": "४३.१८",
+          "gloss": "43.18"
+        }
+      ]
+    },
+    {
+      "number": "43.19",
+      "translation": "Kaṇṭakaśālmalī.",
+      "words": [
+        {
+          "deva": "कण्टकशाल्मलिः",
+          "gloss": "Kaṇṭakaśālmalī (the Kaṇṭakaśālmalī hell)"
+        },
+        {
+          "deva": "४३.१९",
+          "gloss": "43.19"
+        }
+      ]
+    },
+    {
+      "number": "43.20",
+      "translation": "Dīpanadī.",
+      "words": [
+        {
+          "deva": "दीपनदी",
+          "gloss": "Dīpanadī (the Dīpanadī hell)"
+        },
+        {
+          "deva": "४३.२०",
+          "gloss": "43.20"
+        }
+      ]
+    },
+    {
+      "number": "43.21",
+      "translation": "Asipatravana.",
+      "words": [
+        {
+          "deva": "असिपत्रवनम्",
+          "gloss": "Asipatravana (the Asipatravana hell)"
+        },
+        {
+          "deva": "४३.२१",
+          "gloss": "43.21"
+        }
+      ]
+    },
+    {
+      "number": "43.22",
+      "translation": "Lohacāraka—thus.",
+      "words": [
+        {
+          "deva": "लोहचारकम्",
+          "gloss": "Lohacāraka (the Lohacāraka hell)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "४३.२२",
+          "gloss": "43.22"
+        }
+      ]
+    },
+    {
+      "number": "43.23",
+      "translation": "Among these, the atipātakins who have not performed expiation are cooked in turn for a kalpa.",
+      "words": [
+        {
+          "deva": "एतेष्व्",
+          "gloss": "among these"
+        },
+        {
+          "deva": "अकृतप्रायश्चित्ता",
+          "gloss": "those who have not performed expiation"
+        },
+        {
+          "deva": "अतिपातकिनः",
+          "gloss": "the atipātakins (greatest sinners)"
+        },
+        {
+          "deva": "पर्यायेण",
+          "gloss": "in turn"
+        },
+        {
+          "deva": "कल्पं",
+          "gloss": "for a kalpa"
+        },
+        {
+          "deva": "पच्यन्ते",
+          "gloss": "are cooked (tormented)"
+        },
+        {
+          "deva": "४३.२३",
+          "gloss": "43.23"
+        }
+      ]
+    },
+    {
+      "number": "43.24",
+      "translation": "The mahāpātakins [are cooked] for a manvantara.",
+      "words": [
+        {
+          "deva": "महापातकिनो",
+          "gloss": "the mahāpātakins"
+        },
+        {
+          "deva": "मन्वन्तरम्",
+          "gloss": "for a manvantara"
+        },
+        {
+          "deva": "४३.२४",
+          "gloss": "43.24"
+        }
+      ]
+    },
+    {
+      "number": "43.25",
+      "translation": "And the anupātakins.",
+      "words": [
+        {
+          "deva": "अनुपातकिनश्",
+          "gloss": "the anupātakins"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४३.२५",
+          "gloss": "43.25"
+        }
+      ]
+    },
+    {
+      "number": "43.26",
+      "translation": "The upapātakins [are cooked] for four yugas.",
+      "words": [
+        {
+          "deva": "उपपातकिनश्",
+          "gloss": "the upapātakins"
+        },
+        {
+          "deva": "चतुर्युगम्",
+          "gloss": "for four yugas"
+        },
+        {
+          "deva": "४३.२६",
+          "gloss": "43.26"
+        }
+      ]
+    },
+    {
+      "number": "43.27",
+      "translation": "And those who have committed saṃkarīkaraṇa [are cooked] for a thousand years.",
+      "words": [
+        {
+          "deva": "कृतसंकरीकरणाश्",
+          "gloss": "and those who have committed saṃkarīkaraṇa (caste-mixing)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "संवत्सरसहस्रम्",
+          "gloss": "for a thousand years"
+        },
+        {
+          "deva": "४३.२७",
+          "gloss": "43.27"
+        }
+      ]
+    },
+    {
+      "number": "43.28",
+      "translation": "And those who have committed jātibhraṃśa.",
+      "words": [
+        {
+          "deva": "कृतजातिभ्रंशकरणाश्",
+          "gloss": "and those who have committed jātibhraṃśa (loss of caste)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४३.२८",
+          "gloss": "43.28"
+        }
+      ]
+    },
+    {
+      "number": "43.29",
+      "translation": "And those who have committed apātrīkaraṇa.",
+      "words": [
+        {
+          "deva": "कृतापात्रीकरणाश्",
+          "gloss": "and those who have committed apātrīkaraṇa (making unworthy)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४३.२९",
+          "gloss": "43.29"
+        }
+      ]
+    },
+    {
+      "number": "43.30",
+      "translation": "And those who have committed malinīkaraṇa.",
+      "words": [
+        {
+          "deva": "कृतमलिनीकरणाश्",
+          "gloss": "and those who have committed malinīkaraṇa (defilement)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४३.३०",
+          "gloss": "43.30"
+        }
+      ]
+    },
+    {
+      "number": "43.31",
+      "translation": "And the prakīrṇapātakins [are cooked] for many year-cycles.",
+      "words": [
+        {
+          "deva": "प्रकीर्णपातकिनश्",
+          "gloss": "the prakīrṇapātakins (sinners of miscellaneous crimes)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बहून्",
+          "gloss": "many"
+        },
+        {
+          "deva": "वर्षपूगान्",
+          "gloss": "year-multitudes (long series of years)"
+        },
+        {
+          "deva": "४३.३१",
+          "gloss": "43.31"
+        }
+      ]
+    },
+    {
+      "number": "43.32",
+      "translation": "Immediately after giving up their breath, the sinful kṛtapātakins reach Yama's path and experience terrible suffering.",
+      "words": [
+        {
+          "deva": "कृतपातकिनः",
+          "gloss": "those who have committed pātaka (sins), the kṛtapātakins"
+        },
+        {
+          "deva": "पापाः",
+          "gloss": "the sinful ones"
+        },
+        {
+          "deva": "प्राणत्यागाद्",
+          "gloss": "from the abandonment of breath (death)"
+        },
+        {
+          "deva": "अनन्तरम्",
+          "gloss": "immediately after"
+        },
+        {
+          "deva": "याम्यं",
+          "gloss": "of Yama"
+        },
+        {
+          "deva": "पन्थानम्",
+          "gloss": "path"
+        },
+        {
+          "deva": "आसाद्य",
+          "gloss": "having reached"
+        },
+        {
+          "deva": "दुःखम्",
+          "gloss": "suffering"
+        },
+        {
+          "deva": "अश्नन्ति",
+          "gloss": "they experience (literally eat)"
+        },
+        {
+          "deva": "दारुणम्",
+          "gloss": "terrible"
+        },
+        {
+          "deva": "४३.३२",
+          "gloss": "43.32"
+        }
+      ]
+    },
+    {
+      "number": "43.33",
+      "translation": "As follows, they are dragged by Yama's terrible men from here to there and led with great hardship in due order.",
+      "words": [
+        {
+          "deva": "यमस्य",
+          "gloss": "of Yama"
+        },
+        {
+          "deva": "पुरुषैर्",
+          "gloss": "by men (henchmen)"
+        },
+        {
+          "deva": "घोरैः",
+          "gloss": "terrible"
+        },
+        {
+          "deva": "कृष्यमाणा",
+          "gloss": "being dragged"
+        },
+        {
+          "deva": "यतस्",
+          "gloss": "from wherever"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "to there (hither and thither)"
+        },
+        {
+          "deva": "सकृच्छ्रेणानुकारेण",
+          "gloss": "with great hardship, in due order (anukāreṇa uncertain)"
+        },
+        {
+          "deva": "नीयमानाश्",
+          "gloss": "being led"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as follows"
+        },
+        {
+          "deva": "४३.३३",
+          "gloss": "43.33"
+        }
+      ]
+    },
+    {
+      "number": "43.34",
+      "translation": "Being devoured by dogs, jackals, flesh-eaters, crows, herons, egrets and others, by fire-mouthed creatures, by snakes and scorpions likewise.",
+      "words": [
+        {
+          "deva": "श्वभिः",
+          "gloss": "by dogs"
+        },
+        {
+          "deva": "शृगालैः",
+          "gloss": "by jackals"
+        },
+        {
+          "deva": "क्रव्यादैः",
+          "gloss": "by flesh-eaters"
+        },
+        {
+          "deva": "काककङ्कबकादिभिः",
+          "gloss": "by crows, herons, egrets and others"
+        },
+        {
+          "deva": "अग्नितुण्डैर्",
+          "gloss": "by fire-mouthed ones"
+        },
+        {
+          "deva": "भक्ष्यमाणा",
+          "gloss": "being devoured"
+        },
+        {
+          "deva": "भुजङ्गैर्",
+          "gloss": "by snakes"
+        },
+        {
+          "deva": "वृश्चिकैस्",
+          "gloss": "by scorpions"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "४३.३४",
+          "gloss": "43.34"
+        }
+      ]
+    },
+    {
+      "number": "43.35",
+      "translation": "And being burned by fire, pierced by thorns, split by saws, and tormented by thirst.",
+      "words": [
+        {
+          "deva": "अग्निना",
+          "gloss": "by fire"
+        },
+        {
+          "deva": "दह्यमानाश्",
+          "gloss": "being burned"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तुद्यमानाश्",
+          "gloss": "being pierced"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कण्टकैः",
+          "gloss": "by thorns"
+        },
+        {
+          "deva": "क्रकचैः",
+          "gloss": "by saws"
+        },
+        {
+          "deva": "पाट्यमानाश्",
+          "gloss": "being split (cut)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पीड्यमानाश्",
+          "gloss": "being tormented"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तृष्णया",
+          "gloss": "by thirst"
+        },
+        {
+          "deva": "४३.३५",
+          "gloss": "43.35"
+        }
+      ]
+    },
+    {
+      "number": "43.36",
+      "translation": "And being tormented by hunger, and likewise by terrible troops of tigers, fainting at every step from the smell of pus and blood.",
+      "words": [
+        {
+          "deva": "क्षुधया",
+          "gloss": "by hunger"
+        },
+        {
+          "deva": "व्यथमानाश्",
+          "gloss": "being tormented"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "घोरैर्",
+          "gloss": "terrible"
+        },
+        {
+          "deva": "व्याघ्रगणैस्",
+          "gloss": "by troops of tigers"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "पूयशोणितगन्धेन",
+          "gloss": "by the smell of pus and blood"
+        },
+        {
+          "deva": "मूर्छमानाः",
+          "gloss": "fainting"
+        },
+        {
+          "deva": "पदे",
+          "gloss": "at every step"
+        },
+        {
+          "deva": "पदे",
+          "gloss": "and"
+        },
+        {
+          "deva": "४३.३६",
+          "gloss": "43.36"
+        }
+      ]
+    },
+    {
+      "number": "43.37",
+      "translation": "Desiring the food and drink of others, and being beaten by attendants whose fearsome faces resemble those of crows, herons, egrets, and the like.",
+      "words": [
+        {
+          "deva": "परान्नपानं",
+          "gloss": "the food and drink of others"
+        },
+        {
+          "deva": "लिप्सन्तस्",
+          "gloss": "desiring"
+        },
+        {
+          "deva": "ताद्यमानाश्",
+          "gloss": "(uncertain) being beaten (printed tādyamāna, expected tāḍyamāna)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "किंकरैः",
+          "gloss": "by attendants"
+        },
+        {
+          "deva": "काककङ्कबकादीनां",
+          "gloss": "of crows, herons, egrets and others"
+        },
+        {
+          "deva": "भीमानां",
+          "gloss": "fearsome"
+        },
+        {
+          "deva": "सदृशाननैः",
+          "gloss": "with resembling faces"
+        },
+        {
+          "deva": "४३.३७",
+          "gloss": "43.37"
+        }
+      ]
+    },
+    {
+      "number": "43.38",
+      "translation": "Sometimes they are boiled in oil; sometimes they are beaten with pestles; they are cut on iron objects and likewise on stones.",
+      "words": [
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "तैलेन",
+          "gloss": "in oil"
+        },
+        {
+          "deva": "क्वाथ्यन्ते",
+          "gloss": "are boiled"
+        },
+        {
+          "deva": "ताड्यन्ते",
+          "gloss": "are beaten"
+        },
+        {
+          "deva": "मुसलैः",
+          "gloss": "with pestles"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "आयसीषु",
+          "gloss": "on iron objects"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वट्यन्ते",
+          "gloss": "(uncertain) are cut (vaṭyante)"
+        },
+        {
+          "deva": "शिलासु",
+          "gloss": "on stones"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "४३.३८",
+          "gloss": "43.38"
+        }
+      ]
+    },
+    {
+      "number": "43.39",
+      "translation": "Sometimes they eat what has been vomited; sometimes pus, sometimes blood; sometimes feces; sometimes flesh smelling of pus, most terrible.",
+      "words": [
+        {
+          "deva": "क्वचिद्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "वान्तम्",
+          "gloss": "vomited matter"
+        },
+        {
+          "deva": "अथाश्नन्ति",
+          "gloss": "then they eat"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "पूयम्",
+          "gloss": "pus"
+        },
+        {
+          "deva": "असृक्",
+          "gloss": "blood"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "क्वचिद्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "विष्ठां",
+          "gloss": "feces"
+        },
+        {
+          "deva": "क्वचिन्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "मांसं",
+          "gloss": "flesh"
+        },
+        {
+          "deva": "पूयगन्धि",
+          "gloss": "smelling of pus"
+        },
+        {
+          "deva": "सुदारुणम्",
+          "gloss": "most terrible"
+        },
+        {
+          "deva": "४३.३९",
+          "gloss": "43.39"
+        }
+      ]
+    },
+    {
+      "number": "43.40",
+      "translation": "Sometimes they stand in terrible darkness, and are devoured by worms and by most terrible fire-mouthed ones.",
+      "words": [
+        {
+          "deva": "अन्धकारेषु",
+          "gloss": "in darknesses"
+        },
+        {
+          "deva": "तिष्ठन्ति",
+          "gloss": "they stand"
+        },
+        {
+          "deva": "दारुणेषु",
+          "gloss": "terrible"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "क्रिमिभिर्",
+          "gloss": "by worms"
+        },
+        {
+          "deva": "भक्ष्यमाणाश्",
+          "gloss": "being devoured"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वह्नितुण्डैः",
+          "gloss": "by fire-mouthed ones"
+        },
+        {
+          "deva": "सुदारुणैः",
+          "gloss": "most terrible"
+        },
+        {
+          "deva": "४३.४०",
+          "gloss": "43.40"
+        }
+      ]
+    },
+    {
+      "number": "43.41",
+      "translation": "Sometimes they are afflicted by cold; sometimes, dwelling amid filth, the most terrible ghosts eat one another.",
+      "words": [
+        {
+          "deva": "क्वचिच्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "छीतेन",
+          "gloss": "by cold"
+        },
+        {
+          "deva": "बाध्यन्ते",
+          "gloss": "are afflicted"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "चामेध्यमध्यगाः",
+          "gloss": "and those situated in the midst of filth"
+        },
+        {
+          "deva": "परस्परम्",
+          "gloss": "one another"
+        },
+        {
+          "deva": "अथाश्नन्ति",
+          "gloss": "then they eat"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "प्रेताः",
+          "gloss": "the pretas (ghosts)"
+        },
+        {
+          "deva": "सुदारुणाः",
+          "gloss": "most terrible"
+        },
+        {
+          "deva": "४३.४१",
+          "gloss": "43.41"
+        }
+      ]
+    },
+    {
+      "number": "43.42",
+      "translation": "Sometimes they are beaten by a being; sometimes they hang suspended; sometimes they are cast down by showers of arrows; sometimes they are cut to pieces.",
+      "words": [
+        {
+          "deva": "क्वचिद्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "भूतेन",
+          "gloss": "by a being (bhūta)"
+        },
+        {
+          "deva": "ताड्यन्ते",
+          "gloss": "are beaten"
+        },
+        {
+          "deva": "लम्बमानास्",
+          "gloss": "hanging"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "क्षिप्यन्ति",
+          "gloss": "they are cast down"
+        },
+        {
+          "deva": "बानौघैर्",
+          "gloss": "by showers (streams) of arrows"
+        },
+        {
+          "deva": "उत्कृत्यन्ते",
+          "gloss": "they are cut to pieces"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "क्वचित्",
+          "gloss": "sometimes"
+        },
+        {
+          "deva": "४३.४२",
+          "gloss": "43.42"
+        }
+      ]
+    },
+    {
+      "number": "43.43",
+      "translation": "And with their feet placed on thorns, wrapped in the coils of snakes, tormented by machines, and dragged by their knees.",
+      "words": [
+        {
+          "deva": "कण्टेषु",
+          "gloss": "on thorns"
+        },
+        {
+          "deva": "दत्तपादाश्",
+          "gloss": "with feet placed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भुजङ्गाभोगवेष्टिताः",
+          "gloss": "wrapped in the coils (bodies) of snakes"
+        },
+        {
+          "deva": "पीड्यमानास्",
+          "gloss": "being tormented"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "यन्त्रैः",
+          "gloss": "by machines (devices)"
+        },
+        {
+          "deva": "कृष्यमाणाश्",
+          "gloss": "being dragged"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जानुभिः",
+          "gloss": "by the knees"
+        },
+        {
+          "deva": "४३.४३",
+          "gloss": "43.43"
+        }
+      ]
+    },
+    {
+      "number": "43.44",
+      "translation": "With broken backs, heads, and necks, with needle-like throats, most terrible, and with bodies the size of storehouses, unable to endure torture.",
+      "words": [
+        {
+          "deva": "भग्नपृष्ठशिरोग्रीवाः",
+          "gloss": "with broken backs, heads, and necks"
+        },
+        {
+          "deva": "सूचीकण्ठाः",
+          "gloss": "with needle-like throats"
+        },
+        {
+          "deva": "सुदारुणाः",
+          "gloss": "most terrible"
+        },
+        {
+          "deva": "कूटागारप्रमाणैश्",
+          "gloss": "of the size of storehouses (kūṭāgāra)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शरीरैर्",
+          "gloss": "with bodies"
+        },
+        {
+          "deva": "यातनाक्षमैः",
+          "gloss": "unable to endure torture"
+        },
+        {
+          "deva": "४३.४४",
+          "gloss": "43.44"
+        }
+      ]
+    },
+    {
+      "number": "43.45",
+      "translation": "Having thus experienced the evil, the sinners, sorely afflicted, enter the animal womb and manifold sufferings.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "पातकिनः",
+          "gloss": "the sinners"
+        },
+        {
+          "deva": "पापम्",
+          "gloss": "evil (sin)"
+        },
+        {
+          "deva": "अनुभूय",
+          "gloss": "having experienced"
+        },
+        {
+          "deva": "सुदुःखिताः",
+          "gloss": "sorely afflicted"
+        },
+        {
+          "deva": "तिर्यग्योनौ",
+          "gloss": "in the animal womb"
+        },
+        {
+          "deva": "प्रपद्यन्ते",
+          "gloss": "they enter"
+        },
+        {
+          "deva": "दुःखानि",
+          "gloss": "sufferings"
+        },
+        {
+          "deva": "विविधानि",
+          "gloss": "manifold"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४३.४५",
+          "gloss": "43.45"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "43.33",
+      "reading": "सकृच्छ्रेणानुकारेण",
+      "note": "The exact sense of anukāreṇa is uncertain; the fused token is glossed provisionally as 'with great hardship, in due order'."
+    },
+    {
+      "unit": "43.37",
+      "reading": "ताद्यमानाश्",
+      "note": "Printed tādyamānāḥ for expected tāḍyamānāḥ ('being beaten'); the printed form is preserved and glossed by the evident passive sense."
+    },
+    {
+      "unit": "43.38",
+      "reading": "वट्यन्ते",
+      "note": "Rare/uncertain passive form; glossed provisionally as 'are cut'."
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 8",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_8.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-008.txt",
+    "sha256": "999c20739ccf626c5fccacc274d10f8ca32ce9907c785427ab0a8eb6a8c4266b",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 8; direct mūla p/lg elements with IDs ViS_8.1–ViS_8.41 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "8.1",
+      "translation": "Now, [the rules concerning] non-witnesses.",
+      "words": [
+        {
+          "deva": "अथासाक्षिणः",
+          "gloss": "now, non-witnesses / those disqualified as witnesses (fused atha + asākṣiṇaḥ)"
+        },
+        {
+          "deva": "८.१",
+          "gloss": "8.1"
+        }
+      ]
+    },
+    {
+      "number": "8.2",
+      "translation": "Not kings, śrotriyas, ascetics, gamblers, thieves, dependents, women, children, reckless men, the very old, the intoxicated, the insane, the accused, the fallen, those afflicted by hunger and thirst, or those blinded by passion for vice—",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "राजश्रोत्रियप्रव्रजितकितवतस्करपराधीनस्त्रीबालसाहसिकातिवृद्धमत्तोन्मताभिशस्तपतितक्षुत्तृष्णार्तव्यसनिरागान्धाः",
+          "gloss": "kings, śrotriyas (learned Brahmins), ascetics, gamblers, thieves, dependents, women, children, reckless men, the very old, the intoxicated, the insane, the accused, the fallen, those afflicted by hunger and thirst, [and] the blind through passion for vice (uncertain)"
+        },
+        {
+          "deva": "८.२",
+          "gloss": "8.2"
+        }
+      ]
+    },
+    {
+      "number": "8.3",
+      "translation": "—and those whose guilt is established in an offense connected with an enemy, a friend, or property, and [their] accomplices.",
+      "words": [
+        {
+          "deva": "रिपुमित्रार्थसंबन्धिविकर्मदृष्टदोषसहायाश्",
+          "gloss": "whose guilt is established in an improper act connected with an enemy, friend, or property, [and] accomplices (compound analysis uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८.३",
+          "gloss": "8.3"
+        }
+      ]
+    },
+    {
+      "number": "8.4",
+      "translation": "But whoever, not designated as a witness, comes forward and speaks—",
+      "words": [
+        {
+          "deva": "अनिर्दिष्टस्",
+          "gloss": "not appointed/designated"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "साक्षित्वे",
+          "gloss": "in the matter of witnessing"
+        },
+        {
+          "deva": "यश्",
+          "gloss": "who"
+        },
+        {
+          "deva": "चोपेत्य",
+          "gloss": "and having come forward (ca + upetya)"
+        },
+        {
+          "deva": "ब्रूयात्",
+          "gloss": "would speak/say"
+        },
+        {
+          "deva": "८.४",
+          "gloss": "8.4"
+        }
+      ]
+    },
+    {
+      "number": "8.5",
+      "translation": "—and one [alone] is not a witness.",
+      "words": [
+        {
+          "deva": "एकश्",
+          "gloss": "one [alone]"
+        },
+        {
+          "deva": "चासाक्षी",
+          "gloss": "and not a witness (ca + asākṣī; uncertain)"
+        },
+        {
+          "deva": "८.५",
+          "gloss": "8.5"
+        }
+      ]
+    },
+    {
+      "number": "8.6",
+      "translation": "In cases of theft, violence, abusive speech and assault, and seizure, witnesses are not to be examined.",
+      "words": [
+        {
+          "deva": "स्तेयसाहसवाग्दण्डपारुष्यसंग्रहणेषु",
+          "gloss": "in theft, violence, abusive speech and assault, and seizure"
+        },
+        {
+          "deva": "साक्षिणो",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "परीक्ष्याः",
+          "gloss": "to be examined/tested"
+        },
+        {
+          "deva": "८.६",
+          "gloss": "8.6"
+        }
+      ]
+    },
+    {
+      "number": "8.7",
+      "translation": "Now, witnesses:",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "साक्षिणः",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "८.७",
+          "gloss": "8.7"
+        }
+      ]
+    },
+    {
+      "number": "8.8",
+      "translation": "Those born of good family, endowed with good conduct and wealth, performers of sacrifice, ascetics, having sons, knowers of dharma, students of the Veda, truthful, and elders learned in the three Vedas—",
+      "words": [
+        {
+          "deva": "कुलजा",
+          "gloss": "born of good family"
+        },
+        {
+          "deva": "वृत्तवित्तसंपन्ना",
+          "gloss": "endowed with good conduct and wealth"
+        },
+        {
+          "deva": "यज्वानस्",
+          "gloss": "performers of sacrifice"
+        },
+        {
+          "deva": "तपस्विनः",
+          "gloss": "ascetics / devoted to austerity"
+        },
+        {
+          "deva": "पुत्रिणो",
+          "gloss": "having sons"
+        },
+        {
+          "deva": "धर्मज्ञा",
+          "gloss": "knowers of dharma"
+        },
+        {
+          "deva": "अधीयानाः",
+          "gloss": "students of the Veda"
+        },
+        {
+          "deva": "सत्यवन्तस्",
+          "gloss": "truthful"
+        },
+        {
+          "deva": "त्रैविद्यवृद्धाश्",
+          "gloss": "elders learned in the three Vedas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८.८",
+          "gloss": "8.8"
+        }
+      ]
+    },
+    {
+      "number": "8.9",
+      "translation": "—even one who is endowed with the stated qualities and approved by both [parties].",
+      "words": [
+        {
+          "deva": "अभिहितगुणसंपन्न",
+          "gloss": "endowed with the stated qualities"
+        },
+        {
+          "deva": "उभयानुमत",
+          "gloss": "approved by both [parties]"
+        },
+        {
+          "deva": "एको",
+          "gloss": "one"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even (api)"
+        },
+        {
+          "deva": "८.९",
+          "gloss": "8.9"
+        }
+      ]
+    },
+    {
+      "number": "8.10",
+      "translation": "When two are disputing, the witnesses of him whose claim is prior are to be questioned.",
+      "words": [
+        {
+          "deva": "द्वयोर्",
+          "gloss": "of two"
+        },
+        {
+          "deva": "विवदमानयोर्",
+          "gloss": "disputing"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "पूर्ववादस्",
+          "gloss": "prior claim/statement"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "साक्षिणः",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "प्रष्टव्याः",
+          "gloss": "to be questioned"
+        },
+        {
+          "deva": "८.१०",
+          "gloss": "8.10"
+        }
+      ]
+    },
+    {
+      "number": "8.11",
+      "translation": "Where, owing to the matter at hand, there would be support for the prior claim, there [the witnesses] of the defendant also [are to be questioned].",
+      "words": [
+        {
+          "deva": "आधर्यं",
+          "gloss": "support/basis (uncertain)"
+        },
+        {
+          "deva": "कार्यवशाद्",
+          "gloss": "owing to the matter/case"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "पूर्वपक्षस्य",
+          "gloss": "of the prior side/claim"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "प्रतिवादिनो",
+          "gloss": "of the defendant (prativādin)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "८.११",
+          "gloss": "8.11"
+        }
+      ]
+    },
+    {
+      "number": "8.12",
+      "translation": "When a designated witness is dead or has gone to another country, those who heard his statement are valid evidence.",
+      "words": [
+        {
+          "deva": "उद्दिष्टसाक्षिणि",
+          "gloss": "when a designated witness"
+        },
+        {
+          "deva": "मृते",
+          "gloss": "is dead"
+        },
+        {
+          "deva": "देशान्तरगते",
+          "gloss": "has gone to another country"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तदभिहितश्रोतारः",
+          "gloss": "those who heard what was stated by him"
+        },
+        {
+          "deva": "प्रमाणम्",
+          "gloss": "valid evidence/authority"
+        },
+        {
+          "deva": "८.१२",
+          "gloss": "8.12"
+        }
+      ]
+    },
+    {
+      "number": "8.13",
+      "translation": "A witness [is constituted] by direct observation or by hearing.",
+      "words": [
+        {
+          "deva": "समक्षदर्शनात्",
+          "gloss": "from direct seeing/observation"
+        },
+        {
+          "deva": "साक्षी",
+          "gloss": "a witness"
+        },
+        {
+          "deva": "श्रवणाद्",
+          "gloss": "from hearing"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "८.१३",
+          "gloss": "8.13"
+        }
+      ]
+    },
+    {
+      "number": "8.14",
+      "translation": "And witnesses are purified by truth.",
+      "words": [
+        {
+          "deva": "साक्षिणश्",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "पूयन्ते",
+          "gloss": "are purified"
+        },
+        {
+          "deva": "८.१४",
+          "gloss": "8.14"
+        }
+      ]
+    },
+    {
+      "number": "8.15",
+      "translation": "Where [truth would lead to] the killing of a member of a varṇa, there by untruth [they are purified].",
+      "words": [
+        {
+          "deva": "वर्णिनां",
+          "gloss": "of varṇins / members of the classes"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "वधस्",
+          "gloss": "killing/death"
+        },
+        {
+          "deva": "तत्रानृतेन",
+          "gloss": "there by untruth (tatra + anṛtena)"
+        },
+        {
+          "deva": "८.१५",
+          "gloss": "8.15"
+        }
+      ]
+    },
+    {
+      "number": "8.16",
+      "translation": "For purification from that, a twice-born should offer ghee into the fire with the Kūśmāṇḍa hymns.",
+      "words": [
+        {
+          "deva": "तत्पावनाय",
+          "gloss": "for purification from that"
+        },
+        {
+          "deva": "कूश्माण्डीभिर्",
+          "gloss": "with the Kūśmāṇḍa hymns"
+        },
+        {
+          "deva": "द्विजो",
+          "gloss": "a twice-born (dvija)"
+        },
+        {
+          "deva": "ऽग्निं",
+          "gloss": "fire (acc.)"
+        },
+        {
+          "deva": "घृतेन",
+          "gloss": "with ghee"
+        },
+        {
+          "deva": "जुहुयात्",
+          "gloss": "should offer oblations"
+        },
+        {
+          "deva": "८.१६",
+          "gloss": "8.16"
+        }
+      ]
+    },
+    {
+      "number": "8.17",
+      "translation": "A śūdra should give, for one day, a mouthful of a tenth part of a cow.",
+      "words": [
+        {
+          "deva": "शूद्र",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "एकाहिकम्",
+          "gloss": "for one day / daily"
+        },
+        {
+          "deva": "गोदशकस्य",
+          "gloss": "of a tenth part of a cow (uncertain)"
+        },
+        {
+          "deva": "ग्रासं",
+          "gloss": "mouthful/morsel"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "८.१७",
+          "gloss": "8.17"
+        }
+      ]
+    },
+    {
+      "number": "8.18",
+      "translation": "In alteration of his natural disposition, loss of facial color, and incoherent babbling, one should know [him to be] a false witness.",
+      "words": [
+        {
+          "deva": "स्वभावविकृतौ",
+          "gloss": "in alteration of natural disposition"
+        },
+        {
+          "deva": "मुखवर्णविनाशे",
+          "gloss": "in loss of facial color"
+        },
+        {
+          "deva": "ऽसंबद्धप्रलापे",
+          "gloss": "in incoherent babbling (a + asambaddhapralāpa)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कूटसाक्षिणं",
+          "gloss": "a false witness"
+        },
+        {
+          "deva": "विद्यात्",
+          "gloss": "one should know"
+        },
+        {
+          "deva": "८.१८",
+          "gloss": "8.18"
+        }
+      ]
+    },
+    {
+      "number": "8.19",
+      "translation": "And having summoned the witnesses at sunrise and caused them to take oath, he should question [them].",
+      "words": [
+        {
+          "deva": "साक्षिणश्",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "चाहूय",
+          "gloss": "and having summoned (ca + āhūya)"
+        },
+        {
+          "deva": "आदित्योदये",
+          "gloss": "at sunrise"
+        },
+        {
+          "deva": "कृतशपथान्",
+          "gloss": "having caused [them] to take oath"
+        },
+        {
+          "deva": "पृच्छेत्",
+          "gloss": "he should question"
+        },
+        {
+          "deva": "८.१९",
+          "gloss": "8.19"
+        }
+      ]
+    },
+    {
+      "number": "8.20",
+      "translation": "He should ask a brāhmaṇa, 'Speak!'",
+      "words": [
+        {
+          "deva": "ब्रूहीति",
+          "gloss": "'speak!' (brūhi + iti)"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "पृच्छेत्",
+          "gloss": "he should ask"
+        },
+        {
+          "deva": "८.२०",
+          "gloss": "8.20"
+        }
+      ]
+    },
+    {
+      "number": "8.21",
+      "translation": "[He should ask] a rājanya, 'Speak the truth!'",
+      "words": [
+        {
+          "deva": "सत्यं",
+          "gloss": "'the truth'"
+        },
+        {
+          "deva": "ब्रूहीति",
+          "gloss": "'speak!' (brūhi + iti)"
+        },
+        {
+          "deva": "राजन्यम्",
+          "gloss": "a rājanya (kṣatriya)"
+        },
+        {
+          "deva": "८.२१",
+          "gloss": "8.21"
+        }
+      ]
+    },
+    {
+      "number": "8.22",
+      "translation": "[He should adjure] a vaiśya by cows, seeds, and gold.",
+      "words": [
+        {
+          "deva": "गोबीजकाञ्चनैर्",
+          "gloss": "with cows, seeds, and gold"
+        },
+        {
+          "deva": "वैश्यम्",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "८.२२",
+          "gloss": "8.22"
+        }
+      ]
+    },
+    {
+      "number": "8.23",
+      "translation": "But [he should adjure] a śūdra by all the great sins.",
+      "words": [
+        {
+          "deva": "सर्वमहापातकैस्",
+          "gloss": "by all the great sins/offenses"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "शूद्रम्",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "८.२३",
+          "gloss": "8.23"
+        }
+      ]
+    },
+    {
+      "number": "8.24",
+      "translation": "And he should cause the witnesses to hear [this].",
+      "words": [
+        {
+          "deva": "साक्षिणश्",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "श्रावयेत्",
+          "gloss": "he should cause to hear / recite"
+        },
+        {
+          "deva": "८.२४",
+          "gloss": "8.24"
+        }
+      ]
+    },
+    {
+      "number": "8.25",
+      "translation": "The worlds that belong to the great sinners, and the worlds of the lesser sinners, are also the worlds of false witnesses.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "which"
+        },
+        {
+          "deva": "महापातकिनां",
+          "gloss": "of the great sinners"
+        },
+        {
+          "deva": "लोका",
+          "gloss": "worlds"
+        },
+        {
+          "deva": "ये",
+          "gloss": "which"
+        },
+        {
+          "deva": "चोपपातकिनां",
+          "gloss": "and of the lesser sinners (ca + upapātakinām)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "those"
+        },
+        {
+          "deva": "कूटसाक्षिणाम्",
+          "gloss": "of false witnesses"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "८.२५",
+          "gloss": "8.25"
+        }
+      ]
+    },
+    {
+      "number": "8.26",
+      "translation": "And there is loss of the good deeds performed between birth and death.",
+      "words": [
+        {
+          "deva": "जननमरणान्तरे",
+          "gloss": "between birth and death"
+        },
+        {
+          "deva": "कृतसुकृतहानिश्",
+          "gloss": "loss of merit/good deeds performed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "८.२६",
+          "gloss": "8.26"
+        }
+      ]
+    },
+    {
+      "number": "8.27",
+      "translation": "By truth the sun blazes.",
+      "words": [
+        {
+          "deva": "सत्येनादित्यस्",
+          "gloss": "by truth the sun (satyena + ādityas)"
+        },
+        {
+          "deva": "तपति",
+          "gloss": "shines/burns"
+        },
+        {
+          "deva": "८.२७",
+          "gloss": "8.27"
+        }
+      ]
+    },
+    {
+      "number": "8.28",
+      "translation": "By truth the moon shines.",
+      "words": [
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "भाति",
+          "gloss": "shines"
+        },
+        {
+          "deva": "चन्द्रमाः",
+          "gloss": "the moon"
+        },
+        {
+          "deva": "८.२८",
+          "gloss": "8.28"
+        }
+      ]
+    },
+    {
+      "number": "8.29",
+      "translation": "By truth the wind blows.",
+      "words": [
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "वाति",
+          "gloss": "blows"
+        },
+        {
+          "deva": "पवनः",
+          "gloss": "the wind"
+        },
+        {
+          "deva": "८.२९",
+          "gloss": "8.29"
+        }
+      ]
+    },
+    {
+      "number": "8.30",
+      "translation": "By truth the earth sustains.",
+      "words": [
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "भूर्",
+          "gloss": "the earth"
+        },
+        {
+          "deva": "धारयति",
+          "gloss": "sustains/supports"
+        },
+        {
+          "deva": "८.३०",
+          "gloss": "8.30"
+        }
+      ]
+    },
+    {
+      "number": "8.31",
+      "translation": "By truth the waters abide.",
+      "words": [
+        {
+          "deva": "सत्येनापस्",
+          "gloss": "by truth the waters (satyena + āpas)"
+        },
+        {
+          "deva": "तिष्ठन्ति",
+          "gloss": "stand/abide"
+        },
+        {
+          "deva": "८.३१",
+          "gloss": "8.31"
+        }
+      ]
+    },
+    {
+      "number": "8.32",
+      "translation": "By truth fire [burns].",
+      "words": [
+        {
+          "deva": "सत्येनाग्निः",
+          "gloss": "by truth fire (satyena + agniḥ)"
+        },
+        {
+          "deva": "८.३२",
+          "gloss": "8.32"
+        }
+      ]
+    },
+    {
+      "number": "8.33",
+      "translation": "And the sky [stands] by truth.",
+      "words": [
+        {
+          "deva": "खं",
+          "gloss": "the sky/ether"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "८.३३",
+          "gloss": "8.33"
+        }
+      ]
+    },
+    {
+      "number": "8.34",
+      "translation": "By truth the gods [endure].",
+      "words": [
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "देवाः",
+          "gloss": "the gods"
+        },
+        {
+          "deva": "८.३४",
+          "gloss": "8.34"
+        }
+      ]
+    },
+    {
+      "number": "8.35",
+      "translation": "By truth the sacrifices [stand].",
+      "words": [
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth"
+        },
+        {
+          "deva": "यज्ञाः",
+          "gloss": "the sacrifices"
+        },
+        {
+          "deva": "८.३५",
+          "gloss": "8.35"
+        }
+      ]
+    },
+    {
+      "number": "8.36",
+      "translation": "A thousand horse-sacrifices and truth, weighed on a balance: truth indeed excels a thousand horse-sacrifices.",
+      "words": [
+        {
+          "deva": "अश्वमेधसहस्रं",
+          "gloss": "a thousand horse-sacrifices (aśvamedha)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सत्यं",
+          "gloss": "truth"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तुलया",
+          "gloss": "on a balance"
+        },
+        {
+          "deva": "धृतम्",
+          "gloss": "weighed/held"
+        },
+        {
+          "deva": "अश्वमेधसहस्राद्",
+          "gloss": "than a thousand horse-sacrifices"
+        },
+        {
+          "deva": "धि",
+          "gloss": "for/indeed (hi)"
+        },
+        {
+          "deva": "सत्यम्",
+          "gloss": "truth"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone/indeed"
+        },
+        {
+          "deva": "विशिष्यते",
+          "gloss": "excels/is distinguished"
+        },
+        {
+          "deva": "८.३६",
+          "gloss": "8.36"
+        }
+      ]
+    },
+    {
+      "number": "8.37",
+      "translation": "Those who, though knowing, remain silent in the matter of witnessing—they are equal to the sins of false witnesses, and also in punishment.",
+      "words": [
+        {
+          "deva": "जानन्तो",
+          "gloss": "knowing"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for/indeed (hi)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "साक्ष्ये",
+          "gloss": "in the matter of witnessing"
+        },
+        {
+          "deva": "तूष्णींभूता",
+          "gloss": "become silent"
+        },
+        {
+          "deva": "उदासते",
+          "gloss": "remain indifferent/sit"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "कूटसाक्षिणां",
+          "gloss": "of false witnesses"
+        },
+        {
+          "deva": "पापैस्",
+          "gloss": "with the sins"
+        },
+        {
+          "deva": "तुल्या",
+          "gloss": "equal"
+        },
+        {
+          "deva": "दण्डेन",
+          "gloss": "in punishment"
+        },
+        {
+          "deva": "चाप्य्",
+          "gloss": "and also (ca + api)"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then/moreover"
+        },
+        {
+          "deva": "८.३७",
+          "gloss": "8.37"
+        }
+      ]
+    },
+    {
+      "number": "8.38",
+      "translation": "Thus indeed the king should question the witnesses in order of varṇa.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed (hi)"
+        },
+        {
+          "deva": "साक्षिणः",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "पृच्छेद्",
+          "gloss": "should question"
+        },
+        {
+          "deva": "वर्णानुक्रमतो",
+          "gloss": "in order of varṇa/class"
+        },
+        {
+          "deva": "नृपः",
+          "gloss": "the king"
+        },
+        {
+          "deva": "८.३८",
+          "gloss": "8.38"
+        }
+      ]
+    },
+    {
+      "number": "8.39",
+      "translation": "He whose witnesses declare his claim true becomes victorious; otherwise, the defeat of the litigant is certain.",
+      "words": [
+        {
+          "deva": "यस्योचुः",
+          "gloss": "of whom they have declared (yasya + ūcuḥ)"
+        },
+        {
+          "deva": "साक्षिणः",
+          "gloss": "witnesses"
+        },
+        {
+          "deva": "सत्यां",
+          "gloss": "true"
+        },
+        {
+          "deva": "प्रतिज्ञां",
+          "gloss": "claim/declaration"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "जयी",
+          "gloss": "victorious"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "अन्यथा",
+          "gloss": "otherwise"
+        },
+        {
+          "deva": "वादिनो",
+          "gloss": "of the litigant (vādin)"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "ध्रुवस्",
+          "gloss": "certain"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "पराजयः",
+          "gloss": "defeat"
+        },
+        {
+          "deva": "८.३९",
+          "gloss": "8.39"
+        }
+      ]
+    },
+    {
+      "number": "8.40",
+      "translation": "In disagreement among witnesses the king should accept the majority; among equals, those superior in quality; and in disagreement among qualified [witnesses], the best of the twice-born.",
+      "words": [
+        {
+          "deva": "बहुत्वं",
+          "gloss": "the majority"
+        },
+        {
+          "deva": "प्रतिगृह्णीयात्",
+          "gloss": "should accept"
+        },
+        {
+          "deva": "साक्षिद्वैधे",
+          "gloss": "when witnesses disagree"
+        },
+        {
+          "deva": "नराधिपः",
+          "gloss": "the king (narādhipa)"
+        },
+        {
+          "deva": "समेषु",
+          "gloss": "among equal ones"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गुणोत्कृष्टान्",
+          "gloss": "those superior in quality"
+        },
+        {
+          "deva": "गुणिद्वैधे",
+          "gloss": "when the qualified disagree"
+        },
+        {
+          "deva": "द्विजोत्तमान्",
+          "gloss": "the best of the twice-born"
+        },
+        {
+          "deva": "८.४०",
+          "gloss": "8.40"
+        }
+      ]
+    },
+    {
+      "number": "8.41",
+      "translation": "In whatever dispute a false witness speaks untruth, that respective matter is to be reversed; and what was done becomes undone.",
+      "words": [
+        {
+          "deva": "यस्मिन्",
+          "gloss": "in whatever"
+        },
+        {
+          "deva": "यस्मिन्",
+          "gloss": "in whatever"
+        },
+        {
+          "deva": "विवादे",
+          "gloss": "dispute"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "कूटसाक्ष्य्",
+          "gloss": "a false witness (sandhi form of kūṭasākṣī)"
+        },
+        {
+          "deva": "अनृतं",
+          "gloss": "untruth"
+        },
+        {
+          "deva": "वदेत्",
+          "gloss": "would speak"
+        },
+        {
+          "deva": "तत्तत्कार्यं",
+          "gloss": "that respective matter/transaction"
+        },
+        {
+          "deva": "निवर्तेत",
+          "gloss": "should be reversed/withdrawn"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "done"
+        },
+        {
+          "deva": "चाप्य्",
+          "gloss": "and also (ca + api)"
+        },
+        {
+          "deva": "अकृतं",
+          "gloss": "undone"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "would become"
+        },
+        {
+          "deva": "८.४१",
+          "gloss": "8.41"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "8.2",
+      "reading": "व्यसनिरागान्धाः",
+      "note": "Compound segmentation is uncertain (vyasana-rāga-andha or similar); rendered provisionally as 'blinded by passion for vice'."
+    },
+    {
+      "unit": "8.3",
+      "reading": "रिपुमित्रार्थसंबन्धिविकर्मदृष्टदोषसहायाश्",
+      "note": "Long compound: whether दृष्टदोष and सहाय are separate categories and how रिपुमित्रार्थसंबन्धि modifies विकर्म is uncertain; rendered provisionally."
+    },
+    {
+      "unit": "8.5",
+      "reading": "एकश् चासाक्षी",
+      "note": "The fragment is elliptical and may mean 'a single person is not a valid witness' or continue 8.4 ('and one [who comes forward] is no witness'); rendered provisionally."
+    },
+    {
+      "unit": "8.11",
+      "reading": "आधर्यं",
+      "note": "आधर्यम् is rare/ambiguous here ('support, basis, ground'); rendered tentatively as 'support'."
+    },
+    {
+      "unit": "8.17",
+      "reading": "गोदशकस्य",
+      "note": "Whether गोदशक means a tenth of a cow, ten cows, or a tenth share of cow's produce is uncertain; rendered literally as 'of a tenth part of a cow'."
+    },
+    {
+      "unit": "8.41",
+      "reading": "कूटसाक्ष्य्",
+      "note": "Printed sandhi spelling कूटसाक्ष्य् stands for कूटसाक्षी before a vowel (kūṭasākṣī anṛtam); retained unnormalized as one token."
+    }
+  ]
+}

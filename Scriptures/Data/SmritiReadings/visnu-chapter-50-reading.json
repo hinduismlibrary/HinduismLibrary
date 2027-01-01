@@ -1,0 +1,1368 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 50",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_50.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-050.txt",
+    "sha256": "3e47b44b91ed8ff8611d79d05d43ea36e7f6ba9630059aae83341be9b8ceb3f6",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 50; direct mūla p/lg elements with IDs ViS_50.1–ViS_50.50 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "50.1",
+      "translation": "Having made a leaf-hut in the forest, he should dwell (there).",
+      "words": [
+        {
+          "deva": "वने",
+          "gloss": "in the forest"
+        },
+        {
+          "deva": "पर्णकुटीं",
+          "gloss": "a hut of leaves (parṇakuṭī)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "वसेत्",
+          "gloss": "he should dwell"
+        },
+        {
+          "deva": "५०.१",
+          "gloss": "50.1"
+        }
+      ]
+    },
+    {
+      "number": "50.2",
+      "translation": "He should bathe three times a day (at the three savanas).",
+      "words": [
+        {
+          "deva": "त्रिषवणं",
+          "gloss": "at the three savanas (three times a day)"
+        },
+        {
+          "deva": "स्नायात्",
+          "gloss": "he should bathe"
+        },
+        {
+          "deva": "५०.२",
+          "gloss": "50.2"
+        }
+      ]
+    },
+    {
+      "number": "50.3",
+      "translation": "And announcing his own deed, he should seek alms from village to village.",
+      "words": [
+        {
+          "deva": "स्वकर्म",
+          "gloss": "his own deed"
+        },
+        {
+          "deva": "चाचक्षाणो",
+          "gloss": "and announcing (ca + ācakṣāṇa)"
+        },
+        {
+          "deva": "ग्रामे",
+          "gloss": "in village"
+        },
+        {
+          "deva": "ग्रामे",
+          "gloss": "after village (village by village)"
+        },
+        {
+          "deva": "भैक्ष्यम्",
+          "gloss": "alms / begged food"
+        },
+        {
+          "deva": "आचरेत्",
+          "gloss": "he should seek / practice"
+        },
+        {
+          "deva": "५०.३",
+          "gloss": "50.3"
+        }
+      ]
+    },
+    {
+      "number": "50.4",
+      "translation": "And he should lie on grass.",
+      "words": [
+        {
+          "deva": "तृणशायी",
+          "gloss": "lying on grass (tṛṇaśāyin)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "५०.४",
+          "gloss": "50.4"
+        }
+      ]
+    },
+    {
+      "number": "50.5",
+      "translation": "This is the great vow (Mahāvrata).",
+      "words": [
+        {
+          "deva": "एतन्",
+          "gloss": "this"
+        },
+        {
+          "deva": "महाव्रतम्",
+          "gloss": "the great vow (mahāvrata)"
+        },
+        {
+          "deva": "५०.५",
+          "gloss": "50.5"
+        }
+      ]
+    },
+    {
+      "number": "50.6",
+      "translation": "Having killed a brāhmaṇa, he should perform (this Mahāvrata) for twelve years.",
+      "words": [
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "द्वादशसंवत्सरं",
+          "gloss": "for twelve years"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५०.६",
+          "gloss": "50.6"
+        }
+      ]
+    },
+    {
+      "number": "50.7",
+      "translation": "(Having killed) a kṣatriya or a vaiśya engaged in a sacrifice.",
+      "words": [
+        {
+          "deva": "यागस्थं",
+          "gloss": "engaged in a sacrifice (yāgastha)"
+        },
+        {
+          "deva": "क्षत्रियं",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "वैश्यं",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "५०.७",
+          "gloss": "50.7"
+        }
+      ]
+    },
+    {
+      "number": "50.8",
+      "translation": "(Having killed) a pregnant or menstruating woman.",
+      "words": [
+        {
+          "deva": "गुर्विणीं",
+          "gloss": "a pregnant (woman)"
+        },
+        {
+          "deva": "रजस्वलां",
+          "gloss": "a menstruating (woman)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "५०.८",
+          "gloss": "50.8"
+        }
+      ]
+    },
+    {
+      "number": "50.9",
+      "translation": "(Having killed) a woman of another gotra (atrigotrā).",
+      "words": [
+        {
+          "deva": "अत्रिगोत्रां",
+          "gloss": "of another gotra (atrigotrā; uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "नारीम्",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "५०.९",
+          "gloss": "50.9"
+        }
+      ]
+    },
+    {
+      "number": "50.10",
+      "translation": "(Having killed) a friend.",
+      "words": [
+        {
+          "deva": "मित्रं",
+          "gloss": "a friend"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "५०.१०",
+          "gloss": "50.10"
+        }
+      ]
+    },
+    {
+      "number": "50.11",
+      "translation": "On the killing of a king, he should perform the Mahāvrata itself doubled.",
+      "words": [
+        {
+          "deva": "नृपतिवधे",
+          "gloss": "on the killing of a king (nṛpati)"
+        },
+        {
+          "deva": "महाव्रतम्",
+          "gloss": "the great vow (mahāvrata)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "itself / indeed (eva)"
+        },
+        {
+          "deva": "द्विगुणं",
+          "gloss": "doubled (twofold)"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५०.११",
+          "gloss": "50.11"
+        }
+      ]
+    },
+    {
+      "number": "50.12",
+      "translation": "Three-quarters (of it) for the killing of a kṣatriya.",
+      "words": [
+        {
+          "deva": "पादोनं",
+          "gloss": "a quarter less (three-quarters)"
+        },
+        {
+          "deva": "क्षत्रियवधे",
+          "gloss": "for the killing of a kṣatriya"
+        },
+        {
+          "deva": "५०.१२",
+          "gloss": "50.12"
+        }
+      ]
+    },
+    {
+      "number": "50.13",
+      "translation": "Half (of it) for the killing of a vaiśya.",
+      "words": [
+        {
+          "deva": "अर्धं",
+          "gloss": "half"
+        },
+        {
+          "deva": "वैश्यवधे",
+          "gloss": "for the killing of a vaiśya"
+        },
+        {
+          "deva": "५०.१३",
+          "gloss": "50.13"
+        }
+      ]
+    },
+    {
+      "number": "50.14",
+      "translation": "Half of that for the killing of a śūdra.",
+      "words": [
+        {
+          "deva": "तदर्धं",
+          "gloss": "half of that"
+        },
+        {
+          "deva": "शूद्रवधे",
+          "gloss": "for the killing of a śūdra"
+        },
+        {
+          "deva": "५०.१४",
+          "gloss": "50.14"
+        }
+      ]
+    },
+    {
+      "number": "50.15",
+      "translation": "In all (these cases), he should be one whose standard is a corpse's head.",
+      "words": [
+        {
+          "deva": "सर्वेषु",
+          "gloss": "in all (cases)"
+        },
+        {
+          "deva": "शवशिरोध्वजी",
+          "gloss": "bearing a corpse's head as his standard (śavaśirodhvajin)"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "५०.१५",
+          "gloss": "50.15"
+        }
+      ]
+    },
+    {
+      "number": "50.16",
+      "translation": "For one month, having had himself shaved, he should follow the cows.",
+      "words": [
+        {
+          "deva": "मासम्",
+          "gloss": "month"
+        },
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "कृतवापनो",
+          "gloss": "having had himself shaved (kṛtavāpana)"
+        },
+        {
+          "deva": "गवाम्",
+          "gloss": "of the cows"
+        },
+        {
+          "deva": "अनुगमनं",
+          "gloss": "following"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५०.१६",
+          "gloss": "50.16"
+        }
+      ]
+    },
+    {
+      "number": "50.17",
+      "translation": "When they are sitting, he should sit.",
+      "words": [
+        {
+          "deva": "तास्व्",
+          "gloss": "when they (the cows)"
+        },
+        {
+          "deva": "आसीनास्व्",
+          "gloss": "are sitting"
+        },
+        {
+          "deva": "आसीत",
+          "gloss": "he should sit"
+        },
+        {
+          "deva": "५०.१७",
+          "gloss": "50.17"
+        }
+      ]
+    },
+    {
+      "number": "50.18",
+      "translation": "And when they are standing, he should stand.",
+      "words": [
+        {
+          "deva": "स्थितासु",
+          "gloss": "when (they are) standing"
+        },
+        {
+          "deva": "स्थितश्",
+          "gloss": "standing"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "५०.१८",
+          "gloss": "50.18"
+        }
+      ]
+    },
+    {
+      "number": "50.19",
+      "translation": "And he should raise up those that have fallen.",
+      "words": [
+        {
+          "deva": "सन्नां",
+          "gloss": "those that have sunk down / fallen (sanna)"
+        },
+        {
+          "deva": "चोद्धरेत्",
+          "gloss": "and he should raise up (ca + uddharet)"
+        },
+        {
+          "deva": "५०.१९",
+          "gloss": "50.19"
+        }
+      ]
+    },
+    {
+      "number": "50.20",
+      "translation": "And he should protect (them) from dangers.",
+      "words": [
+        {
+          "deva": "भयेभ्यश्",
+          "gloss": "from dangers / fears"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "रक्षेत्",
+          "gloss": "he should protect"
+        },
+        {
+          "deva": "५०.२०",
+          "gloss": "50.20"
+        }
+      ]
+    },
+    {
+      "number": "50.21",
+      "translation": "Without providing them protection from cold and the like, he should not do so for himself.",
+      "words": [
+        {
+          "deva": "तासां",
+          "gloss": "for them (the cows)"
+        },
+        {
+          "deva": "शीतादित्राणम्",
+          "gloss": "protection from cold and the like"
+        },
+        {
+          "deva": "अकृत्वा",
+          "gloss": "not having done"
+        },
+        {
+          "deva": "नात्मनः",
+          "gloss": "not for himself (na + ātmanaḥ)"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "५०.२१",
+          "gloss": "50.21"
+        }
+      ]
+    },
+    {
+      "number": "50.22",
+      "translation": "He should bathe with cow urine.",
+      "words": [
+        {
+          "deva": "गोमूत्रेण",
+          "gloss": "with cow urine"
+        },
+        {
+          "deva": "स्नायात्",
+          "gloss": "he should bathe"
+        },
+        {
+          "deva": "५०.२२",
+          "gloss": "50.22"
+        }
+      ]
+    },
+    {
+      "number": "50.23",
+      "translation": "And he should subsist on cow products.",
+      "words": [
+        {
+          "deva": "गोरसैश्",
+          "gloss": "with cow products (gorasa)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should subsist"
+        },
+        {
+          "deva": "५०.२३",
+          "gloss": "50.23"
+        }
+      ]
+    },
+    {
+      "number": "50.24",
+      "translation": "He should perform this cow-vow for the killing of a cow.",
+      "words": [
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "गोव्रतं",
+          "gloss": "cow-vow (govrata)"
+        },
+        {
+          "deva": "गोवधे",
+          "gloss": "for the killing of a cow"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५०.२४",
+          "gloss": "50.24"
+        }
+      ]
+    },
+    {
+      "number": "50.25",
+      "translation": "Having killed an elephant, he should give five dark-blue bulls.",
+      "words": [
+        {
+          "deva": "गजं",
+          "gloss": "an elephant"
+        },
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "पञ्च",
+          "gloss": "five"
+        },
+        {
+          "deva": "नीलवृषभान्",
+          "gloss": "dark-blue bulls (nīlavṛṣabha)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५०.२५",
+          "gloss": "50.25"
+        }
+      ]
+    },
+    {
+      "number": "50.26",
+      "translation": "(Having killed) a horse, (he should give) a garment.",
+      "words": [
+        {
+          "deva": "तुरगं",
+          "gloss": "a horse"
+        },
+        {
+          "deva": "वासः",
+          "gloss": "a garment"
+        },
+        {
+          "deva": "५०.२६",
+          "gloss": "50.26"
+        }
+      ]
+    },
+    {
+      "number": "50.27",
+      "translation": "(He should give) a one-year-old bullock for the killing of an ass.",
+      "words": [
+        {
+          "deva": "एकहायनम्",
+          "gloss": "one-year-old"
+        },
+        {
+          "deva": "अनड्वाहं",
+          "gloss": "a bullock (anaḍvāh)"
+        },
+        {
+          "deva": "खरवधे",
+          "gloss": "for the killing of an ass"
+        },
+        {
+          "deva": "५०.२७",
+          "gloss": "50.27"
+        }
+      ]
+    },
+    {
+      "number": "50.28",
+      "translation": "And (the same) for the killing of a ram or a goat.",
+      "words": [
+        {
+          "deva": "मेषाजवधे",
+          "gloss": "for the killing of a ram or a goat (meṣa-aja)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५०.२८",
+          "gloss": "50.28"
+        }
+      ]
+    },
+    {
+      "number": "50.29",
+      "translation": "(He should give) a golden kṛṣṇala for the killing of a camel.",
+      "words": [
+        {
+          "deva": "सुवर्णकृष्णलम्",
+          "gloss": "a golden kṛṣṇala (gold coin/ornament)"
+        },
+        {
+          "deva": "उष्ट्रवधे",
+          "gloss": "for the killing of a camel"
+        },
+        {
+          "deva": "५०.२९",
+          "gloss": "50.29"
+        }
+      ]
+    },
+    {
+      "number": "50.30",
+      "translation": "Having killed a dog, he should fast for three nights.",
+      "words": [
+        {
+          "deva": "श्वानं",
+          "gloss": "a dog"
+        },
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५०.३०",
+          "gloss": "50.30"
+        }
+      ]
+    },
+    {
+      "number": "50.31",
+      "translation": "Having killed any one of a mouse, cat, mongoose, frog, ḍuṇḍubha snake, or python, having fasted and fed a brāhmaṇa with kṛsara, he should give an iron staff as the dakṣiṇā.",
+      "words": [
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "मूषकमार्जारनकुलमण्डूकडुण्डुभाजगराणाम्",
+          "gloss": "of a mouse, cat, mongoose, frog, ḍuṇḍubha snake, or python"
+        },
+        {
+          "deva": "अन्यतमम्",
+          "gloss": "any one"
+        },
+        {
+          "deva": "उपोषितः",
+          "gloss": "having fasted"
+        },
+        {
+          "deva": "कृसरं",
+          "gloss": "kṛsara (rice-and-lentil dish)"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "भोजयित्वा",
+          "gloss": "having fed"
+        },
+        {
+          "deva": "लोहदण्डं",
+          "gloss": "an iron staff"
+        },
+        {
+          "deva": "दक्षिणां",
+          "gloss": "as dakṣiṇā (gift)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५०.३१",
+          "gloss": "50.31"
+        }
+      ]
+    },
+    {
+      "number": "50.32",
+      "translation": "On the killing of a monitor lizard, owl, crow, or fish, he should fast for three nights.",
+      "words": [
+        {
+          "deva": "गोधोलूककाकझषवधे",
+          "gloss": "on the killing of a monitor lizard, owl, crow, or fish"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५०.३२",
+          "gloss": "50.32"
+        }
+      ]
+    },
+    {
+      "number": "50.33",
+      "translation": "Having killed any one of the haṃsa, baka, balākā, madgu, monkey, śyena, bhāsa, or cakravāka, he should give a cow to a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "हंसबकबलाकामद्गुवानरश्येनभासचक्रवाकानाम्",
+          "gloss": "of haṃsa, baka, balākā, madgu, monkey, śyena, bhāsa, and cakravāka birds"
+        },
+        {
+          "deva": "अन्यतमं",
+          "gloss": "any one"
+        },
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "ब्राह्मणाय",
+          "gloss": "to a brāhmaṇa"
+        },
+        {
+          "deva": "गां",
+          "gloss": "a cow"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५०.३३",
+          "gloss": "50.33"
+        }
+      ]
+    },
+    {
+      "number": "50.34",
+      "translation": "Having killed a snake, he should give a black-iron abhrī (implement).",
+      "words": [
+        {
+          "deva": "सर्पं",
+          "gloss": "a snake"
+        },
+        {
+          "deva": "हत्वाभ्रीं",
+          "gloss": "having killed; an abhrī (iron implement; uncertain) [hatvā + abhrīm]"
+        },
+        {
+          "deva": "कार्ष्णायसीं",
+          "gloss": "made of black iron (kārṣṇāyasī)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५०.३४",
+          "gloss": "50.34"
+        }
+      ]
+    },
+    {
+      "number": "50.35",
+      "translation": "Having killed a ṣaṇḍha (eunuch), (he should give) a bundle of straw.",
+      "words": [
+        {
+          "deva": "षण्ढं",
+          "gloss": "a ṣaṇḍha (eunuch/impotent man)"
+        },
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "पलालभारकम्",
+          "gloss": "a bundle of straw (palālabhāraka)"
+        },
+        {
+          "deva": "५०.३५",
+          "gloss": "50.35"
+        }
+      ]
+    },
+    {
+      "number": "50.36",
+      "translation": "Having killed a boar, (he should give) a pot of ghee.",
+      "words": [
+        {
+          "deva": "वराहं",
+          "gloss": "a boar"
+        },
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "घृतकुम्भम्",
+          "gloss": "a pot of ghee"
+        },
+        {
+          "deva": "५०.३६",
+          "gloss": "50.36"
+        }
+      ]
+    },
+    {
+      "number": "50.37",
+      "translation": "(Having killed) a tittiri (partridge), (he should give) a droṇa of sesame.",
+      "words": [
+        {
+          "deva": "तित्तिरिं",
+          "gloss": "a tittiri (partridge)"
+        },
+        {
+          "deva": "तिलद्रोणम्",
+          "gloss": "a droṇa of sesame"
+        },
+        {
+          "deva": "५०.३७",
+          "gloss": "50.37"
+        }
+      ]
+    },
+    {
+      "number": "50.38",
+      "translation": "(Having killed) a parrot, (he should give) a two-year-old calf.",
+      "words": [
+        {
+          "deva": "शुकं",
+          "gloss": "a parrot"
+        },
+        {
+          "deva": "द्विहायनवत्सम्",
+          "gloss": "a two-year-old calf"
+        },
+        {
+          "deva": "५०.३८",
+          "gloss": "50.38"
+        }
+      ]
+    },
+    {
+      "number": "50.39",
+      "translation": "(Having killed) a krauñca, (he should give) a three-year-old (calf).",
+      "words": [
+        {
+          "deva": "क्रौञ्चं",
+          "gloss": "a krauñca bird"
+        },
+        {
+          "deva": "त्रिहायनम्",
+          "gloss": "a three-year-old (calf)"
+        },
+        {
+          "deva": "५०.३९",
+          "gloss": "50.39"
+        }
+      ]
+    },
+    {
+      "number": "50.40",
+      "translation": "On the killing of a carnivorous animal, he should give a milch cow.",
+      "words": [
+        {
+          "deva": "क्रव्यादमृगवधे",
+          "gloss": "on the killing of a carnivorous animal"
+        },
+        {
+          "deva": "पयस्विनीं",
+          "gloss": "a milch (cow)"
+        },
+        {
+          "deva": "गां",
+          "gloss": "cow"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५०.४०",
+          "gloss": "50.40"
+        }
+      ]
+    },
+    {
+      "number": "50.41",
+      "translation": "On the killing of a non-carnivorous animal, (he should give) a vatsatarī (young cow).",
+      "words": [
+        {
+          "deva": "अक्रव्यादमृगवधे",
+          "gloss": "on the killing of a non-carnivorous animal"
+        },
+        {
+          "deva": "वत्सतरीम्",
+          "gloss": "a young cow/heifer (vatsatarī)"
+        },
+        {
+          "deva": "५०.४१",
+          "gloss": "50.41"
+        }
+      ]
+    },
+    {
+      "number": "50.42",
+      "translation": "On the killing of an unmentioned animal, he should subsist on milk for three nights.",
+      "words": [
+        {
+          "deva": "अनुक्तमृगवधे",
+          "gloss": "on the killing of an unmentioned animal"
+        },
+        {
+          "deva": "त्रिरात्रं",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "with milk"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should subsist"
+        },
+        {
+          "deva": "५०.४२",
+          "gloss": "50.42"
+        }
+      ]
+    },
+    {
+      "number": "50.43",
+      "translation": "On the killing of a bird, he should eat only at night.",
+      "words": [
+        {
+          "deva": "पक्षिवधे",
+          "gloss": "on the killing of a bird"
+        },
+        {
+          "deva": "नक्ताशी",
+          "gloss": "eating only at night (naktāśin)"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "he should be"
+        },
+        {
+          "deva": "५०.४३",
+          "gloss": "50.43"
+        }
+      ]
+    },
+    {
+      "number": "50.44",
+      "translation": "Or he should give a silver māṣa.",
+      "words": [
+        {
+          "deva": "रूप्यमाषं",
+          "gloss": "a silver māṣa (coin)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "५०.४४",
+          "gloss": "50.44"
+        }
+      ]
+    },
+    {
+      "number": "50.45",
+      "translation": "Having killed a water-dwelling creature, he should fast.",
+      "words": [
+        {
+          "deva": "हत्वा",
+          "gloss": "having killed"
+        },
+        {
+          "deva": "जलचरम्",
+          "gloss": "a water-dwelling creature (aquatic animal)"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५०.४५",
+          "gloss": "50.45"
+        }
+      ]
+    },
+    {
+      "number": "50.46",
+      "translation": "But when the killing of a thousand creatures having bones is complete, and when a cart(-load) of the boneless is complete, he should perform the vow for killing a śūdra.",
+      "words": [
+        {
+          "deva": "अस्थन्वतां",
+          "gloss": "of those having bones (asthanvat)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सत्त्वानां",
+          "gloss": "of creatures / beings (sattva)"
+        },
+        {
+          "deva": "सहस्रस्य",
+          "gloss": "of a thousand"
+        },
+        {
+          "deva": "प्रमापणे",
+          "gloss": "on the destruction / killing"
+        },
+        {
+          "deva": "पूर्णे",
+          "gloss": "being complete"
+        },
+        {
+          "deva": "चानस्य्",
+          "gloss": "and of a cart (ca + anasy; uncertain)"
+        },
+        {
+          "deva": "अनस्थ्नां",
+          "gloss": "of the boneless (anasthnām)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "शूद्रहत्याव्रतं",
+          "gloss": "the vow for killing a śūdra (śūdrahātyāvrata)"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५०.४६",
+          "gloss": "50.46"
+        }
+      ]
+    },
+    {
+      "number": "50.47",
+      "translation": "But he should give a little to a brāhmaṇa for the killing of bone-bearing creatures; and in the case of harming the boneless, he becomes purified by prāṇāyāma.",
+      "words": [
+        {
+          "deva": "किंचिद्",
+          "gloss": "a little"
+        },
+        {
+          "deva": "एव",
+          "gloss": "just / indeed (eva)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "विप्राय",
+          "gloss": "to a brāhmaṇa"
+        },
+        {
+          "deva": "दद्याद्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "अस्थिमतां",
+          "gloss": "of those having bones"
+        },
+        {
+          "deva": "वधे",
+          "gloss": "in the killing"
+        },
+        {
+          "deva": "अनस्ह्थ्नां",
+          "gloss": "of the boneless (irregular spelling; uncertain)"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed (ca + eva)"
+        },
+        {
+          "deva": "हिंसायां",
+          "gloss": "in harming / injury"
+        },
+        {
+          "deva": "प्राणायामेन",
+          "gloss": "by prāṇāyāma (breath control)"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "he becomes purified"
+        },
+        {
+          "deva": "५०.४७",
+          "gloss": "50.47"
+        }
+      ]
+    },
+    {
+      "number": "50.48",
+      "translation": "But on cutting down fruit-bearing trees, a hundred ṛk verses are to be muttered; and (the same) for shrubs, creepers, vines, and flowering plants.",
+      "words": [
+        {
+          "deva": "फलदानां",
+          "gloss": "of fruit-bearing"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "वृक्षाणां",
+          "gloss": "of trees"
+        },
+        {
+          "deva": "छेदने",
+          "gloss": "on cutting"
+        },
+        {
+          "deva": "जप्यम्",
+          "gloss": "to be muttered"
+        },
+        {
+          "deva": "ऋक्शतम्",
+          "gloss": "a hundred ṛk (verses)"
+        },
+        {
+          "deva": "गुल्मवल्लीलतानां",
+          "gloss": "of shrubs, creepers, and vines"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुष्पितानां",
+          "gloss": "of flowering"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वीरुधाम्",
+          "gloss": "of plants (vīrudh)"
+        },
+        {
+          "deva": "५०.४८",
+          "gloss": "50.48"
+        }
+      ]
+    },
+    {
+      "number": "50.49",
+      "translation": "For creatures born from food and the like, for those born from sap, and in every case for those arising from fruits and flowers, drinking ghee is the purification.",
+      "words": [
+        {
+          "deva": "अन्नाद्यजानां",
+          "gloss": "of those born from food and the like"
+        },
+        {
+          "deva": "सत्त्वानां",
+          "gloss": "of creatures (sattva)"
+        },
+        {
+          "deva": "रसजानां",
+          "gloss": "of those born from sap (rasa)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वशः",
+          "gloss": "in every case / universally"
+        },
+        {
+          "deva": "फलपुष्पोद्भवानां",
+          "gloss": "of those arising from fruits and flowers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "घृतप्राशो",
+          "gloss": "drinking ghee (ghṛta-prāśa)"
+        },
+        {
+          "deva": "विशोधनम्",
+          "gloss": "purification"
+        },
+        {
+          "deva": "५०.४९",
+          "gloss": "50.49"
+        }
+      ]
+    },
+    {
+      "number": "50.50",
+      "translation": "On the wanton taking of herbs born in ploughed land or grown of themselves in the forest, he should follow a cow for one day, subsisting on milk.",
+      "words": [
+        {
+          "deva": "कृष्टजानाम्",
+          "gloss": "of those born in ploughed land (cultivated)"
+        },
+        {
+          "deva": "ओषधीनां",
+          "gloss": "of herbs / plants (oṣadhi)"
+        },
+        {
+          "deva": "जातानां",
+          "gloss": "of those grown / born"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "by themselves"
+        },
+        {
+          "deva": "वने",
+          "gloss": "in the forest"
+        },
+        {
+          "deva": "वृथालम्भे",
+          "gloss": "on taking in vain / wantonly (vṛthā-lambha)"
+        },
+        {
+          "deva": "ऽनुगच्छेद्",
+          "gloss": "he should follow (anugacchet)"
+        },
+        {
+          "deva": "गां",
+          "gloss": "a cow"
+        },
+        {
+          "deva": "दिनम्",
+          "gloss": "day"
+        },
+        {
+          "deva": "एकम्",
+          "gloss": "one"
+        },
+        {
+          "deva": "पयोव्रतः",
+          "gloss": "with a milk-vow (payovrata)"
+        },
+        {
+          "deva": "५०.५०",
+          "gloss": "50.50"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "50.9",
+      "reading": "अत्रिगोत्रां",
+      "note": "The compound atri-gotrā is ambiguous: it may mean 'of another/different family (gotra)' or literally 'belonging to Atri's gotra'; the commentarial tradition takes it as a woman of a different gotra. Glossed tentatively as 'of another gotra'."
+    },
+    {
+      "unit": "50.34",
+      "reading": "हत्वाभ्रीं",
+      "note": "The printed token fuses हत्वा + अभ्रीं. The exact object denoted by अभ्री (abhri, feminine) is uncertain, probably a black-iron implement or weapon (cf. Manu 11.134); glossed generically."
+    },
+    {
+      "unit": "50.46",
+      "reading": "चानस्य्",
+      "note": "Irregular printed form (ca + anasy/anasi?) with an unexpected ending; the commentarial tradition explains anas as 'cart' and the sense as a cartload (of boneless creatures). Retained as printed and translated tentatively as 'and of a cart'."
+    },
+    {
+      "unit": "50.47",
+      "reading": "अनस्ह्थ्नां",
+      "note": "Irregular printed spelling (with -स्ह्थ्न-), evidently for अनस्थ्नां (anasthnām), 'of the boneless'; retained as printed and glossed accordingly."
+    }
+  ]
+}

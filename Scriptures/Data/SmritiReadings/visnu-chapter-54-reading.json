@@ -1,0 +1,1370 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 54",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_54.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-054.txt",
+    "sha256": "33618b7bd4dc384375c60ac5e6f67c81b8941cac26a460c995afd073cf21f06a",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 54; direct mūla p/lg elements with IDs ViS_54.1–ViS_54.34 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "54.1",
+      "translation": "He who associates with a sinner should perform the penance of that very one.",
+      "words": [
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "पापात्मा",
+          "gloss": "a sinner"
+        },
+        {
+          "deva": "येन",
+          "gloss": "with whom"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "संयुज्यते",
+          "gloss": "is associated"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "तस्यैव",
+          "gloss": "of that very one"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "penance"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५४.१",
+          "gloss": "54.1"
+        }
+      ]
+    },
+    {
+      "number": "54.2",
+      "translation": "Having drunk water from a well [containing] a dead five-clawed animal, or from one utterly polluted, a brāhmaṇa should fast for three nights.",
+      "words": [
+        {
+          "deva": "मृतपञ्चनखात्",
+          "gloss": "from [a well] with a dead five-clawed animal"
+        },
+        {
+          "deva": "कूपाद्",
+          "gloss": "from a well"
+        },
+        {
+          "deva": "अत्यन्तोपहताच्",
+          "gloss": "from one utterly polluted"
+        },
+        {
+          "deva": "चोदकं",
+          "gloss": "and water"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "ब्राहमणस्",
+          "gloss": "a brāhmaṇa (uncertain)"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५४.२",
+          "gloss": "54.2"
+        }
+      ]
+    },
+    {
+      "number": "54.3",
+      "translation": "A kṣatriya [should fast] for two days.",
+      "words": [
+        {
+          "deva": "द्व्यहं",
+          "gloss": "for two days"
+        },
+        {
+          "deva": "राजन्यः",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "५४.३",
+          "gloss": "54.3"
+        }
+      ]
+    },
+    {
+      "number": "54.4",
+      "translation": "A vaiśya [should fast] for one day.",
+      "words": [
+        {
+          "deva": "एकाहं",
+          "gloss": "for one day"
+        },
+        {
+          "deva": "वैश्यः",
+          "gloss": "a vaiśya"
+        },
+        {
+          "deva": "५४.४",
+          "gloss": "54.4"
+        }
+      ]
+    },
+    {
+      "number": "54.5",
+      "translation": "A śūdra [should fast] for a night.",
+      "words": [
+        {
+          "deva": "शूद्रो",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "नक्तम्",
+          "gloss": "for a night"
+        },
+        {
+          "deva": "५४.५",
+          "gloss": "54.5"
+        }
+      ]
+    },
+    {
+      "number": "54.6",
+      "translation": "And all, at the end of the vow, should drink pañcagavya.",
+      "words": [
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "चान्ते",
+          "gloss": "and at the end"
+        },
+        {
+          "deva": "व्रतस्य",
+          "gloss": "of the vow"
+        },
+        {
+          "deva": "पञ्चगव्यं",
+          "gloss": "pañcagavya"
+        },
+        {
+          "deva": "पिबेयुः",
+          "gloss": "they should drink"
+        },
+        {
+          "deva": "५४.६",
+          "gloss": "54.6"
+        }
+      ]
+    },
+    {
+      "number": "54.7",
+      "translation": "A śūdra should drink pañcagavya, but a brāhmaṇa would drink liquor; both of those go to the hell named Mahāraurava.",
+      "words": [
+        {
+          "deva": "पञ्चगव्यं",
+          "gloss": "pañcagavya"
+        },
+        {
+          "deva": "पिबेच्",
+          "gloss": "should drink"
+        },
+        {
+          "deva": "छूद्रो",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "ब्राह्मणस्",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सुरां",
+          "gloss": "liquor (surā)"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "would drink (uncertain)"
+        },
+        {
+          "deva": "उभौ",
+          "gloss": "both"
+        },
+        {
+          "deva": "तौ",
+          "gloss": "those two"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "यातो",
+          "gloss": "go"
+        },
+        {
+          "deva": "महारौरवसंज्ञितम्",
+          "gloss": "named Mahāraurava"
+        },
+        {
+          "deva": "५४.७",
+          "gloss": "54.7"
+        }
+      ]
+    },
+    {
+      "number": "54.8",
+      "translation": "He who approaches his wife in her season, except on a festival day or in illness, should fast for three nights.",
+      "words": [
+        {
+          "deva": "पर्वानारोग्यवर्जम्",
+          "gloss": "except on a festival day or in illness"
+        },
+        {
+          "deva": "ऋताव्",
+          "gloss": "in her season"
+        },
+        {
+          "deva": "अवगच्छन्",
+          "gloss": "approaching"
+        },
+        {
+          "deva": "पत्नीं",
+          "gloss": "his wife"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५४.८",
+          "gloss": "54.8"
+        }
+      ]
+    },
+    {
+      "number": "54.9",
+      "translation": "A false witness should perform the vow for killing a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "कूटसाक्षी",
+          "gloss": "a false witness"
+        },
+        {
+          "deva": "ब्रह्महत्याव्रतं",
+          "gloss": "the vow for killing a brāhmaṇa"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५४.९",
+          "gloss": "54.9"
+        }
+      ]
+    },
+    {
+      "number": "54.10",
+      "translation": "For urinating or defecating without water, bathing with clothes on and a homa with the great vyāhṛtis.",
+      "words": [
+        {
+          "deva": "अनुदकमूत्रपुरीषकरणे",
+          "gloss": "in urinating or defecating without water (uncertain)"
+        },
+        {
+          "deva": "सचैलं",
+          "gloss": "with clothes on"
+        },
+        {
+          "deva": "स्नानं",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "महाव्याहृतिहोमश्",
+          "gloss": "a homa with the great vyāhṛtis"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५४.१०",
+          "gloss": "54.10"
+        }
+      ]
+    },
+    {
+      "number": "54.11",
+      "translation": "Released at sunrise, having bathed with his clothes on, he should recite the Sāvitrī eight hundred times.",
+      "words": [
+        {
+          "deva": "सूर्याभ्युदितनिर्मुक्तः",
+          "gloss": "released at sunrise"
+        },
+        {
+          "deva": "सचैलस्नातः",
+          "gloss": "having bathed with clothes on"
+        },
+        {
+          "deva": "सावित्र्यष्टशतम्",
+          "gloss": "the Sāvitrī eight hundred times"
+        },
+        {
+          "deva": "आवर्तयेत्",
+          "gloss": "he should recite"
+        },
+        {
+          "deva": "५४.११",
+          "gloss": "54.11"
+        }
+      ]
+    },
+    {
+      "number": "54.12",
+      "translation": "Bitten by a dog, jackal, boar, donkey, monkey, crow, or wanton woman, having reached a flowing stream, he should perform sixteen prāṇāyāmas.",
+      "words": [
+        {
+          "deva": "श्वसृगालविड्वराहखरवानरवायसपुंश्चलीभिर्",
+          "gloss": "by a dog, jackal, boar, donkey, monkey, crow, or wanton woman"
+        },
+        {
+          "deva": "दष्टः",
+          "gloss": "bitten"
+        },
+        {
+          "deva": "स्रवन्तीम्",
+          "gloss": "a flowing stream"
+        },
+        {
+          "deva": "आसाद्य",
+          "gloss": "having reached"
+        },
+        {
+          "deva": "षोडश",
+          "gloss": "sixteen"
+        },
+        {
+          "deva": "प्राणायामान्",
+          "gloss": "prāṇāyāmas"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५४.१२",
+          "gloss": "54.12"
+        }
+      ]
+    },
+    {
+      "number": "54.13",
+      "translation": "One who has abandoned the Veda and the sacred fire should bathe three times a day, lie on the ground, and for a year subsist on a single alms meal.",
+      "words": [
+        {
+          "deva": "वेदाग्न्युत्सादी",
+          "gloss": "one who has abandoned the Veda and the sacred fire"
+        },
+        {
+          "deva": "त्रिषवणस्नाय्य्",
+          "gloss": "bathing three times a day"
+        },
+        {
+          "deva": "अधःशायी",
+          "gloss": "lying on the ground"
+        },
+        {
+          "deva": "संवत्सरं",
+          "gloss": "for a year"
+        },
+        {
+          "deva": "सकृद्भैक्ष्येण",
+          "gloss": "with a single alms meal"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should subsist"
+        },
+        {
+          "deva": "५४.१३",
+          "gloss": "54.13"
+        }
+      ]
+    },
+    {
+      "number": "54.14",
+      "translation": "For false boasting, for obstinately maintaining a falsehood against the teacher, and for reviling him, he should subsist on milk for a month.",
+      "words": [
+        {
+          "deva": "समुत्कर्षानृते",
+          "gloss": "in false boasting of superiority"
+        },
+        {
+          "deva": "गुरोश्",
+          "gloss": "of the teacher"
+        },
+        {
+          "deva": "चालीकनिर्बन्धे",
+          "gloss": "and in obstinate assertion of falsehood"
+        },
+        {
+          "deva": "तदाक्षेपणे",
+          "gloss": "in reviling him"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मासं",
+          "gloss": "for a month"
+        },
+        {
+          "deva": "पयसा",
+          "gloss": "on milk"
+        },
+        {
+          "deva": "वर्तेत",
+          "gloss": "he should subsist"
+        },
+        {
+          "deva": "५४.१४",
+          "gloss": "54.14"
+        }
+      ]
+    },
+    {
+      "number": "54.15",
+      "translation": "An atheist, one of atheistic conduct, an ingrate, a fraudulent dealer, and one who destroys the livelihood of brāhmaṇas—these should subsist on alms for a year.",
+      "words": [
+        {
+          "deva": "नास्तिको",
+          "gloss": "an atheist"
+        },
+        {
+          "deva": "नास्तिकवृत्तिः",
+          "gloss": "one of atheistic conduct"
+        },
+        {
+          "deva": "कृतघ्नः",
+          "gloss": "an ingrate"
+        },
+        {
+          "deva": "कूटव्यवहारी",
+          "gloss": "a fraudulent dealer"
+        },
+        {
+          "deva": "ब्राह्मणवृत्तिघ्नश्",
+          "gloss": "one who destroys the brāhmaṇa's livelihood"
+        },
+        {
+          "deva": "चैते",
+          "gloss": "and these"
+        },
+        {
+          "deva": "संवत्सरं",
+          "gloss": "for a year"
+        },
+        {
+          "deva": "भैक्ष्येण",
+          "gloss": "on alms"
+        },
+        {
+          "deva": "वर्तेरन्",
+          "gloss": "they should subsist"
+        },
+        {
+          "deva": "५४.१५",
+          "gloss": "54.15"
+        }
+      ]
+    },
+    {
+      "number": "54.16",
+      "translation": "The parivitti (elder brother married after his younger brother), the parivettā (younger who marries before his elder brother), the woman by whom he is married, the giver, and the officiating priest should perform the cāndrāyaṇa [penance].",
+      "words": [
+        {
+          "deva": "परिवित्तिः",
+          "gloss": "the parivitti (elder brother married after his younger brother)"
+        },
+        {
+          "deva": "परिवेत्ता",
+          "gloss": "the parivettā (younger who marries before his elder brother)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यया",
+          "gloss": "by whom"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "परिविद्यते",
+          "gloss": "he is married"
+        },
+        {
+          "deva": "दाता",
+          "gloss": "the giver"
+        },
+        {
+          "deva": "याजकश्",
+          "gloss": "the officiating priest"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "the cāndrāyaṇa penance"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "५४.१६",
+          "gloss": "54.16"
+        }
+      ]
+    },
+    {
+      "number": "54.17",
+      "translation": "A seller of living beings, land, merit, and soma [should perform] the tapta-kṛcchra [penance].",
+      "words": [
+        {
+          "deva": "प्राणिभूपुण्यसोमविक्रयी",
+          "gloss": "a seller of living beings, land, merit, and soma (uncertain)"
+        },
+        {
+          "deva": "तप्तकृच्छ्रम्",
+          "gloss": "the tapta-kṛcchra penance"
+        },
+        {
+          "deva": "५४.१७",
+          "gloss": "54.17"
+        }
+      ]
+    },
+    {
+      "number": "54.18",
+      "translation": "A seller of fresh herbs, perfumes, flowers, fruits, roots, hides, cane, bamboo splits, chaff, potsherds, hair, ashes, bones, dairy products, oilcake, and sesame oil [should perform] the prājāpatya [penance].",
+      "words": [
+        {
+          "deva": "आर्द्रौषधिगन्धपुष्पफलमूलचर्मवेत्रविदलतुषकपालकेशभस्मास्थिगोरसपिण्याकतिलतैलविक्रयी",
+          "gloss": "a seller of fresh herbs, perfumes, flowers, fruits, roots, hides, cane, bamboo splits, chaff, potsherds, hair, ashes, bones, dairy products, oilcake, and sesame oil"
+        },
+        {
+          "deva": "प्राजापत्यम्",
+          "gloss": "the prājāpatya penance"
+        },
+        {
+          "deva": "५४.१८",
+          "gloss": "54.18"
+        }
+      ]
+    },
+    {
+      "number": "54.19",
+      "translation": "A seller of resin, lac, beeswax, conch, shells, tin, lead, iron, audumbara, swords, and vessels should perform the cāndrāyaṇa [penance].",
+      "words": [
+        {
+          "deva": "श्लैष्मजतुमधूच्छिष्टशङ्खशुक्तित्रपुसीसकृष्णलोहौदुम्बरखड्गपात्रविक्रयी",
+          "gloss": "a seller of resin (ślaiṣma?), lac, beeswax, conch, shells, tin, lead, iron, audumbara, swords, and vessels (uncertain)"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "the cāndrāyaṇa penance"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५४.१९",
+          "gloss": "54.19"
+        }
+      ]
+    },
+    {
+      "number": "54.20",
+      "translation": "A seller of red cloth, dye, jewels, perfumes, jaggery, sweet juice, and wool should fast for three nights.",
+      "words": [
+        {
+          "deva": "रक्तवस्त्ररङ्गरत्नगन्धगुडमधुरसोर्णाविक्रयी",
+          "gloss": "a seller of red cloth, dye, jewels, perfumes, jaggery, sweet juice (madhurasa), and wool (ūrṇā) (uncertain)"
+        },
+        {
+          "deva": "त्रिरात्रम्",
+          "gloss": "for three nights"
+        },
+        {
+          "deva": "उपवसेत्",
+          "gloss": "he should fast"
+        },
+        {
+          "deva": "५४.२०",
+          "gloss": "54.20"
+        }
+      ]
+    },
+    {
+      "number": "54.21",
+      "translation": "A seller of meat, salt, lac, and milk should perform the cāndrāyaṇa [penance].",
+      "words": [
+        {
+          "deva": "मांसलवणलाक्षाक्षीरविक्रयी",
+          "gloss": "a seller of meat, salt, lac, and milk"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "the cāndrāyaṇa penance"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५४.२१",
+          "gloss": "54.21"
+        }
+      ]
+    },
+    {
+      "number": "54.22",
+      "translation": "And he should bring him back again.",
+      "words": [
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भूयश्",
+          "gloss": "again"
+        },
+        {
+          "deva": "चोपनयेत्",
+          "gloss": "and should lead/bring"
+        },
+        {
+          "deva": "५४.२२",
+          "gloss": "54.22"
+        }
+      ]
+    },
+    {
+      "number": "54.23",
+      "translation": "Having gone on a camel or a donkey, having bathed naked, slept, and eaten, he should perform three prāṇāyāmas.",
+      "words": [
+        {
+          "deva": "उष्ट्रेण",
+          "gloss": "on a camel"
+        },
+        {
+          "deva": "खरेण",
+          "gloss": "on a donkey"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "गत्वा",
+          "gloss": "having gone"
+        },
+        {
+          "deva": "नग्नः",
+          "gloss": "naked"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "सुप्त्वा",
+          "gloss": "having slept"
+        },
+        {
+          "deva": "भुक्त्वा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "प्राणायामत्रयम्",
+          "gloss": "three prāṇāyāmas"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "५४.२३",
+          "gloss": "54.23"
+        }
+      ]
+    },
+    {
+      "number": "54.24",
+      "translation": "Having recited the Sāvitrī three thousand times, concentrated, and having drunk milk in a byre for a month, he is freed from accepting an improper gift.",
+      "words": [
+        {
+          "deva": "जपित्वा",
+          "gloss": "having recited"
+        },
+        {
+          "deva": "त्रीणि",
+          "gloss": "three"
+        },
+        {
+          "deva": "सावित्र्याः",
+          "gloss": "of the Sāvitrī"
+        },
+        {
+          "deva": "सहस्राणि",
+          "gloss": "thousands"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "concentrated"
+        },
+        {
+          "deva": "मासं",
+          "gloss": "for a month"
+        },
+        {
+          "deva": "गोष्ठे",
+          "gloss": "in a cow-pen/byre"
+        },
+        {
+          "deva": "पयः",
+          "gloss": "milk"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "मुच्यते",
+          "gloss": "he is freed"
+        },
+        {
+          "deva": "ऽसत्प्रतिग्रहात्",
+          "gloss": "from an improper gift/acceptance (asat-pratigraha)"
+        },
+        {
+          "deva": "५४.२४",
+          "gloss": "54.24"
+        }
+      ]
+    },
+    {
+      "number": "54.25",
+      "translation": "Having officiated at a sacrifice for those for whom it may not be done, performed the funeral rites of others, [practiced] sorcery, or [performed] an Ahīna sacrifice, he removes it by three kṛcchras.",
+      "words": [
+        {
+          "deva": "अयाज्ययाजनं",
+          "gloss": "officiating at a sacrifice for those for whom it may not be done"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "परेषाम्",
+          "gloss": "of others"
+        },
+        {
+          "deva": "अन्त्यकर्म",
+          "gloss": "funeral rites"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अभिचारम्",
+          "gloss": "sorcery (abhicāra)"
+        },
+        {
+          "deva": "अहीनं",
+          "gloss": "an Ahīna sacrifice"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "त्रिभिः",
+          "gloss": "by three"
+        },
+        {
+          "deva": "कृच्छ्रैर्",
+          "gloss": "kṛcchras"
+        },
+        {
+          "deva": "व्यपोहति",
+          "gloss": "he removes"
+        },
+        {
+          "deva": "५४.२५",
+          "gloss": "54.25"
+        }
+      ]
+    },
+    {
+      "number": "54.26",
+      "translation": "Those twice-born for whom the Sāvitrī has not been recited according to rule—having made them undergo three kṛcchras, he should initiate them according to rule.",
+      "words": [
+        {
+          "deva": "येषां",
+          "gloss": "for whom"
+        },
+        {
+          "deva": "द्विजानां",
+          "gloss": "of the twice-born"
+        },
+        {
+          "deva": "सावित्री",
+          "gloss": "the Sāvitrī"
+        },
+        {
+          "deva": "नानूच्येत",
+          "gloss": "has not been recited"
+        },
+        {
+          "deva": "यथाविधि",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "तांश्",
+          "gloss": "them"
+        },
+        {
+          "deva": "चारयित्वा",
+          "gloss": "having caused to undergo"
+        },
+        {
+          "deva": "त्रीन्",
+          "gloss": "three"
+        },
+        {
+          "deva": "कृच्छ्रान्",
+          "gloss": "kṛcchras"
+        },
+        {
+          "deva": "यथाविध्य्",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "उपनाययेत्",
+          "gloss": "he should initiate"
+        },
+        {
+          "deva": "५४.२६",
+          "gloss": "54.26"
+        }
+      ]
+    },
+    {
+      "number": "54.27",
+      "translation": "But those twice-born who are engaged in misconduct and desire expiation, and those who have fallen from brāhmaṇahood—he should prescribe this for them also.",
+      "words": [
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "चिकीर्षन्ति",
+          "gloss": "wish to perform"
+        },
+        {
+          "deva": "विकर्मस्थास्",
+          "gloss": "engaged in misconduct"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "द्विजाः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "ब्राह्मण्याच्",
+          "gloss": "from brāhmaṇahood"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "परित्यक्तास्",
+          "gloss": "abandoned/fallen"
+        },
+        {
+          "deva": "तेषाम्",
+          "gloss": "for them"
+        },
+        {
+          "deva": "अप्य्",
+          "gloss": "also"
+        },
+        {
+          "deva": "एतद्",
+          "gloss": "this"
+        },
+        {
+          "deva": "आदिशेत्",
+          "gloss": "he should prescribe"
+        },
+        {
+          "deva": "५४.२७",
+          "gloss": "54.27"
+        }
+      ]
+    },
+    {
+      "number": "54.28",
+      "translation": "Whatever wealth brāhmaṇas acquire by a despicable deed, they become pure by relinquishing it, and likewise by japa and austerity.",
+      "words": [
+        {
+          "deva": "यद्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "गर्हितेनार्जयन्ति",
+          "gloss": "they acquire by a despicable [deed]"
+        },
+        {
+          "deva": "कर्मणा",
+          "gloss": "by deed/action"
+        },
+        {
+          "deva": "ब्राह्मणा",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "धनम्",
+          "gloss": "wealth"
+        },
+        {
+          "deva": "तस्योत्सर्गेण",
+          "gloss": "by relinquishing it"
+        },
+        {
+          "deva": "शुध्यन्ति",
+          "gloss": "they become pure"
+        },
+        {
+          "deva": "जप्येन",
+          "gloss": "by japa (recitation)"
+        },
+        {
+          "deva": "तपसा",
+          "gloss": "by austerity"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "similarly"
+        },
+        {
+          "deva": "५४.२८",
+          "gloss": "54.28"
+        }
+      ]
+    },
+    {
+      "number": "54.29",
+      "translation": "In the transgression of obligatory duties prescribed by the Veda, and in the breach of a snātaka's vow, the expiation is abstention from food.",
+      "words": [
+        {
+          "deva": "वेदोदितानां",
+          "gloss": "prescribed by the Veda"
+        },
+        {
+          "deva": "नित्यानां",
+          "gloss": "obligatory"
+        },
+        {
+          "deva": "कर्मणां",
+          "gloss": "of duties/actions"
+        },
+        {
+          "deva": "समतिक्रमे",
+          "gloss": "in transgression"
+        },
+        {
+          "deva": "स्नातकव्रतलोपे",
+          "gloss": "in breach of the snātaka's vow"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रायश्चित्तम्",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "अभोजनम्",
+          "gloss": "abstention from food"
+        },
+        {
+          "deva": "५४.२९",
+          "gloss": "54.29"
+        }
+      ]
+    },
+    {
+      "number": "54.30",
+      "translation": "Having reviled [him], he should perform the kṛcchra; for knocking [him] down, the atikṛcchra; he should perform the kṛcchrātikṛcchra when he has caused a brāhmaṇa's blood to flow.",
+      "words": [
+        {
+          "deva": "अवगूर्य",
+          "gloss": "having reviled/abused"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "कृच्छ्रम्",
+          "gloss": "the kṛcchra penance"
+        },
+        {
+          "deva": "अतिकृच्छ्रं",
+          "gloss": "the atikṛcchra penance"
+        },
+        {
+          "deva": "निपातने",
+          "gloss": "in striking down/causing to fall"
+        },
+        {
+          "deva": "कृच्छ्रातिकृच्छ्रं",
+          "gloss": "the kṛcchrātikṛcchra penance"
+        },
+        {
+          "deva": "कुर्वीत",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "विप्रस्योत्पाद्य",
+          "gloss": "having caused a brāhmaṇa's [blood] to arise"
+        },
+        {
+          "deva": "शोणितम्",
+          "gloss": "blood"
+        },
+        {
+          "deva": "५४.३०",
+          "gloss": "54.30"
+        }
+      ]
+    },
+    {
+      "number": "54.31",
+      "translation": "He should not transact any business with purified sinners; but a knower of dharma should not despise these who have completed their purification.",
+      "words": [
+        {
+          "deva": "एनस्विभिर्",
+          "gloss": "with sinners"
+        },
+        {
+          "deva": "निर्णिक्तैर्",
+          "gloss": "purified"
+        },
+        {
+          "deva": "नार्थं",
+          "gloss": "not any business/advantage"
+        },
+        {
+          "deva": "किंचित्",
+          "gloss": "at all"
+        },
+        {
+          "deva": "समाचरेत्",
+          "gloss": "he should conduct/transact"
+        },
+        {
+          "deva": "कृतनिर्णेजनांश्",
+          "gloss": "who have completed purification"
+        },
+        {
+          "deva": "चैतान्",
+          "gloss": "and these"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "जुगुप्सेत",
+          "gloss": "he should despise"
+        },
+        {
+          "deva": "धर्मवित्",
+          "gloss": "a knower of dharma"
+        },
+        {
+          "deva": "५४.३१",
+          "gloss": "54.31"
+        }
+      ]
+    },
+    {
+      "number": "54.32",
+      "translation": "He should not dwell with killers of children, ingrates, killers of the refuge-seeking and of women, even if they have been purified according to dharma.",
+      "words": [
+        {
+          "deva": "बालघ्नांश्",
+          "gloss": "killers of children"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कृतघ्नांश्",
+          "gloss": "ingrates"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विशुद्धान्",
+          "gloss": "purified"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "धर्मतः",
+          "gloss": "according to dharma"
+        },
+        {
+          "deva": "शरणागतहन्तॄंश्",
+          "gloss": "killers of the refuge-seeking"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्त्रीहन्तॄंश्",
+          "gloss": "killers of women"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संवसेत्",
+          "gloss": "he should dwell/associate"
+        },
+        {
+          "deva": "५४.३२",
+          "gloss": "54.32"
+        }
+      ]
+    },
+    {
+      "number": "54.33",
+      "translation": "One whose years are eighty, or a child under sixteen, women, and the sick—they deserve half the penance.",
+      "words": [
+        {
+          "deva": "अशीतिर्",
+          "gloss": "eighty"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "वर्षाणि",
+          "gloss": "years"
+        },
+        {
+          "deva": "बालो",
+          "gloss": "a child"
+        },
+        {
+          "deva": "वाप्य्",
+          "gloss": "or also"
+        },
+        {
+          "deva": "ऊनषोडशः",
+          "gloss": "less than sixteen"
+        },
+        {
+          "deva": "प्रायश्चित्तार्धम्",
+          "gloss": "half the penance"
+        },
+        {
+          "deva": "अर्हन्ति",
+          "gloss": "they deserve"
+        },
+        {
+          "deva": "स्त्रियो",
+          "gloss": "women"
+        },
+        {
+          "deva": "रोगिण",
+          "gloss": "the sick"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "५४.३३",
+          "gloss": "54.33"
+        }
+      ]
+    },
+    {
+      "number": "54.34",
+      "translation": "But for the removal of sins whose expiation has not been declared, taking into account [one's] capacity and the sin, expiation should be prescribed.",
+      "words": [
+        {
+          "deva": "अनुक्तनिष्कृतीनां",
+          "gloss": "of those whose expiation is not declared"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पापानाम्",
+          "gloss": "of sins"
+        },
+        {
+          "deva": "अपनुत्तये",
+          "gloss": "for the removal"
+        },
+        {
+          "deva": "शक्तिं",
+          "gloss": "capacity"
+        },
+        {
+          "deva": "चावेक्ष्य",
+          "gloss": "and having considered"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "the sin"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "प्रकल्प्येत्",
+          "gloss": "should be prescribed"
+        },
+        {
+          "deva": "५४.३४",
+          "gloss": "54.34"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "54.2",
+      "reading": "ब्राहमणस्",
+      "note": "Printed spelling is irregular (metathesis for ब्राह्मणस्); glossed as brāhmaṇa without silently normalizing the source."
+    },
+    {
+      "unit": "54.7",
+      "reading": "पिबेच् ... पिबेत्",
+      "note": "Both verbs are optative ('should/would drink'), yet the statement that both offenders go to Mahāraurava alongside 54.6's prescription of pañcagavya for all suggests a conditional or prohibitive sense; the exact pragmatic force is uncertain."
+    },
+    {
+      "unit": "54.10",
+      "reading": "अनुदकमूत्रपुरीषकरणे",
+      "note": "The sense of अनुदक here is uncertain: it may mean 'without water' (no water available) or 'not in water'; rendered provisionally as 'without water'."
+    },
+    {
+      "unit": "54.17",
+      "reading": "प्राणिभूपुण्यसोमविक्रयी",
+      "note": "The exact sense of पुण्य in this trade list is uncertain (possibly 'merit' or an item/qualifier connected with सोम)."
+    },
+    {
+      "unit": "54.19",
+      "reading": "श्लैष्मजतुमधूच्छिष्टशङ्खशुक्तित्रपुसीसकृष्णलोहौदुम्बरखड्गपात्रविक्रयी",
+      "note": "Several items in this long list are lexically uncertain, especially श्लैष्म (resin?), औदुम्बर (a metal or udumbara-wood item?), and खड्गपात्र (swords and vessels, or a rhinoceros-horn vessel?)."
+    },
+    {
+      "unit": "54.20",
+      "reading": "मधुरसोर्णाविक्रयी",
+      "note": "The compound is segmented provisionally as मधुरस + ऊर्णा ('sweet juice' + 'wool'); the source spelling is irregular/variant in transmission (cf. स्मृतिसन्दर्भ मधुरसेर्णा), so the segmentation is uncertain."
+    }
+  ]
+}

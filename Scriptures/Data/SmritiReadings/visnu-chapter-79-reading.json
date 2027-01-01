@@ -1,0 +1,679 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 79",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_79.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-079.txt",
+    "sha256": "c1b438541e4cd5bc5167cb83061c390591ce12f07990252b0be0d0c3a963af9e",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 79; direct mūla p/lg elements with IDs ViS_79.1–ViS_79.24 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "79.1",
+      "translation": "Now he should not perform śrāddha with water fetched at night.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नक्तं",
+          "gloss": "at night"
+        },
+        {
+          "deva": "गृहीतेनोदकेन",
+          "gloss": "with water fetched (gṛhītena + udakena)"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "७९.१",
+          "gloss": "79.1"
+        }
+      ]
+    },
+    {
+      "number": "79.2",
+      "translation": "In the absence of kuśa grass, in place of kuśa he should give kāśa grass or dūrvā grass.",
+      "words": [
+        {
+          "deva": "कुशाभावे",
+          "gloss": "in the absence of kuśa grass"
+        },
+        {
+          "deva": "कुशस्थाने",
+          "gloss": "in place of kuśa"
+        },
+        {
+          "deva": "काशान्",
+          "gloss": "kāśa grass"
+        },
+        {
+          "deva": "दूर्वां",
+          "gloss": "dūrvā grass"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "७९.२",
+          "gloss": "79.2"
+        }
+      ]
+    },
+    {
+      "number": "79.3",
+      "translation": "For clothing, [he should give] cotton thread.",
+      "words": [
+        {
+          "deva": "वासो",
+          "gloss": "for clothing"
+        },
+        {
+          "deva": "ऽर्थे",
+          "gloss": "for the purpose of"
+        },
+        {
+          "deva": "कार्पासोत्थं",
+          "gloss": "made from cotton"
+        },
+        {
+          "deva": "सूत्रम्",
+          "gloss": "thread"
+        },
+        {
+          "deva": "७९.३",
+          "gloss": "79.3"
+        }
+      ]
+    },
+    {
+      "number": "79.4",
+      "translation": "He should offer a strip of cloth (daśā), even if it is made from unworn cloth.",
+      "words": [
+        {
+          "deva": "दशां",
+          "gloss": "a strip of cloth (daśā)"
+        },
+        {
+          "deva": "विसर्जयेत्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "यद्य्",
+          "gloss": "even if"
+        },
+        {
+          "deva": "अप्य्",
+          "gloss": "also"
+        },
+        {
+          "deva": "अहतवस्त्रजा",
+          "gloss": "made from unworn cloth"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "it should be"
+        },
+        {
+          "deva": "७९.४",
+          "gloss": "79.4"
+        }
+      ]
+    },
+    {
+      "number": "79.5",
+      "translation": "Flowers that are strong-smelling, scentless, and thorn-born [are not to be given].",
+      "words": [
+        {
+          "deva": "उग्रगन्धीन्य्",
+          "gloss": "strong-smelling"
+        },
+        {
+          "deva": "अगन्धीनि",
+          "gloss": "scentless"
+        },
+        {
+          "deva": "कण्टकिजानि",
+          "gloss": "thorn-born"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पुष्पाणि",
+          "gloss": "flowers"
+        },
+        {
+          "deva": "७९.५",
+          "gloss": "79.5"
+        }
+      ]
+    },
+    {
+      "number": "79.6",
+      "translation": "He should give white, fragrant, even thorn-born, water-born, and even red [flowers].",
+      "words": [
+        {
+          "deva": "शुक्लानि",
+          "gloss": "white"
+        },
+        {
+          "deva": "सुगन्धीनि",
+          "gloss": "fragrant"
+        },
+        {
+          "deva": "कण्टकिजान्य्",
+          "gloss": "thorn-born"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "जलजानि",
+          "gloss": "water-born"
+        },
+        {
+          "deva": "रक्तान्य्",
+          "gloss": "red"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "७९.६",
+          "gloss": "79.6"
+        }
+      ]
+    },
+    {
+      "number": "79.7",
+      "translation": "He should not give fat or marrow for the lamp.",
+      "words": [
+        {
+          "deva": "वसां",
+          "gloss": "fat (vasā)"
+        },
+        {
+          "deva": "मेदं",
+          "gloss": "marrow/fat (medas)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दीपार्थे",
+          "gloss": "for the lamp"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "७९.७",
+          "gloss": "79.7"
+        }
+      ]
+    },
+    {
+      "number": "79.8",
+      "translation": "He should give ghee or oil.",
+      "words": [
+        {
+          "deva": "घृतं",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "तैलं",
+          "gloss": "oil"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "७९.८",
+          "gloss": "79.8"
+        }
+      ]
+    },
+    {
+      "number": "79.9",
+      "translation": "He should not give anything born of living beings for incense.",
+      "words": [
+        {
+          "deva": "जीवजं",
+          "gloss": "born of living beings"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "all"
+        },
+        {
+          "deva": "धूपार्थे",
+          "gloss": "for incense"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "७९.९",
+          "gloss": "79.9"
+        }
+      ]
+    },
+    {
+      "number": "79.10",
+      "translation": "He should give guggulu mixed with honey and ghee.",
+      "words": [
+        {
+          "deva": "मधुघृतसंयुक्तं",
+          "gloss": "mixed with honey and ghee"
+        },
+        {
+          "deva": "गुग्गुलुं",
+          "gloss": "guggulu"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "७९.१०",
+          "gloss": "79.10"
+        }
+      ]
+    },
+    {
+      "number": "79.11",
+      "translation": "[He should give] sandalwood, saffron, camphor, agaru, and padmaka for anointing.",
+      "words": [
+        {
+          "deva": "चन्दनकुङ्कुमकर्पूरागरुपद्मकान्य्",
+          "gloss": "sandalwood, saffron, camphor, agaru, and padmaka"
+        },
+        {
+          "deva": "अनुलेपनार्थे",
+          "gloss": "for anointing"
+        },
+        {
+          "deva": "७९.११",
+          "gloss": "79.11"
+        }
+      ]
+    },
+    {
+      "number": "79.12",
+      "translation": "He should not give visible salt.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "प्रत्यक्षलवणं",
+          "gloss": "visible salt (pratyakṣa-lavaṇa)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "७९.१२",
+          "gloss": "79.12"
+        }
+      ]
+    },
+    {
+      "number": "79.13",
+      "translation": "And [he should give] ghee, condiments, and so on with the hand.",
+      "words": [
+        {
+          "deva": "हस्तेन",
+          "gloss": "with the hand"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "घृतव्यञ्जनादि",
+          "gloss": "ghee, condiments, and so on"
+        },
+        {
+          "deva": "७९.१३",
+          "gloss": "79.13"
+        }
+      ]
+    },
+    {
+      "number": "79.14",
+      "translation": "He should give metal vessels.",
+      "words": [
+        {
+          "deva": "तैजसानि",
+          "gloss": "metal (taijasa)"
+        },
+        {
+          "deva": "पात्राणि",
+          "gloss": "vessels"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "७९.१४",
+          "gloss": "79.14"
+        }
+      ]
+    },
+    {
+      "number": "79.15",
+      "translation": "Especially silver ones.",
+      "words": [
+        {
+          "deva": "विशेषतो",
+          "gloss": "especially"
+        },
+        {
+          "deva": "राजतानि",
+          "gloss": "silver ones"
+        },
+        {
+          "deva": "७९.१५",
+          "gloss": "79.15"
+        }
+      ]
+    },
+    {
+      "number": "79.16",
+      "translation": "He should place a sword, a kutapa (kuśa seat), a black antelope hide, sesame, white mustard, and unbroken rice—purifying and demon-destroying.",
+      "words": [
+        {
+          "deva": "खड्गकुतपकृष्णाजिनतिलसिद्धार्थकाक्षतानि",
+          "gloss": "a sword, kutapa (kuśa seat), black antelope hide, sesame, white mustard, and unbroken rice"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पवित्राणि",
+          "gloss": "purifying"
+        },
+        {
+          "deva": "रक्षोघ्नानि",
+          "gloss": "demon-destroying"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "निदध्यात्",
+          "gloss": "he should place"
+        },
+        {
+          "deva": "७९.१६",
+          "gloss": "79.16"
+        }
+      ]
+    },
+    {
+      "number": "79.17",
+      "translation": "He should avoid pippalī (long pepper), mukundaka, bhūstṛṇa, śigru, sarṣapa (mustard), surasā, sarjaka, suvarcalā, kūṣmāṇḍa (ash gourd), ālābu (bottle gourd), vārtāka (eggplant), pālakī, upodakī, tāṇḍulīyaka, kusumbha (safflower), piṇḍāluka, and buffalo milk.",
+      "words": [
+        {
+          "deva": "पिप्पलीमुकुन्दकभूस्तृणशिग्रुसर्षपसुरसासर्जकसुवर्चलकूश्माण्डालाबुवार्ताकपालक्योपोदकीतण्डुलीयककुसुम्भपिण्डालुकमहिषीक्षीराणि",
+          "gloss": "pippalī (long pepper), mukundaka, bhūstṛṇa, śigru, sarṣapa (mustard), surasā, sarjaka, suvarcalā, kūṣmāṇḍa (ash gourd), ālābu (bottle gourd), vārtāka (eggplant), pālakī, upodakī, tāṇḍulīyaka, kusumbha (safflower), piṇḍāluka, and buffalo milk"
+        },
+        {
+          "deva": "वर्जयेत्",
+          "gloss": "he should avoid"
+        },
+        {
+          "deva": "७९.१७",
+          "gloss": "79.17"
+        }
+      ]
+    },
+    {
+      "number": "79.18",
+      "translation": "And [he should avoid] rājamāṣa beans, masūra lentils, stale food, and salted food.",
+      "words": [
+        {
+          "deva": "राजमाषमसूरपर्युषितकृतलवणानि",
+          "gloss": "rājamāṣa beans, masūra lentils, stale [food], and salted [food] (kṛtalavaṇa)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७९.१८",
+          "gloss": "79.18"
+        }
+      ]
+    },
+    {
+      "number": "79.19",
+      "translation": "He should avoid anger.",
+      "words": [
+        {
+          "deva": "कोपं",
+          "gloss": "anger"
+        },
+        {
+          "deva": "परिहरेत्",
+          "gloss": "he should avoid"
+        },
+        {
+          "deva": "७९.१९",
+          "gloss": "79.19"
+        }
+      ]
+    },
+    {
+      "number": "79.20",
+      "translation": "He should not shed tears.",
+      "words": [
+        {
+          "deva": "नाश्रु",
+          "gloss": "not tears (na + aśru)"
+        },
+        {
+          "deva": "पातयेत्",
+          "gloss": "he should shed"
+        },
+        {
+          "deva": "७९.२०",
+          "gloss": "79.20"
+        }
+      ]
+    },
+    {
+      "number": "79.21",
+      "translation": "He should not make haste.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "त्वरां",
+          "gloss": "haste"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should make"
+        },
+        {
+          "deva": "७९.२१",
+          "gloss": "79.21"
+        }
+      ]
+    },
+    {
+      "number": "79.22",
+      "translation": "In the giving of ghee and the like, metal vessels, khaḍga vessels, and phalgu vessels are recommended.",
+      "words": [
+        {
+          "deva": "घृतादिदाने",
+          "gloss": "in the giving of ghee and the like"
+        },
+        {
+          "deva": "तैजसानि",
+          "gloss": "metal"
+        },
+        {
+          "deva": "पात्राणि",
+          "gloss": "vessels"
+        },
+        {
+          "deva": "खड्गपात्राणि",
+          "gloss": "khaḍga vessels"
+        },
+        {
+          "deva": "फल्गुपात्राणि",
+          "gloss": "phalgu vessels"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रशस्तानि",
+          "gloss": "recommended"
+        },
+        {
+          "deva": "७९.२२",
+          "gloss": "79.22"
+        }
+      ]
+    },
+    {
+      "number": "79.23",
+      "translation": "And here a verse occurs.",
+      "words": [
+        {
+          "deva": "अत्र",
+          "gloss": "here"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "श्लोको",
+          "gloss": "verse"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "occurs"
+        },
+        {
+          "deva": "७९.२३",
+          "gloss": "79.23"
+        }
+      ]
+    },
+    {
+      "number": "79.24",
+      "translation": "What is given with gold and silver, or with khaḍga or audumbara, and also with a phalgu vessel, then attains imperishability.",
+      "words": [
+        {
+          "deva": "सौवर्णराजताभ्यां",
+          "gloss": "with gold and silver"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "खड्गेनौदुम्बरेण",
+          "gloss": "with khaḍga or audumbara (fused: khaḍgena + audumbareṇa)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "दत्तम्",
+          "gloss": "what is given"
+        },
+        {
+          "deva": "अक्षय्यतां",
+          "gloss": "imperishability"
+        },
+        {
+          "deva": "याति",
+          "gloss": "attains"
+        },
+        {
+          "deva": "फल्गुपात्रेण",
+          "gloss": "with a phalgu vessel"
+        },
+        {
+          "deva": "चाप्य्",
+          "gloss": "and also (ca + api)"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "then"
+        },
+        {
+          "deva": "७९.२४",
+          "gloss": "79.24"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

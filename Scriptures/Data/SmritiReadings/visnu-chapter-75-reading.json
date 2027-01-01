@@ -1,0 +1,379 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 75",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_75.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-075.txt",
+    "sha256": "464bc1fe15eed0494b8c6e8487a2601ddb83e1e4539525d2692759ffa47a747e",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 75; direct mūla p/lg elements with IDs ViS_75.1–ViS_75.7 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "75.1",
+      "translation": "While his father is alive, whoever performs śrāddha should perform it for those for whom his father would perform it.",
+      "words": [
+        {
+          "deva": "पितरि",
+          "gloss": "when the father"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "is alive"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "would perform"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "येषां",
+          "gloss": "for whom"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "would perform"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "for them"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "७५.१",
+          "gloss": "75.1"
+        }
+      ]
+    },
+    {
+      "number": "75.2",
+      "translation": "While his father and grandfather are alive, [he should perform it] for those whose grandfather [would perform it].",
+      "words": [
+        {
+          "deva": "पितरि",
+          "gloss": "when the father"
+        },
+        {
+          "deva": "पितामहे",
+          "gloss": "and grandfather"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "is alive"
+        },
+        {
+          "deva": "येषां",
+          "gloss": "for whom"
+        },
+        {
+          "deva": "पितामहः",
+          "gloss": "the grandfather"
+        },
+        {
+          "deva": "७५.२",
+          "gloss": "75.2"
+        }
+      ]
+    },
+    {
+      "number": "75.3",
+      "translation": "When the father, grandfather, and great-grandfather are alive, he should not perform it at all.",
+      "words": [
+        {
+          "deva": "पितरि",
+          "gloss": "when the father"
+        },
+        {
+          "deva": "पितामहे",
+          "gloss": "grandfather"
+        },
+        {
+          "deva": "प्रपितामहे",
+          "gloss": "great-grandfather"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "are alive"
+        },
+        {
+          "deva": "नैव",
+          "gloss": "not at all"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "७५.३",
+          "gloss": "75.3"
+        }
+      ]
+    },
+    {
+      "number": "75.4",
+      "translation": "Whose father is deceased, he, having placed a piṇḍa for his father, should give to the two beyond the grandfather.",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "प्रेतः",
+          "gloss": "deceased"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "पित्रे",
+          "gloss": "for the father"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "निधाय",
+          "gloss": "having placed"
+        },
+        {
+          "deva": "पितामहात्",
+          "gloss": "beyond the grandfather"
+        },
+        {
+          "deva": "परं",
+          "gloss": "after"
+        },
+        {
+          "deva": "द्वाभ्यां",
+          "gloss": "to the two"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "७५.४",
+          "gloss": "75.4"
+        }
+      ]
+    },
+    {
+      "number": "75.5",
+      "translation": "Whose father and grandfather are deceased, he, having given piṇḍas to those two, should give to the grandfather's father.",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "पितामहश्",
+          "gloss": "grandfather"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रेतौ",
+          "gloss": "deceased"
+        },
+        {
+          "deva": "स्यातां",
+          "gloss": "would be"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "ताभ्यां",
+          "gloss": "to those two"
+        },
+        {
+          "deva": "पिण्डौ",
+          "gloss": "piṇḍas"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "पितामहपितामहाय",
+          "gloss": "to the grandfather's father"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "७५.५",
+          "gloss": "75.5"
+        }
+      ]
+    },
+    {
+      "number": "75.6",
+      "translation": "Whose grandfather is deceased, he, having placed a piṇḍa for him, should give to the two beyond the great-grandfather.",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "पितामहः",
+          "gloss": "grandfather"
+        },
+        {
+          "deva": "प्रेतः",
+          "gloss": "deceased"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "तस्मै",
+          "gloss": "to him"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "निधाय",
+          "gloss": "having placed"
+        },
+        {
+          "deva": "प्रपितामहात्",
+          "gloss": "beyond the great-grandfather"
+        },
+        {
+          "deva": "परं",
+          "gloss": "after"
+        },
+        {
+          "deva": "द्वाभ्यां",
+          "gloss": "to the two"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "should give"
+        },
+        {
+          "deva": "७५.६",
+          "gloss": "75.6"
+        }
+      ]
+    },
+    {
+      "number": "75.7",
+      "translation": "The discerning man should likewise perform śrāddha for the maternal grandfathers with mantras according to rule; for the rest, without mantras.",
+      "words": [
+        {
+          "deva": "मातामहानाम्",
+          "gloss": "of the maternal grandfathers"
+        },
+        {
+          "deva": "अप्य्",
+          "gloss": "also"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "विचक्षणः",
+          "gloss": "the discerning [man]"
+        },
+        {
+          "deva": "मन्त्रोहेण",
+          "gloss": "with mantras (uncertain)"
+        },
+        {
+          "deva": "यथान्यायं",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "शेषाणां",
+          "gloss": "for the rest"
+        },
+        {
+          "deva": "मन्त्रवर्जितम्",
+          "gloss": "devoid of mantras"
+        },
+        {
+          "deva": "७५.७",
+          "gloss": "75.7"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "75.7",
+      "reading": "मन्त्रोहेण",
+      "note": "Irregular form; apparently stands for मन्त्रेण ('with mantras'). Glossed provisionally and marked uncertain."
+    }
+  ]
+}

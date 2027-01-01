@@ -1,0 +1,430 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 66",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_66.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-066.txt",
+    "sha256": "c53eb617b7f379580cac0c5a3411b1183e46606615af22b82045d8b9bdd005df",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 66; direct mūla p/lg elements with IDs ViS_66.1–ViS_66.16 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "66.1",
+      "translation": "He should not perform rites for the gods and ancestors with water taken at night.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "नक्तं",
+          "gloss": "at night"
+        },
+        {
+          "deva": "गृहीतेनोदकेन",
+          "gloss": "with water taken (gṛhītena + udakena)"
+        },
+        {
+          "deva": "देवपितृकर्म",
+          "gloss": "a rite for the gods and ancestors"
+        },
+        {
+          "deva": "कुर्यात्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "६६.१",
+          "gloss": "66.1"
+        }
+      ]
+    },
+    {
+      "number": "66.2",
+      "translation": "He should not give an unguent other than [one made with] sandalwood, musk, dāru, camphor, saffron, and nutmeg.",
+      "words": [
+        {
+          "deva": "चदनमृगमददारुकर्पूरकुङ्कुमजातीफलवर्जम्",
+          "gloss": "excluding sandalwood (uncertain; expected चन्दन), musk, dāru, camphor, saffron, and nutmeg"
+        },
+        {
+          "deva": "अनुलेपनं",
+          "gloss": "an anointing unguent"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "६६.२",
+          "gloss": "66.2"
+        }
+      ]
+    },
+    {
+      "number": "66.3",
+      "translation": "Nor a garment dyed blue or red.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वासो",
+          "gloss": "a garment (vāsaḥ)"
+        },
+        {
+          "deva": "नीलीरक्तम्",
+          "gloss": "blue or red dyed"
+        },
+        {
+          "deva": "६६.३",
+          "gloss": "66.3"
+        }
+      ]
+    },
+    {
+      "number": "66.4",
+      "translation": "Nor an ornament imitating gems and gold.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "मणिसुवर्णयोः",
+          "gloss": "of gems and gold"
+        },
+        {
+          "deva": "प्रतिरूपम्",
+          "gloss": "an imitation"
+        },
+        {
+          "deva": "अलंकरणम्",
+          "gloss": "ornament"
+        },
+        {
+          "deva": "६६.४",
+          "gloss": "66.4"
+        }
+      ]
+    },
+    {
+      "number": "66.5",
+      "translation": "Nor [one that is] strong-smelling.",
+      "words": [
+        {
+          "deva": "नोग्रघन्धि",
+          "gloss": "not strong-smelling (na + ugraghandhi; printed -ghandhi, uncertain for -gandhi)"
+        },
+        {
+          "deva": "६६.५",
+          "gloss": "66.5"
+        }
+      ]
+    },
+    {
+      "number": "66.6",
+      "translation": "Nor [one that is] scentless.",
+      "words": [
+        {
+          "deva": "नागन्धि",
+          "gloss": "not scentless (na + agandhi)"
+        },
+        {
+          "deva": "६६.६",
+          "gloss": "66.6"
+        }
+      ]
+    },
+    {
+      "number": "66.7",
+      "translation": "Nor [one] born of a thorny plant.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कण्टकिजम्",
+          "gloss": "born of a thorny plant"
+        },
+        {
+          "deva": "६६.७",
+          "gloss": "66.7"
+        }
+      ]
+    },
+    {
+      "number": "66.8",
+      "translation": "However, he may give even one born of a thorny plant if it is white and fragrant.",
+      "words": [
+        {
+          "deva": "कण्टकिजम्",
+          "gloss": "born of a thorny plant"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "शुक्लं",
+          "gloss": "white"
+        },
+        {
+          "deva": "सुगन्धिकं",
+          "gloss": "fragrant"
+        },
+        {
+          "deva": "तु",
+          "gloss": "however"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "६६.८",
+          "gloss": "66.8"
+        }
+      ]
+    },
+    {
+      "number": "66.9",
+      "translation": "He may also give red saffron and water-born [flowers].",
+      "words": [
+        {
+          "deva": "रक्तम्",
+          "gloss": "red"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "कुङ्कुमं",
+          "gloss": "saffron"
+        },
+        {
+          "deva": "जलजं",
+          "gloss": "water-born (lotus)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "६६.९",
+          "gloss": "66.9"
+        }
+      ]
+    },
+    {
+      "number": "66.10",
+      "translation": "He should not [use] living creatures for incense.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "धूपार्थे",
+          "gloss": "for incense"
+        },
+        {
+          "deva": "जीवजातम्",
+          "gloss": "living creatures (jīvajāta)"
+        },
+        {
+          "deva": "६६.१०",
+          "gloss": "66.10"
+        }
+      ]
+    },
+    {
+      "number": "66.11",
+      "translation": "Nor anything for a lamp without ghee or oil.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "घृततैलं",
+          "gloss": "ghee or oil"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "किंचन",
+          "gloss": "anything"
+        },
+        {
+          "deva": "दीपार्थे",
+          "gloss": "for a lamp"
+        },
+        {
+          "deva": "६६.११",
+          "gloss": "66.11"
+        }
+      ]
+    },
+    {
+      "number": "66.12",
+      "translation": "Nor forbidden food for the naivedya offering.",
+      "words": [
+        {
+          "deva": "नाभक्ष्यं",
+          "gloss": "not forbidden food (na + abhakṣyam)"
+        },
+        {
+          "deva": "नैवेद्यार्थे",
+          "gloss": "for the naivedya offering"
+        },
+        {
+          "deva": "६६.१२",
+          "gloss": "66.12"
+        }
+      ]
+    },
+    {
+      "number": "66.13",
+      "translation": "Nor, in the food, even the milk of goats and buffaloes.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भक्ष्ये",
+          "gloss": "in the food"
+        },
+        {
+          "deva": "अप्य्",
+          "gloss": "even (api)"
+        },
+        {
+          "deva": "अजामहिषीक्षीरे",
+          "gloss": "the milk of goats and buffaloes (loc.)"
+        },
+        {
+          "deva": "६६.१३",
+          "gloss": "66.13"
+        }
+      ]
+    },
+    {
+      "number": "66.14",
+      "translation": "And the flesh of five-nailed animals, fish, and boar.",
+      "words": [
+        {
+          "deva": "पञ्चनखमत्स्यवराहमांसानि",
+          "gloss": "the flesh of five-nailed animals, fish, and boar"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६६.१४",
+          "gloss": "66.14"
+        }
+      ]
+    },
+    {
+      "number": "66.16",
+      "translation": "Having become purified and clean, he should offer all [of it] with his mind fixed on that [deity], well-disposed and free from haste and anger.",
+      "words": [
+        {
+          "deva": "प्रयतश्",
+          "gloss": "purified (prayataḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शुचिर्",
+          "gloss": "clean (śuciḥ)"
+        },
+        {
+          "deva": "भूत्वा",
+          "gloss": "having become"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "all"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "he should offer"
+        },
+        {
+          "deva": "तन्मनाः",
+          "gloss": "with mind fixed on that (tad-manāḥ)"
+        },
+        {
+          "deva": "सुमना",
+          "gloss": "well-disposed (su-manāḥ)"
+        },
+        {
+          "deva": "भूत्वा",
+          "gloss": "having become"
+        },
+        {
+          "deva": "त्वराक्रोधविवर्जितः",
+          "gloss": "free from haste and anger"
+        },
+        {
+          "deva": "६६.१६",
+          "gloss": "66.16"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "66.2",
+      "reading": "चदनमृगमददारुकर्पूरकुङ्कुमजातीफलवर्जम्",
+      "note": "चदन appears to be an irregular spelling for चन्दन ('sandalwood'); -वर्जम् is taken as 'excluding/other than', so the prohibition is understood to exclude unguents lacking these ingredients."
+    },
+    {
+      "unit": "66.5",
+      "reading": "नोग्रघन्धि",
+      "note": "घन्धि appears irregular for गन्धि ('smelling'); read as na + ugraghandhi, 'not strong-smelling'."
+    },
+    {
+      "unit": "66.9",
+      "reading": "रक्तम् अपि कुङ्कुमं जलजं च",
+      "note": "रक्तम् may modify कुङ्कुमम् ('red saffron') or stand substantively ('red [flowers]'); the rendering takes it with कुङ्कुमम्."
+    },
+    {
+      "unit": "66.16",
+      "reading": "प्रयतश् च शुचिर् भूत्वा ...",
+      "note": "The pinned source passes directly from 66.14 to 66.16; no unit numbered 66.15 is present in this witness, and the numbering gap is retained."
+    }
+  ]
+}

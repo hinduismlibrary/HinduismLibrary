@@ -1,0 +1,652 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 37",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_37.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-037.txt",
+    "sha256": "d2e2c92bcad11663f147ae590f579d54cca32b65468afc77cc5ff8be21e9951f",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 37; direct mūla p/lg elements with IDs ViS_37.1–ViS_37.36 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "37.1",
+      "translation": "False speech in self-exaltation,",
+      "words": [
+        {
+          "deva": "अनृतवचनम्",
+          "gloss": "false speech"
+        },
+        {
+          "deva": "उत्कर्षे",
+          "gloss": "in exaltation/self-praise"
+        },
+        {
+          "deva": "३७.१",
+          "gloss": "37.1"
+        }
+      ]
+    },
+    {
+      "number": "37.2",
+      "translation": "slanderous report reaching the king,",
+      "words": [
+        {
+          "deva": "राजगामि",
+          "gloss": "going to the king"
+        },
+        {
+          "deva": "पैशुन्यम्",
+          "gloss": "slander/tale-bearing"
+        },
+        {
+          "deva": "३७.२",
+          "gloss": "37.2"
+        }
+      ]
+    },
+    {
+      "number": "37.3",
+      "translation": "and obstinate false accusation against the guru,",
+      "words": [
+        {
+          "deva": "गुरोश्",
+          "gloss": "of the guru"
+        },
+        {
+          "deva": "चालीकनिर्बन्धः",
+          "gloss": "and false insistence/accusation (च + अलीक-निर्बन्ध)"
+        },
+        {
+          "deva": "३७.३",
+          "gloss": "37.3"
+        }
+      ]
+    },
+    {
+      "number": "37.4",
+      "translation": "reviling the Veda,",
+      "words": [
+        {
+          "deva": "वेदनिन्दा",
+          "gloss": "reviling/censuring the Veda"
+        },
+        {
+          "deva": "३७.४",
+          "gloss": "37.4"
+        }
+      ]
+    },
+    {
+      "number": "37.5",
+      "translation": "and abandoning what has been studied (the Veda),",
+      "words": [
+        {
+          "deva": "अधीतस्य",
+          "gloss": "of what has been studied"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "त्यागः",
+          "gloss": "abandonment"
+        },
+        {
+          "deva": "३७.५",
+          "gloss": "37.5"
+        }
+      ]
+    },
+    {
+      "number": "37.6",
+      "translation": "and [abandonment] of the sacred fires, ancestors, mother, children, and wife,",
+      "words": [
+        {
+          "deva": "अग्निपितृमातृसुतदाराणां",
+          "gloss": "of the sacred fires, ancestors, mother, children, and wife"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३७.६",
+          "gloss": "37.6"
+        }
+      ]
+    },
+    {
+      "number": "37.7",
+      "translation": "eating food that may not be eaten and forbidden food,",
+      "words": [
+        {
+          "deva": "अभोज्यान्नाभक्ष्यभक्षणम्",
+          "gloss": "eating of food not to be eaten and forbidden things (अभोज्य-अन्न-अभक्ष्य-भक्षण)"
+        },
+        {
+          "deva": "३७.७",
+          "gloss": "37.7"
+        }
+      ]
+    },
+    {
+      "number": "37.8",
+      "translation": "taking away another's property,",
+      "words": [
+        {
+          "deva": "परस्वापहरणम्",
+          "gloss": "taking away another's property"
+        },
+        {
+          "deva": "३७.८",
+          "gloss": "37.8"
+        }
+      ]
+    },
+    {
+      "number": "37.9",
+      "translation": "approaching another's wife,",
+      "words": [
+        {
+          "deva": "परदाराभिगमनम्",
+          "gloss": "approaching another's wife"
+        },
+        {
+          "deva": "३७.९",
+          "gloss": "37.9"
+        }
+      ]
+    },
+    {
+      "number": "37.10",
+      "translation": "officiating as priest for the unworthy,",
+      "words": [
+        {
+          "deva": "अयाज्ययाजनम्",
+          "gloss": "officiating as priest for those for whom sacrifice is not to be performed (ayājya)"
+        },
+        {
+          "deva": "३७.१०",
+          "gloss": "37.10"
+        }
+      ]
+    },
+    {
+      "number": "37.11",
+      "translation": "living by a forbidden occupation,",
+      "words": [
+        {
+          "deva": "विकर्मजीवनम्",
+          "gloss": "living by improper/forbidden action"
+        },
+        {
+          "deva": "३७.११",
+          "gloss": "37.11"
+        }
+      ]
+    },
+    {
+      "number": "37.12",
+      "translation": "and accepting gifts from the unworthy,",
+      "words": [
+        {
+          "deva": "असत्प्रतिग्रहश्",
+          "gloss": "acceptance of gifts from the unworthy (asat)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३७.१२",
+          "gloss": "37.12"
+        }
+      ]
+    },
+    {
+      "number": "37.13",
+      "translation": "killing a Kṣatriya, a Vaiśya, a Śūdra, or a cow,",
+      "words": [
+        {
+          "deva": "क्षत्रविट्शूद्रगोवधः",
+          "gloss": "killing of a Kṣatriya, Vaiśya, Śūdra, or cow"
+        },
+        {
+          "deva": "३७.१३",
+          "gloss": "37.13"
+        }
+      ]
+    },
+    {
+      "number": "37.14",
+      "translation": "selling what is not to be sold,",
+      "words": [
+        {
+          "deva": "अविक्रेयविक्रयः",
+          "gloss": "selling what is not to be sold"
+        },
+        {
+          "deva": "३७.१४",
+          "gloss": "37.14"
+        }
+      ]
+    },
+    {
+      "number": "37.15",
+      "translation": "of the elder [brother] by a younger brother already married before [him],",
+      "words": [
+        {
+          "deva": "परिवित्तितानुजेन",
+          "gloss": "by a younger brother already married before [the elder] (parivitti-anuja)"
+        },
+        {
+          "deva": "ज्येष्ठस्य",
+          "gloss": "of the elder"
+        },
+        {
+          "deva": "३७.१५",
+          "gloss": "37.15"
+        }
+      ]
+    },
+    {
+      "number": "37.16",
+      "translation": "marrying before an elder brother (parivedana),",
+      "words": [
+        {
+          "deva": "परिवेदनम्",
+          "gloss": "marrying before the elder brother (parivedana)"
+        },
+        {
+          "deva": "३७.१६",
+          "gloss": "37.16"
+        }
+      ]
+    },
+    {
+      "number": "37.17",
+      "translation": "and giving a maiden [in marriage] to him,",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "to/of him"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कन्यादानम्",
+          "gloss": "giving of a maiden (in marriage)"
+        },
+        {
+          "deva": "३७.१७",
+          "gloss": "37.17"
+        }
+      ]
+    },
+    {
+      "number": "37.18",
+      "translation": "and officiating as priest [for him],",
+      "words": [
+        {
+          "deva": "याजनं",
+          "gloss": "officiating as priest"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३७.१८",
+          "gloss": "37.18"
+        }
+      ]
+    },
+    {
+      "number": "37.19",
+      "translation": "being a vrātya (one not initiated in time),",
+      "words": [
+        {
+          "deva": "व्रात्यता",
+          "gloss": "the state of a vrātya (failure to be initiated at the proper time)"
+        },
+        {
+          "deva": "३७.१९",
+          "gloss": "37.19"
+        }
+      ]
+    },
+    {
+      "number": "37.20",
+      "translation": "teaching for hire,",
+      "words": [
+        {
+          "deva": "भृतकाध्यापनम्",
+          "gloss": "teaching for hire (bhṛtaka-adhyāpana)"
+        },
+        {
+          "deva": "३७.२०",
+          "gloss": "37.20"
+        }
+      ]
+    },
+    {
+      "number": "37.21",
+      "translation": "and receiving instruction from a hired [teacher],",
+      "words": [
+        {
+          "deva": "भृतकाच्",
+          "gloss": "from a hired [teacher] (भृतकात्, printed -च् before च)"
+        },
+        {
+          "deva": "चाध्ययनादानम्",
+          "gloss": "and receiving/taking up instruction (च + अध्ययन-आदान)"
+        },
+        {
+          "deva": "३७.२१",
+          "gloss": "37.21"
+        }
+      ]
+    },
+    {
+      "number": "37.22",
+      "translation": "holding office in all mines,",
+      "words": [
+        {
+          "deva": "सर्वाकरेष्व्",
+          "gloss": "in all mines (सर्व-आकरेषु)"
+        },
+        {
+          "deva": "अधीकारः",
+          "gloss": "office/authority (printed अधीकारः, uncertain for अधिकारः) (uncertain)"
+        },
+        {
+          "deva": "३७.२२",
+          "gloss": "37.22"
+        }
+      ]
+    },
+    {
+      "number": "37.23",
+      "translation": "setting in motion a great machine/engine,",
+      "words": [
+        {
+          "deva": "महायन्त्रप्रवर्तनम्",
+          "gloss": "setting in motion a great machine/engine (mahāyantra)"
+        },
+        {
+          "deva": "३७.२३",
+          "gloss": "37.23"
+        }
+      ]
+    },
+    {
+      "number": "37.24",
+      "translation": "harming trees, shrubs, creepers, vines, and herbs,",
+      "words": [
+        {
+          "deva": "द्रुमगुल्मवल्लीलतौषधीनां",
+          "gloss": "of trees, shrubs, creepers, vines, and medicinal herbs (द्रुम-गुल्म-वल्ली-लता-औषधीनाम्)"
+        },
+        {
+          "deva": "हिंसा",
+          "gloss": "harm/injury"
+        },
+        {
+          "deva": "३७.२४",
+          "gloss": "37.24"
+        }
+      ]
+    },
+    {
+      "number": "37.25",
+      "translation": "living by means of a woman,",
+      "words": [
+        {
+          "deva": "स्त्र्या",
+          "gloss": "by/from a woman"
+        },
+        {
+          "deva": "जीवनम्",
+          "gloss": "living/livelihood"
+        },
+        {
+          "deva": "३७.२५",
+          "gloss": "37.25"
+        }
+      ]
+    },
+    {
+      "number": "37.26",
+      "translation": "and engaging in sorcery and violent deeds,",
+      "words": [
+        {
+          "deva": "अभिचारबलकर्मसु",
+          "gloss": "in sorcery and violent deeds (अभिचार-बल-कर्मसु)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रवृत्तिः",
+          "gloss": "engaging/activity"
+        },
+        {
+          "deva": "३७.२६",
+          "gloss": "37.26"
+        }
+      ]
+    },
+    {
+      "number": "37.27",
+      "translation": "undertaking work for oneself,",
+      "words": [
+        {
+          "deva": "आत्मार्थे",
+          "gloss": "for oneself / for one's own sake"
+        },
+        {
+          "deva": "क्रियारम्भः",
+          "gloss": "beginning/undertaking of work/action (क्रिया-आरम्भ)"
+        },
+        {
+          "deva": "३७.२७",
+          "gloss": "37.27"
+        }
+      ]
+    },
+    {
+      "number": "37.28",
+      "translation": "failure to establish the sacred fires,",
+      "words": [
+        {
+          "deva": "अनाहिताग्निता",
+          "gloss": "the state of one who has not established the sacred fires (anāhitāgni)"
+        },
+        {
+          "deva": "३७.२८",
+          "gloss": "37.28"
+        }
+      ]
+    },
+    {
+      "number": "37.29",
+      "translation": "non-discharge of the debts to the gods, sages, and ancestors,",
+      "words": [
+        {
+          "deva": "देवर्षिपितृऋणानाम्",
+          "gloss": "of the debts to the gods, sages, and ancestors (देव-ऋषि-पितृ-ऋणानाम्)"
+        },
+        {
+          "deva": "अनपक्रिया",
+          "gloss": "non-discharge/non-payment"
+        },
+        {
+          "deva": "३७.२९",
+          "gloss": "37.29"
+        }
+      ]
+    },
+    {
+      "number": "37.30",
+      "translation": "resorting to a wicked/false scripture,",
+      "words": [
+        {
+          "deva": "असत्शास्त्राभिगमनम्",
+          "gloss": "resorting to/studying a wicked or false scripture (असत्-शास्त्र-अभिगमन)"
+        },
+        {
+          "deva": "३७.३०",
+          "gloss": "37.30"
+        }
+      ]
+    },
+    {
+      "number": "37.31",
+      "translation": "godlessness/unbelief (nāstikya),",
+      "words": [
+        {
+          "deva": "नास्तिकता",
+          "gloss": "the state of an unbeliever (nāstika)/godlessness"
+        },
+        {
+          "deva": "३७.३१",
+          "gloss": "37.31"
+        }
+      ]
+    },
+    {
+      "number": "37.32",
+      "translation": "the calling of a kuśīlava (bard/actor),",
+      "words": [
+        {
+          "deva": "कुशीलवता",
+          "gloss": "the state/occupation of a kuśīlava (bard/actor)"
+        },
+        {
+          "deva": "३७.३२",
+          "gloss": "37.32"
+        }
+      ]
+    },
+    {
+      "number": "37.33",
+      "translation": "consorting with a liquor-drinking woman —",
+      "words": [
+        {
+          "deva": "मद्यपस्त्रीनिषेवणम्",
+          "gloss": "consorting with/serving a liquor-drinking woman (मद्यप-स्त्री-निषेवण)"
+        },
+        {
+          "deva": "३७.३३",
+          "gloss": "37.33"
+        }
+      ]
+    },
+    {
+      "number": "37.34",
+      "translation": "these are the upapātakas (minor sins).",
+      "words": [
+        {
+          "deva": "इत्य्",
+          "gloss": "thus/these are"
+        },
+        {
+          "deva": "उपपातकानि",
+          "gloss": "upapātakas, minor sins"
+        },
+        {
+          "deva": "३७.३४",
+          "gloss": "37.34"
+        }
+      ]
+    },
+    {
+      "number": "37.36",
+      "translation": "But these upapātakins should perform the Cāndrāyaṇa; men should likewise perform the Parāka, or they should sacrifice with a Govasava.",
+      "words": [
+        {
+          "deva": "उपपातकिनस्",
+          "gloss": "the upapātakins"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "कुर्युश्",
+          "gloss": "should perform"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "the Cāndrāyaṇa penance"
+        },
+        {
+          "deva": "नराः",
+          "gloss": "men"
+        },
+        {
+          "deva": "पराकं",
+          "gloss": "the Parāka penance"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "कुर्युर्",
+          "gloss": "they should perform"
+        },
+        {
+          "deva": "यजेयुर्",
+          "gloss": "they should sacrifice"
+        },
+        {
+          "deva": "गोसवेन",
+          "gloss": "with/by a Govasava (cow sacrifice)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "३७.३६",
+          "gloss": "37.36"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "37.22",
+      "reading": "अधीकारः",
+      "note": "Printed with long ī; expected अधिकारः, 'authority/office'."
+    },
+    {
+      "unit": "37.36",
+      "reading": "३७.३६",
+      "note": "Source numbering skips 37.35; the list ends at 37.34 and the penance unit is numbered 37.36."
+    }
+  ]
+}

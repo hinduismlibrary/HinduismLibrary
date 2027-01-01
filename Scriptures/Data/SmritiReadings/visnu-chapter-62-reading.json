@@ -1,0 +1,313 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 62",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_62.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-062.txt",
+    "sha256": "db8d204ad8f38625676ca07119f8b1cb3d20c22124f24168c431be7719ca8c56",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 62; direct mūla p/lg elements with IDs ViS_62.1–ViS_62.9 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "62.1",
+      "translation": "Now, for the twice-born, at the base of the little finger is the tīrtha called Prājāpatya.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "द्विजातीनां",
+          "gloss": "of the twice-born"
+        },
+        {
+          "deva": "कनीनिकामूले",
+          "gloss": "at the base of the little finger"
+        },
+        {
+          "deva": "प्राजापत्यं",
+          "gloss": "Prājāpatya"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named"
+        },
+        {
+          "deva": "तीर्थम्",
+          "gloss": "tīrtha"
+        },
+        {
+          "deva": "६२.१",
+          "gloss": "62.1"
+        }
+      ]
+    },
+    {
+      "number": "62.2",
+      "translation": "At the base of the thumb is the Brāhma [tīrtha].",
+      "words": [
+        {
+          "deva": "अङ्गुष्ठमूले",
+          "gloss": "at the base of the thumb"
+        },
+        {
+          "deva": "ब्राह्मम्",
+          "gloss": "the Brāhma [tīrtha]"
+        },
+        {
+          "deva": "६२.२",
+          "gloss": "62.2"
+        }
+      ]
+    },
+    {
+      "number": "62.3",
+      "translation": "At the tips of the fingers is the Daiva [tīrtha].",
+      "words": [
+        {
+          "deva": "अङ्गुल्यग्रे",
+          "gloss": "at the tips of the fingers"
+        },
+        {
+          "deva": "दैवम्",
+          "gloss": "the Daiva [tīrtha]"
+        },
+        {
+          "deva": "६२.३",
+          "gloss": "62.3"
+        }
+      ]
+    },
+    {
+      "number": "62.4",
+      "translation": "At the base of the index finger is the Pitṛ [tīrtha].",
+      "words": [
+        {
+          "deva": "तर्जनीमूले",
+          "gloss": "at the base of the index finger"
+        },
+        {
+          "deva": "पित्र्यम्",
+          "gloss": "the Pitṛ [tīrtha]"
+        },
+        {
+          "deva": "६२.४",
+          "gloss": "62.4"
+        }
+      ]
+    },
+    {
+      "number": "62.5",
+      "translation": "With waters not heated by fire, without foam, not taken up by a Śūdra with one hand, and without alkali, in a clean place, seated on his heels with knees drawn in, facing east or north, with his mind fixed and cheerful, he should sip.",
+      "words": [
+        {
+          "deva": "अनग्न्युष्णाभिर्",
+          "gloss": "not heated by fire"
+        },
+        {
+          "deva": "अफेनिलाभिः",
+          "gloss": "without foam"
+        },
+        {
+          "deva": "अशूद्रैककरावर्जिताभिर्",
+          "gloss": "not taken up by a Śūdra with one hand"
+        },
+        {
+          "deva": "अक्षाराभिर्",
+          "gloss": "without alkali"
+        },
+        {
+          "deva": "अद्भिः",
+          "gloss": "with waters"
+        },
+        {
+          "deva": "शुचौ",
+          "gloss": "in a clean"
+        },
+        {
+          "deva": "देशे",
+          "gloss": "place"
+        },
+        {
+          "deva": "स्वासीनो",
+          "gloss": "seated on his heels"
+        },
+        {
+          "deva": "ऽन्तर्जानु",
+          "gloss": "with knees drawn in"
+        },
+        {
+          "deva": "प्राङ्मुखश्",
+          "gloss": "facing east"
+        },
+        {
+          "deva": "चोदङ्मुखो",
+          "gloss": "and facing north (fused: ca + udaṅmukhaḥ)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "तन्मनाः",
+          "gloss": "with mind fixed on that"
+        },
+        {
+          "deva": "सुमनाश्",
+          "gloss": "cheerful"
+        },
+        {
+          "deva": "चाचामेत्",
+          "gloss": "and he should sip (fused: ca + ācāmet)"
+        },
+        {
+          "deva": "६२.५",
+          "gloss": "62.5"
+        }
+      ]
+    },
+    {
+      "number": "62.6",
+      "translation": "He should sip three times with the Brāhma tīrtha.",
+      "words": [
+        {
+          "deva": "ब्राह्मेण",
+          "gloss": "with the Brāhma"
+        },
+        {
+          "deva": "तीर्थेन",
+          "gloss": "tīrtha"
+        },
+        {
+          "deva": "त्रिर्",
+          "gloss": "three times"
+        },
+        {
+          "deva": "आचामेत्",
+          "gloss": "he should sip"
+        },
+        {
+          "deva": "६२.६",
+          "gloss": "62.6"
+        }
+      ]
+    },
+    {
+      "number": "62.7",
+      "translation": "He should wipe twice.",
+      "words": [
+        {
+          "deva": "द्विः",
+          "gloss": "twice"
+        },
+        {
+          "deva": "प्रमृज्यात्",
+          "gloss": "he should wipe"
+        },
+        {
+          "deva": "६२.७",
+          "gloss": "62.7"
+        }
+      ]
+    },
+    {
+      "number": "62.8",
+      "translation": "He should touch the apertures with water, the head, and the heart.",
+      "words": [
+        {
+          "deva": "खान्य्",
+          "gloss": "the apertures"
+        },
+        {
+          "deva": "अद्भिर्",
+          "gloss": "with water"
+        },
+        {
+          "deva": "मूर्धानं",
+          "gloss": "the head"
+        },
+        {
+          "deva": "हृदयं",
+          "gloss": "the heart"
+        },
+        {
+          "deva": "स्पृशेत्",
+          "gloss": "he should touch"
+        },
+        {
+          "deva": "६२.८",
+          "gloss": "62.8"
+        }
+      ]
+    },
+    {
+      "number": "62.9",
+      "translation": "And the twice-born should become pure by water reaching the heart, throat, and palate respectively; a woman and a śūdra by water touched once, at the end.",
+      "words": [
+        {
+          "deva": "हृत्कण्ठतालुगाभिश्",
+          "gloss": "by water reaching the heart, throat, and palate"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यथासंख्यं",
+          "gloss": "respectively"
+        },
+        {
+          "deva": "द्विजातयः",
+          "gloss": "the twice-born"
+        },
+        {
+          "deva": "शुध्येरन्",
+          "gloss": "should become pure"
+        },
+        {
+          "deva": "स्त्री",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शूद्रश्",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सकृत्",
+          "gloss": "once"
+        },
+        {
+          "deva": "स्पृष्टाभिर्",
+          "gloss": "by water touched"
+        },
+        {
+          "deva": "अन्ततः",
+          "gloss": "at the end"
+        },
+        {
+          "deva": "६२.९",
+          "gloss": "62.9"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

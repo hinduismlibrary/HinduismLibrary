@@ -1,0 +1,179 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 89",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_89.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-089.txt",
+    "sha256": "ad788405395fb4f7a4a939ae411f1810475773db3a1e05def2fdf2d03089aadf",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 89; direct mūla p/lg elements with IDs ViS_89.1–ViS_89.4 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "89.1",
+      "translation": "The month Kārttika has Agni as its deity.",
+      "words": [
+        {
+          "deva": "मासः",
+          "gloss": "month"
+        },
+        {
+          "deva": "कार्त्तिको",
+          "gloss": "Kārttika"
+        },
+        {
+          "deva": "ऽग्निदैवत्यः",
+          "gloss": "having Agni as deity"
+        },
+        {
+          "deva": "८९.१",
+          "gloss": "89.1"
+        }
+      ]
+    },
+    {
+      "number": "89.2",
+      "translation": "And Agni is the mouth of all the gods.",
+      "words": [
+        {
+          "deva": "अग्निश्",
+          "gloss": "Agni"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वदेवानां",
+          "gloss": "of all gods"
+        },
+        {
+          "deva": "मुखम्",
+          "gloss": "mouth"
+        },
+        {
+          "deva": "८९.२",
+          "gloss": "89.2"
+        }
+      ]
+    },
+    {
+      "number": "89.3",
+      "translation": "Therefore, during the month of Kārttika, one who bathes outside, is devoted to muttering the Gāyatrī, and eats sacrificial food even once becomes purified from sin committed in a year.",
+      "words": [
+        {
+          "deva": "तस्मात्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed/but"
+        },
+        {
+          "deva": "कार्त्तिकं",
+          "gloss": "Kārttika"
+        },
+        {
+          "deva": "मासं",
+          "gloss": "month"
+        },
+        {
+          "deva": "बहिःस्नायी",
+          "gloss": "bathing outside"
+        },
+        {
+          "deva": "गायत्रीजपनिरतः",
+          "gloss": "devoted to muttering the Gāyatrī"
+        },
+        {
+          "deva": "सकृद्",
+          "gloss": "once"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed/even"
+        },
+        {
+          "deva": "हविष्याशी",
+          "gloss": "eating sacrificial (haviṣya) food"
+        },
+        {
+          "deva": "संवत्सरकृतात्",
+          "gloss": "committed in a year"
+        },
+        {
+          "deva": "पापात्",
+          "gloss": "from sin"
+        },
+        {
+          "deva": "पूतो",
+          "gloss": "purified"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "८९.३",
+          "gloss": "89.3"
+        }
+      ]
+    },
+    {
+      "number": "89.4",
+      "translation": "Throughout the whole month of Kārttika, bathing daily, self-controlled, muttering, eating sacrificial food, and disciplined, he is released from all sins.",
+      "words": [
+        {
+          "deva": "कार्त्तिकं",
+          "gloss": "Kārttika"
+        },
+        {
+          "deva": "सकलं",
+          "gloss": "entire"
+        },
+        {
+          "deva": "मासं",
+          "gloss": "month"
+        },
+        {
+          "deva": "नित्यस्नायी",
+          "gloss": "bathing daily"
+        },
+        {
+          "deva": "जितेन्द्रियः",
+          "gloss": "one who has conquered his senses"
+        },
+        {
+          "deva": "जपन्",
+          "gloss": "muttering"
+        },
+        {
+          "deva": "हविष्यभुग्दान्तः",
+          "gloss": "eating sacrificial food, disciplined/restrained"
+        },
+        {
+          "deva": "सर्वपापैः",
+          "gloss": "from all sins"
+        },
+        {
+          "deva": "प्रमुच्यते",
+          "gloss": "he is released"
+        },
+        {
+          "deva": "८९.४",
+          "gloss": "89.4"
+        }
+      ]
+    }
+  ],
+  "uncertainties": []
+}

@@ -1,0 +1,311 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 72",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_72.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-072.txt",
+    "sha256": "0adc9eb2158ff5a6b4b36d1b409fbdf3348c33f10f2883fea28c743736aef5b7",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 72; direct mūla p/lg elements with IDs ViS_72.1–ViS_72.7 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "72.1",
+      "translation": "He should abide by self-control and restraint.",
+      "words": [
+        {
+          "deva": "दमयमेन",
+          "gloss": "with dama and yama (self-control and restraint)"
+        },
+        {
+          "deva": "तिष्ठेत्",
+          "gloss": "should abide"
+        },
+        {
+          "deva": "७२.१",
+          "gloss": "72.1"
+        }
+      ]
+    },
+    {
+      "number": "72.2",
+      "translation": "And dama is declared to be the restraint of the senses.",
+      "words": [
+        {
+          "deva": "दमश्",
+          "gloss": "dama"
+        },
+        {
+          "deva": "चेन्द्रियाणां",
+          "gloss": "and of the senses (ca + indriyāṇām)"
+        },
+        {
+          "deva": "प्रकीर्तितः",
+          "gloss": "declared"
+        },
+        {
+          "deva": "७२.२",
+          "gloss": "72.2"
+        }
+      ]
+    },
+    {
+      "number": "72.3",
+      "translation": "This world and the next belong to the self-controlled.",
+      "words": [
+        {
+          "deva": "दान्तस्यायं",
+          "gloss": "of the self-controlled, this (dāntasya + ayam)"
+        },
+        {
+          "deva": "लोकः",
+          "gloss": "world"
+        },
+        {
+          "deva": "परश्",
+          "gloss": "other"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "७२.३",
+          "gloss": "72.3"
+        }
+      ]
+    },
+    {
+      "number": "72.4",
+      "translation": "No action of the uncontrolled succeeds.",
+      "words": [
+        {
+          "deva": "नादान्तस्य",
+          "gloss": "of the uncontrolled (na + adāntasya)"
+        },
+        {
+          "deva": "क्रिया",
+          "gloss": "action"
+        },
+        {
+          "deva": "काचित्",
+          "gloss": "any"
+        },
+        {
+          "deva": "समृध्यति",
+          "gloss": "succeeds"
+        },
+        {
+          "deva": "७२.४",
+          "gloss": "72.4"
+        }
+      ]
+    },
+    {
+      "number": "72.5",
+      "translation": "Self-control is the highest purifier, the highest auspiciousness; by self-control he attains everything whatsoever he desires in his mind.",
+      "words": [
+        {
+          "deva": "दमः",
+          "gloss": "self-control"
+        },
+        {
+          "deva": "पवित्रं",
+          "gloss": "purifier"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "highest"
+        },
+        {
+          "deva": "मङ्गल्यं",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "highest"
+        },
+        {
+          "deva": "दमः",
+          "gloss": "self-control"
+        },
+        {
+          "deva": "दमेन",
+          "gloss": "by self-control"
+        },
+        {
+          "deva": "सर्वम्",
+          "gloss": "everything"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "he attains"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "किंचिन्",
+          "gloss": "whatsoever"
+        },
+        {
+          "deva": "मनसेच्छति",
+          "gloss": "desires in his mind (manasā + icchati)"
+        },
+        {
+          "deva": "७२.५",
+          "gloss": "72.5"
+        }
+      ]
+    },
+    {
+      "number": "72.6",
+      "translation": "One who travels in a chariot yoked with ten and a half, following the noble path through mastery of the mind—if the horses do not carry that chariot away, and enemies do not vanquish him thus advancing—",
+      "words": [
+        {
+          "deva": "दशार्धयुक्तेन",
+          "gloss": "yoked with ten and a half (uncertain)"
+        },
+        {
+          "deva": "रथेन",
+          "gloss": "with a chariot"
+        },
+        {
+          "deva": "यातो",
+          "gloss": "one who has gone/travels"
+        },
+        {
+          "deva": "मनोवशेनार्यपथानुवर्तिना",
+          "gloss": "following the noble path through mastery of the mind (manovaśena + āryapatha + anuvartinā)"
+        },
+        {
+          "deva": "तं",
+          "gloss": "that"
+        },
+        {
+          "deva": "चेद्",
+          "gloss": "if"
+        },
+        {
+          "deva": "रथं",
+          "gloss": "chariot"
+        },
+        {
+          "deva": "नापहरन्ति",
+          "gloss": "do not carry away (na + apaharanti)"
+        },
+        {
+          "deva": "वाजिनस्",
+          "gloss": "horses"
+        },
+        {
+          "deva": "तथागतं",
+          "gloss": "him thus gone"
+        },
+        {
+          "deva": "नावजयन्ति",
+          "gloss": "do not vanquish (na + avajayanti)"
+        },
+        {
+          "deva": "शत्रवः",
+          "gloss": "enemies"
+        },
+        {
+          "deva": "७२.६",
+          "gloss": "72.6"
+        }
+      ]
+    },
+    {
+      "number": "72.7",
+      "translation": "Just as waters enter the ocean that is being filled but remains immovable in its place, so all desires enter him; he attains peace, not the one who desires desires.",
+      "words": [
+        {
+          "deva": "आपूर्यमाणम्",
+          "gloss": "being filled"
+        },
+        {
+          "deva": "अचलप्रतिष्ठं",
+          "gloss": "immovable in its place"
+        },
+        {
+          "deva": "समुद्रम्",
+          "gloss": "ocean"
+        },
+        {
+          "deva": "आपः",
+          "gloss": "waters"
+        },
+        {
+          "deva": "प्रविशन्ति",
+          "gloss": "enter"
+        },
+        {
+          "deva": "यद्वत्",
+          "gloss": "just as"
+        },
+        {
+          "deva": "तद्वत्",
+          "gloss": "so"
+        },
+        {
+          "deva": "कामा",
+          "gloss": "desires"
+        },
+        {
+          "deva": "यं",
+          "gloss": "whom"
+        },
+        {
+          "deva": "प्रविशन्ति",
+          "gloss": "enter"
+        },
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "शान्तिम्",
+          "gloss": "peace"
+        },
+        {
+          "deva": "आप्नोति",
+          "gloss": "attains"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कामकामी",
+          "gloss": "one who desires desires"
+        },
+        {
+          "deva": "७२.७",
+          "gloss": "72.7"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "72.6",
+      "reading": "दशार्धयुक्तेन",
+      "note": "The compound is ambiguous; it is rendered literally as 'yoked with ten and a half,' though it may allude to the ten senses together with the mind as an additional half or eleventh element."
+    }
+  ]
+}

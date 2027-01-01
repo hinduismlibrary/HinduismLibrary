@@ -1,0 +1,735 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 45",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_45.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-045.txt",
+    "sha256": "3cd2e1734576db303de4831b0010aec890ccced54d49b936722c1548b4bb175f",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 45; direct mūla p/lg elements with IDs ViS_45.1–ViS_45.33 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "45.1",
+      "translation": "For those afflicted by the suffering of hell and who have crossed beyond animality, marks arise among humans.",
+      "words": [
+        {
+          "deva": "नरकाभिभूतदुःखानां",
+          "gloss": "of those whose suffering is afflicted (overwhelmed) by hell"
+        },
+        {
+          "deva": "तिर्यक्त्वम्",
+          "gloss": "animality"
+        },
+        {
+          "deva": "उत्तीर्णानां",
+          "gloss": "of those who have crossed beyond"
+        },
+        {
+          "deva": "मानुष्येषु",
+          "gloss": "among humans"
+        },
+        {
+          "deva": "लक्षणानि",
+          "gloss": "marks"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "arise (come to be)"
+        },
+        {
+          "deva": "४५.१",
+          "gloss": "45.1"
+        }
+      ]
+    },
+    {
+      "number": "45.2",
+      "translation": "The atipātakin [becomes] a leper.",
+      "words": [
+        {
+          "deva": "कुष्ठ्य्",
+          "gloss": "a leper (kuṣṭhin)"
+        },
+        {
+          "deva": "अतिपातकी",
+          "gloss": "the atipātakin (greatest sinner)"
+        },
+        {
+          "deva": "४५.२",
+          "gloss": "45.2"
+        }
+      ]
+    },
+    {
+      "number": "45.3",
+      "translation": "The brahman-killer [becomes] consumptive.",
+      "words": [
+        {
+          "deva": "ब्रह्महा",
+          "gloss": "a slayer of a brahman"
+        },
+        {
+          "deva": "यक्ष्मी",
+          "gloss": "consumptive (yakṣmin)"
+        },
+        {
+          "deva": "४५.३",
+          "gloss": "45.3"
+        }
+      ]
+    },
+    {
+      "number": "45.4",
+      "translation": "The liquor-drinker [becomes] one with discolored teeth.",
+      "words": [
+        {
+          "deva": "सुरापः",
+          "gloss": "liquor-drinker"
+        },
+        {
+          "deva": "श्यावदन्तकः",
+          "gloss": "one with discolored teeth (śyāvadantaka)"
+        },
+        {
+          "deva": "४५.४",
+          "gloss": "45.4"
+        }
+      ]
+    },
+    {
+      "number": "45.5",
+      "translation": "The gold-stealer [becomes] one with deformed nails.",
+      "words": [
+        {
+          "deva": "सुवर्णहारी",
+          "gloss": "gold-stealer"
+        },
+        {
+          "deva": "कुनखी",
+          "gloss": "one with deformed nails (kunakhin)"
+        },
+        {
+          "deva": "४५.५",
+          "gloss": "45.5"
+        }
+      ]
+    },
+    {
+      "number": "45.6",
+      "translation": "The violator of the guru's bed [becomes] one with a foul skin disease.",
+      "words": [
+        {
+          "deva": "गुरुतर्ल्पगो",
+          "gloss": "(uncertain) violator of the guru's bed (printed gurutar lpaga, expected gurutalpaga)"
+        },
+        {
+          "deva": "दुश्चर्मा",
+          "gloss": "one with a foul skin disease (duścarman)"
+        },
+        {
+          "deva": "४५.६",
+          "gloss": "45.6"
+        }
+      ]
+    },
+    {
+      "number": "45.7",
+      "translation": "The slanderer [becomes] one with a putrid nose.",
+      "words": [
+        {
+          "deva": "पूतिनासः",
+          "gloss": "one with a putrid nose (pūtināsa)"
+        },
+        {
+          "deva": "पिशुनः",
+          "gloss": "slanderer (talebearer, piśuna)"
+        },
+        {
+          "deva": "४५.७",
+          "gloss": "45.7"
+        }
+      ]
+    },
+    {
+      "number": "45.8",
+      "translation": "The informer [becomes] one with a putrid mouth.",
+      "words": [
+        {
+          "deva": "पूतिवक्त्रः",
+          "gloss": "one with a putrid mouth (pūtivaktra)"
+        },
+        {
+          "deva": "सूचकः",
+          "gloss": "informer (sūcaka)"
+        },
+        {
+          "deva": "४५.८",
+          "gloss": "45.8"
+        }
+      ]
+    },
+    {
+      "number": "45.9",
+      "translation": "The grain-thief [becomes] one with a deficient limb.",
+      "words": [
+        {
+          "deva": "धान्यचोरो",
+          "gloss": "grain-thief"
+        },
+        {
+          "deva": "ऽङ्गहीनः",
+          "gloss": "one with a deficient limb (aṅgahīna)"
+        },
+        {
+          "deva": "४५.९",
+          "gloss": "45.9"
+        }
+      ]
+    },
+    {
+      "number": "45.10",
+      "translation": "One who adulterates grain [becomes] one with an extra limb.",
+      "words": [
+        {
+          "deva": "मिश्रचोरो",
+          "gloss": "one who adulterates (mixes) grain (miśracora)"
+        },
+        {
+          "deva": "ऽतिरिक्ताङ्गः",
+          "gloss": "one with an extra limb (atiriktāṅga)"
+        },
+        {
+          "deva": "४५.१०",
+          "gloss": "45.10"
+        }
+      ]
+    },
+    {
+      "number": "45.11",
+      "translation": "The food-stealer, however, [becomes] diseased.",
+      "words": [
+        {
+          "deva": "अन्नापहारकस्",
+          "gloss": "food-stealer"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "however (tu)"
+        },
+        {
+          "deva": "आमयावी",
+          "gloss": "diseased (āmayāvin)"
+        },
+        {
+          "deva": "४५.११",
+          "gloss": "45.11"
+        }
+      ]
+    },
+    {
+      "number": "45.12",
+      "translation": "The stealer of speech [becomes] mute.",
+      "words": [
+        {
+          "deva": "वागपहारको",
+          "gloss": "stealer of speech (learning)"
+        },
+        {
+          "deva": "मूकः",
+          "gloss": "mute (mūka)"
+        },
+        {
+          "deva": "४५.१२",
+          "gloss": "45.12"
+        }
+      ]
+    },
+    {
+      "number": "45.13",
+      "translation": "The clothes-stealer [becomes] one with white leprosy.",
+      "words": [
+        {
+          "deva": "वस्त्रापहारकः",
+          "gloss": "clothes-stealer"
+        },
+        {
+          "deva": "श्वित्री",
+          "gloss": "one with white leprosy (śvitrin)"
+        },
+        {
+          "deva": "४५.१३",
+          "gloss": "45.13"
+        }
+      ]
+    },
+    {
+      "number": "45.14",
+      "translation": "The horse-stealer [becomes] lame.",
+      "words": [
+        {
+          "deva": "अश्वापहारकः",
+          "gloss": "horse-stealer"
+        },
+        {
+          "deva": "पङ्गुः",
+          "gloss": "lame (paṅgu)"
+        },
+        {
+          "deva": "४५.१४",
+          "gloss": "45.14"
+        }
+      ]
+    },
+    {
+      "number": "45.15",
+      "translation": "The reviler of gods and brāhmaṇas [becomes] mute.",
+      "words": [
+        {
+          "deva": "देवब्राह्मणाक्रोशको",
+          "gloss": "reviler of gods and brāhmaṇas"
+        },
+        {
+          "deva": "मूकः",
+          "gloss": "mute (mūka)"
+        },
+        {
+          "deva": "४५.१५",
+          "gloss": "45.15"
+        }
+      ]
+    },
+    {
+      "number": "45.16",
+      "translation": "The poison-giver [becomes] one with a trembling tongue.",
+      "words": [
+        {
+          "deva": "लोलजिह्वो",
+          "gloss": "one with a restless (trembling) tongue (lolajihva)"
+        },
+        {
+          "deva": "गरदः",
+          "gloss": "poison-giver (garada)"
+        },
+        {
+          "deva": "४५.१६",
+          "gloss": "45.16"
+        }
+      ]
+    },
+    {
+      "number": "45.17",
+      "translation": "The fire-setter [becomes] insane.",
+      "words": [
+        {
+          "deva": "उन्मत्तो",
+          "gloss": "insane (unmatta)"
+        },
+        {
+          "deva": "ऽग्निदः",
+          "gloss": "fire-giver (arsonist, agnida)"
+        },
+        {
+          "deva": "४५.१७",
+          "gloss": "45.17"
+        }
+      ]
+    },
+    {
+      "number": "45.18",
+      "translation": "One opposed to his guru [becomes] epileptic.",
+      "words": [
+        {
+          "deva": "गुरोः",
+          "gloss": "of the guru"
+        },
+        {
+          "deva": "प्रतिकूलो",
+          "gloss": "opposed (contrary)"
+        },
+        {
+          "deva": "ऽपस्मारी",
+          "gloss": "epileptic (apasmārin)"
+        },
+        {
+          "deva": "४५.१८",
+          "gloss": "45.18"
+        }
+      ]
+    },
+    {
+      "number": "45.19",
+      "translation": "The cow-killer, however, [becomes] blind.",
+      "words": [
+        {
+          "deva": "गोघ्नस्",
+          "gloss": "cow-killer"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "however (tu)"
+        },
+        {
+          "deva": "अन्धः",
+          "gloss": "blind (andha)"
+        },
+        {
+          "deva": "४५.१९",
+          "gloss": "45.19"
+        }
+      ]
+    },
+    {
+      "number": "45.20",
+      "translation": "And the lamp-stealer [becomes blind].",
+      "words": [
+        {
+          "deva": "दीपापहारकश्",
+          "gloss": "(uncertain) lamp-stealer (result understood from 45.19)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "४५.२०",
+          "gloss": "45.20"
+        }
+      ]
+    },
+    {
+      "number": "45.21",
+      "translation": "The lamp-extinguisher [becomes] one-eyed.",
+      "words": [
+        {
+          "deva": "काणश्",
+          "gloss": "one-eyed (kāṇa)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दीपनिर्वापकः",
+          "gloss": "lamp-extinguisher"
+        },
+        {
+          "deva": "४५.२१",
+          "gloss": "45.21"
+        }
+      ]
+    },
+    {
+      "number": "45.22",
+      "translation": "The seller of tin, cāmara, and lead [becomes] a washerman.",
+      "words": [
+        {
+          "deva": "त्रपुचामरसीसकविक्रयी",
+          "gloss": "seller of tin, cāmara, and lead (trapu-cāmara-sīsaka-vikrayin; cāmara uncertain)"
+        },
+        {
+          "deva": "रजकः",
+          "gloss": "washerman (rajaka)"
+        },
+        {
+          "deva": "४५.२२",
+          "gloss": "45.22"
+        }
+      ]
+    },
+    {
+      "number": "45.23",
+      "translation": "The seller of one-hoofed animals [becomes] a deer-hunter.",
+      "words": [
+        {
+          "deva": "एकशफविक्रयी",
+          "gloss": "seller of one-hoofed (solid-hoofed) animals"
+        },
+        {
+          "deva": "मृगव्याधः",
+          "gloss": "deer-hunter (mṛgavyādha)"
+        },
+        {
+          "deva": "४५.२३",
+          "gloss": "45.23"
+        }
+      ]
+    },
+    {
+      "number": "45.24",
+      "translation": "The kuṇḍāśin [becomes] one with a vulva-like face (bhagāsya; uncertain).",
+      "words": [
+        {
+          "deva": "कुण्डाशी",
+          "gloss": "kuṇḍāśin (pot-eater)"
+        },
+        {
+          "deva": "भगास्यः",
+          "gloss": "one with a bhaga-like face (uncertain)"
+        },
+        {
+          "deva": "४५.२४",
+          "gloss": "45.24"
+        }
+      ]
+    },
+    {
+      "number": "45.25",
+      "translation": "The thief [becomes] a ghāṇṭika (uncertain).",
+      "words": [
+        {
+          "deva": "घाण्टिकः",
+          "gloss": "ghāṇṭika (bell-ringer? uncertain)"
+        },
+        {
+          "deva": "स्तेनः",
+          "gloss": "thief (stena)"
+        },
+        {
+          "deva": "४५.२५",
+          "gloss": "45.25"
+        }
+      ]
+    },
+    {
+      "number": "45.26",
+      "translation": "The usurer [becomes] a wandering mendicant.",
+      "words": [
+        {
+          "deva": "वार्धुषिको",
+          "gloss": "usurer (vārdhuṣika)"
+        },
+        {
+          "deva": "भ्रामरी",
+          "gloss": "a wandering mendicant (bhrāmarī)"
+        },
+        {
+          "deva": "४५.२६",
+          "gloss": "45.26"
+        }
+      ]
+    },
+    {
+      "number": "45.27",
+      "translation": "One who eats choice food alone [becomes] one with wind-tumour.",
+      "words": [
+        {
+          "deva": "मृष्टाश्य्",
+          "gloss": "one who eats choice (dainty) food (mṛṣṭāśin)"
+        },
+        {
+          "deva": "एकाकी",
+          "gloss": "alone (ekākin)"
+        },
+        {
+          "deva": "वातगुल्मी",
+          "gloss": "one with wind-tumour (vātagulmin)"
+        },
+        {
+          "deva": "४५.२७",
+          "gloss": "45.27"
+        }
+      ]
+    },
+    {
+      "number": "45.28",
+      "translation": "A breaker of agreements [becomes] bald.",
+      "words": [
+        {
+          "deva": "समयभेत्ता",
+          "gloss": "breaker of agreements (samayabhettṛ)"
+        },
+        {
+          "deva": "खल्वाटः",
+          "gloss": "bald (khalvāṭa)"
+        },
+        {
+          "deva": "४५.२८",
+          "gloss": "45.28"
+        }
+      ]
+    },
+    {
+      "number": "45.29",
+      "translation": "The vow-violator [becomes] one with elephantiasis.",
+      "words": [
+        {
+          "deva": "श्लीपद्य्",
+          "gloss": "one with elephantiasis (ślīpadin)"
+        },
+        {
+          "deva": "अवकीर्णी",
+          "gloss": "violator of a vow (avakīrṇin)"
+        },
+        {
+          "deva": "४५.२९",
+          "gloss": "45.29"
+        }
+      ]
+    },
+    {
+      "number": "45.30",
+      "translation": "One who destroys another's livelihood [becomes] poor.",
+      "words": [
+        {
+          "deva": "परवृत्तिघ्नो",
+          "gloss": "destroyer of another's livelihood (paravṛttighna)"
+        },
+        {
+          "deva": "दरिद्रः",
+          "gloss": "poor (daridra)"
+        },
+        {
+          "deva": "४५.३०",
+          "gloss": "45.30"
+        }
+      ]
+    },
+    {
+      "number": "45.31",
+      "translation": "One who causes suffering to others [becomes] chronically ill.",
+      "words": [
+        {
+          "deva": "परपीडाकरो",
+          "gloss": "one who causes suffering to others (parapīḍākara)"
+        },
+        {
+          "deva": "दीर्घरोगी",
+          "gloss": "chronically ill (dīrgharogin)"
+        },
+        {
+          "deva": "४५.३१",
+          "gloss": "45.31"
+        }
+      ]
+    },
+    {
+      "number": "45.32",
+      "translation": "Thus, according to the particular deed, they are born endowed with marks, afflicted with disease, and likewise blind, hunchbacked, lame, and one-eyed.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "कर्मविशेषेण",
+          "gloss": "according to the particular deed"
+        },
+        {
+          "deva": "जायन्ते",
+          "gloss": "they are born"
+        },
+        {
+          "deva": "लक्षणान्विताः",
+          "gloss": "endowed with marks"
+        },
+        {
+          "deva": "रोगान्वितास्",
+          "gloss": "afflicted with disease"
+        },
+        {
+          "deva": "तथान्धाश्",
+          "gloss": "and likewise blind (tathā andhāḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कुब्जखञ्जैकलोचनाः",
+          "gloss": "hunchbacked, lame, and one-eyed"
+        },
+        {
+          "deva": "४५.३२",
+          "gloss": "45.32"
+        }
+      ]
+    },
+    {
+      "number": "45.33",
+      "translation": "Stunted, deaf, mute, and weak, and others likewise. Therefore, with every effort, one should perform expiation.",
+      "words": [
+        {
+          "deva": "वामना",
+          "gloss": "stunted (dwarfish, vāmana)"
+        },
+        {
+          "deva": "बधिरा",
+          "gloss": "deaf"
+        },
+        {
+          "deva": "मूका",
+          "gloss": "mute"
+        },
+        {
+          "deva": "दुर्बलाश्",
+          "gloss": "weak"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथापरे",
+          "gloss": "and others likewise (tathā apare)"
+        },
+        {
+          "deva": "तस्मात्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "सर्वप्रयत्नेन",
+          "gloss": "with every effort"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "समाचरेत्",
+          "gloss": "one should perform"
+        },
+        {
+          "deva": "४५.३३",
+          "gloss": "45.33"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "45.6",
+      "reading": "गुरुतर्ल्पगो",
+      "note": "Printed gurutar lpaga for expected gurutalpaga ('violator of the guru's bed'); the printed reading is preserved and glossed by the evident sense."
+    },
+    {
+      "unit": "45.20",
+      "reading": "दीपापहारकश् च",
+      "note": "No result is expressed in this unit; 'blind' (andha) is understood from 45.19 as the shared predicate."
+    },
+    {
+      "unit": "45.22",
+      "reading": "चामर",
+      "note": "The constituent cāmara in the compound trapu-cāmara-sīsaka is uncertain in sense; glossed only as a commodity name."
+    },
+    {
+      "unit": "45.24",
+      "reading": "भगास्यः",
+      "note": "Obscure affliction/condition, literally 'bhaga-faced'; the exact intended sense is uncertain."
+    },
+    {
+      "unit": "45.25",
+      "reading": "घाण्टिकः",
+      "note": "Uncertain term for the resulting state/occupation, provisionally glossed 'bell-ringer'."
+    }
+  ]
+}

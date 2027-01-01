@@ -1,0 +1,1411 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 6",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_6.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-006.txt",
+    "sha256": "24d034f2bbab300ebccacf0c93ec48e50bbc5bd4190c90970b8743fc3ba95706",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 6; direct mūla p/lg elements with IDs ViS_6.1–ViS_6.43 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "6.1",
+      "translation": "Now, the creditor shall receive from the debtor the amount as it was given.",
+      "words": [
+        {
+          "deva": "अथोत्तमर्णो",
+          "gloss": "now the creditor (fused: atha + uttamarṇaḥ)"
+        },
+        {
+          "deva": "ऽधमर्णाद्",
+          "gloss": "from the debtor (initial a elided; printed ऽधमर्णाद्)"
+        },
+        {
+          "deva": "यथादत्तम्",
+          "gloss": "as given (yathā-dattam)"
+        },
+        {
+          "deva": "अर्थं",
+          "gloss": "amount"
+        },
+        {
+          "deva": "गृह्णीयात्",
+          "gloss": "should receive"
+        },
+        {
+          "deva": "६.१",
+          "gloss": "6.1"
+        }
+      ]
+    },
+    {
+      "number": "6.2",
+      "translation": "Twofold, threefold, fourfold, and fivefold of a hundred per month, in order of varṇa.",
+      "words": [
+        {
+          "deva": "द्विकं",
+          "gloss": "twofold (i.e., two per hundred)"
+        },
+        {
+          "deva": "त्रिकं",
+          "gloss": "threefold (three per hundred)"
+        },
+        {
+          "deva": "चतुष्कं",
+          "gloss": "fourfold (four per hundred)"
+        },
+        {
+          "deva": "पञ्चकं",
+          "gloss": "fivefold (five per hundred)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शतं",
+          "gloss": "of a hundred"
+        },
+        {
+          "deva": "वर्णानुक्रमेण",
+          "gloss": "in order of varṇa (varṇa-anukrameṇa)"
+        },
+        {
+          "deva": "प्रतिमासम्",
+          "gloss": "per month"
+        },
+        {
+          "deva": "६.२",
+          "gloss": "6.2"
+        }
+      ]
+    },
+    {
+      "number": "6.3",
+      "translation": "Or all varṇas may pay the interest agreed to by themselves.",
+      "words": [
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "वर्णा",
+          "gloss": "varṇas"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "स्वप्रतिपन्नां",
+          "gloss": "agreed to by themselves (sva-pratipannām)"
+        },
+        {
+          "deva": "वृद्धिं",
+          "gloss": "interest (vṛddhim)"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "may pay"
+        },
+        {
+          "deva": "६.३",
+          "gloss": "6.3"
+        }
+      ]
+    },
+    {
+      "number": "6.4",
+      "translation": "Even interest not stipulated [is due] after the lapse of a year, as prescribed.",
+      "words": [
+        {
+          "deva": "अकृताम्",
+          "gloss": "not stipulated (akṛtām, agreeing with vṛddhi)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even"
+        },
+        {
+          "deva": "वत्सरातिक्रमेण",
+          "gloss": "after the lapse of a year (vatsara-atikrameṇa)"
+        },
+        {
+          "deva": "यथाविहितम्",
+          "gloss": "as prescribed (yathā-vihitam)"
+        },
+        {
+          "deva": "६.४",
+          "gloss": "6.4"
+        }
+      ]
+    },
+    {
+      "number": "6.5",
+      "translation": "When a pledge is enjoyed, there is no interest.",
+      "words": [
+        {
+          "deva": "आध्युपभोगे",
+          "gloss": "when a pledge is enjoyed (ādhi-upabhoge)"
+        },
+        {
+          "deva": "वृद्ध्यभावः",
+          "gloss": "absence of interest (vṛddhi-abhāvaḥ)"
+        },
+        {
+          "deva": "६.५",
+          "gloss": "6.5"
+        }
+      ]
+    },
+    {
+      "number": "6.6",
+      "translation": "Except by a divine or royal calamity, the creditor shall make good a pledge that is destroyed.",
+      "words": [
+        {
+          "deva": "दैवराजोपघाताद्",
+          "gloss": "by divine or royal calamity (daiva-rāja-upaghātāt)"
+        },
+        {
+          "deva": "ऋते",
+          "gloss": "except"
+        },
+        {
+          "deva": "विनष्टम्",
+          "gloss": "destroyed"
+        },
+        {
+          "deva": "आधिम्",
+          "gloss": "pledge"
+        },
+        {
+          "deva": "उत्तमर्णो",
+          "gloss": "creditor"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "shall give/make good"
+        },
+        {
+          "deva": "६.६",
+          "gloss": "6.6"
+        }
+      ]
+    },
+    {
+      "number": "6.7",
+      "translation": "Even when the final interest has been reached.",
+      "words": [
+        {
+          "deva": "अन्तवृद्धौ",
+          "gloss": "in the final interest (anta-vṛddhi) (uncertain)"
+        },
+        {
+          "deva": "प्रविष्टायाम्",
+          "gloss": "when entered/reached (praviṣṭāyām)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "even/also (api)"
+        },
+        {
+          "deva": "६.७",
+          "gloss": "6.7"
+        }
+      ]
+    },
+    {
+      "number": "6.8",
+      "translation": "No immovable property [shall serve] as a pledge, except by express statement.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्थावरम्",
+          "gloss": "immovable"
+        },
+        {
+          "deva": "आधिम्",
+          "gloss": "pledge"
+        },
+        {
+          "deva": "ऋते",
+          "gloss": "except"
+        },
+        {
+          "deva": "वचनात्",
+          "gloss": "statement/agreement (vacanāt)"
+        },
+        {
+          "deva": "६.८",
+          "gloss": "6.8"
+        }
+      ]
+    },
+    {
+      "number": "6.9",
+      "translation": "Whatever immovable property is given precisely for the purpose of securing the money received, that he shall give back when the money received is repaid.",
+      "words": [
+        {
+          "deva": "गृहीतधनप्रवेशार्थम्",
+          "gloss": "for the purpose of entering into/obtaining the money received (gṛhīta-dhana-praveśa-artham) (uncertain)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "precisely/only (eva)"
+        },
+        {
+          "deva": "यत्",
+          "gloss": "whatever/which"
+        },
+        {
+          "deva": "स्थावरं",
+          "gloss": "immovable"
+        },
+        {
+          "deva": "दत्तं",
+          "gloss": "given"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "गृहीतधनप्रवेशे",
+          "gloss": "when the money received is repaid (gṛhīta-dhana-praveśe)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he shall give back"
+        },
+        {
+          "deva": "६.९",
+          "gloss": "6.9"
+        }
+      ]
+    },
+    {
+      "number": "6.10",
+      "translation": "When the lent amount is being offered and the creditor does not accept it, it does not increase thereafter.",
+      "words": [
+        {
+          "deva": "दीयमानं",
+          "gloss": "being offered/given"
+        },
+        {
+          "deva": "प्रयुक्तम्",
+          "gloss": "lent (prayuktam)"
+        },
+        {
+          "deva": "अर्थम्",
+          "gloss": "amount"
+        },
+        {
+          "deva": "उत्तमर्णस्यागृह्णतस्",
+          "gloss": "of the creditor not receiving (uttamarṇasya + agṛhṇataḥ)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "from that (time)"
+        },
+        {
+          "deva": "परं",
+          "gloss": "afterward/beyond"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वर्धते",
+          "gloss": "increases (as interest)"
+        },
+        {
+          "deva": "६.१०",
+          "gloss": "6.10"
+        }
+      ]
+    },
+    {
+      "number": "6.11",
+      "translation": "The maximum interest on gold is double.",
+      "words": [
+        {
+          "deva": "हिरण्यस्य",
+          "gloss": "of gold (hiraṇya)"
+        },
+        {
+          "deva": "परा",
+          "gloss": "highest/maximum"
+        },
+        {
+          "deva": "वृद्धिर्",
+          "gloss": "interest (vṛddhiḥ)"
+        },
+        {
+          "deva": "द्विगुणा",
+          "gloss": "twofold/double"
+        },
+        {
+          "deva": "६.११",
+          "gloss": "6.11"
+        }
+      ]
+    },
+    {
+      "number": "6.12",
+      "translation": "For grain, threefold.",
+      "words": [
+        {
+          "deva": "धान्यस्य",
+          "gloss": "of grain (dhānya)"
+        },
+        {
+          "deva": "त्रिगुणा",
+          "gloss": "threefold"
+        },
+        {
+          "deva": "६.१२",
+          "gloss": "6.12"
+        }
+      ]
+    },
+    {
+      "number": "6.13",
+      "translation": "For cloth, fourfold.",
+      "words": [
+        {
+          "deva": "वस्त्रस्य",
+          "gloss": "of cloth (vastra)"
+        },
+        {
+          "deva": "चतुर्गुणा",
+          "gloss": "fourfold"
+        },
+        {
+          "deva": "६.१३",
+          "gloss": "6.13"
+        }
+      ]
+    },
+    {
+      "number": "6.14",
+      "translation": "For liquid, eightfold.",
+      "words": [
+        {
+          "deva": "रसस्याष्टगुणा",
+          "gloss": "of liquid/rasa; eightfold (rasasya + aṣṭaguṇā, fused)"
+        },
+        {
+          "deva": "६.१४",
+          "gloss": "6.14"
+        }
+      ]
+    },
+    {
+      "number": "6.15",
+      "translation": "For women and animals, [the interest is] their offspring.",
+      "words": [
+        {
+          "deva": "संततिः",
+          "gloss": "continuation/offspring (saṃtatiḥ)"
+        },
+        {
+          "deva": "स्त्रीपशूनाम्",
+          "gloss": "of women and animals (strī-paśūnām)"
+        },
+        {
+          "deva": "६.१५",
+          "gloss": "6.15"
+        }
+      ]
+    },
+    {
+      "number": "6.16",
+      "translation": "For ferment, cotton, thread, hide, weapons, bricks, and charcoal, [the interest is] inexhaustible.",
+      "words": [
+        {
+          "deva": "किण्वकार्पाससूत्रचर्मायुधेष्टकाङ्गराणाम्",
+          "gloss": "of ferment, cotton, thread, hide, weapons, bricks, and charcoal (fused compound)"
+        },
+        {
+          "deva": "अक्षया",
+          "gloss": "inexhaustible (akṣayā; i.e., perpetual)"
+        },
+        {
+          "deva": "६.१६",
+          "gloss": "6.16"
+        }
+      ]
+    },
+    {
+      "number": "6.17",
+      "translation": "For those not mentioned, twofold.",
+      "words": [
+        {
+          "deva": "अनुक्तानां",
+          "gloss": "of those not mentioned (anuktānām)"
+        },
+        {
+          "deva": "द्विगुणा",
+          "gloss": "twofold"
+        },
+        {
+          "deva": "६.१७",
+          "gloss": "6.17"
+        }
+      ]
+    },
+    {
+      "number": "6.18",
+      "translation": "One recovering the lent amount in any way whatsoever should not be accused before the king.",
+      "words": [
+        {
+          "deva": "प्रयुक्तम्",
+          "gloss": "lent (prayuktam)"
+        },
+        {
+          "deva": "अर्थं",
+          "gloss": "amount"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "in whatever way (yathā)"
+        },
+        {
+          "deva": "कथंचित्",
+          "gloss": "whatsoever (kathaṃcit)"
+        },
+        {
+          "deva": "साधयन्",
+          "gloss": "recovering/causing to be realized (sādhayan)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "राज्ञो",
+          "gloss": "of the king (rājñaḥ)"
+        },
+        {
+          "deva": "वाच्यः",
+          "gloss": "to be spoken/accused (vācyaḥ)"
+        },
+        {
+          "deva": "स्यात्",
+          "gloss": "would be (syāt)"
+        },
+        {
+          "deva": "६.१८",
+          "gloss": "6.18"
+        }
+      ]
+    },
+    {
+      "number": "6.19",
+      "translation": "If one being pressed [for payment] approaches the king, he shall be fined an amount equal to that.",
+      "words": [
+        {
+          "deva": "साध्यमानश्",
+          "gloss": "being pressed/dunned (sādhyamānaḥ)"
+        },
+        {
+          "deva": "चेद्",
+          "gloss": "if (cet)"
+        },
+        {
+          "deva": "राजानम्",
+          "gloss": "the king"
+        },
+        {
+          "deva": "अभिगच्छेत्",
+          "gloss": "should approach"
+        },
+        {
+          "deva": "तत्समं",
+          "gloss": "equal to that (tad-samam)"
+        },
+        {
+          "deva": "दण्ड्यः",
+          "gloss": "to be fined (daṇḍyaḥ)"
+        },
+        {
+          "deva": "६.१९",
+          "gloss": "6.19"
+        }
+      ]
+    },
+    {
+      "number": "6.20",
+      "translation": "If the creditor approaches the king, the debtor, once the claim is proved, shall pay the king a fine equal to a tenth part of the money.",
+      "words": [
+        {
+          "deva": "उत्तमर्णश्",
+          "gloss": "creditor (uttamarṇaḥ)"
+        },
+        {
+          "deva": "चेद्",
+          "gloss": "if (cet)"
+        },
+        {
+          "deva": "राजानम्",
+          "gloss": "the king"
+        },
+        {
+          "deva": "इयात्",
+          "gloss": "should approach/go"
+        },
+        {
+          "deva": "तद्विभावितो",
+          "gloss": "proved/established in that (tad-vibhāvitaḥ)"
+        },
+        {
+          "deva": "ऽधमर्णो",
+          "gloss": "debtor (initial a elided; printed ऽधमर्णो)"
+        },
+        {
+          "deva": "राज्ञे",
+          "gloss": "to the king"
+        },
+        {
+          "deva": "धनदशभागसंमितं",
+          "gloss": "equal to a tenth part of the money (dhana-daśa-bhāga-saṃmitam)"
+        },
+        {
+          "deva": "दण्डं",
+          "gloss": "fine (daṇḍam)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "shall pay"
+        },
+        {
+          "deva": "६.२०",
+          "gloss": "6.20"
+        }
+      ]
+    },
+    {
+      "number": "6.21",
+      "translation": "And the creditor, having obtained the amount, [shall pay] a twentieth part.",
+      "words": [
+        {
+          "deva": "प्राप्तार्थश्",
+          "gloss": "having obtained the amount (prāpta-arthaḥ)"
+        },
+        {
+          "deva": "चोत्तमर्णो",
+          "gloss": "and the creditor (ca + uttamarṇaḥ, fused)"
+        },
+        {
+          "deva": "विंशतितमम्",
+          "gloss": "twentieth (viṃśatitamam)"
+        },
+        {
+          "deva": "अंशम्",
+          "gloss": "part/share"
+        },
+        {
+          "deva": "६.२१",
+          "gloss": "6.21"
+        }
+      ]
+    },
+    {
+      "number": "6.22",
+      "translation": "Even if only a part is proved, one who denies the whole shall pay the whole.",
+      "words": [
+        {
+          "deva": "सर्वापलाप्य्",
+          "gloss": "one who denies the whole (sarva-apalāpī, sandhi -y)"
+        },
+        {
+          "deva": "एकदेशविभावितो",
+          "gloss": "a part being proved (eka-deśa-vibhāvitaḥ)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even/also (api)"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "the whole"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "shall pay"
+        },
+        {
+          "deva": "६.२२",
+          "gloss": "6.22"
+        }
+      ]
+    },
+    {
+      "number": "6.23",
+      "translation": "And its means of proof are three: a written document, witnesses, and the transaction (agreement).",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "of it (tasya)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भावनास्",
+          "gloss": "proofs/means of establishing (bhāvanāḥ)"
+        },
+        {
+          "deva": "तिस्रो",
+          "gloss": "three"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "लिखितं",
+          "gloss": "writing/document (likhitam)"
+        },
+        {
+          "deva": "साक्षिणः",
+          "gloss": "witnesses (sākṣiṇaḥ)"
+        },
+        {
+          "deva": "समयक्रिया",
+          "gloss": "agreement/transaction (samaya-kriyā)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६.२३",
+          "gloss": "6.23"
+        }
+      ]
+    },
+    {
+      "number": "6.24",
+      "translation": "What was received with witnesses he shall repay with witnesses indeed.",
+      "words": [
+        {
+          "deva": "ससाक्षिकम्",
+          "gloss": "with witnesses (sa-sākṣikam)"
+        },
+        {
+          "deva": "आप्तं",
+          "gloss": "received/obtained (āptam)"
+        },
+        {
+          "deva": "ससाक्षिकम्",
+          "gloss": "with witnesses"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed/only (eva)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "he shall give/repay"
+        },
+        {
+          "deva": "६.२४",
+          "gloss": "6.24"
+        }
+      ]
+    },
+    {
+      "number": "6.25",
+      "translation": "When the amount in the writing has been received, he should have the writing read out.",
+      "words": [
+        {
+          "deva": "लिख्तार्थे",
+          "gloss": "in the written matter/amount (printed लिख्तार्थे, irregular for लिखितार्थे) (uncertain)"
+        },
+        {
+          "deva": "प्रविष्टे",
+          "gloss": "when entered/received (praviṣṭe)"
+        },
+        {
+          "deva": "लिखितं",
+          "gloss": "the writing/document (likhitam)"
+        },
+        {
+          "deva": "पाटयेत्",
+          "gloss": "should cause to be read out (pāṭayet)"
+        },
+        {
+          "deva": "६.२५",
+          "gloss": "6.25"
+        }
+      ]
+    },
+    {
+      "number": "6.26",
+      "translation": "On an incomplete payment, or when the document is not present, the creditor shall give [a receipt] in his own handwriting.",
+      "words": [
+        {
+          "deva": "असमग्रदाने",
+          "gloss": "when payment is incomplete (asamagra-dāne)"
+        },
+        {
+          "deva": "लेख्यासंनिधाने",
+          "gloss": "when the document is absent (lekhya-asaṃnidhāne)"
+        },
+        {
+          "deva": "चोत्तमर्णः",
+          "gloss": "and the creditor (ca + uttamarṇaḥ, fused)"
+        },
+        {
+          "deva": "स्वलिखितं",
+          "gloss": "self-written (sva-likhitam)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "shall give"
+        },
+        {
+          "deva": "६.२६",
+          "gloss": "6.26"
+        }
+      ]
+    },
+    {
+      "number": "6.27",
+      "translation": "When the borrower is dead, has gone forth [as an ascetic], or has been absent for twenty years, the money should be paid by his sons and grandsons.",
+      "words": [
+        {
+          "deva": "धनग्राहिणि",
+          "gloss": "when the money-taker/borrower (dhana-grāhiṇi)"
+        },
+        {
+          "deva": "प्रेते",
+          "gloss": "dead (prete)"
+        },
+        {
+          "deva": "प्रेव्रजिते",
+          "gloss": "gone forth (printed प्रेव्रजिते, irregular for प्रव्रजिते) (uncertain)"
+        },
+        {
+          "deva": "द्विदशाः",
+          "gloss": "twenty (dvi-daśāḥ, 'twice ten')"
+        },
+        {
+          "deva": "समाः",
+          "gloss": "years (samāḥ)"
+        },
+        {
+          "deva": "प्रवसिते",
+          "gloss": "resident abroad/absent (pravasite)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "तत्पुत्रपौत्रैर्",
+          "gloss": "by his sons and grandsons (tat-putra-pautraiḥ)"
+        },
+        {
+          "deva": "धनं",
+          "gloss": "money"
+        },
+        {
+          "deva": "देयम्",
+          "gloss": "to be paid (deyam)"
+        },
+        {
+          "deva": "६.२७",
+          "gloss": "6.27"
+        }
+      ]
+    },
+    {
+      "number": "6.28",
+      "translation": "Those unwilling are not [bound] beyond this.",
+      "words": [
+        {
+          "deva": "नातः",
+          "gloss": "not beyond this (na + ataḥ, fused)"
+        },
+        {
+          "deva": "परम्",
+          "gloss": "further/beyond"
+        },
+        {
+          "deva": "अनिच्छुभिः",
+          "gloss": "by those unwilling (anicchubhiḥ)"
+        },
+        {
+          "deva": "६.२८",
+          "gloss": "6.28"
+        }
+      ]
+    },
+    {
+      "number": "6.29",
+      "translation": "Whether [the deceased] had a son or was sonless, the inheritor of the estate shall pay the debt.",
+      "words": [
+        {
+          "deva": "सपुत्रस्य",
+          "gloss": "of one with a son (sa-putrasya)"
+        },
+        {
+          "deva": "वाप्य्",
+          "gloss": "or also (vā + api, sandhi -y)"
+        },
+        {
+          "deva": "अपुत्रस्य",
+          "gloss": "of one without a son (a-putrasya)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "रिक्थग्राही",
+          "gloss": "inheritor of the estate (riktha-grāhī)"
+        },
+        {
+          "deva": "ऋणं",
+          "gloss": "debt (ṛṇam)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "shall pay"
+        },
+        {
+          "deva": "६.२९",
+          "gloss": "6.29"
+        }
+      ]
+    },
+    {
+      "number": "6.30",
+      "translation": "In the case of a destitute [debtor], the one who takes his wife [is liable].",
+      "words": [
+        {
+          "deva": "निर्धनस्य",
+          "gloss": "of the destitute (nir-dhanasya)"
+        },
+        {
+          "deva": "स्त्रीग्राही",
+          "gloss": "taker of the wife/woman (strī-grāhī) (uncertain)"
+        },
+        {
+          "deva": "६.३०",
+          "gloss": "6.30"
+        }
+      ]
+    },
+    {
+      "number": "6.31",
+      "translation": "A woman [is not liable] for what was incurred by her husband or son.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्त्री",
+          "gloss": "a woman"
+        },
+        {
+          "deva": "पतिपुत्रकृतम्",
+          "gloss": "done/incurred by husband or son (pati-putra-kṛtam)"
+        },
+        {
+          "deva": "६.३१",
+          "gloss": "6.31"
+        }
+      ]
+    },
+    {
+      "number": "6.32",
+      "translation": "A husband or son [is not liable] for what was incurred by a woman.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्त्रीकृतं",
+          "gloss": "done by a woman (strī-kṛtam)"
+        },
+        {
+          "deva": "पतिपुत्रौ",
+          "gloss": "husband and son (pati-putrau)"
+        },
+        {
+          "deva": "६.३२",
+          "gloss": "6.32"
+        }
+      ]
+    },
+    {
+      "number": "6.33",
+      "translation": "A father [is not liable] for what was incurred by a son.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "a father"
+        },
+        {
+          "deva": "पुत्रकृतम्",
+          "gloss": "done by a son (putra-kṛtam)"
+        },
+        {
+          "deva": "६.३३",
+          "gloss": "6.33"
+        }
+      ]
+    },
+    {
+      "number": "6.34",
+      "translation": "A debt incurred by undivided [brothers]—he who remains [in the family] shall pay it.",
+      "words": [
+        {
+          "deva": "अविभक्तैः",
+          "gloss": "by undivided [brothers] (avibhaktaiḥ)"
+        },
+        {
+          "deva": "कृतम्",
+          "gloss": "incurred/made (kṛtam)"
+        },
+        {
+          "deva": "ऋणं",
+          "gloss": "debt (ṛṇam)"
+        },
+        {
+          "deva": "यस्",
+          "gloss": "who (yaḥ, printed yas before t)"
+        },
+        {
+          "deva": "तिष्ठेत्",
+          "gloss": "remains/stays (tiṣṭhet)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "shall pay"
+        },
+        {
+          "deva": "६.३४",
+          "gloss": "6.34"
+        }
+      ]
+    },
+    {
+      "number": "6.35",
+      "translation": "And a paternal debt [falls] upon the undivided brothers.",
+      "words": [
+        {
+          "deva": "पैतृकम्",
+          "gloss": "paternal (paitṛkam)"
+        },
+        {
+          "deva": "ऋणम्",
+          "gloss": "debt"
+        },
+        {
+          "deva": "अविभक्तानां",
+          "gloss": "of the undivided (avibhaktānām)"
+        },
+        {
+          "deva": "भ्रातॄणां",
+          "gloss": "brothers (bhrātṝṇām)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "६.३५",
+          "gloss": "6.35"
+        }
+      ]
+    },
+    {
+      "number": "6.36",
+      "translation": "And those who are divided [shall pay] a share in proportion to their inheritance.",
+      "words": [
+        {
+          "deva": "विभक्ताश्",
+          "gloss": "those divided (vibhaktāḥ, printed -ś before c)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दायानुरूपम्",
+          "gloss": "according to inheritance (dāya-anurūpam)"
+        },
+        {
+          "deva": "अंशम्",
+          "gloss": "share (aṃśam)"
+        },
+        {
+          "deva": "६.३६",
+          "gloss": "6.36"
+        }
+      ]
+    },
+    {
+      "number": "6.37",
+      "translation": "The husband shall pay [the debt] of women who are cowherds, liquor-sellers, actors, washermen, or hunters.",
+      "words": [
+        {
+          "deva": "गोपशौण्डिकशैलूषरजकव्याधस्त्रीणां",
+          "gloss": "of cowherd, liquor-seller, actor, washerman, and hunter women (fused compound)"
+        },
+        {
+          "deva": "पतिर्",
+          "gloss": "husband (patiḥ)"
+        },
+        {
+          "deva": "दद्यात्",
+          "gloss": "shall pay"
+        },
+        {
+          "deva": "६.३७",
+          "gloss": "6.37"
+        }
+      ]
+    },
+    {
+      "number": "6.38",
+      "translation": "What is promised by word is not to be claimed from anyone.",
+      "words": [
+        {
+          "deva": "वाक्प्रतिपन्नं",
+          "gloss": "promised by word (vāk-pratipannam)"
+        },
+        {
+          "deva": "नादेयं",
+          "gloss": "not to be taken/claimed (na + ādeyam, fused)"
+        },
+        {
+          "deva": "कस्यचित्",
+          "gloss": "by/from anyone (kasya-cit)"
+        },
+        {
+          "deva": "६.३८",
+          "gloss": "6.38"
+        }
+      ]
+    },
+    {
+      "number": "6.39",
+      "translation": "But what is done for the sake of the family [is claimable].",
+      "words": [
+        {
+          "deva": "कुटुम्बार्थे",
+          "gloss": "for the sake of the family (kuṭumba-arthe)"
+        },
+        {
+          "deva": "कृतं",
+          "gloss": "done (kṛtam)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and/but (ca)"
+        },
+        {
+          "deva": "६.३९",
+          "gloss": "6.39"
+        }
+      ]
+    },
+    {
+      "number": "6.40",
+      "translation": "He who, having taken a loan, [says] 'I shall pay it all tomorrow' and then, through greed, does not pay it in full, shall thereafter incur interest in like manner.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "he who (yaḥ)"
+        },
+        {
+          "deva": "गृहीत्वा",
+          "gloss": "having taken (gṛhītvā)"
+        },
+        {
+          "deva": "ऋणं",
+          "gloss": "debt/loan (ṛṇam)"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "all (sarvam)"
+        },
+        {
+          "deva": "श्वो",
+          "gloss": "tomorrow (śvas)"
+        },
+        {
+          "deva": "दास्यामीति",
+          "gloss": "saying 'I shall pay' (dāsyāmi + iti)"
+        },
+        {
+          "deva": "सामकम्",
+          "gloss": "in full (sāmakam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दद्याल्",
+          "gloss": "pays (dadyāt, sandhi dadyāl)"
+        },
+        {
+          "deva": "लोभतः",
+          "gloss": "through greed (lobhataḥ)"
+        },
+        {
+          "deva": "पश्चात्",
+          "gloss": "afterwards (paścāt)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so/likewise (tathā)"
+        },
+        {
+          "deva": "वृद्धिम्",
+          "gloss": "interest/increase (vṛddhim)"
+        },
+        {
+          "deva": "अवाप्नुयात्",
+          "gloss": "shall incur/obtain (avāpnuyāt)"
+        },
+        {
+          "deva": "६.४०",
+          "gloss": "6.40"
+        }
+      ]
+    },
+    {
+      "number": "6.41",
+      "translation": "Suretyship is prescribed for appearance, for trust, and for payment; the first two, when the matter fails, are to be made to pay; of the other [kind], even the sons [are liable].",
+      "words": [
+        {
+          "deva": "दर्शने",
+          "gloss": "for appearance"
+        },
+        {
+          "deva": "प्रत्यये",
+          "gloss": "for trust/confidence"
+        },
+        {
+          "deva": "दाने",
+          "gloss": "for payment"
+        },
+        {
+          "deva": "प्रातिभाव्यं",
+          "gloss": "suretyship (prātibhāvyam)"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed"
+        },
+        {
+          "deva": "आद्यौ",
+          "gloss": "the first two"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "वितथे",
+          "gloss": "when the matter fails (vitatha)"
+        },
+        {
+          "deva": "दाप्याव्",
+          "gloss": "are to be made to pay (dāpyau, printed dāpyāv before i)"
+        },
+        {
+          "deva": "इतरस्य",
+          "gloss": "of the other (itarasya)"
+        },
+        {
+          "deva": "सुता",
+          "gloss": "sons (sutāḥ, printed sutā before api)"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also (api)"
+        },
+        {
+          "deva": "६.४१",
+          "gloss": "6.41"
+        }
+      ]
+    },
+    {
+      "number": "6.42",
+      "translation": "If there are many sureties, they shall pay the amount as agreed; but if the amount is unspecified, in their case the procedure is according to the creditor's choice.",
+      "words": [
+        {
+          "deva": "बहवश्",
+          "gloss": "many (bahavaḥ, printed bahavaś before c)"
+        },
+        {
+          "deva": "चेत्",
+          "gloss": "if (cet)"
+        },
+        {
+          "deva": "प्रतिभुवो",
+          "gloss": "sureties (pratibhuvaḥ)"
+        },
+        {
+          "deva": "दद्युस्",
+          "gloss": "they shall pay (dadyuḥ, printed dadyus before t)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they (te)"
+        },
+        {
+          "deva": "ऽर्थं",
+          "gloss": "the amount (arthaṃ, with avagraha from te 'rthaṃ)"
+        },
+        {
+          "deva": "यथाकृतम्",
+          "gloss": "as done/agreed (yathā-kṛtam)"
+        },
+        {
+          "deva": "अर्थे",
+          "gloss": "when the amount (arthe)"
+        },
+        {
+          "deva": "ऽविशेषिते",
+          "gloss": "unspecified (aviśeṣite, with avagraha)"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but (tu, printed tv before e)"
+        },
+        {
+          "deva": "एषु",
+          "gloss": "among/in their case (eṣu)"
+        },
+        {
+          "deva": "धनिकच्छन्दतः",
+          "gloss": "according to the creditor's choice (dhanika-cchandataḥ)"
+        },
+        {
+          "deva": "क्रिया",
+          "gloss": "action/procedure (kriyā)"
+        },
+        {
+          "deva": "६.४२",
+          "gloss": "6.42"
+        }
+      ]
+    },
+    {
+      "number": "6.43",
+      "translation": "Whatever amount a surety pays when pressed by the creditor, the debtor ought to repay that to the surety twofold.",
+      "words": [
+        {
+          "deva": "यम्",
+          "gloss": "which (yam)"
+        },
+        {
+          "deva": "अर्थं",
+          "gloss": "amount (artham)"
+        },
+        {
+          "deva": "प्रतिभूर्",
+          "gloss": "surety (pratibhūḥ, printed pratibhūr before d)"
+        },
+        {
+          "deva": "दद्याद्",
+          "gloss": "pays (dadyāt, printed dadyād before dh)"
+        },
+        {
+          "deva": "धनिकेनोपपीडितः",
+          "gloss": "pressed by the creditor (dhanikena + upapīḍitaḥ)"
+        },
+        {
+          "deva": "ऋणिकस्",
+          "gloss": "debtor (ṛṇikaḥ, printed ṛṇikas before t)"
+        },
+        {
+          "deva": "तं",
+          "gloss": "that (tam)"
+        },
+        {
+          "deva": "प्रतिभुवे",
+          "gloss": "to the surety (pratibhuve)"
+        },
+        {
+          "deva": "द्विगुणं",
+          "gloss": "twofold (dvi-guṇam)"
+        },
+        {
+          "deva": "दातुम्",
+          "gloss": "to give (dātum)"
+        },
+        {
+          "deva": "अर्हति",
+          "gloss": "ought/deserves (arhati)"
+        },
+        {
+          "deva": "६.४३",
+          "gloss": "6.43"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "6.7",
+      "reading": "अन्तवृद्धौ प्रविष्टायाम् अपि",
+      "note": "The clause is elliptical; it is rendered literally as 'Even when the final interest has been reached,' and the intended consequence (whether concerning the pledge or the debt) is left unstated in the printed text."
+    },
+    {
+      "unit": "6.9",
+      "reading": "गृहीतधनप्रवेशार्थम् ... गृहीतधनप्रवेशे",
+      "note": "The compressed compound gṛhīta-dhana-praveśa can be read as securing access to the loan received or as the money received coming back in repayment; the translation understands the latter in the second occurrence."
+    },
+    {
+      "unit": "6.25",
+      "reading": "लिख्तार्थे",
+      "note": "The printed token likhtārthe is irregular for expected likhitārthe (or lekhitārthe); glossed provisionally as 'in the written matter/amount.'"
+    },
+    {
+      "unit": "6.27",
+      "reading": "प्रेव्रजिते ... द्विदशाः",
+      "note": "प्रेव्रजिते is printed for expected प्रव्रजिते (pravrajite, 'gone forth'); द्विदशाः is taken as dvi-daśāḥ, 'twice ten' i.e. twenty, though the form is unusual beside समाः."
+    },
+    {
+      "unit": "6.30",
+      "reading": "स्त्रीग्राही",
+      "note": "strī-grāhī is compressed and may mean 'one who takes the wife (widow)' or 'a woman's husband/taker'; rendered literally as 'taker of the wife/woman.'"
+    }
+  ]
+}

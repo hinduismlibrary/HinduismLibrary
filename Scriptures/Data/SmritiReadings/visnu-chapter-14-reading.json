@@ -1,0 +1,248 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 14",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_14.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-014.txt",
+    "sha256": "3c1257d09405534238e888a9d394241be576863230e136cd94fefdad0f2c1e63",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 14; direct mūla p/lg elements with IDs ViS_14.1–ViS_14.5 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "14.1",
+      "translation": "Now, the kośa [ordeal].",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "कोशः",
+          "gloss": "the kośa (ordeal)"
+        },
+        {
+          "deva": "१४.१",
+          "gloss": "14.1"
+        }
+      ]
+    },
+    {
+      "number": "14.2",
+      "translation": "Having worshipped the fierce deities, he should drink three handfuls of their bath water.",
+      "words": [
+        {
+          "deva": "उग्रान्",
+          "gloss": "fierce"
+        },
+        {
+          "deva": "देवान्",
+          "gloss": "deities"
+        },
+        {
+          "deva": "समभ्यर्च्य",
+          "gloss": "having worshipped"
+        },
+        {
+          "deva": "तत्स्नानोदकात्",
+          "gloss": "from their bath water (fused)"
+        },
+        {
+          "deva": "प्रसृतित्रयं",
+          "gloss": "three handfuls"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "he should drink"
+        },
+        {
+          "deva": "१४.२",
+          "gloss": "14.2"
+        }
+      ]
+    },
+    {
+      "number": "14.3",
+      "translation": "Saying, 'This was not done by me,' while facing the installed deity.",
+      "words": [
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "मया",
+          "gloss": "by me"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कृतम्",
+          "gloss": "done"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "वदन्",
+          "gloss": "saying"
+        },
+        {
+          "deva": "स्थापितदेवताभिमुखः",
+          "gloss": "facing the installed deity"
+        },
+        {
+          "deva": "१४.३",
+          "gloss": "14.3"
+        }
+      ]
+    },
+    {
+      "number": "14.4",
+      "translation": "If within two weeks or three weeks, or even otherwise, he sees in him disease, fire, death of a kinsman, or a royal visitation, or the like,",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "of whom / in his case"
+        },
+        {
+          "deva": "पश्येद्",
+          "gloss": "he should see"
+        },
+        {
+          "deva": "द्विसप्ताहात्",
+          "gloss": "within two weeks (or after two weeks) (uncertain)"
+        },
+        {
+          "deva": "त्रिसप्ताहाद्",
+          "gloss": "within three weeks (or after three weeks) (uncertain)"
+        },
+        {
+          "deva": "अथापि",
+          "gloss": "or even"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "रोगो",
+          "gloss": "disease"
+        },
+        {
+          "deva": "ऽग्निर्",
+          "gloss": "fire"
+        },
+        {
+          "deva": "ज्ञातिमरणं",
+          "gloss": "death of a kinsman"
+        },
+        {
+          "deva": "राजातङ्कं",
+          "gloss": "a royal calamity"
+        },
+        {
+          "deva": "अथापि",
+          "gloss": "or else"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "१४.४",
+          "gloss": "14.4"
+        }
+      ]
+    },
+    {
+      "number": "14.5",
+      "translation": "He should know him impure; in the contrary case, pure. And in the ordeal the righteous king should treat the man as pure.",
+      "words": [
+        {
+          "deva": "तम्",
+          "gloss": "him"
+        },
+        {
+          "deva": "अशुद्धं",
+          "gloss": "impure"
+        },
+        {
+          "deva": "विजानीयात्",
+          "gloss": "he should know"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise/so"
+        },
+        {
+          "deva": "शुद्धं",
+          "gloss": "pure"
+        },
+        {
+          "deva": "विपर्यये",
+          "gloss": "in the contrary case"
+        },
+        {
+          "deva": "दिव्ये",
+          "gloss": "in the ordeal"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शुद्धं",
+          "gloss": "pure"
+        },
+        {
+          "deva": "पुरुषं",
+          "gloss": "man"
+        },
+        {
+          "deva": "सत्",
+          "gloss": "good, as pure (uncertain)"
+        },
+        {
+          "deva": "कुर्याद्",
+          "gloss": "he should make/treat"
+        },
+        {
+          "deva": "धार्मिको",
+          "gloss": "righteous"
+        },
+        {
+          "deva": "नृपः",
+          "gloss": "king"
+        },
+        {
+          "deva": "१४.५",
+          "gloss": "14.5"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "14.4",
+      "reading": "द्विसप्ताहात् त्रिसप्ताहाद् अथापि वा",
+      "note": "The ablatives द्विसप्ताहात् and त्रिसप्ताहात् may be read as 'within two/three weeks' (from the ordeal) or 'after two/three weeks'; the translation takes them as the observation window ('within'), in keeping with the kośa procedure. The repeated अथापि वा is rendered 'or even' / 'or else'."
+    },
+    {
+      "unit": "14.5",
+      "reading": "सत् कुर्याद्",
+      "note": "The source separates सत् कुर्याद् where the parallel rule in Kātyāyana reads सत्कुर्याद् ('should honour/receive well'); the translation renders 'should treat the man as pure', and the gloss keeps the printed separation."
+    }
+  ]
+}

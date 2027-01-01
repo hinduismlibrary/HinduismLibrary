@@ -1,0 +1,197 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 35",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_35.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-035.txt",
+    "sha256": "d1932e62be38e3cf45326fd0efe03709afb22f254113b550a69d2a54d2235697",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 35; direct mūla p/lg elements with IDs ViS_35.1–ViS_35.6 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "35.1",
+      "translation": "Killing a Brahmin, drinking liquor, stealing a Brahmin's gold, and approaching the guru's wife — these are the mahāpātakas (great mortal sins).",
+      "words": [
+        {
+          "deva": "ब्रह्महत्या",
+          "gloss": "killing of a Brahmin"
+        },
+        {
+          "deva": "सुरापानं",
+          "gloss": "drinking of liquor"
+        },
+        {
+          "deva": "ब्राह्मणसुवर्णहरणं",
+          "gloss": "stealing a Brahmin's gold"
+        },
+        {
+          "deva": "गुरुदारगमनम्",
+          "gloss": "approaching the guru's wife"
+        },
+        {
+          "deva": "इति",
+          "gloss": "these are"
+        },
+        {
+          "deva": "महापातकानि",
+          "gloss": "mahāpātakas, great mortal sins"
+        },
+        {
+          "deva": "३५.१",
+          "gloss": "35.1"
+        }
+      ]
+    },
+    {
+      "number": "35.2",
+      "translation": "And association with them.",
+      "words": [
+        {
+          "deva": "तत्संयोगश्",
+          "gloss": "association with them"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३५.२",
+          "gloss": "35.2"
+        }
+      ]
+    },
+    {
+      "number": "35.3",
+      "translation": "Associating with a fallen person, he falls after a year.",
+      "words": [
+        {
+          "deva": "संवत्सरेण",
+          "gloss": "after a year"
+        },
+        {
+          "deva": "पतति",
+          "gloss": "he falls (becomes an outcast)"
+        },
+        {
+          "deva": "पतितेन",
+          "gloss": "with a fallen person"
+        },
+        {
+          "deva": "सहाचरन्",
+          "gloss": "associating"
+        },
+        {
+          "deva": "३५.३",
+          "gloss": "35.3"
+        }
+      ]
+    },
+    {
+      "number": "35.4",
+      "translation": "by (sharing) the same vehicle, meal, food, and bed;",
+      "words": [
+        {
+          "deva": "एकयानभोजनाशनशयनैः",
+          "gloss": "by the same vehicle, meal, food, and bed"
+        },
+        {
+          "deva": "३५.४",
+          "gloss": "35.4"
+        }
+      ]
+    },
+    {
+      "number": "35.5",
+      "translation": "but by connections through sexual intercourse, priestly officiation, or oral teaching, immediately.",
+      "words": [
+        {
+          "deva": "यौनस्रौवमुख्यैः",
+          "gloss": "by connections through sexual intercourse, srauva (priestly officiation), and mukhya (oral teaching) (uncertain)"
+        },
+        {
+          "deva": "संबन्धैस्",
+          "gloss": "connections"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सद्य",
+          "gloss": "immediately"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "३५.५",
+          "gloss": "35.5"
+        }
+      ]
+    },
+    {
+      "number": "35.6",
+      "translation": "But these mahāpātakins should become pure by an Aśvamedha, and likewise by recourse to all sacred fords on earth.",
+      "words": [
+        {
+          "deva": "अश्वमेधेन",
+          "gloss": "by an Aśvamedha (horse sacrifice)"
+        },
+        {
+          "deva": "शुद्ध्येयुर्",
+          "gloss": "should become pure"
+        },
+        {
+          "deva": "महापातकिनस्",
+          "gloss": "the mahāpātakins, great sinners"
+        },
+        {
+          "deva": "त्व्",
+          "gloss": "but"
+        },
+        {
+          "deva": "इमे",
+          "gloss": "these"
+        },
+        {
+          "deva": "पृथिव्यां",
+          "gloss": "on earth"
+        },
+        {
+          "deva": "सर्वतीर्थानां",
+          "gloss": "of all sacred fords/places of pilgrimage"
+        },
+        {
+          "deva": "तथानुसरणेन",
+          "gloss": "and likewise by following/resorting to"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३५.६",
+          "gloss": "35.6"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "35.5",
+      "reading": "यौनस्रौवमुख्यैः",
+      "note": "Irregular/ambiguous compound; traditional commentary takes स्रौव as yājana (priestly officiation) and मुख्य as adhyāpana (oral teaching), while literal मुख्य means 'chief' or 'principal'."
+    }
+  ]
+}

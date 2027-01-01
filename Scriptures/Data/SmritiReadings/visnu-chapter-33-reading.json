@@ -1,0 +1,222 @@
+{
+  "title": "Viṣṇu Smṛti, chapter 33",
+  "source": {
+    "witness": "GRETIL Viṣṇusmṛti TEI (mūla text only), pinned 2020-01-23, revision GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml#ViS_33.1",
+    "localFile": "GRETILSanskrit/visnu-smriti-chapter-033.txt",
+    "sha256": "c96c44532a1d795f21f13b8d551f3677c6d12aa3a3473da505d4fab34179a6e4",
+    "method": "Devanāgarī and token order follow the pinned GRETIL mūla chapter text; the source IAST was rendered to Devanāgarī by the pinned importer. English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties.",
+    "attribution": "V. Krishnamacharya (ed.), Viṣṇusmṛti with Nandapaṇḍita's Keśavavaijayantī, Adyar Library Series 93, vols. 1–2 (1964); TEI data entry I. Shima, collation T. Hayashi, normalization Reinhold Grünendahl and Maximilian Mehner; GRETIL / SUB Göttingen. This import renders the mūla text only.",
+    "license": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "revisionUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viSNusmRti.xml",
+    "revisionId": "GRETIL-2020-01-23-sha256-3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceTimestamp": "2020-01-23",
+    "sourceSha256": "3358f65cc7421572dc8f16eb52aa3885121ddc14d6ff6f26a617885d2694fd28",
+    "sourceCoverage": "GRETIL Viṣṇusmṛti adhyāya 33; direct mūla p/lg elements with IDs ViS_33.1–ViS_33.6 in source order.",
+    "sourceExtraction": "TEI body mūla elements only; <note type=analysis> sandhi-analysis/padaccheda notes excluded. Source text rendered from IAST to Devanāgarī; no commentary or translation is included."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "33.1",
+      "translation": "Now man has a threefold enemy, named desire, anger, and greed, most terrible.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पुरुषस्य",
+          "gloss": "of/for a man"
+        },
+        {
+          "deva": "कामक्रोधलोभाख्यं",
+          "gloss": "named desire, anger, and greed"
+        },
+        {
+          "deva": "रिपुत्रयं",
+          "gloss": "the threefold enemy (triad of enemies)"
+        },
+        {
+          "deva": "सुघोरं",
+          "gloss": "most terrible"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "is/becomes"
+        },
+        {
+          "deva": "३३.१",
+          "gloss": "33.1"
+        }
+      ]
+    },
+    {
+      "number": "33.2",
+      "translation": "especially for the householder, through attachment to possessions.",
+      "words": [
+        {
+          "deva": "परिग्रहप्रसङ्गाद्",
+          "gloss": "from attachment to possessions"
+        },
+        {
+          "deva": "विशेषेण",
+          "gloss": "especially"
+        },
+        {
+          "deva": "गृहाश्रमिणः",
+          "gloss": "of the householder"
+        },
+        {
+          "deva": "३३.२",
+          "gloss": "33.2"
+        }
+      ]
+    },
+    {
+      "number": "33.3",
+      "translation": "By that (enemy) this one, overcome, engages in atipātakas, mahāpātakas, anupātakas, and upapātakas;",
+      "words": [
+        {
+          "deva": "तेनायम्",
+          "gloss": "by that [enemy], this [man]"
+        },
+        {
+          "deva": "आक्रान्तो",
+          "gloss": "overcome/assailed"
+        },
+        {
+          "deva": "ऽतिपातकमहापातकानुपातकोपपातकेषु",
+          "gloss": "in atipātakas, mahāpātakas, anupātakas, and upapātakas (printed with leading avagraha)"
+        },
+        {
+          "deva": "प्रवर्तते",
+          "gloss": "engages"
+        },
+        {
+          "deva": "३३.३",
+          "gloss": "33.3"
+        }
+      ]
+    },
+    {
+      "number": "33.4",
+      "translation": "in those causing loss of caste, those producing mixture of castes, and those rendering one unfit;",
+      "words": [
+        {
+          "deva": "जातिभ्रंशकरेषु",
+          "gloss": "in those causing loss of caste"
+        },
+        {
+          "deva": "संकरीकरणेष्व्",
+          "gloss": "in those producing mixture of castes"
+        },
+        {
+          "deva": "अपात्रीकरणेषु",
+          "gloss": "in those rendering one unfit (to receive gifts)"
+        },
+        {
+          "deva": "३३.४",
+          "gloss": "33.4"
+        }
+      ]
+    },
+    {
+      "number": "33.5",
+      "translation": "and in those bringing defilement and in miscellaneous sins.",
+      "words": [
+        {
+          "deva": "मलावहेषु",
+          "gloss": "in those bringing defilement"
+        },
+        {
+          "deva": "प्रकीर्णकेषु",
+          "gloss": "in miscellaneous [sins]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "३३.५",
+          "gloss": "33.5"
+        }
+      ]
+    },
+    {
+      "number": "33.6",
+      "translation": "This threefold gate of hell is the destroyer of oneself — desire, anger, and greed; therefore one should conquer this triad.",
+      "words": [
+        {
+          "deva": "त्रिविधं",
+          "gloss": "threefold"
+        },
+        {
+          "deva": "नरकस्येदं",
+          "gloss": "this of hell"
+        },
+        {
+          "deva": "द्वारं",
+          "gloss": "door/gate"
+        },
+        {
+          "deva": "नाशनम्",
+          "gloss": "destroyer"
+        },
+        {
+          "deva": "आत्मनः",
+          "gloss": "of oneself"
+        },
+        {
+          "deva": "कामः",
+          "gloss": "desire"
+        },
+        {
+          "deva": "क्रोधस्",
+          "gloss": "anger"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and so/thus"
+        },
+        {
+          "deva": "लोभस्",
+          "gloss": "greed"
+        },
+        {
+          "deva": "तस्माद्",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "एतत्",
+          "gloss": "this"
+        },
+        {
+          "deva": "त्रयं",
+          "gloss": "triad"
+        },
+        {
+          "deva": "ज्ययेत्",
+          "gloss": "one should conquer (printed ज्ययेत्, probably for जयेत्; uncertain)"
+        },
+        {
+          "deva": "३३.६",
+          "gloss": "33.6"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "33.3",
+      "reading": "ऽतिपातकमहापातकानुपातकोपपातकेषु",
+      "note": "Printed token carries a leading avagraha from the sandhi आक्रान्तो + अतिपातक...; the initial a is elided, not a separate omission."
+    },
+    {
+      "unit": "33.6",
+      "reading": "ज्ययेत्",
+      "note": "Irregular printed form; expected जयेत्, optative of √ji, 'one should conquer'."
+    }
+  ]
+}
