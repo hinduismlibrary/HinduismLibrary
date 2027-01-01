@@ -1,0 +1,844 @@
+{
+  "title": "Aṅgiras Smṛti, chapter 13",
+  "source": {
+    "witness": "GRETIL Āṅgirasasmṛti TEI, source snapshot 2019-11-20, sha256 f77878b3e1c6983c06db2ed87236581eb3faf0f376051d4229738482a6ecb08e",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AGgirasasmRti.xml",
+    "localFile": "Scriptures/Data/GRETILSanskrit/39140d70d1840401.txt",
+    "sha256": "39140d70d1840401b0a0d086a843b947ea39887630f095c9eae99ec08a4b9a57",
+    "method": "Devanāgarī and token order follow the pinned GRETIL page text (IAST rendered to Devanāgarī; line-final / and // normalized to । and ॥ for tokenization). English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "13.heading",
+      "translation": "Twelfth Chapter.",
+      "words": [
+        {
+          "deva": "द्वादशो",
+          "gloss": "twelfth (dvādaśaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.1",
+      "translation": "Henceforth I shall declare the auspicious procedure of expiation, by studying, hearing, and remembering which the twice-born are freed.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "hence (ataḥ)"
+        },
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "afterwards (ūrdhvam)"
+        },
+        {
+          "deva": "प्रवक्ष्यामि",
+          "gloss": "I shall declare (pravakṣyāmi)"
+        },
+        {
+          "deva": "प्रायश्चित्तविधिं",
+          "gloss": "procedure of expiation (prāyaścitta-vidhim)"
+        },
+        {
+          "deva": "शुभम्",
+          "gloss": "auspicious (śubham)"
+        },
+        {
+          "deva": "यमधीत्य",
+          "gloss": "which having studied (yam adhītya)"
+        },
+        {
+          "deva": "विमुञ्चन्ति",
+          "gloss": "they release / are freed (vimuñcanti)"
+        },
+        {
+          "deva": "श्रुत्वा",
+          "gloss": "having heard (śrutvā)"
+        },
+        {
+          "deva": "स्मृत्वा",
+          "gloss": "having remembered (smṛtvā)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "वै",
+          "gloss": "indeed (vai)"
+        },
+        {
+          "deva": "द्विजाः",
+          "gloss": "the twice-born (dvijāḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.2",
+      "translation": "He should always bathe at the three savanas; having bathed once, he should drink milk. Having bathed in the morning, he should always begin the recitation.",
+      "words": [
+        {
+          "deva": "सदा",
+          "gloss": "always (sadā)"
+        },
+        {
+          "deva": "त्रिषवणं",
+          "gloss": "the three savanas / daily bath-times (tri-ṣavaṇam)"
+        },
+        {
+          "deva": "स्नायात्",
+          "gloss": "he should bathe (snāyāt)"
+        },
+        {
+          "deva": "सकृत्स्नात्वा",
+          "gloss": "having bathed once (sakṛt snātvā)"
+        },
+        {
+          "deva": "पयः",
+          "gloss": "milk (payaḥ)"
+        },
+        {
+          "deva": "पिबेत्",
+          "gloss": "he should drink (pibet)"
+        },
+        {
+          "deva": "प्रातः",
+          "gloss": "in the morning (prātaḥ)"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed (snātvā)"
+        },
+        {
+          "deva": "समारम्भं",
+          "gloss": "commencement (samārambham)"
+        },
+        {
+          "deva": "कुर्याज्जप्यं",
+          "gloss": "he should perform the recitation (kuryāt japyam)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed (tu)"
+        },
+        {
+          "deva": "नित्यशः",
+          "gloss": "daily (nityaśaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.3",
+      "translation": "He should mutter the Sāvitrī or the Vyāhṛti eight thousand times, with the Oṃkāra at the beginning, and likewise the interval in each form.",
+      "words": [
+        {
+          "deva": "सावित्रीं",
+          "gloss": "the Sāvitrī (sāvitrīm)"
+        },
+        {
+          "deva": "व्याहृतीं",
+          "gloss": "the Vyāhṛti (vyāhṛtim)"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or even (vā api)"
+        },
+        {
+          "deva": "जपेदष्टसहस्रकम्",
+          "gloss": "he should mutter eight thousand (japet aṣṭa-sahasrakam)"
+        },
+        {
+          "deva": "ओंकारमादितः",
+          "gloss": "with the Oṃkāra at the beginning (oṃkāram āditaḥ)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made/placed (kṛtvā)"
+        },
+        {
+          "deva": "रूपे",
+          "gloss": "in form (rūpe)"
+        },
+        {
+          "deva": "रूपे",
+          "gloss": "in form / each form (rūpe)"
+        },
+        {
+          "deva": "तथान्तरम्",
+          "gloss": "and likewise the interval (tathā antaram) (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "13.4",
+      "translation": "One who is able should use standing, the vīrāsana posture, or a seat; a seat would be pierced by a dart; he should always not lie down.",
+      "words": [
+        {
+          "deva": "स्थानं",
+          "gloss": "standing (sthānam)"
+        },
+        {
+          "deva": "वीरासनं",
+          "gloss": "vīrāsana posture (vīrāsanam)"
+        },
+        {
+          "deva": "शक्तः",
+          "gloss": "one who is able (śaktaḥ)"
+        },
+        {
+          "deva": "कुर्यादासनमेव",
+          "gloss": "he should use a seat indeed (kuryāt āsanam eva)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "आसनं",
+          "gloss": "a seat (āsanam)"
+        },
+        {
+          "deva": "शल्यविद्धं",
+          "gloss": "pierced by a dart/thorn (śalya-viddham) (uncertain)"
+        },
+        {
+          "deva": "स्याद्",
+          "gloss": "would be (syāt)"
+        },
+        {
+          "deva": "अमधःशायी",
+          "gloss": "not lying down / not on the ground? (amadhaḥ-śāyī) (uncertain)"
+        },
+        {
+          "deva": "भवेत्सदा",
+          "gloss": "he should always be (bhavet sadā)"
+        }
+      ]
+    },
+    {
+      "number": "13.5",
+      "translation": "When cow's milk is not available, cow-derived curds would be [used]; in lack of curds, buttermilk; in lack of buttermilk, yāvaka.",
+      "words": [
+        {
+          "deva": "गव्यस्य",
+          "gloss": "of cow-derived (gavyasya)"
+        },
+        {
+          "deva": "पयसो",
+          "gloss": "milk (payasaḥ)"
+        },
+        {
+          "deva": "ऽलाभे",
+          "gloss": "in non-availability (alābhe)"
+        },
+        {
+          "deva": "गव्यमेव",
+          "gloss": "cow-derived indeed (gavyam eva)"
+        },
+        {
+          "deva": "भवेद्दधि",
+          "gloss": "would be curds (bhavet dadhi)"
+        },
+        {
+          "deva": "दध्यभावे",
+          "gloss": "in absence of curds (dadhi-abhāve)"
+        },
+        {
+          "deva": "भवेत्तक्रं",
+          "gloss": "buttermilk would be (bhavet takram)"
+        },
+        {
+          "deva": "तक्राभावे",
+          "gloss": "in absence of buttermilk (takra-abhāve)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "यावकम्",
+          "gloss": "yāvaka (yāvakam)"
+        }
+      ]
+    },
+    {
+      "number": "13.6",
+      "translation": "Whatever one of these is available, that he should drink; but that yāvaka mixed with cow's urine the twice-born should drink.",
+      "words": [
+        {
+          "deva": "एषामन्यतमं",
+          "gloss": "any one of these (eṣām anyatamam)"
+        },
+        {
+          "deva": "यच्चाप्य्",
+          "gloss": "and whatever (yat ca api)"
+        },
+        {
+          "deva": "उपपद्येत",
+          "gloss": "is available (upapadyeta)"
+        },
+        {
+          "deva": "तत्पिबेत्",
+          "gloss": "he should drink that (tat pibet)"
+        },
+        {
+          "deva": "गोमूत्रेण",
+          "gloss": "with cow's urine (go-mūtreṇa)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "संयुक्तं",
+          "gloss": "mixed/joined (saṃyuktam)"
+        },
+        {
+          "deva": "यावकं",
+          "gloss": "yāvaka (yāvakam)"
+        },
+        {
+          "deva": "तत्पिबेद्द्विजः",
+          "gloss": "that the twice-born should drink (tat pibet dvijaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.7",
+      "translation": "This meritorious kṛcchra has been prescribed by Aṅgiras himself; its commencement is from the Praṇava, and it is remembered by the name Vajra.",
+      "words": [
+        {
+          "deva": "एतत्तु",
+          "gloss": "but this (etat tu)"
+        },
+        {
+          "deva": "विहितं",
+          "gloss": "prescribed (vihitam)"
+        },
+        {
+          "deva": "पुण्यं",
+          "gloss": "meritorious (puṇyam)"
+        },
+        {
+          "deva": "कृच्छ्रमङ्गिरसा",
+          "gloss": "the kṛcchra by Aṅgiras (kṛcchram Aṅgirasā)"
+        },
+        {
+          "deva": "स्वयम्",
+          "gloss": "himself (svayam)"
+        },
+        {
+          "deva": "प्रणवात्त",
+          "gloss": "from the Praṇava (praṇavāt; printed praṇavātta) (uncertain)"
+        },
+        {
+          "deva": "समारम्भो",
+          "gloss": "commencement (samārambhaḥ)"
+        },
+        {
+          "deva": "नाम्ना",
+          "gloss": "by name (nāmnā)"
+        },
+        {
+          "deva": "वज्रमिति",
+          "gloss": "Vajra thus (vajram iti)"
+        },
+        {
+          "deva": "स्मृतम्",
+          "gloss": "remembered/declared (smṛtam)"
+        }
+      ]
+    },
+    {
+      "number": "13.8",
+      "translation": "This expiation is prescribed for those afflicted with sin; those associated with great sins become pure in three years.",
+      "words": [
+        {
+          "deva": "एतत्पातकयुक्तानां",
+          "gloss": "of those afflicted with this sin (etat-pātaka-yuktānām)"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation (prāyaścittam)"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed (vidhīyate)"
+        },
+        {
+          "deva": "महापातकसंयुक्ता",
+          "gloss": "those joined with great sins (mahā-pātaka-saṃyuktāḥ)"
+        },
+        {
+          "deva": "वर्षैः",
+          "gloss": "by years (varṣaiḥ)"
+        },
+        {
+          "deva": "शुध्यन्ति",
+          "gloss": "they become pure (śudhyanti)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they (te)"
+        },
+        {
+          "deva": "त्रिभिः",
+          "gloss": "by three (tribhiḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.9",
+      "translation": "Now the upapātakas are to be considered; accordingly he should prescribe the period. But of the period as stated, the brāhmaṇa is there the cause.",
+      "words": [
+        {
+          "deva": "अथोपपातकाश्चिन्त्यास्",
+          "gloss": "now the upapātakas are to be considered (atha upapātakāḥ cintyāḥ)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so (tathā)"
+        },
+        {
+          "deva": "कालं",
+          "gloss": "time/period (kālam)"
+        },
+        {
+          "deva": "समादिशेत्",
+          "gloss": "he should prescribe (samādiśet)"
+        },
+        {
+          "deva": "कालस्य",
+          "gloss": "of the time (kālasya)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "यथोक्तस्य",
+          "gloss": "as stated (yathoktasya)"
+        },
+        {
+          "deva": "ब्राह्मणस्तत्र",
+          "gloss": "the brāhmaṇa there (brāhmaṇaḥ tatra)"
+        },
+        {
+          "deva": "कारणम्",
+          "gloss": "cause/authority (kāraṇam)"
+        }
+      ]
+    },
+    {
+      "number": "13.10",
+      "translation": "Brāhmaṇas are indeed the field, brāhmaṇas are indeed the deity; by the favor of brāhmaṇas the sun shines in heaven.",
+      "words": [
+        {
+          "deva": "ब्राह्मणा",
+          "gloss": "brāhmaṇas (brāhmaṇāḥ)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed (eva)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "क्षेत्रं",
+          "gloss": "field (kṣetram)"
+        },
+        {
+          "deva": "ब्राह्मणा",
+          "gloss": "brāhmaṇas (brāhmaṇāḥ)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed (eva)"
+        },
+        {
+          "deva": "दैवतम्",
+          "gloss": "deity (daivatam)"
+        },
+        {
+          "deva": "ब्राह्मणानां",
+          "gloss": "of brāhmaṇas (brāhmaṇānām)"
+        },
+        {
+          "deva": "प्रसादेन",
+          "gloss": "by favor/grace (prasādena)"
+        },
+        {
+          "deva": "सूर्यो",
+          "gloss": "the sun (sūryaḥ)"
+        },
+        {
+          "deva": "दिवि",
+          "gloss": "in heaven (divi)"
+        },
+        {
+          "deva": "विराजते",
+          "gloss": "shines (virājate)"
+        }
+      ]
+    },
+    {
+      "number": "13.11",
+      "translation": "There is no field equal to a brāhmaṇa, no fire equal to a brāhmaṇa; no rule is above a brāhmaṇa, no deity is higher than a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "ब्राह्मणसमं",
+          "gloss": "equal to a brāhmaṇa (brāhmaṇa-samam)"
+        },
+        {
+          "deva": "क्षेत्रं",
+          "gloss": "field (kṣetram)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "ब्राह्मणसमो",
+          "gloss": "equal to a brāhmaṇa (brāhmaṇa-samaḥ)"
+        },
+        {
+          "deva": "ऽनलः",
+          "gloss": "fire (analaḥ)"
+        },
+        {
+          "deva": "विधिर्न",
+          "gloss": "nor rule/authority (vidhiḥ na)"
+        },
+        {
+          "deva": "ब्राह्मणादूर्ध्वं",
+          "gloss": "above a brāhmaṇa (brāhmaṇāt ūrdhvam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "दैवं",
+          "gloss": "deity (daivam)"
+        },
+        {
+          "deva": "ब्राह्मणात्परम्",
+          "gloss": "higher than a brāhmaṇa (brāhmaṇāt param)"
+        }
+      ]
+    },
+    {
+      "number": "13.12",
+      "translation": "Among those who mutter, offer oblations, give, and are good, the well-born brāhmaṇa is today distinguished as the field of Agni.",
+      "words": [
+        {
+          "deva": "जपतां",
+          "gloss": "of those muttering (japatām)"
+        },
+        {
+          "deva": "जुह्वतां",
+          "gloss": "of those offering oblations (juhvatām)"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed (ca eva)"
+        },
+        {
+          "deva": "यच्छतो",
+          "gloss": "of those giving (yacchataḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "सतामपि",
+          "gloss": "even of the good (satām api)"
+        },
+        {
+          "deva": "क्षेत्रो",
+          "gloss": "field (kṣetraḥ)"
+        },
+        {
+          "deva": "ऽग्नेस्तु",
+          "gloss": "of Agni, but (agneḥ tu)"
+        },
+        {
+          "deva": "सुसंभूतो",
+          "gloss": "well-born / well-arisen (su-saṃbhūtaḥ)"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "the brāhmaṇa (brāhmaṇaḥ)"
+        },
+        {
+          "deva": "ऽद्य",
+          "gloss": "today/now (adya)"
+        },
+        {
+          "deva": "विशिष्यते",
+          "gloss": "is distinguished/excels (viśiṣyate)"
+        }
+      ]
+    },
+    {
+      "number": "13.13",
+      "translation": "It does not fall, does not fail, does not perish ever—that which is offered in the mouth of a brāhmaṇa, the highest, superior to agnihotras.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "स्कन्दते",
+          "gloss": "falls (skandate)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "व्यथते",
+          "gloss": "fails/is disturbed (vyathate)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "विनश्यति",
+          "gloss": "perishes (vinaśyati)"
+        },
+        {
+          "deva": "कर्हिचित्",
+          "gloss": "ever (karhicit)"
+        },
+        {
+          "deva": "वरिष्ठमग्निहोत्रेभ्थो",
+          "gloss": "highest, superior to agnihotras (variṣṭham agnihotrebhyaḥ; printed agnihotrebhtho)"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa (brāhmaṇasya)"
+        },
+        {
+          "deva": "मुखे",
+          "gloss": "in the mouth (mukhe)"
+        },
+        {
+          "deva": "हुतम्",
+          "gloss": "offered (hutam)"
+        }
+      ]
+    },
+    {
+      "number": "13.14",
+      "translation": "Among deities, ancestors, and beings, someone becomes [the deity] of someone; in a brāhmaṇa are all deities, and he is the deity of all.",
+      "words": [
+        {
+          "deva": "देवनापितृभूतानां",
+          "gloss": "of deities, ancestors, and beings (devatā-pitṛ-bhūtānām; printed devanā-pitṛ-bhūtānām) (uncertain)"
+        },
+        {
+          "deva": "काचिद्भवति",
+          "gloss": "someone becomes (kācit bhavati)"
+        },
+        {
+          "deva": "कस्यचित्",
+          "gloss": "of someone (kasyacit)"
+        },
+        {
+          "deva": "ब्राह्मणे",
+          "gloss": "in a brāhmaṇa (brāhmaṇe)"
+        },
+        {
+          "deva": "देवताः",
+          "gloss": "deities (devatāḥ)"
+        },
+        {
+          "deva": "सर्वाः",
+          "gloss": "all (sarvāḥ)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he (saḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "सर्वस्य",
+          "gloss": "of all (sarvasya)"
+        },
+        {
+          "deva": "देवता",
+          "gloss": "deity (devatā)"
+        }
+      ]
+    },
+    {
+      "number": "13.15",
+      "translation": "Whoever wishes to propitiate whatever deity, he should always satisfy brāhmaṇas by every means and effort.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "whoever (yaḥ)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for (hi)"
+        },
+        {
+          "deva": "यां",
+          "gloss": "whichever (yām)"
+        },
+        {
+          "deva": "देवतामिच्छेद्",
+          "gloss": "deity he wishes (devatām icchet)"
+        },
+        {
+          "deva": "आराधयितुमव्ययम्",
+          "gloss": "to propitiate; imperishably (ārādhayitum avyayam)"
+        },
+        {
+          "deva": "सर्वोपायप्रयत्नेन",
+          "gloss": "by every means and effort (sarva-upāya-prayatnena)"
+        },
+        {
+          "deva": "तोषयेद्ब्राह्मणान्",
+          "gloss": "he should satisfy the brāhmaṇas (toṣayet brāhmaṇān)"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always (sadā)"
+        }
+      ]
+    },
+    {
+      "number": "13.16",
+      "translation": "May the foot-dusts of brāhmaṇas purify me—the causes of the attainment of all prosperity, the banner of the family of arisen calamities (reading uncertain), the bridges over the boundless ocean of saṃsāra.",
+      "words": [
+        {
+          "deva": "समस्तसंपत्समवाप्तिहेतवः",
+          "gloss": "causes of the attainment of all prosperity (samasta-sampat-samavāpti-hetavaḥ)"
+        },
+        {
+          "deva": "समुत्थितापत्कुलक्ष्मकेतवः",
+          "gloss": "banner of the family of arisen calamities (samutthita-āpat-kula-kṣma-ketavaḥ) (uncertain)"
+        },
+        {
+          "deva": "अपारसंसारसमुद्रसेतवः",
+          "gloss": "bridges of the boundless ocean of saṃsāra (apāra-saṃsāra-samudra-setavaḥ)"
+        },
+        {
+          "deva": "पुनन्तु",
+          "gloss": "may they purify (punantu)"
+        },
+        {
+          "deva": "मां",
+          "gloss": "me (mām)"
+        },
+        {
+          "deva": "ब्राह्मणपादपांसवः",
+          "gloss": "the foot-dusts of brāhmaṇas (brāhmaṇa-pāda-pāṃsavaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.colophon1",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Twelfth Chapter named the narration of the nature of kṛcchra and so on.",
+      "words": [
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (iti)"
+        },
+        {
+          "deva": "आङ्गिरसधर्मशास्त्रे",
+          "gloss": "in the Aṅgiras Dharmaśāstra (Āṅgirasa-dharmaśāstre)"
+        },
+        {
+          "deva": "कृच्छ्रादिस्वरूपकथनं",
+          "gloss": "narration of the nature of kṛcchra etc. (kṛcchra-ādi-svarūpa-kathanam)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named (nāma)"
+        },
+        {
+          "deva": "द्वादशो",
+          "gloss": "twelfth (dvādaśaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.colophon2",
+      "translation": "Thus [ends] the Uttarāṅgirasa.",
+      "words": [
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (iti)"
+        },
+        {
+          "deva": "उत्तराङ्गिरसम्",
+          "gloss": "the Uttarāṅgirasa (uttara-aṅgirasam)"
+        }
+      ]
+    },
+    {
+      "number": "13.colophon3",
+      "translation": "Thus [ends] the Āṅgirasa Smṛti.",
+      "words": [
+        {
+          "deva": "इत्य्",
+          "gloss": "thus (iti)"
+        },
+        {
+          "deva": "आङ्गिरसस्मृतिः",
+          "gloss": "the Āṅgirasa Smṛti (āṅgirasa-smṛtiḥ)"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "13.3",
+      "reading": "रूपे रूपे तथान्तरम्",
+      "note": "The phrase is compressed and unclear; antaram may mean an interval or a further item. Translated literally."
+    },
+    {
+      "unit": "13.4",
+      "reading": "आसनं शल्यविद्धं स्याद् अमधःशायी",
+      "note": "The clauses are obscure: शल्यविद्धम् may describe a seat pierced by a thorn/dart, and अमधःशायी is an anomalous form, perhaps for अधःशायी or न अधःशायी ('not lying down/on the ground')."
+    },
+    {
+      "unit": "13.7",
+      "reading": "प्रणवात्त",
+      "note": "Printed without the expected vowel; a parallel reading is प्रणवात्तु (praṇavāt tu, 'but from the Praṇava'). Retained as printed in the token gloss."
+    },
+    {
+      "unit": "13.14",
+      "reading": "देवनापितृभूतानां",
+      "note": "Printed देवनापितृ is probably corrupt for देवतापितृ ('deities and ancestors'), as in a parallel version. Translated 'of deities, ancestors, and beings' with uncertainty."
+    },
+    {
+      "unit": "13.16",
+      "reading": "समुत्थितापत्कुलक्ष्मकेतवः",
+      "note": "Printed क्ष्मकेतवः is obscure; parallel versions read धूमकेतवः ('smoke-bannered', i.e., fires). Translated provisionally as 'banner of the family of arisen calamities' and marked uncertain."
+    }
+  ]
+}

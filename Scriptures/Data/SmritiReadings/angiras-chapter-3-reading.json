@@ -1,0 +1,557 @@
+{
+  "title": "Aṅgiras Smṛti, chapter 3",
+  "source": {
+    "witness": "GRETIL Āṅgirasasmṛti TEI, source snapshot 2019-11-20, sha256 f77878b3e1c6983c06db2ed87236581eb3faf0f376051d4229738482a6ecb08e",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AGgirasasmRti.xml",
+    "localFile": "Scriptures/Data/GRETILSanskrit/5000813d5a2ee2c0.txt",
+    "sha256": "5000813d5a2ee2c0fb0b6a6c8e913ab48fc7167c57950f0a08e6bdd8cb2df4d8",
+    "method": "Devanāgarī and token order follow the pinned GRETIL page text (IAST rendered to Devanāgarī; line-final / and // normalized to । and ॥ for tokenization). English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "3.heading",
+      "translation": "Second Chapter",
+      "words": [
+        {
+          "deva": "द्वितीयो",
+          "gloss": "second (dvitīyaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "3.1",
+      "translation": "Henceforth I shall declare the characteristic of attendance; for one who has presented himself according to rule deserves instruction in the vow.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "hence or from this (ataḥ)"
+        },
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "afterwards (ūrdhvam)"
+        },
+        {
+          "deva": "प्रवक्ष्यामि",
+          "gloss": "I shall declare (pravakṣyāmi)"
+        },
+        {
+          "deva": "चोपस्थानस्य",
+          "gloss": "and of attendance (ca upasthānasya)"
+        },
+        {
+          "deva": "लक्षणम्",
+          "gloss": "characteristic (lakṣaṇam)"
+        },
+        {
+          "deva": "उपस्थितो",
+          "gloss": "one who has approached or presented himself (upasthitaḥ)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for (hi)"
+        },
+        {
+          "deva": "न्यायेन",
+          "gloss": "according to rule (nyāyena)"
+        },
+        {
+          "deva": "व्रतादेशनमर्हति",
+          "gloss": "deserves instruction in the vow (vrata-ādeśanam arhati)"
+        }
+      ]
+    },
+    {
+      "number": "3.2",
+      "translation": "Immediately, one who is undoubtedly a sinner should not eat without attending; eating, he would increase sin where the assembly is present.",
+      "words": [
+        {
+          "deva": "सद्यो",
+          "gloss": "immediately (sadyaḥ)"
+        },
+        {
+          "deva": "निःसंशयः",
+          "gloss": "undoubtedly or free from doubt (niḥsaṃśayaḥ)"
+        },
+        {
+          "deva": "पापो",
+          "gloss": "sinner or sinful (pāpaḥ)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "भुञ्जीतानुपस्थितः",
+          "gloss": "should eat without attending (bhuñjīta anupasthitaḥ)"
+        },
+        {
+          "deva": "भुञ्जानो",
+          "gloss": "eating (bhuñjānaḥ)"
+        },
+        {
+          "deva": "वर्धयेत्",
+          "gloss": "would increase (vardhayet)"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "sin (pāpam)"
+        },
+        {
+          "deva": "परिषद्यत्र",
+          "gloss": "where the assembly (pariṣadi yatra)"
+        },
+        {
+          "deva": "वर्तते",
+          "gloss": "is present (vartate)"
+        }
+      ]
+    },
+    {
+      "number": "3.3",
+      "translation": "In a case of doubt, however, he should not eat until the matter is decided; he should act only on authority until instruction is given.",
+      "words": [
+        {
+          "deva": "संशये",
+          "gloss": "in doubt (saṃśaye)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "however (tu)"
+        },
+        {
+          "deva": "भोक्तव्यं",
+          "gloss": "should be eaten (bhoktavyam)"
+        },
+        {
+          "deva": "यावत्कार्यविनिश्चयः",
+          "gloss": "until the decision of the matter (yāvat kārya-viniścayaḥ)"
+        },
+        {
+          "deva": "प्रमाणेनैव",
+          "gloss": "only by authority (pramāṇena eva)"
+        },
+        {
+          "deva": "कर्तव्यं",
+          "gloss": "to be done (kartavyam)"
+        },
+        {
+          "deva": "यावदाशासनं",
+          "gloss": "until instruction or permission (yāvat āśāsanam)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so or thus (tathā)"
+        }
+      ]
+    },
+    {
+      "number": "3.4",
+      "translation": "Having committed a sin, one should not conceal it; concealed, it grows. Whether it is small or great, he should report it to those who know dharma.",
+      "words": [
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done (kṛtvā)"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "sin (pāpam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "गूहेत",
+          "gloss": "should conceal (gūheta)"
+        },
+        {
+          "deva": "गूह्यमानं",
+          "gloss": "being concealed (gūhyamānam)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "वर्धते",
+          "gloss": "grows or increases (vardhate)"
+        },
+        {
+          "deva": "स्वल्पं",
+          "gloss": "small (svalpam)"
+        },
+        {
+          "deva": "वाथ",
+          "gloss": "or (vā atha)"
+        },
+        {
+          "deva": "प्रभूतं",
+          "gloss": "great or much (prabhūtam)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "धर्मविद्भ्यो",
+          "gloss": "to those who know dharma (dharmavidbhyaḥ)"
+        },
+        {
+          "deva": "निवेदयेत्",
+          "gloss": "should report (nivedayet)"
+        }
+      ]
+    },
+    {
+      "number": "3.5",
+      "translation": "For they are the physicians of sinners and the awakeners of sins, just as physicians are successful in curing diseases.",
+      "words": [
+        {
+          "deva": "ते",
+          "gloss": "they (te)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed (hi)"
+        },
+        {
+          "deva": "पापकृतां",
+          "gloss": "of those who do sin or sinners (pāpakṛtām)"
+        },
+        {
+          "deva": "वैद्या",
+          "gloss": "physicians (vaidyāḥ)"
+        },
+        {
+          "deva": "बोद्धारश्चैव",
+          "gloss": "and awakeners or understanders (boddhāraḥ ca eva)"
+        },
+        {
+          "deva": "पाप्मनाम्",
+          "gloss": "of evils or sins (pāpmanām)"
+        },
+        {
+          "deva": "दुःखस्यैव",
+          "gloss": "of suffering indeed (duḥkhasya eva)"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "just as (yathā)"
+        },
+        {
+          "deva": "वैद्याः",
+          "gloss": "physicians (vaidyāḥ)"
+        },
+        {
+          "deva": "सिद्धिमन्तो",
+          "gloss": "successful or proficient (siddhimantaḥ)"
+        },
+        {
+          "deva": "रुजायताम्",
+          "gloss": "in diseases (rujāyatām; irregular form)"
+        }
+      ]
+    },
+    {
+      "number": "3.6",
+      "translation": "When expiation has arisen, a glorious twice-born man devoted to truth, gentle and endowed with uprightness, should always attain purity.",
+      "words": [
+        {
+          "deva": "प्रायश्चित्ते",
+          "gloss": "when expiation (prāyaścitte)"
+        },
+        {
+          "deva": "समुत्पन्ने",
+          "gloss": "has arisen (samutpanne)"
+        },
+        {
+          "deva": "श्रीमान्",
+          "gloss": "glorious (śrīmān)"
+        },
+        {
+          "deva": "सत्यपरायणः",
+          "gloss": "devoted to truth (satya-parāyaṇaḥ)"
+        },
+        {
+          "deva": "मृदुरार्जवसंपन्नः",
+          "gloss": "gentle and endowed with uprightness (mṛduḥ ārjava-sampannaḥ)"
+        },
+        {
+          "deva": "शुद्धिं",
+          "gloss": "purity (śuddhim)"
+        },
+        {
+          "deva": "यायाद्द्विजः",
+          "gloss": "the twice-born should attain (yāyāt dvijaḥ)"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always (sadā)"
+        }
+      ]
+    },
+    {
+      "number": "3.7",
+      "translation": "Having bathed with his garment on, silent, in wet clothes, composed, a kṣatriya or a vaiśya should then go to the assembly.",
+      "words": [
+        {
+          "deva": "सचेलं",
+          "gloss": "with his garment (sa-celam)"
+        },
+        {
+          "deva": "वाग्यतः",
+          "gloss": "restrained in speech or silent (vāgyataḥ)"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed (snātvā)"
+        },
+        {
+          "deva": "क्लिन्नवासाः",
+          "gloss": "with wet clothes (klinna-vāsāḥ)"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "collected or composed (samāhitaḥ)"
+        },
+        {
+          "deva": "क्षत्रियो",
+          "gloss": "a kṣatriya (kṣatriyaḥ)"
+        },
+        {
+          "deva": "वाथ",
+          "gloss": "or (vā atha)"
+        },
+        {
+          "deva": "वैश्यो",
+          "gloss": "a vaiśya (vaiśyaḥ)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then (tataḥ)"
+        },
+        {
+          "deva": "परिषदं",
+          "gloss": "to the assembly (pariṣadam)"
+        },
+        {
+          "deva": "व्रजेत्",
+          "gloss": "should go (vrajet)"
+        }
+      ]
+    },
+    {
+      "number": "3.8",
+      "translation": "Then he should quickly go to attendance, afflicted, proceeding to the ground; with his limbs and head he should not utter anything.",
+      "words": [
+        {
+          "deva": "उपस्थानं",
+          "gloss": "to attendance or the presence (upasthānam)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then (tataḥ)"
+        },
+        {
+          "deva": "शीघ्रम्",
+          "gloss": "quickly (śīghram)"
+        },
+        {
+          "deva": "अर्तिमान्",
+          "gloss": "afflicted or in pain (artimān)"
+        },
+        {
+          "deva": "धरणीं",
+          "gloss": "the ground or earth (dharaṇīm)"
+        },
+        {
+          "deva": "व्रजन्",
+          "gloss": "going (vrajan)"
+        },
+        {
+          "deva": "गात्रैश्च",
+          "gloss": "with limbs (gātraiḥ ca)"
+        },
+        {
+          "deva": "शिरसा",
+          "gloss": "with head (śirasā)"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and (ca eva)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "किंचिदुदाहरेत्",
+          "gloss": "should utter anything (kiñcit udāharet)"
+        }
+      ]
+    },
+    {
+      "number": "3.9",
+      "translation": "Then, seeing him arrived with a prostration, those brāhmaṇas ask what his business is, having seated him on an auspicious seat.",
+      "words": [
+        {
+          "deva": "ततस्ते",
+          "gloss": "then those (tataḥ te)"
+        },
+        {
+          "deva": "प्रणिपातेन",
+          "gloss": "with prostration (praṇipātena)"
+        },
+        {
+          "deva": "दृष्ट्वा",
+          "gloss": "having seen (dṛṣṭvā)"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him (tam)"
+        },
+        {
+          "deva": "समुपस्थितम्",
+          "gloss": "arrived or present (samupasthitam)"
+        },
+        {
+          "deva": "विप्राः",
+          "gloss": "the brāhmaṇas (viprāḥ)"
+        },
+        {
+          "deva": "पृच्छन्ति",
+          "gloss": "ask (pṛcchanti)"
+        },
+        {
+          "deva": "यत्कार्यम्",
+          "gloss": "what business (yat kāryam)"
+        },
+        {
+          "deva": "उपवेश्यासने",
+          "gloss": "having seated on a seat (upaveśya āsane)"
+        },
+        {
+          "deva": "शुभे",
+          "gloss": "auspicious (śubhe)"
+        }
+      ]
+    },
+    {
+      "number": "3.10",
+      "translation": "What is your business, or for what purpose, or what do you seek, O twice-born? Tell all of it before the assembly—what business is beneficial to yourself.",
+      "words": [
+        {
+          "deva": "किं",
+          "gloss": "what (kim)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "your (te)"
+        },
+        {
+          "deva": "कार्यं",
+          "gloss": "business (kāryam)"
+        },
+        {
+          "deva": "किमर्थं",
+          "gloss": "for what purpose (kimartham)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "किं",
+          "gloss": "what (kim)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "मृगयसे",
+          "gloss": "do you seek (mṛgayase)"
+        },
+        {
+          "deva": "द्विज",
+          "gloss": "O twice-born (dvija)"
+        },
+        {
+          "deva": "पर्षदि",
+          "gloss": "in or before the assembly (parṣadi)"
+        },
+        {
+          "deva": "ब्रूहि",
+          "gloss": "tell (brūhi)"
+        },
+        {
+          "deva": "तत्सर्वं",
+          "gloss": "all that (tat sarvam)"
+        },
+        {
+          "deva": "यत्कार्यं",
+          "gloss": "what business (yat kāryam)"
+        },
+        {
+          "deva": "हितमात्मनः",
+          "gloss": "beneficial to yourself (hitam ātmanaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "3.colophon",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Second Chapter named Parṣad-upasthāna.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधर्मशास्त्रे",
+          "gloss": "thus in the Aṅgiras Dharmaśāstra (iti āṅgirasa-dharmaśāstre)"
+        },
+        {
+          "deva": "परिषदुपस्थानं",
+          "gloss": "attendance upon the assembly (pariṣad-upasthānam)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named (nāma)"
+        },
+        {
+          "deva": "द्वितीयो",
+          "gloss": "second (dvitīyaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "3.5",
+      "reading": "सिद्धिमन्तो रुजायताम्",
+      "note": "रुजायताम् is an irregular or doubtful form for रुजाम् or रुजायाम्; it is provisionally taken as a locative/general reference to diseases, yielding 'successful in curing diseases'."
+    },
+    {
+      "unit": "3.8",
+      "reading": "अर्तिमान् धरणीं व्रजन्",
+      "note": "धरणीं व्रजन् may mean proceeding along the ground (e.g. on foot) or falling/proceeding to the earth; translated literally as 'proceeding to the ground' without resolving the nuance."
+    }
+  ]
+}

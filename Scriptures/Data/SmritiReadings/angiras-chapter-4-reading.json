@@ -1,0 +1,594 @@
+{
+  "title": "Aṅgiras Smṛti, chapter 4",
+  "source": {
+    "witness": "GRETIL Āṅgirasasmṛti TEI, source snapshot 2019-11-20, sha256 f77878b3e1c6983c06db2ed87236581eb3faf0f376051d4229738482a6ecb08e",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AGgirasasmRti.xml",
+    "localFile": "Scriptures/Data/GRETILSanskrit/4276069bd7a8c5ae.txt",
+    "sha256": "4276069bd7a8c5aee93240e6cac932610e72ced79bc1d3dacb5fada086c0dc49",
+    "method": "Devanāgarī and token order follow the pinned GRETIL page text (IAST rendered to Devanāgarī; line-final / and // normalized to । and ॥ for tokenization). English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "4.heading",
+      "translation": "Third Chapter",
+      "words": [
+        {
+          "deva": "तृतीयो",
+          "gloss": "third (tṛtīyaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "4.1",
+      "translation": "By truth the king shines; by truth the sun shines; by truth fire shines; in truth all is established.",
+      "words": [
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth (satyena)"
+        },
+        {
+          "deva": "द्योतते",
+          "gloss": "shines (dyotate)"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "the king (rājā)"
+        },
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth (satyena)"
+        },
+        {
+          "deva": "द्योतते",
+          "gloss": "shines (dyotate)"
+        },
+        {
+          "deva": "रविः",
+          "gloss": "the sun (raviḥ)"
+        },
+        {
+          "deva": "सत्येन",
+          "gloss": "by truth (satyena)"
+        },
+        {
+          "deva": "द्योतते",
+          "gloss": "shines (dyotate)"
+        },
+        {
+          "deva": "वह्निः",
+          "gloss": "fire (vahniḥ)"
+        },
+        {
+          "deva": "सत्ये",
+          "gloss": "in truth (satye)"
+        },
+        {
+          "deva": "सर्वं",
+          "gloss": "all (sarvam)"
+        },
+        {
+          "deva": "प्रतिष्ठितम्",
+          "gloss": "is established (pratiṣṭhitam)"
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "translation": "The three worlds—bhūr, bhuvaḥ, svaḥ—are also established in truth; and truth alone is the supreme goal of all of us.",
+      "words": [
+        {
+          "deva": "भूर्भुवःस्वस्त्रयोलोकास्",
+          "gloss": "the three worlds bhūr, bhuvaḥ, svaḥ (bhūr-bhuvaḥ-svaḥ trayo lokāḥ)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they (te)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also (api)"
+        },
+        {
+          "deva": "सत्ये",
+          "gloss": "in truth (satye)"
+        },
+        {
+          "deva": "प्रतिष्ठिताः",
+          "gloss": "are established (pratiṣṭhitāḥ)"
+        },
+        {
+          "deva": "अस्माकं",
+          "gloss": "of us (asmākam)"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed (ca eva)"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all (sarveṣām)"
+        },
+        {
+          "deva": "सत्यमेव",
+          "gloss": "truth alone (satyam eva)"
+        },
+        {
+          "deva": "परा",
+          "gloss": "supreme (parā)"
+        },
+        {
+          "deva": "गतिः",
+          "gloss": "goal or refuge (gatiḥ)"
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "translation": "If truth is spoken, fixed happiness is obtained; but he who is seized by falsehood would never become pure.",
+      "words": [
+        {
+          "deva": "यदि",
+          "gloss": "if (yadi)"
+        },
+        {
+          "deva": "चेद्वक्ष्यते",
+          "gloss": "if it is spoken (ced vakṣyate)"
+        },
+        {
+          "deva": "सत्यं",
+          "gloss": "truth (satyam)"
+        },
+        {
+          "deva": "नियतं",
+          "gloss": "fixed or certain (niyatam)"
+        },
+        {
+          "deva": "प्राप्यते",
+          "gloss": "is obtained (prāpyate)"
+        },
+        {
+          "deva": "सुखम्",
+          "gloss": "happiness (sukham)"
+        },
+        {
+          "deva": "यद्गृहीतो",
+          "gloss": "for he who is seized (yad-gṛhītaḥ or yaḥ gṛhītaḥ)"
+        },
+        {
+          "deva": "ह्यसत्येन",
+          "gloss": "for by untruth (hi asatyena)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "शुध्येत",
+          "gloss": "would become pure (śudhyeta)"
+        },
+        {
+          "deva": "कर्हिचित्",
+          "gloss": "ever (karhicit)"
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "translation": "By truth alone do human beings desiring purity become pure; therefore tell us what is true, with its beginning, middle, and end.",
+      "words": [
+        {
+          "deva": "सत्येनैव",
+          "gloss": "by truth alone (satyena eva)"
+        },
+        {
+          "deva": "विशुध्यन्ति",
+          "gloss": "become pure (viśudhyanti)"
+        },
+        {
+          "deva": "शुद्धिकामाश्च",
+          "gloss": "and those desiring purity (śuddhi-kāmāḥ ca)"
+        },
+        {
+          "deva": "मानवाः",
+          "gloss": "human beings (mānavāḥ)"
+        },
+        {
+          "deva": "तस्मात्प्रब्रूहि",
+          "gloss": "therefore tell (tasmāt prabrūhi)"
+        },
+        {
+          "deva": "यत्सत्यम्",
+          "gloss": "what is true (yat satyam)"
+        },
+        {
+          "deva": "आदिमध्यावसानकम्",
+          "gloss": "having beginning, middle, and end (ādi-madhya-avasānakam)"
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "translation": "Thus authorized by them, he should speak the truth in full. When that matter has been reported, whoever has an interest in it is to be dismissed.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus (evam)"
+        },
+        {
+          "deva": "तैः",
+          "gloss": "by them (taiḥ)"
+        },
+        {
+          "deva": "समनुज्ञातः",
+          "gloss": "permitted or authorized (samanujñātaḥ)"
+        },
+        {
+          "deva": "सत्यं",
+          "gloss": "truth (satyam)"
+        },
+        {
+          "deva": "ब्रूयादशेषतः",
+          "gloss": "he should speak fully (brūyāt aśeṣataḥ)"
+        },
+        {
+          "deva": "तस्मिन्निवेदिते",
+          "gloss": "when that has been reported (tasmin nivedite)"
+        },
+        {
+          "deva": "कार्ये",
+          "gloss": "matter or business (kārye)"
+        },
+        {
+          "deva": "ऽपसार्यो",
+          "gloss": "is to be dismissed or set aside (apasāryaḥ)"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever (yaḥ tu)"
+        },
+        {
+          "deva": "कार्यवान्",
+          "gloss": "has a task or interest in the matter (kāryavān)"
+        }
+      ]
+    },
+    {
+      "number": "4.6",
+      "translation": "When that sin has been expelled, the expounders of dharma should then, deliberating mutually, determine it there as is proper.",
+      "words": [
+        {
+          "deva": "तस्मिन्नुत्सारिते",
+          "gloss": "when that has been expelled (tasmin utsārite)"
+        },
+        {
+          "deva": "पापे",
+          "gloss": "sin (pāpe)"
+        },
+        {
+          "deva": "यथावद्धर्मपाठकाः",
+          "gloss": "the expounders of dharma as is proper (yathāvat dharma-pāṭhakāḥ)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they (te)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "thus (tathā)"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there or in that matter (tatra)"
+        },
+        {
+          "deva": "कल्पेयुर्",
+          "gloss": "should ordain or determine (kalpeyuḥ)"
+        },
+        {
+          "deva": "विमृशन्तः",
+          "gloss": "deliberating (vimarśantaḥ)"
+        },
+        {
+          "deva": "परस्परम्",
+          "gloss": "mutually (parasparam)"
+        }
+      ]
+    },
+    {
+      "number": "4.7",
+      "translation": "What is declared among the dharmas of the authoritative, and what may be with leniency, the assembly, the resources, and the strength and weakness of the matters—",
+      "words": [
+        {
+          "deva": "आप्तधर्मेषु",
+          "gloss": "among the dharmas of the authoritative or trustworthy (āpta-dharmeṣu)"
+        },
+        {
+          "deva": "यत्प्रोक्तं",
+          "gloss": "what is declared (yat proktam)"
+        },
+        {
+          "deva": "यच्च",
+          "gloss": "and what (yat ca)"
+        },
+        {
+          "deva": "सानुग्रहं",
+          "gloss": "with favor or leniency (sa-anugraham)"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "may be (bhavet)"
+        },
+        {
+          "deva": "परिषत्",
+          "gloss": "the assembly (pariṣat)"
+        },
+        {
+          "deva": "संपदश्चैव",
+          "gloss": "and the resources or means (sampadaḥ ca eva)"
+        },
+        {
+          "deva": "कार्याणां",
+          "gloss": "of the matters (kāryāṇām)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "बलाबलम्",
+          "gloss": "strength and weakness (bala-abalam)"
+        }
+      ]
+    },
+    {
+      "number": "4.8",
+      "translation": "Having taken into account the place and the time and whatever other matter may arise, the assembly, reflecting on all that, should prescribe the expiation.",
+      "words": [
+        {
+          "deva": "प्राप्य",
+          "gloss": "having considered or obtained (prāpya)"
+        },
+        {
+          "deva": "देशं",
+          "gloss": "place or region (deśam)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "कालं",
+          "gloss": "time (kālam)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "यच्च",
+          "gloss": "and what (yat ca)"
+        },
+        {
+          "deva": "कार्यान्तरं",
+          "gloss": "other matter or business (kārya-antaram)"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "may arise or be (bhavet)"
+        },
+        {
+          "deva": "परिषच्चिन्त्य",
+          "gloss": "the assembly having reflected (pariṣat cintya)"
+        },
+        {
+          "deva": "तत्सर्वं",
+          "gloss": "all that (tat sarvam)"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation (prāyaścittam)"
+        },
+        {
+          "deva": "विनिर्दिशेत्",
+          "gloss": "should prescribe or assign (vinirdiśet)"
+        }
+      ]
+    },
+    {
+      "number": "4.9",
+      "translation": "Whatever may be decided by all, and whichever expiation would not destroy life, one who is appointed by the assembly should summon him and make him hear it.",
+      "words": [
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all (sarveṣām)"
+        },
+        {
+          "deva": "निश्चितं",
+          "gloss": "determined or decided (niścitam)"
+        },
+        {
+          "deva": "यत्स्याद्",
+          "gloss": "whatever may be (yat syāt)"
+        },
+        {
+          "deva": "यच्च",
+          "gloss": "and which (yat ca)"
+        },
+        {
+          "deva": "प्राणान्न",
+          "gloss": "not life (prāṇān na)"
+        },
+        {
+          "deva": "पातयेत्",
+          "gloss": "would cause to fall or destroy (pātayet)"
+        },
+        {
+          "deva": "आहूय",
+          "gloss": "having summoned (āhūya)"
+        },
+        {
+          "deva": "श्रावयेदेको",
+          "gloss": "one should cause to hear (śrāvayet ekaḥ)"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who (yaḥ)"
+        },
+        {
+          "deva": "परिषन्नियोजितः",
+          "gloss": "appointed by the assembly (pariṣad-niyojitaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "4.10",
+      "translation": "Listen, sir, to this, O brāhmaṇa: the vow that is enjoined upon you must be carried out with due effort; otherwise it will be in vain for you.",
+      "words": [
+        {
+          "deva": "शृणुष्व",
+          "gloss": "listen (śṛṇuṣva)"
+        },
+        {
+          "deva": "भो",
+          "gloss": "O sir (bho)"
+        },
+        {
+          "deva": "इदं",
+          "gloss": "this (idam)"
+        },
+        {
+          "deva": "विप्र",
+          "gloss": "O brāhmaṇa or twice-born (vipra)"
+        },
+        {
+          "deva": "यत्त",
+          "gloss": "whatever (yat te)"
+        },
+        {
+          "deva": "आदिश्यते",
+          "gloss": "is enjoined (ādiśyate)"
+        },
+        {
+          "deva": "व्रतम्",
+          "gloss": "vow (vratam)"
+        },
+        {
+          "deva": "तत्तद्यत्नेन",
+          "gloss": "that with due effort (tat tad-yatnena)"
+        },
+        {
+          "deva": "कर्तव्यम्",
+          "gloss": "must be done (kartavyam)"
+        },
+        {
+          "deva": "अन्यथा",
+          "gloss": "otherwise (anyathā)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "for you (te)"
+        },
+        {
+          "deva": "वृथा",
+          "gloss": "in vain (vṛthā)"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "will be (bhavet)"
+        }
+      ]
+    },
+    {
+      "number": "4.11",
+      "translation": "And when it has been completed by you, then the manifestation of purity is to be accomplished with every effort—not according to ability, O honored brāhmaṇa.",
+      "words": [
+        {
+          "deva": "यदा",
+          "gloss": "when (yadā)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "by you (te)"
+        },
+        {
+          "deva": "भवेच्चीर्णं",
+          "gloss": "is completed or performed (bhavet cīrṇam)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then (tadā)"
+        },
+        {
+          "deva": "शुद्धिप्रकाशनम्",
+          "gloss": "manifestation of purity (śuddhi-prakāśanam)"
+        },
+        {
+          "deva": "कार्यं",
+          "gloss": "is to be done (kāryam)"
+        },
+        {
+          "deva": "सर्वप्रयत्नेन",
+          "gloss": "with every effort (sarva-prayatnena)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "शक्त्या",
+          "gloss": "according to ability or power (śaktyā)"
+        },
+        {
+          "deva": "विप्रपूजितम्",
+          "gloss": "honored by the twice-born or O honored brāhmaṇa (vipra-pūjitam)"
+        }
+      ]
+    },
+    {
+      "number": "4.colophon",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Third Chapter named Prāyaścitta-vidhāna.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधर्मशास्त्रे",
+          "gloss": "thus in the Aṅgiras Dharmaśāstra (iti āṅgirasa-dharmaśāstre)"
+        },
+        {
+          "deva": "प्रायश्चित्तविधानं",
+          "gloss": "prescription of expiation (prāyaścitta-vidhānam)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named (nāma)"
+        },
+        {
+          "deva": "तृतीयो",
+          "gloss": "third (tṛtīyaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "4.11",
+      "reading": "न शक्त्या विप्रपूजितम्",
+      "note": "विप्रपूजितम् is ambiguous: it may be a vocative epithet ('O honored brāhmaṇa' / 'O one honored by the twice-born') or a neuter participle meaning an act honoring the twice-born. The translation provisionally takes it as a respectful address; न शक्त्या is also understood as 'not according to one's own ability'."
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "title": "Aṅgiras Smṛti, chapter 5",
+  "source": {
+    "witness": "GRETIL Āṅgirasasmṛti TEI, source snapshot 2019-11-20, sha256 f77878b3e1c6983c06db2ed87236581eb3faf0f376051d4229738482a6ecb08e",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AGgirasasmRti.xml",
+    "localFile": "Scriptures/Data/GRETILSanskrit/93a7922e04dbc83f.txt",
+    "sha256": "93a7922e04dbc83f12c285e20f83e06233b8a6c4c78e7b49f574900bce2acbba",
+    "method": "Devanāgarī and token order follow the pinned GRETIL page text (IAST rendered to Devanāgarī; line-final / and // normalized to । and ॥ for tokenization). English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "5.heading",
+      "translation": "Fourth Chapter",
+      "words": [
+        {
+          "deva": "चतुर्थो",
+          "gloss": "fourth (caturthaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "5.1",
+      "translation": "Prāya is declared to be austerity; the mind is called resolve. From the conjunction of austerity and resolve it is remembered as prāyaścitta.",
+      "words": [
+        {
+          "deva": "प्रायो",
+          "gloss": "prāya or expiatory fast (prāyaḥ)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named or namely (nāma)"
+        },
+        {
+          "deva": "तपः",
+          "gloss": "austerity (tapaḥ)"
+        },
+        {
+          "deva": "प्रोक्तं",
+          "gloss": "declared (proktam)"
+        },
+        {
+          "deva": "चित्तं",
+          "gloss": "mind (cittam)"
+        },
+        {
+          "deva": "निश्चय",
+          "gloss": "resolve or determination (niścayaḥ)"
+        },
+        {
+          "deva": "उच्यते",
+          "gloss": "is called (ucyate)"
+        },
+        {
+          "deva": "तपोनिश्चयसंयोगात्",
+          "gloss": "from the conjunction of austerity and resolve (tapas-niścaya-saṃyogāt)"
+        },
+        {
+          "deva": "प्रायश्चित्तमिति",
+          "gloss": "as prāyaścitta (prāyaścittam iti)"
+        },
+        {
+          "deva": "स्मृतम्",
+          "gloss": "is remembered or known (smṛtam)"
+        }
+      ]
+    },
+    {
+      "number": "5.2",
+      "translation": "Having directed the mind toward what is on a par with expiation, it is imparted; whatever the assembly does, that is remembered as prāyaścitta.",
+      "words": [
+        {
+          "deva": "प्रायश्चित्तसमं",
+          "gloss": "equal to or on a par with expiation (prāyaścitta-samam)"
+        },
+        {
+          "deva": "चित्तं",
+          "gloss": "mind (cittam)"
+        },
+        {
+          "deva": "चारयित्वा",
+          "gloss": "having caused to move or directed (cārayitvā)"
+        },
+        {
+          "deva": "प्रदीयते",
+          "gloss": "is given or imparted (pradīyate)"
+        },
+        {
+          "deva": "पर्षदा",
+          "gloss": "by the assembly (parṣadā)"
+        },
+        {
+          "deva": "क्रियते",
+          "gloss": "is done (kriyate)"
+        },
+        {
+          "deva": "यत्तत्",
+          "gloss": "whatever that (yat tat)"
+        },
+        {
+          "deva": "प्रायश्चित्तमिति",
+          "gloss": "as prāyaścitta (prāyaścittam iti)"
+        },
+        {
+          "deva": "स्मृतम्",
+          "gloss": "is remembered (smṛtam)"
+        }
+      ]
+    },
+    {
+      "number": "5.3",
+      "translation": "Four or three, or even Veda-knowing agnihotrins—those brāhmaṇas who are properly established and certain of what is to be done and what is not.",
+      "words": [
+        {
+          "deva": "चत्वारो",
+          "gloss": "four (catvāraḥ)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "त्रयो",
+          "gloss": "three (trayaḥ)"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or even (vā api)"
+        },
+        {
+          "deva": "वेदवेदाग्निहोत्रिणः",
+          "gloss": "Veda-knowing agnihotrins (veda-vid-agnihotriṇaḥ; source reads veda-veda-agnihotriṇaḥ)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who (ye)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but or indeed (tu)"
+        },
+        {
+          "deva": "सम्यक्स्थिता",
+          "gloss": "rightly established (samyak-sthitāḥ)"
+        },
+        {
+          "deva": "विप्राः",
+          "gloss": "brāhmaṇas (viprāḥ)"
+        },
+        {
+          "deva": "कार्याकार्यविनिश्चिताः",
+          "gloss": "certain of what is to be done and not to be done (kārya-akārya-viniścitāḥ)"
+        }
+      ]
+    },
+    {
+      "number": "5.4",
+      "translation": "These seven are declared to be the propounders of expiation, together with twenty-one other brāhmaṇas assembled for membership of the assembly.",
+      "words": [
+        {
+          "deva": "प्रायश्चित्तप्रणेतारः",
+          "gloss": "the propounders or leaders of expiation (prāyaścitta-praṇetāraḥ)"
+        },
+        {
+          "deva": "सप्तैते",
+          "gloss": "these seven (sapta ete)"
+        },
+        {
+          "deva": "परिकीर्तिताः",
+          "gloss": "are declared (parikīrtitāḥ)"
+        },
+        {
+          "deva": "एकविंशतिभिश्चान्यैः",
+          "gloss": "and with twenty-one others (ekaviṃśatibhiḥ ca anyaiḥ)"
+        },
+        {
+          "deva": "पार्षदत्वं",
+          "gloss": "assembly-membership or status (pārṣadatvam)"
+        },
+        {
+          "deva": "समागतैः",
+          "gloss": "who have come together or assembled (samāgataiḥ)"
+        }
+      ]
+    },
+    {
+      "number": "5.5",
+      "translation": "With even one such—a twice-born whose only substance is the Sāvitrī and who has fulfilled the Vedic vows, or an ascetic possessing knowledge of the Self, a meditator and knower of the Self, or one bathed after the head-vow—there would be an assembly.",
+      "words": [
+        {
+          "deva": "सावित्रीमात्रसारैस्तु",
+          "gloss": "with those whose essence is only the Sāvitrī (sāvitrī-mātra-sāraiḥ tu)"
+        },
+        {
+          "deva": "चीर्णवेदव्रतैर्द्विजैः",
+          "gloss": "by twice-born who have fulfilled the Veda-vows (cīrṇa-veda-vrataiḥ dvijaiḥ)"
+        },
+        {
+          "deva": "यतीनामात्मविद्यानां",
+          "gloss": "of ascetics possessing knowledge of the Self (yatīnām ātma-vidyānām)"
+        },
+        {
+          "deva": "ध्यायिनामात्मवेदिनाम्",
+          "gloss": "of meditators, knowers of the Self (dhyāyinām ātma-vedinām)"
+        },
+        {
+          "deva": "शिरोव्रतैश्च",
+          "gloss": "and with those having the head-vow (śiro-vrataiḥ ca)"
+        },
+        {
+          "deva": "स्नातानाम्",
+          "gloss": "of those bathed or graduated (snātānām)"
+        },
+        {
+          "deva": "एको",
+          "gloss": "one (ekaḥ)"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "even (api)"
+        },
+        {
+          "deva": "परिषद्भवेत्",
+          "gloss": "would be an assembly (pariṣad bhavet)"
+        }
+      ]
+    },
+    {
+      "number": "5.6",
+      "translation": "Thus it was previously stated by me as well: of those who are higher and higher in grade and content with their own mode of life, assembly-status has been declared.",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus (evam)"
+        },
+        {
+          "deva": "पूर्वं",
+          "gloss": "previously (pūrvam)"
+        },
+        {
+          "deva": "मयाप्युक्तं",
+          "gloss": "was also said by me (mayā api uktam)"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of those (teṣām)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who (ye)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "whatever (ye)"
+        },
+        {
+          "deva": "परे",
+          "gloss": "higher (pare)"
+        },
+        {
+          "deva": "परे",
+          "gloss": "higher (pare)"
+        },
+        {
+          "deva": "स्ववृत्या",
+          "gloss": "with their own mode of life or livelihood (sva-vṛtyā)"
+        },
+        {
+          "deva": "परितुष्टानां",
+          "gloss": "who are content (parituṣṭānām)"
+        },
+        {
+          "deva": "परिषत्त्वमुदाहृतम्",
+          "gloss": "assembly-status is declared (pariṣattvam udāhṛtam)"
+        }
+      ]
+    },
+    {
+      "number": "5.7",
+      "translation": "Of these, for light matters the assembly is light, and for middling matters middling; in deliberations on great sins, a hundredfold more or even greater.",
+      "words": [
+        {
+          "deva": "एषां",
+          "gloss": "of these (eṣām)"
+        },
+        {
+          "deva": "लघुषु",
+          "gloss": "in light or minor (laghuṣu)"
+        },
+        {
+          "deva": "कार्येषु",
+          "gloss": "matters or cases (kāryeṣu)"
+        },
+        {
+          "deva": "मध्यमेषु",
+          "gloss": "in middling (madhyameṣu)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "मध्यमा",
+          "gloss": "middling (madhyamā)"
+        },
+        {
+          "deva": "महापातकचिन्तासु",
+          "gloss": "in deliberations on great sins (mahā-pātaka-cintāsu)"
+        },
+        {
+          "deva": "शतशो",
+          "gloss": "by hundreds or hundredfold (śataśaḥ)"
+        },
+        {
+          "deva": "भूय",
+          "gloss": "more (bhūyaḥ)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "even or indeed (eva)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        }
+      ]
+    },
+    {
+      "number": "5.8",
+      "translation": "Henceforth, however, those brāhmaṇas who are merely name-bearers—assembly-status does not exist among them, even if they are multiplied a thousandfold.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "hence (ataḥ)"
+        },
+        {
+          "deva": "ऊर्ध्वं",
+          "gloss": "afterwards (ūrdhvam)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "however (tu)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "those who (ye)"
+        },
+        {
+          "deva": "विप्राः",
+          "gloss": "brāhmaṇas (viprāḥ)"
+        },
+        {
+          "deva": "केवलं",
+          "gloss": "merely (kevalam)"
+        },
+        {
+          "deva": "नामधारकाः",
+          "gloss": "name-bearers (nāma-dhārakāḥ)"
+        },
+        {
+          "deva": "परिषत्त्वं",
+          "gloss": "assembly-status (pariṣattvam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "तेष्वस्ति",
+          "gloss": "exists among them (teṣu asti)"
+        },
+        {
+          "deva": "सहस्रगुणितेष्वपि",
+          "gloss": "even if multiplied a thousandfold (sahasra-guṇiteṣu api)"
+        }
+      ]
+    },
+    {
+      "number": "5.9",
+      "translation": "By birth, body, and knowledge, by conduct and learning, and by dharma as declared, brāhmaṇahood is ordained.",
+      "words": [
+        {
+          "deva": "जन्मशारीरविद्याभिर्",
+          "gloss": "by birth, body, and knowledge (janma-śārīra-vidyābhiḥ)"
+        },
+        {
+          "deva": "आचारेण",
+          "gloss": "by conduct (ācāreṇa)"
+        },
+        {
+          "deva": "श्रुतेन",
+          "gloss": "by hearing or learning (śrutena)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "धर्मेण",
+          "gloss": "by dharma (dharmeṇa)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "यथोक्तेन",
+          "gloss": "as declared (yathoktena)"
+        },
+        {
+          "deva": "ब्राह्मणत्वं",
+          "gloss": "brāhmaṇahood (brāhmaṇatvam)"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is ordained (vidhīyate)"
+        }
+      ]
+    },
+    {
+      "number": "5.10",
+      "translation": "As a painting is gradually revealed by many parts, so brāhmaṇahood would be revealed through purificatory rites preceded by mantras.",
+      "words": [
+        {
+          "deva": "चित्रकर्म",
+          "gloss": "picture-work or painting (citra-karma)"
+        },
+        {
+          "deva": "यथानेकैर्",
+          "gloss": "as by many (yathā anekaiḥ)"
+        },
+        {
+          "deva": "अङ्गैरुन्मील्यते",
+          "gloss": "is revealed by limbs or parts (aṅgaiḥ unmīlyate)"
+        },
+        {
+          "deva": "शनैः",
+          "gloss": "gradually (śanaiḥ)"
+        },
+        {
+          "deva": "ब्राह्मण्यमपि",
+          "gloss": "brāhmaṇahood also (brāhmaṇyam api)"
+        },
+        {
+          "deva": "तद्वत्स्यात्",
+          "gloss": "would be like that (tadvat syāt)"
+        },
+        {
+          "deva": "संस्कारैर्मन्त्रपूर्वकैः",
+          "gloss": "by purificatory rites preceded by mantras (saṃskāraiḥ mantra-pūrvakaiḥ)"
+        }
+      ]
+    },
+    {
+      "number": "5.colophon",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Fourth Chapter named Pariṣad-lakṣaṇa.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधर्मशास्त्रे",
+          "gloss": "thus in the Aṅgiras Dharmaśāstra (iti āṅgirasa-dharmaśāstre)"
+        },
+        {
+          "deva": "परिषल्लक्षणं",
+          "gloss": "characteristic of the assembly (pariṣad-lakṣaṇam)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named (nāma)"
+        },
+        {
+          "deva": "चतुर्थो",
+          "gloss": "fourth (caturthaḥ)"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter (adhyāyaḥ)"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "5.2",
+      "reading": "प्रायश्चित्तसमं चित्तं चारयित्वा",
+      "note": "The compound प्रायश्चित्तसमम् is syntactically ambiguous ('equal to expiation', 'on a par with expiation', or perhaps 'conducive to expiation'); the translation provisionally renders it 'what is on a par with expiation'."
+    },
+    {
+      "unit": "5.3",
+      "reading": "वेदवेदाग्निहोत्रिणः",
+      "note": "The repeated वेद in वेदवेदाग्निहोत्रिणः is odd; it is probably a corruption of वेदविदग्निहोत्रिणः ('Veda-knowing agnihotrins'), which is the provisional interpretation adopted."
+    },
+    {
+      "unit": "5.5",
+      "reading": "शिरोव्रतैश्च स्नातानाम्",
+      "note": "The term शिरोव्रत and its construction with स्नातानाम् are unclear; it may refer to those who have bathed upon completing a 'head-vow' or some specific vow. Translated literally and provisionally."
+    }
+  ]
+}

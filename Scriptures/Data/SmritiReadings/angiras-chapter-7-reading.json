@@ -1,0 +1,811 @@
+{
+  "title": "Aṅgiras Smṛti, chapter 7",
+  "source": {
+    "witness": "GRETIL Āṅgirasasmṛti TEI, source snapshot 2019-11-20, sha256 f77878b3e1c6983c06db2ed87236581eb3faf0f376051d4229738482a6ecb08e",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AGgirasasmRti.xml",
+    "localFile": "Scriptures/Data/GRETILSanskrit/99962cad2bfb87c8.txt",
+    "sha256": "99962cad2bfb87c8287275910cc5ea1b26d6ac2fdc03e8faa55c615c8b64200e",
+    "method": "Devanāgarī and token order follow the pinned GRETIL page text (IAST rendered to Devanāgarī; line-final / and // normalized to । and ॥ for tokenization). English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "7.heading",
+      "translation": "Sixth Chapter.",
+      "words": [
+        {
+          "deva": "षष्ठो",
+          "gloss": "sixth"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter"
+        }
+      ]
+    },
+    {
+      "number": "7.1",
+      "translation": "But in a wager, the strength of the assembly of the parṣad-kalpa and of the kalpa, and the attendance of the performers, is fully declared as strength.",
+      "words": [
+        {
+          "deva": "पणे",
+          "gloss": "in a wager/transaction (paṇa; uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पर्षपकल्पस्य",
+          "gloss": "of the parṣad-kalpa (uncertain form)"
+        },
+        {
+          "deva": "कल्पस्य",
+          "gloss": "of the kalpa"
+        },
+        {
+          "deva": "परिषद्बलम्",
+          "gloss": "the strength of the assembly"
+        },
+        {
+          "deva": "कारिणश्चाप्युपस्थानं",
+          "gloss": "and the attendance of the doers"
+        },
+        {
+          "deva": "बलं",
+          "gloss": "strength"
+        },
+        {
+          "deva": "सम्यङ्निवेदितम्",
+          "gloss": "is fully declared"
+        }
+      ]
+    },
+    {
+      "number": "7.2",
+      "translation": "Where the assembly is not according to the kalpa, or the kalpa is without the assembly, or the act is declared otherwise, his purification there is hard to obtain.",
+      "words": [
+        {
+          "deva": "अकल्पा",
+          "gloss": "not according to the kalpa"
+        },
+        {
+          "deva": "परिषद्यत्र",
+          "gloss": "where the assembly"
+        },
+        {
+          "deva": "कल्पो",
+          "gloss": "the kalpa"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "परिषद्विना",
+          "gloss": "without the assembly"
+        },
+        {
+          "deva": "कार्यं",
+          "gloss": "the act"
+        },
+        {
+          "deva": "वाप्यन्यथोक्तं",
+          "gloss": "or declared otherwise"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "शुद्धिस्तत्रास्य",
+          "gloss": "his purification there"
+        },
+        {
+          "deva": "दुर्लभा",
+          "gloss": "is hard to obtain"
+        }
+      ]
+    },
+    {
+      "number": "7.3",
+      "translation": "The assembly is to be made according to the kalpa, so that all the stronger ones are present; if not so, sin is not remitted in that conjunction.",
+      "words": [
+        {
+          "deva": "परिषत्कल्पतो",
+          "gloss": "according to the kalpa of the assembly"
+        },
+        {
+          "deva": "कार्या",
+          "gloss": "is to be made"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "so that"
+        },
+        {
+          "deva": "सर्वे",
+          "gloss": "all"
+        },
+        {
+          "deva": "बलीयसः",
+          "gloss": "stronger ones"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are/become"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "sin"
+        },
+        {
+          "deva": "तस्मिन्",
+          "gloss": "in that"
+        },
+        {
+          "deva": "योगे",
+          "gloss": "conjunction"
+        },
+        {
+          "deva": "ऽवतीर्यते",
+          "gloss": "is brought down/remitted (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.4",
+      "translation": "Having thus resorted to this, that conjunction perishes, as a little salt thrown into a great body of water [perishes], so [it perishes].",
+      "words": [
+        {
+          "deva": "एवमेतत्समासाद्य",
+          "gloss": "having thus resorted to this"
+        },
+        {
+          "deva": "तद्योगं",
+          "gloss": "that conjunction"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रणश्यति",
+          "gloss": "perishes"
+        },
+        {
+          "deva": "महत्यां",
+          "gloss": "in a great"
+        },
+        {
+          "deva": "चाम्भसि",
+          "gloss": "and in water"
+        },
+        {
+          "deva": "क्षिप्तं",
+          "gloss": "thrown"
+        },
+        {
+          "deva": "यथाल्पलवणं",
+          "gloss": "as a little salt"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so"
+        }
+      ]
+    },
+    {
+      "number": "7.5",
+      "translation": "For this purpose, with yoga as the chief means, acts are for purification; that substance [is removed] through contact with the ear, as in the cleansing of mouths.",
+      "words": [
+        {
+          "deva": "एतद्योगप्रधानाय",
+          "gloss": "for this yoga as the chief means (uncertain)"
+        },
+        {
+          "deva": "कार्याणि",
+          "gloss": "acts"
+        },
+        {
+          "deva": "परिशोधने",
+          "gloss": "for purification"
+        },
+        {
+          "deva": "तद्द्रव्यं",
+          "gloss": "that substance"
+        },
+        {
+          "deva": "कर्णसंयोगाद्",
+          "gloss": "through contact with the ear"
+        },
+        {
+          "deva": "वक्त्राणामिव",
+          "gloss": "as of mouths"
+        },
+        {
+          "deva": "शोधने",
+          "gloss": "in cleansing"
+        }
+      ]
+    },
+    {
+      "number": "7.6",
+      "translation": "Whatever sin of the doer is being extinguished by dharma according to śāstra, that I shall declare to you in full and in parts, speaking accordingly (uncertain form).",
+      "words": [
+        {
+          "deva": "यत्पापं",
+          "gloss": "whatever sin"
+        },
+        {
+          "deva": "शाम्यमानस्य",
+          "gloss": "of one being extinguished"
+        },
+        {
+          "deva": "कर्तुर्धर्मेण",
+          "gloss": "of the doer, by dharma"
+        },
+        {
+          "deva": "शास्त्रतः",
+          "gloss": "according to śāstra"
+        },
+        {
+          "deva": "तद्वद्वच्छति",
+          "gloss": "he speaks accordingly (uncertain form)"
+        },
+        {
+          "deva": "कार्त्स्न्येन",
+          "gloss": "in full"
+        },
+        {
+          "deva": "भागशः",
+          "gloss": "in parts"
+        },
+        {
+          "deva": "प्रब्रवीमि",
+          "gloss": "I shall declare"
+        },
+        {
+          "deva": "ते",
+          "gloss": "to you"
+        }
+      ]
+    },
+    {
+      "number": "7.7",
+      "translation": "The guru is the chastiser of the self-controlled; the king is the chastiser of the wicked; Yama, Vivasvat's son, is the chastiser of those whose sins are hidden within.",
+      "words": [
+        {
+          "deva": "गुरुरात्मवतां",
+          "gloss": "the guru of the self-controlled"
+        },
+        {
+          "deva": "शास्ता",
+          "gloss": "chastiser"
+        },
+        {
+          "deva": "शास्ता",
+          "gloss": "chastiser"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "the king"
+        },
+        {
+          "deva": "दुरात्मनाम्",
+          "gloss": "of the wicked"
+        },
+        {
+          "deva": "अन्तःप्रच्छन्नपापानां",
+          "gloss": "of those whose sins are hidden within"
+        },
+        {
+          "deva": "शास्ता",
+          "gloss": "chastiser"
+        },
+        {
+          "deva": "वैवस्वतो",
+          "gloss": "Vivasvat's son"
+        },
+        {
+          "deva": "यमः",
+          "gloss": "Yama"
+        }
+      ]
+    },
+    {
+      "number": "7.8",
+      "translation": "The guru, the king, or Yama—the chastiser is joined with dharma; the chastiser is called [so] from sin; struck by fear, [he is] auspicious.",
+      "words": [
+        {
+          "deva": "गुरू",
+          "gloss": "the guru"
+        },
+        {
+          "deva": "राजा",
+          "gloss": "the king"
+        },
+        {
+          "deva": "यमो",
+          "gloss": "Yama"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or also"
+        },
+        {
+          "deva": "शास्ता",
+          "gloss": "the chastiser"
+        },
+        {
+          "deva": "धर्मेण",
+          "gloss": "with dharma"
+        },
+        {
+          "deva": "युज्यते",
+          "gloss": "is joined"
+        },
+        {
+          "deva": "शास्ता",
+          "gloss": "the chastiser"
+        },
+        {
+          "deva": "समुच्यते",
+          "gloss": "is called"
+        },
+        {
+          "deva": "पापाद्",
+          "gloss": "from sin"
+        },
+        {
+          "deva": "आहतो",
+          "gloss": "struck (uncertain syntax)"
+        },
+        {
+          "deva": "भयतः",
+          "gloss": "from fear"
+        },
+        {
+          "deva": "शुभम्",
+          "gloss": "auspicious/good"
+        }
+      ]
+    },
+    {
+      "number": "7.9",
+      "translation": "When the prāyaścitta has been performed and the brāhmaṇa's sin has been burned away, I ask truly about dharma: where indeed does that sin remain?",
+      "words": [
+        {
+          "deva": "प्रायश्चित्ते",
+          "gloss": "when the prāyaścitta"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "चीर्णे",
+          "gloss": "has been performed"
+        },
+        {
+          "deva": "ब्राह्मणे",
+          "gloss": "in the case of a brāhmaṇa"
+        },
+        {
+          "deva": "दग्धकिल्बिषे",
+          "gloss": "whose sin has been burned"
+        },
+        {
+          "deva": "धर्मं",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "पृच्छामि",
+          "gloss": "I ask"
+        },
+        {
+          "deva": "तत्त्वेन",
+          "gloss": "truly"
+        },
+        {
+          "deva": "तत्पापं",
+          "gloss": "that sin"
+        },
+        {
+          "deva": "क्व",
+          "gloss": "where?"
+        },
+        {
+          "deva": "नु",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "तिष्ठति",
+          "gloss": "does it remain"
+        }
+      ]
+    },
+    {
+      "number": "7.10",
+      "translation": "It goes neither to the doer nor to the assembly member; through the conjunction of wind and sun-rays it is completely dried up, like water.",
+      "words": [
+        {
+          "deva": "नैव",
+          "gloss": "not indeed"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "it goes"
+        },
+        {
+          "deva": "कर्तारं",
+          "gloss": "to the doer"
+        },
+        {
+          "deva": "नैव",
+          "gloss": "not indeed"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "it goes"
+        },
+        {
+          "deva": "पार्षदम्",
+          "gloss": "to the assembly member"
+        },
+        {
+          "deva": "मारुतार्कांशुसंयोगाज्",
+          "gloss": "from the conjunction of wind and sun-rays"
+        },
+        {
+          "deva": "जलवत्संप्रशीर्यते",
+          "gloss": "it is completely dried up like water"
+        }
+      ]
+    },
+    {
+      "number": "7.11",
+      "translation": "Their [sin], burned by the threefold fire of the wise Pāvaka, is destroyed—there is no doubt here—as frost is by the sight of the sun.",
+      "words": [
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "त्रेताग्निना",
+          "gloss": "by the threefold fire (tretāgni)"
+        },
+        {
+          "deva": "दग्धं",
+          "gloss": "burned"
+        },
+        {
+          "deva": "पावकस्य",
+          "gloss": "of Pāvaka (the purifying fire)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "धीमतः",
+          "gloss": "of the wise"
+        },
+        {
+          "deva": "नश्यते",
+          "gloss": "is destroyed"
+        },
+        {
+          "deva": "नात्र",
+          "gloss": "there is not here"
+        },
+        {
+          "deva": "संदेहः",
+          "gloss": "doubt"
+        },
+        {
+          "deva": "सूर्यदृष्टिर्हिमं",
+          "gloss": "frost seen by the sun"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        }
+      ]
+    },
+    {
+      "number": "7.12",
+      "translation": "Whatever one declares from a party, whether external or also from the assembly, both those fools go to hell by that action.",
+      "words": [
+        {
+          "deva": "प्रब्रूयात्पक्षतो",
+          "gloss": "he may declare from a party/partially"
+        },
+        {
+          "deva": "यच्च",
+          "gloss": "and whatever"
+        },
+        {
+          "deva": "बाह्यं",
+          "gloss": "external"
+        },
+        {
+          "deva": "यच्चापि",
+          "gloss": "and whatever also"
+        },
+        {
+          "deva": "पर्षदः",
+          "gloss": "of the assembly"
+        },
+        {
+          "deva": "गच्छतस्तावुभौ",
+          "gloss": "both those go"
+        },
+        {
+          "deva": "मूढौ",
+          "gloss": "fools"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "कर्मणा",
+          "gloss": "action"
+        }
+      ]
+    },
+    {
+      "number": "7.13",
+      "translation": "Whoever, not knowing, speaks wrongly, or knowing, speaks otherwise—the fault is of both of them, and of both sides as well.",
+      "words": [
+        {
+          "deva": "अजानन्",
+          "gloss": "not knowing"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "विब्रूयाज्",
+          "gloss": "would speak wrongly"
+        },
+        {
+          "deva": "जानन्वाप्यन्यथा",
+          "gloss": "or knowing, otherwise"
+        },
+        {
+          "deva": "वदेत्",
+          "gloss": "would say"
+        },
+        {
+          "deva": "उभयोर्हि",
+          "gloss": "of both indeed"
+        },
+        {
+          "deva": "तयोर्दोषः",
+          "gloss": "the fault of those"
+        },
+        {
+          "deva": "पक्षयोरुभयोरपि",
+          "gloss": "of both sides also"
+        }
+      ]
+    },
+    {
+      "number": "7.14",
+      "translation": "Of ignorant givers and of knowing non-givers—thus there would be a great fault; therefore, having known, one should always speak.",
+      "words": [
+        {
+          "deva": "अजानानां",
+          "gloss": "of the unknowing"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दात्ःणाम्",
+          "gloss": "of givers (irregular form of dātṝṇām)"
+        },
+        {
+          "deva": "अदत्ःणां",
+          "gloss": "of non-givers (irregular form of adatṝṇām)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जानताम्",
+          "gloss": "of those who know"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "भवेन्महादोषस्",
+          "gloss": "there would be a great fault"
+        },
+        {
+          "deva": "तस्माज्ज्ञात्वा",
+          "gloss": "therefore, having known"
+        },
+        {
+          "deva": "वदेत्सदा",
+          "gloss": "one should always speak"
+        }
+      ]
+    },
+    {
+      "number": "7.15",
+      "translation": "But that prāyaścitta which was given by those assembled unknowingly—that sin, having become a hundredfold, approaches the givers themselves.",
+      "words": [
+        {
+          "deva": "यत्तु",
+          "gloss": "but whatever"
+        },
+        {
+          "deva": "दत्तमजानद्भिः",
+          "gloss": "given by the unknowing"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "prāyaścitta"
+        },
+        {
+          "deva": "समागतैः",
+          "gloss": "by those assembled"
+        },
+        {
+          "deva": "तत्पापं",
+          "gloss": "that sin"
+        },
+        {
+          "deva": "शतधा",
+          "gloss": "a hundredfold"
+        },
+        {
+          "deva": "भूत्वा",
+          "gloss": "having become"
+        },
+        {
+          "deva": "दात्ःनेवोपतिष्ठति",
+          "gloss": "approaches the givers themselves (irregular form)"
+        }
+      ]
+    },
+    {
+      "number": "7.16",
+      "translation": "But those brāhmaṇas who are rightly established, masters of dharma, Veda, and Aṅgas, are able to ferry those across and to bestow favor upon themselves.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सम्यक्स्थिता",
+          "gloss": "rightly established"
+        },
+        {
+          "deva": "विप्रा",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "धर्मवेदाङ्गपारगाः",
+          "gloss": "masters of dharma, Veda, and Aṅgas"
+        },
+        {
+          "deva": "शक्तास्ते",
+          "gloss": "they are able"
+        },
+        {
+          "deva": "तारणे",
+          "gloss": "for ferrying across"
+        },
+        {
+          "deva": "तेषाम्",
+          "gloss": "of them"
+        },
+        {
+          "deva": "आत्मनो",
+          "gloss": "of themselves (uncertain syntax)"
+        },
+        {
+          "deva": "ऽनुग्रहस्य",
+          "gloss": "of favor/grace"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "7.colophon",
+      "translation": "Thus in the Āṅgirasa Dharmaśāstra, the sixth chapter named 'The Statement of the Conduct of Prāyaścitta'.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधर्मशास्त्रे",
+          "gloss": "thus in the Āṅgirasa Dharmaśāstra"
+        },
+        {
+          "deva": "प्रायश्चित्ताचारकथनं",
+          "gloss": "the statement of the conduct of prāyaścitta"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named"
+        },
+        {
+          "deva": "षष्ठो",
+          "gloss": "sixth"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "7.1",
+      "reading": "पणे ... पर्षपकल्पस्य",
+      "note": "पणे ('in a wager/transaction') and the compound पर्षपकल्पस्य are unclear; the latter is provisionally glossed as 'of the parṣad-kalpa'."
+    },
+    {
+      "unit": "7.3",
+      "reading": "ऽवतीर्यते",
+      "note": "The verb अवतीर्यते is ambiguous here (possibly 'is remitted/removed'); glossed provisionally as 'is brought down/remitted' and marked uncertain."
+    },
+    {
+      "unit": "7.5",
+      "reading": "एतद्योगप्रधानाय ... कर्णसंयोगाद् वक्त्राणामिव शोधने",
+      "note": "The construction of this verse is unclear; translated literally with 'yoga as the chief means' and 'as in the cleansing of mouths'."
+    },
+    {
+      "unit": "7.6",
+      "reading": "तद्वद्वच्छति",
+      "note": "The form तद्वद्वच्छति is irregular or unclear (perhaps for तद्वद् वच्मि or similar); glossed provisionally as 'he speaks accordingly'."
+    },
+    {
+      "unit": "7.8",
+      "reading": "शास्ता समुच्यते पापाद् आहतो भयतः शुभम्",
+      "note": "The syntax of the second half is obscure; rendered literally as 'the chastiser is called [so] from sin; struck by fear, [he is] auspicious', with the uncertainty marked in the gloss."
+    },
+    {
+      "unit": "7.14",
+      "reading": "दात्ःणाम् अदत्ःणाम्",
+      "note": "The spellings दात्ःणाम् and अदत्ःणाम् are irregular (for dātṝṇām/adatṝṇām); the compressed genitive construction is rendered as 'of ignorant givers and of knowing non-givers'."
+    },
+    {
+      "unit": "7.15",
+      "reading": "दात्ःनेव",
+      "note": "Irregular spelling (for dātṝn eva or similar); glossed as 'the givers themselves'."
+    },
+    {
+      "unit": "7.16",
+      "reading": "आत्मनो ऽनुग्रहस्य",
+      "note": "The genitive phrase आत्मनो ऽनुग्रहस्य is ambiguous (literally 'of oneself, of favor'); rendered 'favor to themselves' and marked uncertain."
+    }
+  ]
+}

@@ -1,0 +1,1124 @@
+{
+  "title": "Aṅgiras Smṛti, chapter 9",
+  "source": {
+    "witness": "GRETIL Āṅgirasasmṛti TEI, source snapshot 2019-11-20, sha256 f77878b3e1c6983c06db2ed87236581eb3faf0f376051d4229738482a6ecb08e",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AGgirasasmRti.xml",
+    "localFile": "Scriptures/Data/GRETILSanskrit/0aa2e6ef68915a6f.txt",
+    "sha256": "0aa2e6ef68915a6f8c98f1e502bb09d0309cb1671bd21c2b6d347eaab6541f9e",
+    "method": "Devanāgarī and token order follow the pinned GRETIL page text (IAST rendered to Devanāgarī; line-final / and // normalized to । and ॥ for tokenization). English and per-token glosses are original close renderings based on this witness; uncertain readings are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the source’s printed token boundaries and order; no Sanskrit spelling is silently normalized. Uncertain or irregular readings are marked in the glosses and listed in uncertainties.",
+  "verses": [
+    {
+      "number": "9.heading",
+      "translation": "Eighth Chapter.",
+      "words": [
+        {
+          "deva": "अष्टमो",
+          "gloss": "eighth"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter"
+        }
+      ]
+    },
+    {
+      "number": "9.subheading1",
+      "translation": "On acceptance [of gifts].",
+      "words": [
+        {
+          "deva": "प्रतिग्रहे",
+          "gloss": "on acceptance [of gifts]"
+        }
+      ]
+    },
+    {
+      "number": "9.1",
+      "translation": "A brāhmaṇa who has established the sacred fire and accepts [a gift] from a śūdra attains equality with eaters and goes to an animal womb.",
+      "words": [
+        {
+          "deva": "आहिताग्निस्तु",
+          "gloss": "but one who has established the sacred fire"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "विप्रः",
+          "gloss": "brāhmaṇa"
+        },
+        {
+          "deva": "प्रतिगृह्णाति",
+          "gloss": "accepts"
+        },
+        {
+          "deva": "शूद्रतः",
+          "gloss": "from a śūdra"
+        },
+        {
+          "deva": "भोक्त्ःणां",
+          "gloss": "of eaters (irregular form of bhoktṝṇām)"
+        },
+        {
+          "deva": "समतां",
+          "gloss": "equality"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes to"
+        },
+        {
+          "deva": "तिर्यग्योनिं",
+          "gloss": "an animal womb"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "he goes"
+        }
+      ]
+    },
+    {
+      "number": "9.subheading2",
+      "translation": "On eating a śūdra's food.",
+      "words": [
+        {
+          "deva": "शूद्रान्नभोजने",
+          "gloss": "on eating a śūdra's food"
+        }
+      ]
+    },
+    {
+      "number": "9.2",
+      "translation": "Whoever, while studying the Veda, eats a śūdra's food—the fruit of his Veda goes to the śūdra, and he goes to śūdrahod.",
+      "words": [
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "वेदमधीयानो",
+          "gloss": "studying the Veda"
+        },
+        {
+          "deva": "भुङ्क्ते",
+          "gloss": "eats"
+        },
+        {
+          "deva": "शूद्रान्नमेव",
+          "gloss": "a śūdra's food indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शूद्रे",
+          "gloss": "to the śūdra"
+        },
+        {
+          "deva": "वेदफलं",
+          "gloss": "the fruit of the Veda"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "शूद्रत्वं",
+          "gloss": "śūdrahod"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "goes"
+        }
+      ]
+    },
+    {
+      "number": "9.subheading3",
+      "translation": "On praising a śūdra and in [giving] a blessing.",
+      "words": [
+        {
+          "deva": "शूद्रं",
+          "gloss": "a śūdra"
+        },
+        {
+          "deva": "प्रशस्य",
+          "gloss": "having praised"
+        },
+        {
+          "deva": "स्वस्तिवचने",
+          "gloss": "in the blessing (svastivacana)"
+        }
+      ]
+    },
+    {
+      "number": "9.3",
+      "translation": "Having smelled, drunk, looked at, touched, and accepted [it], and having praised [him] and said 'svasti'—he is surely an eater; there is no doubt.",
+      "words": [
+        {
+          "deva": "घ्रात्वा",
+          "gloss": "having smelled"
+        },
+        {
+          "deva": "पीत्वा",
+          "gloss": "having drunk"
+        },
+        {
+          "deva": "निरीक्ष्याथ",
+          "gloss": "then having looked at"
+        },
+        {
+          "deva": "स्पृष्ट्वा",
+          "gloss": "having touched"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रतिगृह्य",
+          "gloss": "having accepted"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रशस्य",
+          "gloss": "having praised"
+        },
+        {
+          "deva": "स्वस्ति",
+          "gloss": "svasti (blessing)"
+        },
+        {
+          "deva": "चेत्युक्त्वा",
+          "gloss": "having said 'and thus'"
+        },
+        {
+          "deva": "भोक्ता",
+          "gloss": "an eater"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        }
+      ]
+    },
+    {
+      "number": "9.4",
+      "translation": "These faults arise here in accepting a śūdra's food; but I will declare the allowance formerly ordained by Manu.",
+      "words": [
+        {
+          "deva": "एते",
+          "gloss": "these"
+        },
+        {
+          "deva": "दोषा",
+          "gloss": "faults"
+        },
+        {
+          "deva": "भवन्तीह",
+          "gloss": "arise here"
+        },
+        {
+          "deva": "शूद्रान्नस्य",
+          "gloss": "of a śūdra's food"
+        },
+        {
+          "deva": "परिग्रहे",
+          "gloss": "in the accepting"
+        },
+        {
+          "deva": "अनुग्रहं",
+          "gloss": "the favor/allowance"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "वक्ष्यामि",
+          "gloss": "I will declare"
+        },
+        {
+          "deva": "मनुना",
+          "gloss": "by Manu"
+        },
+        {
+          "deva": "चोदितं",
+          "gloss": "impelled/ordained"
+        },
+        {
+          "deva": "पुरा",
+          "gloss": "formerly"
+        }
+      ]
+    },
+    {
+      "number": "9.5",
+      "translation": "Whether raw or cooked, if one consumes a śūdra's food, the eater incurs sin, and so does a brāhmaṇa who is a purohita.",
+      "words": [
+        {
+          "deva": "आमं",
+          "gloss": "raw"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पक्वं",
+          "gloss": "cooked"
+        },
+        {
+          "deva": "शूद्रान्नमुपसेवते",
+          "gloss": "consumes a śūdra's food"
+        },
+        {
+          "deva": "किल्बिषं",
+          "gloss": "sin (kilbiṣa)"
+        },
+        {
+          "deva": "भुञ्जते",
+          "gloss": "incurs/eats"
+        },
+        {
+          "deva": "भोक्ता",
+          "gloss": "the eater"
+        },
+        {
+          "deva": "यश्च",
+          "gloss": "and whoever"
+        },
+        {
+          "deva": "विप्रः",
+          "gloss": "brāhmaṇa"
+        },
+        {
+          "deva": "पुरोहितः",
+          "gloss": "family priest (purohita)"
+        }
+      ]
+    },
+    {
+      "number": "9.subheading4",
+      "translation": "Having accepted [it], it is to be given to others.",
+      "words": [
+        {
+          "deva": "प्रतिगृह्यान्येभ्यो",
+          "gloss": "having accepted, to others"
+        },
+        {
+          "deva": "दातव्यम्",
+          "gloss": "it is to be given"
+        }
+      ]
+    },
+    {
+      "number": "9.6",
+      "translation": "But having accepted [it], it is to be given to the guru, the fire, and guests, and especially to servants; thereafter he should not eat it himself.",
+      "words": [
+        {
+          "deva": "गुरुवह्न्यतिथीनां",
+          "gloss": "of the guru, the fire, and guests"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "भृत्यानां",
+          "gloss": "of servants"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        },
+        {
+          "deva": "प्रतिगृह्य",
+          "gloss": "having accepted"
+        },
+        {
+          "deva": "प्रदातव्यं",
+          "gloss": "it is to be given"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भुञ्जीत",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "oneself"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "thereafter"
+        }
+      ]
+    },
+    {
+      "number": "9.subheading5",
+      "translation": "Of one nourished by the essence of a śūdra's food and studying [the Veda].",
+      "words": [
+        {
+          "deva": "शूद्रान्नरसपुष्टाधीयानस्य",
+          "gloss": "of one nourished by the essence of śūdra food and studying [the Veda]"
+        }
+      ]
+    },
+    {
+      "number": "9.7",
+      "translation": "For one nourished by the essence of a śūdra's food, constantly studying, or muttering, or offering oblations, there is no upward course.",
+      "words": [
+        {
+          "deva": "शूद्रान्नरसपुष्टस्य",
+          "gloss": "of one nourished by the essence of śūdra food"
+        },
+        {
+          "deva": "चाधीयानस्य",
+          "gloss": "and studying"
+        },
+        {
+          "deva": "नित्यशः",
+          "gloss": "constantly"
+        },
+        {
+          "deva": "जपतो",
+          "gloss": "of one muttering (japa)"
+        },
+        {
+          "deva": "जुह्वतो",
+          "gloss": "of one offering oblations"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or also"
+        },
+        {
+          "deva": "गतिरूर्ध्वं",
+          "gloss": "an upward course (higher destiny)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists"
+        }
+      ]
+    },
+    {
+      "number": "9.subheading6",
+      "translation": "On eating for six months.",
+      "words": [
+        {
+          "deva": "षण्मासं",
+          "gloss": "six months"
+        },
+        {
+          "deva": "भुक्तौ",
+          "gloss": "when eaten"
+        }
+      ]
+    },
+    {
+      "number": "9.8",
+      "translation": "Whoever eats a śūdra's food without interruption for six months becomes a śūdra while living, and when dead is reborn as a dog.",
+      "words": [
+        {
+          "deva": "षण्मासानथ",
+          "gloss": "then for six months"
+        },
+        {
+          "deva": "यो",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "भुङ्क्ते",
+          "gloss": "eats"
+        },
+        {
+          "deva": "शूद्रस्यान्नं",
+          "gloss": "a śūdra's food"
+        },
+        {
+          "deva": "निरन्तरम्",
+          "gloss": "without interruption"
+        },
+        {
+          "deva": "जीवन्नेव",
+          "gloss": "while living indeed"
+        },
+        {
+          "deva": "भवेच्छूद्रो",
+          "gloss": "he becomes a śūdra"
+        },
+        {
+          "deva": "मृतः",
+          "gloss": "dead"
+        },
+        {
+          "deva": "श्वा",
+          "gloss": "a dog"
+        },
+        {
+          "deva": "चाभिजायते",
+          "gloss": "and is born"
+        }
+      ]
+    },
+    {
+      "number": "9.9",
+      "translation": "A twice-born who dies without having made abstinence from a śūdra's food—especially one who has established the sacred fire—he becomes a sharer in the fate of a śūdra.",
+      "words": [
+        {
+          "deva": "अकृत्वैव",
+          "gloss": "without having made indeed"
+        },
+        {
+          "deva": "निवृत्तिं",
+          "gloss": "cessation (abstinence)"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "शूद्रान्नान्म्रियते",
+          "gloss": "dies from (while using) a śūdra's food"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "आहिताग्निर्विशेषेण",
+          "gloss": "especially one who has established the sacred fire"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "शूद्रगतिभाग्भवेत्",
+          "gloss": "would become a sharer in a śūdra's fate"
+        }
+      ]
+    },
+    {
+      "number": "9.10",
+      "translation": "Excluding cooked food, godhānya may be accepted from brāhmaṇas, and also from a kṣatriya; from a vaiśya, all grains; from a śūdra, no grain at all.",
+      "words": [
+        {
+          "deva": "पक्वान्नवर्ज",
+          "gloss": "excluding cooked food"
+        },
+        {
+          "deva": "विप्रेभ्यो",
+          "gloss": "from brāhmaṇas"
+        },
+        {
+          "deva": "गोधान्यं",
+          "gloss": "godhānya (cattle-grain/wheat; uncertain)"
+        },
+        {
+          "deva": "क्षत्रियादपि",
+          "gloss": "from a kṣatriya also"
+        },
+        {
+          "deva": "वैश्यात्तु",
+          "gloss": "from a vaiśya, however"
+        },
+        {
+          "deva": "सर्वधान्यानि",
+          "gloss": "all grains"
+        },
+        {
+          "deva": "शद्राद्धान्यं",
+          "gloss": "from a śūdra, grain (spelled शद्रात्)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "किंचन",
+          "gloss": "any at all"
+        }
+      ]
+    },
+    {
+      "number": "9.11",
+      "translation": "But all that is without water and devoid of fragrance and garlands; according as it is given among the varṇas, a twice-born should indeed accept it.",
+      "words": [
+        {
+          "deva": "अनूदकं",
+          "gloss": "without water"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "तत्सर्वं",
+          "gloss": "all that"
+        },
+        {
+          "deva": "गन्धमाल्यविवर्जितम्",
+          "gloss": "devoid of fragrance and garlands"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "according as"
+        },
+        {
+          "deva": "वर्णेषु",
+          "gloss": "among the varṇas"
+        },
+        {
+          "deva": "यद्दत्तं",
+          "gloss": "whatever is given"
+        },
+        {
+          "deva": "प्रतिगृह्णीत",
+          "gloss": "should accept"
+        },
+        {
+          "deva": "वै",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        }
+      ]
+    },
+    {
+      "number": "9.12",
+      "translation": "Whatever grain is in the field, or on the threshing floor, or even a single grain, is to be taken at all times, even from a śūdra—so Aṅgiras declared.",
+      "words": [
+        {
+          "deva": "यत्त",
+          "gloss": "whatever (yat tat)"
+        },
+        {
+          "deva": "क्षेत्रगतं",
+          "gloss": "being in the field"
+        },
+        {
+          "deva": "धान्यं",
+          "gloss": "grain"
+        },
+        {
+          "deva": "खले",
+          "gloss": "on the threshing floor"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कण",
+          "gloss": "a grain"
+        },
+        {
+          "deva": "एव",
+          "gloss": "even"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "सार्वकालं",
+          "gloss": "at all times"
+        },
+        {
+          "deva": "गृहीतव्यं",
+          "gloss": "is to be taken"
+        },
+        {
+          "deva": "शूद्रादप्यङ्गिरो",
+          "gloss": "even from a śūdra, Aṅgiras"
+        },
+        {
+          "deva": "ऽब्रवीत्",
+          "gloss": "declared"
+        }
+      ]
+    },
+    {
+      "number": "9.13",
+      "translation": "Milk permitted in a good vessel, which would be [taken] by a pure person, as a medicinal preparation would be with curds or with milk.",
+      "words": [
+        {
+          "deva": "सत्पात्रे",
+          "gloss": "in a good vessel"
+        },
+        {
+          "deva": "समनुज्ञातं",
+          "gloss": "permitted/approved"
+        },
+        {
+          "deva": "दुग्धं",
+          "gloss": "milk"
+        },
+        {
+          "deva": "यच्छुचिना",
+          "gloss": "which by a pure one"
+        },
+        {
+          "deva": "भवेत्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "चौपधिकृत्यं",
+          "gloss": "and the medicinal act (aupadhikṛtya; uncertain)"
+        },
+        {
+          "deva": "स्याद्",
+          "gloss": "would be"
+        },
+        {
+          "deva": "दध्ना",
+          "gloss": "with curds"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पयसापि",
+          "gloss": "with milk also"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        }
+      ]
+    },
+    {
+      "number": "9.14",
+      "translation": "Likewise it is to be accepted from vessels, from śūdras, even from an ordinary one—milk or curds for brāhmaṇas in a śūdra's house.",
+      "words": [
+        {
+          "deva": "पात्रेभ्यो",
+          "gloss": "from vessels"
+        },
+        {
+          "deva": "ऽपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "ग्राह्यं",
+          "gloss": "to be accepted"
+        },
+        {
+          "deva": "शूद्रेभ्यः",
+          "gloss": "from śūdras"
+        },
+        {
+          "deva": "प्राकृतादपि",
+          "gloss": "from an ordinary one also"
+        },
+        {
+          "deva": "शूद्रवेश्मनि",
+          "gloss": "in a śūdra's house"
+        },
+        {
+          "deva": "विप्राणां",
+          "gloss": "for brāhmaṇas"
+        },
+        {
+          "deva": "क्षीरं",
+          "gloss": "milk"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "दधि",
+          "gloss": "curds"
+        }
+      ]
+    },
+    {
+      "number": "9.15",
+      "translation": "By one who has abstained it is not to be drunk, for that is similar to a śūdra's food—in the fire-house, in the cow-pen, at a river, and in brāhmaṇa houses.",
+      "words": [
+        {
+          "deva": "निवृत्तेन",
+          "gloss": "by one who has abstained"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पातव्यं",
+          "gloss": "to be drunk"
+        },
+        {
+          "deva": "शूद्रान्नसदृशं",
+          "gloss": "similar to a śūdra's food"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "तत्",
+          "gloss": "that"
+        },
+        {
+          "deva": "अग्न्यगारे",
+          "gloss": "in the fire-house"
+        },
+        {
+          "deva": "गवां",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "गोष्ठे",
+          "gloss": "in the cow-pen"
+        },
+        {
+          "deva": "नदीविप्रगृहेषु",
+          "gloss": "at a river and in brāhmaṇa houses"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "9.16",
+      "translation": "In a well place and likewise in a forest, milk and curds are to be drunk; raw meat, curds, ghee, grain, and milk-based medicine.",
+      "words": [
+        {
+          "deva": "कूपस्थाने",
+          "gloss": "in a well place"
+        },
+        {
+          "deva": "तथारण्ये",
+          "gloss": "and likewise in a forest"
+        },
+        {
+          "deva": "पेयं",
+          "gloss": "to be drunk"
+        },
+        {
+          "deva": "चैव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "पयो",
+          "gloss": "milk"
+        },
+        {
+          "deva": "दधि",
+          "gloss": "curds"
+        },
+        {
+          "deva": "आमं",
+          "gloss": "raw"
+        },
+        {
+          "deva": "मांसं",
+          "gloss": "meat"
+        },
+        {
+          "deva": "दधि",
+          "gloss": "curds"
+        },
+        {
+          "deva": "घृतं",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "धान्यं",
+          "gloss": "grain"
+        },
+        {
+          "deva": "क्षीरमयौषधम्",
+          "gloss": "milk-made medicine"
+        }
+      ]
+    },
+    {
+      "number": "9.17",
+      "translation": "Jaggery, syrup, and likewise buttermilk—these are always fit to be eaten; uncooked [food], āranāla, betel, parched grain, and sesame.",
+      "words": [
+        {
+          "deva": "गुडो",
+          "gloss": "jaggery"
+        },
+        {
+          "deva": "रसस्तथोदश्विद्भोज्यान्येतानि",
+          "gloss": "syrup, and likewise buttermilk—these are edible"
+        },
+        {
+          "deva": "नित्यशः",
+          "gloss": "always"
+        },
+        {
+          "deva": "अशृतं",
+          "gloss": "uncooked"
+        },
+        {
+          "deva": "चारनालं",
+          "gloss": "and āranāla (sour gruel)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "ताम्बूलं",
+          "gloss": "betel"
+        },
+        {
+          "deva": "सक्तवस्तिलाः",
+          "gloss": "parched grain and sesame"
+        }
+      ]
+    },
+    {
+      "number": "9.18",
+      "translation": "Fruits, piṇyāka, and medicine are acceptable; things not to be rejected and pure are to be accepted always.",
+      "words": [
+        {
+          "deva": "फलानि",
+          "gloss": "fruits"
+        },
+        {
+          "deva": "पिण्याकमथो",
+          "gloss": "and then piṇyāka (sesame cake)"
+        },
+        {
+          "deva": "ग्राह्यमौषधमेव",
+          "gloss": "and medicine is indeed acceptable"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अप्रणोद्यानि",
+          "gloss": "not to be rejected"
+        },
+        {
+          "deva": "मेध्यानि",
+          "gloss": "pure"
+        },
+        {
+          "deva": "प्रतिग्राह्याणि",
+          "gloss": "to be accepted"
+        },
+        {
+          "deva": "नित्यशः",
+          "gloss": "always"
+        }
+      ]
+    },
+    {
+      "number": "9.19",
+      "translation": "But when a brāhmaṇa—especially a brahmacārin—in a state of impurity drinks water through ignorance, or eats, or touches [something]—",
+      "words": [
+        {
+          "deva": "सूतके",
+          "gloss": "in impurity (sūtaka)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "ब्रह्मचारी",
+          "gloss": "a brahmacārin"
+        },
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        },
+        {
+          "deva": "पिबेत्पानीयमज्ञानाद्",
+          "gloss": "drinks water from ignorance"
+        },
+        {
+          "deva": "भुङक्ते",
+          "gloss": "eats"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "संस्पृशेत",
+          "gloss": "touches"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        }
+      ]
+    },
+    {
+      "number": "9.20",
+      "translation": "On drinking water he should partake of pañcagavya; he observes a three-night fast; on touching, bathing is prescribed.",
+      "words": [
+        {
+          "deva": "पानीयपाने",
+          "gloss": "on drinking water"
+        },
+        {
+          "deva": "कुर्वीत",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "पञ्चगव्यस्य",
+          "gloss": "of pañcagavya"
+        },
+        {
+          "deva": "प्राशनम्",
+          "gloss": "the partaking"
+        },
+        {
+          "deva": "त्रिरात्रोपोषणं",
+          "gloss": "a three-night fast"
+        },
+        {
+          "deva": "भुङ्क्ते",
+          "gloss": "he observes/eats (uncertain)"
+        },
+        {
+          "deva": "स्पर्शे",
+          "gloss": "on touching"
+        },
+        {
+          "deva": "स्नानं",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed"
+        }
+      ]
+    },
+    {
+      "number": "9.colophon",
+      "translation": "Thus in the Āṅgirasa Dharmaśāstra, the eighth chapter named 'The Statement of the Prohibition of a Śūdra's Food and the Rest'.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधर्मशास्त्रे",
+          "gloss": "thus in the Āṅgirasa Dharmaśāstra"
+        },
+        {
+          "deva": "शूद्रान्नादिनिषेधकथनं",
+          "gloss": "the statement of the prohibition of a śūdra's food and the rest"
+        },
+        {
+          "deva": "नामाष्टमो",
+          "gloss": "named the eighth"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "9.1",
+      "reading": "भोक्त्ःणां",
+      "note": "Irregular spelling (for bhoktṝṇām 'of eaters'); retained in the gloss."
+    },
+    {
+      "unit": "9.10",
+      "reading": "गोधान्यं ... शद्रात्",
+      "note": "गोधान्यं is of uncertain meaning (perhaps wheat or cattle-grain), and शद्रात् is a spelling for शूद्रात्; both are retained and noted in the gloss."
+    },
+    {
+      "unit": "9.13",
+      "reading": "चौपधिकृत्यं",
+      "note": "The form चौपधिकृत्यं (aupadhikṛtya) is unclear, perhaps a medicinal preparation or procedure; glossed provisionally as 'medicinal act' and marked uncertain."
+    },
+    {
+      "unit": "9.15",
+      "reading": "निवृत्तेन न पातव्यं ... अग्न्यगारे ... च",
+      "note": "The scope of the prohibition and the following list of places is unclear; translated literally, with 'by one who has abstained' and the locations left as stated."
+    },
+    {
+      "unit": "9.20",
+      "reading": "त्रिरात्रोपोषणं भुङ्क्ते",
+      "note": "भुङ्क्ते with त्रिरात्रोपोषणम् is syntactically odd (literally 'eats/undergoes a three-night fast'); glossed provisionally as 'observes' and marked uncertain."
+    }
+  ]
+}
