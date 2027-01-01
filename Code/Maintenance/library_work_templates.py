@@ -7590,6 +7590,16 @@ def _purana_sect_groups(options: list[dict], kind: str, work_id: str) -> list[tu
     return _sect_groups(options, kind, groups)
 
 
+_UPANISHAD_SECT_GROUPS = (
+    ("Advaita", ("shankara",)),
+    ("Dvaita", ("madhva",)),
+)
+
+
+def _upanishad_sect_groups(options: list[dict], kind: str) -> list[tuple[str, list[dict]]]:
+    return _sect_groups(options, kind, _UPANISHAD_SECT_GROUPS)
+
+
 def _work_page(site: Path, work: dict) -> str:
     title = escape(work["title"])
     canonical = "https://hinduismlibrary.github.io" + _url(work["id"])
@@ -7675,7 +7685,13 @@ def _work_page(site: Path, work: dict) -> str:
         )
 
     smriti_work = work.get("group") == "smritis"
-    paired_work = work_id in {"brahma-sutras", "bhagavad-gita"} or work_id in _PURANA_WORK_IDS or smriti_work
+    upanishad_work = work.get("group") == "upanishads"
+    paired_work = (
+        work_id in {"brahma-sutras", "bhagavad-gita"}
+        or work_id in _PURANA_WORK_IDS
+        or smriti_work
+        or upanishad_work
+    )
     if paired_work:
         sanskrit_by_commentary = {
             str(option["commentary"]["id"]): option
@@ -7737,6 +7753,8 @@ def _work_page(site: Path, work: dict) -> str:
                 if work_id == "brahma-sutras"
                 else _gita_sect_groups(options, "bhashya")
                 if work_id == "bhagavad-gita"
+                else _upanishad_sect_groups(options, "bhashya")
+                if upanishad_work
                 else _purana_sect_groups(options, "bhashya", work_id)
             )
             commentary_section = (
@@ -7837,6 +7855,8 @@ def _work_page(site: Path, work: dict) -> str:
         if work_id == "bhagavad-gita"
         else " library-purana-work-page library-paired-work-page"
         if work_id in _PURANA_WORK_IDS
+        else " library-upanishad-work-page library-paired-work-page"
+        if upanishad_work
         else " library-smriti-work-page library-paired-work-page"
         if smriti_work
         else ""

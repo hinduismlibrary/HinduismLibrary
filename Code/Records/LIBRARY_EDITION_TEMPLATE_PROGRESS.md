@@ -8,6 +8,8 @@ The Purāṇa catalog is now ordered as Sāttvika/Vaiṣṇava, Rājasic, Tāmas
 
 All Smṛti work pages now use the same paired `English | Sanskrit` vertical-bar format: each root row stacks the English translation above the Sanskrit text, and every catalogued bhāṣya row stacks its English edition above its Sanskrit edition. Works without a catalogued bhāṣya show only the paired root section. The Smṛti English-translation chapter readers keep the stacked Devanāgarī, IAST, English, and word-for-word layout. Devala Smṛti's completed reader files now use the catalogue id `devala-smriti`, so its translation is reachable from the paired work page.
 
+All 13 Upaniṣad work pages now use the same paired `English | Sanskrit` vertical-bar format: each root row stacks the English translation above the Sanskrit text, and every catalogued bhāṣya row stacks its English edition above its Sanskrit edition. Upaniṣad bhāṣya rows are grouped by school (Advaita, and Dvaita where present); the three works without a catalogued bhāṣya show only the paired root section.
+
 Scope: add a work page, English translation template, Devanāgarī-only Sanskrit reader, named commentary choices where a text witness was identified, and an expandable contents map for every text from Prasthānatrayī downward.
 
 ## Sanskrit reader update

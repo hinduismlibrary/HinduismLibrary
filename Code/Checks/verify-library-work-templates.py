@@ -2801,11 +2801,22 @@ def main() -> None:
             continue
         work_page_html = work_file.read_text(encoding="utf-8")
         work_page = Page(work_page_html)
-        if work.get("group") == "smritis":
+        paired_group = work.get("group")
+        if paired_group in {"smritis", "upanishads"}:
+            kind_label = "smṛti" if paired_group == "smritis" else "Upaniṣad"
+            marker_class = (
+                "library-smriti-work-page"
+                if paired_group == "smritis"
+                else "library-upanishad-work-page"
+            )
             if "library-paired-work-page" not in work_page.body_classes:
-                errors.append(f"{work_id}: smṛti work page is not in the paired English | Sanskrit layout")
-            if "library-smriti-work-page" not in work_page.body_classes:
-                errors.append(f"{work_id}: smṛti work page is missing its smriti work-page marker")
+                errors.append(
+                    f"{work_id}: {kind_label} work page is not in the paired English | Sanskrit layout"
+                )
+            if marker_class not in work_page.body_classes:
+                errors.append(
+                    f"{work_id}: {kind_label} work page is missing its {marker_class} marker"
+                )
             pair_rows = re.findall(
                 r'<li class="library-bhashya-pair">(.*?)</li>',
                 work_page_html,
@@ -2814,7 +2825,7 @@ def main() -> None:
             expected_pair_count = 1 + len(work.get("commentaries", []))
             if len(pair_rows) != expected_pair_count:
                 errors.append(
-                    f"{work_id}: smṛti work page should pair the root text and "
+                    f"{work_id}: {kind_label} work page should pair the root text and "
                     f"{len(work.get('commentaries', []))} commentaries "
                     f"({expected_pair_count} pair rows); found {len(pair_rows)}"
                 )
@@ -2830,10 +2841,12 @@ def main() -> None:
                 root_row = pair_rows[0]
                 if pair_targets(root_row) != expected_root_targets:
                     errors.append(
-                        f"{work_id}: smṛti root pair row must stack English translation above Sanskrit text"
+                        f"{work_id}: {kind_label} root pair row must stack English translation above Sanskrit text"
                     )
                 if root_row.find("library-bhashya-pair-en") > root_row.find("library-bhashya-pair-sanskrit"):
-                    errors.append(f"{work_id}: smṛti root pair row order is not English above Sanskrit")
+                    errors.append(
+                        f"{work_id}: {kind_label} root pair row order is not English above Sanskrit"
+                    )
             for commentary in work.get("commentaries", []):
                 expected_commentary_targets = [
                     project_local_path(base + f"with-{commentary['id']}-bhashya/"),
@@ -2845,16 +2858,43 @@ def main() -> None:
                 )
                 if matched_row is None:
                     errors.append(
-                        f"{work_id}: smṛti bhāṣya {commentary['id']} is not paired English above Sanskrit"
+                        f"{work_id}: {kind_label} bhāṣya {commentary['id']} is not paired English above Sanskrit"
                     )
                 elif matched_row.find("library-bhashya-pair-en") > matched_row.find("library-bhashya-pair-sanskrit"):
                     errors.append(
-                        f"{work_id}: smṛti bhāṣya {commentary['id']} pair row order is not English above Sanskrit"
+                        f"{work_id}: {kind_label} bhāṣya {commentary['id']} pair row order is not English above Sanskrit"
                     )
+            actual_sections = re.findall(
+                r'<h3 class="hp-subsection-title">(.*?)</h3>',
+                work_page_html,
+            )
+            if paired_group == "upanishads":
+                upanishad_groups = (
+                    ("Advaita", ("shankara",)),
+                    ("Dvaita", ("madhva",)),
+                )
+                commentary_ids = {
+                    str(commentary.get("id", ""))
+                    for commentary in work.get("commentaries", [])
+                }
+                expected_sections = [
+                    section
+                    for section, ids in upanishad_groups
+                    if any(commentary_id in ids for commentary_id in commentary_ids)
+                ]
+                known_ids = {commentary_id for _section, ids in upanishad_groups for commentary_id in ids}
+                if commentary_ids - known_ids:
+                    expected_sections.append("Other")
+                if actual_sections != expected_sections:
+                    errors.append(
+                        f"{work_id}: Upaniṣad bhāṣya school sections should be {expected_sections}; found {actual_sections}"
+                    )
+            elif actual_sections:
+                errors.append(f"{work_id}: smṛti work page should not add unnamed bhāṣya section groups")
             if any(text in work_page_html for text in ("English editions", "संस्कृतपाठाः")):
-                errors.append(f"{work_id}: smṛti work page retains old unpaired edition sections")
+                errors.append(f"{work_id}: {kind_label} work page retains old unpaired edition sections")
             if not work.get("commentaries") and "Bhāṣyas" in work_page_html:
-                errors.append(f"{work_id}: smṛti work page shows an empty Bhāṣyas section")
+                errors.append(f"{work_id}: {kind_label} work page shows an empty Bhāṣyas section")
         expected_options = {
             base + "english-translation/",
             base + "sanskrit-text/",
