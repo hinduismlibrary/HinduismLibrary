@@ -198,17 +198,17 @@ def main():
                         assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
                         assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Gītā"]
                         assert page.locator("#puranas .catalog-purana-list li").count() == 20
-                        assert page.locator("#smritis .catalog-smriti-list li").count() == 56
+                        assert page.locator("#smritis .catalog-smriti-list li").count() == 57
                         assert page.locator(f"#puranas a[href='{project_path('/pages/library-work/bhavisya-purana/')}']").count() == 1
                         assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                         gap = page.locator("#itihasa .hp-section-title").evaluate("el => el.getBoundingClientRect().top - document.querySelector('#upanishads .catalog-upanishad-list').getBoundingClientRect().bottom")
                         assert 0 <= gap <= 44, gap
                         assert home_groups.locator(".hp-subsection-title").count() == 4
-                        assert page.locator("#smritis .hp-subsection-title").all_text_contents() == ["Smṛtis (22)", "Upa Smṛtis (18)", "Other Smṛtis (16)"]
+                        assert page.locator("#smritis .hp-subsection-title").all_text_contents() == ["Smṛtis (20)", "Upa Smṛtis (18)", "Other Smṛtis (19)"]
                         home_links = page.locator(".hp-home .hp-link-list a").evaluate_all("nodes=>nodes.map(a=>a.getAttribute('href'))")
                         assert len(home_links) == 129, home_links
                         assert page.locator(".hp-home a").count() == 129
-                        assert page.locator(".hp-home a:visible").count() == 93
+                        assert page.locator(".hp-home a:visible").count() == 94
                         assert page.locator("#puranas .catalog-purana-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert page.locator("#smritis .catalog-smriti-list a").evaluate_all("nodes => nodes.every(a => a.href && a.innerText.trim())")
                         assert home_links[0] == project_path("/articles/varna-vicara/"), home_links

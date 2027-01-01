@@ -171,12 +171,12 @@ def run() -> None:
                 assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
                 assert page.locator("#upanishads .hp-link-list li").count() == 13
                 assert page.locator("#puranas .catalog-purana-list li").count() == 20
-                assert page.locator("#smritis .catalog-smriti-list li").count() == 56
+                assert page.locator("#smritis .catalog-smriti-list li").count() == 57
                 hidden_sections = page.locator("#dharma, #advaita, #buddhism, #hindu-articles, #indology")
                 assert hidden_sections.count() == 5
                 assert hidden_sections.evaluate_all("nodes => nodes.every(node => node.hidden && getComputedStyle(node).display === 'none')")
                 assert page.locator(".vd-topic-directory .hp-panel:visible").count() == 4
-                assert page.locator(".hp-home a:visible").count() == 93
+                assert page.locator(".hp-home a:visible").count() == 94
                 assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                 assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
                 assert page.locator(f"#dharma a[href='{project_path('/articles/hinduism-on-women/')}']").count() == 1
