@@ -183,7 +183,52 @@
     return /^(?:[0-9०-९]+(?:[.,][0-9०-९]+){1,4}|ए\.?\s*[0-9०-९.,_-]+|शा\.?भा\.?\s*[0-9०-९.,_-]*|भाष्य(?:म्)?\s*[0-9०-९.,_-]*|टीका\s*[0-9०-९.,_-]*)$/u.test(text);
   }
 
-  function commentaryBlocks(text, sourceTitle, forceCommentary = false) {
+  function brahmaSutraRootLocator(lines) {
+    for (const line of Array.isArray(lines) ? lines : [lines]) {
+      const text = String(line || "").trim();
+      const marked = text.match(/(?:ब्रसू|ब्रह्मसूत्र)\s*[-–.]?\s*([०-९0-9]+)\s*[.,]\s*([०-९0-9]+)\s*[.,]\s*([०-९0-9]+)/u);
+      const leading = text.match(/^([०-९0-9]+)\s*[.,]\s*([०-९0-9]+)\s*[.,]\s*([०-९0-9]+)(?=\s|$)/u);
+      const match = marked || leading;
+      if (match) return match.slice(1, 4).map(asciiDigits).join(".");
+    }
+    return "";
+  }
+
+  function brahmaSutraLocatorIsInRange(locator, range) {
+    const locatorParts = String(locator || "").split(".").map(Number);
+    const rangeParts = String(range || "").split("-").map(part => asciiDigits(part).split(".").map(Number));
+    if (locatorParts.length !== 3 || rangeParts.length !== 2 || rangeParts.some(parts => parts.length !== 3)) return false;
+    return locatorParts[0] === rangeParts[0][0]
+      && locatorParts[1] === rangeParts[0][1]
+      && locatorParts[0] === rangeParts[1][0]
+      && locatorParts[1] === rangeParts[1][1]
+      && locatorParts[2] >= rangeParts[0][2]
+      && locatorParts[2] <= rangeParts[1][2];
+  }
+
+  function brahmaSutraBlockLocators(blocks) {
+    const roots = blocks.filter(block => block.type === "root");
+    const locators = roots.map(block => block.locator || brahmaSutraRootLocator(block.lines));
+    let previous = -1;
+    for (let next = 0; next < locators.length; next += 1) {
+      if (!locators[next]) continue;
+      if (previous >= 0) {
+        const before = locators[previous].split(".").map(Number);
+        const after = locators[next].split(".").map(Number);
+        if (before.length === 3 && after.length === 3
+          && before[0] === after[0] && before[1] === after[1]
+          && after[2] - before[2] === next - previous) {
+          for (let index = previous + 1; index < next; index += 1) {
+            locators[index] = `${before[0]}.${before[1]}.${before[2] + index - previous}`;
+          }
+        }
+      }
+      previous = next;
+    }
+    return locators;
+  }
+
+  function commentaryBlocks(text, sourceTitle, forceCommentary = false, brahmaSutraEdition = false) {
     const sourceText = String(text || "").replace(/\r/g, "");
     const openRootCount = (sourceText.match(/\[\[ROOT\]\]/g) || []).length;
     const closeRootCount = (sourceText.match(/\[\[\/ROOT\]\]/g) || []).length;
@@ -217,7 +262,11 @@
       const paragraphText = paragraph.join("\n");
       if (paragraph.length === 1 && explicitRootBodies.has(paragraph[0])) {
         const lines = explicitRootBodies.get(paragraph[0]).split("\n").map(line => line.trim()).filter(Boolean);
-        if (lines.length) blocks.push({ type: "root", lines });
+        if (lines.length) blocks.push({
+          type: "root",
+          lines,
+          locator: brahmaSutraEdition ? brahmaSutraRootLocator(lines) : ""
+        });
         return;
       }
       if (!commentary && isRootVerseParagraph(paragraphText)) {
@@ -247,7 +296,11 @@
         if (rootIndices.has(index)) {
           const root = [];
           while (index < paragraph.length && rootIndices.has(index)) root.push(paragraph[index++]);
-          blocks.push({ type: "root", lines: root });
+          blocks.push({
+            type: "root",
+            lines: root,
+            locator: brahmaSutraEdition ? brahmaSutraRootLocator(root) : ""
+          });
           continue;
         }
         const prose = [];
@@ -264,6 +317,20 @@
   function filterBrahmaSutraCommentaryRange(blocks, host, range) {
     const match = String(range || "").match(/^([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)$/u);
     if (!match || match[1] !== match[4] || match[2] !== match[5]) return [];
+    const rootLocators = brahmaSutraBlockLocators(blocks);
+    if (rootLocators.some(Boolean)) {
+      let include = false;
+      let rootIndex = 0;
+      const selected = [];
+      for (const block of blocks) {
+        if (block.type === "root") {
+          const locator = rootLocators[rootIndex++] || "";
+          include = brahmaSutraLocatorIsInRange(locator, range);
+          if (include) selected.push({ ...block, locator });
+        } else if (include) selected.push(block);
+      }
+      return selected;
+    }
     const pada = Number(match[2]);
     const unitId = host?.closest(".library-template-unit")?.id || "";
     let offset = 0;
@@ -341,11 +408,14 @@
     return blocks[index]?.type === "root" && blocks[index + 1]?.type === "prose";
   }
 
-  function displayRootText(lines) {
-    return normalizeDandaPairs(lines.join("\n"))
+  function displayRootText(lines, stripSutraLocator = false) {
+    const text = normalizeDandaPairs(lines.join("\n"))
       .replace(/\[\[\/?ROOT\]\]/gu, "")
       .replace(/\s*\(?\s*ब्रसू[-–.]\s*[०-९0-9][^)]*\)?\s*/u, " ")
       .trim();
+    return stripSutraLocator
+      ? text.replace(/^\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*/u, "").trim()
+      : text;
   }
 
   function renderCommentaryText(host, text, sourceLink) {
@@ -373,7 +443,7 @@
         document.head.append(style);
       }
     }
-    let blocks = commentaryBlocks(text, sourceTitle, true);
+    let blocks = commentaryBlocks(text, sourceTitle, true, isBrahmaSutraEdition);
     if (isBrahmaSutraEdition) {
       const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
       if (range) {
@@ -391,6 +461,7 @@
       if (block.type === "root") {
         const verse = document.createElement("div");
         verse.className = "library-commentary-verse";
+        if (block.locator) verse.dataset.sutraLocator = block.locator;
         if (isBrahmaSutraEdition) {
           verse.style.setProperty("margin", "0", "important");
           verse.style.setProperty("padding", "0 0 .35rem .9rem", "important");
@@ -399,7 +470,7 @@
           const root = document.createElement("p");
           root.className = "library-commentary-root-verse";
           root.lang = "sa-Deva";
-          root.textContent = displayRootText([line]);
+          root.textContent = displayRootText([line], isBrahmaSutraEdition);
           if (isBrahmaSutraEdition) root.style.setProperty("margin", "0", "important");
           verse.append(root);
         }
@@ -905,7 +976,9 @@
     const selectedPada = Number(match[2]);
     const firstSutra = Number(match[3]);
     const lastSutra = Number(match[6]);
-    const unit = activeUnit();
+    const unit = activeUnit()
+      || document.getElementById(`pada-${selectedPada}`)
+      || document.getElementById("chapter-text");
     if (!unit) return false;
     if (unit.querySelector(".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader")) return false;
     const rootSelector = ".library-commentary-verse, .library-sanskrit-plain-sutra, p.library-commentary-root-verse, p.library-sanskrit-plain-verse";
@@ -919,6 +992,7 @@
       return true;
     });
     if (!roots.length) return false;
+    const hasSutraLocators = roots.some(root => root.dataset?.sutraLocator);
 
     const padaUnit = unit.id.match(/^pada-(\d+)$/u)?.[1];
     let offset = 0;
@@ -934,7 +1008,9 @@
     const last = offset + lastSutra;
     const groupKept = new Map();
     roots.forEach((root, index) => {
-      const keep = index + 1 >= first && index + 1 <= last;
+      const keep = hasSutraLocators
+        ? brahmaSutraLocatorIsInRange(root.dataset?.sutraLocator || "", range)
+        : index + 1 >= first && index + 1 <= last;
       root.hidden = !keep;
       const group = root.closest(".library-sanskrit-content");
       if (group) groupKept.set(group, Boolean(groupKept.get(group) || keep));
@@ -965,6 +1041,9 @@
     for (const [group, keep] of groupKept) {
       group.hidden = !keep;
     }
+    document.querySelectorAll(".library-template-unit").forEach(candidate => {
+      candidate.hidden = candidate !== unit;
+    });
     unit.querySelectorAll(".library-unit-title").forEach(heading => { heading.hidden = true; });
     const selectedGroup = roots[first - 1]?.closest(".library-sanskrit-content");
     const selectedHeading = selectedGroup && Array.from(selectedGroup.children)
@@ -991,8 +1070,12 @@
     const requestedRange = new URLSearchParams(window.location.search).get("sutra-range") || "";
     if (document.body.dataset.workId === "brahma-sutras" && requestedRange) {
       if (filterPreRenderedBrahmaSutraRange(requestedRange)) return;
-      const validRange = /^([1-4]\.[1-4]\.\d+)-([1-4]\.[1-4]\.\d+)$/u.test(requestedRange);
-      const selectedUnit = validRange ? activeUnit() : null;
+      const rangeMatch = requestedRange.match(/^([1-4])\.([1-4])\.\d+-([1-4])\.([1-4])\.\d+$/u);
+      const validRange = Boolean(rangeMatch && rangeMatch[1] === rangeMatch[3] && rangeMatch[2] === rangeMatch[4]);
+      const selectedPada = rangeMatch ? Number(rangeMatch[2]) : 0;
+      const selectedUnit = validRange
+        ? activeUnit() || document.getElementById(`pada-${selectedPada}`) || document.getElementById("chapter-text")
+        : null;
       const selectedHost = selectedUnit?.querySelector(
         ".library-wikisource-local, .library-wikisource-api, .library-critical-edition-loader, .library-wikisource-loader"
       );

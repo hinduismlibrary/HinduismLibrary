@@ -2789,10 +2789,13 @@ def _brahma_sutra_root_pairs(chapter: int) -> str:
     if tagged_roots:
         roots = []
         current_pada = ""
-        for text, chapter_text, pada_text, _sutra in tagged_roots:
+        for text, chapter_text, pada_text, sutra_text in tagged_roots:
             if int(chapter_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))) != chapter:
                 continue
             pada_number = int(pada_text.translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+            sutra_number = re.match(r"[०-९0-9]+", sutra_text).group(0).translate(
+                str.maketrans("०१२३४५६७८९", "0123456789")
+            )
             if str(pada_number) != current_pada:
                 roots.append(
                     f'<h2 class="hp-section-title library-unit-title" lang="sa-Deva">पादः {_deva_number(pada_number)}</h2>'
@@ -2802,7 +2805,9 @@ def _brahma_sutra_root_pairs(chapter: int) -> str:
                 text.strip(),
                 class_name="library-sanskrit-text library-commentary-root-verse",
             )
-            roots.append(f'<div class="library-commentary-verse">{root}</div>')
+            roots.append(
+                f'<div class="library-commentary-verse" data-sutra-locator="{chapter}.{pada_number}.{sutra_number}">{root}</div>'
+            )
         return "".join(roots)
 
     # Compatibility with the earlier Wikisource snapshots, which carry the
@@ -2813,10 +2818,11 @@ def _brahma_sutra_root_pairs(chapter: int) -> str:
     )
     roots = []
     current_pada = ""
-    for text, chapter_text, pada_text, _sutra in root_pattern.findall(source_text):
+    for text, chapter_text, pada_text, sutra_text in root_pattern.findall(source_text):
         if int(chapter_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))) != chapter:
             continue
         pada_number = int(pada_text.translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+        sutra_number = sutra_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))
         if str(pada_number) != current_pada:
             roots.append(
                 f'<h2 class="hp-section-title library-unit-title" lang="sa-Deva">पादः {_deva_number(pada_number)}</h2>'
@@ -2826,7 +2832,9 @@ def _brahma_sutra_root_pairs(chapter: int) -> str:
             text.strip(),
             class_name="library-sanskrit-text library-commentary-root-verse",
         )
-        roots.append(f'<div class="library-commentary-verse">{root}</div>')
+        roots.append(
+            f'<div class="library-commentary-verse" data-sutra-locator="{chapter}.{pada_number}.{sutra_number}">{root}</div>'
+        )
     return "".join(roots)
 
 
@@ -3495,7 +3503,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-5"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-6"></script>
 </body>
 </html>
 '''
@@ -3527,7 +3535,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-5"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-6"></script>
 </body>
 </html>
 '''
