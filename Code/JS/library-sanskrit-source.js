@@ -398,6 +398,7 @@
     if (!match || match[1] !== match[4] || match[2] !== match[5]) return [];
     const chapter = Number(match[1]);
     const pada = Number(match[2]);
+    const isNimbarkaBrahmaSutraEdition = document.body?.dataset?.edition === "sanskrit-with-nimbarka-bhashya";
     const first = Number(match[3]);
     const last = Number(match[6]);
     if (first < 1 || last < first) return [];
@@ -470,9 +471,9 @@
         if (!source) continue;
         const commentary = source.blocks
           .filter(block => block.type === "prose")
-          .map(block => block.lines.join(" "))
+          .map(block => ({ ...block, lines: [block.lines.join(" ")] }))
           .filter(Boolean);
-        if (commentary.length) alignedBlocks.push({ type: "prose", lines: [commentary.join(" ")] });
+        if (commentary.length) alignedBlocks.push(...commentary);
       }
       return alignedBlocks;
     }
@@ -515,8 +516,11 @@
         const sameLineText = brahmaSutraExactSourceLocator(leading) === locator
           ? ""
           : leading.replace(/^\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*(?:॥|।)?\s*/u, "").trim();
-        if (sameLineText && isRootVerseParagraph(sameLineText)
-          && verseMarkerNumbers(sameLineText)?.at(-1) === sutra) {
+        const unnumberedNimbarkaRoot = isNimbarkaBrahmaSutraEdition
+          && sameLineText.length <= 180
+          && /[।॥]\s*$/u.test(sameLineText);
+        if (sameLineText && (unnumberedNimbarkaRoot || (isRootVerseParagraph(sameLineText)
+          && verseMarkerNumbers(sameLineText)?.at(-1) === sutra))) {
           rootText = sameLineText;
           rootLine = index;
           break;
@@ -534,21 +538,37 @@
           break;
         }
       }
-      const commentary = segment
-        .filter((_line, index) => segmentStart + index !== rootLine)
-        .map(line => line.trim())
-        .map(cleanBrahmaSutraAdhikaranaColophon)
-        .filter(line => line && !brahmaSutraRangeLocator(line) && !isBrahmaSutraAdhikaranaHeading(line));
+      const commentary = [];
+      let commentaryLayer = "";
+      let commentaryLines = [];
+      const flushCommentary = () => {
+        const lines = commentaryLines
+          .map(line => line.trim())
+          .map(cleanBrahmaSutraAdhikaranaColophon)
+          .filter(line => line && !brahmaSutraRangeLocator(line) && !isBrahmaSutraAdhikaranaHeading(line));
+        if (lines.length) commentary.push({ type: "prose", lines, ...(commentaryLayer ? { layer: commentaryLayer } : {}) });
+        commentaryLines = [];
+      };
+      segment.forEach((line, index) => {
+        if (segmentStart + index === rootLine) return;
+        if (line.trim() === "⟦वेदान्तकौस्तुभम्⟧") {
+          flushCommentary();
+          commentaryLayer = "kaustubha";
+          return;
+        }
+        commentaryLines.push(line);
+      });
+      flushCommentary();
       const canonicalRoot = canonicalByLocator.get(locator);
       if ((!rootText || rootLine < 0) && !canonicalRoot) {
         if (commentary.length) {
-          blocks.push({ type: "prose", lines: [commentary.join(" ")] });
+          blocks.push(...commentary);
           continue;
         }
         return [];
       }
       blocks.push(canonicalRoot || { type: "root", lines: [rootText], locator });
-      if (commentary.length) blocks.push({ type: "prose", lines: [commentary.join(" ")] });
+      if (commentary.length) blocks.push(...commentary);
     }
     return blocks;
   }
@@ -771,8 +791,8 @@
       const text = (block.lines || []).map(line => String(line || "").trim()).filter(Boolean).join(" ");
       if (!text) continue;
       const previous = compact[compact.length - 1];
-      if (previous?.type === "prose") previous.lines[0] += ` ${text}`;
-      else compact.push({ type: "prose", lines: [text] });
+      if (previous?.type === "prose" && previous.layer === block.layer) previous.lines[0] += ` ${text}`;
+      else compact.push({ type: "prose", lines: [text], ...(block.layer ? { layer: block.layer } : {}) });
     }
     return compact;
   }
@@ -825,6 +845,7 @@
     const nodes = [];
     const isBrahmaSutraEdition = document.body?.dataset?.workId === "brahma-sutras";
     const isRamanujaBrahmaSutraEdition = document.body?.dataset?.edition === "sanskrit-with-ramanuja-bhashya";
+    const isNimbarkaBrahmaSutraEdition = document.body?.dataset?.edition === "sanskrit-with-nimbarka-bhashya";
     const isTaggedBrahmaSutraEdition = [
       "sanskrit-with-vachaspati-misra-bhashya",
       "sanskrit-with-govindananda-bhashya"
@@ -858,7 +879,7 @@
     let blocks = commentaryBlocks(text, sourceTitle, true, isBrahmaSutraEdition);
     if (isBrahmaSutraEdition) {
       if (range) {
-        if (isRamanujaBrahmaSutraEdition) {
+        if (isRamanujaBrahmaSutraEdition || isNimbarkaBrahmaSutraEdition) {
           const sourceRangeBlocks = brahmaSutraSourceRangeBlocks(text, range, canonicalRootText);
           blocks = sourceRangeBlocks.length
             ? sourceRangeBlocks
@@ -904,9 +925,16 @@
         }
         const isBrahmaSutraChapterOne = document.body?.dataset?.workId === "brahma-sutras"
           && /\/sanskrit-with-shankara-bhashya\/chapters\/chapter-1\/?$/.test(window.location.pathname);
-        prose.textContent = isBrahmaSutraChapterOne
+        const proseText = isBrahmaSutraChapterOne
           ? normalizeDandaPairs(cleanBrahmaSutraCommentaryProse(block.lines))
           : normalizeDandaPairs(block.lines.join("\n"));
+        if (block.layer === "kaustubha") {
+          const layerLabel = document.createElement("strong");
+          layerLabel.className = "library-commentary-layer-label";
+          layerLabel.lang = "sa-Deva";
+          layerLabel.textContent = "वेदान्तकौस्तुभम् — ";
+          prose.append(layerLabel, document.createTextNode(proseText));
+        } else prose.textContent = proseText;
         wrapper.append(prose);
       }
     }
@@ -1240,6 +1268,8 @@
       const shankaraChapter = isShankaraGita && /^\d+$/.test(sectionKey) ? Number(sectionKey) : 0;
       const isRamanujaBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
         && document.body?.dataset?.edition === "sanskrit-with-ramanuja-bhashya";
+      const isNimbarkaBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
+        && document.body?.dataset?.edition === "sanskrit-with-nimbarka-bhashya";
       const isTaggedBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
         && ["sanskrit-with-vachaspati-misra-bhashya", "sanskrit-with-govindananda-bhashya"]
           .includes(document.body?.dataset?.edition || "");
@@ -1262,7 +1292,7 @@
           // Keep the single-Pāda root file fallback for existing local readers.
         }
       }
-      if ((isTaggedBrahmaSutra || isRamanujaBrahmaSutra) && range && rootSourceFile) {
+      if ((isTaggedBrahmaSutra || isRamanujaBrahmaSutra || isNimbarkaBrahmaSutra) && range && rootSourceFile) {
         const rootSourceUrl = new URL(rootSourceFile, LOCAL_SOURCE_BASE).href;
         try {
           if (!localSourceCache.has(rootSourceUrl)) {
