@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import gzip
 import json
 import re
 import sys
@@ -27,8 +28,21 @@ def main() -> int:
             errors.append(f"{work_id}: missing work page")
             continue
         work_html = work_page.read_text(encoding="utf-8")
-        if "Chapter-by-chapter Sanskrit reader" not in work_html:
-            errors.append(f"{work_id}: work page lacks chapter reader link")
+        if "library-paired-work-page" not in work_html:
+            errors.append(f"{work_id}: work page is not in the paired English | Sanskrit layout")
+        if 'class="library-bhashya-pair"' not in work_html:
+            errors.append(f"{work_id}: work page lacks the paired root English | Sanskrit row")
+        if f'{work_id}/sanskrit-text/' not in work_html:
+            errors.append(f"{work_id}: work page lacks the Sanskrit contents link")
+        contents_route = work_dir / "sanskrit-text" / "index.html"
+        if not contents_route.is_file():
+            errors.append(f"{work_id}: missing Sanskrit contents route")
+        else:
+            contents_html = contents_route.read_text(encoding="utf-8")
+            if "library-purana-sanskrit-contents" not in contents_html:
+                errors.append(f"{work_id}: Sanskrit route is not a Purāṇa contents page")
+            if "library-template-unit" in contents_html:
+                errors.append(f"{work_id}: Sanskrit contents page still embeds all chapters")
         for chapter in purana["chapters"]:
             total += 1
             route = work_dir / chapter["route"] / "index.html"
@@ -44,6 +58,15 @@ def main() -> int:
                     errors.append(f"{work_id} chapter {chapter['chapter']}: gap page does not disclose the gap")
                 continue
             if work_id == "brahma-purana":
+                sanskrit_chapter = work_dir / "sanskrit-text" / chapter["route"] / "index.html"
+                if not sanskrit_chapter.is_file():
+                    errors.append(f"{work_id} chapter {chapter['chapter']}: missing Sanskrit-only chapter route")
+                else:
+                    sanskrit_html = sanskrit_chapter.read_text(encoding="utf-8")
+                    if "library-purana-sanskrit-chapter-page" not in sanskrit_html:
+                        errors.append(f"{work_id} chapter {chapter['chapter']}: Sanskrit-only marker missing")
+                    if "library-brahma-iast" in sanskrit_html or "library-brahma-translation" in sanskrit_html:
+                        errors.append(f"{work_id} chapter {chapter['chapter']}: Sanskrit route includes translation/IAST")
                 continue
             if "लोड्यते…" in html or "अन्विष्यते…" in html:
                 errors.append(f"{work_id} chapter {chapter['chapter']}: still shows a loading placeholder")
@@ -58,11 +81,27 @@ def main() -> int:
             data_file = COMMENTARIES / work_id / f"{commentary_id}.json.gz"
             if not data_file.is_file():
                 continue
+            commentary_data = json.loads(gzip.decompress(data_file.read_bytes()).decode("utf-8"))
+            expected_chapters = len(commentary_data.get("chapters") or {})
             route = work_dir / f"sanskrit-with-{commentary_id}-bhashya" / "index.html"
             if not route.is_file():
-                errors.append(f"{work_id}/{commentary_id}: missing Sanskrit commentary route")
-            elif "अस्याध्यायस्य व्याख्यापाठः अस्मिन् उपलब्धस्रोतविन्यासे नास्ति" not in route.read_text(encoding="utf-8") and "library-purana-commentary-text" not in route.read_text(encoding="utf-8"):
-                errors.append(f"{work_id}/{commentary_id}: commentary route has no rendered commentary text")
+                errors.append(f"{work_id}/{commentary_id}: missing Sanskrit commentary contents route")
+                continue
+            route_html = route.read_text(encoding="utf-8")
+            if "library-purana-sanskrit-contents" not in route_html:
+                errors.append(f"{work_id}/{commentary_id}: Sanskrit commentary route is not contents-only")
+            actual_chapters = route_html.count('class="library-unit-link"')
+            if actual_chapters != expected_chapters:
+                errors.append(
+                    f"{work_id}/{commentary_id}: Sanskrit commentary contents cover "
+                    f"{actual_chapters} chapters; expected {expected_chapters}"
+                )
+            for chapter_file in (work_dir / f"sanskrit-with-{commentary_id}-bhashya").glob("chapter-*/index.html"):
+                chapter_html = chapter_file.read_text(encoding="utf-8")
+                if "library-sanskrit-bhashya-edition" not in chapter_html:
+                    errors.append(f"{work_id}/{commentary_id}: commentary chapter is missing bhāṣya page marker")
+                if "library-purana-commentary-text" not in chapter_html:
+                    errors.append(f"{work_id}/{commentary_id}: commentary chapter has no rendered bhāṣya text")
     if errors:
         print(f"Purāṇa chapter reader verification failed with {len(errors)} error(s):")
         for error in errors[:100]:

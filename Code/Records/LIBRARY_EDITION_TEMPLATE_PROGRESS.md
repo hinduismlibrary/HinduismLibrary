@@ -4,6 +4,8 @@
 
 All twenty Purāṇas now have source-backed full chapter indexes and static chapter readers. The index preserves divisions, native chapter labels, and explicit source gaps; Skanda's Ambikā range pages are split into chapter routes, and Bhaviṣya/Garuḍa retain all four/two-plus-one Parvan/Khaṇḍa recensions. Forty-two Sanskrit commentary witnesses were imported for Bhāgavata, Viṣṇu, Liṅga, and Skanda, and the Pramāṇa commentary inventory is displayed as un-digitised leads on work pages. Devībhāgavata's requested Nīlakaṇṭha *Tilaka* is recorded as a catalogued but not-yet-digitised witness. See `PURANA_SECTION_COMPLETION.md` for counts, gaps, and validation results.
 
+The Purāṇa catalog is now ordered as Sāttvika/Vaiṣṇava, Rājasic, Tāmasic and Śākta on the homepage. Purāṇa work pages use the paired `English | Sanskrit` vertical-bar format for root texts and school-grouped bhāṣyas. Sanskrit root and bhāṣya routes are contents-only, with one chapter per page; bhāṣya chapter pages render only that chapter's commentary, and Brahma Purāṇa has separate Sanskrit-only chapter routes.
+
 Scope: add a work page, English translation template, Devanāgarī-only Sanskrit reader, named commentary choices where a text witness was identified, and an expandable contents map for every text from Prasthānatrayī downward.
 
 ## Sanskrit reader update

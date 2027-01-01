@@ -151,6 +151,47 @@ def generate_bhagavatam_chapter_pages(site: Path) -> int:
             created += 1
     return created
 
+def prune_unreferenced_local_sources(site: Path) -> int:
+    """Remove copied Wikisource snapshots no generated page actually loads."""
+    source_dir = site / "assets/data/WikisourceSanskrit"
+    if not source_dir.is_dir():
+        return 0
+    referenced: set[str] = set()
+    pattern = re.compile(r'data-source-file="(WikisourceSanskrit/[^"]+)"')
+    for html in site.rglob("*.html"):
+        text = html.read_text(encoding="utf-8", errors="ignore")
+        referenced.update(pattern.findall(text))
+    removed = 0
+    for source in source_dir.iterdir():
+        if not source.is_file():
+            continue
+        relative = f"WikisourceSanskrit/{source.name}"
+        if relative not in referenced:
+            source.unlink()
+            removed += 1
+    manifest_path = site / "assets/data/wikisource-sanskrit-sources.json"
+    if manifest_path.is_file():
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        for route in (manifest.get("routes") or {}).values():
+            pages = route.get("pages") or {}
+            if pages:
+                route["pages"] = {
+                    key: record for key, record in pages.items()
+                    if not record.get("file")
+                    or (site / "assets/data" / str(record["file"])).is_file()
+                }
+            default = route.get("default")
+            if default and default.get("file") and not (
+                site / "assets/data" / str(default["file"])
+            ).is_file():
+                route.pop("default", None)
+        manifest_path.write_text(
+            json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+    return removed
+
+
 def main():
     if any((ROOT / name).exists() or (ROOT / name).is_symlink() for name in ("site", "tools")):
         raise RuntimeError("Build in a fresh checkout; existing site/tools will not be overwritten.")
@@ -166,12 +207,30 @@ def main():
                     continue
                 seen.add(file)
                 relative = file.relative_to(ROOT / source).as_posix()
+                data_relative = Path(relative)
                 if source == "Scriptures/Data" and (
-                    relative.startswith("PuranaCommentaries/")
-                    or relative == "purana-chapter-index.json"
+                    relative.startswith((
+                        "PuranaCommentaries/",
+                        "SmritiReadings/",
+                        "BrahmaSutraSources/",
+                        "SmritiSandarbha/",
+                        "GitaBhashyas/",
+                        "ParasharaMadhaviya/source/",
+                    ))
+                    or relative in {
+                        "purana-chapter-index.json",
+                        "purana-commentary-inventory.json",
+                        "brahma-purana-contents-en.json",
+                        "brahma-purana-extra-reader-data.json",
+                        "smriti-sandarbha-source.json",
+                    }
+                    or data_relative.match("*-source-additions.json")
+                    or data_relative.match("brahma-purana-chapter-*.json")
+                    or (data_relative.parent == Path(".") and data_relative.name == "wikisource-sanskrit-sources.json")
                 ):
-                    # Build-time-only witnesses: their contents are already
-                    # rendered into static chapter and commentary pages.
+                    # Build-time-only source witnesses: their contents are
+                    # already rendered into static reader pages, and no public
+                    # browser route fetches these raw data directories/files.
                     continue
                 if relative.endswith(".page.html"):
                     relative = relative[:-10] + "/index.html"
@@ -186,10 +245,12 @@ def main():
         copy2(ROOT / "Code/tools.gitignore", tools / ".gitignore")
         generated_chapters = generate_bhagavatam_chapter_pages(site)
         work_pages, edition_pages, template_units = generate_library_work_template_pages(site)
+        pruned_sources = prune_unreferenced_local_sources(site)
         print(
             f"Assembled {len(seen)} public files, generated {generated_chapters} Bhāgavatam chapter routes, "
             f"{work_pages} library work pages, {edition_pages} edition templates, "
-            f"and {template_units} linked unit templates across those editions."
+            f"and {template_units} linked unit templates across those editions"
+            + (f"; pruned {pruned_sources} unreferenced local source snapshots." if pruned_sources else ".")
         )
         site.rename(ROOT / "site")
         tools.rename(ROOT / "tools")

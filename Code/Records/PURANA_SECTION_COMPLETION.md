@@ -62,6 +62,13 @@ Data files are under `Scriptures/Data/PuranaCommentaries/<work>/<id>.json.gz`.
 | Skanda Ambikā-khaṇḍa 184 | The range title names chapters 181–184, but the pinned local file ends at 183.70; otherwise the range pages were split into 184 chapter routes (181–183 available). |
 | Matsya 277 | The pinned Wikisource page contains only an empty poem/template and a category link, with no chapter text. |
 
+## Purāṇa navigation and work-page improvements (2027-01-01)
+
+- The home-page Purāṇa list is grouped in the traditional order: **Sāttvika (Vaiṣṇava)** — Bhāgavata, Viṣṇu, Garuḍa, Padma, Nāradīya, Varāha; **Rājasic** — Brahma, Vāyu, Brahmāṇḍa, Brahmavaivarta, Mārkaṇḍeya, Bhaviṣya, Vāmana; **Tāmasic** — Matsya, Kūrma, Liṅga, Śiva, Skanda, Agni; and **Śākta** — Devībhāgavata.
+- Every Purāṇa work page now uses the Brahma Sūtra-style paired list: root `English | Sanskrit` and, where commentaries exist, bhāṣya rows paired `English | Sanskrit` with sakta-style grouping by school. Bhāgavata groups are Advaita, Viśiṣṭādvaita, Dvaita, Śuddhādvaita, Gauḍīya Vaiṣṇava, and Other; Viṣṇu uses Advaita/Smārta and Viśiṣṭādvaita; Liṅga and Skanda use Śaiva.
+- Sanskrit root and bhāṣya links now open **contents-only** pages. Clicking a chapter opens only that one chapter: root chapter pages show only the Sanskrit root, while bhāṣya chapter pages under `sanskrit-with-<id>-bhashya/chapter-<n>/` show only that chapter's bhāṣya. Brahma Purāṇa also has dedicated Sanskrit-only chapter routes under `brahma-purana/sanskrit-text/chapter-<n>/`, separate from its aligned English reader.
+- Build-time pruning removes Wikisource snapshots that no generated page loads and omits build-only source data from the public asset tree; the generated site is kept below the GitHub Pages 1 GB limit.
+
 ## Build-time and source tooling
 
 - `Code/Maintenance/build_purana_chapter_index.py` rebuilds `Scriptures/Data/purana-chapter-index.json`.

@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _BRAHMA_PURANA_TRANSLATED_CHAPTERS, _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_purana_chapter_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_local_bhashya_data, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _smriti_chapter_records, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _BRAHMA_PURANA_TRANSLATED_CHAPTERS, _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _PURANA_WORK_IDS, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_purana_chapter_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_local_bhashya_data, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _purana_commentary_chapter_records, _purana_chapter_records, _sanskrit_edition_title, _sanskrit_outline_label, _smriti_chapter_records, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -232,6 +232,77 @@ def verify_contents_and_reader_routes(
             target_page = Page(target.read_text(encoding="utf-8"))
             if fragment not in target_page.ids:
                 errors.append(f"{work_id}/{edition_id}: contents link target #{fragment} is missing from {href}")
+
+
+def verify_purana_sanskrit_contents(
+    work: dict,
+    edition: dict,
+    contents_page: Page,
+    base: str,
+    errors: list[str],
+) -> None:
+    work_id = work["id"]
+    edition_id = edition["id"]
+    is_commentary = edition["kind"] == "sanskrit-bhashya"
+    if is_commentary:
+        commentary_id = str((edition.get("commentary") or {}).get("id", ""))
+        chapters = list(_purana_commentary_chapter_records(work_id, commentary_id))
+        base_route = base + edition_id + "/"
+        expected_links = [
+            project_local_path(base_route + f"chapter-{chapter['chapter']}/")
+            for chapter in chapters
+        ]
+    else:
+        chapters = list(_purana_chapter_records(work_id))
+        if work_id == "brahma-purana":
+            expected_links = [
+                project_local_path(base + f"sanskrit-text/chapter-{chapter['chapter']}/")
+                for chapter in chapters
+            ]
+        else:
+            expected_links = [
+                project_local_path(base + f"chapter-{chapter['chapter']}/")
+                for chapter in chapters
+            ]
+    actual_links = [project_local_path(href) for href in contents_page.unit_links]
+    if actual_links != expected_links:
+        errors.append(
+            f"{work_id}/{edition_id}: Sanskrit contents links do not match the source chapters "
+            f"({len(actual_links)} vs {len(expected_links)})"
+        )
+    if contents_page.templates:
+        errors.append(f"{work_id}/{edition_id}: Sanskrit contents page must not include chapter text")
+    if contents_page.body_chapter_count != str(len(chapters)):
+        errors.append(
+            f"{work_id}/{edition_id}: Sanskrit contents chapter count {contents_page.body_chapter_count!r} "
+            f"differs from {len(chapters)}"
+        )
+    if not is_commentary and contents_page.templates:
+        errors.append(f"{work_id}/{edition_id}: Sanskrit contents must be contents-only")
+    if is_commentary and "library-sanskrit-bhashya-edition" not in contents_page.body_classes:
+        errors.append(f"{work_id}/{edition_id}: Sanskrit commentary contents lacks bhāṣya edition class")
+    if "sa-Deva" not in contents_page.languages:
+        errors.append(f"{work_id}/{edition_id}: Sanskrit contents lacks sa-Deva language marker")
+    labels = contents_page.unit_link_texts + contents_page.heading_texts + contents_page.h1_text
+    if any(re.search(r"[A-Za-z]", label) for label in labels):
+        errors.append(f"{work_id}/{edition_id}: Sanskrit contents labels contain Latin script")
+    for link, chapter in zip(actual_links, chapters):
+        relative = link.removeprefix(project_local_path(base))
+        target = SITE / "pages" / "library-work" / work_id / relative / "index.html"
+        if not target.is_file():
+            errors.append(f"{work_id}/{edition_id}: missing Sanskrit chapter route for chapter {chapter.get('chapter')}")
+            continue
+        target_html = target.read_text(encoding="utf-8")
+        if "library-purana" not in target_html:
+            errors.append(f"{work_id}/{edition_id}: chapter {chapter.get('chapter')} is not a Purāṇa reader page")
+        if is_commentary:
+            if "library-sanskrit-bhashya-edition" not in target_html:
+                errors.append(f"{work_id}/{edition_id}: commentary chapter {chapter.get('chapter')} is missing bhāṣya page marker")
+            if "library-purana-commentary-text" not in target_html:
+                errors.append(f"{work_id}/{edition_id}: commentary chapter {chapter.get('chapter')} has no bhāṣya text")
+        elif chapter.get("status") == "available":
+            if "library-purana-chapter-text" not in target_html and "library-brahma-verse" not in target_html:
+                errors.append(f"{work_id}/{edition_id}: root chapter {chapter.get('chapter')} has no Sanskrit text")
 
 
 def verify_gita_verse_inventory() -> list[str]:
@@ -961,7 +1032,12 @@ def _verify_brahma_chapter_reader(
             errors.append(f"Brahma Purāṇa {edition_id} index is missing")
             continue
         edition_html = edition_path.read_text(encoding="utf-8")
-        if route not in edition_html:
+        expected_route = (
+            f"/advaita/pages/library-work/brahma-purana/sanskrit-text/chapter-{chapter}/"
+            if edition_id == "sanskrit-text"
+            else route
+        )
+        if expected_route not in edition_html:
             errors.append(f"Brahma Purāṇa {edition_id} chapter {chapter} link does not open the aligned reader")
     if [verse["number"] for verse in source["verses"]] != expected_labels:
         errors.append(
@@ -984,6 +1060,23 @@ def verify_brahma_contents() -> list[str]:
             errors.append(f"Brahma Purāṇa {edition_id} contents are missing")
             continue
         html = edition_path.read_text(encoding="utf-8")
+        if edition_id == "sanskrit-text":
+            expected_sanskrit_hrefs = [
+                f"/advaita/pages/library-work/brahma-purana/sanskrit-text/chapter-{chapter}/"
+                for chapter in range(1, 247)
+            ]
+            hrefs = re.findall(
+                r'<a class="library-unit-link"[^>]*href="([^"]*brahma-purana/sanskrit-text/chapter-\d+/)"',
+                html,
+            )
+            if sorted(hrefs) != sorted(expected_sanskrit_hrefs):
+                errors.append("Brahma Purāṇa sanskrit-text reader links differ from the 246 Sanskrit chapters")
+            pending = html.count('class="library-unit-pending"')
+            if pending:
+                errors.append(f"Brahma Purāṇa sanskrit-text has {pending} pending entries; expected 0")
+            if len(hrefs) != 246:
+                errors.append("Brahma Purāṇa sanskrit-text contents do not list all 246 chapters")
+            continue
         hrefs = re.findall(
             r'<a class="library-unit-link"[^>]*href="([^"]*brahma-purana/chapter-\d+/)"', html
         )
@@ -2758,6 +2851,17 @@ def main() -> None:
                 continue
             page_html = page_file.read_text(encoding="utf-8")
             page = Page(page_html)
+            if work_id in _PURANA_WORK_IDS and kind == "sanskrit":
+                verify_purana_sanskrit_contents(
+                    work,
+                    {"id": edition_id, "kind": "sanskrit"},
+                    page,
+                    base,
+                    errors,
+                )
+                unit_count += len(page.unit_links)
+                edition_count += 1
+                continue
             smriti_reading_records = _smriti_chapter_records(work_id) if kind == "english" else []
             if smriti_reading_records:
                 expected_title = work["title"] + " — English translation"
@@ -2950,6 +3054,21 @@ def main() -> None:
                     errors.append(f"{work_id}: missing {route_id} commentary template")
                     continue
                 page = Page(page_file.read_text(encoding="utf-8"))
+                if work_id in _PURANA_WORK_IDS and route_id.startswith("sanskrit-"):
+                    verify_purana_sanskrit_contents(
+                        work,
+                        {
+                            "id": route_id,
+                            "kind": "sanskrit-bhashya",
+                            "commentary": commentary,
+                        },
+                        page,
+                        base,
+                        errors,
+                    )
+                    unit_count += len(page.unit_links)
+                    edition_count += 1
+                    continue
                 outline = _outline_for_edition(
                     work,
                     {"id": route_id, "kind": "sanskrit-bhashya" if route_id.startswith("sanskrit-") else "bhashya"},
