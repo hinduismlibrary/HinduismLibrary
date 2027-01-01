@@ -234,6 +234,12 @@
     return match ? `${match[1]}.${match[2]}.${match[3]}` : "";
   }
 
+  function brahmaSutraRangeLocator(line) {
+    const match = asciiDigits(String(line || "").trim())
+      .match(/^([1-4])\.([1-4])\.(\d+)(?=\s|[॥।]|$)/u);
+    return match ? `${match[1]}.${match[2]}.${match[3]}` : "";
+  }
+
   function brahmaSutraExactSourceLocator(line) {
     const match = asciiDigits(String(line || "").trim())
       .match(/^([1-4])\.([1-4])\.(\d+)$/u);
@@ -254,7 +260,7 @@
     return lines.slice(start, end > start ? end : lines.length).join("\n").trim();
   }
 
-  function brahmaSutraSourceRangeBlocks(text, range) {
+  function brahmaSutraSourceRangeBlocks(text, range, canonicalRootText = "") {
     const match = String(range || "").match(/^([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)$/u);
     if (!match || match[1] !== match[4] || match[2] !== match[5]) return [];
     const chapter = Number(match[1]);
@@ -263,12 +269,19 @@
     const last = Number(match[6]);
     if (first < 1 || last < first) return [];
     const lines = String(text || "").replace(/\r/g, "").split("\n");
-    const locatorOnLine = line => brahmaSutraLeadingSourceLocator(line);
+    const locatorOnLine = line => brahmaSutraRangeLocator(line);
     const findLocator = (locator, from, to = lines.length) => lines.findIndex((line, index) =>
       index >= from && index < to && locatorOnLine(line) === locator
     );
-    const start = findLocator(`${chapter}.${pada}.${first}`, 0);
-    if (start < 0) return [];
+    const canonicalRoots = canonicalRootText
+      ? rootOnlyBlocks(canonicalRootText, "", `${chapter}.${pada}.${first}`, `${chapter}.${pada}.${last}`)
+      : [];
+    const canonicalByLocator = new Map(canonicalRoots.map(root => [root.locator, root]));
+    let start = -1;
+    for (let sutra = first; sutra <= last && start < 0; sutra += 1) {
+      start = findLocator(`${chapter}.${pada}.${sutra}`, 0);
+    }
+    if (start < 0) return canonicalRoots;
     const nextLocator = last < 999 ? `${chapter}.${pada}.${last + 1}` : "";
     let end = nextLocator ? findLocator(nextLocator, start + 1) : -1;
     if (end < 0 && pada < 4) end = findLocator(`${chapter}.${pada + 1}.1`, start + 1);
@@ -278,7 +291,12 @@
     for (let sutra = first; sutra <= last; sutra += 1) {
       const locator = `${chapter}.${pada}.${sutra}`;
       const segmentStart = findLocator(locator, start, rangeEnd);
-      if (segmentStart < 0) return [];
+      if (segmentStart < 0) {
+        const canonicalRoot = canonicalByLocator.get(locator);
+        if (!canonicalRoot) return [];
+        blocks.push(canonicalRoot);
+        continue;
+      }
       const following = sutra < last ? `${chapter}.${pada}.${sutra + 1}` : nextLocator;
       let segmentEnd = rangeEnd;
       if (following) {
@@ -293,7 +311,7 @@
         const leading = lines[index].trim();
         const sameLineText = brahmaSutraExactSourceLocator(leading) === locator
           ? ""
-          : leading.replace(/^\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*/u, "").trim();
+          : leading.replace(/^\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*[.,]\s*[०-९0-9]+\s*(?:॥|।)?\s*/u, "").trim();
         if (sameLineText && isRootVerseParagraph(sameLineText)
           && verseMarkerNumbers(sameLineText)?.at(-1) === sutra) {
           rootText = sameLineText;
@@ -313,15 +331,90 @@
           break;
         }
       }
-      if (!rootText || rootLine < 0) return [];
+      if ((!rootText || rootLine < 0) && !canonicalByLocator.has(locator)) return [];
       const commentary = segment
         .filter((_line, index) => segmentStart + index !== rootLine)
         .map(line => line.trim())
-        .filter(line => line && !brahmaSutraExactSourceLocator(line));
-      blocks.push({ type: "root", lines: [rootText], locator });
+        .filter(line => line && !brahmaSutraRangeLocator(line));
+      const canonicalRoot = canonicalByLocator.get(locator);
+      blocks.push(canonicalRoot || { type: "root", lines: [rootText], locator });
       if (commentary.length) blocks.push({ type: "prose", lines: [commentary.join(" ")] });
     }
     return blocks;
+  }
+
+  function brahmaSutraTaggedRangeBlocks(text, range, canonicalRootText = "") {
+    const match = String(range || "").match(/^([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)$/u);
+    if (!match || match[1] !== match[4] || match[2] !== match[5]) return [];
+    const chapter = Number(match[1]);
+    const pada = Number(match[2]);
+    const first = Number(match[3]);
+    const last = Number(match[6]);
+    if (first < 1 || last < first) return [];
+    const lines = String(text || "").replace(/\r/g, "").split("\n");
+    const groups = [];
+    const markerLine = index => {
+      const line = asciiDigits(String(lines[index] || "").trim());
+      const found = line.match(/^(.*?)\s*(?:ब्रसू|ब्रह्मसूत्र)\s*[-–.]\s*([1-4])\.([1-4])\.(\d+[a-z]?)\s*$/u);
+      if (!found) return null;
+      return {
+        locator: `${found[2]}.${found[3]}.${found[4]}`,
+        rootText: found[1].trim()
+      };
+    };
+    for (let index = 0; index < lines.length; index += 1) {
+      const marker = markerLine(index);
+      if (!marker) continue;
+      const previous = groups[groups.length - 1];
+      const group = previous?.locator === marker.locator
+        ? previous
+        : { locator: marker.locator, firstLine: index, markerLines: [], rootLines: [] };
+      if (group !== previous) groups.push(group);
+      group.markerLines.push(index);
+      group.rootLines.push(marker.rootText);
+    }
+    const commentaryByLocator = new Map();
+    for (let index = 0; index < groups.length; index += 1) {
+      const group = groups[index];
+      const [groupChapter, groupPada, groupSutra] = group.locator.split(".").map(Number);
+      const next = groups[index + 1];
+      const end = next?.firstLine ?? lines.length;
+      const markerLines = new Set(group.markerLines);
+      const prose = lines.slice(group.firstLine + 1, end)
+        .map((line, offset) => ({ line: line.trim(), index: group.firstLine + 1 + offset }))
+        .filter(item => item.line && !markerLines.has(item.index))
+        .filter(item => !isSourceLocatorLine(item.line) && !/^[_—–-]{8,}$/u.test(item.line))
+        .map(item => item.line);
+      commentaryByLocator.set(group.locator, prose.join(" "));
+    }
+    const roots = canonicalRootText
+      ? rootOnlyBlocks(canonicalRootText, "", `${chapter}.${pada}.${first}`, `${chapter}.${pada}.${last}`)
+      : groups
+        .filter(group => {
+          const [groupChapter, groupPada, groupSutra] = group.locator.split(".").map(Number);
+          return groupChapter === chapter && groupPada === pada && groupSutra >= first && groupSutra <= last;
+        })
+        .map(group => ({ type: "root", locator: group.locator, lines: [group.rootLines.filter(Boolean).join(" ")] }));
+    const blocks = [];
+    for (const root of roots) {
+      const locator = root.locator || brahmaSutraRootLocator(root.lines);
+      if (!locator) continue;
+      blocks.push({ ...root, locator });
+      const commentary = commentaryByLocator.get(locator) || "";
+      if (commentary) blocks.push({ type: "prose", lines: [commentary] });
+    }
+    return blocks;
+  }
+
+  function hideBrahmaSutraUnitOutsideRange(host, range) {
+    const match = String(range || "").match(/^([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)$/u);
+    const unit = host?.closest?.(".library-template-unit");
+    const pada = String(unit?.id || "").match(/^pada-(\d+)$/u);
+    if (!match || !pada || Number(match[2]) === Number(pada[1])) return false;
+    unit.hidden = true;
+    host.replaceChildren?.();
+    host.dataset.loaded = "true";
+    return true;
   }
 
   function commentaryBlocks(text, sourceTitle, forceCommentary = false, brahmaSutraEdition = false) {
@@ -514,10 +607,18 @@
       : text;
   }
 
-  function renderCommentaryText(host, text, sourceLink) {
+  function renderCommentaryText(host, text, sourceLink, canonicalRootText = "") {
     const nodes = [];
     const isBrahmaSutraEdition = document.body?.dataset?.workId === "brahma-sutras";
     const isRamanujaBrahmaSutraEdition = document.body?.dataset?.edition === "sanskrit-with-ramanuja-bhashya";
+    const isTaggedBrahmaSutraEdition = [
+      "sanskrit-with-vachaspati-misra-bhashya",
+      "sanskrit-with-govindananda-bhashya"
+    ].includes(document.body?.dataset?.edition || "");
+    const range = isBrahmaSutraEdition
+      ? new URLSearchParams(window.location.search).get("sutra-range") || ""
+      : "";
+    if (range && hideBrahmaSutraUnitOutsideRange(host, range)) return true;
     if (sourceLink && !isGitaEdition(host) && !hidesSourceCredit(host)) {
       const attribution = document.createElement("p");
       attribution.className = "library-source-attribution";
@@ -542,14 +643,17 @@
     }
     let blocks = commentaryBlocks(text, sourceTitle, true, isBrahmaSutraEdition);
     if (isBrahmaSutraEdition) {
-      const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
       if (range) {
-        const sourceRangeBlocks = isRamanujaBrahmaSutraEdition
-          ? brahmaSutraSourceRangeBlocks(text, range)
-          : [];
-        blocks = sourceRangeBlocks.length
-          ? sourceRangeBlocks
-          : filterBrahmaSutraCommentaryRange(blocks, host, range);
+        if (isRamanujaBrahmaSutraEdition) {
+          const sourceRangeBlocks = brahmaSutraSourceRangeBlocks(text, range, canonicalRootText);
+          blocks = sourceRangeBlocks.length
+            ? sourceRangeBlocks
+            : filterBrahmaSutraCommentaryRange(blocks, host, range);
+        } else if (isTaggedBrahmaSutraEdition) {
+          blocks = brahmaSutraTaggedRangeBlocks(text, range, canonicalRootText);
+        } else {
+          blocks = filterBrahmaSutraCommentaryRange(blocks, host, range);
+        }
         if (!blocks.some(block => block.type === "root")) {
           showMessage(host, "एतस्य अधिकरणस्य पाठः उपलब्धो नास्ति।");
           host.dataset.loaded = "true";
@@ -598,10 +702,11 @@
     return true;
   }
 
-  function renderPlainText(host, text, sourceLink) {
+  function renderPlainText(host, text, sourceLink, canonicalRootText = "") {
     if (!text) throw new Error("Source page has no clean Devanāgarī text");
     if (host?.closest('body[data-root-only-text="true"]')) {
       const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
+      if (range && hideBrahmaSutraUnitOutsideRange(host, range)) return;
       const rangeMatch = range.match(/^([1-4]\.[1-4]\.\d+)-([1-4]\.[1-4]\.\d+)$/u);
       const roots = rootOnlyBlocks(
         text,
@@ -634,7 +739,7 @@
       return;
     }
     const commentaryEdition = isCommentarySource(host);
-    if (commentaryEdition && renderCommentaryText(host, text, sourceLink)) return;
+    if (commentaryEdition && renderCommentaryText(host, text, sourceLink, canonicalRootText)) return;
     const nodes = [];
     if (sourceLink && !isGitaEdition(host) && !hidesSourceCredit(host)) {
       const attribution = document.createElement("p");
@@ -915,6 +1020,9 @@
       const shankaraChapter = isShankaraGita && /^\d+$/.test(sectionKey) ? Number(sectionKey) : 0;
       const isRamanujaBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
         && document.body?.dataset?.edition === "sanskrit-with-ramanuja-bhashya";
+      const isTaggedBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
+        && ["sanskrit-with-vachaspati-misra-bhashya", "sanskrit-with-govindananda-bhashya"]
+          .includes(document.body?.dataset?.edition || "");
       const section = shankaraChapter
         ? extractGitaShankaraChapter(completeText, shankaraChapter)
         : isRamanujaBrahmaSutra && /^\d+$/.test(sectionKey)
@@ -922,12 +1030,41 @@
           : extractSourceSection(completeText, sectionKey);
       const text = extractVerseRange(section, host.dataset.sourceVerseStart, host.dataset.sourceVerseEnd);
       if (!text) throw new Error("Source page contains no Devanāgarī text");
+      let canonicalRootText = "";
+      const range = new URLSearchParams(window.location.search).get("sutra-range") || "";
+      let rootSourceFile = host.dataset.brahmaSutraRootSourceFile || "";
+      if (host.dataset.brahmaSutraRootSourceFiles) {
+        try {
+          const rangeStart = range.match(/^([1-4])\.([1-4])\./u);
+          const rootFiles = JSON.parse(host.dataset.brahmaSutraRootSourceFiles);
+          if (rangeStart) rootSourceFile = rootFiles[`${rangeStart[1]}.${rangeStart[2]}`] || rootSourceFile;
+        } catch (_error) {
+          // Keep the single-Pāda root file fallback for existing local readers.
+        }
+      }
+      if ((isTaggedBrahmaSutra || isRamanujaBrahmaSutra) && range && rootSourceFile) {
+        const rootSourceUrl = new URL(rootSourceFile, LOCAL_SOURCE_BASE).href;
+        try {
+          if (!localSourceCache.has(rootSourceUrl)) {
+            localSourceCache.set(rootSourceUrl, fetch(rootSourceUrl).then(async response => {
+              if (!response.ok) throw new Error(`HTTP ${response.status}`);
+              return cleanWikitext(await response.text());
+            }).catch(error => {
+              localSourceCache.delete(rootSourceUrl);
+              throw error;
+            }));
+          }
+          canonicalRootText = await localSourceCache.get(rootSourceUrl);
+        } catch (_error) {
+          canonicalRootText = "";
+        }
+      }
       const link = document.createElement("a");
       link.href = host.dataset.sourceUrl;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       link.textContent = "स्रोतः";
-      renderPlainText(host, text, link);
+      renderPlainText(host, text, link, canonicalRootText);
     } catch (error) {
       const title = host.dataset.sourceTitle || "";
       const url = host.dataset.sourceUrl || "";

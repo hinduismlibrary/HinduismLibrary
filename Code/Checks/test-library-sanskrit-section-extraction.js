@@ -6,7 +6,7 @@ const sourcePath = "Code/JS/library-sanskrit-source.js";
 const source = fs.readFileSync(sourcePath, "utf8");
 const instrumented = source.replace(
   /\}\)\(\);\s*$/,
-  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, extractBrahmaSutraSourceChapter, brahmaSutraSourceRangeBlocks, cleanWikitext, commentaryBlocks, hasAttachedCommentary, displayRootText, rootOnlyBlocks, renderCommentaryText, renderPlainText };\n})();"
+  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, extractBrahmaSutraSourceChapter, brahmaSutraSourceRangeBlocks, brahmaSutraTaggedRangeBlocks, hideBrahmaSutraUnitOutsideRange, cleanWikitext, commentaryBlocks, hasAttachedCommentary, displayRootText, rootOnlyBlocks, renderCommentaryText, renderPlainText };\n})();"
 );
 assert.notEqual(instrumented, source, "could not expose section extractor to the regression fixture");
 
@@ -38,6 +38,8 @@ const extractSourceSection = windowStub.__sanskritSourceTest.extractSourceSectio
 const extractGitaShankaraChapter = windowStub.__sanskritSourceTest.extractGitaShankaraChapter;
 const extractBrahmaSutraSourceChapter = windowStub.__sanskritSourceTest.extractBrahmaSutraSourceChapter;
 const brahmaSutraSourceRangeBlocks = windowStub.__sanskritSourceTest.brahmaSutraSourceRangeBlocks;
+const brahmaSutraTaggedRangeBlocks = windowStub.__sanskritSourceTest.brahmaSutraTaggedRangeBlocks;
+const hideBrahmaSutraUnitOutsideRange = windowStub.__sanskritSourceTest.hideBrahmaSutraUnitOutsideRange;
 const cleanWikitext = windowStub.__sanskritSourceTest.cleanWikitext;
 const commentaryBlocks = windowStub.__sanskritSourceTest.commentaryBlocks;
 const hasAttachedCommentary = windowStub.__sanskritSourceTest.hasAttachedCommentary;
@@ -80,6 +82,29 @@ assert.match(ramanujaSutra339[0].lines.join(" "), /आदरालोपः/u, "
 assert.ok(ramanujaSutra339.some(block => block.type === "prose" && /अथ स्यात्/u.test(block.lines.join(" "))), "the source's opening argument stays with sūtra 3.3.39");
 assert.ok(ramanujaSutra339.some(block => block.type === "prose" && /ब्रह्मगुणत्वेन/u.test(block.lines.join(" "))), "the source's following Śrībhāṣya stays with sūtra 3.3.39");
 assert.doesNotMatch(ramanujaSutra339.map(block => block.lines.join(" ")).join(" "), /कामादीतरत्र/u, "sūtra 3.3.38 is excluded from the selected page");
+const ramanujaVolumeOne = cleanWikitext(
+  fs.readFileSync("Scriptures/Data/WikisourceSanskrit/853b1c7d5157a1dd.txt", "utf8")
+);
+const ramanujaChapterCache = new Map([
+  [1, extractBrahmaSutraSourceChapter(ramanujaVolumeOne, 1)],
+  ...[2, 3, 4].map(chapter => [chapter, extractBrahmaSutraSourceChapter(ramanujaVolumeTwo, chapter)])
+]);
+const allRamanujaRanges = Object.values(
+  JSON.parse(fs.readFileSync("Scriptures/Data/brahma-sutra-adhikarana-ranges.json", "utf8")).ranges
+);
+for (const rangeRecord of allRamanujaRanges) {
+  const range = `${rangeRecord.start}-${rangeRecord.end}`;
+  const [chapter, pada] = rangeRecord.start.split(".").map(Number);
+  const canonicalRootText = fs.readFileSync(
+    `Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-${chapter}-pada-${pada}.txt`,
+    "utf8"
+  );
+  const blocks = brahmaSutraSourceRangeBlocks(ramanujaChapterCache.get(chapter), range, canonicalRootText);
+  const [firstSutra, lastSutra] = [rangeRecord.start, rangeRecord.end].map(locator => Number(locator.split(".")[2]));
+  const expectedLocators = Array.from({ length: lastSutra - firstSutra + 1 }, (_item, index) => `${chapter}.${pada}.${firstSutra + index}`);
+  const actualLocators = blocks.filter(block => block.type === "root").map(block => block.locator);
+  assert.equal(JSON.stringify(actualLocators), JSON.stringify(expectedLocators), `Rāmānuja contents range ${range} must contain only its exact sūtras`);
+}
 documentStub.body.dataset = { workId: "brahma-sutras", edition: "sanskrit-with-ramanuja-bhashya" };
 windowStub.location.search = "?sutra-range=3.3.39-3.3.39&adhikarana=25";
 const renderedRamanujaSutra339 = elementStub();
@@ -93,6 +118,96 @@ assert.equal(renderedRamanujaBlocks[1].className, "library-commentary-prose", "R
 assert.match(renderedRamanujaBlocks[1].textContent, /अथ स्यात्/u);
 assert.match(renderedRamanujaBlocks[1].textContent, /ब्रह्मगुणत्वेन/u);
 assert.equal(renderedRamanujaBlocks.filter(block => block.className === "library-commentary-verse").length, 1);
+documentStub.body.dataset = {};
+windowStub.location.search = "";
+const bhamatiFailingRanges = [
+  ["1.1.12-1.1.19", 8],
+  ["1.4.11-1.4.13", 3],
+  ["2.1.30-2.1.31", 2],
+  ["3.2.7-3.2.8", 2],
+  ["3.3.1-3.3.4", 4],
+  ["4.1.7-4.1.10", 4],
+  ["4.2.18-4.2.19", 2],
+  ["4.3.7-4.3.14", 8],
+  ["4.4.10-4.4.14", 5]
+];
+for (const [range, expectedRoots] of bhamatiFailingRanges) {
+  const [chapter, pada] = range.split("-")[0].split(".");
+  const bhamati = fs.readFileSync(
+    `Scriptures/Data/WikisourceSanskrit/Bhamati/chapter-${String(chapter).padStart(2, "0")}-pada-${String(pada).padStart(2, "0")}.txt`,
+    "utf8"
+  );
+  const rootText = fs.readFileSync(
+    `Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-${chapter}-pada-${pada}.txt`,
+    "utf8"
+  );
+  const blocks = brahmaSutraTaggedRangeBlocks(bhamati, range, rootText);
+  assert.equal(
+    blocks.filter(block => block.type === "root").length,
+    expectedRoots,
+    `Bhāmatī range ${range} must contain exactly its tagged root sūtras`
+  );
+  if (range === "1.1.12-1.1.19") {
+    const roots = blocks.filter(block => block.type === "root").flatMap(block => block.lines).join(" ");
+    assert.match(roots, /कामाच् च नानुमानापेक्षा/u, "missing Bhāmatī root text is restored from the canonical Sanskrit witness");
+    assert.match(roots, /अस्मिन्न् अस्य च तद्योगं शास्ति/u);
+  }
+}
+const ratnaprabha = fs.readFileSync("Scriptures/Data/GRETILSanskrit/Ratnaprabha/chapter-03-pada-02.txt", "utf8");
+const ratnaprabhaRootText = fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-2.txt", "utf8");
+const ratnaprabhaRange = brahmaSutraTaggedRangeBlocks(ratnaprabha, "3.2.7-3.2.8", ratnaprabhaRootText);
+assert.equal(ratnaprabhaRange.filter(block => block.type === "root").length, 2);
+assert.match(ratnaprabhaRange[0].lines.join(" "), /तदभावो नाडीषु/u);
+assert.ok(ratnaprabhaRange.some(block => block.type === "prose" && /तदेतत्स्वपन/u.test(block.lines.join(" "))));
+const allAdhikaranaRanges = Object.values(
+  JSON.parse(fs.readFileSync("Scriptures/Data/brahma-sutra-adhikarana-ranges.json", "utf8")).ranges
+);
+const taggedSourceCache = new Map();
+const canonicalRootCache = new Map();
+for (const rangeRecord of allAdhikaranaRanges) {
+  const range = `${rangeRecord.start}-${rangeRecord.end}`;
+  const [chapter, pada] = rangeRecord.start.split(".");
+  const sourceFile = edition => edition === "bhamati"
+    ? `Scriptures/Data/WikisourceSanskrit/Bhamati/chapter-${String(chapter).padStart(2, "0")}-pada-${String(pada).padStart(2, "0")}.txt`
+    : `Scriptures/Data/GRETILSanskrit/Ratnaprabha/chapter-${String(chapter).padStart(2, "0")}-pada-${String(pada).padStart(2, "0")}.txt`;
+  const rootFile = `Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-${chapter}-pada-${pada}.txt`;
+  if (!canonicalRootCache.has(rootFile)) canonicalRootCache.set(rootFile, fs.readFileSync(rootFile, "utf8"));
+  const [firstSutra, lastSutra] = [rangeRecord.start, rangeRecord.end].map(locator => Number(locator.split(".")[2]));
+  const expectedLocators = Array.from({ length: lastSutra - firstSutra + 1 }, (_item, index) => `${chapter}.${pada}.${firstSutra + index}`);
+  for (const edition of ["bhamati", "ratnaprabha"]) {
+    const path = sourceFile(edition);
+    if (!taggedSourceCache.has(path)) taggedSourceCache.set(path, fs.readFileSync(path, "utf8"));
+    const blocks = brahmaSutraTaggedRangeBlocks(taggedSourceCache.get(path), range, canonicalRootCache.get(rootFile));
+    const actualLocators = blocks.filter(block => block.type === "root").map(block => block.locator);
+    assert.equal(JSON.stringify(actualLocators), JSON.stringify(expectedLocators), `${edition} contents range ${range} must contain only its exact sūtras`);
+  }
+}
+const bhamatiRange = fs.readFileSync("Scriptures/Data/WikisourceSanskrit/Bhamati/chapter-03-pada-03.txt", "utf8");
+const bhamatiRootText = fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-3.txt", "utf8");
+documentStub.body.dataset = { workId: "brahma-sutras", edition: "sanskrit-with-vachaspati-misra-bhashya" };
+windowStub.location.search = "?sutra-range=3.3.1-3.3.4&adhikarana=1";
+const bhamatiHost = elementStub();
+const bhamatiUnit = { id: "pada-3", hidden: false };
+bhamatiHost.dataset.sourceTitle = "भामती/तृतीयः अध्यायः";
+bhamatiHost.closest = selector => selector === ".library-template-unit" ? bhamatiUnit : null;
+renderCommentaryText(bhamatiHost, bhamatiRange, null, bhamatiRootText);
+const renderedBhamatiBlocks = bhamatiHost.children[0].children;
+assert.equal(renderedBhamatiBlocks.filter(block => block.className === "library-commentary-verse").length, 4);
+assert.ok(renderedBhamatiBlocks.some(block => block.className === "library-commentary-prose" && /पूर्वेण संगतिमाह/u.test(block.textContent)));
+assert.equal(bhamatiUnit.hidden, false, "the selected Pāda stays visible");
+const otherPadaHost = elementStub();
+const otherPadaUnit = { id: "pada-2", hidden: false };
+otherPadaHost.closest = selector => selector === ".library-template-unit" ? otherPadaUnit : null;
+assert.equal(renderCommentaryText(otherPadaHost, bhamatiRange, null), true);
+assert.equal(otherPadaUnit.hidden, true, "unselected Pāda readers are hidden on an isolated adhikaraṇa page");
+documentStub.body.dataset = { workId: "brahma-sutras", rootOnlyText: "true" };
+const plainOtherPadaHost = elementStub();
+const plainOtherPadaUnit = { id: "pada-2", hidden: false };
+plainOtherPadaHost.closest = selector => selector === ".library-template-unit"
+  ? plainOtherPadaUnit
+  : selector === 'body[data-root-only-text="true"]' ? documentStub.body : null;
+renderPlainText(plainOtherPadaHost, "अथातो ब्रह्मजिज्ञासा ( ब्रसू-3.3.1 । )", null);
+assert.equal(plainOtherPadaUnit.hidden, true, "pure Sanskrit pages also hide the three unselected Pādas");
 documentStub.body.dataset = {};
 windowStub.location.search = "";
 const toDevanagariDigits = value => String(value).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
