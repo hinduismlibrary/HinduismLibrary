@@ -1460,3 +1460,41 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
     gap: .15rem !important;
   }
 }
+
+/* Brahma Sūtras work index: paired English/Sanskrit Bhāṣya entries with a vertical bar in place of bullets */
+html body#home-directory[data-work-id="brahma-sutras"] .library-bhashya-pair-list {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: grid !important;
+  gap: 1.15rem !important;
+}
+html body#home-directory[data-work-id="brahma-sutras"] .library-bhashya-pair-list > li.library-bhashya-pair {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0.05rem 0 0.05rem 0.85rem !important;
+  border: 0 !important;
+  border-left: 3px solid #7a8c8c !important;
+  min-height: 2.7em;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0.18rem !important;
+  background: none !important;
+}
+html body#home-directory[data-work-id="brahma-sutras"] .library-bhashya-pair-list > li.library-bhashya-pair::before,
+html body#home-directory[data-work-id="brahma-sutras"] .library-bhashya-pair-list > li.library-bhashya-pair::marker {
+  content: none !important;
+  display: none !important;
+}
+html body#home-directory[data-work-id="brahma-sutras"] .library-bhashya-pair-list > li.library-bhashya-pair > a {
+  display: block !important;
+  padding: 0 !important;
+  border: 0 !important;
+  margin: 0 !important;
+  line-height: 1.35 !important;
+}
+html body#home-directory[data-work-id="brahma-sutras"] .library-bhashya-pair-list > li.library-bhashya-pair > a.library-bhashya-pair-sanskrit {
+  font-size: 0.94em !important;
+  text-decoration: none !important;
+}

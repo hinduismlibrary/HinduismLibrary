@@ -6195,7 +6195,7 @@ def _gita_yamuna_contents_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition">
   <main class="site-main"><article class="hp-home">
@@ -6232,7 +6232,7 @@ def _gita_yamuna_reader_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-edition="{escape(edition['id'], quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -6280,7 +6280,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -6353,7 +6353,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -7160,7 +7160,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true">
   <main class="site-main"><article class="hp-home">
@@ -7200,7 +7200,7 @@ def _text_page(
   <title>{escape(reader_label)} — {escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="{body_classes} library-sanskrit-reader-full" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true"{root_only_attr}{brahma_sutra_reader_attr}>
   <main class="site-main"><article class="hp-home">
@@ -7229,7 +7229,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -7362,30 +7362,54 @@ def _work_page(site: Path, work: dict) -> str:
         )
 
     if work_id == "brahma-sutras":
+        sanskrit_by_commentary = {
+            str(option["commentary"]["id"]): option
+            for option in options
+            if option["kind"] == "sanskrit-bhashya"
+        }
+
+        def paired_link(option: dict) -> str:
+            english_option = option
+            sanskrit_option = sanskrit_by_commentary.get(str(option["commentary"]["id"]))
+            english_label = escape(title + " " + english_option["label"])
+            items = [
+                f'<a class="library-bhashya-pair-en" href="{escape(_url(work_id, english_option["id"]), quote=True)}">{english_label}</a>'
+            ]
+            if sanskrit_option is not None:
+                items.append(
+                    f'<a class="library-bhashya-pair-sanskrit" lang="sa-Deva" href="{escape(_url(work_id, sanskrit_option["id"]), quote=True)}">'
+                    f'{escape(_sanskrit_edition_title(work, sanskrit_option))}</a>'
+                )
+            return '<li class="library-bhashya-pair">' + "".join(items) + "</li>"
+
+        def paired_groups(groups: list[tuple[str, list[dict]]]) -> str:
+            return "".join(
+                '<section class="library-bhashya-group">'
+                f'<h3 class="hp-subsection-title">{escape(sect)}</h3>'
+                '<ul class="library-bhashya-pair-list">'
+                + "".join(paired_link(option) for option in group_options)
+                + "</ul></section>"
+                for sect, group_options in groups
+            )
+
         commentary_section = (
             '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
-            + grouped_links(
-                _brahma_sutra_sect_groups(options, "bhashya"),
-                lambda option: link(escape(title + " " + option["label"]), _url(work_id, option["id"])),
-            )
+            + paired_groups(_brahma_sutra_sect_groups(options, "bhashya"))
             + "</section>"
         )
         sanskrit_section = (
             '<section class="hp-panel"><h2 class="hp-section-title" lang="sa-Deva">संस्कृतपाठाः</h2>'
             '<section class="library-bhashya-group">'
             '<h3 class="hp-subsection-title" lang="sa-Deva">मूलसूत्राणि</h3>'
-            '<ul class="hp-link-list">'
+            '<ul class="library-bhashya-pair-list">'
             + "".join(
-                link(escape(_sanskrit_edition_title(work, option)), _url(work_id, option["id"]))
+                '<li class="library-bhashya-pair"><a class="library-bhashya-pair-en" '
+                f'href="{escape(_url(work_id, option["id"]), quote=True)}">'
+                f'{escape(_sanskrit_edition_title(work, option))}</a></li>'
                 for option in sanskrit_options
                 if option["kind"] == "sanskrit"
             )
-            + "</ul></section>"
-            + grouped_links(
-                _brahma_sutra_sect_groups(options, "sanskrit-bhashya"),
-                lambda option: link(escape(_sanskrit_edition_title(work, option)), _url(work_id, option["id"])),
-            )
-            + "</section>"
+            + "</ul></section></section>"
         )
     else:
         commentary_links = [
@@ -7424,7 +7448,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-6">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page">
   <main class="site-main"><article class="hp-home">
@@ -7434,7 +7458,7 @@ def _work_page(site: Path, work: dict) -> str:
       <p class="library-script-name"><span lang="sa-Deva">{deva}</span><span lang="sa-Latn">{iast}</span></p>
     </header>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
-      <section class="hp-panel"><h2 class="hp-section-title">English editions</h2><ul class="hp-link-list">{''.join(contents)}</ul></section>
+      <section class="hp-panel"><h2 class="hp-section-title">English editions</h2><ul class="library-bhashya-pair-list"><li class="library-bhashya-pair">{''.join(contents).replace('<li>', '').replace('</li>', '')}</li></ul></section>
       {commentary_section}
       {sanskrit_section}
       {existing_section}
