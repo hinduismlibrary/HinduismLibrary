@@ -1,0 +1,1428 @@
+{
+  "title": "Budha Smṛti, chapter 1",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 4 OCR excerpt (budha-ocr.txt). OCR witness, not a critical edition.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/budha-ocr.txt",
+    "sha256": "0eda93f290f49eb35d5df9dd1e0a2b0577b075fb60fcf19315cdd5f555ad3a64",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 4). Obvious running page headers, standalone page numbers, and OCR markup artifacts are omitted; all other OCR spellings, whitespace token boundaries, ZWNJs, hyphens, and parenthetical insertions are preserved without silent repair. The witness contains no legible verse numbers, so headings and prose are labeled with non-numeric labels (no N.M verse labels). English translations and per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked heavily in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanagari spelling is silently normalised or repaired. Only the listed punctuation characters and whitespace are used to separate tokens, and OCR-corrupt readings are marked in the gloss and listed in uncertainties. English translations are provisional close renderings based on this OCR witness.",
+  "verses": [
+    {
+      "number": "1.opening",
+      "translation": "Homage to Śrī Gaṇeśa. Now the Budha Smṛti [title OCR-corrupt].",
+      "words": [
+        {
+          "deva": "श्री",
+          "gloss": "Śrī"
+        },
+        {
+          "deva": "गणेशाय",
+          "gloss": "to Gaṇeśa"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        },
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "बुघस्प्रतिः",
+          "gloss": "Budha Smṛti (OCR spelling of बुधस्मृतिः; uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.heading-vyakyana",
+      "translation": "Now, therefore, we shall explain the Budha Dharmaśāstra, the description of the dharma of the four classes [heading OCR-corrupt].",
+      "words": [
+        {
+          "deva": "अथातो",
+          "gloss": "now, therefore"
+        },
+        {
+          "deva": "बध-धमंशासरं",
+          "gloss": "Budha-dharmaśāstra (OCR-corrupt compound; uncertain)"
+        },
+        {
+          "deva": "व्याख्यास्यामः-",
+          "gloss": "we shall explain (trailing hyphen in witness)"
+        },
+        {
+          "deva": "चातुवेण्यधमे",
+          "gloss": "in the dharma of the four classes (cāturvarṇya-dharma? OCR-corrupt)"
+        },
+        {
+          "deva": "वणनम्‌",
+          "gloss": "description / narration (for वर्णनम्; ZWNJ retained)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-01",
+      "translation": "That dharma which is the means of prosperity [OCR corrupt].",
+      "words": [
+        {
+          "deva": "श्र",
+          "gloss": "Śrī? (isolated OCR fragment; uncertain)"
+        },
+        {
+          "deva": "योऽभ्युदयसाधनो",
+          "gloss": "that which is the means of prosperity (yaḥ abhyudaya-sādhanaḥ)"
+        },
+        {
+          "deva": "धमेः",
+          "gloss": "of dharma (for धर्मः; OCR-corrupt)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-02",
+      "translation": "In the eighth year from conception a brāhmaṇa in spring should initiate himself.",
+      "words": [
+        {
+          "deva": "गर्भाष्टमे",
+          "gloss": "in the eighth [year] from conception"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "वसंत",
+          "gloss": "in spring (for वसन्ते; uncertain case)"
+        },
+        {
+          "deva": "आत्मा-",
+          "gloss": "himself (first part of printed split आत्मानम्; hyphen retained)"
+        },
+        {
+          "deva": "नमुपनयेत्‌",
+          "gloss": "should initiate (continuation of आत्मानमुपनयेत्)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-03",
+      "translation": "In the eleventh, a kṣatriya in summer.",
+      "words": [
+        {
+          "deva": "एकादशो",
+          "gloss": "in the eleventh [year] (for एकादशे; OCR form)"
+        },
+        {
+          "deva": "क्षत्रियो",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "भ्रीष्मे",
+          "gloss": "in summer (for ग्रीष्मे; OCR-corrupt)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-04",
+      "translation": "In the twelfth, a vaiśya in the rains.",
+      "words": [
+        {
+          "deva": "द्वादशे",
+          "gloss": "in the twelfth [year]"
+        },
+        {
+          "deva": "वेश्यो",
+          "gloss": "a vaiśya (for वैश्यः; OCR spelling)"
+        },
+        {
+          "deva": "वर्षासु",
+          "gloss": "in the rains"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-05",
+      "translation": "He should wear the girdle, hide, staff, and sacred thread.",
+      "words": [
+        {
+          "deva": "मेखराजिनदंडकमण्डलूपवीतानि",
+          "gloss": "girdle, hide, staff, and sacred thread (mekhalā-ajina-daṇḍa-maṇḍalūpavīta? uncertain compound)"
+        },
+        {
+          "deva": "धारयेत्‌",
+          "gloss": "should wear / bear"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-06",
+      "translation": "Having studied the Vedas, doing service to the guru, ... he should ... [OCR-corrupt].",
+      "words": [
+        {
+          "deva": "वेदानधीय",
+          "gloss": "having studied the Vedas (for वेदानधीत्य; OCR-corrupt)"
+        },
+        {
+          "deva": "गुरु",
+          "gloss": "teacher (guru)"
+        },
+        {
+          "deva": "शश्र",
+          "gloss": "service? (OCR fragment for शुश्रूषा? uncertain)"
+        },
+        {
+          "deva": "षां",
+          "gloss": "of [service] (continuation of शुश्रूषां? uncertain)"
+        },
+        {
+          "deva": "कुवन्‌",
+          "gloss": "doing (for कुर्वन्; OCR spelling)"
+        },
+        {
+          "deva": "दष्टा",
+          "gloss": "?? (unclear OCR form; perhaps दृष्ट्वा or दण्डम्; uncertain)"
+        },
+        {
+          "deva": "स्तु(त)नुयात्‌",
+          "gloss": "should ... (corrupt form; parenthetical (त) retained; uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-07",
+      "translation": "He should observe the Sāvitrī, the Veda vows, the Upaniṣads, the gift of a cow, and the trisuparṇika vows [OCR-corrupt compound].",
+      "words": [
+        {
+          "deva": "सावित्री",
+          "gloss": "the Sāvitrī [verse]"
+        },
+        {
+          "deva": "वेदत्रतिकोपनिषद्गो-",
+          "gloss": "Veda-vratas, Upaniṣads, and cow- (compound continued across line; uncertain)"
+        },
+        {
+          "deva": "द्‌ानत्रिसुपर्णिकव्रतानि",
+          "gloss": "gift / trisuparṇika vows (continuation of गोदान...; very corrupt)"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "he should observe / perform"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-08",
+      "translation": "Permitted by the guru, he should bathe/graduate.",
+      "words": [
+        {
+          "deva": "गुरुणानुज्ञातः",
+          "gloss": "permitted by the guru"
+        },
+        {
+          "deva": "स्नायात्‌",
+          "gloss": "he should bathe / graduate (snāyāt)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-09",
+      "translation": "He should marry a wife of the same class.",
+      "words": [
+        {
+          "deva": "सवणों",
+          "gloss": "a woman of the same class (savarṇām? OCR form; uncertain)"
+        },
+        {
+          "deva": "भार्यामुद्‌",
+          "gloss": "a wife (split form of भार्याम् उद्-; uncertain)"
+        },
+        {
+          "deva": "वहेत्‌!",
+          "gloss": "should marry (udvahet; exclamation mark retained)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-10",
+      "translation": "From the mother's side and the father's side, [a girl beyond] the fifth, seventh, or tenth [degree], born of another gotra.",
+      "words": [
+        {
+          "deva": "मातृतः",
+          "gloss": "from the mother's [side]"
+        },
+        {
+          "deva": "पिरतः",
+          "gloss": "from the father's [side] (for पितृतः; OCR spelling)"
+        },
+        {
+          "deva": "पच्चमी",
+          "gloss": "fifth (for पञ्चमीम्; OCR spelling)"
+        },
+        {
+          "deva": "सप्रमीं",
+          "gloss": "seventh (for सप्तमीम्; OCR spelling)"
+        },
+        {
+          "deva": "दशमीमन्य",
+          "gloss": "tenth, another (daśamīm anya-; split printed compound)"
+        },
+        {
+          "deva": "गोत्रजां",
+          "gloss": "born of [another] gotra (gotrajām)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-11",
+      "translation": "The Brāhma, Daiva, Prājāpatya, Gāndharva, Āsura, Paiśāca, and Rākṣasa [forms of marriage]—he should approach [a wife] in season.",
+      "words": [
+        {
+          "deva": "ब्राह्मदेवाषे",
+          "gloss": "the Brāhma and Daiva [forms of marriage] (OCR-corrupt for ब्राह्मदैव...; uncertain)"
+        },
+        {
+          "deva": "प्राजापलय-गन्धर्वाऽऽसुर",
+          "gloss": "Prājāpatya, Gāndharva, and Āsura (OCR-corrupt; hyphen and double avagraha retained)"
+        },
+        {
+          "deva": "पेशाचराक्षसाः",
+          "gloss": "the Paiśāca and Rākṣasa [forms] (for पैशाचराक्षसाः; OCR spelling)"
+        },
+        {
+          "deva": "रतावुपेयात्‌",
+          "gloss": "he should approach in season (for ऋतावुपेयात्; OCR spelling)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-12",
+      "translation": "On even nights he should beget a son.",
+      "words": [
+        {
+          "deva": "युग्मासु",
+          "gloss": "on even [nights] (yugmāsu)"
+        },
+        {
+          "deva": "पुत्रमुत्पादयेत्‌",
+          "gloss": "he should beget a son"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-13",
+      "translation": "Garbhādhāna, puṃsavana, sīmantonnayana, jātakarma, nāmakaraṇa, niṣkramaṇa, annaprāśana, cūḍākaraṇa, upanayana, up to agnyādhāna.",
+      "words": [
+        {
+          "deva": "गर्भाधानं",
+          "gloss": "garbhādhāna (conception rite)"
+        },
+        {
+          "deva": "पुसवनं",
+          "gloss": "puṃsavana (male-begetting rite; OCR spelling)"
+        },
+        {
+          "deva": "सीमन्तोन्नयन",
+          "gloss": "sīmantonnayana (parting of the hair)"
+        },
+        {
+          "deva": "जात",
+          "gloss": "jāta[karma] (birth rite; split/omitted ending)"
+        },
+        {
+          "deva": "कम",
+          "gloss": "karma (rite; OCR omission of r)"
+        },
+        {
+          "deva": "नामकरणं",
+          "gloss": "nāmakaraṇa (naming)"
+        },
+        {
+          "deva": "निष्करमणान्नग्राशन",
+          "gloss": "niṣkramaṇa and annaprāśana (OCR fused/corrupt)"
+        },
+        {
+          "deva": "चूडा",
+          "gloss": "cūḍā [karaṇa] (tonsure; first part of split compound)"
+        },
+        {
+          "deva": "करणोपनयनं",
+          "gloss": "tonsure and upanayana (continuation of चूडाकरण, with उपनयन; OCR fused)"
+        },
+        {
+          "deva": "यावदम्न्याधानं",
+          "gloss": "up to agnyādhāna (kindling of the sacred fire; OCR-corrupt for यावदग्न्याधानम्)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-14",
+      "translation": "In that [fire] he should perform the domestic rites for gods, fathers, and men: vows, sacrifices, and ritual acts.",
+      "words": [
+        {
+          "deva": "तस्मिन्‌",
+          "gloss": "in that [rite / fire]"
+        },
+        {
+          "deva": "गृह्याणि",
+          "gloss": "domestic (gṛhya) [rites]"
+        },
+        {
+          "deva": "देव-पितृ-",
+          "gloss": "for the gods and fathers (split compound; hyphen retained)"
+        },
+        {
+          "deva": "मनुष्य-",
+          "gloss": "for men (split compound; hyphen retained)"
+        },
+        {
+          "deva": "त्रत-यज्ञ-कर्माणि",
+          "gloss": "vow, sacrifice, and ritual acts (OCR for व्रत-यज्ञ-कर्माणि; hyphens retained)"
+        },
+        {
+          "deva": "ऊुर्यात्‌",
+          "gloss": "he should perform (for कुर्यात्; OCR corruption)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-15",
+      "translation": "He should honor guests.",
+      "words": [
+        {
+          "deva": "अतिथीन्‌",
+          "gloss": "guests"
+        },
+        {
+          "deva": "पूजयेत्‌",
+          "gloss": "he should honor"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-16",
+      "translation": "He should maintain servants, relatives, and dependents.",
+      "words": [
+        {
+          "deva": "भरूलयान्‌",
+          "gloss": "servants / dependents (for भृत्यान्? OCR-corrupt)"
+        },
+        {
+          "deva": "बन्धुन्‌",
+          "gloss": "relatives (for बन्धून्; OCR spelling)"
+        },
+        {
+          "deva": "पोष्य-",
+          "gloss": "those to be maintained (first part of पोष्यवर्गान्; hyphen retained)"
+        },
+        {
+          "deva": "वर्गा",
+          "gloss": "class / group (part of पोष्यवर्गान्; OCR split)"
+        },
+        {
+          "deva": "श्च",
+          "gloss": "and (continuation of वर्गांश्च)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-17",
+      "translation": "Having given [food] on the ground to dogs, crows, and the like, he should feed brāhmaṇas.",
+      "words": [
+        {
+          "deva": "श्ववायसादिभ्यो",
+          "gloss": "to dogs, crows, and others"
+        },
+        {
+          "deva": "भूमौ",
+          "gloss": "on the ground"
+        },
+        {
+          "deva": "दत्त्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "ब्राह्मणान्‌",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "भोजयेत्‌",
+          "gloss": "he should feed"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-18",
+      "translation": "He should perform the ancestral aṣṭakā and pārvaṇa śrāddhas, the Śrāvaṇī and Āgrahāyaṇī rites, and the Caitrī and Āśvayujī rites, and the pākayajñas.",
+      "words": [
+        {
+          "deva": "पित्रन्वष्टकापार्बणश्राद्ध",
+          "gloss": "ancestral aṣṭakā and pārvaṇa śrāddhas (OCR-corrupt fused form)"
+        },
+        {
+          "deva": "श्रावण्याग्रहायणी",
+          "gloss": "Śrāvaṇī and Āgrahāyaṇī [rites] (fused OCR form)"
+        },
+        {
+          "deva": "चंत्र्याश्वयुजी",
+          "gloss": "Caitrī and Āśvayujī [rites] (OCR-corrupt fused form)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पाक-",
+          "gloss": "pāka- (first part of पाकयज्ञ; hyphen retained)"
+        },
+        {
+          "deva": "यज्ञान्‌",
+          "gloss": "sacrifices (continuation of पाकयज्ञान्)"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-19",
+      "translation": "He should perform the havir-yajñas: [agnyādhāna?], agnihotra, the full-moon and new-moon sacrifices, the four-monthly sacrifices, the established animal sacrifice, and the Sautrāmaṇī.",
+      "words": [
+        {
+          "deva": "अम्रीनाधायाग्निदोत्र",
+          "gloss": "agnyādhāna and agnihotra? (OCR-corrupt fused form; uncertain)"
+        },
+        {
+          "deva": "कशं",
+          "gloss": "?? (unclear fragment; uncertain)"
+        },
+        {
+          "deva": "पौणंमासौ",
+          "gloss": "Paurṇamāsau (full/new-moon sacrifices; OCR spelling)"
+        },
+        {
+          "deva": "चातु-",
+          "gloss": "Cātur- (first part of चातुर्मास्यानि; hyphen retained)"
+        },
+        {
+          "deva": "मास्यानि",
+          "gloss": "māsyāni (continuation of चातुर्मास्यानि)"
+        },
+        {
+          "deva": "निरूढ",
+          "gloss": "nirūḍha [paśubandha] (established animal sacrifice; first part)"
+        },
+        {
+          "deva": "पडरनुबन्धसौत्रामणीति",
+          "gloss": "paśubandha and Sautrāmaṇī (OCR-corrupt fused form)"
+        },
+        {
+          "deva": "हवि्यज्ञान्‌",
+          "gloss": "havir-yajñas (OCR fused form)"
+        },
+        {
+          "deva": "कुर्यात",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-20",
+      "translation": "He should perform the Soma sacrifices: [agniṣṭoma, atyagniṣṭoma], Ukthya, Ṣoḍaśī, Vājapeya, Atirātra, and [aptoryāma?].",
+      "words": [
+        {
+          "deva": "अभिः",
+          "gloss": "Abhi- (fragment; uncertain)"
+        },
+        {
+          "deva": "ष्नोमोऽयभ्निष्रोमः",
+          "gloss": "agniṣṭoma and atyagniṣṭoma? (severely OCR-corrupt; uncertain)"
+        },
+        {
+          "deva": "उकथ्यषोडशीवाजपयोऽतिरात्री",
+          "gloss": "Ukthya, Ṣoḍaśī, Vājapeya, and Atirātra (OCR fused forms)"
+        },
+        {
+          "deva": "प्रो",
+          "gloss": "Pro- (fragment; uncertain)"
+        },
+        {
+          "deva": "(सो)",
+          "gloss": "parenthetical OCR insertion (सो); uncertain"
+        },
+        {
+          "deva": "यामः",
+          "gloss": "yāmaḥ (part of a Soma sacrifice name? uncertain)"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "सोमयागाननुतिष्ठेत्‌",
+          "gloss": "he should perform the Soma sacrifices"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-21",
+      "translation": "He should practice compassion toward all beings, forbearance, absence of envy, purity, ... [the rest severely OCR-corrupt].",
+      "words": [
+        {
+          "deva": "दया",
+          "gloss": "compassion"
+        },
+        {
+          "deva": "सवभूतेषु",
+          "gloss": "towards all beings (for सर्वभूतेषु; OCR spelling)"
+        },
+        {
+          "deva": "क्षान्तिरनसूयाशौ-",
+          "gloss": "forbearance, absence of envy, purity (kṣāntiḥ anasūyā śauca; OCR fused with trailing hyphen)"
+        },
+        {
+          "deva": "चमनायासेन",
+          "gloss": "and ... by ease? (śaucam anāyāsena? OCR-corrupt; uncertain)"
+        },
+        {
+          "deva": "मङ्करमपकापण्यमस्प्रहेति",
+          "gloss": "?? (severely OCR-corrupt list; uncertain)"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "he should practice / do"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-22",
+      "translation": "He should perform rites with lawfully acquired wealth.",
+      "words": [
+        {
+          "deva": "न्यायागतधनेन-",
+          "gloss": "with lawfully acquired wealth (trailing hyphen retained)"
+        },
+        {
+          "deva": "कर्माणि",
+          "gloss": "rites / actions"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-23",
+      "translation": "Teaching, officiating at sacrifices, receiving gifts, [buying and selling?], distribution, ...—these are livelihoods [severely OCR-corrupt].",
+      "words": [
+        {
+          "deva": "अध्यापनं",
+          "gloss": "teaching"
+        },
+        {
+          "deva": "याजनं",
+          "gloss": "officiating at sacrifices"
+        },
+        {
+          "deva": "प्रतिग्रहः",
+          "gloss": "receiving gifts"
+        },
+        {
+          "deva": "सव-कय-विक्रय",
+          "gloss": "buying and selling? (OCR-corrupt compound सर्व-क्रय-विक्रय? hyphens retained)"
+        },
+        {
+          "deva": "संविभाग",
+          "gloss": "distribution / sharing"
+        },
+        {
+          "deva": "प्रतिधिगमशिरोच्छ(च्ड)न्ना(न्न)मयाचि",
+          "gloss": "?? (severely OCR-corrupt fused term; parentheticals retained)"
+        },
+        {
+          "deva": "(त)",
+          "gloss": "parenthetical OCR insertion (त); uncertain"
+        },
+        {
+          "deva": "कपणेज्यादि",
+          "gloss": "?? (corrupt term, perhaps कपण/इज्या etc.; uncertain)"
+        },
+        {
+          "deva": "वृत्तयः",
+          "gloss": "livelihoods / modes of living"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-24",
+      "translation": "When that is impossible, by a kṣatriya livelihood.",
+      "words": [
+        {
+          "deva": "तदसंभवे",
+          "gloss": "when that is impossible"
+        },
+        {
+          "deva": "क्षत्रिय",
+          "gloss": "kṣatriya (genitive/attributive; uncertain)"
+        },
+        {
+          "deva": "वृत्त्या",
+          "gloss": "by the livelihood (vṛttyā)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-25",
+      "translation": "In time of distress he may accept [gifts] from the unrighteous(?).",
+      "words": [
+        {
+          "deva": "आपत्काले",
+          "gloss": "in time of distress"
+        },
+        {
+          "deva": "आ(अ)साधुभ्यः",
+          "gloss": "from the unrighteous? (आसाधुभ्यः / असाधुभ्यः; parenthetical (अ) retained; uncertain)"
+        },
+        {
+          "deva": "प्रतिगृह्णीयात्‌",
+          "gloss": "he may accept"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-26",
+      "translation": "He should not mix livelihoods.",
+      "words": [
+        {
+          "deva": "वृत्ति",
+          "gloss": "livelihood"
+        },
+        {
+          "deva": "संकरं",
+          "gloss": "mixture / confusion"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "he should make"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-27",
+      "translation": "Mixture of livelihoods ... protect ... [severely OCR-corrupt].",
+      "words": [
+        {
+          "deva": "कमवृत्ति",
+          "gloss": "mixture of livelihoods? (for कर्मवृत्ति? OCR spelling)"
+        },
+        {
+          "deva": "संकरो",
+          "gloss": "mixture"
+        },
+        {
+          "deva": "रक्ष",
+          "gloss": "protect? / ?? (unclear in this corrupt line)"
+        },
+        {
+          "deva": "त",
+          "gloss": "?? (isolated particle; uncertain)"
+        },
+        {
+          "deva": "कुट्शद्ध",
+          "gloss": "?? (severely corrupt; perhaps कुटुम्ब? uncertain)"
+        },
+        {
+          "deva": "यथम्‌",
+          "gloss": "?? (corrupt adverb; uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-28",
+      "translation": "Agriculture, cattle-rearing, trade, ... [corrupt]—occupations.",
+      "words": [
+        {
+          "deva": "कृषि",
+          "gloss": "agriculture"
+        },
+        {
+          "deva": "पाशुपाल्यं",
+          "gloss": "cattle-rearing"
+        },
+        {
+          "deva": "वाणिज्यं",
+          "gloss": "trade"
+        },
+        {
+          "deva": "वंश्य",
+          "gloss": "?? (unclear; perhaps वाणिज्य? or a livelihood term; uncertain)"
+        },
+        {
+          "deva": "कम",
+          "gloss": "karma / occupation (OCR spelling)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-29",
+      "translation": "The prescribed duty of a śūdra is service to the three classes beginning with brāhmaṇa; his devotion to the guru and salutation ... [corrupt].",
+      "words": [
+        {
+          "deva": "शूद्रस्य",
+          "gloss": "of a śūdra"
+        },
+        {
+          "deva": "विहितं",
+          "gloss": "prescribed"
+        },
+        {
+          "deva": "कमं",
+          "gloss": "duty / action (for कर्म; OCR spelling)"
+        },
+        {
+          "deva": "ब्राह्मणादीनां",
+          "gloss": "of the brāhmaṇa and the others"
+        },
+        {
+          "deva": "त्रयाणां",
+          "gloss": "of the three [classes]"
+        },
+        {
+          "deva": "भतू",
+          "gloss": "?? (unclear, perhaps भृत्य? or service; uncertain)"
+        },
+        {
+          "deva": "शश्र",
+          "gloss": "service? (fragment for शुश्रूषा; uncertain)"
+        },
+        {
+          "deva": "षानाभिचरस्तस्य",
+          "gloss": "service ... of him? (corrupt fused form; uncertain)"
+        },
+        {
+          "deva": "गुरुभक्तिः",
+          "gloss": "devotion to the guru"
+        },
+        {
+          "deva": "प्रणा(म)श्चेति",
+          "gloss": "and salutation (praṇāmaś ca iti; parenthetical (म) retained)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-30",
+      "translation": "The forest-dweller stage of ... [OCR-corrupt].",
+      "words": [
+        {
+          "deva": "छत",
+          "gloss": "?? (likely षष्ठ? or ...; uncertain)"
+        },
+        {
+          "deva": "कयस्य",
+          "gloss": "?? (corrupt; uncertain)"
+        },
+        {
+          "deva": "वानप्रस्थ्यं",
+          "gloss": "the forest-dweller stage (vānaprasthya)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-31",
+      "translation": "Of the detached, the wandering ascetic stage.",
+      "words": [
+        {
+          "deva": "विरक्तस्य",
+          "gloss": "of the detached [person]"
+        },
+        {
+          "deva": "पारिव्राज्यं",
+          "gloss": "the wandering ascetic stage (pārāvrājya / pārīvrājya; OCR spelling)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-32",
+      "translation": "Of the classes established in their own dharma, and of the āśramas, ... in forbidden service ... [severely OCR-corrupt].",
+      "words": [
+        {
+          "deva": "स्वधर्मािष्ठानवर्णाना",
+          "gloss": "of the classes established in their own dharma? (svadharmātiṣṭhāna-varṇānām; OCR-corrupt fused form)"
+        },
+        {
+          "deva": "माश्रमाणाच्च",
+          "gloss": "and of the āśramas (OCR split/corrupt for आश्रमाणां च)"
+        },
+        {
+          "deva": "दहिताकरणे",
+          "gloss": "?? (corrupt, perhaps अहितकरणे or ...; uncertain)"
+        },
+        {
+          "deva": "प्रतिषिद्धसेवने",
+          "gloss": "in service that is forbidden"
+        },
+        {
+          "deva": "यावत्तदकुवतो",
+          "gloss": "as long as / whoever does not do that? (yāvat tad-akurvataḥ; OCR-corrupt)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-33",
+      "translation": "The angry(?) ... who do not do that ... should be made/punished by the king.",
+      "words": [
+        {
+          "deva": "कपतः",
+          "gloss": "?? (perhaps कुपितः or पतितः; uncertain)"
+        },
+        {
+          "deva": "(यातः)",
+          "gloss": "parenthetical OCR reading (यातः); uncertain"
+        },
+        {
+          "deva": "विषहितमकरबतो",
+          "gloss": "?? (severely corrupt; uncertain)"
+        },
+        {
+          "deva": "राज्ञाक",
+          "gloss": "by the king (राज्ञा; OCR-corrupt)"
+        },
+        {
+          "deva": "(का)",
+          "gloss": "parenthetical OCR insertion (का); uncertain"
+        },
+        {
+          "deva": "रयितव्याः",
+          "gloss": "should be made / punished? (कारयितव्याः? OCR truncation; uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-34",
+      "translation": "He should clear [the realm] of thorns [i.e., criminals].",
+      "words": [
+        {
+          "deva": "कण्टकार",
+          "gloss": "thorns / criminals (kaṇṭakāra? for कण्टकान्; uncertain)"
+        },
+        {
+          "deva": "शोधयेत्‌!",
+          "gloss": "he should clear / remove (exclamation mark retained)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-35",
+      "translation": "He should decide legal cases involving many issues.",
+      "words": [
+        {
+          "deva": "व्यवहाराननेकार्थान्निणयेत्‌",
+          "gloss": "he should decide legal cases involving many issues (OCR fused form)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-36",
+      "translation": "He should establish ... [OCR-corrupt].",
+      "words": [
+        {
+          "deva": "बख्वतश्चेतान्‌",
+          "gloss": "?? (severely corrupt form; uncertain)"
+        },
+        {
+          "deva": "स्वधः",
+          "gloss": "?? (perhaps स्वतः? uncertain)"
+        },
+        {
+          "deva": "स्थापयेत्‌",
+          "gloss": "he should establish / place"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-37",
+      "translation": "Among them he should impose punishments/fines for another's property.",
+      "words": [
+        {
+          "deva": "तेषु",
+          "gloss": "among them / in those"
+        },
+        {
+          "deva": "परस्व",
+          "gloss": "another's property (parasva)"
+        },
+        {
+          "deva": "दंडान्‌",
+          "gloss": "punishments / fines (daṇḍān)"
+        },
+        {
+          "deva": "(दंडं)",
+          "gloss": "parenthetical OCR variant (दण्डं); uncertain"
+        },
+        {
+          "deva": "दापयेत्‌",
+          "gloss": "he should cause to be imposed / paid"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-38",
+      "translation": "Thus ... of the doer ... and of both, the accomplishment of dharma.",
+      "words": [
+        {
+          "deva": "तथा",
+          "gloss": "thus"
+        },
+        {
+          "deva": "कुवेतः",
+          "gloss": "of the doer? (kurvataḥ; OCR-corrupt)"
+        },
+        {
+          "deva": "कारि",
+          "gloss": "to be made / done? (kāri-; first part of कारयित्वा?)"
+        },
+        {
+          "deva": "(य)",
+          "gloss": "parenthetical OCR insertion (य); uncertain"
+        },
+        {
+          "deva": "तश्चोभयो",
+          "gloss": "and of both (taś cobhayoḥ; fused)"
+        },
+        {
+          "deva": "धमसिद्धिः",
+          "gloss": "accomplishment of dharma (for धर्मसिद्धिः; OCR spelling)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-39",
+      "translation": "His dharma ... trained ... appointed ... the circle-chief ... should place [corrupt].",
+      "words": [
+        {
+          "deva": "तस्यधर्मो",
+          "gloss": "his dharma (tasya dharmaḥ; fused)"
+        },
+        {
+          "deva": "विनीतोऽन्यसनी",
+          "gloss": "trained / disciplined ...? (vinīto 'nyasani? corrupt; uncertain)"
+        },
+        {
+          "deva": "निरू",
+          "gloss": "Nirū- (first part of निरूपित? split across lines)"
+        },
+        {
+          "deva": "पित",
+          "gloss": "pita (continuation of निरूपित; uncertain)"
+        },
+        {
+          "deva": "॒",
+          "gloss": "isolated Vedic accent mark (OCR artifact retained as token; uncertain)"
+        },
+        {
+          "deva": "मण्डखाध्यक्षः",
+          "gloss": "circle-chief / district head (for मण्डलाध्यक्षः; OCR-corrupt)"
+        },
+        {
+          "deva": "८",
+          "gloss": "digit 8 (function unclear in this line; retained as OCR token)"
+        },
+        {
+          "deva": "प्रक्षिपेत्‌",
+          "gloss": "he should throw / place in"
+        },
+        {
+          "deva": "संधिविग्रहासनयानसंश्रयद्र",
+          "gloss": "treaty, war, sitting, marching, alliance, and ... (saṃdhi-vigraha-āsana-yāna-saṃśraya-dvaidha? split/corrupt)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-40",
+      "translation": "Treaty, war, sitting, marching, alliance, and [double policy?]—he should effect [them] with ability according to circumstance [corrupt].",
+      "words": [
+        {
+          "deva": "धं",
+          "gloss": "dvaidham? (continuation of ...द्रधं; OCR split; uncertain)"
+        },
+        {
+          "deva": "भावात्‌",
+          "gloss": "from intent / nature? (bhāvāt; uncertain syntax)"
+        },
+        {
+          "deva": "सामथ्य",
+          "gloss": "ability / capacity (sāmarthya; OCR spelling)"
+        },
+        {
+          "deva": "कारयेत्‌",
+          "gloss": "he should cause / effect"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-41",
+      "translation": "When he does not wish [peace?], besieging [the enemy] ... he should seize [him] in the enemy's fort.",
+      "words": [
+        {
+          "deva": "अनिच्छति",
+          "gloss": "when he does not wish (an-icchati; uncertain syntax)"
+        },
+        {
+          "deva": "पटायानमुपरुद्ध",
+          "gloss": "besieging the ...? (paṭāyānam uparuddhya? severely corrupt; uncertain)"
+        },
+        {
+          "deva": "य",
+          "gloss": "?? (isolated OCR token; uncertain)"
+        },
+        {
+          "deva": "पर",
+          "gloss": "enemy / other (para)"
+        },
+        {
+          "deva": "दुर्गे",
+          "gloss": "in a fort"
+        },
+        {
+          "deva": "गृह्णीयात्‌",
+          "gloss": "he should seize / take"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-42",
+      "translation": "By mantras and herbs ... he should seize the kingdom ... [corrupt].",
+      "words": [
+        {
+          "deva": "मन्त्रौषधि",
+          "gloss": "mantras and herbs (mantra-auṣadhi; uncertain compound)"
+        },
+        {
+          "deva": "भयोगेण",
+          "gloss": "by employment / use? (for योगेन or भयोगेन; uncertain)"
+        },
+        {
+          "deva": "निस्सगं",
+          "gloss": "detached / without attachment? (nirāsaṅgaṃ? OCR form)"
+        },
+        {
+          "deva": "राज्यं",
+          "gloss": "kingdom"
+        },
+        {
+          "deva": "राष्",
+          "gloss": "?? (isolated OCR fragment, probably part of राज्यम् or राज्ये; uncertain)"
+        },
+        {
+          "deva": "गृह्णीयात्‌",
+          "gloss": "he should take / seize"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-43",
+      "translation": "Having taken [the kingdom], [he should maintain] worship of the gods and brāhmaṇas.",
+      "words": [
+        {
+          "deva": "गृहीत्वा",
+          "gloss": "having taken / retained"
+        },
+        {
+          "deva": "देवन्राह्मणपूजनम्‌",
+          "gloss": "worship of gods and brāhmaṇas (for देवब्राह्मणपूजनम्; OCR-corrupt)"
+        }
+      ]
+    },
+    {
+      "number": "1.prose-44",
+      "translation": "Thus doing, the seen and unseen ... karma ... [severely OCR-corrupt].",
+      "words": [
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "कुवन्‌",
+          "gloss": "doing (for कुर्वन्; OCR spelling)"
+        },
+        {
+          "deva": "दृष्टमदृष्टं",
+          "gloss": "the seen and unseen (dṛṣṭam adṛṣṭam; fused)"
+        },
+        {
+          "deva": "फं",
+          "gloss": "?? (isolated OCR fragment from parenthetical (फं); uncertain)"
+        },
+        {
+          "deva": "ठकमेतेति",
+          "gloss": "?? (severely OCR-corrupt, perhaps ... कर्मेति; uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.colophon",
+      "translation": "Thus the Budha Smṛti proclaimed by Śrī Budha is completed [OCR spelling retained].",
+      "words": [
+        {
+          "deva": "हति",
+          "gloss": "thus (for इति; OCR corruption)"
+        },
+        {
+          "deva": "श्री",
+          "gloss": "Śrī"
+        },
+        {
+          "deva": "बुधप्रोक्ता",
+          "gloss": "proclaimed by Budha"
+        },
+        {
+          "deva": "बुधस्मृतिः",
+          "gloss": "the Budha Smṛti"
+        },
+        {
+          "deva": "समाप्रा",
+          "gloss": "completed (for समाप्ता; OCR corruption)"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "1.opening",
+      "reading": "बुघस्प्रतिः",
+      "note": "The title token is OCR-corrupt for बुधस्मृतिः; spacing between श्री, गणेशाय, and नमः is as in the witness."
+    },
+    {
+      "unit": "1.heading-vyakyana",
+      "reading": "बध-धमंशासरं व्याख्यास्यामः- चातुवेण्यधमे वणनम्",
+      "note": "The opening heading is heavily OCR-corrupt; बध- and चातुवेण्यधमे are unclear, and the trailing hyphen and ZWNJ are retained."
+    },
+    {
+      "unit": "1.prose-01",
+      "reading": "श्र योऽभ्युदयसाधनो धमेः",
+      "note": "श्र is an isolated OCR fragment (probably Śrī), and धमेः is corrupt for धर्मः; the syntax is uncertain."
+    },
+    {
+      "unit": "1.prose-02",
+      "reading": "गर्भाष्टमे ब्राह्मणो वसंत आत्मा- नमुपनयेत्",
+      "note": "आत्मा- is split across a line break; वसंत lacks the expected locative ending and is provisionally taken as 'in spring'."
+    },
+    {
+      "unit": "1.prose-03",
+      "reading": "एकादशो क्षत्रियो भ्रीष्मे",
+      "note": "एकादशो and भ्रीष्मे are corrupt for एकादशे and ग्रीष्मे."
+    },
+    {
+      "unit": "1.prose-04",
+      "reading": "द्वादशे वेश्यो वर्षासु",
+      "note": "वेश्यो is OCR for वैश्यः; the year number is elided from the preceding unit."
+    },
+    {
+      "unit": "1.prose-05",
+      "reading": "मेखराजिनदंडकमण्डलूपवीतानि",
+      "note": "The long compound is corrupt and its exact segmentation is uncertain; धारयेत् has a trailing ZWNJ."
+    },
+    {
+      "unit": "1.prose-06",
+      "reading": "वेदानधीय गुरु शश्र षां कुवन् दष्टा स्तु(त)नुयात्",
+      "note": "This unit is severely OCR-corrupt: शश्र षां, दष्टा, and स्तु(त)नुयात् are unclear; कुवन् is for कुर्वन् and the parenthetical (त) is retained."
+    },
+    {
+      "unit": "1.prose-07",
+      "reading": "वेदत्रतिकोपनिषद्गो- द्ानत्रिसुपर्णिकव्रतानि",
+      "note": "The compound is split across lines and severely corrupt; the parenthetical correction and ZWNJ in द्ान... are retained."
+    },
+    {
+      "unit": "1.prose-08",
+      "reading": "गुरुणानुज्ञातः स्नायात्",
+      "note": "Both tokens carry ZWNJ marks in the witness; the reading is otherwise intelligible."
+    },
+    {
+      "unit": "1.prose-09",
+      "reading": "सवणों भार्यामुद् वहेत्!",
+      "note": "सवणों is corrupt for a form of सवर्णा; भार्यामुद् is a printed split, and the exclamation mark on वहेत्! is retained."
+    },
+    {
+      "unit": "1.prose-10",
+      "reading": "पिरतः पच्चमी सप्रमीं दशमीमन्य गोत्रजां",
+      "note": "पिरतः, पच्चमी, and सप्रमीं are OCR spellings for पितृतः, पञ्चमीम्, and सप्तमीम्; दशमीमन्य is a fused printed form."
+    },
+    {
+      "unit": "1.prose-11",
+      "reading": "ब्राह्मदेवाषे प्राजापलय-गन्धर्वाऽऽसुर पेशाचराक्षसाः रतावुपेयात्",
+      "note": "The list of marriage forms is OCR-corrupt (ब्राह्मदेवाषे, प्राजापलय-, पेशाच..., रतावुपेयात्); hyphens and double avagraha are retained."
+    },
+    {
+      "unit": "1.prose-12",
+      "reading": "युग्मासु पुत्रमुत्पादयेत्",
+      "note": "युग्मासु is intelligible but the precise ritual reference is supplied only provisionally; the token carries a ZWNJ."
+    },
+    {
+      "unit": "1.prose-13",
+      "reading": "पुसवनं जात कम निष्करमणान्नग्राशन चूडा करणोपनयनं यावदम्न्याधानं",
+      "note": "Several saṃskāra names are fused or misspelled; जात and कम are split/truncated for जातकर्म, and यावदम्न्याधानं is corrupt for यावदग्न्याधानम्."
+    },
+    {
+      "unit": "1.prose-14",
+      "reading": "देव-पितृ- मनुष्य- त्रत-यज्ञ-कर्माणि ऊुर्यात्",
+      "note": "The hyphens mark printed splits; त्रत- is probable OCR for व्रत-, and ऊुर्यात् for कुर्यात्."
+    },
+    {
+      "unit": "1.prose-15",
+      "reading": "अतिथीन् पूजयेत्",
+      "note": "Tokens carry ZWNJ marks; the opening quotation mark before पूजयेत् in the OCR is treated as a markup artifact and omitted."
+    },
+    {
+      "unit": "1.prose-16",
+      "reading": "भरूलयान् बन्धुन् पोष्य- वर्गा श्च",
+      "note": "भरूलयान् is corrupt (probably भृत्यान्), बन्धुन् lacks its final vowel, and पोष्यवर्गांश्च is split across tokens."
+    },
+    {
+      "unit": "1.prose-17",
+      "reading": "श्ववायसादिभ्यो ... ब्राह्मणान् भोजयेत्",
+      "note": "The tokens are largely intelligible but several trailing ZWNJs are retained."
+    },
+    {
+      "unit": "1.prose-18",
+      "reading": "पित्रन्वष्टकापार्बणश्राद्ध श्रावण्याग्रहायणी चंत्र्याश्वयुजी ... पाक- यज्ञान्",
+      "note": "The festival/śrāddha names are heavily fused and misspelled; पाक- and यज्ञान् are split across a line break."
+    },
+    {
+      "unit": "1.prose-19",
+      "reading": "अम्रीनाधायाग्निदोत्र कशं पौणंमासौ चातु- मास्यानि निरूढ पडरनुबन्धसौत्रामणीति हवि्यज्ञान्",
+      "note": "This list of havir-yajñas is severely OCR-corrupt: अम्रीनाधायाग्निदोत्र, कशं, and पडरनुबन्धसौत्रामणीति are unclear; चातु- is split across the omitted running header."
+    },
+    {
+      "unit": "1.prose-20",
+      "reading": "अभिः ष्नोमोऽयभ्निष्रोमः ... प्रो (सो) यामः ... सोमयागाननुतिष्ठेत्",
+      "note": "The Soma-sacrifice names are severely corrupt; the parenthetical (सो) is retained as a token, and several forms are only provisionally identified."
+    },
+    {
+      "unit": "1.prose-21",
+      "reading": "क्षान्तिरनसूयाशौ- चमनायासेन मङ्करमपकापण्यमस्प्रहेति",
+      "note": "The virtue list is corrupt and fused; the trailing hyphen on क्षान्तिरनसूयाशौ- is retained, and the exact sense of the last compound is uncertain."
+    },
+    {
+      "unit": "1.prose-22",
+      "reading": "न्यायागतधनेन- कर्माणि",
+      "note": "The hyphen on न्यायागतधनेन- is a printed/OCR artifact retained as part of the token."
+    },
+    {
+      "unit": "1.prose-23",
+      "reading": "सव-कय-विक्रय ... प्रतिधिगमशिरोच्छ(च्ड)न्ना(न्न)मयाचि (त) कपणेज्यादि",
+      "note": "The livelihood list is severely OCR-corrupt; the hyphens and parenthetical insertions (च्ड), (न्न), and (त) are retained."
+    },
+    {
+      "unit": "1.prose-24",
+      "reading": "तदसंभवे क्षत्रिय वृत्त्या",
+      "note": "क्षत्रिय is syntactically ambiguous (attributive or genitive); gloss is provisional."
+    },
+    {
+      "unit": "1.prose-25",
+      "reading": "आपत्काले आ(अ)साधुभ्यः प्रतिगृह्णीयात्",
+      "note": "आ(अ)साधुभ्यः is a parenthetical OCR variant; whether the sense is 'from the unrighteous' or another reading is uncertain."
+    },
+    {
+      "unit": "1.prose-26",
+      "reading": "वृत्ति संकरं न कुर्यात्",
+      "note": "The tokens carry no major corruption, but the technical term वृत्तिसंकर is split across spaces as printed."
+    },
+    {
+      "unit": "1.prose-27",
+      "reading": "कमवृत्ति संकरो रक्ष त कुट्शद्ध यथम्",
+      "note": "This line is severely OCR-corrupt; रक्ष, त, कुट्शद्ध, and यथम् cannot be resolved confidently."
+    },
+    {
+      "unit": "1.prose-28",
+      "reading": "कृषि पाशुपाल्यं वाणिज्यं वंश्य कम",
+      "note": "वंश्य is unclear and कम is an OCR spelling for कर्म; the exact list of occupations is uncertain."
+    },
+    {
+      "unit": "1.prose-29",
+      "reading": "भतू शश्र षानाभिचरस्तस्य ... प्रणा(म)श्चेति",
+      "note": "The clause on the śūdra's service is corrupt; भतू, शश्र, and षानाभिचरस्तस्य are unclear, and the parenthetical (म) is retained."
+    },
+    {
+      "unit": "1.prose-30",
+      "reading": "छत कयस्य वानप्रस्थ्यं",
+      "note": "छत and कयस्य are severely corrupt; वानप्रस्थ्यं is provisionally understood as the forest-dweller stage."
+    },
+    {
+      "unit": "1.prose-31",
+      "reading": "विरक्तस्य पारिव्राज्यं",
+      "note": "The spelling पारिव्राज्यं is retained (for a form of पारिव्राज्य/पारायण?); the sense is provisionally the wandering ascetic stage."
+    },
+    {
+      "unit": "1.prose-32",
+      "reading": "स्वधर्मािष्ठानवर्णाना माश्रमाणाच्च दहिताकरणे ... यावत्तदकुवतो",
+      "note": "The unit is heavily fused and corrupt; स्वधर्मािष्ठानवर्णाना, माश्रमाणाच्च, दहिताकरणे, and यावत्तदकुवतो are unclear."
+    },
+    {
+      "unit": "1.prose-33",
+      "reading": "कपतः (यातः) विषहितमकरबतो राज्ञाक (का) रयितव्याः",
+      "note": "Severely corrupt; the parenthetical (यातः) and (का) are retained, विषहितमकरबतो is unclear, and रयितव्याः is likely truncated."
+    },
+    {
+      "unit": "1.prose-34",
+      "reading": "कण्टकार शोधयेत्!",
+      "note": "कण्टकार is corrupt (probably कण्टकान्); the exclamation mark and ZWNJ on शोधयेत् are retained."
+    },
+    {
+      "unit": "1.prose-35",
+      "reading": "व्यवहाराननेकार्थान्निणयेत्",
+      "note": "The fused form is intelligible only provisionally; the ZWNJ is retained."
+    },
+    {
+      "unit": "1.prose-36",
+      "reading": "बख्वतश्चेतान् स्वधः स्थापयेत्",
+      "note": "बख्वतश्चेतान् and स्वधः are severely corrupt and unresolved."
+    },
+    {
+      "unit": "1.prose-37",
+      "reading": "दंडान् (दंडं) दापयेत्",
+      "note": "The parenthetical (दण्डं) is retained as an OCR insertion; the relation between the two forms is uncertain."
+    },
+    {
+      "unit": "1.prose-38",
+      "reading": "कुवेतः कारि (य) तश्चोभयो धमसिद्धिः",
+      "note": "कारि and (य) are split corruptions; कुवेतः is unclear for a form of कुर्वत्, and धमसिद्धिः is for धर्मसिद्धिः."
+    },
+    {
+      "unit": "1.prose-39",
+      "reading": "विनीतोऽन्यसनी निरू पित ... मण्डखाध्यक्षः ८ प्रक्षिपेत्",
+      "note": "The line is heavily corrupt; निरू and पित are split, an isolated Vedic accent ॒ and a digit ८ occur, and मण्डखाध्यक्षः is corrupt. A stray closing parenthesis after प्रक्षिपेत् is treated as a markup artifact."
+    },
+    {
+      "unit": "1.prose-40",
+      "reading": "संधिविग्रहासनयानसंश्रयद्र धं भावात् सामथ्य कारयेत्",
+      "note": "The compound of state policies is split and corrupt (द्र धं), भावात् is syntactically unclear, and सामथ्य is for सामर्थ्य."
+    },
+    {
+      "unit": "1.prose-41",
+      "reading": "अनिच्छति पटायानमुपरुद्ध य पर दुर्गे गृह्णीयात्",
+      "note": "पटायानमुपरुद्ध and the isolated य are severely corrupt; only the general sense of besieging a fort is provisionally given."
+    },
+    {
+      "unit": "1.prose-42",
+      "reading": "मन्त्रौषधि भयोगेण निस्सगं राज्यं ( राष् गृह्णीयात्",
+      "note": "भयोगेण, निस्सगं, and the fragment राष् are corrupt; standalone parentheses in the OCR are treated as markup artifacts."
+    },
+    {
+      "unit": "1.prose-43",
+      "reading": "देवन्राह्मणपूजनम्",
+      "note": "देवन्राह्मण... is corrupt for देवब्राह्मण...; the ZWNJ is retained."
+    },
+    {
+      "unit": "1.prose-44",
+      "reading": "दृष्टमदृष्टं ( फं ) ठकमेतेति",
+      "note": "The closing formula is severely corrupt; फं is retained from the spaced parenthetical insert and ठकमेतेति is unresolved."
+    },
+    {
+      "unit": "1.colophon",
+      "reading": "हति श्री बुधप्रोक्ता बुधस्मृतिः समाप्रा",
+      "note": "हति is OCR for इति and समाप्रा for समाप्ता; both are retained exactly."
+    }
+  ]
+}
