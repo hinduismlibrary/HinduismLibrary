@@ -1,0 +1,47 @@
+# Brahma Sūtra Sanskrit source audit
+
+**Updated:** 2027-01-01
+**Scope:** the 15 commentary entries in `library-work-template-catalog.json`
+**Result:** an online Sanskrit witness was located for all 15 entries. No entry was removed. **Zero of the 15 has been independently verified complete, line by line.**
+
+That last sentence describes the amount of independent proofreading in this
+audit; it does not mean that no complete source exists. Śaṅkara and Rāmānuja
+already have full-work source mappings in this repository. A full four-adhyāya
+Madhva Sanskrit transcription has now also been located online, though it is
+not cleared for copying into this repository.
+
+“Source found” means a Sanskrit scan, OCR, or e-text was located. It does not mean the text is proofread, every passage is present, or that its edition is cleared for redistribution. The separate `source-manifest.json` lists the bundled Internet Archive files and their recorded hashes.
+
+| Commentary | Source located | Repository state | Coverage and limits |
+| --- | --- | --- | --- |
+| Śaṅkara — Brahmasūtrabhāṣya | [GRETIL TEI source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmasUtra-comm.xml); also the two combined Internet Archive editions in the manifest | Four Adhyāya source files mapped under `Scriptures/Data/GRETILSanskrit/` and rendered in Devanāgarī | Full four-chapter mapping; GRETIL source is normalized from IAST and not independently proofread here. |
+| Rāmānuja — Śrībhāṣya | Sanskrit Wikisource: [volume 1, revision 402845](https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A5%E0%A4%AE%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83&oldid=402845) and [volume 2, revision 402846](https://sa.wikisource.org/w/index.php?title=%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D/%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%80%E0%A4%AF%E0%A4%83_%E0%A4%AD%E0%A4%BE%E0%A4%97%E0%A4%83&oldid=402846); an additional [two-part Internet Archive Sanskrit edition titled “with 10 Commentaries”](https://archive.org/details/SriBhashyaOfRamanujaWith10CommentariesIPt.V.Ananthacharya) and [part II](https://archive.org/details/SriBhashyaOfRamanujaWith10Commentaries2Pt.V.Ananthacharya) | The two Wikisource volumes are pinned in `prasthanatrayi-verified-source-additions.json` and local `WikisourceSanskrit/` files. The two IA DjVuTXT OCR files are now in this folder and recorded in `source-manifest.json` | The pinned Wikisource sources map Adhyāya 1 in volume 1 and Adhyāyas 2–4 in volume 2, with source colophons at 1.4 and 4.4. The IA OCR parts are unproofread; their exact Adhyāya/pāda coverage and the identities/extent of all ten commentaries have not been independently established. Wikisource text is CC BY-SA 4.0; the IA item records declare CC0. |
+| Bhāskara — Brahmasūtrabhāṣya | [1915 Chowkhamba edition](https://archive.org/details/BrahmaSutraBhashyaOfBhaskarNos.70185209Year1915ChowkhambaSanskritSeries) | IA OCR bundled in `bhaskara-brahma-sutra-bhashya-1915-ia-ocr.txt` | Devanāgarī OCR, unproofread; source item has no separate license field. |
+| Nimbārka — Vedāntapārijātasaurabha | [GGM/Pramāṇa e-text](https://grantha.jiva.org/index.php?e_no=837&show=entry) and [1911 IA edition](https://archive.org/details/BrahmaMimamsaBhashyaChowkhmbaSanskritSeries1911NimbarkAcharya) | Sixteen Pāda files in `Scriptures/Data/Pramana/Nimbarka/`; IA OCR also bundled | Full four-Adhyāya mapping; source text and edition have not been independently line-checked. |
+| Vallabha — Aṇubhāṣya | [1897 Bibliotheca Indica edition](https://archive.org/details/zwaf_anubhashya-of-vallabhacharya-hemachandravidyaratna-1897-bibliotheca-indica-the-a) | IA OCR bundled in `vallabha-anubhashya-1897-ia-ocr.txt` | Devanāgarī OCR, unproofread. |
+| Madhva — Brahmasūtrabhāṣya | [full four-adhyāya Sanskrit source tree in `vishvAsa/mAdhvam`](https://github.com/vishvAsa/mAdhvam/tree/a0b75c8288360b705a88409c155b0bfb12c22a35/tattvam/madhvaH/bhAShyam/sarva-prastutiH); [three-volume Sanskrit scan/OCR set](https://archive.org/details/Brahmasutra-Madhva-Bhasya-3-Vols); [1922 volume IV scan/OCR](https://archive.org/details/in.ernet.dli.2015.284170); [DvaitaVedanta first-adhyāya source pages](https://dvaitavedanta.in/category-details/587/562/satara/1-brah/garana) | The IA three-volume OCR and the additional 1922 vol. IV OCR are bundled, but they are not yet mapped into the reader. The external GitHub source tree has four chapter directories, all sixteen pādas, and 223 adhikaraṇa files; its final 4.4 page carries the bhāṣya colophon | A full external Sanskrit bhāṣya transcription is located. Its index attributes the base source to SanskritDocuments.org, whose stated terms do not allow copying/reposting for site promotion or commercial use without permission; the GitHub repository has no license file. The archived OCR is noisy and its precise coverage is not yet matched against the complete tree. The 1922 DLI volume is a separate witness, not evidence that the bundled three-volume set is complete. |
+| Baladeva Vidyābhūṣaṇa — Govindabhāṣya | [IA Devanāgarī scan](https://archive.org/details/GovindaBhasyaByBaladevavidyabhusana); a second [Hindi–Sanskrit OCR item](https://archive.org/details/GovindaBhasya.KrsnadasBaba) | Not bundled | The older scan’s OCR contains no Devanāgarī and is unusable. The second item has noisy Devanāgarī OCR and no reuse license; its front matter identifies a Vikrama Saṃvat 2011 edition (about 1954). A source exists, but a clean reusable transcription has not been established. |
+| Śrīkaṇṭha — Śaiva/Śrīkaṇṭhī Bhāṣya | [Śrīkaṇṭhī edition with Appayya Dīkṣita’s Dīpikā](https://archive.org/details/adft-brahma-sutra-shri-kanthi-bhashya-with-appaya-diksh) | Combined IA OCR bundled | Devanāgarī OCR, unproofread; the same volume supplies Appayya’s Dīpikā. |
+| Śrīpati — Śrīkara Bhāṣya | [1936 edition, volume II](https://archive.org/details/the-srikara-bhashya) | Source PDF scan bundled | The PDF is a scan because the archive OCR contained no Devanāgarī. It still needs a usable transcription/OCR pass. |
+| Vijñānabhikṣu — Vijñānāmṛtabhāṣya | [1979 IA edition](https://archive.org/details/vijnanamrtabhasya_1979); also a full 16-Pāda e-text in [`vishvAsa/AgamaH`](https://github.com/vishvAsa/AgamaH/tree/413e0490c0457c63f1393fe3d09290c21c956ca1/AryaH/hinduism/branches/sAnkhyam/vijnAna-bhixuH_brahma-sUtra-bhAShyam/sarva-prastutiH) | Not bundled | Full Devanāgarī OCR/e-text located, but the identified edition is 1979 and the GitHub repository has no clear redistribution license. Do not copy either source into this public repo without a reuse basis. |
+| Vācaspati Miśra — Bhāmatī | Sanskrit Wikisource chapter revisions 329555, 329556, 329557, and 329559; see `bhamati-wikisource-source-additions.json` | Sixteen Pāda files in `WikisourceSanskrit/Bhamati/`; combined IA OCR also bundled | Four chapter sources are mapped. The source manifest reports 550 locator occurrences and 548 distinct locators, not a verified canonical 555-sūtra sequence. |
+| Govindānanda — Ratnaprabhā | [GRETIL TEI source](https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bAdarAyaNa-brahmaSutra-subcomm.xml) | Sixteen Pāda files in `Scriptures/Data/GRETILSanskrit/Ratnaprabha/` | GRETIL records 555 root-sūtra locators; the e-text is unproofread and does not identify its underlying printed edition. |
+| Ānandagiri — Nyāya-nirṇaya | [1904 combined IA edition](https://archive.org/details/CNeU_brahma-sutra-shankar-bhashya-with-rtnaprabha-bhamati-and-nyaya-nirnaya-commentar) | Combined IA OCR bundled | Devanāgarī OCR, unproofread. |
+| Amalānanda — Kalpataru | [1917 combined IA edition](https://archive.org/details/KRI156BrahmaSutraShankarBhashyaWithBhamatiKalpataruAndParimala1917NirnayaSagarPress) | Combined IA OCR bundled | Devanāgarī OCR, unproofread. |
+| Appayya Dīkṣita — Parimala; Dīpikā | [1917 Parimala edition](https://archive.org/details/KRI156BrahmaSutraShankarBhashyaWithBhamatiKalpataruAndParimala1917NirnayaSagarPress); [Śrīkaṇṭhī edition with Dīpikā](https://archive.org/details/adft-brahma-sutra-shri-kanthi-bhashya-with-appaya-diksh) | Both combined IA OCR sources bundled | Appayya’s Parimala is a subcommentary in the Bhāmatī/Kalpataru lineage; the Dīpikā accompanies Śrīkaṇṭha. They are separate works, not one Brahma Sūtra bhāṣya. |
+
+## Source families checked
+
+Internet Archive item metadata, OCR files, and available scan previews; Sanskrit
+Wikisource search and pinned page revisions; GRETIL corpus indexes; GGM/Pramāṇa;
+and GitHub source trees/search, including the vishvAsa repositories. These
+checks establish source locations and obvious format/rights gaps, not a
+line-by-line philological verification or an exhaustive search of every
+website.
+
+## Review handoff
+
+- **Source role:** located witnesses and recorded edition/format/reuse limits.
+- **Independent evidence review:** checked repository paths, OCR script counts, source-page revisions, the 15-entry inventory, and the full four-adhyāya file tree for Madhva in the external GitHub source. No passage-by-passage transcription review was performed.
+- **Site changes:** none; all 15 have an online source, so the user's conditional removal instruction was not triggered.
+- **Release state:** source audit only; no Sanskrit transcription is certified complete by this report.
