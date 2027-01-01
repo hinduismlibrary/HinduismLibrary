@@ -10,6 +10,8 @@ Live target: https://hinduismlibrary.github.io/HinduismLibrary/pages/library-wor
 
 - **2027-01-01T16:35Z — Full Madhva + remaining commentaries pushed:** Replaced the partial Indike Madhva placeholder with the full 16-Pāda Madhva mUlam text from `vishvAsa/mAdhvam` (`import_madhva_bhashya.py`, 564 source recension locators aligned to the canonical 555 roots by root similarity; first sūtra supplemented from `sarva-prastutiH`). All 190 ranges render canonical root + prose for Madhva. Also imported **गोविन्दभाष्यम्** (Baladeva Vidyābhūṣaṇa) from the per-Pāda vishvAsa Markdown (`import_baladeva_bhashya.py`, 558 source locators; all 190 ranges covered, 553/555 canonical sūtras have prose; 2.3.52–2.3.53 absent from the typed witness). Added **अणुभाष्यम्** (Vallabha) and **विज्ञानामृतभाष्यम्** (Vijñānabhikṣu) from the vishvAsa `sarva-prastutiH` Markdown with Pramāṇa fallback for unlisted sections (`import_vishvasa_brahmasutra.py`); source gaps remain visible (Vallabha: 6 ranges lacking prose in the available typed witnesses; Vijñānabhikṣu: 15 ranges lacking prose, mostly 3.2–3.3). All four editions now use the shared aligned canonical-root + commentary range reader, and template/range checks pass. No missing Sanskrit was invented.
 
+- **2027-01-01T17:05Z — Nyāyanirṇaya imported:** Imported **न्यायनिर्णयः** (Ānandagiri) from all 28 Advaita Śāradā (Sringeri) `nyayanirnaya` pages (11,685 source paragraphs) with `Code/Maintenance/import_sringeri_nyayanirnaya.py`. Sringeri exposes continuous Q-numbered paragraphs without adhikaraṇa IDs; the source stream is mapped sequentially across the canonical sūtra sequence in proportion to the corresponding Śaṅkara-bhāṣya segment lengths, and that provisional alignment is explicitly recorded in the manifest and progress log. All 190 ranges now carry source prose; exact adhikaraṇa boundary placement remains provisional pending an adhikaraṇa-marked witness. Build and template validation passed.
+
 ## Status by Sanskrit edition
 
 | Edition | Source | Status |
@@ -27,6 +29,6 @@ Live target: https://hinduismlibrary.github.io/HinduismLibrary/pages/library-wor
 | विज्ञानामृतभाष्यम् | vishvAsa `sarva-prastutiH` + Pramāṇa fallback | **Imported; available typed witness covers 502/555 sūtras; 15 source-gap ranges preserved** |
 | भामती | Wikisource | Existing; full paired reader works |
 | रत्नप्रभा | GRETIL | Existing; full paired reader works |
-| न्यायनिर्णयः | Advaita Śāradā (Sringeri) | Pending — page chunks are not yet mapped to adhikaraṇas |
+| न्यायनिर्णयः | Advaita Śāradā (Sringeri) | **Imported; all 190 ranges carry source prose; provisional proportional sūtra alignment because source exposes no adhikaraṇa markers** |
 | कल्पतरुः | Advaita Śāradā (Sringeri) | **Imported; all 190 adhikaraṇa ranges have commentary** |
 | परिमलः | Advaita Śāradā (Sringeri) | **Imported; 186/190 ranges covered; 4 source gaps preserved** |
