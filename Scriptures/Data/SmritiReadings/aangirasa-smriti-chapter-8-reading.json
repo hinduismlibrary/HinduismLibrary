@@ -1,0 +1,603 @@
+{
+  "title": "Āṅgirasa Smṛti, chapter 8",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (aangirasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains the pūrvārdha and the twelve adhyāyas of the uttarārdha with opening invocations, headings, interleaved topic headings/expansions, and colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/aangirasa-smriti-ocr.txt",
+    "sha256": "e6ab606bf673733749dfb9374e101608efc88df9fcd349eb06689c739ec0ac01",
+    "method": "Devanāgarī, token order, spelling, fused forms, ZWNJs, accents, apostrophes and whitespace token boundaries follow the downloaded Gurumandal Smṛti Sandarbha Volume 5 OCR excerpt. Running book-title headers and title-header/page-number lines, standalone page/printed verse numerals, scanner debris, and obvious markup characters (parentheses/brackets, quotes, bars, asterisks, dandas and punctuation) are omitted; parenthetical Devanāgarī tokens are retained with the parentheses removed. All other OCR spellings, corruptions, fused forms and interleaved OCR-only headings/fragments are preserved in order without silent repair. Printed verse numbers are frequently corrupt, missing, duplicate or displaced; numbered units are labelled sequentially as N.1, N.2, … matching the parallel GRETIL Adyar Library edition sequence where aligned, and marker anomalies are recorded in the reading uncertainties. Chapter 1 is the pūrvārdha; chapters 2–13 are the twelve uttarārdha adhyāyas. English translations and all per-token glosses are original provisional renderings of this OCR witness; the parallel GRETIL text was consulted only to resolve lexical sense where OCR forms are corrupt, and OCR uncertainties/extra interleaved matter are marked heavily in glosses, translations and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanāgarī spelling is silently normalised or repaired. Running book-title headers, page numbers, printed verse numerals and markup artifacts are omitted; all remaining OCR spellings, fused forms, accents, apostrophes and zero-width non-joiners are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties; OCR-only interleaved headings/fragments are retained in their verse/unit position and identified. English translations are provisional close renderings based on the OCR witness, using the parallel GRETIL recension for lexical resolution where the OCR witness is corrupt; extra OCR-only interleaved lines are also noted.",
+  "verses": [
+    {
+      "number": "8.heading",
+      "translation": "Seventh Chapter.",
+      "words": [
+        {
+          "deva": "सप्तमोऽध्यायः",
+          "gloss": "seventh; chapter [OCR fused form; cf. सप्तमो ऽध्यायः]"
+        }
+      ]
+    },
+    {
+      "number": "8.topic-1",
+      "translation": "OCR subject heading: 'enumeration of sins'.",
+      "words": [
+        {
+          "deva": "पापपरिगणनम",
+          "gloss": "enumeration of sins [OCR corrupt heading]"
+        }
+      ]
+    },
+    {
+      "number": "8.1",
+      "translation": "Those twice-born who know the prāyaścittas for afflicted people seeking them but do not give them—they too go together with them.",
+      "words": [
+        {
+          "deva": "आर्तानां",
+          "gloss": "of the afflicted"
+        },
+        {
+          "deva": "मागमाणानां",
+          "gloss": "of those seeking [OCR spelling; cf. मार्गमाणानां]"
+        },
+        {
+          "deva": "प्रायश्चितानि",
+          "gloss": "the prāyaścittas"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "दिजाः",
+          "gloss": "twice-born [OCR spelling; cf. द्विजाः]"
+        },
+        {
+          "deva": "जानन्तो",
+          "gloss": "knowing"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "प्रयच्छन्ति",
+          "gloss": "give"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "च",
+          "gloss": "also"
+        },
+        {
+          "deva": "यान्ति",
+          "gloss": "go"
+        },
+        {
+          "deva": "समंतुतैः",
+          "gloss": "together/equally; but; with them [OCR fused form; cf. समं तु तैः]"
+        }
+      ]
+    },
+    {
+      "number": "8.2",
+      "translation": "Therefore, having approached an afflicted person—especially a brāhmaṇa—those who know must not abandon the path of the assembly by turning their faces away.",
+      "words": [
+        {
+          "deva": "तस्मादात",
+          "gloss": "therefore an afflicted one [OCR spelling; cf. तस्मादार्तं]"
+        },
+        {
+          "deva": "समासाद्य",
+          "gloss": "having approached"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        },
+        {
+          "deva": "जानद्धिः",
+          "gloss": "by those who know [OCR spelling; cf. जानद्भिः]"
+        },
+        {
+          "deva": "पर्षद्‌",
+          "gloss": "of the assembly [OCR spelling; cf. पर्षदः]"
+        },
+        {
+          "deva": "पन्था",
+          "gloss": "the path"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हातव्यः",
+          "gloss": "is to be abandoned"
+        },
+        {
+          "deva": "पराङ्कमुखैः",
+          "gloss": "by those turning away [OCR spelling; cf. पराङ्मुखैः]"
+        }
+      ]
+    },
+    {
+      "number": "8.subheading1",
+      "translation": "Prāyaścitta is to be stated.",
+      "words": [
+        {
+          "deva": "प्रायरिचत्तं",
+          "gloss": "prāyaścitta [OCR spelling; cf. प्रायश्चित्तं]"
+        },
+        {
+          "deva": "वक्तव्यम्‌",
+          "gloss": "is to be stated"
+        }
+      ]
+    },
+    {
+      "number": "8.3",
+      "translation": "In his case, the prescribing of the vow is for the sake of authority by the givers; from ignorance it is to be taught successively, or all [vows] together.",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "of him/his"
+        },
+        {
+          "deva": "कार्यो",
+          "gloss": "in the case [OCR spelling; cf. कार्ये]"
+        },
+        {
+          "deva": "ब्रतादेशः",
+          "gloss": "the prescribing of the vow [OCR spelling; cf. व्रतादेशः]"
+        },
+        {
+          "deva": "प्रमाणाथं",
+          "gloss": "for the sake of authority [OCR spelling; cf. प्रमाणार्थं]"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "दातृभिः",
+          "gloss": "by the givers"
+        },
+        {
+          "deva": "अज्ञानादुपदेष्रव्यः",
+          "gloss": "from ignorance is to be instructed [OCR spelling; cf. अज्ञानादुपदेष्टव्यः]"
+        },
+        {
+          "deva": "करमशः",
+          "gloss": "successively [OCR spelling; cf. क्रमशः]"
+        },
+        {
+          "deva": "स्वं",
+          "gloss": "all [OCR corrupt; cf. सर्व]"
+        },
+        {
+          "deva": "एववा",
+          "gloss": "indeed; or [OCR fused form; cf. एव वा]"
+        }
+      ]
+    },
+    {
+      "number": "8.4",
+      "translation": "If someone out of fear rescues a brāhmaṇa afflicted by fear somewhere, having thus raised him from sin, he would become equal in fruit to him.",
+      "words": [
+        {
+          "deva": "भयाद्भ्युत्तरेत्करिचद्धयातं",
+          "gloss": "if someone out of fear rescues; afflicted by fear [OCR fused form; cf. भयादभ्युत्तरेत्कश्चिद् भयार्तं]"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "कचित्‌",
+          "gloss": "somewhere [OCR spelling; cf. क्वचित्]"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "पापात्समुदधृलय",
+          "gloss": "having raised from sin [OCR spelling; cf. पापात्समुद्धृत्य]"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that"
+        },
+        {
+          "deva": "तुल्यफटो",
+          "gloss": "equal in fruit [OCR spelling; cf. तुल्यफलो]"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "he would become"
+        }
+      ]
+    },
+    {
+      "number": "8.5",
+      "translation": "By the unrequested, the uninvited, and the unasked, prāyaścitta must not be given according to rule, even by knowledgeable twice-born.",
+      "words": [
+        {
+          "deva": "अन्थितेरनाहूतंर",
+          "gloss": "by the unrequested and uninvited [OCR corrupt; cf. अनर्थितैरनाहुतैर्]"
+        },
+        {
+          "deva": "पर",
+          "gloss": "and by the unasked [OCR form uncertain; cf. अपृष्टैश्च]"
+        },
+        {
+          "deva": "श्च",
+          "gloss": "and by the unasked [OCR form uncertain; cf. अपृष्टैश्च]"
+        },
+        {
+          "deva": "यथाविधि",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "प्रायधित्तं",
+          "gloss": "prāyaścitta [OCR spelling; cf. प्रायश्चित्तं]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दातव्यं",
+          "gloss": "is to be given"
+        },
+        {
+          "deva": "ज्ानद्धिरपि",
+          "gloss": "even by those who know [OCR spelling; cf. जानद्भिरपि]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born [OCR spelling; cf. द्विजैः]"
+        }
+      ]
+    },
+    {
+      "number": "8.6",
+      "translation": "Therefore people should give it after obtaining the assembly's permission; and while others are murmuring, dharma is not diminished in this way.",
+      "words": [
+        {
+          "deva": "तस्माज्नंः",
+          "gloss": "therefore by people [OCR spelling; cf. तस्माज्जनैः]"
+        },
+        {
+          "deva": "प्रदातव्यमनुज्ञाप्य",
+          "gloss": "it is to be given; having obtained permission [OCR fused form; cf. प्रदातव्यम् अनुज्ञाप्य]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पषदम्‌",
+          "gloss": "the assembly [OCR spelling; cf. पर्षदम्]"
+        },
+        {
+          "deva": "न॒",
+          "gloss": "not [OCR corrupt; cf. न]"
+        },
+        {
+          "deva": "चान्येषु",
+          "gloss": "and while others"
+        },
+        {
+          "deva": "प्रजल्पत्सु",
+          "gloss": "are murmuring"
+        },
+        {
+          "deva": "च॑वं",
+          "gloss": "and thus [OCR corrupt; cf. चैवं]"
+        },
+        {
+          "deva": "धर्मो",
+          "gloss": "dharma"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हीयते",
+          "gloss": "is diminished"
+        }
+      ]
+    },
+    {
+      "number": "8.7",
+      "translation": "For pātakas, an assembly of a hundred; for great ones and the like, a thousand; for upapāpas, fifty; for slight ones, a small [assembly]—this is the determination.",
+      "words": [
+        {
+          "deva": "पातकेषु",
+          "gloss": "for pātakas (great sins)"
+        },
+        {
+          "deva": "शतं",
+          "gloss": "a hundred"
+        },
+        {
+          "deva": "पषेत॒",
+          "gloss": "the assembly [OCR form uncertain; cf. पर्षत्]"
+        },
+        {
+          "deva": "सहस्रः",
+          "gloss": "a thousand [OCR spelling; cf. सहस्रं]"
+        },
+        {
+          "deva": "महदादिषु",
+          "gloss": "for great ones and the like"
+        },
+        {
+          "deva": "उपपापेपु",
+          "gloss": "for upapāpas (minor sins) [OCR spelling; cf. उपपापेषु]"
+        },
+        {
+          "deva": "पञ्चाशन्‌",
+          "gloss": "fifty [OCR spelling; cf. पञ्चाशत्]"
+        },
+        {
+          "deva": "स्वल्पं",
+          "gloss": "a small one (uncertain number)"
+        },
+        {
+          "deva": "स्वल्पेषु",
+          "gloss": "for small ones"
+        },
+        {
+          "deva": "निश्चयः",
+          "gloss": "the determination"
+        }
+      ]
+    },
+    {
+      "number": "8.subheading2",
+      "translation": "The five mahāpātakins.",
+      "words": [
+        {
+          "deva": "पच्चमहापातकिनः",
+          "gloss": "the five mahāpātakins (perpetrators of the five great sins) [OCR spelling; cf. पञ्चमहापातकिनः]"
+        }
+      ]
+    },
+    {
+      "number": "8.8",
+      "translation": "The killer of a brāhmaṇa, the stealer of gold, the drinker of liquor, and the violator of the guru's bed—whoever else associates with these fallen ones is the fifth.",
+      "words": [
+        {
+          "deva": "ब्रह्महा",
+          "gloss": "the killer of a brāhmaṇa"
+        },
+        {
+          "deva": "स्वर्णहारी",
+          "gloss": "the stealer of gold"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुरापो",
+          "gloss": "the drinker of liquor"
+        },
+        {
+          "deva": "गुरुतल्पगः",
+          "gloss": "the violator of the guru's bed"
+        },
+        {
+          "deva": "एतैः",
+          "gloss": "with these"
+        },
+        {
+          "deva": "संयुज्यते",
+          "gloss": "is associated"
+        },
+        {
+          "deva": "योऽन्यः",
+          "gloss": "whoever; else [OCR fused form; cf. यो ऽन्यः]"
+        },
+        {
+          "deva": "पत्तितैः",
+          "gloss": "with the fallen ones [OCR spelling; cf. पतितैः]"
+        },
+        {
+          "deva": "सह",
+          "gloss": "together"
+        },
+        {
+          "deva": "पच्वमः",
+          "gloss": "the fifth [OCR corrupt; cf. पञ्चमः]"
+        }
+      ]
+    },
+    {
+      "number": "8.subheading3",
+      "translation": "The fallen ones.",
+      "words": [
+        {
+          "deva": "पतिताः",
+          "gloss": "the fallen ones (patitas)"
+        }
+      ]
+    },
+    {
+      "number": "8.9",
+      "translation": "The killer of a woman or a man, the defiler of a maiden, and the killer of cows—these four are declared fallen, just as the brāhmaṇa-killers and the rest. But the upapātakas are innumerable; they are cow-killers and the rest likewise.",
+      "words": [
+        {
+          "deva": "नारीपुरुषहन्ता",
+          "gloss": "killer of a woman or a man (uncertain count)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कन्यादृषी",
+          "gloss": "defiler of a maiden [OCR spelling; cf. कन्यादूषी]"
+        },
+        {
+          "deva": "गवां",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "चदहा",
+          "gloss": "and; killer [OCR fused form; cf. च हा]"
+        },
+        {
+          "deva": "चत्वारः",
+          "gloss": "four"
+        },
+        {
+          "deva": "पतिता",
+          "gloss": "fallen ones (patitas)"
+        },
+        {
+          "deva": "प्रोक्ता",
+          "gloss": "are declared"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "just as"
+        },
+        {
+          "deva": "वं",
+          "gloss": "indeed [OCR form uncertain; cf. वै]"
+        },
+        {
+          "deva": "ब्रह्महादयः",
+          "gloss": "the brāhmaṇa-killers and the rest"
+        },
+        {
+          "deva": "उपपातकास्त्वसंख्यातास्ते",
+          "gloss": "but the upapātakas are innumerable; they [OCR fused form; cf. उपपातकास्त्वसंख्यातास् ते]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गोघ्रादयस्तथा",
+          "gloss": "are cow-killers and the rest likewise [OCR spelling; cf. गोघ्नादयस्तथा]"
+        }
+      ]
+    },
+    {
+      "number": "8.colophon",
+      "translation": "Thus in the Āṅgirasa Dharmaśāstra, the seventh chapter named 'The Enumeration of Sins'.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधमशास्त्रे",
+          "gloss": "thus in the Āṅgirasa Dharmaśāstra [OCR spelling; cf. इत्याङ्गिरसधर्मशास्त्रे]"
+        },
+        {
+          "deva": "पापपरिगणनं",
+          "gloss": "the enumeration of sins"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named"
+        },
+        {
+          "deva": "सप्रमोऽध्यायः",
+          "gloss": "seventh chapter [OCR corrupt]"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "8.heading",
+      "reading": "सप्तमोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: सप्तमोऽध्यायः)."
+    },
+    {
+      "unit": "8.topic-1",
+      "reading": "पापपरिगणनम",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "8.1",
+      "reading": "आर्तानां मागमाणानां प्रायश्चितानि ये दिजाः जानन्तो न प्रयच्छन्ति ते च यान्ति समंतुतैः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 12 tokens; examples: मागमाणानां, दिजाः, समंतुतैः)."
+    },
+    {
+      "unit": "8.2",
+      "reading": "तस्मादात समासाद्य ब्राह्मणं तु विशेषतः जानद्धिः पर्षद्‌ पन्था न हातव्यः पराङ्कमुखैः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 11 tokens; examples: तस्मादात, जानद्धिः, पर्षद्‌, पराङ्कमुखैः)."
+    },
+    {
+      "unit": "8.subheading1",
+      "reading": "प्रायरिचत्तं वक्तव्यम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (2 flagged of 2 tokens; examples: प्रायरिचत्तं, वक्तव्यम्‌)."
+    },
+    {
+      "unit": "8.3",
+      "reading": "तस्य कार्यो ब्रतादेशः प्रमाणाथं हि दातृभिः अज्ञानादुपदेष्रव्यः करमशः स्वं एववा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (7 flagged of 10 tokens; examples: कार्यो, ब्रतादेशः, प्रमाणाथं, अज्ञानादुपदेष्रव्यः, करमशः)."
+    },
+    {
+      "unit": "8.4",
+      "reading": "भयाद्भ्युत्तरेत्करिचद्धयातं ब्राह्मणं कचित्‌ एवं पापात्समुदधृलय तेन तुल्यफटो भवेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 8 tokens; examples: भयाद्भ्युत्तरेत्करिचद्धयातं, कचित्‌, पापात्समुदधृलय, तुल्यफटो, भवेत्‌)."
+    },
+    {
+      "unit": "8.5",
+      "reading": "अन्थितेरनाहूतंर पर श्च यथाविधि प्रायधित्तं न दातव्यं ज्ानद्धिरपि च द्विजः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 10 tokens; examples: अन्थितेरनाहूतंर, पर, श्च, प्रायधित्तं, ज्ानद्धिरपि)."
+    },
+    {
+      "unit": "8.6",
+      "reading": "तस्माज्नंः प्रदातव्यमनुज्ञाप्य च पषदम्‌ न॒ चान्येषु प्रजल्पत्सु च॑वं धर्मो न हीयते",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 11 tokens; examples: तस्माज्नंः, प्रदातव्यमनुज्ञाप्य, पषदम्‌, न॒, च॑वं)."
+    },
+    {
+      "unit": "8.7",
+      "reading": "पातकेषु शतं पषेत॒ सहस्रः महदादिषु उपपापेपु पञ्चाशन्‌ स्वल्पं स्वल्पेषु निश्चयः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 10 tokens; examples: पषेत॒, सहस्रः, उपपापेपु, पञ्चाशन्‌)."
+    },
+    {
+      "unit": "8.subheading2",
+      "reading": "पच्चमहापातकिनः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: पच्चमहापातकिनः)."
+    },
+    {
+      "unit": "8.8",
+      "reading": "ब्रह्महा स्वर्णहारी च सुरापो गुरुतल्पगः एतैः संयुज्यते योऽन्यः पत्तितैः सह पच्वमः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 11 tokens; examples: योऽन्यः, पत्तितैः, पच्वमः)."
+    },
+    {
+      "unit": "8.9",
+      "reading": "नारीपुरुषहन्ता च कन्यादृषी गवां चदहा चत्वारः पतिता प्रोक्ता यथा वं ब्रह्महादयः उपपातकास्त्वसंख्यातास्ते च गोघ्रादयस्तथा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 14 tokens; examples: कन्यादृषी, चदहा, वं, उपपातकास्त्वसंख्यातास्ते, गोघ्रादयस्तथा)."
+    },
+    {
+      "unit": "8.colophon",
+      "reading": "इत्याङ्गिरसधमशास्त्रे पापपरिगणनं नाम सप्रमोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 4 tokens; examples: इत्याङ्गिरसधमशास्त्रे). Contains OCR-only interleaved line(s) at raw line(s) 3840; these are retained in the OCR sequence and marked in the glosses/translation."
+    }
+  ]
+}

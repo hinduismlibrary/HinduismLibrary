@@ -1,0 +1,889 @@
+{
+  "title": "Āṅgirasa Smṛti, chapter 13",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (aangirasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains the pūrvārdha and the twelve adhyāyas of the uttarārdha with opening invocations, headings, interleaved topic headings/expansions, and colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/aangirasa-smriti-ocr.txt",
+    "sha256": "e6ab606bf673733749dfb9374e101608efc88df9fcd349eb06689c739ec0ac01",
+    "method": "Devanāgarī, token order, spelling, fused forms, ZWNJs, accents, apostrophes and whitespace token boundaries follow the downloaded Gurumandal Smṛti Sandarbha Volume 5 OCR excerpt. Running book-title headers and title-header/page-number lines, standalone page/printed verse numerals, scanner debris, and obvious markup characters (parentheses/brackets, quotes, bars, asterisks, dandas and punctuation) are omitted; parenthetical Devanāgarī tokens are retained with the parentheses removed. All other OCR spellings, corruptions, fused forms and interleaved OCR-only headings/fragments are preserved in order without silent repair. Printed verse numbers are frequently corrupt, missing, duplicate or displaced; numbered units are labelled sequentially as N.1, N.2, … matching the parallel GRETIL Adyar Library edition sequence where aligned, and marker anomalies are recorded in the reading uncertainties. Chapter 1 is the pūrvārdha; chapters 2–13 are the twelve uttarārdha adhyāyas. English translations and all per-token glosses are original provisional renderings of this OCR witness; the parallel GRETIL text was consulted only to resolve lexical sense where OCR forms are corrupt, and OCR uncertainties/extra interleaved matter are marked heavily in glosses, translations and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanāgarī spelling is silently normalised or repaired. Running book-title headers, page numbers, printed verse numerals and markup artifacts are omitted; all remaining OCR spellings, fused forms, accents, apostrophes and zero-width non-joiners are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties; OCR-only interleaved headings/fragments are retained in their verse/unit position and identified. English translations are provisional close renderings based on the OCR witness, using the parallel GRETIL recension for lexical resolution where the OCR witness is corrupt; extra OCR-only interleaved lines are also noted.",
+  "verses": [
+    {
+      "number": "13.heading",
+      "translation": "Twelfth Chapter.",
+      "words": [
+        {
+          "deva": "दादक्ञाऽध्यायः",
+          "gloss": "twelfth (dvādaśaḥ); chapter (adhyāyaḥ) [OCR fused form; cf. द्वादशो ऽध्यायः]"
+        }
+      ]
+    },
+    {
+      "number": "13.topic-1",
+      "translation": "OCR subject heading: 'statement of the nature of kṛcchra etc.'.",
+      "words": [
+        {
+          "deva": "करच्छ्रादिस्वरूपकथनम",
+          "gloss": "statement of the nature of kṛcchra etc. [OCR corrupt heading]"
+        }
+      ]
+    },
+    {
+      "number": "13.1",
+      "translation": "Henceforth I shall declare the auspicious procedure of expiation, by studying, hearing, and remembering which the twice-born are freed.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "hence (ataḥ)"
+        },
+        {
+          "deva": "उध्वं",
+          "gloss": "afterwards (ūrdhvam) [OCR corrupt; cf. ऊर्ध्वं]"
+        },
+        {
+          "deva": "प्रवक्ष्यामि",
+          "gloss": "I shall declare (pravakṣyāmi)"
+        },
+        {
+          "deva": "प्रायरिचत्तविि",
+          "gloss": "procedure of expiation (prāyaścitta-vidhim) [OCR corrupt; cf. प्रायश्चित्तविधिं]"
+        },
+        {
+          "deva": "ज्ुभम",
+          "gloss": "auspicious (śubham) [OCR corrupt; cf. शुभम्]"
+        },
+        {
+          "deva": "यभधीत्य",
+          "gloss": "which having studied (yam adhītya) [OCR spelling; cf. यमधीत्य]"
+        },
+        {
+          "deva": "विमुज्वन्ति",
+          "gloss": "they release / are freed (vimuñcanti) [OCR spelling; cf. विमुञ्चन्ति]"
+        },
+        {
+          "deva": "श्रुत्वा",
+          "gloss": "having heard (śrutvā)"
+        },
+        {
+          "deva": "स्मृत्वा",
+          "gloss": "having remembered (smṛtvā)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "वें",
+          "gloss": "indeed (vai) [OCR form uncertain; cf. वै]"
+        },
+        {
+          "deva": "द्विजाः",
+          "gloss": "the twice-born (dvijāḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.2",
+      "translation": "He should always bathe at the three savanas; having bathed once, he should drink milk. Having bathed in the morning, he should always begin the recitation.",
+      "words": [
+        {
+          "deva": "सद्‌ा",
+          "gloss": "always (sadā) [OCR spelling; cf. सदा]"
+        },
+        {
+          "deva": "त्रिषवणं",
+          "gloss": "the three savanas / daily bath-times (tri-ṣavaṇam)"
+        },
+        {
+          "deva": "स्नायान",
+          "gloss": "he should bathe (snāyāt) [OCR spelling; cf. स्नायात्]"
+        },
+        {
+          "deva": "सकृतस्नात्वा",
+          "gloss": "having bathed once (sakṛt snātvā) [OCR spelling; cf. सकृत्स्नात्वा]"
+        },
+        {
+          "deva": "पयः",
+          "gloss": "milk (payaḥ)"
+        },
+        {
+          "deva": "पिवेत्‌",
+          "gloss": "he should drink (pibet) [OCR spelling; cf. पिबेत्]"
+        },
+        {
+          "deva": "प्रातः",
+          "gloss": "in the morning (prātaḥ)"
+        },
+        {
+          "deva": "सनात्वा",
+          "gloss": "having bathed (snātvā) [OCR spelling; cf. स्नात्वा]"
+        },
+        {
+          "deva": "समारम्भं",
+          "gloss": "commencement (samārambham)"
+        },
+        {
+          "deva": "कु्याजप्य",
+          "gloss": "he should perform the recitation (kuryāt japyam) [OCR spelling; cf. कुर्याज्जप्यं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed (tu)"
+        },
+        {
+          "deva": "नित्यशः",
+          "gloss": "daily (nityaśaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.3",
+      "translation": "He should mutter the Sāvitrī or the Vyāhṛti eight thousand times, with the Oṃkāra at the beginning, and likewise the interval in each form.",
+      "words": [
+        {
+          "deva": "सावित्रीं",
+          "gloss": "the Sāvitrī (sāvitrīm)"
+        },
+        {
+          "deva": "त्याहतीं",
+          "gloss": "the Vyāhṛti (vyāhṛtim) [OCR spelling; cf. व्याहृतीं]"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or even (vā api)"
+        },
+        {
+          "deva": "जपदष्रसदस्रकम्‌",
+          "gloss": "he should mutter eight thousand (japet aṣṭa-sahasrakam) [OCR spelling; cf. जपेदष्टसहस्रकम्]"
+        },
+        {
+          "deva": "ओंकारमादितः",
+          "gloss": "with the Oṃkāra at the beginning (oṃkāram āditaḥ)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made/placed (kṛtvā)"
+        },
+        {
+          "deva": "शपे",
+          "gloss": "in form (rūpe) [OCR corrupt; cf. रूपे]"
+        },
+        {
+          "deva": "शपे",
+          "gloss": "in form / each form (rūpe) [OCR corrupt; cf. रूपे]"
+        },
+        {
+          "deva": "तथान्तरम्‌",
+          "gloss": "and likewise the interval (tathā antaram) (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "13.4",
+      "translation": "One who is able should use standing, the vīrāsana posture, or a seat; a seat would be pierced by a dart; he should always not lie down.",
+      "words": [
+        {
+          "deva": "स्थानं",
+          "gloss": "standing (sthānam)"
+        },
+        {
+          "deva": "वीरासनं",
+          "gloss": "vīrāsana posture (vīrāsanam)"
+        },
+        {
+          "deva": "सक्तः",
+          "gloss": "one who is able (śaktaḥ) [OCR spelling; cf. शक्तः]"
+        },
+        {
+          "deva": "कुर्यादासनमेव",
+          "gloss": "he should use a seat indeed (kuryāt āsanam eva)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "आसनं",
+          "gloss": "a seat (āsanam)"
+        },
+        {
+          "deva": "शल्यविद्ध'",
+          "gloss": "pierced by a dart/thorn (śalya-viddham) (uncertain) [OCR spelling; cf. शल्यविद्धं]"
+        },
+        {
+          "deva": "स्यादमधःशायी",
+          "gloss": "would be (syāt); not lying down / not on the ground? (amadhaḥ-śāyī) (uncertain) [OCR fused form; cf. स्याद् अमधःशायी]"
+        },
+        {
+          "deva": "भवेत्सदा",
+          "gloss": "he should always be (bhavet sadā)"
+        }
+      ]
+    },
+    {
+      "number": "13.5",
+      "translation": "When cow's milk is not available, cow-derived curds would be [used]; in lack of curds, buttermilk; in lack of buttermilk, yāvaka.",
+      "words": [
+        {
+          "deva": "गव्यस्य",
+          "gloss": "of cow-derived (gavyasya)"
+        },
+        {
+          "deva": "पयसोऽलाभ",
+          "gloss": "milk (payasaḥ); in non-availability (alābhe) [OCR fused form; cf. पयसो ऽलाभे]"
+        },
+        {
+          "deva": "गव्यमेव",
+          "gloss": "cow-derived indeed (gavyam eva)"
+        },
+        {
+          "deva": "भवैहधि",
+          "gloss": "would be curds (bhavet dadhi) [OCR corrupt; cf. भवेद्दधि]"
+        },
+        {
+          "deva": "दध्यभावै",
+          "gloss": "in absence of curds (dadhi-abhāve) [OCR spelling; cf. दध्यभावे]"
+        },
+        {
+          "deva": "भवेत्तक्र",
+          "gloss": "buttermilk would be (bhavet takram) [OCR spelling; cf. भवेत्तक्रं]"
+        },
+        {
+          "deva": "तक्राभःवै",
+          "gloss": "in absence of buttermilk (takra-abhāve) [OCR corrupt; cf. तक्राभावे]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "यावकम",
+          "gloss": "yāvaka (yāvakam) [OCR spelling; cf. यावकम्]"
+        }
+      ]
+    },
+    {
+      "number": "13.6",
+      "translation": "Whatever one of these is available, that he should drink; but that yāvaka mixed with cow's urine the twice-born should drink.",
+      "words": [
+        {
+          "deva": "एषामन्यतमं",
+          "gloss": "any one of these (eṣām anyatamam)"
+        },
+        {
+          "deva": "यच्चाप्युपपद्य",
+          "gloss": "and whatever (yat ca api); is available (upapadyeta) [OCR fused form; cf. यच्चाप्य् उपपद्येत]"
+        },
+        {
+          "deva": "त॒",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ततिवेत्‌",
+          "gloss": "is available (upapadyeta); he should drink that (tat pibet) [OCR fused form; cf. उपपद्येत तत्पिबेत्]"
+        },
+        {
+          "deva": "गोमूत्रेण",
+          "gloss": "with cow's urine (go-mūtreṇa)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "संयुक्त",
+          "gloss": "mixed/joined (saṃyuktam) [OCR spelling; cf. संयुक्तं]"
+        },
+        {
+          "deva": "याचकं",
+          "gloss": "yāvaka (yāvakam) [OCR spelling; cf. यावकं]"
+        },
+        {
+          "deva": "तत्पिबेदूष्टिजः",
+          "gloss": "that the twice-born should drink (tat pibet dvijaḥ) [OCR spelling; cf. तत्पिबेद्द्विजः]"
+        }
+      ]
+    },
+    {
+      "number": "13.7",
+      "translation": "This meritorious kṛcchra has been prescribed by Aṅgiras himself; its commencement is from the Praṇava, and it is remembered by the name Vajra.",
+      "words": [
+        {
+          "deva": "तत्तु",
+          "gloss": "but this (etat tu) [OCR spelling; cf. एतत्तु]"
+        },
+        {
+          "deva": "विहितं",
+          "gloss": "prescribed (vihitam)"
+        },
+        {
+          "deva": "पुण्य",
+          "gloss": "meritorious (puṇyam) [OCR spelling; cf. पुण्यं]"
+        },
+        {
+          "deva": "कृच्छमङ्गिरसा",
+          "gloss": "the kṛcchra by Aṅgiras (kṛcchram Aṅgirasā) [OCR spelling; cf. कृच्छ्रमङ्गिरसा]"
+        },
+        {
+          "deva": "स्वयम्‌",
+          "gloss": "himself (svayam)"
+        },
+        {
+          "deva": "प्रणवात्तु",
+          "gloss": "from the Praṇava (praṇavāt; printed praṇavātta) (uncertain) [OCR spelling; cf. प्रणवात्त]"
+        },
+        {
+          "deva": "समारम्भो",
+          "gloss": "commencement (samārambhaḥ)"
+        },
+        {
+          "deva": "नाम्ना",
+          "gloss": "by name (nāmnā)"
+        },
+        {
+          "deva": "वज्रमिति",
+          "gloss": "Vajra thus (vajram iti)"
+        },
+        {
+          "deva": "स्मृतम्‌",
+          "gloss": "remembered/declared (smṛtam)"
+        }
+      ]
+    },
+    {
+      "number": "13.8",
+      "translation": "This expiation is prescribed for those afflicted with sin; those associated with great sins become pure in three years.",
+      "words": [
+        {
+          "deva": "एतत्पातकयुक्तानां",
+          "gloss": "of those afflicted with this sin (etat-pātaka-yuktānām)"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation (prāyaścittam)"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed (vidhīyate)"
+        },
+        {
+          "deva": "महापातकसंयुक्ता",
+          "gloss": "those joined with great sins (mahā-pātaka-saṃyuktāḥ)"
+        },
+        {
+          "deva": "वर्षैः",
+          "gloss": "by years (varṣaiḥ)"
+        },
+        {
+          "deva": "शुध्यन्ति",
+          "gloss": "they become pure (śudhyanti)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they (te)"
+        },
+        {
+          "deva": "त्रिभिः",
+          "gloss": "by three (tribhiḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.9",
+      "translation": "Now the upapātakas are to be considered; accordingly he should prescribe the period. But of the period as stated, the brāhmaṇa is there the cause.",
+      "words": [
+        {
+          "deva": "अथोपपातकारिचन्त्यास्तथा",
+          "gloss": "now the upapātakas are to be considered (atha upapātakāḥ cintyāḥ); so (tathā) [OCR fused form; cf. अथोपपातकाश्चिन्त्यास् तथा]"
+        },
+        {
+          "deva": "कार",
+          "gloss": "time/period (kālam) [OCR corrupt; cf. कालं]"
+        },
+        {
+          "deva": "समादिशेत्‌",
+          "gloss": "he should prescribe (samādiśet)"
+        },
+        {
+          "deva": "कास्य",
+          "gloss": "of the time (kālasya) [OCR spelling; cf. कालस्य]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "यथोक्तस्य",
+          "gloss": "as stated (yathoktasya)"
+        },
+        {
+          "deva": "ब्राह्मणस्तत्र",
+          "gloss": "the brāhmaṇa there (brāhmaṇaḥ tatra)"
+        },
+        {
+          "deva": "कारणम्‌",
+          "gloss": "cause/authority (kāraṇam)"
+        }
+      ]
+    },
+    {
+      "number": "13.10",
+      "translation": "Brāhmaṇas are indeed the field, brāhmaṇas are indeed the deity; by the favor of brāhmaṇas the sun shines in heaven.",
+      "words": [
+        {
+          "deva": "ब्राह्मणा",
+          "gloss": "brāhmaṇas (brāhmaṇāḥ)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed (eva)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "क्षत्रं",
+          "gloss": "field (kṣetram) [OCR spelling; cf. क्षेत्रं]"
+        },
+        {
+          "deva": "ब्राह्यणा",
+          "gloss": "brāhmaṇas (brāhmaṇāḥ) [OCR spelling; cf. ब्राह्मणा]"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed (eva)"
+        },
+        {
+          "deva": "देवतम्‌",
+          "gloss": "deity (daivatam) [OCR spelling; cf. दैवतम्]"
+        },
+        {
+          "deva": "ब्राह्मणानां",
+          "gloss": "of brāhmaṇas (brāhmaṇānām)"
+        },
+        {
+          "deva": "प्रसादेन",
+          "gloss": "by favor/grace (prasādena)"
+        },
+        {
+          "deva": "सूर्या",
+          "gloss": "the sun (sūryaḥ) [OCR spelling; cf. सूर्यो]"
+        },
+        {
+          "deva": "दिवि",
+          "gloss": "in heaven (divi)"
+        },
+        {
+          "deva": "विराजते",
+          "gloss": "shines (virājate)"
+        }
+      ]
+    },
+    {
+      "number": "13.11",
+      "translation": "There is no field equal to a brāhmaṇa, no fire equal to a brāhmaṇa; no rule is above a brāhmaṇa, no deity is higher than a brāhmaṇa.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "ब्राह्मणस्तमं",
+          "gloss": "equal to a brāhmaṇa (brāhmaṇa-samam) [OCR spelling; cf. ब्राह्मणसमं]"
+        },
+        {
+          "deva": "क्षेत्रं",
+          "gloss": "field (kṣetram)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "ब्राह्मणसमोऽनरः",
+          "gloss": "equal to a brāhmaṇa (brāhmaṇa-samaḥ); fire (analaḥ) [OCR fused form; cf. ब्राह्मणसमो ऽनलः]"
+        },
+        {
+          "deva": "विधिन",
+          "gloss": "nor rule/authority (vidhiḥ na) [OCR spelling; cf. विधिर्न]"
+        },
+        {
+          "deva": "ब्राह्मणादृध्व",
+          "gloss": "above a brāhmaṇa (brāhmaṇāt ūrdhvam) [OCR spelling; cf. ब्राह्मणादूर्ध्वं]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "देवं",
+          "gloss": "deity (daivam) [OCR corrupt; cf. दैवं]"
+        },
+        {
+          "deva": "ब्राह्मणार्परम्‌",
+          "gloss": "higher than a brāhmaṇa (brāhmaṇāt param) [OCR spelling; cf. ब्राह्मणात्परम्]"
+        }
+      ]
+    },
+    {
+      "number": "13.12",
+      "translation": "Among those who mutter, offer oblations, give, and are good, the well-born brāhmaṇa is today distinguished as the field of Agni.",
+      "words": [
+        {
+          "deva": "जपतां",
+          "gloss": "of those muttering (japatām)"
+        },
+        {
+          "deva": "जुह्तां",
+          "gloss": "of those offering oblations (juhvatām) [OCR spelling; cf. जुह्वतां]"
+        },
+        {
+          "deva": "चंव",
+          "gloss": "and indeed (ca eva) [OCR corrupt; cf. चैव]"
+        },
+        {
+          "deva": "यच्छतां",
+          "gloss": "of those giving (yacchataḥ) [OCR corrupt; cf. यच्छतो]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "सतामपि",
+          "gloss": "even of the good (satām api)"
+        },
+        {
+          "deva": "षेत्रोऽगनेस्तु",
+          "gloss": "field (kṣetraḥ); of Agni, but (agneḥ tu) [OCR fused form; cf. क्षेत्रो ऽग्नेस्तु]"
+        },
+        {
+          "deva": "सुसंमूतो",
+          "gloss": "well-born / well-arisen (su-saṃbhūtaḥ) [OCR spelling; cf. सुसंभूतो]"
+        },
+        {
+          "deva": "ब्राह्मणोऽद्य",
+          "gloss": "the brāhmaṇa (brāhmaṇaḥ); today/now (adya) [OCR fused form; cf. ब्राह्मणो ऽद्य]"
+        },
+        {
+          "deva": "चि",
+          "gloss": "is distinguished/excels (viśiṣyate) [OCR form uncertain; cf. विशिष्यते]"
+        },
+        {
+          "deva": "शिष्यते",
+          "gloss": "is distinguished/excels (viśiṣyate) [OCR spelling; cf. विशिष्यते]"
+        }
+      ]
+    },
+    {
+      "number": "13.13",
+      "translation": "It does not fall, does not fail, does not perish ever—that which is offered in the mouth of a brāhmaṇa, the highest, superior to agnihotras.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "स्कन्दते",
+          "gloss": "falls (skandate)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "त्यथते",
+          "gloss": "fails/is disturbed (vyathate) [OCR spelling; cf. व्यथते]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "विनश्यति",
+          "gloss": "perishes (vinaśyati)"
+        },
+        {
+          "deva": "किचित्‌",
+          "gloss": "ever (karhicit) [OCR spelling; cf. कर्हिचित्]"
+        },
+        {
+          "deva": "वरिष्ठमग्निहोघ्रेभ्यो",
+          "gloss": "highest, superior to agnihotras (variṣṭham agnihotrebhyaḥ; printed agnihotrebhtho) [OCR spelling; cf. वरिष्ठमग्निहोत्रेभ्थो]"
+        },
+        {
+          "deva": "ब्राह्यणस्य",
+          "gloss": "of a brāhmaṇa (brāhmaṇasya) [OCR spelling; cf. ब्राह्मणस्य]"
+        },
+        {
+          "deva": "मुखे",
+          "gloss": "in the mouth (mukhe)"
+        },
+        {
+          "deva": "हुतम",
+          "gloss": "offered (hutam) [OCR spelling; cf. हुतम्]"
+        }
+      ]
+    },
+    {
+      "number": "13.14",
+      "translation": "Among deities, ancestors, and beings, someone becomes [the deity] of someone; in a brāhmaṇa are all deities, and he is the deity of all.",
+      "words": [
+        {
+          "deva": "देवतापितृभूतानां",
+          "gloss": "of deities, ancestors, and beings (devatā-pitṛ-bhūtānām; printed devanā-pitṛ-bhūtānām) (uncertain) [OCR spelling; cf. देवनापितृभूतानां]"
+        },
+        {
+          "deva": "काचिद्धवति",
+          "gloss": "someone becomes (kācit bhavati) [OCR spelling; cf. काचिद्भवति]"
+        },
+        {
+          "deva": "कस्यचित्‌",
+          "gloss": "of someone (kasyacit)"
+        },
+        {
+          "deva": "ब्राह्मणे",
+          "gloss": "in a brāhmaṇa (brāhmaṇe)"
+        },
+        {
+          "deva": "देवताः",
+          "gloss": "deities (devatāḥ)"
+        },
+        {
+          "deva": "सर्वाः",
+          "gloss": "all (sarvāḥ)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he (saḥ)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "सवस्य",
+          "gloss": "of all (sarvasya) [OCR spelling; cf. सर्वस्य]"
+        },
+        {
+          "deva": "देवता",
+          "gloss": "deity (devatā)"
+        }
+      ]
+    },
+    {
+      "number": "13.15",
+      "translation": "Whoever wishes to propitiate whatever deity, he should always satisfy brāhmaṇas by every means and effort.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "whoever (yaḥ)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for (hi)"
+        },
+        {
+          "deva": "यां",
+          "gloss": "whichever (yām)"
+        },
+        {
+          "deva": "देवतामिच्छेदाराधयितुमव्ययम्‌",
+          "gloss": "deity he wishes (devatām icchet); to propitiate; imperishably (ārādhayitum avyayam) [OCR fused form; cf. देवतामिच्छेद् आराधयितुमव्ययम्]"
+        },
+        {
+          "deva": "सर्वापायप्रयत्नेन",
+          "gloss": "by every means and effort (sarva-upāya-prayatnena) [OCR spelling; cf. सर्वोपायप्रयत्नेन]"
+        },
+        {
+          "deva": "तोषयेदूनाह्मणान्‌",
+          "gloss": "he should satisfy the brāhmaṇas (toṣayet brāhmaṇān) [OCR spelling; cf. तोषयेद्ब्राह्मणान्]"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always (sadā)"
+        }
+      ]
+    },
+    {
+      "number": "13.16",
+      "translation": "May the foot-dusts of brāhmaṇas purify me—the causes of the attainment of all prosperity, the banner of the family of arisen calamities (reading uncertain), the bridges over the boundless ocean of saṃsāra.",
+      "words": [
+        {
+          "deva": "समस्तसंपत्समवाप्रिहेतवः",
+          "gloss": "causes of the attainment of all prosperity (samasta-sampat-samavāpti-hetavaḥ); bridges of the boundless ocean of saṃsāra (apāra-saṃsāra-samudra-setavaḥ) [OCR fused form; cf. समस्तसंपत्समवाप्तिहेतवः अपारसंसारसमुद्रसेतवः]"
+        },
+        {
+          "deva": "समुत्थितापक्कुटधुमकेतवः",
+          "gloss": "arisen calamity, banner of the family [OCR corrupt]"
+        },
+        {
+          "deva": "अपारसंसारसमुद्रसेतवः",
+          "gloss": "non-pareil saṃsāra-ocean bridges [OCR corrupt]"
+        },
+        {
+          "deva": "पुनन्तु",
+          "gloss": "may they purify (punantu)"
+        },
+        {
+          "deva": "मां",
+          "gloss": "me (mām)"
+        },
+        {
+          "deva": "ब्राह्मणपादपांसवः",
+          "gloss": "the foot-dusts of brāhmaṇas (brāhmaṇa-pāda-pāṃsavaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "13.colophon1",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Twelfth Chapter named the narration of the nature of kṛcchra and so on.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधममशा",
+          "gloss": "thus (iti); in the Aṅgiras Dharmaśāstra (Āṅgirasa-dharmaśāstre) [OCR fused form; cf. इत्य् आङ्गिरसधर्मशास्त्रे]"
+        },
+        {
+          "deva": "स्त्रे",
+          "gloss": "in the Aṅgiras Dharmaśāstra (Āṅgirasa-dharmaśāstre) [OCR form uncertain; cf. आङ्गिरसधर्मशास्त्रे]"
+        },
+        {
+          "deva": "कच्छ",
+          "gloss": "narration of the nature of kṛcchra etc. (kṛcchra-ādi-svarūpa-kathanam) [OCR form uncertain; cf. कृच्छ्रादिस्वरूपकथनं]"
+        },
+        {
+          "deva": "दिस्वरूपकथनं",
+          "gloss": "narration of the nature of kṛcchra etc. (kṛcchra-ādi-svarūpa-kathanam) [OCR corrupt; cf. कृच्छ्रादिस्वरूपकथनं]"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named (nāma)"
+        }
+      ]
+    },
+    {
+      "number": "13.colophon2",
+      "translation": "Thus [ends] the Uttarāṅgirasa.",
+      "words": [
+        {
+          "deva": "द्वादशोऽध्यायः",
+          "gloss": "thus (iti); the Uttarāṅgirasa (uttara-aṅgirasam) [OCR fused form; cf. इत्य् उत्तराङ्गिरसम्]"
+        }
+      ]
+    },
+    {
+      "number": "13.colophon3",
+      "translation": "Thus [ends] the Āṅgirasa Smṛti.",
+      "words": [
+        {
+          "deva": "इत्युत्तराङ्गिरसम्‌",
+          "gloss": "thus (iti); the Āṅgirasa Smṛti (āṅgirasa-smṛtiḥ) [OCR fused form; cf. इत्य् आङ्गिरसस्मृतिः]"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "13.heading",
+      "reading": "दादक्ञाऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: दादक्ञाऽध्यायः)."
+    },
+    {
+      "unit": "13.topic-1",
+      "reading": "करच्छ्रादिस्वरूपकथनम",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "13.1",
+      "reading": "अत उध्वं प्रवक्ष्यामि प्रायरिचत्तविि ज्ुभम यभधीत्य विमुज्वन्ति श्रुत्वा स्मृत्वा च वें द्विजाः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 12 tokens; examples: उध्वं, प्रायरिचत्तविि, ज्ुभम, यभधीत्य, विमुज्वन्ति)."
+    },
+    {
+      "unit": "13.2",
+      "reading": "सद्‌ा त्रिषवणं स्नायान सकृतस्नात्वा पयः पिवेत्‌ प्रातः सनात्वा समारम्भं कु्याजप्य तु नित्यशः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 12 tokens; examples: सद्‌ा, स्नायान, सकृतस्नात्वा, पिवेत्‌, सनात्वा)."
+    },
+    {
+      "unit": "13.3",
+      "reading": "सावित्रीं त्याहतीं वापि जपदष्रसदस्रकम्‌ ओंकारमादितः कृत्वा शपे शपे तथान्तरम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 9 tokens; examples: त्याहतीं, जपदष्रसदस्रकम्‌, शपे, शपे, तथान्तरम्‌)."
+    },
+    {
+      "unit": "13.4",
+      "reading": "स्थानं वीरासनं सक्तः कुर्यादासनमेव वा आसनं शल्यविद्ध' स्यादमधःशायी भवेत्सदा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 9 tokens; examples: सक्तः, शल्यविद्ध', स्यादमधःशायी)."
+    },
+    {
+      "unit": "13.5",
+      "reading": "गव्यस्य पयसोऽलाभ गव्यमेव भवैहधि दध्यभावै भवेत्तक्र तक्राभःवै तु यावकम",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 9 tokens; examples: पयसोऽलाभ, भवैहधि, दध्यभावै, भवेत्तक्र, तक्राभःवै)."
+    },
+    {
+      "unit": "13.6",
+      "reading": "एषामन्यतमं यच्चाप्युपपद्य त॒ ततिवेत्‌ गोमूत्रेण तु संयुक्त याचकं तत्पिबेदूष्टिजः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 9 tokens; examples: यच्चाप्युपपद्य, त॒, ततिवेत्‌, संयुक्त, याचकं). 1 token form(s) could not be aligned to the parallel reading and are marked unresolved."
+    },
+    {
+      "unit": "13.7",
+      "reading": "तत्तु विहितं पुण्य कृच्छमङ्गिरसा स्वयम्‌ प्रणवात्तु समारम्भो नाम्ना वज्रमिति स्मृतम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 10 tokens; examples: तत्तु, पुण्य, कृच्छमङ्गिरसा, स्वयम्‌, प्रणवात्तु)."
+    },
+    {
+      "unit": "13.9",
+      "reading": "अथोपपातकारिचन्त्यास्तथा कार समादिशेत्‌ कास्य तु यथोक्तस्य ब्राह्मणस्तत्र कारणम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 8 tokens; examples: अथोपपातकारिचन्त्यास्तथा, कार, समादिशेत्‌, कास्य, कारणम्‌)."
+    },
+    {
+      "unit": "13.10",
+      "reading": "ब्राह्मणा एव च क्षत्रं ब्राह्यणा एव देवतम्‌ ब्राह्मणानां प्रसादेन सूर्या दिवि विराजते",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 12 tokens; examples: क्षत्रं, ब्राह्यणा, देवतम्‌, सूर्या)."
+    },
+    {
+      "unit": "13.11",
+      "reading": "न ब्राह्मणस्तमं क्षेत्रं न ब्राह्मणसमोऽनरः विधिन ब्राह्मणादृध्व न देवं ब्राह्मणार्परम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 10 tokens; examples: ब्राह्मणस्तमं, ब्राह्मणसमोऽनरः, विधिन, ब्राह्मणादृध्व, देवं)."
+    },
+    {
+      "unit": "13.12",
+      "reading": "जपतां जुह्तां चंव यच्छतां च सतामपि षेत्रोऽगनेस्तु सुसंमूतो ब्राह्मणोऽद्य चि शिष्यते",
+      "note": "OCR-corrupt or anomalous token forms in this unit (8 flagged of 11 tokens; examples: जुह्तां, चंव, यच्छतां, षेत्रोऽगनेस्तु, सुसंमूतो)."
+    },
+    {
+      "unit": "13.13",
+      "reading": "न स्कन्दते न त्यथते न विनश्यति किचित्‌ वरिष्ठमग्निहोघ्रेभ्यो ब्राह्यणस्य मुखे हुतम",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 11 tokens; examples: त्यथते, किचित्‌, वरिष्ठमग्निहोघ्रेभ्यो, ब्राह्यणस्य, हुतम)."
+    },
+    {
+      "unit": "13.14",
+      "reading": "देवतापितृभूतानां काचिद्धवति कस्यचित्‌ ब्राह्मणे देवताः सर्वाः स च सवस्य देवता",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 10 tokens; examples: देवतापितृभूतानां, काचिद्धवति, कस्यचित्‌, सवस्य)."
+    },
+    {
+      "unit": "13.15",
+      "reading": "यो हि यां देवतामिच्छेदाराधयितुमव्ययम्‌ सर्वापायप्रयत्नेन तोषयेदूनाह्मणान्‌ सदा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 7 tokens; examples: देवतामिच्छेदाराधयितुमव्ययम्‌, सर्वापायप्रयत्नेन, तोषयेदूनाह्मणान्‌)."
+    },
+    {
+      "unit": "13.16",
+      "reading": "समस्तसंपत्समवाप्रिहेतवः समुत्थितापक्कुटधुमकेतवः अपारसंसारसमुद्रसेतवः पुनन्तु मां ब्राह्मणपादपांसवः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 6 tokens; examples: समस्तसंपत्समवाप्रिहेतवः). Contains OCR-only interleaved line(s) at raw line(s) 4135, 4136; these are retained in the OCR sequence and marked in the glosses/translation."
+    },
+    {
+      "unit": "13.colophon1",
+      "reading": "इत्याङ्गिरसधममशा स्त्रे कच्छ दिस्वरूपकथनं नाम",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 5 tokens; examples: इत्याङ्गिरसधममशा, स्त्रे, कच्छ, दिस्वरूपकथनं)."
+    },
+    {
+      "unit": "13.colophon2",
+      "reading": "द्वादशोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: द्वादशोऽध्यायः)."
+    },
+    {
+      "unit": "13.colophon3",
+      "reading": "इत्युत्तराङ्गिरसम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: इत्युत्तराङ्गिरसम्‌)."
+    }
+  ]
+}

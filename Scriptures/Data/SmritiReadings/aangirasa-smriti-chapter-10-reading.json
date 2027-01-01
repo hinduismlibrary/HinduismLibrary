@@ -1,0 +1,892 @@
+{
+  "title": "Āṅgirasa Smṛti, chapter 10",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (aangirasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains the pūrvārdha and the twelve adhyāyas of the uttarārdha with opening invocations, headings, interleaved topic headings/expansions, and colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/aangirasa-smriti-ocr.txt",
+    "sha256": "e6ab606bf673733749dfb9374e101608efc88df9fcd349eb06689c739ec0ac01",
+    "method": "Devanāgarī, token order, spelling, fused forms, ZWNJs, accents, apostrophes and whitespace token boundaries follow the downloaded Gurumandal Smṛti Sandarbha Volume 5 OCR excerpt. Running book-title headers and title-header/page-number lines, standalone page/printed verse numerals, scanner debris, and obvious markup characters (parentheses/brackets, quotes, bars, asterisks, dandas and punctuation) are omitted; parenthetical Devanāgarī tokens are retained with the parentheses removed. All other OCR spellings, corruptions, fused forms and interleaved OCR-only headings/fragments are preserved in order without silent repair. Printed verse numbers are frequently corrupt, missing, duplicate or displaced; numbered units are labelled sequentially as N.1, N.2, … matching the parallel GRETIL Adyar Library edition sequence where aligned, and marker anomalies are recorded in the reading uncertainties. Chapter 1 is the pūrvārdha; chapters 2–13 are the twelve uttarārdha adhyāyas. English translations and all per-token glosses are original provisional renderings of this OCR witness; the parallel GRETIL text was consulted only to resolve lexical sense where OCR forms are corrupt, and OCR uncertainties/extra interleaved matter are marked heavily in glosses, translations and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanāgarī spelling is silently normalised or repaired. Running book-title headers, page numbers, printed verse numerals and markup artifacts are omitted; all remaining OCR spellings, fused forms, accents, apostrophes and zero-width non-joiners are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties; OCR-only interleaved headings/fragments are retained in their verse/unit position and identified. English translations are provisional close renderings based on the OCR witness, using the parallel GRETIL recension for lexical resolution where the OCR witness is corrupt; extra OCR-only interleaved lines are also noted.",
+  "verses": [
+    {
+      "number": "10.heading",
+      "translation": "Ninth Chapter.",
+      "words": [
+        {
+          "deva": "नवमोऽध्यायः",
+          "gloss": "ninth (navamaḥ); chapter (adhyāyaḥ) [OCR fused form; cf. नवमो ऽध्यायः]"
+        }
+      ]
+    },
+    {
+      "number": "10.topic-1",
+      "translation": "OCR subject heading: 'expiation for eating forbidden food'.",
+      "words": [
+        {
+          "deva": "अमक््यामक्षणप्रायस्चित्तम्‌",
+          "gloss": "expiation for eating forbidden food [OCR corrupt heading]"
+        }
+      ]
+    },
+    {
+      "number": "10.1",
+      "translation": "Within the ten days, having eaten food in a house of childbirth impurity or death impurity, or even of a brāhmaṇa, a brāhmaṇa should drink the vajra penance for ten nights.",
+      "words": [
+        {
+          "deva": "अन्तर्दशाहे",
+          "gloss": "within the ten days (antar-daśāhe)"
+        },
+        {
+          "deva": "भुक्त्वान्नं",
+          "gloss": "having eaten food (bhuktvā annam)"
+        },
+        {
+          "deva": "सूतके",
+          "gloss": "in childbirth impurity (sūtike)"
+        },
+        {
+          "deva": "मृतेऽपि",
+          "gloss": "in death impurity (mṛtike); also (api) [OCR fused form; cf. मृतके ऽपि]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "दशरात्र",
+          "gloss": "for ten nights (daśarātram) [OCR spelling; cf. दशरात्रं]"
+        },
+        {
+          "deva": "पिवेद्रज्र",
+          "gloss": "he should drink the vajra penance (pibet vajram) [OCR spelling; cf. पिवेद्वज्रं]"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "a brāhmaṇa (brāhmaṇaḥ)"
+        },
+        {
+          "deva": "ब्राह्मणस्य",
+          "gloss": "of a brāhmaṇa (brāhmaṇasya)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        }
+      ]
+    },
+    {
+      "number": "10.2",
+      "translation": "For a kṣatriya half of it is prescribed; for a vaiśya five more; likewise for a śūdra who has eaten food, it is removed in three months.",
+      "words": [
+        {
+          "deva": "्षुत्रियस्याधमासं",
+          "gloss": "for a kṣatriya, half is prescribed (kṣatriyasya ardham āptam) [OCR corrupt; cf. क्षत्रियस्यार्धमाप्तं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "विशः",
+          "gloss": "for a vaiśya (viśaḥ)"
+        },
+        {
+          "deva": "पच्वाधिकं",
+          "gloss": "five more (pañca-adhikam) [OCR corrupt; cf. पञ्चाधिकं]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise (tathā)"
+        },
+        {
+          "deva": "शुद्रस्येव",
+          "gloss": "for a śūdra indeed (śūdrasya eva) [OCR spelling; cf. शूद्रस्यैव]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "युक्स्वान्नं",
+          "gloss": "having eaten food (bhuktvā annam) [OCR spelling; cf. भुक्त्वान्नं]"
+        },
+        {
+          "deva": "त्निभिर्मासिव्यपोहति",
+          "gloss": "it is removed in three months (tribhiḥ māsaiḥ vyapohati) [OCR spelling; cf. त्रिभिर्मासैर्व्यपोहति]"
+        }
+      ]
+    },
+    {
+      "number": "10.3",
+      "translation": "One who has established the sacred fire should perform [penance] for three nights even in the case of [food] of brāhmaṇas, kṣatriyas, and vaiśyas; having eaten [the food] of a learned brāhmaṇa who maintains the sacred fire, he should perform [it] for five nights.",
+      "words": [
+        {
+          "deva": "आदहिताभिलिरात्रेण",
+          "gloss": "one who has established the sacred fire, for three nights (āhitāgniḥ trirātreṇa) [OCR corrupt; cf. आहिताग्निस्त्रिरात्रेण]"
+        },
+        {
+          "deva": "ब्र्मक्षत्रविशामपि",
+          "gloss": "even of brāhmaṇas, kṣatriyas, and vaiśyas (brahma-kṣatra-viśām api) [OCR spelling; cf. ब्रह्मक्षत्रविशामपि]"
+        },
+        {
+          "deva": "पच्चरात्रं",
+          "gloss": "for five nights (pañcarātram) [OCR spelling; cf. पञ्चरात्रं]"
+        },
+        {
+          "deva": "चरेद्‌",
+          "gloss": "having eaten, he should perform (cared bhuktvā) [OCR corrupt; cf. चरेद्भुक्त्वा]"
+        },
+        {
+          "deva": "भुक्स्वा",
+          "gloss": "having eaten, he should perform (cared bhuktvā) [OCR corrupt; cf. चरेद्भुक्त्वा]"
+        },
+        {
+          "deva": "श्रोत्रियस्यान्निहोत्रिणः",
+          "gloss": "of a learned brāhmaṇa maintaining the sacred fire (śrotriyasya agnihotriṇaḥ) [OCR spelling; cf. श्रोत्रियस्याग्निहोत्रिणः]"
+        }
+      ]
+    },
+    {
+      "number": "10.4",
+      "translation": "But thereafter there is no month-long impurity for those who have bathed; nor for all the consecrated, for kings, and likewise for the one whose treasure is all.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "henceforth (ataḥ)"
+        },
+        {
+          "deva": "ऊर्वं",
+          "gloss": "afterwards (ūrdhvam) [OCR spelling; cf. ऊर्ध्वं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "स्नातानां",
+          "gloss": "of those who have bathed (snātānām)"
+        },
+        {
+          "deva": "मासाशौचं",
+          "gloss": "month-long impurity (māsa-āśaucam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists (vidyate)"
+        },
+        {
+          "deva": "दीक्षितानां",
+          "gloss": "of the consecrated (dīkṣitānām)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all (sarveṣām)"
+        },
+        {
+          "deva": "राज्ञां",
+          "gloss": "of kings (rājñām)"
+        },
+        {
+          "deva": "सवनिधेस्तथा",
+          "gloss": "and likewise for one whose treasure is all (sarva-nidheḥ tathā) (uncertain) [OCR spelling; cf. सर्वनिधेस्तथा]"
+        }
+      ]
+    },
+    {
+      "number": "10.5",
+      "translation": "In a sattra and in the rite of giving, cooked food is censured; he should perform the vajra penance for five nights; he should perform the middle one for six days.",
+      "words": [
+        {
+          "deva": "ससत्रे",
+          "gloss": "in a sattra (sa-satre)"
+        },
+        {
+          "deva": "दानधर्मं",
+          "gloss": "in the rite of giving (dāna-dharme) [OCR spelling; cf. दानधर्मे]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "पकमन्नं",
+          "gloss": "cooked food (pakvam annam) [OCR spelling; cf. पक्वमन्नं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "गर्हितम्‌",
+          "gloss": "censured (garhitam)"
+        },
+        {
+          "deva": "पञ्चरात्रं",
+          "gloss": "for five nights (pañcarātram)"
+        },
+        {
+          "deva": "चरेदज्न'",
+          "gloss": "he should perform the vajra (cared vajram) [OCR corrupt; cf. चरेद्वज्रं]"
+        },
+        {
+          "deva": "षडहं",
+          "gloss": "for six days (ṣaḍaham)"
+        },
+        {
+          "deva": "मध्यमाचरेत्‌",
+          "gloss": "he should perform the middle one (madhyamam ācaret)"
+        }
+      ]
+    },
+    {
+      "number": "10.6",
+      "translation": "Likewise, in the case of other inedible things, he should act thus for two days. When there is no calamity, he should practice begging; dwelling in a house, [he may use] prepared food.",
+      "words": [
+        {
+          "deva": "तथा",
+          "gloss": "likewise (tathā)"
+        },
+        {
+          "deva": "चान्येष्वभोज्येषु",
+          "gloss": "and in other inedible things (ca anyeṣu abhojyeṣu)"
+        },
+        {
+          "deva": "यहमेव",
+          "gloss": "thus for two days (vyaham evam) [OCR corrupt; cf. व्यहमेवं]"
+        },
+        {
+          "deva": "समाचरेत्‌",
+          "gloss": "he should practice (samācaret)"
+        },
+        {
+          "deva": "अनापतसु",
+          "gloss": "in the absence of calamity (anāpatsu) [OCR spelling; cf. अनापत्सु]"
+        },
+        {
+          "deva": "चरेदूभक्ष्यं",
+          "gloss": "he should practice begging (cared bhaikṣyam) [OCR spelling; cf. चरेद्भैक्ष्यं]"
+        },
+        {
+          "deva": "सिद्ध",
+          "gloss": "prepared (siddham) [OCR spelling; cf. सिद्धं]"
+        },
+        {
+          "deva": "वस्तु",
+          "gloss": "food (vastu)"
+        },
+        {
+          "deva": "गृहे",
+          "gloss": "in a house (gṛhe)"
+        },
+        {
+          "deva": "वसन्‌",
+          "gloss": "dwelling (vasan)"
+        }
+      ]
+    },
+    {
+      "number": "10.7",
+      "translation": "He should perform the vajra for ten nights; in times of calamity he should perform it for three days. And having eaten [food] of all fallen ones, he should perform the Cāndrāyaṇa vow.",
+      "words": [
+        {
+          "deva": "दशरान्नेचरेदज्रमापत्सु",
+          "gloss": "for ten nights (daśarātram); he should perform the vajra (cared vajram); in calamities (āpatsu) [OCR fused form; cf. दशरात्रं चरेद्वज्रम् आपत्सु]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "त्यहं",
+          "gloss": "for three days (tryaham) [OCR spelling; cf. त्र्यहं]"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "he should perform (caret)"
+        },
+        {
+          "deva": "पतितानां",
+          "gloss": "of the fallen (patitānām)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all (sarveṣām)"
+        },
+        {
+          "deva": "भुक्वा",
+          "gloss": "having eaten (bhuktvā) [OCR spelling; cf. भुक्त्वा]"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "the Cāndrāyaṇa vow (cāndrāyaṇam)"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "he should perform (caret)"
+        }
+      ]
+    },
+    {
+      "number": "10.8",
+      "translation": "On each day of the month [he should do it] with delight; otherwise he would become fallen. Or once each year this should be [done] for a learned brāhmaṇa.",
+      "words": [
+        {
+          "deva": "प्रतिमास्दिनं",
+          "gloss": "on each day of the month (prati-māsa-dinam) [OCR spelling; cf. प्रतिमासदिनं]"
+        },
+        {
+          "deva": "हृ्मन्यथा",
+          "gloss": "with delight / eagerly (hṛṣṭam) (uncertain); otherwise (anyathā) [OCR fused form; cf. हृष्टम् अन्यथा]"
+        },
+        {
+          "deva": "पतितो",
+          "gloss": "fallen (patitaḥ)"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "he would become (bhavet)"
+        },
+        {
+          "deva": "प्रतिसंवत्सरं",
+          "gloss": "every year (prati-saṃvatsaram)"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or even (vā api)"
+        },
+        {
+          "deva": "श्रोत्रियस्य",
+          "gloss": "of a learned brāhmaṇa (śrotriyasya)"
+        },
+        {
+          "deva": "भवेदिदम्‌",
+          "gloss": "this would be (bhavet idam)"
+        }
+      ]
+    },
+    {
+      "number": "10.9",
+      "translation": "A brahmacārin, and a yati, a student, one who supports his teacher, a traveler, and one whose livelihood is diminished—these six are declared mendicants.",
+      "words": [
+        {
+          "deva": "ब्रह्मचारी",
+          "gloss": "a brahmacārin (brahmacārī) [OCR spelling; cf. ब्रह्मेचारी]"
+        },
+        {
+          "deva": "यतिश्चापि",
+          "gloss": "and a yati (yatiḥ ca api)"
+        },
+        {
+          "deva": "विद्यार्थी",
+          "gloss": "a student (vidyārthī)"
+        },
+        {
+          "deva": "गुरुपोषकः",
+          "gloss": "one who supports his teacher (guru-poṣakaḥ)"
+        },
+        {
+          "deva": "अध्वगः",
+          "gloss": "a traveler (adhvagaḥ)"
+        },
+        {
+          "deva": "क्षीणवृत्तिश्च",
+          "gloss": "and one whose livelihood is diminished (kṣīṇa-vṛttiḥ ca)"
+        },
+        {
+          "deva": "षडेते",
+          "gloss": "these six (ṣaṭ ete)"
+        },
+        {
+          "deva": "भिक्षुकाः",
+          "gloss": "mendicants (bhikṣukāḥ)"
+        },
+        {
+          "deva": "स्मृताः",
+          "gloss": "are declared (smṛtāḥ)"
+        }
+      ]
+    },
+    {
+      "number": "10.10",
+      "translation": "For the sick, the poor, one fallen away from his family, or one who has set out on a journey, mendicancy is prescribed.",
+      "words": [
+        {
+          "deva": "व्याधितस्य",
+          "gloss": "of the sick (vyādhitasya)"
+        },
+        {
+          "deva": "दरिद्रस्य",
+          "gloss": "of the poor (daridrasya)"
+        },
+        {
+          "deva": "कटुम्बाटमरच्युतस्य",
+          "gloss": "of one fallen away from his family (kuṭumbāt pracyutasya) [OCR spelling; cf. कुटुम्बात्प्रच्युतस्य]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "अध्वानां",
+          "gloss": "on a journey (adhvānam) [OCR spelling; cf. अध्वानं]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "प्रयातस्य",
+          "gloss": "of one who has set out (prayātasya)"
+        },
+        {
+          "deva": "भैक्ष्यचर्यां",
+          "gloss": "mendicancy (bhaikṣya-caryā) [OCR spelling; cf. भैक्ष्यचर्या]"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed (vidhīyate)"
+        }
+      ]
+    },
+    {
+      "number": "10.11",
+      "translation": "A brahmacārin bitten by a dog should thus perform [the penance] for three days; a householder, however, for two nights, or for one day if he maintains the sacred fire.",
+      "words": [
+        {
+          "deva": "बरह्मचारी",
+          "gloss": "a brahmacārin (brahmacārī) [OCR spelling; cf. ब्रह्मचारी]"
+        },
+        {
+          "deva": "शुना",
+          "gloss": "by a dog (śunā)"
+        },
+        {
+          "deva": "दष्टरूयहमेवं",
+          "gloss": "bitten (daṣṭaḥ); thus for three days (tryaham evam) [OCR fused form; cf. दष्टस् त्र्यहमेवं]"
+        },
+        {
+          "deva": "समाचरेत्‌",
+          "gloss": "he should perform (samācaret)"
+        },
+        {
+          "deva": "गृहस्थस्तु",
+          "gloss": "but a householder (gṛhasthaḥ tu)"
+        },
+        {
+          "deva": "द्विरात्रं",
+          "gloss": "for two nights (dvirātram)"
+        },
+        {
+          "deva": "बाप्येकाहं",
+          "gloss": "or even (vā api); for one day (ekāham) [OCR fused form; cf. वाप्य् एकाहं]"
+        },
+        {
+          "deva": "वाभ्रिहोत्रवान्‌",
+          "gloss": "or one maintaining the sacred fire (vā agnihotravān) [OCR spelling; cf. वाग्निहोत्रवान्]"
+        }
+      ]
+    },
+    {
+      "number": "10.12",
+      "translation": "But for one bitten above the navel, that same [penance] becomes double; that same is doubled on the face, and on the head fourfold.",
+      "words": [
+        {
+          "deva": "नाभेरूध्व",
+          "gloss": "above the navel (nābheḥ ūrdhvam) [OCR spelling; cf. नाभेरूर्ध्वं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "दष्टस्य",
+          "gloss": "of the bitten one (daṣṭasya)"
+        },
+        {
+          "deva": "तदेव",
+          "gloss": "that same (tad eva)"
+        },
+        {
+          "deva": "द्विगुणं",
+          "gloss": "twofold (dvi-guṇam)"
+        },
+        {
+          "deva": "मवेत्‌",
+          "gloss": "would become (bhavet) [OCR spelling; cf. भवेत्]"
+        },
+        {
+          "deva": "तदेव",
+          "gloss": "that same (tad eva)"
+        },
+        {
+          "deva": "द्विगुणं",
+          "gloss": "twofold (dvi-guṇam)"
+        },
+        {
+          "deva": "वक्त्रे",
+          "gloss": "on the face (vaktre)"
+        },
+        {
+          "deva": "मूर्धि",
+          "gloss": "on the head (mūrdhni) [OCR spelling; cf. मूर्ध्नि]"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed (ca eva)"
+        },
+        {
+          "deva": "चतुगुणम्‌",
+          "gloss": "fourfold (catur-guṇam) [OCR spelling; cf. चतुर्गुणम्]"
+        }
+      ]
+    },
+    {
+      "number": "10.13",
+      "translation": "But thereafter, since one who has bathed is purified by bathing alone, in all circumstances he himself is then as one who has gone forth.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "henceforth (ataḥ)"
+        },
+        {
+          "deva": "उध्वं",
+          "gloss": "afterwards (ūrdhvam) [OCR corrupt; cf. ऊर्ध्वं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "यत्स्नातः",
+          "gloss": "since he who has bathed (yat snātaḥ) (uncertain)"
+        },
+        {
+          "deva": "स्नानेनैव",
+          "gloss": "by bathing alone (snānena eva)"
+        },
+        {
+          "deva": "बिद्यध्यति",
+          "gloss": "is purified (viśudhyati) [OCR corrupt; cf. विशुध्यति]"
+        },
+        {
+          "deva": "सर्वेष्वेवावकाशेषु",
+          "gloss": "in all circumstances (sarveṣu eva avakāśeṣu)"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then (tadā)"
+        },
+        {
+          "deva": "प्र्रजितः",
+          "gloss": "gone forth / renunciant (pravrajitaḥ) [OCR spelling; cf. प्रव्रजितः]"
+        },
+        {
+          "deva": "स्वयम्‌",
+          "gloss": "himself (svayam)"
+        }
+      ]
+    },
+    {
+      "number": "10.14",
+      "translation": "Whether a non-observer of vows or an observer of vows, a twice-born man thus bitten by a dog, having seen a fire being offered into, becomes pure immediately.",
+      "words": [
+        {
+          "deva": "अव्रती",
+          "gloss": "one without a vow (avratī)"
+        },
+        {
+          "deva": "सत्रती",
+          "gloss": "one with a vow (savratī) [OCR spelling; cf. सव्रती]"
+        },
+        {
+          "deva": "बापि",
+          "gloss": "or even (vā api) [OCR corrupt; cf. वापि]"
+        },
+        {
+          "deva": "शुना",
+          "gloss": "by a dog (śunā)"
+        },
+        {
+          "deva": "दष्टस्तथा",
+          "gloss": "thus bitten (daṣṭaḥ tathā)"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born (dvijaḥ)"
+        },
+        {
+          "deva": "दष्ट्वान्नि",
+          "gloss": "having seen the fire (dṛṣṭāgnim) [OCR corrupt; cf. दृष्टाग्निं]"
+        },
+        {
+          "deva": "हयमानं",
+          "gloss": "being offered into (hūyamānam) [OCR spelling; cf. हूयमानं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "सथ",
+          "gloss": "immediately (sadyaḥ) [OCR form uncertain; cf. सद्य]"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed (eva)"
+        },
+        {
+          "deva": "ज्ुचिभवेत्‌",
+          "gloss": "he would become pure (śuciḥ bhavet) [OCR corrupt; cf. शुचिर्भवेत्]"
+        }
+      ]
+    },
+    {
+      "number": "10.15",
+      "translation": "But a brāhmaṇa woman bitten by a dog should cast her gaze upon the moon; when the moon is not seen, how should expiation be [performed]?",
+      "words": [
+        {
+          "deva": "आद्यणी",
+          "gloss": "a brāhmaṇa woman (brāhmaṇī) [OCR form uncertain; cf. ब्राह्मणी]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "श्चुना",
+          "gloss": "by a dog (śunā) [OCR spelling; cf. शुना]"
+        },
+        {
+          "deva": "दष्टा",
+          "gloss": "bitten (daṣṭā)"
+        },
+        {
+          "deva": "सोमे",
+          "gloss": "on the moon (some)"
+        },
+        {
+          "deva": "दृष्टिं",
+          "gloss": "gaze (dṛṣṭim)"
+        },
+        {
+          "deva": "निपातयेत्‌",
+          "gloss": "she should cast (nipātayet)"
+        },
+        {
+          "deva": "अदा",
+          "gloss": "when (yadā) [OCR corrupt; cf. यदा]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "दृश्यते",
+          "gloss": "is seen (dṛśyate)"
+        },
+        {
+          "deva": "सोमः",
+          "gloss": "the moon (somaḥ)"
+        },
+        {
+          "deva": "प्रायश्चित्तं",
+          "gloss": "expiation (prāyaścittam)"
+        },
+        {
+          "deva": "कथं",
+          "gloss": "how (katham)"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "would be (bhavet)"
+        }
+      ]
+    },
+    {
+      "number": "10.16",
+      "translation": "In whatever direction the moon has gone, she should look in that direction; purified by the moon's course, she becomes pure by the five cow-products.",
+      "words": [
+        {
+          "deva": "यां",
+          "gloss": "which (yām)"
+        },
+        {
+          "deva": "दिशं",
+          "gloss": "direction (diśam)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "गतः",
+          "gloss": "gone (gataḥ)"
+        },
+        {
+          "deva": "सोमस्तां",
+          "gloss": "the moon (somaḥ); that (tām) [OCR fused form; cf. सोमस् तां]"
+        },
+        {
+          "deva": "दिशं",
+          "gloss": "direction (diśam)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed (tu)"
+        },
+        {
+          "deva": "विरोकयेन्‌",
+          "gloss": "she should look at (vilokayet) [OCR corrupt; cf. विलोकयेत्]"
+        },
+        {
+          "deva": "सोममर्गेण",
+          "gloss": "by the moon's course (soma-mārgeṇa) [OCR spelling; cf. सोममार्गेण]"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she (sā)"
+        },
+        {
+          "deva": "पृता",
+          "gloss": "purified (pūtā) [OCR corrupt; cf. पूता]"
+        },
+        {
+          "deva": "पञ्चगव्येन",
+          "gloss": "by the five cow-products (pañca-gavyena)"
+        },
+        {
+          "deva": "ह्युध्यति",
+          "gloss": "becomes pure (śudhyati) [OCR corrupt; cf. शुध्यति]"
+        }
+      ]
+    },
+    {
+      "number": "10.colophon",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Ninth Chapter named the procedure of expiation for eating the inedible.",
+      "words": [
+        {
+          "deva": "इ्याङ्गिरसधर्मशास््े",
+          "gloss": "thus in the Aṅgiras Dharmaśāstra (iti Aṅgiras-dharmaśāstre) [OCR spelling; cf. इत्याङ्गिरसधर्मशास्त्रे]"
+        },
+        {
+          "deva": "अभक्ष्यभक्षणप्रायरिचत्तविधिर्नाम",
+          "gloss": "named the procedure of expiation for eating the inedible (abhakṣya-bhakṣaṇa-prāyaścitta-vidhiḥ nāma) [OCR spelling; cf. अभक्ष्यभक्षणप्रायश्चित्तविधिर्नाम]"
+        },
+        {
+          "deva": "नवमोऽध्यायः",
+          "gloss": "ninth chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "10.heading",
+      "reading": "नवमोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: नवमोऽध्यायः)."
+    },
+    {
+      "unit": "10.topic-1",
+      "reading": "अमक््यामक्षणप्रायस्चित्तम्‌",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "10.1",
+      "reading": "अन्तर्दशाहे भुक्त्वान्नं सूतके मृतेऽपि वा दशरात्र पिवेद्रज्र ब्राह्मणो ब्राह्मणस्य तु",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 10 tokens; examples: मृतेऽपि, दशरात्र, पिवेद्रज्र)."
+    },
+    {
+      "unit": "10.2",
+      "reading": "्षुत्रियस्याधमासं तु विशः पच्वाधिकं तथा शुद्रस्येव तु युक्स्वान्नं त्निभिर्मासिव्यपोहति",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 9 tokens; examples: ्षुत्रियस्याधमासं, पच्वाधिकं, शुद्रस्येव, युक्स्वान्नं, त्निभिर्मासिव्यपोहति)."
+    },
+    {
+      "unit": "10.3",
+      "reading": "आदहिताभिलिरात्रेण ब्र्मक्षत्रविशामपि पच्चरात्रं चरेद्‌ भुक्स्वा श्रोत्रियस्यान्निहोत्रिणः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 6 tokens; examples: आदहिताभिलिरात्रेण, ब्र्मक्षत्रविशामपि, पच्चरात्रं, चरेद्‌, भुक्स्वा)."
+    },
+    {
+      "unit": "10.4",
+      "reading": "अत ऊर्वं तु स्नातानां मासाशौचं न विद्यते दीक्षितानां च सर्वेषां राज्ञां सवनिधेस्तथा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (2 flagged of 12 tokens; examples: ऊर्वं, सवनिधेस्तथा)."
+    },
+    {
+      "unit": "10.5",
+      "reading": "ससत्रे दानधर्मं च पकमन्नं तु गर्हितम्‌ पञ्चरात्रं चरेदज्न' षडहं मध्यमाचरेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 10 tokens; examples: दानधर्मं, पकमन्नं, गर्हितम्‌, चरेदज्न', मध्यमाचरेत्‌)."
+    },
+    {
+      "unit": "10.6",
+      "reading": "तथा चान्येष्वभोज्येषु यहमेव समाचरेत्‌ अनापतसु चरेदूभक्ष्यं सिद्ध वस्तु गृहे वसन्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 10 tokens; examples: यहमेव, समाचरेत्‌, अनापतसु, चरेदूभक्ष्यं, सिद्ध)."
+    },
+    {
+      "unit": "10.7",
+      "reading": "दशरान्नेचरेदज्रमापत्सु च त्यहं चरेत्‌ पतितानां च सर्वेषां भुक्वा चान्द्रायणं चरेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 10 tokens; examples: दशरान्नेचरेदज्रमापत्सु, त्यहं, चरेत्‌, भुक्वा, चरेत्‌)."
+    },
+    {
+      "unit": "10.8",
+      "reading": "प्रतिमास्दिनं हृ्मन्यथा पतितो भवेत्‌ प्रतिसंवत्सरं वापि श्रोत्रियस्य भवेदिदम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 8 tokens; examples: प्रतिमास्दिनं, हृ्मन्यथा, भवेत्‌, भवेदिदम्‌)."
+    },
+    {
+      "unit": "10.9",
+      "reading": "ब्रह्मचारी यतिश्चापि विद्यार्थी गुरुपोषकः अध्वगः क्षीणवृत्तिश्च षडेते भिक्षुकाः स्मृताः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 9 tokens; examples: ब्रह्मचारी)."
+    },
+    {
+      "unit": "10.10",
+      "reading": "व्याधितस्य दरिद्रस्य कटुम्बाटमरच्युतस्य च अध्वानां वा प्रयातस्य भैक्ष्यचर्यां विधीयते",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 9 tokens; examples: कटुम्बाटमरच्युतस्य, अध्वानां, भैक्ष्यचर्यां)."
+    },
+    {
+      "unit": "10.11",
+      "reading": "बरह्मचारी शुना दष्टरूयहमेवं समाचरेत्‌ गृहस्थस्तु द्विरात्रं बाप्येकाहं वाभ्रिहोत्रवान्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 8 tokens; examples: बरह्मचारी, दष्टरूयहमेवं, समाचरेत्‌, बाप्येकाहं, वाभ्रिहोत्रवान्‌)."
+    },
+    {
+      "unit": "10.12",
+      "reading": "नाभेरूध्व तु दष्टस्य तदेव द्विगुणं मवेत्‌ तदेव द्विगुणं वक्त्रे मूर्धि चेव चतुगुणम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 12 tokens; examples: नाभेरूध्व, मवेत्‌, मूर्धि, चतुगुणम्‌)."
+    },
+    {
+      "unit": "10.13",
+      "reading": "अत उध्वं तु यत्स्नातः स्नानेनैव बिद्यध्यति सर्वेष्वेवावकाशेषु तदा प्र्रजितः स्वयम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 10 tokens; examples: उध्वं, बिद्यध्यति, प्र्रजितः, स्वयम्‌)."
+    },
+    {
+      "unit": "10.14",
+      "reading": "अव्रती सत्रती बापि शुना दष्टस्तथा द्विजः दष्ट्वान्नि हयमानं तु सथ एव ज्ुचिभवेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 12 tokens; examples: सत्रती, बापि, दष्ट्वान्नि, हयमानं, सथ)."
+    },
+    {
+      "unit": "10.15",
+      "reading": "आद्यणी तु श्चुना दष्टा सोमे दृष्टिं निपातयेत्‌ अदा न दृश्यते सोमः प्रायश्चित्तं कथं भवेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 14 tokens; examples: आद्यणी, श्चुना, निपातयेत्‌, अदा, भवेत्‌)."
+    },
+    {
+      "unit": "10.16",
+      "reading": "यां दिशं तु गतः सोमस्तां दिशं तु विरोकयेन्‌ सोममर्गेण सा पृता पञ्चगव्येन ह्युध्यति",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 13 tokens; examples: सोमस्तां, विरोकयेन्‌, सोममर्गेण, पृता, ह्युध्यति)."
+    },
+    {
+      "unit": "10.colophon",
+      "reading": "इ्याङ्गिरसधर्मशास््े अभक्ष्यभक्षणप्रायरिचत्तविधिर्नाम नवमोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (2 flagged of 3 tokens; examples: इ्याङ्गिरसधर्मशास््े, अभक्ष्यभक्षणप्रायरिचत्तविधिर्नाम). Contains OCR-only interleaved line(s) at raw line(s) 3968; these are retained in the OCR sequence and marked in the glosses/translation."
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "title": "Āṅgirasa Smṛti, chapter 2",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (aangirasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains the pūrvārdha and the twelve adhyāyas of the uttarārdha with opening invocations, headings, interleaved topic headings/expansions, and colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/aangirasa-smriti-ocr.txt",
+    "sha256": "e6ab606bf673733749dfb9374e101608efc88df9fcd349eb06689c739ec0ac01",
+    "method": "Devanāgarī, token order, spelling, fused forms, ZWNJs, accents, apostrophes and whitespace token boundaries follow the downloaded Gurumandal Smṛti Sandarbha Volume 5 OCR excerpt. Running book-title headers and title-header/page-number lines, standalone page/printed verse numerals, scanner debris, and obvious markup characters (parentheses/brackets, quotes, bars, asterisks, dandas and punctuation) are omitted; parenthetical Devanāgarī tokens are retained with the parentheses removed. All other OCR spellings, corruptions, fused forms and interleaved OCR-only headings/fragments are preserved in order without silent repair. Printed verse numbers are frequently corrupt, missing, duplicate or displaced; numbered units are labelled sequentially as N.1, N.2, … matching the parallel GRETIL Adyar Library edition sequence where aligned, and marker anomalies are recorded in the reading uncertainties. Chapter 1 is the pūrvārdha; chapters 2–13 are the twelve uttarārdha adhyāyas. English translations and all per-token glosses are original provisional renderings of this OCR witness; the parallel GRETIL text was consulted only to resolve lexical sense where OCR forms are corrupt, and OCR uncertainties/extra interleaved matter are marked heavily in glosses, translations and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanāgarī spelling is silently normalised or repaired. Running book-title headers, page numbers, printed verse numerals and markup artifacts are omitted; all remaining OCR spellings, fused forms, accents, apostrophes and zero-width non-joiners are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties; OCR-only interleaved headings/fragments are retained in their verse/unit position and identified. English translations are provisional close renderings based on the OCR witness, using the parallel GRETIL recension for lexical resolution where the OCR witness is corrupt; extra OCR-only interleaved lines are also noted.",
+  "verses": [
+    {
+      "number": "2.invocation",
+      "translation": "Homage to Śrī Gaṇeśa [OCR spelling].",
+      "words": [
+        {
+          "deva": "श्रीगणशाय",
+          "gloss": "to Śrī Gaṇeśa [OCR spelling]"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        }
+      ]
+    },
+    {
+      "number": "2.title",
+      "translation": "The Āṅgirasa Smṛti [OCR title form].",
+      "words": [
+        {
+          "deva": "आज्गरसमस््ातः",
+          "gloss": "Āṅgirasa Smṛti [OCR corrupt title form]"
+        }
+      ]
+    },
+    {
+      "number": "2.part-heading",
+      "translation": "Uttarāṅgirasam [OCR part heading].",
+      "words": [
+        {
+          "deva": "उत्तराह्धिरसम्‌",
+          "gloss": "Uttarāṅgirasam [OCR corrupt part heading]"
+        }
+      ]
+    },
+    {
+      "number": "2.heading",
+      "translation": "First Chapter",
+      "words": [
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "first (prathamaḥ); chapter (adhyāyaḥ) [OCR fused form; cf. प्रथमो ऽध्यायः]"
+        }
+      ]
+    },
+    {
+      "number": "2.topic-1",
+      "translation": "OCR subject heading: 'description of dharma and expiation of the three ...'.",
+      "words": [
+        {
+          "deva": "धमपपन्‌ध्रायधित्तानांव्णनम्‌",
+          "gloss": "description of dharma, assembly and expiation of the three [OCR corrupt heading]"
+        }
+      ]
+    },
+    {
+      "number": "2.1",
+      "translation": "Having bowed to the deity of universal form, the lord of the three worlds, Aṅgiras spoke this for the sake of seeing dharma.",
+      "words": [
+        {
+          "deva": "विश्वरूपं",
+          "gloss": "of universal form (viśvarūpam)"
+        },
+        {
+          "deva": "नमस्कृत्य",
+          "gloss": "having bowed to (namaskṛtya)"
+        },
+        {
+          "deva": "देवं",
+          "gloss": "the deity (devam)"
+        },
+        {
+          "deva": "त्रिभुवनेश्वरम्‌",
+          "gloss": "lord of the three worlds (tribhuvaneśvaram)"
+        },
+        {
+          "deva": "धमेस्य",
+          "gloss": "of dharma (dharmasya) [OCR corrupt; cf. धर्मस्य]"
+        },
+        {
+          "deva": "दशनार्थाय",
+          "gloss": "for the purpose of seeing (darśana-arthāya) [OCR spelling; cf. दर्शनार्थाय]"
+        },
+        {
+          "deva": "अद्भिर",
+          "gloss": "Aṅgiras [OCR corrupt; cf. अङ्गिरा]"
+        },
+        {
+          "deva": "इदमन्रवीत",
+          "gloss": "said this (idam abravīt) [OCR spelling; cf. इदमब्रवीत्]"
+        }
+      ]
+    },
+    {
+      "number": "2.2",
+      "translation": "Now I shall declare, from the beginning, the authoritative procedure of the three: dharma, the assembly, and the course of expiation.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now (atha)"
+        },
+        {
+          "deva": "त्रयाणां",
+          "gloss": "of the three (trayāṇām)"
+        },
+        {
+          "deva": "वक्ष्यामि",
+          "gloss": "I shall declare (vakṣyāmi)"
+        },
+        {
+          "deva": "प्रमाणं",
+          "gloss": "authority or standard (pramāṇam)"
+        },
+        {
+          "deva": "विधिमादितः",
+          "gloss": "the procedure from the beginning (vidhim āditaḥ)"
+        },
+        {
+          "deva": "धमेस्य",
+          "gloss": "of dharma (dharmasya) [OCR corrupt; cf. धर्मस्य]"
+        },
+        {
+          "deva": "पषदश्चेव",
+          "gloss": "and of the assembly (parṣadaḥ ca eva) [OCR corrupt; cf. पर्षदश्चैव]"
+        },
+        {
+          "deva": "प्रायस्चिन्तक्रमस्य",
+          "gloss": "of the course of expiation (prāyaścitta-kramasya) [OCR spelling; cf. प्रायश्चित्तक्रमस्य]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        }
+      ]
+    },
+    {
+      "number": "2.3",
+      "translation": "Expiation has been ordained fourfold by the upholders of dharma; the assembly is declared tenfold, or in brief threefold.",
+      "words": [
+        {
+          "deva": "प्रायरिचत्तं",
+          "gloss": "expiation (prāyaścittam) [OCR spelling; cf. प्रायश्चित्तं]"
+        },
+        {
+          "deva": "चतुष्पादं",
+          "gloss": "fourfold or four-footed (catuṣpādam)"
+        },
+        {
+          "deva": "विहितं",
+          "gloss": "ordained (vihitam)"
+        },
+        {
+          "deva": "धमंकठ",
+          "gloss": "by the upholders of dharma (dharma-kartṛbhiḥ) [OCR form uncertain; cf. धर्मकर्तृभिः]"
+        },
+        {
+          "deva": "भिः",
+          "gloss": "by the upholders of dharma (dharma-kartṛbhiḥ) [OCR form uncertain; cf. धर्मकर्तृभिः]"
+        },
+        {
+          "deva": "परिष््शधा",
+          "gloss": "the assembly tenfold (pariṣad daśadhā) [OCR spelling; cf. परिषद्दशधा]"
+        },
+        {
+          "deva": "प्रोक्ता",
+          "gloss": "declared (proktā)"
+        },
+        {
+          "deva": "त्रिविधा",
+          "gloss": "threefold (trividhā)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "समासतः",
+          "gloss": "in summary (samāsataḥ)"
+        }
+      ]
+    },
+    {
+      "number": "2.4",
+      "translation": "But whatever was then declared as authoritative in its entirety by Aṅgiras—the authoritative determination of the immeasurable comes with difficulty.",
+      "words": [
+        {
+          "deva": "प्रमाणाभिहितं",
+          "gloss": "declared as authoritative (pramāṇa-abhihitam)"
+        },
+        {
+          "deva": "यत्त॒",
+          "gloss": "and what (yat tu) [OCR spelling; cf. यत्तु]"
+        },
+        {
+          "deva": "सवमङ्गिरसा",
+          "gloss": "all by Aṅgiras (sarvam Aṅgirasā) [OCR spelling; cf. सर्वमङ्गिरसा]"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then (tadā)"
+        },
+        {
+          "deva": "अप्रमेयप्रमाणस्य",
+          "gloss": "of the authoritative measure of the immeasurable (aprameya-pramāṇasya)"
+        },
+        {
+          "deva": "दुःखेनाधिगमो",
+          "gloss": "attainment through difficulty (duḥkhena adhigamaḥ)"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "would be (bhavet)"
+        }
+      ]
+    },
+    {
+      "number": "2.5",
+      "translation": "Therefore Aṅgiras composed this meritorious Dharmaśāstra, making manifest purification through attendance, instruction in vows, and conduct.",
+      "words": [
+        {
+          "deva": "तस्मादङ्धिरसा",
+          "gloss": "therefore by Aṅgiras (tasmāt Aṅgirasā) [OCR spelling; cf. तस्मादङ्गिरसा]"
+        },
+        {
+          "deva": "पुण्यं",
+          "gloss": "meritorious (puṇyam)"
+        },
+        {
+          "deva": "धमशाखमिदं",
+          "gloss": "this Dharmaśāstra (dharmaśāstram idam) [OCR corrupt; cf. धर्मशास्त्रमिदं]"
+        },
+        {
+          "deva": "तम्‌",
+          "gloss": "made or composed (kṛtam) [OCR corrupt; cf. कृतम्]"
+        },
+        {
+          "deva": "उपस्थानत्रतादेशचर्या्ुद्धिप्रकाशनम्‌",
+          "gloss": "making manifest purification through attendance, instruction in vows, and conduct (upasthāna-vrata-ādeśa-caryā-śuddhi-prakāśanam; source reads vranādeśa) [OCR spelling; cf. उपस्थानव्रनादेशचर्याशुद्धिप्रकाशनम्]"
+        }
+      ]
+    },
+    {
+      "number": "2.6",
+      "translation": "That dharma which has been made is to be known as indeed resting on its own foundation; and the eternal dharma has been declared as having four means.",
+      "words": [
+        {
+          "deva": "स",
+          "gloss": "that (saḥ)"
+        },
+        {
+          "deva": "धर्मस्तु",
+          "gloss": "dharma indeed (dharmaḥ tu)"
+        },
+        {
+          "deva": "कृतो",
+          "gloss": "made (kṛtaḥ)"
+        },
+        {
+          "deva": "शेयः",
+          "gloss": "is to be known (jñeyaḥ) [OCR corrupt; cf. ज्ञेयः]"
+        },
+        {
+          "deva": "स्वाधिष्ठानक",
+          "gloss": "having its own foundation (svādhiṣṭhānakaḥ)"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed (eva)"
+        },
+        {
+          "deva": "वे",
+          "gloss": "truly (vai) [OCR form uncertain; cf. वै]"
+        },
+        {
+          "deva": "अतुभिः",
+          "gloss": "by four (caturbhiḥ) [OCR corrupt; cf. चतुर्भिः]"
+        },
+        {
+          "deva": "साधनेश्चेव",
+          "gloss": "and by means (sādhanaiḥ ca eva) [OCR spelling; cf. साधनैश्चैव]"
+        },
+        {
+          "deva": "धमः",
+          "gloss": "dharma (dharmaḥ) [OCR corrupt; cf. धर्मः]"
+        },
+        {
+          "deva": "भरोक्तः",
+          "gloss": "declared (proktaḥ) [OCR spelling; cf. प्रोक्तः]"
+        },
+        {
+          "deva": "सनातनः",
+          "gloss": "eternal (sanātanaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "2.7",
+      "translation": "Having first cited what was stated by the upholders of dharma, afterwards, in accordance with the task and according to ability, they should show favor.",
+      "words": [
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done or taken (kṛtvā)"
+        },
+        {
+          "deva": "पूरवमुदादाय",
+          "gloss": "first having brought forward or cited (pūrvam udāhārya) [OCR spelling; cf. पूर्वमुदाहार्य]"
+        },
+        {
+          "deva": "यथोक्त",
+          "gloss": "as stated (yathoktam) [OCR spelling; cf. यथोक्तं]"
+        },
+        {
+          "deva": "धर्मत",
+          "gloss": "by the upholders of dharma (dharma-kartṛbhiḥ) [OCR corrupt; cf. धर्मकर्तृभिः]"
+        },
+        {
+          "deva": "भिः",
+          "gloss": "by the upholders of dharma (dharma-kartṛbhiḥ) [OCR form uncertain; cf. धर्मकर्तृभिः]"
+        },
+        {
+          "deva": "पश्चात्कायानु",
+          "gloss": "afterwards in accordance with the task (paścāt kārya-anusāreṇa) [OCR corrupt; cf. पश्चात्कार्यानुसारेण]"
+        },
+        {
+          "deva": "सारेण",
+          "gloss": "afterwards in accordance with the task (paścāt kārya-anusāreṇa) [OCR form uncertain; cf. पश्चात्कार्यानुसारेण]"
+        },
+        {
+          "deva": "शक्त्या",
+          "gloss": "according to ability (śaktyā)"
+        },
+        {
+          "deva": "कुयरनुप्रहम्‌",
+          "gloss": "they should show favor or grace (kuryuḥ anugraham) [OCR spelling; cf. कुर्युरनुग्रहम्]"
+        }
+      ]
+    },
+    {
+      "number": "2.8",
+      "translation": "That unsurpassed Dharmaśāstra which was previously declared by the seers is authoritative for all, as a description of the dharma of the world.",
+      "words": [
+        {
+          "deva": "यत्परवमृषिभिः",
+          "gloss": "what previously by the seers (yat pūrvam ṛṣibhiḥ) [OCR spelling; cf. यत्पूर्वमृषिभिः]"
+        },
+        {
+          "deva": "प्रोक्तः",
+          "gloss": "declared (proktam) [OCR spelling; cf. प्रोक्तं]"
+        },
+        {
+          "deva": "धर्मशाखमनुत्तमम्‌",
+          "gloss": "the unsurpassed Dharmaśāstra (dharmaśāstram anuttamam) [OCR spelling; cf. धर्मशास्त्रमनुत्तमम्]"
+        },
+        {
+          "deva": "तत्पमाणं",
+          "gloss": "that is authoritative (tat pramāṇam) [OCR spelling; cf. तत्प्रमाणं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but or indeed (tu)"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "for all (sarveṣām)"
+        },
+        {
+          "deva": "छोकधर्मानुवणनम्‌",
+          "gloss": "description of the dharma of the world (loka-dharma-anuvarṇanam) [OCR spelling; cf. लोकधर्मानुवर्णनम्]"
+        }
+      ]
+    },
+    {
+      "number": "2.9",
+      "translation": "For, having transgressed the words of those great souls, even learned men endowed with intelligence cannot speak anything else.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "दहि",
+          "gloss": "for (hi) [OCR spelling; cf. हि]"
+        },
+        {
+          "deva": "तेषामतिक्रम्य",
+          "gloss": "having transgressed those (teṣām atikramya)"
+        },
+        {
+          "deva": "वचनानि",
+          "gloss": "words (vacanāni)"
+        },
+        {
+          "deva": "महात्मनाम्‌",
+          "gloss": "of the great souls (mahātmanām)"
+        },
+        {
+          "deva": "प्रज्ञानेरपि",
+          "gloss": "even with intelligence or knowledge (prajñānaiḥ api) [OCR spelling; cf. प्रज्ञानैरपि]"
+        },
+        {
+          "deva": "विद्द्धिः",
+          "gloss": "by the learned (vidvadbhiḥ) [OCR spelling; cf. विद्वद्भिः]"
+        },
+        {
+          "deva": "शक्यमन्यतप्रभाषितुम्‌",
+          "gloss": "it is possible to speak otherwise (śakyam anyat prabhāṣitum) [OCR spelling; cf. शक्यमन्यत्प्रभाषितुम्]"
+        }
+      ]
+    },
+    {
+      "number": "2.10",
+      "translation": "An action done according to one's own inclination, devoid of knowledge of the injunction, is like the play of children; all that would be fruitless.",
+      "words": [
+        {
+          "deva": "खासिप्रायङ्कृतं",
+          "gloss": "done according to one's own inclination (svābhīprāya-kṛtam) [OCR corrupt; cf. स्वाभिप्रायकृतं]"
+        },
+        {
+          "deva": "कम",
+          "gloss": "action (karma) [OCR corrupt; cf. कर्म]"
+        },
+        {
+          "deva": "विधिविज्ञानवजितम्‌",
+          "gloss": "devoid of knowledge of the injunction (vidhi-vijñāna-varjitam) [OCR spelling; cf. विधिविज्ञानवर्जितम्]"
+        },
+        {
+          "deva": "क्रीडाकमेव",
+          "gloss": "like the action of play (krīḍā-karma iva) [OCR spelling; cf. क्रीडाकर्मेव]"
+        },
+        {
+          "deva": "बालानां",
+          "gloss": "of children (bālānām)"
+        },
+        {
+          "deva": "तत्सवं",
+          "gloss": "all that (tat sarvam) [OCR spelling; cf. तत्सर्वं]"
+        },
+        {
+          "deva": "स्यान्निरथकम्‌",
+          "gloss": "would be fruitless (syāt nirarthakam) [OCR spelling; cf. स्यान्निरर्थकम्]"
+        }
+      ]
+    },
+    {
+      "number": "2.colophon",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the First Chapter named Upoddhāta.",
+      "words": [
+        {
+          "deva": "इत्याद्धिरसधममशास््र",
+          "gloss": "thus in the Aṅgiras Dharmaśāstra (iti aṅgirasa-dharmaśāstre) [OCR corrupt; cf. इत्यङ्गिरसधर्मशास्त्रे]"
+        },
+        {
+          "deva": "उपोद्धातो",
+          "gloss": "Upoddhāta (Introduction)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named (nāma)"
+        },
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "first (prathamaḥ); chapter (adhyāyaḥ) [OCR fused form; cf. प्रथमो ऽध्यायः]"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "2.invocation",
+      "reading": "श्रीगणशाय नमः",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "2.title",
+      "reading": "आज्गरसमस््ातः",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "2.part-heading",
+      "reading": "उत्तराह्धिरसम्‌",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "2.heading",
+      "reading": "प्रथमोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: प्रथमोऽध्यायः)."
+    },
+    {
+      "unit": "2.topic-1",
+      "reading": "धमपपन्‌ध्रायधित्तानांव्णनम्‌",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "2.1",
+      "reading": "विश्वरूपं नमस्कृत्य देवं त्रिभुवनेश्वरम्‌ धमेस्य दशनार्थाय अद्भिर इदमन्रवीत",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 8 tokens; examples: त्रिभुवनेश्वरम्‌, धमेस्य, दशनार्थाय, अद्भिर, इदमन्रवीत)."
+    },
+    {
+      "unit": "2.2",
+      "reading": "अथ त्रयाणां वक्ष्यामि प्रमाणं विधिमादितः धमेस्य पषदश्चेव प्रायस्चिन्तक्रमस्य च",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 9 tokens; examples: धमेस्य, पषदश्चेव, प्रायस्चिन्तक्रमस्य)."
+    },
+    {
+      "unit": "2.3",
+      "reading": "प्रायरिचत्तं चतुष्पादं विहितं धमंकठ भिः परिष््शधा प्रोक्ता त्रिविधा वा समासतः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 10 tokens; examples: प्रायरिचत्तं, धमंकठ, भिः, परिष््शधा)."
+    },
+    {
+      "unit": "2.4",
+      "reading": "प्रमाणाभिहितं यत्त॒ सवमङ्गिरसा तदा अप्रमेयप्रमाणस्य दुःखेनाधिगमो भवेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 7 tokens; examples: यत्त॒, सवमङ्गिरसा, भवेत्‌)."
+    },
+    {
+      "unit": "2.5",
+      "reading": "तस्मादङ्धिरसा पुण्यं धमशाखमिदं तम्‌ उपस्थानत्रतादेशचर्या्ुद्धिप्रकाशनम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 5 tokens; examples: तस्मादङ्धिरसा, धमशाखमिदं, तम्‌, उपस्थानत्रतादेशचर्या्ुद्धिप्रकाशनम्‌)."
+    },
+    {
+      "unit": "2.6",
+      "reading": "स धर्मस्तु कृतो शेयः स्वाधिष्ठानक एव वे अतुभिः साधनेश्चेव धमः भरोक्तः सनातनः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 12 tokens; examples: शेयः, वे, अतुभिः, साधनेश्चेव, धमः)."
+    },
+    {
+      "unit": "2.7",
+      "reading": "कृत्वा पूरवमुदादाय यथोक्त धर्मत भिः पश्चात्कायानु सारेण शक्त्या कुयरनुप्रहम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (7 flagged of 9 tokens; examples: पूरवमुदादाय, यथोक्त, धर्मत, भिः, पश्चात्कायानु)."
+    },
+    {
+      "unit": "2.8",
+      "reading": "यत्परवमृषिभिः प्रोक्तः धर्मशाखमनुत्तमम्‌ तत्पमाणं तु सर्वेषां छोकधर्मानुवणनम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 7 tokens; examples: यत्परवमृषिभिः, प्रोक्तः, धर्मशाखमनुत्तमम्‌, तत्पमाणं, छोकधर्मानुवणनम्‌)."
+    },
+    {
+      "unit": "2.9",
+      "reading": "न दहि तेषामतिक्रम्य वचनानि महात्मनाम्‌ प्रज्ञानेरपि विद्द्धिः शक्यमन्यतप्रभाषितुम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 8 tokens; examples: दहि, महात्मनाम्‌, प्रज्ञानेरपि, विद्द्धिः, शक्यमन्यतप्रभाषितुम्‌)."
+    },
+    {
+      "unit": "2.10",
+      "reading": "खासिप्रायङ्कृतं कम विधिविज्ञानवजितम्‌ क्रीडाकमेव बालानां तत्सवं स्यान्निरथकम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 7 tokens; examples: खासिप्रायङ्कृतं, कम, विधिविज्ञानवजितम्‌, क्रीडाकमेव, तत्सवं)."
+    },
+    {
+      "unit": "2.colophon",
+      "reading": "इत्याद्धिरसधममशास््र उपोद्धातो नाम प्रथमोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (2 flagged of 4 tokens; examples: इत्याद्धिरसधममशास््र, प्रथमोऽध्यायः)."
+    }
+  ]
+}

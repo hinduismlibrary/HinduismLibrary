@@ -1,0 +1,593 @@
+{
+  "title": "Āṅgirasa Smṛti, chapter 12",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (aangirasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains the pūrvārdha and the twelve adhyāyas of the uttarārdha with opening invocations, headings, interleaved topic headings/expansions, and colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/aangirasa-smriti-ocr.txt",
+    "sha256": "e6ab606bf673733749dfb9374e101608efc88df9fcd349eb06689c739ec0ac01",
+    "method": "Devanāgarī, token order, spelling, fused forms, ZWNJs, accents, apostrophes and whitespace token boundaries follow the downloaded Gurumandal Smṛti Sandarbha Volume 5 OCR excerpt. Running book-title headers and title-header/page-number lines, standalone page/printed verse numerals, scanner debris, and obvious markup characters (parentheses/brackets, quotes, bars, asterisks, dandas and punctuation) are omitted; parenthetical Devanāgarī tokens are retained with the parentheses removed. All other OCR spellings, corruptions, fused forms and interleaved OCR-only headings/fragments are preserved in order without silent repair. Printed verse numbers are frequently corrupt, missing, duplicate or displaced; numbered units are labelled sequentially as N.1, N.2, … matching the parallel GRETIL Adyar Library edition sequence where aligned, and marker anomalies are recorded in the reading uncertainties. Chapter 1 is the pūrvārdha; chapters 2–13 are the twelve uttarārdha adhyāyas. English translations and all per-token glosses are original provisional renderings of this OCR witness; the parallel GRETIL text was consulted only to resolve lexical sense where OCR forms are corrupt, and OCR uncertainties/extra interleaved matter are marked heavily in glosses, translations and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanāgarī spelling is silently normalised or repaired. Running book-title headers, page numbers, printed verse numerals and markup artifacts are omitted; all remaining OCR spellings, fused forms, accents, apostrophes and zero-width non-joiners are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties; OCR-only interleaved headings/fragments are retained in their verse/unit position and identified. English translations are provisional close renderings based on the OCR witness, using the parallel GRETIL recension for lexical resolution where the OCR witness is corrupt; extra OCR-only interleaved lines are also noted.",
+  "verses": [
+    {
+      "number": "12.heading",
+      "translation": "Eleventh Chapter.",
+      "words": [
+        {
+          "deva": "एकादशोऽध्यायः",
+          "gloss": "eleventh (ekādaśaḥ); chapter (adhyāyaḥ) [OCR fused form; cf. एकादशो ऽध्यायः]"
+        }
+      ]
+    },
+    {
+      "number": "12.topic-1",
+      "translation": "OCR subject heading: 'statement of expiation for cow-killing'.",
+      "words": [
+        {
+          "deva": "गोवधप्रायर्चित्तकथनम्‌",
+          "gloss": "statement of expiation for cow-killing [OCR corrupt heading]"
+        }
+      ]
+    },
+    {
+      "number": "12.1",
+      "translation": "One attached to the act of an upapātaka, a cow-killer, should undertake the yāvaka vow; his food at the sixth meal is without salt or seasoning and dry.",
+      "words": [
+        {
+          "deva": "उपपातकसंयुक्तो",
+          "gloss": "one attached to the act of an upapātaka (upapātaka-karma-saktaḥ) [OCR corrupt; cf. उपपातकर्मसक्तो]"
+        },
+        {
+          "deva": "गोघ्नो",
+          "gloss": "cow-killer (goghnaḥ)"
+        },
+        {
+          "deva": "भुञ्जीत",
+          "gloss": "he should undertake (muñjīta) [OCR spelling; cf. मुञ्जीत]"
+        },
+        {
+          "deva": "यावकम्‌",
+          "gloss": "yāvaka (barley gruel) (yāvakam)"
+        },
+        {
+          "deva": "अक्षारलवणं",
+          "gloss": "without salt or seasoning (a-kṣāra-a-lavaṇam)"
+        },
+        {
+          "deva": "रूक्षं",
+          "gloss": "dry/rough (rūkṣam)"
+        },
+        {
+          "deva": "षष्ठे",
+          "gloss": "at the sixth (ṣaṣṭhe)"
+        },
+        {
+          "deva": "केऽस्य",
+          "gloss": "time/meal (kāle); his (asya) [OCR fused form; cf. काले ऽस्य]"
+        },
+        {
+          "deva": "भोजनम्‌",
+          "gloss": "food (bhojanam)"
+        }
+      ]
+    },
+    {
+      "number": "12.2",
+      "translation": "Having made his undertaking, he should dwell in the forest or the cow-pen, covered with that hide; for two months bathing and anointing are prescribed with cow's urine.",
+      "words": [
+        {
+          "deva": "कृतावापो",
+          "gloss": "having made an undertaking/vow (kṛta-avāpaḥ) (uncertain)"
+        },
+        {
+          "deva": "बने",
+          "gloss": "in the forest (vane) [OCR corrupt; cf. वने]"
+        },
+        {
+          "deva": "गोष्ठे",
+          "gloss": "in the cow-pen (goṣṭhe)"
+        },
+        {
+          "deva": "चमेणा",
+          "gloss": "with a hide (carmaṇā) [OCR corrupt; cf. चर्मणा]"
+        },
+        {
+          "deva": "तेन",
+          "gloss": "by that (tena)"
+        },
+        {
+          "deva": "संतरृतः",
+          "gloss": "covered (saṃvṛtaḥ) [OCR corrupt; cf. संवृतः]"
+        },
+        {
+          "deva": "द्रौ",
+          "gloss": "two (dvau) [OCR corrupt; cf. द्वौ]"
+        },
+        {
+          "deva": "मासौ",
+          "gloss": "months (māsau)"
+        },
+        {
+          "deva": "स्नानमभ्यङ्ग",
+          "gloss": "bathing and anointing (snānam abhyaṅgam) [OCR spelling; cf. स्नानमभ्यङ्गं]"
+        },
+        {
+          "deva": "गोमूत्रेण",
+          "gloss": "with cow's urine (go-mūtreṇa)"
+        },
+        {
+          "deva": "बिधीयते",
+          "gloss": "is prescribed (vidhīyate) [OCR spelling; cf. विधीयते]"
+        }
+      ]
+    },
+    {
+      "number": "12.3",
+      "translation": "The act of cleansing the feet is to be performed; he should do it with water alone. Like one observing a vow he should hold a staff, and likewise a girdle with mantra.",
+      "words": [
+        {
+          "deva": "पादशोचक्रिया",
+          "gloss": "act of cleansing the feet (pāda-śauca-kriyā) [OCR spelling; cf. पादशौचक्रिया]"
+        },
+        {
+          "deva": "कार्यां",
+          "gloss": "to be performed (kāryā) [OCR spelling; cf. कार्या]"
+        },
+        {
+          "deva": "अद्भिः",
+          "gloss": "with water (adbhiḥ)"
+        },
+        {
+          "deva": "कुवीत",
+          "gloss": "he should perform (kurvīta) [OCR spelling; cf. कुर्वीत]"
+        },
+        {
+          "deva": "केवलम",
+          "gloss": "only/alone (kevalam) [OCR spelling; cf. केवलम्]"
+        },
+        {
+          "deva": "व्रतिवद्धारयेदण्डं",
+          "gloss": "like a vow-observer he should hold a staff (vrativat dhārayet daṇḍam; printed aṇḍam) (uncertain)"
+        },
+        {
+          "deva": "समन्घां",
+          "gloss": "with mantra (sa-mantrām) [OCR corrupt; cf. समन्त्रां]"
+        },
+        {
+          "deva": "मेखसं",
+          "gloss": "girdle (mekhalām) [OCR corrupt; cf. मेखलां]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise (tathā)"
+        }
+      ]
+    },
+    {
+      "number": "12.4",
+      "translation": "And he should always follow the cows; he should always drink their dust. When they stand, he should stand by them; and when they walk, he should follow them.",
+      "words": [
+        {
+          "deva": "गाश्चेवानुत्रजन्निव्यं",
+          "gloss": "and he should always follow the cows (gāḥ ca eva anuvrajet nityam) [OCR spelling; cf. गाश्चैवानुव्रजेन्नित्यं]"
+        },
+        {
+          "deva": "रजस्तासां",
+          "gloss": "their dust (rajaḥ tāsām)"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always (sadā)"
+        },
+        {
+          "deva": "पिवत्‌",
+          "gloss": "he should drink (pibet) [OCR corrupt; cf. पिबेत्]"
+        },
+        {
+          "deva": "तिष्ठन्तीष्वनुतिण्ट्",
+          "gloss": "and when they stand, he should stand by (tiṣṭhantīṣu anutiṣṭhet ca) [OCR spelling; cf. तिष्ठन्तीष्वनुतिष्ठेच्च]"
+        },
+        {
+          "deva": "व्रजन्तीष्वप्यनुत्रजत",
+          "gloss": "and when they walk, he should follow (vrajantīṣu api anuvrajet) [OCR spelling; cf. व्रजन्तीष्वप्यनुव्रजेत्]"
+        }
+      ]
+    },
+    {
+      "number": "12.5",
+      "translation": "Having attended upon them and made salutation, at night he should sit in the vīrāsana posture; the learned man should mutter the Gomatī [hymn], the Oṃkāra, and the Veda.",
+      "words": [
+        {
+          "deva": "गुध्रपित्वा",
+          "gloss": "having attended/served (śuśrūṣitvā) [OCR corrupt; cf. शुश्रूषित्वा]"
+        },
+        {
+          "deva": "नमम्छरत्वा",
+          "gloss": "having made salutation (namaskṛtvā) [OCR corrupt; cf. नमस्कृत्वा]"
+        },
+        {
+          "deva": "रात्रौ",
+          "gloss": "at night (rātrau)"
+        },
+        {
+          "deva": "वीरासनं",
+          "gloss": "vīrāsana posture (vīrāsanam)"
+        },
+        {
+          "deva": "वसेन",
+          "gloss": "he should sit (vaset) [OCR corrupt; cf. वसेत्]"
+        },
+        {
+          "deva": "गामतीं",
+          "gloss": "the Gomatī [hymn] (gomatīm) [OCR spelling; cf. गोमतीं]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "जपद्विद्रानांकःरं",
+          "gloss": "the learned one should mutter (japet vidvān); the Oṃkāra (oṃ-kāram) [OCR fused form; cf. जपेद्विद्वान् ओकारं]"
+        },
+        {
+          "deva": "वदमेव",
+          "gloss": "and the Veda (vedam eva) [OCR spelling; cf. वेदमेव]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        }
+      ]
+    },
+    {
+      "number": "12.6",
+      "translation": "A cow that is diseased, assailed by dangers from thieves, tigers, and the like, fallen, or stuck in mud—he should rescue her with all his vital strength.",
+      "words": [
+        {
+          "deva": "आतुरःमभिशम्तं",
+          "gloss": "diseased or assailed (āturām abhiśastām) [OCR spelling; cf. आतुरामभिशस्तां]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "चोरव्याध्रादिमिभयेः",
+          "gloss": "by dangers from thieves, tigers, and the like (cora-vyāghra-ādibhiḥ bhayaiḥ) [OCR spelling; cf. चोरव्याघ्रादिभिर्भयैः]"
+        },
+        {
+          "deva": "पतितां",
+          "gloss": "fallen (patitām)"
+        },
+        {
+          "deva": "पङ्कल्प्रां",
+          "gloss": "stuck in mud (paṅka-lagnām) [OCR corrupt; cf. पङ्कलग्नां]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "सवप्राणविमोक्षयेन",
+          "gloss": "he should rescue with all his vital strength (sarva-prāṇaiḥ vimokṣayet) [OCR spelling; cf. सर्वप्राणैर्विमोक्षयेत्]"
+        }
+      ]
+    },
+    {
+      "number": "12.7",
+      "translation": "When it rains in heat or in cold, or when the wind blows fiercely, he should not make protection for himself without having protected the cow according to his ability.",
+      "words": [
+        {
+          "deva": "उप्र",
+          "gloss": "in heat (uṣṇe); when it rains (varṣati) [OCR fused form; cf. उष्णे वर्षति]"
+        },
+        {
+          "deva": "वपति",
+          "gloss": "when it rains (varṣati) [OCR corrupt; cf. वर्षति]"
+        },
+        {
+          "deva": "शीति",
+          "gloss": "in cold (śīte) [OCR corrupt; cf. शीते]"
+        },
+        {
+          "deva": "चवा",
+          "gloss": "or (vā) [OCR spelling; cf. वा]"
+        },
+        {
+          "deva": "मारते",
+          "gloss": "when the wind (mārute) [OCR spelling; cf. मारुते]"
+        },
+        {
+          "deva": "वाति",
+          "gloss": "blows (vāti)"
+        },
+        {
+          "deva": "वाः",
+          "gloss": "or (vā) [OCR spelling; cf. वा]"
+        },
+        {
+          "deva": "भश",
+          "gloss": "fiercely (bhṛśam) [OCR corrupt; cf. भृशम्]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "कुर्वतिात्मनस्लाणं",
+          "gloss": "he should make protection for himself (kurvīta ātmanaḥ trāṇam) [OCR spelling; cf. कुर्वीतात्मनस्त्राणं]"
+        },
+        {
+          "deva": "गोरक्त्वा",
+          "gloss": "without having protected the cow (goḥ a-kṛtvā) [OCR spelling; cf. गोरकृत्वा]"
+        },
+        {
+          "deva": "स्वशक्तितः",
+          "gloss": "according to his ability (sva-śaktitaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "12.8",
+      "translation": "If [a cow] is eating in his own or others' house, field, or on the threshing floor, or a calf is drinking, he should not tell [them off].",
+      "words": [
+        {
+          "deva": "आत्मना",
+          "gloss": "of himself / his own (ātmanaḥ) [OCR spelling; cf. आत्मनो]"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if (yadi)"
+        },
+        {
+          "deva": "वान्येषां",
+          "gloss": "or of others (vā anyeṣām)"
+        },
+        {
+          "deva": "गदे",
+          "gloss": "in house or field (gṛhe kṣetre) [OCR form uncertain; cf. गृहेक्षेत्रे]"
+        },
+        {
+          "deva": "क्षित्रेऽथचा",
+          "gloss": "in house or field (gṛhe kṣetre); or else (athavā) [OCR fused form; cf. गृहेक्षेत्रे ऽथवा]"
+        },
+        {
+          "deva": "ख",
+          "gloss": "on the threshing floor (khale) [OCR form uncertain; cf. खले]"
+        },
+        {
+          "deva": "भक्षयन्तीं",
+          "gloss": "eating (bhakṣayantīm)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "क्थयेन",
+          "gloss": "he should tell/speak (kathayet) (uncertain) [OCR corrupt; cf. कथयेत्]"
+        },
+        {
+          "deva": "पिवन्तं",
+          "gloss": "drinking (pibantam) [OCR spelling; cf. पिबन्तं]"
+        },
+        {
+          "deva": "चव",
+          "gloss": "and also (ca eva) [OCR spelling; cf. चैव]"
+        },
+        {
+          "deva": "वत्सकम्‌",
+          "gloss": "the calf (vatsakam)"
+        }
+      ]
+    },
+    {
+      "number": "12.9",
+      "translation": "Whoever, being a cow-killer, follows the cows by this procedure, is freed from sins of the nature of cow-slaughter; there is no doubt here.",
+      "words": [
+        {
+          "deva": "अनेन",
+          "gloss": "by this (anena)"
+        },
+        {
+          "deva": "विधिना",
+          "gloss": "procedure (vidhinā)"
+        },
+        {
+          "deva": "गोघ्नो",
+          "gloss": "cow-killer (goghnaḥ)"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever indeed (yaḥ tu)"
+        },
+        {
+          "deva": "गा",
+          "gloss": "the cows (gāḥ)"
+        },
+        {
+          "deva": "अनुगच्छति",
+          "gloss": "follows (anugacchati)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he (saḥ)"
+        },
+        {
+          "deva": "गादस्यात्मकरान",
+          "gloss": "from what consists of cow-slaughter (go-hatyā-ātmakāt) [OCR corrupt; cf. गोहत्यात्मकात्]"
+        },
+        {
+          "deva": "पापान्मुच्यते",
+          "gloss": "sins (pāpān; printed form for pāpāt); is freed (mucyate) [OCR fused form; cf. पापान् मुच्यते]"
+        },
+        {
+          "deva": "नात्र",
+          "gloss": "not here (na atra)"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt (saṃśayaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "12.10",
+      "translation": "One who has well performed the vow should give eleven cows with a bull; if they are not available, he should offer all his property to those who know the Veda.",
+      "words": [
+        {
+          "deva": "ऋपभंकादशा",
+          "gloss": "eleven with a bull (ṛṣabha-ekādaśa) [OCR corrupt; cf. ऋषभैकादशा]"
+        },
+        {
+          "deva": "गाश्च",
+          "gloss": "cows and (gāḥ ca)"
+        },
+        {
+          "deva": "दद्यात्सुच",
+          "gloss": "the one who has well performed the vow should give (dadyāt sucarita-vrataḥ) [OCR corrupt; cf. दद्यात्सुचरितव्रतः]"
+        },
+        {
+          "deva": "रितव्रतः",
+          "gloss": "the one who has well performed the vow should give (dadyāt sucarita-vrataḥ) [OCR corrupt; cf. दद्यात्सुचरितव्रतः]"
+        },
+        {
+          "deva": "अविद्यमाने",
+          "gloss": "when not available (avidyamāne)"
+        },
+        {
+          "deva": "सवस्वं",
+          "gloss": "all his property (sarvasvam) [OCR spelling; cf. सर्वस्वं]"
+        },
+        {
+          "deva": "वेदविद्ध-यो",
+          "gloss": "to those who know the Veda (veda-vidbhyaḥ) [OCR spelling; cf. वेदविद्भ्यो]"
+        },
+        {
+          "deva": "निवेदयेन",
+          "gloss": "he should offer (nivedayet) [OCR spelling; cf. निवेदयेत्]"
+        }
+      ]
+    },
+    {
+      "number": "12.11",
+      "translation": "For these [offenses], this meritorious kṛcchra was prescribed by Aṅgiras himself, by those learned in dharma and well-versed [in the Veda], as destroying upapātakas.",
+      "words": [
+        {
+          "deva": "एतेषां",
+          "gloss": "of these (eteṣām)"
+        },
+        {
+          "deva": "विहितं",
+          "gloss": "prescribed (vihitam)"
+        },
+        {
+          "deva": "पुण्यं",
+          "gloss": "meritorious (puṇyam)"
+        },
+        {
+          "deva": "कृच्छ्रमद्धिरसा",
+          "gloss": "the kṛcchra by Aṅgiras (kṛcchram Aṅgirasā) [OCR spelling; cf. कृच्छ्रमङ्गिरसा]"
+        },
+        {
+          "deva": "स्वयम",
+          "gloss": "himself (svayam) [OCR spelling; cf. स्वयम्]"
+        },
+        {
+          "deva": "धमघिद्धिरनूचानंरपपातकनाशनम्‌",
+          "gloss": "by the dharma-knowers, the learned (dharmavidbhiḥ anūcānaiḥ); destroying minor sins (upapātaka-nāśanam) [OCR fused form; cf. धर्मविद्भिरनूचानैर् उपपातकनाशनम्]"
+        }
+      ]
+    },
+    {
+      "number": "12.colophon",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Eleventh Chapter named expiation for cow-slaughter.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधमशास्त्रे",
+          "gloss": "thus in the Aṅgiras Dharmaśāstra (iti Aṅgiras-dharmaśāstre) [OCR spelling; cf. इत्याङ्गिरसधर्मशास्त्रे]"
+        },
+        {
+          "deva": "गोवधप्रायर्चत्तं",
+          "gloss": "expiation for cow-slaughter (go-vadha-prāyaścittam) [OCR spelling; cf. गोवधप्रायश्चित्तं]"
+        },
+        {
+          "deva": "नामैकादशोऽध्यायः",
+          "gloss": "named eleventh chapter [OCR corrupt]"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "12.heading",
+      "reading": "एकादशोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: एकादशोऽध्यायः)."
+    },
+    {
+      "unit": "12.topic-1",
+      "reading": "गोवधप्रायर्चित्तकथनम्‌",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "12.1",
+      "reading": "उपपातकसंयुक्तो गोघ्नो भुञ्जीत यावकम्‌ अक्षारलवणं रूक्षं षष्ठे केऽस्य भोजनम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 9 tokens; examples: उपपातकसंयुक्तो, भुञ्जीत, यावकम्‌, केऽस्य, भोजनम्‌)."
+    },
+    {
+      "unit": "12.2",
+      "reading": "कृतावापो बने गोष्ठे चमेणा तेन संतरृतः द्रौ मासौ स्नानमभ्यङ्ग गोमूत्रेण बिधीयते",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 11 tokens; examples: बने, चमेणा, संतरृतः, द्रौ, स्नानमभ्यङ्ग)."
+    },
+    {
+      "unit": "12.3",
+      "reading": "पादशोचक्रिया कार्यां अद्भिः कुवीत केवलम व्रतिवद्धारयेदण्डं समन्घां मेखसं तथा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 9 tokens; examples: पादशोचक्रिया, कार्यां, कुवीत, केवलम, समन्घां)."
+    },
+    {
+      "unit": "12.4",
+      "reading": "गाश्चेवानुत्रजन्निव्यं रजस्तासां सदा पिवत्‌ तिष्ठन्तीष्वनुतिण्ट् व्रजन्तीष्वप्यनुत्रजत",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 6 tokens; examples: गाश्चेवानुत्रजन्निव्यं, पिवत्‌, तिष्ठन्तीष्वनुतिण्ट्, व्रजन्तीष्वप्यनुत्रजत)."
+    },
+    {
+      "unit": "12.5",
+      "reading": "गुध्रपित्वा नमम्छरत्वा रात्रौ वीरासनं वसेन गामतीं च जपद्विद्रानांकःरं वदमेव च",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 10 tokens; examples: गुध्रपित्वा, नमम्छरत्वा, वसेन, गामतीं, जपद्विद्रानांकःरं)."
+    },
+    {
+      "unit": "12.6",
+      "reading": "आतुरःमभिशम्तं वा चोरव्याध्रादिमिभयेः पतितां पङ्कल्प्रां वा सवप्राणविमोक्षयेन",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 7 tokens; examples: आतुरःमभिशम्तं, चोरव्याध्रादिमिभयेः, पङ्कल्प्रां, सवप्राणविमोक्षयेन)."
+    },
+    {
+      "unit": "12.7",
+      "reading": "उप्र वपति शीति चवा मारते वाति वाः भश न कुर्वतिात्मनस्लाणं गोरक्त्वा स्वशक्तितः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (9 flagged of 12 tokens; examples: उप्र, वपति, शीति, चवा, मारते)."
+    },
+    {
+      "unit": "12.8",
+      "reading": "आत्मना यदि वान्येषां गदे क्षित्रेऽथचा ख भक्षयन्तीं न क्थयेन पिवन्तं चव वत्सकम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (8 flagged of 12 tokens; examples: आत्मना, गदे, क्षित्रेऽथचा, ख, क्थयेन)."
+    },
+    {
+      "unit": "12.9",
+      "reading": "अनेन विधिना गोघ्नो यस्तु गा अनुगच्छति स गादस्यात्मकरान पापान्मुच्यते नात्र संशयः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (2 flagged of 11 tokens; examples: गादस्यात्मकरान, पापान्मुच्यते)."
+    },
+    {
+      "unit": "12.10",
+      "reading": "ऋपभंकादशा गाश्च दद्यात्सुच रितव्रतः अविद्यमाने सवस्वं वेदविद्ध-यो निवेदयेन",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 8 tokens; examples: ऋपभंकादशा, दद्यात्सुच, रितव्रतः, सवस्वं, वेदविद्ध-यो)."
+    },
+    {
+      "unit": "12.11",
+      "reading": "एतेषां विहितं पुण्यं कृच्छ्रमद्धिरसा स्वयम धमघिद्धिरनूचानंरपपातकनाशनम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 6 tokens; examples: कृच्छ्रमद्धिरसा, स्वयम, धमघिद्धिरनूचानंरपपातकनाशनम्‌)."
+    },
+    {
+      "unit": "12.colophon",
+      "reading": "इत्याङ्गिरसधमशास्त्रे गोवधप्रायर्चत्तं नामैकादशोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (2 flagged of 3 tokens; examples: इत्याङ्गिरसधमशास्त्रे, गोवधप्रायर्चत्तं). Contains OCR-only interleaved line(s) at raw line(s) 4085; these are retained in the OCR sequence and marked in the glosses/translation."
+    }
+  ]
+}

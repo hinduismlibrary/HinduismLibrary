@@ -1,0 +1,594 @@
+{
+  "title": "Āṅgirasa Smṛti, chapter 3",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (aangirasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains the pūrvārdha and the twelve adhyāyas of the uttarārdha with opening invocations, headings, interleaved topic headings/expansions, and colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/aangirasa-smriti-ocr.txt",
+    "sha256": "e6ab606bf673733749dfb9374e101608efc88df9fcd349eb06689c739ec0ac01",
+    "method": "Devanāgarī, token order, spelling, fused forms, ZWNJs, accents, apostrophes and whitespace token boundaries follow the downloaded Gurumandal Smṛti Sandarbha Volume 5 OCR excerpt. Running book-title headers and title-header/page-number lines, standalone page/printed verse numerals, scanner debris, and obvious markup characters (parentheses/brackets, quotes, bars, asterisks, dandas and punctuation) are omitted; parenthetical Devanāgarī tokens are retained with the parentheses removed. All other OCR spellings, corruptions, fused forms and interleaved OCR-only headings/fragments are preserved in order without silent repair. Printed verse numbers are frequently corrupt, missing, duplicate or displaced; numbered units are labelled sequentially as N.1, N.2, … matching the parallel GRETIL Adyar Library edition sequence where aligned, and marker anomalies are recorded in the reading uncertainties. Chapter 1 is the pūrvārdha; chapters 2–13 are the twelve uttarārdha adhyāyas. English translations and all per-token glosses are original provisional renderings of this OCR witness; the parallel GRETIL text was consulted only to resolve lexical sense where OCR forms are corrupt, and OCR uncertainties/extra interleaved matter are marked heavily in glosses, translations and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanāgarī spelling is silently normalised or repaired. Running book-title headers, page numbers, printed verse numerals and markup artifacts are omitted; all remaining OCR spellings, fused forms, accents, apostrophes and zero-width non-joiners are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties; OCR-only interleaved headings/fragments are retained in their verse/unit position and identified. English translations are provisional close renderings based on the OCR witness, using the parallel GRETIL recension for lexical resolution where the OCR witness is corrupt; extra OCR-only interleaved lines are also noted.",
+  "verses": [
+    {
+      "number": "3.heading",
+      "translation": "Second Chapter",
+      "words": [
+        {
+          "deva": "द्वितायोऽध्यायः",
+          "gloss": "second (dvitīyaḥ); chapter (adhyāyaḥ) [OCR fused form; cf. द्वितीयो ऽध्यायः]"
+        }
+      ]
+    },
+    {
+      "number": "3.topic-1",
+      "translation": "OCR subject heading: 'characteristic of attendance to the assembly'.",
+      "words": [
+        {
+          "deva": "परिषद्‌",
+          "gloss": "assembly"
+        },
+        {
+          "deva": "उपस्थानटक्षणम्‌",
+          "gloss": "attendance characteristic [OCR corrupt heading]"
+        }
+      ]
+    },
+    {
+      "number": "3.1",
+      "translation": "Henceforth I shall declare the characteristic of attendance; for one who has presented himself according to rule deserves instruction in the vow.",
+      "words": [
+        {
+          "deva": "अत",
+          "gloss": "hence or from this (ataḥ)"
+        },
+        {
+          "deva": "उध्व",
+          "gloss": "afterwards (ūrdhvam) [OCR form uncertain; cf. ऊर्ध्वं]"
+        },
+        {
+          "deva": "प्रवक्ष्यामि",
+          "gloss": "I shall declare (pravakṣyāmi)"
+        },
+        {
+          "deva": "चोपस्थानस्य",
+          "gloss": "and of attendance (ca upasthānasya)"
+        },
+        {
+          "deva": "रक्षणम्‌",
+          "gloss": "characteristic (lakṣaṇam) [OCR spelling; cf. लक्षणम्]"
+        },
+        {
+          "deva": "उपस्थितो",
+          "gloss": "one who has approached or presented himself (upasthitaḥ)"
+        },
+        {
+          "deva": "दहि",
+          "gloss": "for (hi) [OCR spelling; cf. हि]"
+        },
+        {
+          "deva": "न्यायेन",
+          "gloss": "according to rule (nyāyena)"
+        },
+        {
+          "deva": "त्रतादेशनमहति",
+          "gloss": "deserves instruction in the vow (vrata-ādeśanam arhati) [OCR spelling; cf. व्रतादेशनमर्हति]"
+        }
+      ]
+    },
+    {
+      "number": "3.2",
+      "translation": "Immediately, one who is undoubtedly a sinner should not eat without attending; eating, he would increase sin where the assembly is present.",
+      "words": [
+        {
+          "deva": "सयो",
+          "gloss": "immediately (sadyaḥ) [OCR corrupt; cf. सद्यो]"
+        },
+        {
+          "deva": "निःसंशयः",
+          "gloss": "undoubtedly or free from doubt (niḥsaṃśayaḥ)"
+        },
+        {
+          "deva": "पापो",
+          "gloss": "sinner or sinful (pāpaḥ)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "भुञ्ीतानुपस्थितः",
+          "gloss": "should eat without attending (bhuñjīta anupasthitaḥ) [OCR spelling; cf. भुञ्जीतानुपस्थितः]"
+        },
+        {
+          "deva": "भुञ्ञानो",
+          "gloss": "eating (bhuñjānaḥ) [OCR spelling; cf. भुञ्जानो]"
+        },
+        {
+          "deva": "बधयेत्‌",
+          "gloss": "would increase (vardhayet) [OCR corrupt; cf. वर्धयेत्]"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "sin (pāpam)"
+        },
+        {
+          "deva": "परिषद्त्र",
+          "gloss": "where the assembly (pariṣadi yatra) [OCR spelling; cf. परिषद्यत्र]"
+        },
+        {
+          "deva": "वतते",
+          "gloss": "is present (vartate) [OCR spelling; cf. वर्तते]"
+        }
+      ]
+    },
+    {
+      "number": "3.3",
+      "translation": "In a case of doubt, however, he should not eat until the matter is decided; he should act only on authority until instruction is given.",
+      "words": [
+        {
+          "deva": "संशये",
+          "gloss": "in doubt (saṃśaye)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "however (tu)"
+        },
+        {
+          "deva": "भोक्तव्यं",
+          "gloss": "should be eaten (bhoktavyam)"
+        },
+        {
+          "deva": "यावत्कायविनिश्चयः",
+          "gloss": "until the decision of the matter (yāvat kārya-viniścayaḥ) [OCR spelling; cf. यावत्कार्यविनिश्चयः]"
+        },
+        {
+          "deva": "प्रमाणेनैव",
+          "gloss": "only by authority (pramāṇena eva)"
+        },
+        {
+          "deva": "कतव्य",
+          "gloss": "to be done (kartavyam) [OCR corrupt; cf. कर्तव्यं]"
+        },
+        {
+          "deva": "यावद्ाशासनं",
+          "gloss": "until instruction or permission (yāvat āśāsanam) [OCR spelling; cf. यावदाशासनं]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "so or thus (tathā)"
+        }
+      ]
+    },
+    {
+      "number": "3.4",
+      "translation": "Having committed a sin, one should not conceal it; concealed, it grows. Whether it is small or great, he should report it to those who know dharma.",
+      "words": [
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done (kṛtvā)"
+        },
+        {
+          "deva": "पापं",
+          "gloss": "sin (pāpam)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not (na)"
+        },
+        {
+          "deva": "मृहेत",
+          "gloss": "should conceal (gūheta) [OCR corrupt; cf. गूहेत]"
+        },
+        {
+          "deva": "मुह्यमानं",
+          "gloss": "being concealed (gūhyamānam) [OCR corrupt; cf. गूह्यमानं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but (tu)"
+        },
+        {
+          "deva": "व्ते",
+          "gloss": "grows or increases (vardhate) [OCR spelling; cf. वर्धते]"
+        },
+        {
+          "deva": "स्वरूपं",
+          "gloss": "small (svalpam) [OCR corrupt; cf. स्वल्पं]"
+        },
+        {
+          "deva": "वाऽथ",
+          "gloss": "or (vā atha) [OCR spelling; cf. वाथ]"
+        },
+        {
+          "deva": "प्रभूतं",
+          "gloss": "great or much (prabhūtam)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "धमविद्धथो",
+          "gloss": "to those who know dharma (dharmavidbhyaḥ) [OCR corrupt; cf. धर्मविद्भ्यो]"
+        },
+        {
+          "deva": "निवेदयेत्‌",
+          "gloss": "should report (nivedayet)"
+        }
+      ]
+    },
+    {
+      "number": "3.5",
+      "translation": "For they are the physicians of sinners and the awakeners of sins, just as physicians are successful in curing diseases.",
+      "words": [
+        {
+          "deva": "ते",
+          "gloss": "they (te)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed (hi)"
+        },
+        {
+          "deva": "पापकृतां",
+          "gloss": "of those who do sin or sinners (pāpakṛtām)"
+        },
+        {
+          "deva": "वद्या",
+          "gloss": "physicians (vaidyāḥ) [OCR spelling; cf. वैद्या]"
+        },
+        {
+          "deva": "बोद्धारश्चव",
+          "gloss": "and awakeners or understanders (boddhāraḥ ca eva) [OCR spelling; cf. बोद्धारश्चैव]"
+        },
+        {
+          "deva": "पाप्मनाम्‌",
+          "gloss": "of evils or sins (pāpmanām)"
+        },
+        {
+          "deva": "दुःखस्येव",
+          "gloss": "of suffering indeed (duḥkhasya eva) [OCR spelling; cf. दुःखस्यैव]"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "just as (yathā)"
+        },
+        {
+          "deva": "वैद्या",
+          "gloss": "physicians (vaidyāḥ) [OCR spelling; cf. वैद्याः]"
+        },
+        {
+          "deva": "सिद्धिमन्तो",
+          "gloss": "successful or proficient (siddhimantaḥ)"
+        },
+        {
+          "deva": "रुजायताम्‌",
+          "gloss": "in diseases (rujāyatām; irregular form)"
+        }
+      ]
+    },
+    {
+      "number": "3.6",
+      "translation": "When expiation has arisen, a glorious twice-born man devoted to truth, gentle and endowed with uprightness, should always attain purity.",
+      "words": [
+        {
+          "deva": "प्रायध्ित्ते",
+          "gloss": "when expiation (prāyaścitte) [OCR spelling; cf. प्रायश्चित्ते]"
+        },
+        {
+          "deva": "समुत्पन्ने",
+          "gloss": "has arisen (samutpanne)"
+        },
+        {
+          "deva": "श्रीमान्‌",
+          "gloss": "glorious (śrīmān)"
+        },
+        {
+          "deva": "सयपरायणः",
+          "gloss": "devoted to truth (satya-parāyaṇaḥ) [OCR spelling; cf. सत्यपरायणः]"
+        },
+        {
+          "deva": "मृदुराजवसंपन्नः",
+          "gloss": "gentle and endowed with uprightness (mṛduḥ ārjava-sampannaḥ) [OCR spelling; cf. मृदुरार्जवसंपन्नः]"
+        },
+        {
+          "deva": "शुद्धि",
+          "gloss": "purity (śuddhim) [OCR spelling; cf. शुद्धिं]"
+        },
+        {
+          "deva": "यायादृद्टिजः",
+          "gloss": "the twice-born should attain (yāyāt dvijaḥ) [OCR spelling; cf. यायाद्द्विजः]"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always (sadā)"
+        }
+      ]
+    },
+    {
+      "number": "3.7",
+      "translation": "Having bathed with his garment on, silent, in wet clothes, composed, a kṣatriya or a vaiśya should then go to the assembly.",
+      "words": [
+        {
+          "deva": "सचेटं",
+          "gloss": "with his garment (sa-celam) [OCR spelling; cf. सचेलं]"
+        },
+        {
+          "deva": "वाग्यतः",
+          "gloss": "restrained in speech or silent (vāgyataḥ)"
+        },
+        {
+          "deva": "सनात्वा",
+          "gloss": "having bathed (snātvā) [OCR spelling; cf. स्नात्वा]"
+        },
+        {
+          "deva": "छिन्नवासाः",
+          "gloss": "with wet clothes (klinna-vāsāḥ) [OCR spelling; cf. क्लिन्नवासाः]"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "collected or composed (samāhitaḥ)"
+        },
+        {
+          "deva": "क्षत्रियो",
+          "gloss": "a kṣatriya (kṣatriyaḥ)"
+        },
+        {
+          "deva": "बाथ",
+          "gloss": "or (vā atha) [OCR corrupt; cf. वाथ]"
+        },
+        {
+          "deva": "वेश्यो",
+          "gloss": "a vaiśya (vaiśyaḥ) [OCR spelling; cf. वैश्यो]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or (vā)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then (tataḥ)"
+        },
+        {
+          "deva": "परिषदं",
+          "gloss": "to the assembly (pariṣadam)"
+        },
+        {
+          "deva": "त्रे",
+          "gloss": "should go (vrajet) [OCR form uncertain; cf. व्रजेत्]"
+        }
+      ]
+    },
+    {
+      "number": "3.8",
+      "translation": "Then he should quickly go to attendance, afflicted, proceeding to the ground; with his limbs and head he should not utter anything.",
+      "words": [
+        {
+          "deva": "उपस्थानं",
+          "gloss": "to attendance or the presence (upasthānam)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then (tataḥ)"
+        },
+        {
+          "deva": "शीघ्रमतिमान",
+          "gloss": "quickly (śīghram); afflicted or in pain (artimān) [OCR fused form; cf. शीघ्रम् अर्तिमान्]"
+        },
+        {
+          "deva": "धरणीं",
+          "gloss": "the ground or earth (dharaṇīm)"
+        },
+        {
+          "deva": "त्रजन्‌",
+          "gloss": "going (vrajan) [OCR spelling; cf. व्रजन्]"
+        },
+        {
+          "deva": "गत्रेश्च",
+          "gloss": "with limbs (gātraiḥ ca) [OCR spelling; cf. गात्रैश्च]"
+        },
+        {
+          "deva": "शिरसा",
+          "gloss": "with head (śirasā)"
+        },
+        {
+          "deva": "चेवन",
+          "gloss": "and (ca eva); not (na) [OCR fused form; cf. चैव न]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and (ca)"
+        },
+        {
+          "deva": "किचिदुदाहरेत्‌",
+          "gloss": "should utter anything (kiñcit udāharet) [OCR spelling; cf. किंचिदुदाहरेत्]"
+        }
+      ]
+    },
+    {
+      "number": "3.9",
+      "translation": "Then, seeing him arrived with a prostration, those brāhmaṇas ask what his business is, having seated him on an auspicious seat.",
+      "words": [
+        {
+          "deva": "ततस्ते",
+          "gloss": "then those (tataḥ te)"
+        },
+        {
+          "deva": "प्रणिपातेन",
+          "gloss": "with prostration (praṇipātena)"
+        },
+        {
+          "deva": "टरष्टवा",
+          "gloss": "having seen (dṛṣṭvā) [OCR corrupt; cf. दृष्ट्वा]"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him (tam)"
+        },
+        {
+          "deva": "समुपस्थितम्‌",
+          "gloss": "arrived or present (samupasthitam)"
+        },
+        {
+          "deva": "विप्राः",
+          "gloss": "the brāhmaṇas (viprāḥ)"
+        },
+        {
+          "deva": "प्रच्छन्ति",
+          "gloss": "ask (pṛcchanti) [OCR spelling; cf. पृच्छन्ति]"
+        },
+        {
+          "deva": "यत्कायमुपवेश्यासने",
+          "gloss": "what business (yat kāryam); having seated on a seat (upaveśya āsane) [OCR fused form; cf. यत्कार्यम् उपवेश्यासने]"
+        },
+        {
+          "deva": "श्ुमे",
+          "gloss": "auspicious (śubhe) [OCR corrupt; cf. शुभे]"
+        }
+      ]
+    },
+    {
+      "number": "3.10",
+      "translation": "What is your business, or for what purpose, or what do you seek, O twice-born? Tell all of it before the assembly—what business is beneficial to yourself.",
+      "words": [
+        {
+          "deva": "किंते",
+          "gloss": "what (kim); your (te) [OCR fused form; cf. किं ते]"
+        },
+        {
+          "deva": "कार्य",
+          "gloss": "business (kāryam) [OCR spelling; cf. कार्यं]"
+        },
+        {
+          "deva": "किमर्थ",
+          "gloss": "for what purpose (kimartham) [OCR spelling; cf. किमर्थं]"
+        },
+        {
+          "deva": "वाकिवा",
+          "gloss": "or (vā); what (kim); or (vā) [OCR fused form; cf. वा किं वा]"
+        },
+        {
+          "deva": "मृगयसे",
+          "gloss": "do you seek (mṛgayase)"
+        },
+        {
+          "deva": "द्विज",
+          "gloss": "O twice-born (dvija)"
+        },
+        {
+          "deva": "पर्षदि",
+          "gloss": "in or before the assembly (parṣadi)"
+        },
+        {
+          "deva": "त्रि",
+          "gloss": "tell (brūhi) [OCR corrupt; cf. ब्रूहि]"
+        },
+        {
+          "deva": "तत्सवं",
+          "gloss": "all that (tat sarvam) [OCR spelling; cf. तत्सर्वं]"
+        },
+        {
+          "deva": "यत्काय",
+          "gloss": "what business (yat kāryam) [OCR spelling; cf. यत्कार्यं]"
+        },
+        {
+          "deva": "हितमात्मनः",
+          "gloss": "beneficial to yourself (hitam ātmanaḥ)"
+        }
+      ]
+    },
+    {
+      "number": "3.colophon",
+      "translation": "Thus, in the Aṅgiras Dharmaśāstra, the Second Chapter named Parṣad-upasthāna.",
+      "words": [
+        {
+          "deva": "इत्याङ्गिरसधमशास्त्रे",
+          "gloss": "thus in the Aṅgiras Dharmaśāstra (iti āṅgirasa-dharmaśāstre) [OCR spelling; cf. इत्याङ्गिरसधर्मशास्त्रे]"
+        },
+        {
+          "deva": "परिषदुपस्थानं",
+          "gloss": "attendance upon the assembly (pariṣad-upasthānam)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named (nāma)"
+        },
+        {
+          "deva": "द्वितीयोऽध्यायः",
+          "gloss": "second chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "3.heading",
+      "reading": "द्वितायोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 1 tokens; examples: द्वितायोऽध्यायः)."
+    },
+    {
+      "unit": "3.topic-1",
+      "reading": "परिषद्‌ उपस्थानटक्षणम्‌",
+      "note": "OCR-only heading/opening/fragment retained from the OCR witness (not present as a separate unit in the parallel reading); glosses and translation are provisional and uncertain where the OCR form is corrupt."
+    },
+    {
+      "unit": "3.1",
+      "reading": "अत उध्व प्रवक्ष्यामि चोपस्थानस्य रक्षणम्‌ उपस्थितो दहि न्यायेन त्रतादेशनमहति",
+      "note": "OCR-corrupt or anomalous token forms in this unit (4 flagged of 9 tokens; examples: उध्व, रक्षणम्‌, दहि, त्रतादेशनमहति)."
+    },
+    {
+      "unit": "3.2",
+      "reading": "सयो निःसंशयः पापो न भुञ्ीतानुपस्थितः भुञ्ञानो बधयेत्‌ पापं परिषद्त्र वतते",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 10 tokens; examples: सयो, भुञ्ीतानुपस्थितः, भुञ्ञानो, बधयेत्‌, परिषद्त्र)."
+    },
+    {
+      "unit": "3.3",
+      "reading": "संशये न तु भोक्तव्यं यावत्कायविनिश्चयः प्रमाणेनैव कतव्य यावद्ाशासनं तथा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (3 flagged of 9 tokens; examples: यावत्कायविनिश्चयः, कतव्य, यावद्ाशासनं)."
+    },
+    {
+      "unit": "3.4",
+      "reading": "कृत्वा पापं न मृहेत मुह्यमानं तु व्ते स्वरूपं वाऽथ प्रभूतं वा धमविद्धथो निवेदयेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (7 flagged of 13 tokens; examples: मृहेत, मुह्यमानं, व्ते, स्वरूपं, वाऽथ)."
+    },
+    {
+      "unit": "3.5",
+      "reading": "ते हि पापकृतां वद्या बोद्धारश्चव पाप्मनाम्‌ दुःखस्येव यथा वैद्या सिद्धिमन्तो रुजायताम्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 11 tokens; examples: वद्या, बोद्धारश्चव, पाप्मनाम्‌, दुःखस्येव, वैद्या)."
+    },
+    {
+      "unit": "3.6",
+      "reading": "प्रायध्ित्ते समुत्पन्ने श्रीमान्‌ सयपरायणः मृदुराजवसंपन्नः शुद्धि यायादृद्टिजः सदा",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 8 tokens; examples: प्रायध्ित्ते, श्रीमान्‌, सयपरायणः, मृदुराजवसंपन्नः, शुद्धि)."
+    },
+    {
+      "unit": "3.7",
+      "reading": "सचेटं वाग्यतः सनात्वा छिन्नवासाः समाहितः क्षत्रियो बाथ वेश्यो वा ततः परिषदं त्रे",
+      "note": "OCR-corrupt or anomalous token forms in this unit (6 flagged of 12 tokens; examples: सचेटं, सनात्वा, छिन्नवासाः, बाथ, वेश्यो)."
+    },
+    {
+      "unit": "3.8",
+      "reading": "उपस्थानं ततः शीघ्रमतिमान धरणीं त्रजन्‌ गत्रेश्च शिरसा चेवन च किचिदुदाहरेत्‌",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 10 tokens; examples: शीघ्रमतिमान, त्रजन्‌, गत्रेश्च, चेवन, किचिदुदाहरेत्‌)."
+    },
+    {
+      "unit": "3.9",
+      "reading": "ततस्ते प्रणिपातेन टरष्टवा तं समुपस्थितम्‌ विप्राः प्रच्छन्ति यत्कायमुपवेश्यासने श्ुमे",
+      "note": "OCR-corrupt or anomalous token forms in this unit (5 flagged of 9 tokens; examples: टरष्टवा, समुपस्थितम्‌, प्रच्छन्ति, यत्कायमुपवेश्यासने, श्ुमे)."
+    },
+    {
+      "unit": "3.10",
+      "reading": "किंते कार्य किमर्थ वाकिवा मृगयसे द्विज पर्षदि त्रि तत्सवं यत्काय हितमात्मनः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (7 flagged of 11 tokens; examples: किंते, कार्य, किमर्थ, वाकिवा, त्रि)."
+    },
+    {
+      "unit": "3.colophon",
+      "reading": "इत्याङ्गिरसधमशास्त्रे परिषदुपस्थानं नाम द्वितीयोऽध्यायः",
+      "note": "OCR-corrupt or anomalous token forms in this unit (1 flagged of 4 tokens; examples: इत्याङ्गिरसधमशास्त्रे). Contains OCR-only interleaved line(s) at raw line(s) 3623; these are retained in the OCR sequence and marked in the glosses/translation."
+    }
+  ]
+}
