@@ -166,6 +166,13 @@ def main():
                     continue
                 seen.add(file)
                 relative = file.relative_to(ROOT / source).as_posix()
+                if source == "Scriptures/Data" and (
+                    relative.startswith("PuranaCommentaries/")
+                    or relative == "purana-chapter-index.json"
+                ):
+                    # Build-time-only witnesses: their contents are already
+                    # rendered into static chapter and commentary pages.
+                    continue
                 if relative.endswith(".page.html"):
                     relative = relative[:-10] + "/index.html"
                 target = site / prefix / relative

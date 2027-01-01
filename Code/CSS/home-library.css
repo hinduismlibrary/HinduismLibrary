@@ -1498,3 +1498,56 @@ html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhash
   font-size: 0.94em !important;
   text-decoration: none !important;
 }
+
+/* Full chapter readers for all Purāṇas */
+html body.library-purana-chapter-page .library-purana-chapter-text,
+html body.library-purana-chapter-page .library-purana-commentary-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: "Noto Serif Devanagari", "Nirmala UI", "Sahadeva", serif;
+  font-size: 1.12rem;
+  line-height: 1.85;
+  color: var(--hl-fg);
+  max-width: 62rem;
+  margin: 0.8rem auto 1.3rem;
+}
+html body.library-purana-chapter-page .library-purana-commentary-text {
+  font-size: 1.04rem;
+  line-height: 1.78;
+  padding: 0.8rem 1rem;
+  border-left: 3px solid #7a8c8c;
+  background: color-mix(in srgb, currentColor 3%, transparent);
+}
+html body.library-purana-chapter-page .library-purana-division-label {
+  margin: 0.25rem 0 0.1rem;
+  text-align: center;
+  color: var(--hl-muted);
+  font-size: 0.98rem;
+}
+html body.library-purana-chapter-page .library-purana-chapter-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  max-width: 62rem;
+  margin: 1.4rem auto 0.5rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+}
+html body.library-purana-chapter-page .library-purana-commentary-links {
+  max-width: 62rem;
+  margin: 1rem auto;
+}
+html body.library-purana-chapter-page .library-purana-source-gap {
+  max-width: 62rem;
+  margin: 1rem auto;
+  padding: 0.9rem 1rem;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 0.5rem;
+}
+html body.library-purana-chapter-page .library-source-gap {
+  max-width: 62rem;
+  margin: 0.75rem auto;
+  color: var(--hl-muted);
+  font-size: 0.98rem;
+}

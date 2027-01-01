@@ -284,4 +284,6 @@ Pinned Sanskrit Wikisource witness: 246 adhyāyas. The chapter reader and conten
 
 ## Remaining Purāṇas
 
-Pending.
+All 20 Purāṇas now have a source-pinned Sanskrit chapter index and static chapter reader pages, including full four-Parvan Bhaviṣya and three-Khaṇḍa Garuḍa coverage; commentary witnesses are imported where a Devanāgarī text exists locally. The detailed chapter counts, commentary inventory, source gaps, and Devībhāgavata Nīlakaṇṭha availability are recorded in `PURANA_SECTION_COMPLETION.md`.
+
+Reviewed English translation and word-for-word glossing remain complete for Brahma Purāṇa only. The other Purāṇas show the full Sanskrit chapter text and available Sanskrit commentaries, with explicit source-gap pages and no invented translation or commentary text.

@@ -1,5 +1,9 @@
 # Library edition-template progress
 
+## Purāṇa section update (2027-01-01)
+
+All twenty Purāṇas now have source-backed full chapter indexes and static chapter readers. The index preserves divisions, native chapter labels, and explicit source gaps; Skanda's Ambikā range pages are split into chapter routes, and Bhaviṣya/Garuḍa retain all four/two-plus-one Parvan/Khaṇḍa recensions. Forty-two Sanskrit commentary witnesses were imported for Bhāgavata, Viṣṇu, Liṅga, and Skanda, and the Pramāṇa commentary inventory is displayed as un-digitised leads on work pages. Devībhāgavata's requested Nīlakaṇṭha *Tilaka* is recorded as a catalogued but not-yet-digitised witness. See `PURANA_SECTION_COMPLETION.md` for counts, gaps, and validation results.
+
 Scope: add a work page, English translation template, Devanāgarī-only Sanskrit reader, named commentary choices where a text witness was identified, and an expandable contents map for every text from Prasthānatrayī downward.
 
 ## Sanskrit reader update
