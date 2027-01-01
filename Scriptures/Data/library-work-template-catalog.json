@@ -10247,6 +10247,105 @@
           "sanskritTitleDeva": "मन्दनन्दिनी",
           "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter.",
           "sourceWitness": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community"
+        },
+        {
+          "id": "baladeva-vidyabhusana",
+          "author": "baladevavidyābhūṣaṇa",
+          "work": "vaiṣṇavānandinī",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "वैष्णवानन्दिनी",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "giridhara",
+          "author": "giridharagosvāmī",
+          "work": "bālaprabodhinī",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "बालप्रबोधिनी",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "jiva-krama",
+          "author": "jīvagosvāmī",
+          "work": "kramasandarbha",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "क्रमसन्दर्भ",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "madhva",
+          "author": "madhvācārya",
+          "work": "bhāgavatatātparyanirṇaya",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "भागवततात्पर्यनिर्णय",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "satyabhinava-tirtha",
+          "author": "satyābhinavatīrtha",
+          "work": "durghaṭabhāvadīpikā",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "दुर्घटभावदीपिका",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "satyadharma-tirtha",
+          "author": "satyadharmatīrtha",
+          "work": "bhāgavataṭippanī",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "भागवतटिप्पनी",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "srinatha-cakravartin",
+          "author": "śrīnāthacakravartī",
+          "work": "caitanyamatamañjuṣā",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "चैतन्यमतमञ्जुषा",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "sudarsana-suri",
+          "author": "śrīsudarśanasūri",
+          "work": "bhāgavatavyākhyā",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "भागवतव्याख्या",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "vamsidhara",
+          "author": "vaṃśīdhara",
+          "work": "bhāvārthadīpikāprakāśa",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "भावार्थदीपिकाप्रकाश",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "vijayadhvaja",
+          "author": "vijayadhvajatīrtha",
+          "work": "pādaratnāvalī",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "पादरत्नावली",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
+        },
+        {
+          "id": "yadavarya",
+          "author": "yādavārya",
+          "work": "bhāgavataprakāśikā",
+          "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "भागवतप्रकाशिका",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter."
         }
       ],
       "existingEditions": [
@@ -14431,7 +14530,17 @@
           }
         ]
       },
-      "commentaries": [],
+      "commentaries": [
+        {
+          "id": "shivatosini",
+          "author": "gaṇeśaballālanāṭu",
+          "work": "śivatoṣiṇī",
+          "source": "vishvAsa/purANam — shaivam/linga-purANam",
+          "status": "local-sanskrit-witness",
+          "sanskritTitleDeva": "शिवतोषिणी",
+          "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Liṅga Purāṇa compilation."
+        }
+      ],
       "existingEditions": [],
       "editionOutlines": {
         "sanskrit-text": {

@@ -198,6 +198,7 @@ def main():
                         assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
                         assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Gītā"]
                         assert page.locator("#puranas .catalog-purana-list li").count() == 20
+                        assert page.locator("#puranas .catalog-purana-list a").all_text_contents()[:3] == ["Bhāgavata Purāṇa", "Viṣṇu Purāṇa", "Garuḍa Purāṇa"]
                         assert page.locator("#smritis .catalog-smriti-list li").count() == 57
                         assert page.locator(f"#puranas a[href='{project_path('/pages/library-work/bhavisya-purana/')}']").count() == 1
                         assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
@@ -627,6 +628,9 @@ def main():
                     links.first.click()
                     page.wait_for_url(f"**{expected_chapter}", timeout=15000)
                     assert page.locator(text_selector).count() >= 1, (route, "chapter page did not show text")
+                    if "bhashya" in route:
+                        assert page.locator(".library-purana-root-verse").count() >= 1, (route, "bhāṣya chapter page lacks verse blocks")
+                        assert page.locator(".library-purana-bhashya").count() >= 1, (route, "bhāṣya chapter page lacks verse-level commentary")
                     assert page.locator(forbidden_selector).count() == 0, (route, "chapter page shows unrelated content")
                     assert page.locator("main").first.is_visible(), route
                     page.set_viewport_size({"width": 390, "height": 844})

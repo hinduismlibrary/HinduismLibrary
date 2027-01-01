@@ -4264,7 +4264,7 @@ def _brahma_purana_chapter_page(work: dict, chapter: int) -> str:
   <title>Brahma Purāṇa — Chapter {chapter} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-chapter-one-11">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -4366,7 +4366,7 @@ def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int 
   <title>{browser_title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -4412,7 +4412,7 @@ def _smriti_reader_index_page(work: dict, records: list[tuple[int, dict, dict]])
   <title>{title} — English translation | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page" data-chapter-count="{len(records)}">
   <main class="site-main"><article class="hp-home">
@@ -5675,6 +5675,211 @@ def _purana_commentary_data(work_id: str, commentary_id: str) -> dict:
         return {}
 
 
+@lru_cache(maxsize=16)
+def _purana_commentary_verse_roots(work_id: str) -> dict:
+    path = ROOT / "Scriptures/Data/PuranaCommentaryVerses" / f"{work_id}.json.gz"
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(gzip.decompress(path.read_bytes()).decode("utf-8"))
+        return data.get("chapters") or {}
+    except (OSError, ValueError, gzip.BadGzipFile):
+        return {}
+
+
+def _purana_verse_range(value: str) -> tuple[int, int] | None:
+    value = str(value or "").strip()
+    if "-" in value:
+        first, last = value.split("-", 1)
+        if first.isdigit() and last.isdigit():
+            return int(first), int(last)
+        return None
+    if value.isdigit():
+        return int(value), int(value)
+    return None
+
+
+def _purana_display_line(line: str) -> str:
+    line = str(line or "").strip()
+    if not line:
+        return ""
+    line = line.replace("।।", "॥")
+    line = re.sub(r"\s*([।॥]+)\s*", r" \1 ", line)
+    line = re.sub(r"([\u0900-\u0965])([०-९0-9]+)(?=\s*[।॥])", r"\1 \2", line)
+    line = re.sub(r"[ \t]{2,}", " ", line).strip()
+    return line
+
+
+def _purana_lines_html(text: str, *, line_class: str = "library-purana-line") -> str:
+    chunks: list[str] = []
+    for raw_line in str(text or "").replace("\r", "").splitlines():
+        line = _purana_display_line(raw_line)
+        if not line:
+            if chunks:
+                chunks.append(
+                    f'<span class="{line_class} library-purana-line-gap" '
+                    'aria-hidden="true"></span>'
+                )
+            continue
+        chunks.append(
+            f'<span class="{line_class}" lang="sa-Deva">{escape(line)}</span>'
+        )
+    return "".join(chunks)
+
+
+def _purana_line_ends_verse(line: str) -> bool:
+    stripped = line.strip()
+    if not stripped:
+        return False
+    if re.search(
+        r"(?:॥|।)\s*[०-९0-9]+(?:\s*[-–]\s*[०-९0-9]+)?\s*(?:॥|।)?\s*$",
+        stripped,
+    ):
+        return True
+    if re.search(r"[०-९0-9]+\s*[।॥]\s*$", stripped):
+        return True
+    if re.search(r"[ \t]+[०-९0-9]+(?:\s*[-–]\s*[०-९0-9]+)?\s*$", stripped):
+        return True
+    return False
+
+
+def _purana_root_chapter_html(
+    text: str, *, class_name: str = "library-purana-chapter-text"
+) -> str:
+    blocks: list[str] = []
+    current: list[str] = []
+    for raw_line in str(text or "").replace("\r", "").splitlines():
+        if not raw_line.strip():
+            continue
+        current.append(raw_line.rstrip())
+        if _purana_line_ends_verse(raw_line):
+            blocks.append("\n".join(current))
+            current = []
+    if current:
+        blocks.append("\n".join(current))
+    if not blocks:
+        return ""
+    body = "".join(
+        '<div class="library-purana-verse">'
+        + _purana_lines_html(block)
+        + "</div>"
+        for block in blocks
+    )
+    return f'<div class="{class_name}" lang="sa-Deva">{body}</div>'
+
+
+def _purana_bhashya_paragraphs_html(text: str) -> str:
+    paragraphs = [
+        item.strip()
+        for item in re.split(r"\n\s*\n+", str(text or "").strip())
+        if item.strip()
+    ]
+    return "".join(
+        f'<p class="library-purana-bhashya" lang="sa-Deva">{escape(item)}</p>'
+        for item in paragraphs
+    )
+
+
+def _purana_commentary_paired_html(
+    work_id: str,
+    commentary_id: str,
+    chapter_key: str,
+    entry: dict,
+) -> str:
+    units = list(entry.get("units") or [])
+    roots = list(_purana_commentary_verse_roots(work_id).get(str(chapter_key), []))
+    if not units:
+        text = str(entry.get("text", "")).strip()
+        if not text:
+            return (
+                '<p class="library-source-gap" lang="sa-Deva">'
+                "अस्याध्यायस्य व्याख्यापाठः अस्मिन् उपलब्धस्रोतविन्यासे नास्ति ।</p>"
+            )
+        return (
+            '<div class="library-purana-commentary-text" lang="sa-Deva" '
+            f'data-commentary-id="{escape(commentary_id, quote=True)}">'
+            + _purana_bhashya_paragraphs_html(text)
+            + "</div>"
+        )
+
+    ordered_roots: list[tuple[tuple[int, int], dict]] = []
+    for root in roots:
+        parsed = _purana_verse_range(str(root.get("verse", "")))
+        if parsed:
+            ordered_roots.append((parsed, root))
+    ordered_roots.sort(key=lambda item: item[0])
+
+    unit_for_number: dict[int, int] = {}
+    for index, unit in enumerate(units):
+        parsed = _purana_verse_range(str(unit.get("verse", "")))
+        if not parsed:
+            continue
+        for number in range(parsed[0], parsed[1] + 1):
+            unit_for_number.setdefault(number, index)
+
+    emitted_units: set[int] = set()
+    covered_numbers: set[int] = set()
+    articles: list[str] = []
+
+    def root_text_for_range(first: int, last: int) -> str:
+        pieces: list[str] = []
+        for (root_first, root_last), root in ordered_roots:
+            if root_first > last or root_last < first:
+                continue
+            pieces.append(str(root.get("text", "")))
+        return "\n\n".join(pieces).strip()
+
+    for (root_first, root_last), root in ordered_roots:
+        if root_first in covered_numbers and root_last in covered_numbers:
+            continue
+        unit_index = unit_for_number.get(root_first)
+        if unit_index is None:
+            for number in range(root_first, root_last + 1):
+                if number in unit_for_number:
+                    unit_index = unit_for_number[number]
+                    break
+        if unit_index is not None and unit_index not in emitted_units:
+            unit = units[unit_index]
+            parsed = _purana_verse_range(str(unit.get("verse", "")))
+            if parsed:
+                first, last = parsed
+                root_text = root_text_for_range(first, last)
+                if not root_text:
+                    root_text = str(root.get("text", ""))
+                bhashya = _purana_bhashya_paragraphs_html(str(unit.get("text", "")))
+                if root_text:
+                    articles.append(
+                        f'<article class="library-purana-verse-unit" '
+                        f'data-verse="{escape(str(unit.get("verse", "")), quote=True)}">'
+                        '<div class="library-purana-root-verse" lang="sa-Deva">'
+                        + _purana_lines_html(root_text)
+                        + "</div>"
+                        + bhashya
+                        + "</article>"
+                    )
+                covered_numbers.update(range(first, last + 1))
+                emitted_units.add(unit_index)
+                continue
+        root_text = str(root.get("text", ""))
+        if root_text:
+            articles.append(
+                f'<article class="library-purana-verse-unit" '
+                f'data-verse="{escape(str(root.get("verse", "")), quote=True)}">'
+                '<div class="library-purana-root-verse" lang="sa-Deva">'
+                + _purana_lines_html(root_text)
+                + '</div><p class="library-source-gap" lang="sa-Deva">'
+                "अस्य श्लोकस्य व्याख्या अस्मिन् उपलब्धस्रोतविन्यासे नास्ति ।"
+                "</p></article>"
+            )
+        covered_numbers.update(range(root_first, root_last + 1))
+    return (
+        '<div class="library-purana-commentary-text" lang="sa-Deva" '
+        f'data-commentary-id="{escape(commentary_id, quote=True)}">'
+        + "".join(articles)
+        + "</div>"
+    )
+
+
 @lru_cache(maxsize=32768)
 def _purana_chapter_key_for_unit(work_id: str, label: str, unit_id: str) -> str:
     record = _wikisource_record(
@@ -5716,10 +5921,8 @@ def _purana_commentary_html(work_id: str, commentary_id: str, chapter_key: str) 
             '<p class="library-source-gap" lang="sa-Deva">'
             'अस्याध्यायस्य व्याख्यापाठः अस्मिन् उपलब्धस्रोतविन्यासे नास्ति ।</p>'
         )
-    return (
-        '<div class="library-purana-commentary-text" lang="sa-Deva" '
-        f'data-commentary-id="{escape(commentary_id, quote=True)}">'
-        f'{escape(str(entry.get("text", "")).strip())}</div>'
+    return _purana_commentary_paired_html(
+        work_id, commentary_id, str(chapter_key or ""), entry
     )
 
 
@@ -6341,7 +6544,7 @@ def _gita_raksha_contents_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसङ्ग्रहरक्षा — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition">
   <main class="site-main"><article class="hp-home">
@@ -6391,7 +6594,7 @@ def _gita_raksha_reader_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसङ्ग्रहरक्षा | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-edition="{escape(edition['id'], quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -6444,7 +6647,7 @@ def _gita_yamuna_contents_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition">
   <main class="site-main"><article class="hp-home">
@@ -6481,7 +6684,7 @@ def _gita_yamuna_reader_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-edition="{escape(edition['id'], quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -6531,7 +6734,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -6604,7 +6807,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -7413,7 +7616,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true">
   <main class="site-main"><article class="hp-home">
@@ -7453,7 +7656,7 @@ def _text_page(
   <title>{escape(reader_label)} — {escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="{body_classes} library-sanskrit-reader-full" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true"{root_only_attr}{brahma_sutra_reader_attr}>
   <main class="site-main"><article class="hp-home">
@@ -7482,7 +7685,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -7558,20 +7761,23 @@ def _gita_sect_groups(options: list[dict], kind: str) -> list[tuple[str, list[di
 _PURANA_SECT_GROUPS_BY_WORK = {
     "bhagavata-purana": (
         ("Advaita", ("sridhara", "ganga-sahaya", "sukadeva")),
-        ("Viśiṣṭādvaita", ("viraraghava",)),
+        ("Viśiṣṭādvaita", ("viraraghava", "sudarsana-suri", "yadavarya")),
         ("Dvaita", (
             "vyasatattvajna", "vamsapalli-srinivasa", "lingeri-srinivasa",
-            "chalari-sesa", "chatti-vyakhya",
+            "chalari-sesa", "chatti-vyakhya", "madhva", "vijayadhvaja",
+            "satyadharma-tirtha", "satyabhinava-tirtha",
         )),
         ("Gauḍīya Vaiṣṇava", (
             "jiva-laghu-vaisnava-tosani", "sanatana-brhad-vaisnava-tosani",
-            "visvanatha-cakravartin",
+            "visvanatha-cakravartin", "baladeva-vidyabhusana", "giridhara",
+            "jiva-krama", "srinatha-cakravartin", "vamsidhara",
         )),
     ),
     "visnu-purana": (
         ("Advaita / Smārta", ("sridhara",)),
         ("Viśiṣṭādvaita", ("vishnucitta",)),
     ),
+    "linga-purana": (("Śaiva", ("shivatosini",)),),
 }
 
 
@@ -7833,7 +8039,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page{work_body_class}">
   <main class="site-main"><article class="hp-home">
@@ -7880,10 +8086,7 @@ def _purana_chapter_page(work: dict, purana: dict, chapter: dict) -> str:
         text = _purana_chapter_source_text(chapter)
         if not text:
             raise RuntimeError(f"{work_id} chapter {number} has no extracted Sanskrit text.")
-        root_html = (
-            '<div class="library-purana-chapter-text" lang="sa-Deva">'
-            f"{escape(text)}</div>"
-        )
+        root_html = _purana_root_chapter_html(text)
     # This is the Sanskrit root chapter reader: keep it to the one chapter's
     # root text.  Bhāṣya chapter readers are separate contents-driven routes.
     commentary_html = ""
@@ -7913,7 +8116,7 @@ def _purana_chapter_page(work: dict, purana: dict, chapter: dict) -> str:
   <title>{escape(work["sanskritTitleDeva"])} — {escape(heading)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-chapters-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
   <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page">
@@ -8034,7 +8237,7 @@ def _purana_sanskrit_contents_page(work: dict, edition: dict) -> str:
   <title>{escape(title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-paired-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{len(chapters)}" data-work-id="{escape(work_id, quote=True)}" data-edition="{escape(edition['id'], quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -8113,7 +8316,7 @@ def _purana_sanskrit_root_chapter_page(
   <title>{escape(work["sanskritTitleDeva"])} — {escape(heading)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-paired-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
   <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page library-purana-sanskrit-chapter-page">
@@ -8125,7 +8328,7 @@ def _purana_sanskrit_root_chapter_page(
       <p class="library-brahma-chapter-title" lang="sa-Deva">{escape(heading)}</p>
     </header>
     <section class="library-brahma-content" aria-label="{escape(heading, quote=True)}">
-      <div class="library-purana-chapter-text" lang="sa-Deva">{escape(text)}</div>
+      {_purana_root_chapter_html(text)}
       {nav}
     </section>
   </article></main>
@@ -8140,7 +8343,7 @@ def _purana_commentary_chapter_page(
     work: dict,
     edition: dict,
     chapter: dict,
-    commentary_text: str,
+    entry: dict,
     previous: dict | None,
     following: dict | None,
 ) -> str:
@@ -8174,7 +8377,7 @@ def _purana_commentary_chapter_page(
   <title>{escape(edition_title)} — {escape(heading)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-paired-readers-1">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
   <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20261231-brahma-parity-2">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page library-sanskrit-bhashya-edition">
@@ -8186,7 +8389,7 @@ def _purana_commentary_chapter_page(
       <p class="library-brahma-chapter-title" lang="sa-Deva">{escape(heading)}</p>
     </header>
     <section class="library-brahma-content" aria-label="{escape(heading, quote=True)}">
-      <div class="library-purana-commentary-text" lang="sa-Deva">{escape(commentary_text)}</div>
+      {_purana_commentary_paired_html(work_id, commentary_id, str(chapter.get("source_key", "")), entry)}
       {nav}
     </section>
   </article></main>
@@ -8395,7 +8598,7 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                             work,
                             edition,
                             chapter,
-                            text,
+                            entry,
                             covered[index - 1] if index > 0 else None,
                             covered[index + 1] if index + 1 < len(covered) else None,
                         ),

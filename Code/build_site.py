@@ -211,6 +211,7 @@ def main():
                 if source == "Scriptures/Data" and (
                     relative.startswith((
                         "PuranaCommentaries/",
+                        "PuranaCommentaryVerses/",
                         "SmritiReadings/",
                         "BrahmaSutraSources/",
                         "SmritiSandarbha/",

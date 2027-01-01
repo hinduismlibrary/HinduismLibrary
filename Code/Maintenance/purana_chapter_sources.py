@@ -79,7 +79,9 @@ def clean_wikitext(source: str) -> str:
     lines = []
     for raw_line in text.splitlines():
         line = raw_line.strip()
-        if line == "\ue000ROOTOPEN\ue001":
+        if re.match(r"^(?:वर्गः|Category|साँचा|Template|फ़ाइल|File)\s*:", line):
+            line = ""
+        elif line == "\ue000ROOTOPEN\ue001":
             line = "[[ROOT]]"
         elif line == "\ue000ROOTCLOSE\ue001":
             line = "[[/ROOT]]"

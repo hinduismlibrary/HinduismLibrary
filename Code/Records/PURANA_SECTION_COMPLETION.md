@@ -20,13 +20,13 @@ No English translation was invented for the Purāṇas that do not yet have a re
 | Padma Purāṇa | 693/693 | 7 | 0 | 0 |
 | Viṣṇu Purāṇa | 126/126 | 6 | 0 | 2 |
 | Vāyu Purāṇa | 111/111 | 2 | 0 | 0 |
-| Bhāgavata Purāṇa | 335/335 | 12 | 0 | 12 |
+| Bhāgavata Purāṇa | 335/335 | 12 | 0 | 23 |
 | Nāradīya Purāṇa | 207/207 | 2 | 0 | 0 |
 | Mārkaṇḍeya Purāṇa | 134/137 | 1 | 3 | 0 |
 | Agni Purāṇa | 382/383 | 1 | 1 | 0 |
 | Bhaviṣya Purāṇa | 585/585 | 9 | 0 | 0 |
 | Brahmavaivarta Purāṇa | 275/276 | 4 | 1 | 0 |
-| Liṅga Purāṇa | 162/163 | 2 | 1 | 0 |
+| Liṅga Purāṇa | 162/163 | 2 | 1 | 1 |
 | Varāha Purāṇa | 218/218 | 1 | 0 | 0 |
 | Skanda Purāṇa | 1919/1920 | 26 | 1 | 0 |
 | Vāmana Purāṇa | 96/96 | 1 | 0 | 0 |
@@ -37,15 +37,16 @@ No English translation was invented for the Purāṇas that do not yet have a re
 | Śiva Purāṇa | 457/457 | 12 | 0 | 0 |
 | Devībhāgavata Purāṇa | 318/318 | 12 | 0 | 0 |
 
-Only Sanskrit commentary witnesses with complete coverage of the whole work or a complete named division are published. Partial chapter sets and undigitised commentary leads are omitted; no commentary is invented or padded out.
+A Sanskrit commentary witness is published when it covers a complete named division or at least 40% of the work's available chapters. Highly partial fragments and undigitised commentary leads are omitted; no commentary is invented or padded out.
 
 ## Published Sanskrit commentary witnesses
 
-Data files are under `Scriptures/Data/PuranaCommentaries/<work>/<id>.json.gz`.
+Data files are under `Scriptures/Data/PuranaCommentaries/<work>/<id>.json.gz`; shared verse-level root texts are under `Scriptures/Data/PuranaCommentaryVerses/<work>.json.gz`. Commentary chapter pages render each root verse/block in a grey śloka panel with that unit's bhāṣya underneath; verses not covered by the witness are disclosed with a source gap.
 
-- **Bhāgavata Purāṇa — 12 witnesses**: complete-book witnesses Śrīdhara (Bhāvārthadīpikā), Vīrarāghava (Bhāgavatacandracandrikā), Gaṅgāsahāya (Anvitārthaprakāśikā), and Viśvanātha Cakravartin (Sārārthadarśinī); plus complete-division witnesses for Skandha 1 (Śukadeva, Siddhāntapradīpa), Skandha 6 (Caṭṭījanārdana, Caṭṭīvyākhyā), Skandha 7 (Vyāsatattvajña, Mandanandinī), Skandha 8 (Liṅgerī-Śrīnivāsa, Bhāgavataṭippanī), Skandhas 8–9 (Chalārīśeṣa, Bhāgavataṭippanī), Skandha 10 (Jīva Gosvāmī, Laghuvaiṣṇavatoṣaṇī; Sanātana Gosvāmī, Bṛhadvaiṣṇavatoṣaṇī), and Skandha 11 (Vaṃśapallī-Śrīnivāsatīrtha, Bhāgavataṭippanī).
+- **Bhāgavata Purāṇa — 23 witnesses**: complete-book or near-complete witnesses Śrīdhara (Bhāvārthadīpikā), Vīrarāghava (Bhāgavatacandracandrikā), Gaṅgāsahāya (Anvitārthaprakāśikā), Viśvanātha Cakravartin (Sārārthadarśinī), Vijayadhvaja Tīrtha (Padaratnāvalī, 331 chapters), Jīva Gosvāmī (Kramasandarbha, 330 chapters), Madhva (Bhāgavatatātparyanirṇaya, 213 chapters), Satyadharmatīrtha (Bhāgavataṭippanī, 177 chapters), Satyābhinavatīrtha (Durghaṭabhāvadīpikā, 147 chapters), Vaṃśīdhara (Bhāvārthadīpikāprakāśa, 147 chapters), Śrīnātha Cakravartin (Caitanyamatamañjuṣā, 139 chapters), Śrīsudarśanasūri (Bhāgavatavyākhyā, 132 chapters), and Yādavārya (Bhāgavataprakāśikā, 125 chapters); complete-division witnesses for Skandha 1 (Śukadeva, Siddhāntapradīpa; Baladeva Vidyābhūṣaṇa, Vaiṣṇavānandinī), Skandha 6 (Caṭṭījanārdana, Caṭṭīvyākhyā), Skandha 7 (Vyāsatattvajña, Mandanandinī), Skandha 8 (Liṅgerī-Śrīnivāsa, Bhāgavataṭippanī), Skandhas 8–9 (Chalārīśeṣa, Bhāgavataṭippanī), Skandha 10 (Jīva Gosvāmī, Laghuvaiṣṇavatoṣaṇī; Sanātana Gosvāmī, Bṛhadvaiṣṇavatoṣaṇī), Skandha 11 (Vaṃśapallī-Śrīnivāsatīrtha, Bhāgavataṭippanī), and Skandha 12 (Giridhara Gosvāmī, Bālaprabodhinī).
 - **Viṣṇu Purāṇa — 2 witnesses**: Śrīdhara (Ātmaprakāśa) and Viṣṇucitta (Viṣṇucittīyavyākhyā), each covering the complete work.
-- No complete Sanskrit commentary witness is currently published for the other eighteen Purāṇas. Their work pages therefore show only the root text and no empty Bhāṣyas list.
+- **Liṅga Purāṇa — 1 witness**: Gaṇeśa Ballāla Nāṭu (Śivatoṣiṇī, 149 chapters).
+- No substantial structured Sanskrit commentary witness is currently published for the remaining sixteen Purāṇas. Their work pages show only the root text and no empty Bhāṣyas list.
 
 ## Disclosed source gaps
 
@@ -60,17 +61,17 @@ Data files are under `Scriptures/Data/PuranaCommentaries/<work>/<id>.json.gz`.
 
 ## Purāṇa navigation and work-page improvements (2027-01-01)
 
-- The home-page Purāṇa list uses the traditional order without category labels: Bhāgavata, Viṣṇu, Garuḍa, Padma, Nāradīya, Varāha; Brahma, Vāyu, Brahmāṇḍa, Brahmavaivarta, Mārkaṇḍeya, Bhaviṣya, Vāmana; Matsya, Kūrma, Liṅga, Śiva, Skanda, Agni; Devībhāgavata. Every entry links to its page on this site.
+- The home-page Purāṇa list uses the traditional order without category labels and runs across rows in a three-column grid, so the first row is Bhāgavata, Viṣṇu, Garuḍa: Bhāgavata, Viṣṇu, Garuḍa, Padma, Nāradīya, Varāha; Brahma, Vāyu, Brahmāṇḍa, Brahmavaivarta, Mārkaṇḍeya, Bhaviṣya, Vāmana; Matsya, Kūrma, Liṅga, Śiva, Skanda, Agni; Devībhāgavata. Every entry links to its page on this site.
 - Every Purāṇa work page uses the Brahma Sūtra-style paired list: root `English | Sanskrit` and, where complete commentaries are published, bhāṣya rows paired `English | Sanskrit` grouped by school. Bhāgavata groups are Advaita, Viśiṣṭādvaita, Dvaita, and Gauḍīya Vaiṣṇava; Viṣṇu uses Advaita / Smārta and Viśiṣṭādvaita. Works without a complete published commentary have no Bhāṣyas section.
 - Work pages no longer show commentary-inventory or undigitised-lead panels, and public Purāṇa pages carry no Wikisource or other external source-site links or credits.
-- Sanskrit root and bhāṣya links open **contents-only** pages. Clicking a chapter opens only that one chapter: root chapter pages show only the Sanskrit root, while bhāṣya chapter pages under `sanskrit-with-<id>-bhashya/chapter-<n>/` show only that chapter's bhāṣya. Brahma Purāṇa also has dedicated Sanskrit-only chapter routes under `brahma-purana/sanskrit-text/chapter-<n>/`, separate from its aligned English reader.
+- Sanskrit root and bhāṣya links open **contents-only** pages. Clicking a chapter opens only that one chapter: root chapter pages show only the Sanskrit root as formatted śloka blocks with line breaks and spaced daṇḍas; bhāṣya chapter pages under `sanskrit-with-<id>-bhashya/chapter-<n>/` show each root verse/block in a grey panel with its bhāṣya underneath. Brahma Purāṇa also has dedicated Sanskrit-only chapter routes under `brahma-purana/sanskrit-text/chapter-<n>/`, separate from its aligned English reader.
 - Build-time pruning removes unreferenced local Sanskrit snapshots and omits build-only source data from the public asset tree; the generated site is kept below the GitHub Pages 1 GB limit.
 
 ## Build-time and source tooling
 
 - `Code/Maintenance/build_purana_chapter_index.py` rebuilds `Scriptures/Data/purana-chapter-index.json`.
 - `Code/Maintenance/purana_chapter_sources.py` cleans pinned Wikisource source files and extracts chapter sections/range chapters for static pages.
-- `Code/Maintenance/import_purana_commentaries.py` imports the Devanagari commentary blocks into compressed JSON witnesses; only complete work or division witnesses are catalogued and published.
+- `Code/Maintenance/import_purana_commentaries.py` imports Devanagari commentary blocks into compressed JSON witnesses with verse-level root+bhāṣya units; only substantial witnesses (complete division or at least 40% chapter coverage) are catalogued and published.
 - `Code/Maintenance/update_purana_commentary_catalog.py` updates the catalog entries.
 - `Code/Checks/verify-purana-chapter-readers.py` validates chapter routes, source-gap pages, and commentary renderers.
 

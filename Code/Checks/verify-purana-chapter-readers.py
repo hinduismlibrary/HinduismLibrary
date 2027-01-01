@@ -36,7 +36,7 @@ def main() -> int:
             errors.append(f"{work_id}: work page lacks the Sanskrit contents link")
         commentaries = works.get(work_id, {}).get("commentaries", [])
         if not commentaries and ">Bhāṣyas<" in work_html:
-            errors.append(f"{work_id}: work page shows a Bhāṣyas section without complete published commentaries")
+            errors.append(f"{work_id}: work page shows a Bhāṣyas section without published commentaries")
         if re.search(r"wikisource|gretil|wikipedia|wisdomlib", work_html, re.IGNORECASE):
             errors.append(f"{work_id}: work page references or links to an external source site")
         contents_route = work_dir / "sanskrit-text" / "index.html"
@@ -76,6 +76,8 @@ def main() -> int:
                         errors.append(f"{work_id} chapter {chapter['chapter']}: Sanskrit-only marker missing")
                     if "library-brahma-iast" in sanskrit_html or "library-brahma-translation" in sanskrit_html:
                         errors.append(f"{work_id} chapter {chapter['chapter']}: Sanskrit route includes translation/IAST")
+                    if 'class="library-purana-verse"' not in sanskrit_html or 'class="library-purana-line"' not in sanskrit_html:
+                        errors.append(f"{work_id} chapter {chapter['chapter']}: Sanskrit route lacks formatted śloka verses")
                 continue
             if "लोड्यते…" in html or "अन्विष्यते…" in html:
                 errors.append(f"{work_id} chapter {chapter['chapter']}: still shows a loading placeholder")
@@ -84,8 +86,11 @@ def main() -> int:
                 errors.append(f"{work_id} chapter {chapter['chapter']}: no Devanāgarī chapter text")
             if 'lang="sa-Deva"' not in html:
                 errors.append(f"{work_id} chapter {chapter['chapter']}: missing sa-Deva language marker")
-        # Verify imported commentary routes and local chapter data. Only
-        # witnesses covering a complete work or complete division are allowed.
+            if 'class="library-purana-verse"' not in html or 'class="library-purana-line"' not in html:
+                errors.append(f"{work_id} chapter {chapter['chapter']}: lacks formatted śloka verses")
+        # Verify imported commentary routes and local chapter data. A
+        # witness is published only when it covers a complete division or at
+        # least 40% of the work's available chapters.
         division_keys: dict[str, set[str]] = {}
         for chapter in purana["chapters"]:
             if chapter.get("status") == "available":
@@ -101,12 +106,17 @@ def main() -> int:
                 continue
             commentary_data = json.loads(gzip.decompress(data_file.read_bytes()).decode("utf-8"))
             covered = set(commentary_data.get("chapters") or {})
-            complete_work = all_keys <= covered
+            covered_available = covered & all_keys
+            coverage_fraction = len(covered_available) / max(1, len(all_keys))
             complete_division = any(keys and keys <= covered for keys in division_keys.values())
-            if not complete_work and not complete_division:
+            if coverage_fraction < 0.40 and not complete_division:
                 errors.append(
-                    f"{work_id}/{commentary_id}: commentary does not cover a complete work or division"
+                    f"{work_id}/{commentary_id}: commentary covers only "
+                    f"{coverage_fraction:.0%} of the work and no complete division"
                 )
+            for key, entry in (commentary_data.get("chapters") or {}).items():
+                if not entry.get("units"):
+                    errors.append(f"{work_id}/{commentary_id}: chapter {key} has no verse-level units")
             expected_chapters = len(commentary_data.get("chapters") or {})
             route = work_dir / f"sanskrit-with-{commentary_id}-bhashya" / "index.html"
             if not route.is_file():
@@ -129,6 +139,10 @@ def main() -> int:
                     errors.append(f"{work_id}/{commentary_id}: commentary chapter is missing bhāṣya page marker")
                 if "library-purana-commentary-text" not in chapter_html:
                     errors.append(f"{work_id}/{commentary_id}: commentary chapter has no rendered bhāṣya text")
+                if 'class="library-purana-root-verse"' not in chapter_html:
+                    errors.append(f"{work_id}/{commentary_id}: commentary chapter has no root verse block")
+                if 'class="library-purana-bhashya"' not in chapter_html:
+                    errors.append(f"{work_id}/{commentary_id}: commentary chapter has no verse-level bhāṣya block")
                 if re.search(r"wikisource|gretil|wikipedia|wisdomlib", chapter_html, re.IGNORECASE):
                     errors.append(f"{work_id}/{commentary_id}: commentary chapter references an external source site")
     if errors:

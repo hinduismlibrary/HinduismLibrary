@@ -195,7 +195,8 @@ def run() -> None:
                 desktop_metrics = page.evaluate("""() => ({
                     width: document.body.getBoundingClientRect().width,
                     display: getComputedStyle(document.querySelector('.library-catalog-grid')).display,
-                    puranaColumns: getComputedStyle(document.querySelector('.catalog-purana-list')).columnCount,
+                    puranaDisplay: getComputedStyle(document.querySelector('.catalog-purana-list')).display,
+                    puranaGridColumns: getComputedStyle(document.querySelector('.catalog-purana-list')).gridTemplateColumns,
                     smritiColumns: getComputedStyle(document.querySelector('.catalog-smriti-list')).columnCount,
                     upanishadColumns: getComputedStyle(document.querySelector('.catalog-upanishad-list')).columnCount,
                     scrollWidth: document.documentElement.scrollWidth,
@@ -203,17 +204,23 @@ def run() -> None:
                 })""")
                 assert 900 <= desktop_metrics["width"] <= 1000, desktop_metrics
                 assert desktop_metrics["display"] == "block", desktop_metrics
-                assert desktop_metrics["puranaColumns"] == "3", desktop_metrics
+                assert desktop_metrics["puranaDisplay"] == "grid", desktop_metrics
+                assert desktop_metrics["puranaGridColumns"].count(" ") >= 2, desktop_metrics
                 assert desktop_metrics["smritiColumns"] == "3", desktop_metrics
                 assert desktop_metrics["upanishadColumns"] == "2", desktop_metrics
                 assert desktop_metrics["scrollWidth"] <= desktop_metrics["innerWidth"] + 2, desktop_metrics
+                purana_row = page.locator("#puranas .catalog-purana-list a").evaluate_all("""nodes => nodes.slice(0, 4).map(a => {const r=a.getBoundingClientRect(); return {text:a.innerText.trim(), top:Math.round(r.top), left:Math.round(r.left)};})""")
+                assert [item["text"] for item in purana_row[:3]] == ["Bhāgavata Purāṇa", "Viṣṇu Purāṇa", "Garuḍa Purāṇa"], purana_row
+                assert purana_row[0]["top"] == purana_row[1]["top"] == purana_row[2]["top"], purana_row
+                assert purana_row[0]["left"] < purana_row[1]["left"] < purana_row[2]["left"], purana_row
+                assert purana_row[3]["top"] > purana_row[0]["top"], purana_row
                 report["home"] = {"categories": 4, "linked_entries": 78, "desktop_width": desktop_metrics["width"], "contents_sidebar": "absent", "search_visible": True}
                 page.screenshot(path=str(OUT / "home.png"))
                 page.set_viewport_size({"width": 1024, "height": 900})
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Tablet homepage overflows horizontally"
                 assert page.locator("#puranas .catalog-purana-list a").count() == 20
-                report["home_tablet"] = {"purana_columns": page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).columnCount"), "horizontal_overflow": False}
-                assert page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).columnCount") == "3"
+                report["home_tablet"] = {"purana_columns": page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').filter(Boolean).length"), "horizontal_overflow": False}
+                assert page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').filter(Boolean).length") == 3
                 page.set_viewport_size({"width": 390, "height": 844})
                 page.reload(wait_until="domcontentloaded")
                 page.wait_for_function("""() => {
@@ -226,7 +233,7 @@ def run() -> None:
                 assert page.locator("body > header.vd-global-header:visible").count() == 0, "Desktop header should be hidden on mobile"
                 assert page.locator(".vd-docs-sidebar:visible, .side-toc:visible, [data-page-toc]:visible").count() == 0
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Mobile homepage overflows horizontally"
-                assert page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).columnCount") == "1"
+                assert page.locator(".catalog-purana-list").evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').filter(Boolean).length") == 1
                 report["home_mobile"] = {"brand": "visible", "search": "visible", "contents_sidebar": "absent", "horizontal_overflow": False}
                 page.emulate_media(color_scheme="light")
 

@@ -188,8 +188,8 @@ BHAGAVATA_COMMENTARIES = [
 def clean_commentary(text: str) -> str:
     text = str(text or "")
     text = text.replace("\r", "").replace("\u00a0", " ")
-    text = re.sub(r"\[\^[^\]]+\]", "", text)
     text = re.sub(r"^\s*\[\^[^\]]+\]:.*$", "", text, flags=re.MULTILINE)
+    text = re.sub(r"\[\^[^\]]+\]", "", text)
     text = re.sub(r"\+{3}\([^)]*\)\+{3}", "", text)
     text = re.sub(r"\+{3}.*?\+{3}", "", text)
     text = text.replace("**", "").replace("__", "")
@@ -208,29 +208,375 @@ def clean_commentary(text: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", cleaned)
 
 
-def extract_label_blocks(path: Path, labels: set[str]) -> list[tuple[str, str]]:
+_DEV = str.maketrans("०१२३४५६७८९", "0123456789")
+
+
+def _ascii_number(value: str) -> str:
+    return str(value or "").translate(_DEV)
+
+
+def _marker_at_end(line: str) -> str:
+    stripped = line.strip()
+    patterns = (
+        r"([०-९0-9]+(?:\s*\.\s*[०-९0-9]+)?(?:\s*[-–]\s*[०-९0-9]+)?)\s*(?:॥|।)+\s*$",
+        r"[ \t]+([०-९0-9]+(?:\s*[-–]\s*[०-९0-9]+)?)\s*$",
+    )
+    for index, pattern in enumerate(patterns):
+        match = re.search(pattern, stripped)
+        if not match:
+            continue
+        if index == 1 and not re.search(r"[ \t]+[०-९0-9]", stripped):
+            continue
+        return match.group(1).strip()
+    return ""
+
+
+def _parse_marker(raw: str, chapter: int) -> str:
+    raw = re.sub(r"\s+", " ", str(raw or "").strip())
+    if not raw:
+        return ""
+    dotted = re.fullmatch(
+        r"([०-९0-9]+)\s*\.\s*([०-९0-9]+)(?:\s*[-–]\s*([०-९0-9]+))?", raw
+    )
+    if dotted:
+        chapter_number = int(_ascii_number(dotted.group(1)))
+        if chapter_number != chapter:
+            return ""
+        first = int(_ascii_number(dotted.group(2)))
+        last = int(_ascii_number(dotted.group(3))) if dotted.group(3) else first
+        if last < first:
+            return ""
+        return str(first) if first == last else f"{first}-{last}"
+    simple = re.fullmatch(r"([०-९0-9]+)(?:\s*[-–]\s*([०-९0-9]+))?", raw)
+    if not simple:
+        return ""
+    first = int(_ascii_number(simple.group(1)))
+    last = int(_ascii_number(simple.group(2))) if simple.group(2) else first
+    if last < first:
+        last = first
+    return str(first) if first == last else f"{first}-{last}"
+
+
+def _marker_from_line(line: str, chapter: int) -> str:
+    return _parse_marker(_marker_at_end(line), chapter)
+
+
+def _split_root_units(text: str, chapter: int) -> list[dict]:
+    units: list[dict] = []
+    current: list[str] = []
+    for line in str(text or "").splitlines():
+        line = line.rstrip()
+        if not line.strip():
+            continue
+        current.append(line.strip())
+        marker = _marker_from_line(line, chapter)
+        if marker:
+            units.append({"verse": marker, "text": "\n".join(current)})
+            current = []
+    if current:
+        if units:
+            units[-1]["text"] += "\n" + "\n".join(current)
+        else:
+            units.append({"verse": "", "text": "\n".join(current)})
+    return units
+
+
+def _split_commentary_parts(text: str, chapter: int) -> list[dict]:
+    text = str(text or "").strip()
+    if not text:
+        return []
+    marker_re = re.compile(
+        r"(?:॥|।)\s*([०-९0-9]+(?:\s*\.\s*[०-९0-9]+)?(?:\s*[-–]\s*[०-९0-9]+)?)\s*(?:॥|।)"
+    )
+    parts: list[dict] = []
+    position = 0
+    for match in marker_re.finditer(text):
+        marker = _parse_marker(match.group(1), chapter)
+        if not marker:
+            continue
+        chunk = text[position:match.end()].strip()
+        if chunk:
+            parts.append({"marker": marker, "text": chunk})
+        position = match.end()
+    leftover = text[position:].strip()
+    if leftover:
+        if parts:
+            if not re.match(r"^(?:इति\s+श्री|इति\s+श्रीम)", leftover):
+                parts[-1]["text"] += "\n\n" + leftover
+        elif not re.match(r"^(?:इति\s+श्री|इति\s+श्रीम)", leftover):
+            parts.append({"marker": "", "text": leftover})
+    return parts
+
+
+def _root_text_has_marker(text: str, chapter: int) -> bool:
+    return bool(text) and any(
+        _marker_from_line(line, chapter) for line in text.splitlines()
+    )
+
+
+def parse_source_blocks(path: Path, chapter: int) -> list[dict]:
     if not path.is_file():
         return []
-    source = path.read_text(encoding="utf-8", errors="ignore")
-    if "<details" not in source:
-        return []
-    soup = BeautifulSoup(source, "html.parser")
-    blocks: list[tuple[str, str]] = []
-    for details in soup.find_all("details"):
-        if details.find("details"):
-            continue
+    soup = BeautifulSoup(path.read_text(encoding="utf-8", errors="ignore"), "html.parser")
+    top = soup.find_all("details", recursive=False)
+    blocks: list[dict] = []
+    pending_speaker = ""
+    last_num = 0
+    index = 0
+    while index < len(top):
+        details = top[index]
         summary = details.find("summary", recursive=False)
         if not summary:
+            index += 1
             continue
         label = summary.get_text(" ", strip=True)
-        if label not in labels:
+        if label.startswith("मूलम् (वचनम्)"):
+            for nested in details.find_all("summary"):
+                nested.decompose()
+            speaker = clean_commentary(details.get_text("\n", strip=True))
+            if speaker:
+                pending_speaker = speaker
+            index += 1
             continue
-        for nested_summary in details.find_all("summary"):
-            nested_summary.decompose()
-        text = clean_commentary(details.get_text("\n", strip=True))
-        if text:
-            blocks.append((label, text))
+        if not label.startswith("विश्वास-प्रस्तुतिः"):
+            index += 1
+            continue
+
+        for nested in details.find_all("summary"):
+            nested.decompose()
+        verse_raw = details.get_text("\n", strip=True)
+        tikas = None
+        next_index = index + 1
+        while next_index < len(top):
+            sibling = top[next_index]
+            sibling_summary = sibling.find("summary", recursive=False)
+            if sibling_summary:
+                sibling_label = sibling_summary.get_text(" ", strip=True)
+                if sibling_label.startswith("सर्वाष् टीकाः"):
+                    tikas = sibling
+                    break
+                if sibling_label.startswith("विश्वास-प्रस्तुतिः"):
+                    break
+            next_index += 1
+
+        mula = ""
+        label_texts: dict[str, list[str]] = {}
+        if tikas is not None:
+            for det in tikas.find_all("details"):
+                if det.find("details"):
+                    continue
+                summary_inner = det.find("summary", recursive=False)
+                if not summary_inner:
+                    continue
+                inner_label = summary_inner.get_text(" ", strip=True)
+                if inner_label == "मूलम्" or (
+                    inner_label.startswith("मूलम् (")
+                    and "(वचनम्)" not in inner_label
+                    and "(समाप्तिः)" not in inner_label
+                ):
+                    for nested in det.find_all("summary"):
+                        nested.decompose()
+                    mula_raw = det.get_text("\n", strip=True)
+                    mula_raw = re.split(r"\n_{3,}\s*\n", mula_raw, maxsplit=1)[0]
+                    candidate = clean_commentary(mula_raw)
+                    if candidate and not mula:
+                        mula = candidate
+                    continue
+            for det in tikas.find_all("details"):
+                if det.find("details"):
+                    continue
+                summary_inner = det.find("summary", recursive=False)
+                if not summary_inner:
+                    continue
+                inner_label = summary_inner.get_text(" ", strip=True)
+                for nested in det.find_all("summary"):
+                    nested.decompose()
+                text = clean_commentary(det.get_text("\n", strip=True))
+                if text:
+                    label_texts.setdefault(inner_label, []).append(text)
+
+        verse_clean = clean_commentary(verse_raw)
+        if _root_text_has_marker(verse_clean, chapter) and not (
+            "+++" in verse_raw or "**" in verse_raw
+        ):
+            root_text = verse_raw and verse_clean
+        elif _root_text_has_marker(mula, chapter):
+            root_text = mula
+        elif _root_text_has_marker(verse_clean, chapter):
+            root_text = verse_clean
+        elif mula:
+            root_text = mula
+        else:
+            root_text = verse_clean
+        if pending_speaker:
+            root_text = pending_speaker + "\n" + root_text
+            pending_speaker = ""
+
+        roots = _split_root_units(root_text, chapter)
+        if roots:
+            previous = last_num
+            for unit in roots:
+                if not unit["verse"]:
+                    previous += 1
+                    unit["verse"] = str(previous)
+                else:
+                    tail = unit["verse"].split("-")[-1]
+                    previous = int(tail) if tail.isdigit() else previous + 1
+            last_num = previous
+            blocks.append({
+                "roots": roots,
+                "labels": label_texts,
+                "summary": label,
+            })
+        index = next_index + 1 if tikas is not None else index + 1
     return blocks
+
+
+def _expand_root_unit(unit: dict) -> list[int]:
+    verse = str(unit.get("verse", ""))
+    if "-" in verse:
+        first, last = verse.split("-", 1)
+        if first.isdigit() and last.isdigit():
+            return list(range(int(first), int(last) + 1))
+    return [int(verse)] if verse.isdigit() else []
+
+
+def _range_for_key(key: str) -> tuple[int, int] | None:
+    if "-" in key:
+        first, last = key.split("-", 1)
+        if first.isdigit() and last.isdigit():
+            return int(first), int(last)
+        return None
+    if key.isdigit():
+        return int(key), int(key)
+    return None
+
+
+def align_occurrences(
+    occurrences: list[dict],
+    chapter_roots: list[dict],
+    chapter: int,
+) -> list[dict]:
+    root_by_number: dict[int, dict] = {}
+    ordered_roots: list[dict] = []
+    for unit in chapter_roots:
+        numbers = _expand_root_unit(unit)
+        if not numbers:
+            continue
+        ordered_roots.append(unit)
+        for number in numbers:
+            root_by_number[number] = unit
+    if not root_by_number:
+        return []
+    all_numbers = sorted(root_by_number)
+    all_number_set = set(all_numbers)
+
+    parts: list[dict] = []
+    for occurrence in occurrences:
+        for chunk in _split_commentary_parts(occurrence["text"], chapter):
+            chunk["block_roots"] = occurrence["block_roots"]
+            parts.append(chunk)
+    if not parts:
+        return []
+
+    marker_parts = [part for part in parts if part.get("marker")]
+    best: tuple[tuple, int] | None = None
+    if marker_parts:
+        deltas = [0] + [value for distance in range(1, 41) for value in (-distance, distance)]
+        for delta in deltas:
+            valid = 0
+            inversions = 0
+            last_end = 0
+            for part in marker_parts:
+                parsed = _range_for_key(part["marker"])
+                if not parsed:
+                    continue
+                first, last = parsed[0] + delta, parsed[1] + delta
+                if (
+                    first < 1
+                    or last < first
+                    or first not in all_number_set
+                    or last not in all_number_set
+                    or any(number not in all_number_set for number in range(first, last + 1))
+                ):
+                    continue
+                valid += 1
+                if last_end and first < last_end:
+                    inversions += 1
+                last_end = max(last_end, last)
+            score = (valid, -inversions, -abs(delta))
+            if valid and (best is None or score > best[0]):
+                best = (score, delta)
+    delta = best[1] if best else 0
+
+    def root_text_for_numbers(first: int, last: int) -> tuple[str, str]:
+        texts: list[str] = []
+        seen: set[int] = set()
+        for number in range(first, last + 1):
+            unit = root_by_number.get(number)
+            if not unit or id(unit) in seen:
+                continue
+            seen.add(id(unit))
+            texts.append(str(unit.get("text", "")))
+        key = str(first) if first == last else f"{first}-{last}"
+        return key, "\n\n".join(texts)
+
+    def root_text_for_block(block_roots: list[dict]) -> tuple[str, str]:
+        numbers: list[int] = []
+        for unit in block_roots:
+            numbers.extend(_expand_root_unit(unit))
+        if not numbers:
+            return "", ""
+        first, last = min(numbers), max(numbers)
+        return root_text_for_numbers(first, last)
+
+    accumulator: dict[str, dict] = {}
+    for part in parts:
+        key = ""
+        root_text = ""
+        marker = part.get("marker", "")
+        if marker:
+            parsed = _range_for_key(marker)
+            if parsed:
+                first, last = parsed[0] + delta, parsed[1] + delta
+                if (
+                    first in all_number_set
+                    and last in all_number_set
+                    and last >= first
+                    and all(number in all_number_set for number in range(first, last + 1))
+                ):
+                    key, root_text = root_text_for_numbers(first, last)
+        if not key:
+            key, root_text = root_text_for_block(part.get("block_roots") or [])
+        if not key:
+            continue
+        text = str(part.get("text", "")).strip()
+        if not text:
+            continue
+        if key in accumulator:
+            if text not in accumulator[key]["text"]:
+                accumulator[key]["text"] += "\n\n" + text
+        else:
+            accumulator[key] = {"verse": key, "root": root_text, "text": text}
+
+    def sort_key(entry: dict) -> tuple[int, int]:
+        parsed = _range_for_key(entry["verse"])
+        return parsed if parsed else (10**9, 10**9)
+
+    return sorted(accumulator.values(), key=sort_key)
+
+
+def _chapter_files(base: Path, key_func) -> dict[str, list[Path]]:
+    files: dict[str, list[Path]] = {}
+    for path in sorted(base.rglob("*.md")):
+        if path.name == "_index.md":
+            continue
+        if re.match(r"^\d+[A-Za-z]", path.stem):
+            continue
+        key = key_func(path)
+        if key:
+            files.setdefault(key, []).append(path)
+    return files
 
 
 def bhagavata_chapter_key(path: Path, base: Path) -> str:
@@ -248,16 +594,50 @@ def bhagavata_chapter_key(path: Path, base: Path) -> str:
     return f"{canto}.{int(chapter_match.group(1))}"
 
 
-def import_bhagavata(vaishnava: Path) -> dict[str, dict]:
+def import_bhagavata(vaishnava: Path) -> tuple[dict[str, dict], dict[str, list[dict]]]:
     base = vaishnava / "bhAgavatam/sarva-prastutiH"
-    results = {}
-    label_to_meta = {label: meta for meta in BHAGAVATA_COMMENTARIES for label in meta["labels"]}
     chapter_keys = {
         chapter["source_key"]
         for chapter in json.loads(CHAPTER_INDEX.read_text(encoding="utf-8"))["works"]["bhagavata-purana"]["chapters"]
     }
+    files_by_key = {
+        key: paths
+        for key, paths in _chapter_files(
+            base, lambda path: bhagavata_chapter_key(path, base)
+        ).items()
+        if key in chapter_keys
+    }
+    label_to_meta = {label: meta for meta in BHAGAVATA_COMMENTARIES for label in meta["labels"]}
+    roots_by_chapter: dict[str, list[dict]] = {}
+    occurrences: dict[str, dict[str, list[dict]]] = {}
+    for chapter_key, paths in sorted(files_by_key.items()):
+        chapter_number = int(chapter_key.split(".")[1])
+        chapter_roots: list[dict] = []
+        seen_root_verses: set[str] = set()
+        for path in paths:
+            blocks = parse_source_blocks(path, chapter_number)
+            for block in blocks:
+                for unit in block["roots"]:
+                    if unit["verse"] not in seen_root_verses:
+                        seen_root_verses.add(unit["verse"])
+                        chapter_roots.append(unit)
+                for label, meta in label_to_meta.items():
+                    texts = block["labels"].get(label, [])
+                    if not texts:
+                        continue
+                    combined = "\n\n".join(dict.fromkeys(texts)).strip()
+                    if not combined:
+                        continue
+                    occurrences.setdefault(meta["id"], {}).setdefault(chapter_key, []).append({
+                        "block_roots": block["roots"],
+                        "text": combined,
+                    })
+        if chapter_roots:
+            roots_by_chapter[chapter_key] = chapter_roots
+
+    results: dict[str, dict] = {}
     for meta in BHAGAVATA_COMMENTARIES:
-        results[meta["id"]] = {
+        result = {
             "schemaVersion": 1,
             "work": "bhagavata-purana",
             "id": meta["id"],
@@ -270,73 +650,27 @@ def import_bhagavata(vaishnava: Path) -> dict[str, dict]:
             "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Bhāgavata compilation; coverage varies by chapter.",
             "chapters": {},
         }
-    for path in sorted(base.rglob("*.md")):
-        if path.name == "_index.md":
-            continue
-        chapter_key = bhagavata_chapter_key(path, base)
-        if not chapter_key or chapter_key not in chapter_keys:
-            continue
-        source = path.read_text(encoding="utf-8", errors="ignore")
-        if "<details" not in source:
-            continue
-        soup = BeautifulSoup(source, "html.parser")
-        for details in soup.find_all("details"):
-            if details.find("details"):
+        for chapter_key, chapter_occurrences in sorted(
+            occurrences.get(meta["id"], {}).items(), key=lambda item: tuple(int(part) for part in item[0].split("."))
+        ):
+            chapter_roots = roots_by_chapter.get(chapter_key, [])
+            if not chapter_roots:
                 continue
-            summary = details.find("summary", recursive=False)
-            if not summary:
+            units = align_occurrences(
+                chapter_occurrences, chapter_roots, int(chapter_key.split(".")[1])
+            )
+            if not units:
                 continue
-            label = summary.get_text(" ", strip=True)
-            if label not in label_to_meta:
-                continue
-            meta = label_to_meta[label]
-            for nested_summary in details.find_all("summary"):
-                nested_summary.decompose()
-            text = clean_commentary(details.get_text("\n", strip=True))
-            if not text:
-                continue
-            entry = results[meta["id"]]["chapters"].setdefault(chapter_key, {"text": "", "sourceLabels": []})
-            if text in entry["text"]:
-                continue
-            entry["text"] = (entry["text"] + "\n\n" + text).strip() if entry["text"] else text
-            if label not in entry["sourceLabels"]:
-                entry["sourceLabels"].append(label)
-
-    # Śrutikalpalatā is a focused commentary on Bhāgavata 10.87 that is
-    # available as a separate VishvAsa file rather than inside the main
-    # sarva-prastutiH chapter pages.
-    vamana_files = [
-        vaishnava / "bhAgavatam/TIkA/vamana-pandita/01.md",
-        vaishnava / "bhAgavatam/TIkA/vamana-pandita/02.md",
-    ]
-    combined = []
-    for path in vamana_files:
-        if not path.is_file():
-            continue
-        soup = BeautifulSoup(path.read_text(encoding="utf-8", errors="ignore"), "html.parser")
-        for summary in soup.find_all("summary"):
-            summary.decompose()
-        text = clean_commentary(soup.get_text("\n", strip=True))
-        if text:
-            combined.append(text)
-    if combined and "10.87" in chapter_keys:
-        results["vamana-pandita"] = {
-            "schemaVersion": 1,
-            "work": "bhagavata-purana",
-            "id": "vamana-pandita",
-            "title": "श्रुतिकल्पलता",
-            "sanskritTitleDeva": "श्रुतिकल्पलता",
-            "author": "वामनपण्डित",
-            "source": "vishvAsa/purANam_vaiShNavam — bhAgavatam/TIkA/vamana-pandita",
-            "sourcePath": "bhAgavatam/TIkA/vamana-pandita",
-            "sourceLabels": ["श्रुतिकल्पलता"],
-            "coverageNote": "Commentary on Bhāgavata 10.87 (Śrutistuti); the available witness is chapter-specific.",
-            "chapters": {"10.87": {"text": "\n\n".join(combined), "sourceLabels": ["श्रुतिकल्पलता"]}},
-        }
-    return results
+            result["chapters"][chapter_key] = {
+                "text": "\n\n".join(unit["text"] for unit in units),
+                "units": [{"verse": unit["verse"], "text": unit["text"]} for unit in units],
+                "sourceLabels": list(meta["labels"]),
+            }
+        results[meta["id"]] = result
+    return results, roots_by_chapter
 
 
-def import_vishnu(vaishnava: Path) -> dict[str, dict]:
+def import_vishnu(vaishnava: Path) -> tuple[dict[str, dict], dict[str, list[dict]]]:
     base = vaishnava / "viShNu-purANam/sarva-prastutiH"
     definitions = [
         {
@@ -352,146 +686,138 @@ def import_vishnu(vaishnava: Path) -> dict[str, dict]:
         chapter["source_key"]
         for chapter in json.loads(CHAPTER_INDEX.read_text(encoding="utf-8"))["works"]["visnu-purana"]["chapters"]
     }
-    results = {}
-    for item in definitions:
-        results[item["id"]] = {
+    label_to_definition = {item["label"]: item for item in definitions}
+
+    def key_for(path: Path) -> str:
+        relative = path.relative_to(base)
+        if len(relative.parts) < 2 or not re.fullmatch(r"\d+", relative.parts[0]):
+            return ""
+        division = re.match(r"^(\d+)", relative.parts[0])
+        chapter_match = re.match(r"^(\d+)", path.stem)
+        if not division or not chapter_match:
+            return ""
+        return f"{int(division.group(1))}.{int(chapter_match.group(1))}"
+
+    files_by_key = {
+        key: paths
+        for key, paths in _chapter_files(base, key_for).items()
+        if key in chapter_keys
+    }
+    roots_by_chapter: dict[str, list[dict]] = {}
+    occurrences: dict[str, dict[str, list[dict]]] = {}
+    for chapter_key, paths in sorted(
+        files_by_key.items(), key=lambda item: tuple(int(part) for part in item[0].split("."))
+    ):
+        chapter_number = int(chapter_key.split(".")[1])
+        chapter_roots: list[dict] = []
+        seen_root_verses: set[str] = set()
+        for path in paths:
+            blocks = parse_source_blocks(path, chapter_number)
+            for block in blocks:
+                for unit in block["roots"]:
+                    if unit["verse"] not in seen_root_verses:
+                        seen_root_verses.add(unit["verse"])
+                        chapter_roots.append(unit)
+                for label, definition in label_to_definition.items():
+                    texts = block["labels"].get(label, [])
+                    if not texts:
+                        continue
+                    combined = "\n\n".join(dict.fromkeys(texts)).strip()
+                    if not combined:
+                        continue
+                    occurrences.setdefault(definition["id"], {}).setdefault(chapter_key, []).append({
+                        "block_roots": block["roots"],
+                        "text": combined,
+                    })
+        if chapter_roots:
+            roots_by_chapter[chapter_key] = chapter_roots
+
+    results: dict[str, dict] = {}
+    for definition in definitions:
+        result = {
             "schemaVersion": 1,
             "work": "visnu-purana",
-            "id": item["id"],
-            "title": item["title"],
-            "sanskritTitleDeva": item["title"],
-            "author": item["author"],
+            "id": definition["id"],
+            "title": definition["title"],
+            "sanskritTitleDeva": definition["title"],
+            "author": definition["author"],
             "source": "vishvAsa/purANam_vaiShNavam — brought to you by the Sri Vaishnava community",
-            "sourcePath": item["sourcePath"],
-            "sourceLabels": [item["label"]],
+            "sourcePath": definition["sourcePath"],
+            "sourceLabels": [definition["label"]],
             "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Viṣṇu Purāṇa compilation.",
             "chapters": {},
         }
-    for path in sorted(base.rglob("*.md")):
-        if path.name == "_index.md":
-            continue
-        relative = path.relative_to(base)
-        if not re.fullmatch(r"\d+", relative.parts[0]):
-            continue
-        match = re.match(r"^(\d+)", relative.parts[0])
-        chapter_match = re.match(r"^(\d+)", path.stem)
-        if not match or not chapter_match:
-            continue
-        chapter_key = f"{int(match.group(1))}.{int(chapter_match.group(1))}"
-        if chapter_key not in chapter_keys:
-            continue
-        source = path.read_text(encoding="utf-8", errors="ignore")
-        soup = BeautifulSoup(source, "html.parser")
-        for item in definitions:
-            for details in soup.find_all("details"):
-                if details.find("details"):
-                    continue
-                summary = details.find("summary", recursive=False)
-                if not summary or summary.get_text(" ", strip=True) != item["label"]:
-                    continue
-                for nested_summary in details.find_all("summary"):
-                    nested_summary.decompose()
-                text = clean_commentary(details.get_text("\n", strip=True))
-                if not text:
-                    continue
-                entry = results[item["id"]]["chapters"].setdefault(chapter_key, {"text": "", "sourceLabels": [item["label"]]})
-                if text in entry["text"]:
-                    continue
-                entry["text"] = (entry["text"] + "\n\n" + text).strip() if entry["text"] else text
-    return results
-
-
-def import_ratnagarbha(vaishnava: Path) -> dict[str, dict]:
-    """Import the Devanagari Ratnagarbha Vishnu Purana commentary witness.
-
-    The VishvAsa source preserves the printed Devanagari text but its OCR
-    colophons are irregular.  Chapters with a readable colophon are mapped;
-    chunks without a readable colophon are assigned to the next sequential
-    chapter in the same Aṃśa, and all remaining chapters are left as explicit
-    coverage gaps by the reader.
-    """
-    base = vaishnava / "viShNu-purANam/TIkAH/ratnagarbha"
-    result = {
-        "schemaVersion": 1,
-        "work": "visnu-purana",
-        "id": "ratnagarbha",
-        "title": "वैष्णवकूटचन्द्रिका",
-        "sanskritTitleDeva": "वैष्णवकूटचन्द्रिका",
-        "author": "रत्नगर्भभट्टाचार्य",
-        "source": "vishvAsa/purANam_vaiShNavam — viShNu-purANam/TIkAH/ratnagarbha",
-        "sourcePath": "viShNu-purANam/TIkAH/ratnagarbha",
-        "sourceLabels": ["वैष्णवकूटचन्द्रिका विष्णुपुराणटीका"],
-        "coverageNote": (
-            "Partially digitised OCR witness of Ratnagarbha's Vaiṣṇavakūṭacandrikā; "
-            "chapter attribution follows the printed colophons where legible and "
-            "keeps unreadable attribution gaps visible."
-        ),
-        "chapters": {},
-    }
-    chapter_keys = {
-        chapter["source_key"]
-        for chapter in json.loads(CHAPTER_INDEX.read_text(encoding="utf-8"))["works"]["visnu-purana"]["chapters"]
-    }
-    amsha_map = {"प्रथम": 1, "द्वितीय": 2, "तृतीय": 3, "चतुर्थ": 4, "पंचम": 5, "पञ्चम": 5, "षष्ठ": 6}
-    amsha_re = re.compile(r"(प्रथम|द्वितीय|तृतीय|चतुर्थ|पंचम|पञ्चम|षष्ठ)[ेाऽ\s]*अ?ं?श")
-    digit_re = re.compile(r"(?:अ)?ध्या\s*य?ः?\s*([०-९0-9]+)")
-    chunks = []
-    for path in sorted(base.glob("*.md")):
-        if path.name == "_index.md":
-            continue
-        soup = BeautifulSoup(path.read_text(encoding="utf-8", errors="ignore"), "html.parser")
-        details = soup.find("details")
-        if not details:
-            continue
-        for summary in details.find_all("summary"):
-            summary.decompose()
-        text = details.get_text("", strip=False)
-        starts = [match.start() for match in re.finditer(r"इतिश्री", text)]
-        ends = []
-        for start in starts:
-            sub = text[start:start + 800]
-            digit = digit_re.search(sub)
-            ends.append(start + digit.end() if digit else start + 120)
-        previous_end = 0
-        for index, (start, end) in enumerate(zip(starts, ends)):
-            colophon = text[start:end]
-            body = text[previous_end:start]
-            previous_end = end
-            amsha_match = amsha_re.search(colophon)
-            amsha = amsha_map.get(amsha_match.group(1)) if amsha_match else None
-            chapter_match = digit_re.search(colophon)
-            chapter = (
-                int(chapter_match.group(1).translate(str.maketrans("०१२३४५६७८९", "0123456789")))
-                if chapter_match else None
+        for chapter_key, chapter_occurrences in sorted(
+            occurrences.get(definition["id"], {}).items(),
+            key=lambda item: tuple(int(part) for part in item[0].split(".")),
+        ):
+            chapter_roots = roots_by_chapter.get(chapter_key, [])
+            if not chapter_roots:
+                continue
+            units = align_occurrences(
+                chapter_occurrences, chapter_roots, int(chapter_key.split(".")[1])
             )
-            chunks.append((amsha, chapter, body))
-    current_amsha = 1
-    previous_chapter = 0
-    for amsha, chapter, body in chunks:
-        if amsha:
-            current_amsha = amsha
-            previous_chapter = 0
-        if chapter is None:
-            chapter = previous_chapter + 1
-        previous_chapter = max(previous_chapter, chapter)
-        key = f"{current_amsha}.{chapter}"
-        if key not in chapter_keys:
-            continue
-        cleaned = clean_commentary(body)
-        if not cleaned:
-            continue
-        entry = result["chapters"].setdefault(key, {"text": "", "sourceLabels": ["वैष्णवकूटचन्द्रिका विष्णुपुराणटीका"]})
-        entry["text"] = (entry["text"] + "\n\n" + cleaned).strip() if entry["text"] else cleaned
-    return {"ratnagarbha": result}
+            if not units:
+                continue
+            result["chapters"][chapter_key] = {
+                "text": "\n\n".join(unit["text"] for unit in units),
+                "units": [{"verse": unit["verse"], "text": unit["text"]} for unit in units],
+                "sourceLabels": [definition["label"]],
+            }
+        results[definition["id"]] = result
+    return results, roots_by_chapter
 
 
-def import_linga(vishvasa: Path) -> dict[str, dict]:
+def import_linga(vishvasa: Path) -> tuple[dict[str, dict], dict[str, list[dict]]]:
     base = vishvasa / "shaivam/linga-purANam"
+    label = "गणेशबल्लालनाटुः (शिवतोषिणी)"
     chapter_keys = {
         chapter["source_key"]
         for chapter in json.loads(CHAPTER_INDEX.read_text(encoding="utf-8"))["works"]["linga-purana"]["chapters"]
     }
-    label = "गणेशबल्लालनाटुः (शिवतोषिणी)"
+
+    def key_for(path: Path) -> str:
+        relative = path.relative_to(base)
+        if len(relative.parts) < 2 or not re.fullmatch(r"\d+", relative.parts[0]):
+            return ""
+        chapter_match = re.match(r"^(\d+)", path.stem)
+        if not chapter_match:
+            return ""
+        return f"{int(relative.parts[0])}.{int(chapter_match.group(1))}"
+
+    files_by_key = {
+        key: paths
+        for key, paths in _chapter_files(base, key_for).items()
+        if key in chapter_keys
+    }
+    roots_by_chapter: dict[str, list[dict]] = {}
+    occurrences: dict[str, list[dict]] = {}
+    for chapter_key, paths in sorted(
+        files_by_key.items(), key=lambda item: tuple(int(part) for part in item[0].split("."))
+    ):
+        chapter_number = int(chapter_key.split(".")[1])
+        chapter_roots: list[dict] = []
+        seen_root_verses: set[str] = set()
+        for path in paths:
+            blocks = parse_source_blocks(path, chapter_number)
+            for block in blocks:
+                for unit in block["roots"]:
+                    if unit["verse"] not in seen_root_verses:
+                        seen_root_verses.add(unit["verse"])
+                        chapter_roots.append(unit)
+                texts = block["labels"].get(label, [])
+                if not texts:
+                    continue
+                combined = "\n\n".join(dict.fromkeys(texts)).strip()
+                if not combined:
+                    continue
+                occurrences.setdefault(chapter_key, []).append({
+                    "block_roots": block["roots"],
+                    "text": combined,
+                })
+        if chapter_roots:
+            roots_by_chapter[chapter_key] = chapter_roots
+
     result = {
         "schemaVersion": 1,
         "work": "linga-purana",
@@ -505,91 +831,61 @@ def import_linga(vishvasa: Path) -> dict[str, dict]:
         "coverageNote": "Sanskrit commentary blocks present in the local VishvAsa Liṅga Purāṇa compilation.",
         "chapters": {},
     }
-    for path in sorted(base.rglob("*.md")):
-        if path.name == "_index.md":
+    for chapter_key, chapter_occurrences in sorted(
+        occurrences.items(), key=lambda item: tuple(int(part) for part in item[0].split("."))
+    ):
+        chapter_roots = roots_by_chapter.get(chapter_key, [])
+        if not chapter_roots:
             continue
-        relative = path.relative_to(base)
-        if len(relative.parts) < 2 or not re.fullmatch(r"\d+", relative.parts[0]):
+        units = align_occurrences(
+            chapter_occurrences, chapter_roots, int(chapter_key.split(".")[1])
+        )
+        if not units:
             continue
-        chapter_match = re.match(r"^(\d+)", path.stem)
-        if not chapter_match:
-            continue
-        chapter_key = f"{int(relative.parts[0])}.{int(chapter_match.group(1))}"
-        if chapter_key not in chapter_keys:
-            continue
-        source = path.read_text(encoding="utf-8", errors="ignore")
-        if "<details" not in source:
-            continue
-        soup = BeautifulSoup(source, "html.parser")
-        texts = []
-        for details in soup.find_all("details"):
-            if details.find("details"):
-                continue
-            summary = details.find("summary", recursive=False)
-            if not summary or summary.get_text(" ", strip=True) != label:
-                continue
-            for nested_summary in details.find_all("summary"):
-                nested_summary.decompose()
-            text = clean_commentary(details.get_text("\n", strip=True))
-            if text:
-                texts.append(text)
-        if texts:
-            result["chapters"][chapter_key] = {"text": "\n\n".join(texts), "sourceLabels": [label]}
-    return {"shivatosini": result}
+        result["chapters"][chapter_key] = {
+            "text": "\n\n".join(unit["text"] for unit in units),
+            "units": [{"verse": unit["verse"], "text": unit["text"]} for unit in units],
+            "sourceLabels": [label],
+        }
+    return {"shivatosini": result}, roots_by_chapter
 
 
-def import_skanda(vishvasa: Path) -> dict[str, dict]:
-    base = vishvasa / "skanda-purANam/sarva-prastutiH"
-    label = "रामानन्दः"
-    result = {
-        "schemaVersion": 1,
-        "work": "skanda-purana",
-        "id": "ramananda",
-        "title": "काशीखण्डटीका",
-        "sanskritTitleDeva": "काशीखण्डटीका",
-        "author": "रामानन्द",
-        "source": "vishvAsa/purANam — skanda-purANam/sarva-prastutiH",
-        "sourcePath": "skanda-purANam/sarva-prastutiH",
-        "sourceLabels": [label],
-        "coverageNote": "Available witness covers Kāśī-khaṇḍa chapters 76–100; chapters outside that range are left visibly uncommented.",
-        "chapters": {},
+def select_substantial(work_id: str, results: dict[str, dict], minimum_fraction: float = 0.40) -> dict[str, dict]:
+    index = json.loads(CHAPTER_INDEX.read_text(encoding="utf-8"))["works"][work_id]
+    available = {
+        chapter["source_key"]
+        for chapter in index["chapters"]
+        if chapter.get("status") == "available"
     }
-    # Kāśī-khaṇḍa is source division 15; chapters 76–100 are the files in
-    # the local 04_kAshI-khaNDaH folder whose stems begin with 76–100.
-    for path in sorted((base / "04_kAshI-khaNDaH").glob("*.md")):
-        if path.name == "_index.md":
+    divisions: dict[str, set[str]] = {}
+    for chapter in index["chapters"]:
+        if chapter.get("status") == "available":
+            divisions.setdefault(str(chapter.get("division_id")), set()).add(
+                chapter["source_key"]
+            )
+    selected: dict[str, dict] = {}
+    for commentary_id, data in results.items():
+        keys = set((data.get("chapters") or {}).keys())
+        if not keys:
             continue
-        prefix = re.match(r"^(\d+)", path.stem)
-        if not prefix:
-            continue
-        chapter_number = int(prefix.group(1))
-        if not 76 <= chapter_number <= 100:
-            continue
-        source = path.read_text(encoding="utf-8", errors="ignore")
-        if label not in source:
-            continue
-        soup = BeautifulSoup(source, "html.parser")
-        texts = []
-        for details in soup.find_all("details"):
-            if details.find("details"):
-                continue
-            summary = details.find("summary", recursive=False)
-            if not summary or summary.get_text(" ", strip=True) != label:
-                continue
-            for nested_summary in details.find_all("summary"):
-                nested_summary.decompose()
-            text = clean_commentary(details.get_text("\n", strip=True))
-            if text:
-                texts.append(text)
-        if texts:
-            key = f"15.{chapter_number}"
-            result["chapters"][key] = {"text": "\n\n".join(texts), "sourceLabels": [label]}
-    return {"ramananda": result}
+        fraction = len(keys) / max(1, len(available))
+        full_division = any(division_keys <= keys for division_keys in divisions.values())
+        if fraction >= minimum_fraction or full_division:
+            selected[commentary_id] = data
+    return selected
 
 
-def write_results(work: str, commentaries: dict[str, dict]) -> None:
+def write_results(
+    work: str,
+    commentaries: dict[str, dict],
+    roots_by_chapter: dict[str, list[dict]] | None = None,
+) -> None:
     directory = OUTPUT / work
     directory.mkdir(parents=True, exist_ok=True)
+    keep = set(commentaries)
+    for old in directory.glob("*.json.gz"):
+        if old.name[:-8] not in keep:
+            old.unlink()
     for commentary_id, data in commentaries.items():
         path = directory / f"{commentary_id}.json.gz"
         payload = (json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
@@ -597,6 +893,20 @@ def write_results(work: str, commentaries: dict[str, dict]) -> None:
         blocks = len(data.get("chapters", {}))
         chars = sum(len(entry.get("text", "")) for entry in data.get("chapters", {}).values())
         print(f"{work}/{commentary_id}: {blocks} chapters, {chars:,} chars")
+    if roots_by_chapter is not None:
+        roots_dir = ROOT / "Scriptures/Data/PuranaCommentaryVerses"
+        roots_dir.mkdir(parents=True, exist_ok=True)
+        roots_path = roots_dir / f"{work}.json.gz"
+        roots_payload = (
+            json.dumps(
+                {"schemaVersion": 1, "work": work, "chapters": roots_by_chapter},
+                ensure_ascii=False,
+                separators=(",", ":"),
+            )
+            + "\n"
+        ).encode("utf-8")
+        roots_path.write_bytes(gzip.compress(roots_payload, compresslevel=1, mtime=0))
+        print(f"{work}/verses: {len(roots_by_chapter)} chapters")
 
 
 def main() -> None:
@@ -606,12 +916,21 @@ def main() -> None:
     args = parser.parse_args()
     vishvasa = Path(args.vishvasa)
     vaishnava = Path(args.vishvasa_vaishnava)
-    write_results("bhagavata-purana", import_bhagavata(vaishnava))
-    vishnu_commentaries = import_vishnu(vaishnava)
-    vishnu_commentaries.update(import_ratnagarbha(vaishnava))
-    write_results("visnu-purana", vishnu_commentaries)
-    write_results("linga-purana", import_linga(vishvasa))
-    write_results("skanda-purana", import_skanda(vishvasa))
+
+    bhagavata, bhagavata_roots = import_bhagavata(vaishnava)
+    bhagavata = select_substantial("bhagavata-purana", bhagavata)
+    write_results("bhagavata-purana", bhagavata, bhagavata_roots)
+
+    vishnu, vishnu_roots = import_vishnu(vaishnava)
+    write_results("visnu-purana", vishnu, vishnu_roots)
+
+    linga, linga_roots = import_linga(vishvasa)
+    write_results("linga-purana", linga, linga_roots)
+
+    skanda_dir = OUTPUT / "skanda-purana"
+    if skanda_dir.is_dir():
+        for old in skanda_dir.glob("*.json.gz"):
+            old.unlink()
 
 
 if __name__ == "__main__":
