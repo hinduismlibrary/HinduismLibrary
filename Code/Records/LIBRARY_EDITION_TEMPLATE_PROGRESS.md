@@ -6,7 +6,7 @@ All twenty Purāṇas now have source-backed full chapter indexes and static cha
 
 The Purāṇa catalog is now ordered as Sāttvika/Vaiṣṇava, Rājasic, Tāmasic and Śākta on the homepage. Purāṇa work pages use the paired `English | Sanskrit` vertical-bar format for root texts and school-grouped bhāṣyas. Sanskrit root and bhāṣya routes are contents-only, with one chapter per page; bhāṣya chapter pages render only that chapter's commentary, and Brahma Purāṇa has separate Sanskrit-only chapter routes.
 
-All Smṛti work pages now use the same paired `English | Sanskrit` vertical-bar format: each root row stacks the English translation above the Sanskrit text, and every catalogued bhāṣya row stacks its English edition above its Sanskrit edition. Works without a catalogued bhāṣya show only the paired root section. The Smṛti English-translation chapter readers keep the stacked Devanāgarī, IAST, English, and word-for-word layout.
+All Smṛti work pages now use the same paired `English | Sanskrit` vertical-bar format: each root row stacks the English translation above the Sanskrit text, and every catalogued bhāṣya row stacks its English edition above its Sanskrit edition. Works without a catalogued bhāṣya show only the paired root section. The Smṛti English-translation chapter readers keep the stacked Devanāgarī, IAST, English, and word-for-word layout. Devala Smṛti's completed reader files now use the catalogue id `devala-smriti`, so its translation is reachable from the paired work page.
 
 Scope: add a work page, English translation template, Devanāgarī-only Sanskrit reader, named commentary choices where a text witness was identified, and an expandable contents map for every text from Prasthānatrayī downward.
 
