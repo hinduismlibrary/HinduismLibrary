@@ -76,12 +76,10 @@ const ramanujaChapterThree = extractBrahmaSutraSourceChapter(ramanujaVolumeTwo, 
 assert.ok(ramanujaChapterThree.length > 100000, "Rāmānuja Adhyāya 3 must span to the real Adhyāya 4 boundary");
 assert.match(ramanujaChapterThree, /^३\.१\.१(?:\s|$)/u);
 assert.doesNotMatch(ramanujaChapterThree, /^४\.१\.१(?:\s|$)/mu, "Rāmānuja Adhyāya 3 must exclude Adhyāya 4");
-const ramanujaSutra339 = brahmaSutraSourceRangeBlocks(ramanujaChapterThree, "3.3.39-3.3.39");
-assert.equal(ramanujaSutra339.filter(block => block.type === "root").length, 1);
-assert.match(ramanujaSutra339[0].lines.join(" "), /आदरालोपः/u, "the requested Rāmānuja root sūtra is selected");
-assert.ok(ramanujaSutra339.some(block => block.type === "prose" && /अथ स्यात्/u.test(block.lines.join(" "))), "the source's opening argument stays with sūtra 3.3.39");
-assert.ok(ramanujaSutra339.some(block => block.type === "prose" && /ब्रह्मगुणत्वेन/u.test(block.lines.join(" "))), "the source's following Śrībhāṣya stays with sūtra 3.3.39");
-assert.doesNotMatch(ramanujaSutra339.map(block => block.lines.join(" ")).join(" "), /कामादीतरत्र/u, "sūtra 3.3.38 is excluded from the selected page");
+const ramanujaSourceSutra339 = brahmaSutraSourceRangeBlocks(ramanujaChapterThree, "3.3.39-3.3.39");
+assert.equal(ramanujaSourceSutra339.filter(block => block.type === "root").length, 1);
+assert.match(ramanujaSourceSutra339[0].lines.join(" "), /आदरालोपः/u, "the pinned witness's source-numbered sūtra 39 is parsed");
+assert.ok(ramanujaSourceSutra339.some(block => block.type === "prose" && /अथ स्यात्/u.test(block.lines.join(" "))), "the source-numbered sūtra 39 commentary is available");
 const ramanujaVolumeOne = cleanWikitext(
   fs.readFileSync("Scriptures/Data/WikisourceSanskrit/853b1c7d5157a1dd.txt", "utf8")
 );
@@ -105,19 +103,81 @@ for (const rangeRecord of allRamanujaRanges) {
   const actualLocators = blocks.filter(block => block.type === "root").map(block => block.locator);
   assert.equal(JSON.stringify(actualLocators), JSON.stringify(expectedLocators), `Rāmānuja contents range ${range} must contain only its exact sūtras`);
 }
+const ramanujaCanonicalSutra339 = brahmaSutraSourceRangeBlocks(
+  ramanujaChapterThree,
+  "3.3.39-3.3.39",
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-3.txt", "utf8")
+);
+assert.match(ramanujaCanonicalSutra339[0].lines.join(" "), /कामादीतरत्र/u, "canonical 3.3.39 uses the matching source sūtra 38");
+assert.ok(ramanujaCanonicalSutra339.some(block => block.type === "prose" && /छान्दोग्ये श्रूयते/u.test(block.lines.join(" "))), "canonical 3.3.39 keeps its own Śrībhāṣya");
+assert.doesNotMatch(ramanujaCanonicalSutra339.map(block => block.lines.join(" ")).join(" "), /अथ स्यात्|आदरालोपः/u, "the next source-numbered sūtra and commentary are excluded");
+const ramanujaCanonicalSutra340 = brahmaSutraSourceRangeBlocks(
+  ramanujaChapterThree,
+  "3.3.40-3.3.40",
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-3.txt", "utf8")
+);
+assert.match(ramanujaCanonicalSutra340[0].lines.join(" "), /आदरादलोपः/u, "canonical 3.3.40 displays its canonical root");
+assert.ok(ramanujaCanonicalSutra340.some(block => block.type === "prose" && /अथ स्यात्/u.test(block.lines.join(" "))), "the source-numbered sūtra 39 commentary is attached to canonical 3.3.40");
+const ramanujaCanonicalSutra348 = brahmaSutraSourceRangeBlocks(
+  ramanujaChapterThree,
+  "3.3.48-3.3.48",
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-3.txt", "utf8")
+);
+assert.match(ramanujaCanonicalSutra348[0].lines.join(" "), /दर्शनाच् च/u);
+assert.ok(ramanujaCanonicalSutra348.some(block => block.type === "prose" && /एवं प्राप्ते प्रचक्ष्महे/u.test(block.lines.join(" "))), "the combined source root stays with its adjacent canonical sūtras");
+assert.doesNotMatch(ramanujaCanonicalSutra348.map(block => block.lines.join(" ")).join(" "), /दर्शयति च श्रुतिरुपासनोपादानानियमम्/u, "a later duplicate source root cannot steal sūtra 3.3.48 commentary");
+const ramanujaCanonicalSutra325 = brahmaSutraSourceRangeBlocks(
+  ramanujaChapterThree,
+  "3.2.25-3.2.25",
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-2.txt", "utf8")
+);
+assert.ok(ramanujaCanonicalSutra325.some(block => block.type === "prose" && /इतश्च प्रकृतैतावत्त्वमेव/u.test(block.lines.join(" "))), "a source locator with transposed chapter and pāda still maps to canonical 3.2.25");
+const ramanujaCanonicalSutra336 = brahmaSutraSourceRangeBlocks(
+  ramanujaChapterThree,
+  "3.3.6-3.3.6",
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-3.txt", "utf8")
+);
+assert.ok(ramanujaCanonicalSutra336.some(block => block.type === "prose" && /एवं चोदनाद्यविशेषा/u.test(block.lines.join(" "))), "a source locator with the wrong pāda still maps to canonical 3.3.6");
+const ramanujaCanonicalSutra3421 = brahmaSutraSourceRangeBlocks(
+  ramanujaChapterThree,
+  "3.4.21-3.4.21",
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-4.txt", "utf8")
+);
+assert.ok(ramanujaCanonicalSutra3421.some(block => block.type === "prose" && /इदमिदानीं चिन्त्यते/u.test(block.lines.join(" "))), "a malformed doubled-dot source locator still maps to canonical 3.4.21");
+assert.doesNotMatch(ramanujaCanonicalSutra3421.map(block => block.lines.join(" ")).join(" "), /पुरुषार्थाधिकरणं समाप्तम्/u, "the preceding adhikaraṇa colophon is not included");
 documentStub.body.dataset = { workId: "brahma-sutras", edition: "sanskrit-with-ramanuja-bhashya" };
 windowStub.location.search = "?sutra-range=3.3.39-3.3.39&adhikarana=25";
 const renderedRamanujaSutra339 = elementStub();
 renderedRamanujaSutra339.dataset.sourceTitle = "श्रीभाष्यम्/द्वितीयः भागः";
 renderedRamanujaSutra339.closest = () => null;
-renderCommentaryText(renderedRamanujaSutra339, ramanujaChapterThree, null);
+renderCommentaryText(
+  renderedRamanujaSutra339,
+  ramanujaChapterThree,
+  null,
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-3.txt", "utf8")
+);
 const renderedRamanujaBlocks = renderedRamanujaSutra339.children[0].children;
 assert.equal(renderedRamanujaBlocks[0].className, "library-commentary-verse", "Rāmānuja mūla uses the grey root-sūtra style");
-assert.match(renderedRamanujaBlocks[0].children[0].textContent, /आदरालोपः/u);
+assert.match(renderedRamanujaBlocks[0].children[0].textContent, /कामादीतरत्र/u);
 assert.equal(renderedRamanujaBlocks[1].className, "library-commentary-prose", "Rāmānuja bhāṣya follows the root in normal text");
-assert.match(renderedRamanujaBlocks[1].textContent, /अथ स्यात्/u);
-assert.match(renderedRamanujaBlocks[1].textContent, /ब्रह्मगुणत्वेन/u);
+assert.match(renderedRamanujaBlocks[1].textContent, /छान्दोग्ये श्रूयते/u);
+assert.doesNotMatch(renderedRamanujaBlocks[1].textContent, /अथ स्यात्/u);
 assert.equal(renderedRamanujaBlocks.filter(block => block.className === "library-commentary-verse").length, 1);
+const shankaraBoundaryFixture = [
+  "२५ कामाद्यधिकरणम् / सू. ३९",
+  "[[ROOT]]",
+  "कामादीतरत्र तत्र चायतनादिभ्यः",
+  "[[/ROOT]]",
+  "एवं गुणोपसंहारो द्रष्टव्यः ॥ ३९ ॥",
+  "२६ आदराधिकरणम् / सू. ४०-४१",
+  "[[ROOT]]",
+  "आदरादलोपः",
+  "[[/ROOT]]",
+  "छान्दोग्ये वैश्वानरविद्याम् ॥ ४० ॥"
+].join("\n\n");
+const shankaraBoundaryBlocks = commentaryBlocks(shankaraBoundaryFixture, "शाङ्करभाष्यम्", true, true);
+assert.ok(shankaraBoundaryBlocks.some(block => block.type === "prose" && /गुणोपसंहारो/u.test(block.lines.join(" "))), "the selected Śaṅkara prose remains present");
+assert.doesNotMatch(shankaraBoundaryBlocks.map(block => block.lines.join(" ")).join(" "), /२६ आदराधिकरणम्/u, "the next adhikaraṇa heading is not attached to the selected sūtra");
 documentStub.body.dataset = {};
 windowStub.location.search = "";
 const bhamatiFailingRanges = [
