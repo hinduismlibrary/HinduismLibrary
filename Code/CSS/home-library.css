@@ -1499,6 +1499,14 @@ html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhash
   text-decoration: none !important;
 }
 
+/* Purāṇa classification groups on the homepage */
+.hp-purana-group-title {
+  margin: 0.8rem 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--hl-fg);
+}
+
 /* Full chapter readers for all Purāṇas */
 html body.library-purana-chapter-page .library-purana-chapter-text,
 html body.library-purana-chapter-page .library-purana-commentary-text {

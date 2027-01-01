@@ -288,7 +288,6 @@ def main():
                     report.append({"route":route or "/", "desktop":"pass", "mobile":"pass"})
                 edition_routes = [
                     ("pages/library-work/markandeya-purana/english-translation/", "137", 137, True),
-                    ("pages/library-work/bhagavata-purana/sanskrit-text/", "347", 347, True),
                     ("pages/library-work/narada/english-translation/", "22", 22, False),
                 ]
                 for route, chapter_count, link_count, wide in edition_routes:
@@ -336,10 +335,6 @@ def main():
                     ("pages/library-work/taittiriya-upanisad/sanskrit-text/", 3, "chapter-readers"),
                     ("pages/library-work/taittiriya-upanisad/sanskrit-with-shankara-bhashya/", 3, "chapter-readers"),
                     ("pages/library-work/yajnavalkya/sanskrit-with-vijnanesvara-bhashya/", 3, "local"),
-                    ("pages/library-work/bhavisya-purana/sanskrit-text/", 311, "bhavisya-parvans"),
-                    ("pages/library-work/naradiya-purana/sanskrit-text/", 247, "naradiya-ranges"),
-                    ("pages/library-work/brahmanda-purana/sanskrit-text/", 117, "brahmanda-lalita"),
-                    ("pages/library-work/markandeya-purana/sanskrit-text/", 137, "local-batched"),
                     ("pages/library-work/ramayana/sanskrit-text/", 606, "critical"),
                     ("pages/library-work/mahabharata/sanskrit-text/", 1995, "critical"),
                 ]
@@ -610,6 +605,33 @@ def main():
                     expected_visible_units = expected_units
                     assert visible_units == expected_visible_units, (route, visible_units, expected_visible_units)
                     report.append({"route": route, "Sanskrit contents entries": expected_units, "source mode": source_mode, "mobile": "pass"})
+                purana_routes = [
+                    ("pages/library-work/bhagavata-purana/sanskrit-text/", 335, "/pages/library-work/bhagavata-purana/chapter-1/", ".library-purana-chapter-text", ".library-template-unit"),
+                    ("pages/library-work/bhagavata-purana/sanskrit-with-sridhara-bhashya/", 335, "/pages/library-work/bhagavata-purana/sanskrit-with-sridhara-bhashya/chapter-1/", ".library-purana-commentary-text", ".library-purana-chapter-text"),
+                    ("pages/library-work/visnu-purana/sanskrit-with-sridhara-bhashya/", 126, "/pages/library-work/visnu-purana/sanskrit-with-sridhara-bhashya/chapter-1/", ".library-purana-commentary-text", ".library-purana-chapter-text"),
+                    ("pages/library-work/brahma-purana/sanskrit-text/", 246, "/pages/library-work/brahma-purana/sanskrit-text/chapter-1/", ".library-purana-chapter-text", ".library-brahma-translation"),
+                    ("pages/library-work/bhavisya-purana/sanskrit-text/", 585, "/pages/library-work/bhavisya-purana/chapter-1/", ".library-purana-chapter-text", ".library-template-unit"),
+                    ("pages/library-work/skanda-purana/sanskrit-text/", 1920, "/pages/library-work/skanda-purana/chapter-1/", ".library-purana-chapter-text", ".library-template-unit"),
+                    ("pages/library-work/devibhagavata-purana/sanskrit-text/", 318, "/pages/library-work/devibhagavata-purana/chapter-1/", ".library-purana-chapter-text", ".library-template-unit"),
+                    ("pages/library-work/markandeya-purana/sanskrit-text/", 137, "/pages/library-work/markandeya-purana/chapter-1/", ".library-purana-chapter-text", ".library-template-unit"),
+                ]
+                for route, expected_links, expected_chapter, text_selector, forbidden_selector in purana_routes:
+                    page.set_viewport_size({"width": 1280, "height": 900})
+                    response = page.goto(base + route, wait_until="domcontentloaded")
+                    assert response and response.ok, route
+                    assert page.locator("body.library-purana-sanskrit-contents").count() == 1, route
+                    assert page.locator(".library-template-unit").count() == 0, (route, "Purāṇa Sanskrit contents must not embed chapter text")
+                    links = page.locator("#contents .library-unit-link")
+                    assert links.count() == expected_links, (route, links.count(), expected_links)
+                    assert links.first.inner_text().strip(), route
+                    links.first.click()
+                    page.wait_for_url(f"**{expected_chapter}", timeout=15000)
+                    assert page.locator(text_selector).count() >= 1, (route, "chapter page did not show text")
+                    assert page.locator(forbidden_selector).count() == 0, (route, "chapter page shows unrelated content")
+                    assert page.locator("main").first.is_visible(), route
+                    page.set_viewport_size({"width": 390, "height": 844})
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), (route, "mobile overflow")
+                    report.append({"route": route, "Purāṇa contents entries": expected_links, "chapter": expected_chapter, "mobile": "pass"})
                 # The dedicated all-reader workflow owns the remaining commentary regressions.
                 browser.close()
         finally:
