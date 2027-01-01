@@ -36,14 +36,6 @@ WORKS = {
         "workTitle": "Brahmasūtrabhāṣya of Bhāskara",
         "rootTextInSource": False,
     },
-    "madhva": {
-        "sourcePath": "in.darsana.vedanta.brahmasutra-works.brahmasutra!madhva",
-        "editionId": "sanskrit-with-madhva-bhashya",
-        "directory": "Pramana/Madhva",
-        "titleDeva": "ब्रह्मसूत्राणि — मध्वभाष्यम्",
-        "workTitle": "Brahmasūtrabhāṣya of Madhva",
-        "rootTextInSource": True,
-    },
     "srikantha": {
         "sourcePath": "in.darsana.vedanta.brahmasutra-works.brahmasutra!srikantha",
         "editionId": "sanskrit-with-srikantha-bhashya",
