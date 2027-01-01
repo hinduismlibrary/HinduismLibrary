@@ -1,0 +1,426 @@
+{
+  "title": "Brahma Sūtra Sanskrit source acquisitions",
+  "scope": "Source acquisition only: original Sanskrit editions and OCR source files. No website pages, navigation, or text rendering were changed.",
+  "format_note": "Internet Archive DjVuTXT files are preserved byte-for-byte and are unproofread OCR. The Śrīpati file is a source PDF scan because its generated OCR contained no Devanāgarī characters.",
+  "generated_at_utc": "2027-01-01T12:48:50.776459+00:00",
+  "existing_sources": [
+    {
+      "works": [
+        "root-sanskrit",
+        "shankara"
+      ],
+      "path": "Scriptures/Data/GRETILSanskrit/BrahmaSutras/",
+      "source": "GRETIL Brahmasūtras corpus already in repository."
+    },
+    {
+      "works": [
+        "nimbarka"
+      ],
+      "path": "Scriptures/Data/Pramana/Nimbarka/",
+      "source": "Pramāṇa/GGM source files already in repository; retain their existing attribution and licence notes."
+    }
+  ],
+  "downloaded_sources": [
+    {
+      "key": "bhaskara-1915",
+      "works": [
+        "bhaskara"
+      ],
+      "internet_archive_item": "BrahmaSutraBhashyaOfBhaskarNos.70185209Year1915ChowkhambaSanskritSeries",
+      "item_url": "https://archive.org/details/BrahmaSutraBhashyaOfBhaskarNos.70185209Year1915ChowkhambaSanskritSeries",
+      "item_title": "Brahma Sutra Bhashya Of Bhaskar Nos. 70 , 185, 209 Year 1915 Chowkhamba Sanskrit Series",
+      "item_creator": "eGangotri",
+      "edition_description": "Brahma Sutra Bhashya of Bhaskar, Nos. 70, 185, 209; Chowkhamba Sanskrit Series, described as 1915.",
+      "license_url": null,
+      "reuse_basis": "The Internet Archive item title identifies a 1915 Chowkhamba Sanskrit Series edition; pre-1931 publication, public-domain text. IA license field is absent.",
+      "files": [
+        {
+          "path": "bhaskara-brahma-sutra-bhashya-1915-ia-ocr.txt",
+          "source_filename": "Brahma Sutra Bhashya of Bhaskar Nos. 70 , 185, 209 Year 1915 - Chowkhamba Sanskrit Series_djvu.txt",
+          "download_url": "https://archive.org/download/BrahmaSutraBhashyaOfBhaskarNos.70185209Year1915ChowkhambaSanskritSeries/Brahma%20Sutra%20Bhashya%20of%20Bhaskar%20Nos.%2070%20%2C%20185%2C%20209%20Year%201915%20-%20Chowkhamba%20Sanskrit%20Series_djvu.txt",
+          "bytes": 1110079,
+          "sha256": "4d1c5191903a729344501d783e9a7fc74e8c38bf90adfd1d907450288d0316b2",
+          "archive_md5": "8e8681b74584fe9e05d263de7ef7df6d"
+        }
+      ]
+    },
+    {
+      "key": "ramanuja-1908",
+      "works": [
+        "ramanuja"
+      ],
+      "internet_archive_item": "rzfp_shri-sarirakamimamsa-brahma-sutra-bhashyam-by-ramanuja-with-commentary-of-prakas",
+      "item_url": "https://archive.org/details/rzfp_shri-sarirakamimamsa-brahma-sutra-bhashyam-by-ramanuja-with-commentary-of-prakas",
+      "item_title": "Shri Sarirakamimamsa Brahma Sutra Bhashyam By Ramanuja With Commentary Of Prakashika 1908 Telugu G. R. C. Printing Press",
+      "item_creator": "G.R.C.Printing Press",
+      "edition_description": "Śrī Śārīrakamīmāṃsā Brahma Sūtra Bhāṣya by Rāmānuja with Prakāśikā; item title describes 1908.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reuse_basis": "CC0 1.0 as declared in Internet Archive metadata.",
+      "files": [
+        {
+          "path": "ramanuja-sarirakamimamsa-1908-ia-ocr.txt",
+          "source_filename": "Shri Sarirakamimamsa Brahma Sutra Bhashyam by Ramanuja With Commentary Of Prakashika 1908 Telugu - G.R.C.Printing Press _djvu.txt",
+          "download_url": "https://archive.org/download/rzfp_shri-sarirakamimamsa-brahma-sutra-bhashyam-by-ramanuja-with-commentary-of-prakas/Shri%20Sarirakamimamsa%20Brahma%20Sutra%20Bhashyam%20by%20Ramanuja%20With%20Commentary%20Of%20Prakashika%201908%20Telugu%20-%20G.R.C.Printing%20Press%20_djvu.txt",
+          "bytes": 10806681,
+          "sha256": "c84fdaff9a93c81ec9d25d1b2e6621b1f485e4e4b03ebede886d104671ebeeb0",
+          "archive_md5": "7a13b63ed8509fba401eb749379242ac"
+        }
+      ],
+      "format_note": "The OCR text is predominantly Telugu script; the source is a Sanskrit edition printed in Telugu script and has not been converted to Devanāgarī."
+    },
+    {
+      "key": "nimbarka-1911",
+      "works": [
+        "nimbarka"
+      ],
+      "internet_archive_item": "BrahmaMimamsaBhashyaChowkhmbaSanskritSeries1911NimbarkAcharya",
+      "item_url": "https://archive.org/details/BrahmaMimamsaBhashyaChowkhmbaSanskritSeries1911NimbarkAcharya",
+      "item_title": "Brahma Mimamsa Bhashya Chowkhmba Sanskrit Series 1911 Nimbark Acharya",
+      "item_creator": "Ishwar Ashram Trust",
+      "edition_description": "Brahma Mīmāṃsā Bhāṣya / Vedānta Pārijāta Saurabha by Nimbārkācārya; item title describes a 1911 Chowkhamba Sanskrit Series edition.",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "reuse_basis": "CC0 1.0 as declared in Internet Archive metadata.",
+      "files": [
+        {
+          "path": "nimbarka-vedanta-parijata-saurabha-1911-ia-ocr.txt",
+          "source_filename": "Brahma Mimamsa Bhashya Chowkhmba Sanskrit Series 1911- Nimbark Acharya_djvu.txt",
+          "download_url": "https://archive.org/download/BrahmaMimamsaBhashyaChowkhmbaSanskritSeries1911NimbarkAcharya/Brahma%20Mimamsa%20Bhashya%20Chowkhmba%20Sanskrit%20Series%201911-%20Nimbark%20Acharya_djvu.txt",
+          "bytes": 312367,
+          "sha256": "96bbaff7558b8bbb0190d82d4ad41a09a0bf2bfb91b70eec4e02cd47d83990b0",
+          "archive_md5": "ca1d728c43c02bf76a717771f8785eb7"
+        }
+      ]
+    },
+    {
+      "key": "vallabha-1897",
+      "works": [
+        "vallabha"
+      ],
+      "internet_archive_item": "zwaf_anubhashya-of-vallabhacharya-hemachandravidyaratna-1897-bibliotheca-indica-the-a",
+      "item_url": "https://archive.org/details/zwaf_anubhashya-of-vallabhacharya-hemachandravidyaratna-1897-bibliotheca-indica-the-a",
+      "item_title": "Anubhashya Of Vallabhacharya Hemachandravidyaratna 1897 Bibliotheca Indica The Asiatic Society Calcutta",
+      "item_creator": "the Asiatic Society Calcutta",
+      "edition_description": "Anubhāṣya of Vallabhācārya, edited by Hemachandra Vidyāratna; 1897 Bibliotheca Indica.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reuse_basis": "CC0 1.0 as declared in Internet Archive metadata.",
+      "files": [
+        {
+          "path": "vallabha-anubhashya-1897-ia-ocr.txt",
+          "source_filename": "Anubhashya of vallabhacharya-Hemachandravidyaratna1897 Bibliotheca Indica -  the Asiatic Society Calcutta_djvu.txt",
+          "download_url": "https://archive.org/download/zwaf_anubhashya-of-vallabhacharya-hemachandravidyaratna-1897-bibliotheca-indica-the-a/Anubhashya%20of%20vallabhacharya-Hemachandravidyaratna1897%20Bibliotheca%20Indica%20-%20%20the%20Asiatic%20Society%20Calcutta_djvu.txt",
+          "bytes": 1510437,
+          "sha256": "0a32f1cdca718a1b632f14b86050d321df97e1b3a40ef070cbb59848ef699099",
+          "archive_md5": "dfd2534416b27037941a89449a992251"
+        }
+      ]
+    },
+    {
+      "key": "madhva-3-vols",
+      "works": [
+        "madhva"
+      ],
+      "internet_archive_item": "Brahmasutra-Madhva-Bhasya-3-Vols",
+      "item_url": "https://archive.org/details/Brahmasutra-Madhva-Bhasya-3-Vols",
+      "item_title": "Brahmasutra Bhasya of Sriman Madhvacharya with 3 Sanskrit Commentaries (in 3 Volumes)",
+      "item_creator": "Madhvacharya",
+      "edition_description": "Brahmasūtra Bhāṣya of Śrīman Madhvācārya with Sanskrit ṭīkās of Jayatīrtha, Vyāsatīrtha, and Rāghavendratīrtha; three volumes.",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reuse_basis": "Public Domain Mark 1.0 as declared in Internet Archive metadata.",
+      "files": [
+        {
+          "path": "madhva-brahma-sutra-bhashya-ia-ocr-volume-1.txt",
+          "source_filename": "Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-1_djvu.txt",
+          "download_url": "https://archive.org/download/Brahmasutra-Madhva-Bhasya-3-Vols/Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-1_djvu.txt",
+          "bytes": 1385315,
+          "sha256": "954950123e162b9c62ed443770859c512e52908a65b1f5e76193aadf2a0b99ea",
+          "archive_md5": "224af9a3a58f2bbe73e8ba1a51850436"
+        },
+        {
+          "path": "madhva-brahma-sutra-bhashya-ia-ocr-volume-2.txt",
+          "source_filename": "Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-2_djvu.txt",
+          "download_url": "https://archive.org/download/Brahmasutra-Madhva-Bhasya-3-Vols/Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-2_djvu.txt",
+          "bytes": 1389139,
+          "sha256": "a3aac3bdc3c2787c9992cd80f29af11a3f8d26c0486dc007c1d635fd4a4a444d",
+          "archive_md5": "84e8ae6df5af8803e0d20b9db71b00d7"
+        },
+        {
+          "path": "madhva-brahma-sutra-bhashya-ia-ocr-volume-3.txt",
+          "source_filename": "Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-3_djvu.txt",
+          "download_url": "https://archive.org/download/Brahmasutra-Madhva-Bhasya-3-Vols/Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-3_djvu.txt",
+          "bytes": 2003054,
+          "sha256": "86b01db735ada82597ec6de440e8fd3870c9d0b2a97dddf9128d702d192e8781",
+          "archive_md5": "d93e4001d191a63bf2ff935e8d1b4361"
+        }
+      ]
+    },
+    {
+      "key": "srikantha-dipika",
+      "works": [
+        "srikantha",
+        "appayya-diksita"
+      ],
+      "internet_archive_item": "adft-brahma-sutra-shri-kanthi-bhashya-with-appaya-diksh",
+      "item_url": "https://archive.org/details/adft-brahma-sutra-shri-kanthi-bhashya-with-appaya-diksh",
+      "item_title": "Brahma Sutra Shri Kanthi Bhashya With Appaya Dikshit's Deepika Comm Ed. Vraj Vallabha Dwivedi",
+      "item_creator": "Ed. Vraj Vallabha Dwivedi",
+      "edition_description": "Brahma Sūtra Śrīkaṇṭhī Bhāṣya with Appayya Dīkṣita’s Dīpikā; edited by Vraj Vallabha Dvivedi.",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reuse_basis": "CC0 1.0 as declared in Internet Archive metadata.",
+      "files": [
+        {
+          "path": "srikantha-shrikanthi-bhashya-appayya-dipika-ia-ocr.txt",
+          "source_filename": "Brahma Sutra Shri Kanthi Bhashya with Appaya Dikshit's Deepika Comm - Ed. Vraj Vallabha Dwivedi_djvu.txt",
+          "download_url": "https://archive.org/download/adft-brahma-sutra-shri-kanthi-bhashya-with-appaya-diksh/Brahma%20Sutra%20Shri%20Kanthi%20Bhashya%20with%20Appaya%20Dikshit%27s%20Deepika%20Comm%20-%20Ed.%20Vraj%20Vallabha%20Dwivedi_djvu.txt",
+          "bytes": 1845646,
+          "sha256": "d4ea72c27b5c1f1bb79a64a836d93ada91b533278cafc0c81d2328ddebe800ef",
+          "archive_md5": "918d8949e3cfe0400c9d0e6fce537a63"
+        }
+      ]
+    },
+    {
+      "key": "bhamati-kalpataru-parimala-1917",
+      "works": [
+        "shankara",
+        "vachaspati-misra",
+        "amalananda",
+        "appayya-diksita"
+      ],
+      "internet_archive_item": "KRI156BrahmaSutraShankarBhashyaWithBhamatiKalpataruAndParimala1917NirnayaSagarPress",
+      "item_url": "https://archive.org/details/KRI156BrahmaSutraShankarBhashyaWithBhamatiKalpataruAndParimala1917NirnayaSagarPress",
+      "item_title": "KRI 156 Brahma Sutra Shankar Bhashya With Bhamati, Kalpataru And Parimala 1917 Nirnaya Sagar Press",
+      "item_creator": "eGangotri",
+      "edition_description": "Brahma Sūtra Śaṅkara Bhāṣya with Bhāmatī of Vācaspati Miśra, Kalpataru of Amalānanda, and Parimala of Appayya Dīkṣita; 1917 Nirṇaya Sāgar edition.",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "reuse_basis": "CC0 1.0 as declared in Internet Archive metadata.",
+      "files": [
+        {
+          "path": "shankara-bhamati-kalpataru-parimala-1917-ia-ocr.txt",
+          "source_filename": "KRI-156_Brahma Sutra Shankar Bhashya with Bhamati, Kalpataru and Parimala 1917 - Nirnaya Sagar Press_djvu.txt",
+          "download_url": "https://archive.org/download/KRI156BrahmaSutraShankarBhashyaWithBhamatiKalpataruAndParimala1917NirnayaSagarPress/KRI-156_Brahma%20Sutra%20Shankar%20Bhashya%20with%20Bhamati%2C%20Kalpataru%20and%20Parimala%201917%20-%20Nirnaya%20Sagar%20Press_djvu.txt",
+          "bytes": 11225304,
+          "sha256": "1a94d5d037ae04a394b0eb1b38d22fd85da438ea41f195f7226e19ea92dd741a",
+          "archive_md5": "42b1cd6180f72053fb86d239eba35fb2"
+        }
+      ]
+    },
+    {
+      "key": "ratnaprabha-nyayanirnaya-1904",
+      "works": [
+        "shankara",
+        "govindananda",
+        "vachaspati-misra",
+        "anandagiri-tika"
+      ],
+      "internet_archive_item": "CNeU_brahma-sutra-shankar-bhashya-with-rtnaprabha-bhamati-and-nyaya-nirnaya-commentar",
+      "item_url": "https://archive.org/details/CNeU_brahma-sutra-shankar-bhashya-with-rtnaprabha-bhamati-and-nyaya-nirnaya-commentar",
+      "item_title": "Brahma Sutra Shankar Bhashya With Rtnaprabha Bhamati And Nyaya Nirnaya Commentaries 1904 Nirnay Sagar",
+      "item_creator": "Nirnay Sagar",
+      "edition_description": "Brahma Sūtra Śaṅkara Bhāṣya with Ratnaprabhā of Govindānanda, Bhāmatī of Vācaspati Miśra, and Nyāya-nirṇaya of Ānandagiri; 1904 Nirṇaya Sāgar edition.",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "reuse_basis": "CC0 1.0 as declared in Internet Archive metadata.",
+      "files": [
+        {
+          "path": "shankara-ratnaprabha-bhamati-nyayanirnaya-1904-ia-ocr.txt",
+          "source_filename": "Brahma Sutra Shankar Bhashya with Rtnaprabha Bhamati and Nyaya Nirnaya Commentaries 1904 - Nirnay Sagar_djvu.txt",
+          "download_url": "https://archive.org/download/CNeU_brahma-sutra-shankar-bhashya-with-rtnaprabha-bhamati-and-nyaya-nirnaya-commentar/Brahma%20Sutra%20Shankar%20Bhashya%20with%20Rtnaprabha%20Bhamati%20and%20Nyaya%20Nirnaya%20Commentaries%201904%20-%20Nirnay%20Sagar_djvu.txt",
+          "bytes": 8871963,
+          "sha256": "4f09e2c3673de458100ff9f3db3e8c47d7904a0d81947cd6b5bf4c9cbbc7430e",
+          "archive_md5": "dcfe6fc6f1f1d8502044f4e877325f5c"
+        }
+      ]
+    },
+    {
+      "key": "sripati-1936-vol2",
+      "works": [
+        "sripati"
+      ],
+      "internet_archive_item": "the-srikara-bhashya",
+      "item_url": "https://archive.org/details/the-srikara-bhashya",
+      "item_title": "The Srikara Bhashya",
+      "item_creator": "C. Hayavadana Rao,",
+      "edition_description": "Śrīkara Bhāṣya of Śrīpati; volume II, the main text volume, in the 1936 edition.",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "reuse_basis": "Public Domain Mark 1.0 as declared in Internet Archive metadata.",
+      "format_note": "Downloaded the volume-II source PDF scan because the generated OCR contained no Devanāgarī characters.",
+      "files": [
+        {
+          "path": "sripati-srikara-bhashya-1936-volume-2-ia-source.pdf",
+          "source_filename": "The Srikara Bhashya-Vol-2-1936_text.pdf",
+          "download_url": "https://archive.org/download/the-srikara-bhashya/The%20Srikara%20Bhashya-Vol-2-1936_text.pdf",
+          "bytes": 42321737,
+          "sha256": "1079a85dbde2bdaf258fec43adb7eb14738449690b36669457aa6662d6654748",
+          "archive_md5": "f4924513c94b82f35c20aafd887477cf"
+        }
+      ]
+    }
+  ],
+  "not_bundled_source_leads": [
+    {
+      "work": "baladeva",
+      "item_url": "https://archive.org/details/GovindaBhasyaByBaladevavidyabhusana",
+      "reason": "The available OCR is severely garbled and the Internet Archive item has no reuse licence metadata. The 1919 Vasu item is an English translation, not a clean Sanskrit source."
+    },
+    {
+      "work": "vijnanabhikshu",
+      "item_url": "https://archive.org/details/VijnmtabhyaTripathi",
+      "reason": "The available edition identifies a 1979 publication and has no reuse licence metadata; not copied into the repository."
+    }
+  ],
+  "commentary_coverage": [
+    {
+      "id": "root-sanskrit",
+      "title": "Brahma Sūtra root text",
+      "status": "already-in-repository",
+      "source_paths": [
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-1-pada-1.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-1-pada-2.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-1-pada-3.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-1-pada-4.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-2-pada-1.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-2-pada-2.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-2-pada-3.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-2-pada-4.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-1.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-2.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-3.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-3-pada-4.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-4-pada-1.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-4-pada-2.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-4-pada-3.txt",
+        "Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-4-pada-4.txt"
+      ],
+      "source_note": "GRETIL Brahmasūtras corpus."
+    },
+    {
+      "id": "shankara",
+      "title": "Śaṅkara Bhāṣya",
+      "status": "downloaded-source-in-combined-editions",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/shankara-bhamati-kalpataru-parimala-1917-ia-ocr.txt",
+        "Scriptures/Data/BrahmaSutraSources/shankara-ratnaprabha-bhamati-nyayanirnaya-1904-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "ramanuja",
+      "title": "Rāmānuja Bhāṣya",
+      "status": "downloaded",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/ramanuja-sarirakamimamsa-1908-ia-ocr.txt"
+      ],
+      "source_note": "Sanskrit source printed in Telugu script; OCR is preserved without conversion."
+    },
+    {
+      "id": "bhaskara",
+      "title": "Bhāskara Bhāṣya",
+      "status": "downloaded",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/bhaskara-brahma-sutra-bhashya-1915-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "nimbarka",
+      "title": "Vedānta Pārijāta Saurabha",
+      "status": "downloaded-and-existing",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/nimbarka-vedanta-parijata-saurabha-1911-ia-ocr.txt",
+        "Scriptures/Data/Pramana/Nimbarka/"
+      ]
+    },
+    {
+      "id": "vallabha",
+      "title": "Anubhāṣya",
+      "status": "downloaded",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/vallabha-anubhashya-1897-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "madhva",
+      "title": "Madhva Bhāṣya with three Sanskrit ṭīkās",
+      "status": "downloaded",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-ia-ocr-volume-1.txt",
+        "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-ia-ocr-volume-2.txt",
+        "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-ia-ocr-volume-3.txt"
+      ]
+    },
+    {
+      "id": "baladeva",
+      "title": "Govinda Bhāṣya",
+      "status": "source-lead-only",
+      "source_urls": [
+        "https://archive.org/details/GovindaBhasyaByBaladevavidyabhusana",
+        "https://archive.org/details/the-vedanta-sutras-of-badarayana-with-the-commentary-of-baladeva_20241207"
+      ],
+      "source_note": "Available Sanskrit OCR is severely garbled and the Sanskrit source item has no reuse metadata; the 1919 Vasu item is an English translation."
+    },
+    {
+      "id": "srikantha",
+      "title": "Śrīkaṇṭhī Bhāṣya with Appayya Dīkṣita Dīpikā",
+      "status": "downloaded",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/srikantha-shrikanthi-bhashya-appayya-dipika-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "sripati",
+      "title": "Śrīkara Bhāṣya",
+      "status": "downloaded-source-pdf",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/sripati-srikara-bhashya-1936-volume-2-ia-source.pdf"
+      ],
+      "source_note": "Vol. II source PDF; OCR generated for this item contained no Devanāgarī characters."
+    },
+    {
+      "id": "vijnanabhikshu",
+      "title": "Vijñānāmṛta Bhāṣya",
+      "status": "source-lead-only",
+      "source_urls": [
+        "https://archive.org/details/VijnmtabhyaTripathi"
+      ],
+      "source_note": "The identified edition is dated 1979 and the item has no reuse metadata."
+    },
+    {
+      "id": "vachaspati-misra",
+      "title": "Bhāmatī",
+      "status": "downloaded-source-in-combined-editions",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/shankara-bhamati-kalpataru-parimala-1917-ia-ocr.txt",
+        "Scriptures/Data/BrahmaSutraSources/shankara-ratnaprabha-bhamati-nyayanirnaya-1904-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "govindananda",
+      "title": "Ratnaprabhā",
+      "status": "downloaded-source-in-combined-edition",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/shankara-ratnaprabha-bhamati-nyayanirnaya-1904-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "anandagiri-tika",
+      "title": "Nyāya-nirṇaya",
+      "status": "downloaded-source-in-combined-edition",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/shankara-ratnaprabha-bhamati-nyayanirnaya-1904-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "amalananda",
+      "title": "Kalpataru",
+      "status": "downloaded-source-in-combined-edition",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/shankara-bhamati-kalpataru-parimala-1917-ia-ocr.txt"
+      ]
+    },
+    {
+      "id": "appayya-diksita",
+      "title": "Parimala",
+      "status": "downloaded-source-in-combined-edition",
+      "source_paths": [
+        "Scriptures/Data/BrahmaSutraSources/shankara-bhamati-kalpataru-parimala-1917-ia-ocr.txt",
+        "Scriptures/Data/BrahmaSutraSources/srikantha-shrikanthi-bhashya-appayya-dipika-ia-ocr.txt"
+      ]
+    }
+  ]
+}
