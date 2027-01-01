@@ -141,12 +141,25 @@
     if (/^ए[.।]\s*[०-९0-9]/u.test(lines[0])) return false;
     const lastLine = lines[lines.length - 1];
     // A verse with its source number, for example ॥१.२॥ or ॥ या०ध०२.१.
-    const numbered = /(?:॥|।)\s*(?:[^\s॥।]{0,16})?[०-९0-9]+(?:[.,][०-९0-9]+)*\s*(?:॥|।)?\s*$/u.test(lastLine);
+    const numbered = /(?:॥|।)\s*(?:[^\s॥।]{1,16}\s+)?[०-९0-9]+(?:[.,-]\s*[०-९0-9]+)*\s*(?:॥|।)?\s*$/u.test(lastLine);
     // Some metrical source blocks use a closing double-danda without a number.
     const unnumberedStanza = lines.length >= 2
       && /॥\s*$/.test(lastLine)
       && (text.match(/॥/g) || []).length >= 2;
     return numbered || unnumberedStanza;
+  }
+
+  function isBrahmaSutraAdhikaranaHeading(line) {
+    const text = String(line || "").trim();
+    return text.length <= 150
+      && !/[।॥]/u.test(text)
+      && /^(?:[०-९0-9]+(?:[-.][०-९0-9]+)*\s+)?[^\n]{1,120}धिकरण(?:म्|म|ं)?(?:\s*(?:\/.*|\([^)]*\)|[-–]?\s*[०-९0-9-]+)?)$/u.test(text);
+  }
+
+  function cleanBrahmaSutraAdhikaranaColophon(line) {
+    return String(line || "")
+      .replace(/(?:॥|।)\s*(?:इति\s*)?[\p{L}\p{M}]+अधिकरण(?:म्|म|ं)\s*समाप्तम्\s*(?:॥|।)\s*$/u, "")
+      .trim();
   }
 
   function isRootVersePadaParagraph(paragraph) {
@@ -235,8 +248,8 @@
   }
 
   function brahmaSutraRangeLocator(line) {
-    const match = asciiDigits(String(line || "").trim())
-      .match(/^([1-4])\.([1-4])\.(\d+)(?=\s|[॥।]|$)/u);
+    const text = asciiDigits(String(line || "").trim());
+    const match = text.match(/^([1-4])\.([1-4])\.{1,2}(\d+)(?=\s|[॥।]|$)/u);
     return match ? `${match[1]}.${match[2]}.${match[3]}` : "";
   }
 
@@ -260,7 +273,127 @@
     return lines.slice(start, end > start ? end : lines.length).join("\n").trim();
   }
 
-  function brahmaSutraSourceRangeBlocks(text, range, canonicalRootText = "") {
+  const brahmaSutraSourceRootCache = new Map();
+
+  function normalizedBrahmaSutraRoot(value) {
+    return String(value || "")
+      .normalize("NFC")
+      .replace(/\[\[\/?ROOT\]\]/gu, "")
+      .replace(/ब्रसू\s*[-–.]\s*[०-९0-9.]+/gu, "")
+      .replace(/[०-९0-9]/gu, "")
+      .replace(/[^\p{L}\p{M}]/gu, "");
+  }
+
+  function brahmaSutraRootSimilarity(left, right) {
+    const a = normalizedBrahmaSutraRoot(left);
+    const b = normalizedBrahmaSutraRoot(right);
+    if (!a || !b) return 0;
+    if (a === b) return 1;
+    const previous = Array.from({ length: b.length + 1 }, (_value, index) => index);
+    for (let row = 1; row <= a.length; row += 1) {
+      let diagonal = previous[0];
+      previous[0] = row;
+      for (let column = 1; column <= b.length; column += 1) {
+        const above = previous[column];
+        previous[column] = Math.min(
+          previous[column] + 1,
+          previous[column - 1] + 1,
+          diagonal + (a[row - 1] === b[column - 1] ? 0 : 1)
+        );
+        diagonal = above;
+      }
+    }
+    return 1 - previous[b.length] / Math.max(a.length, b.length);
+  }
+
+  function alignBrahmaSutraSourceRoots(canonicalRoots, sourceBlocks) {
+    const canonical = Array.isArray(canonicalRoots) ? canonicalRoots : [];
+    const source = Array.isArray(sourceBlocks) ? sourceBlocks : [];
+    const skipCost = 0.52;
+    const costs = Array.from({ length: canonical.length + 1 }, () =>
+      Array(source.length + 1).fill(Number.POSITIVE_INFINITY)
+    );
+    const steps = Array.from({ length: canonical.length + 1 }, () =>
+      Array(source.length + 1).fill(null)
+    );
+    costs[0][0] = 0;
+
+    const setStep = (nextCanonical, nextSource, cost, step) => {
+      if (cost < costs[nextCanonical][nextSource]) {
+        costs[nextCanonical][nextSource] = cost;
+        steps[nextCanonical][nextSource] = step;
+      }
+    };
+
+    for (let canonicalIndex = 0; canonicalIndex <= canonical.length; canonicalIndex += 1) {
+      for (let sourceIndex = 0; sourceIndex <= source.length; sourceIndex += 1) {
+        const current = costs[canonicalIndex][sourceIndex];
+        if (!Number.isFinite(current)) continue;
+        if (canonicalIndex < canonical.length) {
+          setStep(canonicalIndex + 1, sourceIndex, current + skipCost, { type: "skip-canonical" });
+        }
+        if (sourceIndex < source.length) {
+          setStep(canonicalIndex, sourceIndex + 1, current + skipCost, { type: "skip-source" });
+        }
+        if (canonicalIndex < canonical.length && sourceIndex < source.length) {
+          const candidate = source[sourceIndex];
+          const canonicalRoot = canonical[canonicalIndex];
+          const canonicalNumber = Number(String(canonicalRoot.locator || "").split(".").at(-1));
+          const sourceParts = String(candidate.sourceLocator || "").split(".");
+          const samePada = sourceParts[0] === String(canonicalRoot.locator || "").split(".")[0]
+            && sourceParts[1] === String(canonicalRoot.locator || "").split(".")[1];
+          const sourceDistance = Math.abs(candidate.sourceSutra - canonicalNumber);
+          const score = candidate.root.lines.length
+            ? brahmaSutraRootSimilarity(candidate.root.lines.join(" "), canonicalRoot.lines.join(" "))
+            : samePada && sourceDistance <= 1 ? 0.72 - sourceDistance * 0.08 : 0;
+          if (score >= 0.5) {
+            const positionPenalty = Math.min(0.2, sourceDistance * 0.01);
+            setStep(canonicalIndex + 1, sourceIndex + 1, current + (1 - score) + positionPenalty, {
+              type: "match",
+              canonicalIndex,
+              sourceIndex
+            });
+          }
+          if (candidate.root.lines.length && canonicalIndex + 1 < canonical.length) {
+            const pairedText = `${canonicalRoot.lines.join(" ")} ${canonical[canonicalIndex + 1].lines.join(" ")}`;
+            const pairScore = brahmaSutraRootSimilarity(candidate.root.lines.join(" "), pairedText);
+            if (pairScore >= 0.55) {
+              setStep(canonicalIndex + 2, sourceIndex + 1, current + (1 - pairScore) + 0.02, {
+                type: "match-pair",
+                canonicalIndex,
+                sourceIndex
+              });
+            }
+          }
+        }
+      }
+    }
+
+    const aligned = new Map();
+    let canonicalIndex = canonical.length;
+    let sourceIndex = source.length;
+    while (canonicalIndex > 0 || sourceIndex > 0) {
+      const step = steps[canonicalIndex][sourceIndex];
+      if (!step) break;
+      if (step.type === "match") {
+        aligned.set(canonical[step.canonicalIndex].locator, source[step.sourceIndex]);
+        canonicalIndex -= 1;
+        sourceIndex -= 1;
+      } else if (step.type === "match-pair") {
+        aligned.set(canonical[step.canonicalIndex].locator, source[step.sourceIndex]);
+        aligned.set(canonical[step.canonicalIndex + 1].locator, source[step.sourceIndex]);
+        canonicalIndex -= 2;
+        sourceIndex -= 1;
+      } else if (step.type === "skip-canonical") {
+        canonicalIndex -= 1;
+      } else {
+        sourceIndex -= 1;
+      }
+    }
+    return aligned;
+  }
+
+  function brahmaSutraSourceRangeBlocks(text, range, canonicalRootText = "", sourceStartHint = 0) {
     const match = String(range || "").match(/^([1-4])\.([1-4])\.(\d+)-([1-4])\.([1-4])\.(\d+)$/u);
     if (!match || match[1] !== match[4] || match[2] !== match[5]) return [];
     const chapter = Number(match[1]);
@@ -273,17 +406,86 @@
     const findLocator = (locator, from, to = lines.length) => lines.findIndex((line, index) =>
       index >= from && index < to && locatorOnLine(line) === locator
     );
+    const findNextDistinctLocator = (locator, from, to = lines.length) => lines.findIndex((line, index) => {
+      if (index <= from || index >= to) return false;
+      const candidate = locatorOnLine(line);
+      return candidate && candidate !== locator;
+    });
     const canonicalRoots = canonicalRootText
       ? rootOnlyBlocks(canonicalRootText, "", `${chapter}.${pada}.${first}`, `${chapter}.${pada}.${last}`)
       : [];
+    if (canonicalRoots.length) {
+      let sourceByPada = brahmaSutraSourceRootCache.get(text);
+      if (!sourceByPada) {
+        sourceByPada = new Map();
+        brahmaSutraSourceRootCache.set(text, sourceByPada);
+        if (brahmaSutraSourceRootCache.size > 8) {
+          brahmaSutraSourceRootCache.delete(brahmaSutraSourceRootCache.keys().next().value);
+        }
+      }
+      const cacheKey = `${chapter}.${pada}`;
+      let sourceBlocks = sourceByPada.get(cacheKey);
+      if (!sourceBlocks) {
+        sourceBlocks = [];
+        const padaStart = findLocator(`${chapter}.${pada}.1`, 0);
+        let padaEnd = -1;
+        if (pada < 4) padaEnd = findLocator(`${chapter}.${pada + 1}.1`, Math.max(0, padaStart + 1));
+        if (padaEnd < 0 && chapter < 4) padaEnd = findLocator(`${chapter + 1}.1.1`, Math.max(0, padaStart + 1));
+        const sourceStart = padaStart >= 0 ? padaStart : 0;
+        const sourceEnd = padaEnd > sourceStart ? padaEnd : lines.length;
+        const sourceLocators = new Map();
+        for (let lineIndex = sourceStart; lineIndex < sourceEnd; lineIndex += 1) {
+          const locator = locatorOnLine(lines[lineIndex]);
+          if (locator && !sourceLocators.has(locator)) sourceLocators.set(locator, lineIndex);
+        }
+        for (const [sourceLocator, sourceOffset] of sourceLocators) {
+          const sourceRange = `${sourceLocator}-${sourceLocator}`;
+          const parsed = brahmaSutraSourceRangeBlocks(text, sourceRange, "", sourceOffset);
+          const root = parsed.find(block => block.type === "root");
+          const hasCommentary = parsed.some(block => block.type === "prose" && block.lines.some(Boolean));
+          if (!root && !hasCommentary) continue;
+          const sourceSutra = Number(sourceLocator.split(".")[2]) || 0;
+          sourceBlocks.push({
+            sourceSutra,
+            sourceLocator,
+            sourceOffset,
+            root: root || { type: "root", lines: [], locator: sourceLocator },
+            blocks: parsed
+          });
+        }
+        sourceBlocks.sort((left, right) => left.sourceOffset - right.sourceOffset);
+        sourceByPada.set(cacheKey, sourceBlocks);
+      }
+      const fullPadaRoots = rootOnlyBlocks(canonicalRootText, "", `${chapter}.${pada}.1`, `${chapter}.${pada}.999`);
+      const alignmentKey = `${cacheKey}:alignment`;
+      let alignedSourceByCanonical = sourceByPada.get(alignmentKey);
+      if (!alignedSourceByCanonical) {
+        alignedSourceByCanonical = alignBrahmaSutraSourceRoots(fullPadaRoots, sourceBlocks);
+        sourceByPada.set(alignmentKey, alignedSourceByCanonical);
+      }
+      const alignedBlocks = [];
+      for (const canonicalRoot of canonicalRoots) {
+        alignedBlocks.push(canonicalRoot);
+        const source = alignedSourceByCanonical.get(canonicalRoot.locator);
+        if (!source) continue;
+        const commentary = source.blocks
+          .filter(block => block.type === "prose")
+          .map(block => block.lines.join(" "))
+          .filter(Boolean);
+        if (commentary.length) alignedBlocks.push({ type: "prose", lines: [commentary.join(" ")] });
+      }
+      return alignedBlocks;
+    }
     const canonicalByLocator = new Map(canonicalRoots.map(root => [root.locator, root]));
     let start = -1;
+    const hint = Math.max(0, Number(sourceStartHint) || 0);
     for (let sutra = first; sutra <= last && start < 0; sutra += 1) {
-      start = findLocator(`${chapter}.${pada}.${sutra}`, 0);
+      start = findLocator(`${chapter}.${pada}.${sutra}`, hint);
     }
     if (start < 0) return canonicalRoots;
-    const nextLocator = last < 999 ? `${chapter}.${pada}.${last + 1}` : "";
-    let end = nextLocator ? findLocator(nextLocator, start + 1) : -1;
+    const lastLocator = `${chapter}.${pada}.${last}`;
+    const lastStart = findLocator(lastLocator, start);
+    let end = lastStart >= 0 ? findNextDistinctLocator(lastLocator, lastStart) : -1;
     if (end < 0 && pada < 4) end = findLocator(`${chapter}.${pada + 1}.1`, start + 1);
     if (end < 0 && chapter < 4) end = findLocator(`${chapter + 1}.1.1`, start + 1);
     const rangeEnd = end > start ? end : lines.length;
@@ -297,12 +499,13 @@
         blocks.push(canonicalRoot);
         continue;
       }
-      const following = sutra < last ? `${chapter}.${pada}.${sutra + 1}` : nextLocator;
-      let segmentEnd = rangeEnd;
-      if (following) {
-        const next = findLocator(following, segmentStart + 1, rangeEnd);
-        if (next > segmentStart) segmentEnd = next;
-      }
+      const followingLocator = `${chapter}.${pada}.${sutra}`;
+      const following = sutra < last ? `${chapter}.${pada}.${sutra + 1}` : "";
+      const expectedNext = following ? findLocator(following, segmentStart + 1, rangeEnd) : -1;
+      const next = expectedNext > segmentStart
+        ? expectedNext
+        : findNextDistinctLocator(followingLocator, segmentStart, rangeEnd);
+      const segmentEnd = next > segmentStart ? next : rangeEnd;
       const segment = lines.slice(segmentStart, segmentEnd);
       let rootText = "";
       let rootLine = -1;
@@ -331,12 +534,19 @@
           break;
         }
       }
-      if ((!rootText || rootLine < 0) && !canonicalByLocator.has(locator)) return [];
       const commentary = segment
         .filter((_line, index) => segmentStart + index !== rootLine)
         .map(line => line.trim())
-        .filter(line => line && !brahmaSutraRangeLocator(line));
+        .map(cleanBrahmaSutraAdhikaranaColophon)
+        .filter(line => line && !brahmaSutraRangeLocator(line) && !isBrahmaSutraAdhikaranaHeading(line));
       const canonicalRoot = canonicalByLocator.get(locator);
+      if ((!rootText || rootLine < 0) && !canonicalRoot) {
+        if (commentary.length) {
+          blocks.push({ type: "prose", lines: [commentary.join(" ")] });
+          continue;
+        }
+        return [];
+      }
       blocks.push(canonicalRoot || { type: "root", lines: [rootText], locator });
       if (commentary.length) blocks.push({ type: "prose", lines: [commentary.join(" ")] });
     }
@@ -448,9 +658,13 @@
     const commentary = Boolean(forceCommentary)
       || /भाष्य|टीका|मिताक्षरा|व्याख्या|दीपिका|सौरभ|भामती|रत्नप्रभा|न्यायनिर्णय|कल्पतरु|परिमल/u.test(String(sourceTitle || ""));
     paragraphs.forEach((paragraph, paragraphIndex) => {
-      const paragraphText = paragraph.join("\n");
-      if (paragraph.length === 1 && explicitRootBodies.has(paragraph[0])) {
-        const lines = explicitRootBodies.get(paragraph[0]).split("\n").map(line => line.trim()).filter(Boolean);
+      const displayParagraph = brahmaSutraEdition
+        ? paragraph.filter(line => !isBrahmaSutraAdhikaranaHeading(line))
+        : paragraph;
+      if (!displayParagraph.length) return;
+      const paragraphText = displayParagraph.join("\n");
+      if (displayParagraph.length === 1 && explicitRootBodies.has(displayParagraph[0])) {
+        const lines = explicitRootBodies.get(displayParagraph[0]).split("\n").map(line => line.trim()).filter(Boolean);
         if (lines.length) blocks.push({
           type: "root",
           lines,
@@ -464,9 +678,9 @@
       }
       const rootIndices = new Set();
       if (!hasExplicitRootMarkers) {
-        paragraph.forEach((line, index) => {
+        displayParagraph.forEach((line, index) => {
           const previous = index
-            ? paragraph[index - 1]
+            ? displayParagraph[index - 1]
             : paragraphIndex
               ? paragraphs[paragraphIndex - 1][paragraphs[paragraphIndex - 1].length - 1]
               : "";
@@ -475,16 +689,16 @@
           const markerParts = verseMarkerNumbers(line)?.length || 0;
           const padasToCollect = commentary && markerParts < 2 ? 0 : 3;
           for (let cursor = index - 1, padas = 0; cursor >= 0 && padas < padasToCollect; cursor--, padas++) {
-            if (!isRootVersePadaParagraph(paragraph[cursor])) break;
+            if (!isRootVersePadaParagraph(displayParagraph[cursor])) break;
             rootIndices.add(cursor);
           }
         });
       }
 
-      for (let index = 0; index < paragraph.length;) {
+      for (let index = 0; index < displayParagraph.length;) {
         if (rootIndices.has(index)) {
           const root = [];
-          while (index < paragraph.length && rootIndices.has(index)) root.push(paragraph[index++]);
+          while (index < displayParagraph.length && rootIndices.has(index)) root.push(displayParagraph[index++]);
           blocks.push({
             type: "root",
             lines: root,
@@ -493,8 +707,8 @@
           continue;
         }
         const prose = [];
-        while (index < paragraph.length && !rootIndices.has(index)) {
-          if (!isSourceLocatorLine(paragraph[index])) prose.push(paragraph[index]);
+        while (index < displayParagraph.length && !rootIndices.has(index)) {
+          if (!isSourceLocatorLine(displayParagraph[index])) prose.push(displayParagraph[index]);
           index += 1;
         }
         if (prose.length) blocks.push({ type: "prose", lines: prose });
@@ -835,6 +1049,8 @@
         ? "[[ROOT]]"
         : line === closeRootSentinel
           ? "[[/ROOT]]"
+        : /^[1-4]\.[1-4]\.\.[0-9]+$/u.test(line)
+          ? line.replace(/[0-9]/g, digit => digits[Number(digit)])
         : /^\d+(?:[.,]\d+){1,4}$/u.test(line)
           ? line.replace(/[0-9]/g, digit => digits[Number(digit)])
         : !line || (/[\u0900-\u097f]/u.test(line) && !/[A-Za-z]/.test(line))
@@ -850,6 +1066,10 @@
     const sourceLocator = text.match(/^\s*([0-9०-९]+(?:[.,][0-9०-९]+){1,4})\s*$/u);
     if (sourceLocator) {
       return sourceLocator[1].split(/[.,]/).map(part => Number(asciiDigits(part)));
+    }
+    const expandedSourceMarker = text.match(/(?:^|[\s।॥])([0-9०-९]+(?:[-\s]+[0-9०-९]+){1,3})\s*(?:॥|।)\s*$/u);
+    if (expandedSourceMarker) {
+      return expandedSourceMarker[1].split(/[\s-]+/u).map(part => Number(asciiDigits(part)));
     }
     const marker = text.match(/(?:^|[\s।॥])([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)\s*$/u)
       || text.match(/(?:॥|।)\s*([0-9०-९]+(?:[.,][0-9०-९]+)*)\s*(?:॥|।)/u);
