@@ -772,6 +772,38 @@ def verify_brahma_sutra_rendering() -> list[str]:
                     errors.append(
                         f"Rāmānuja Brahma Sūtra chapter {chapter} reader does not emit its pinned volume and Adhyāya locator"
                     )
+            if edition_id in {
+                "sanskrit-with-vachaspati-misra-bhashya",
+                "sanskrit-with-govindananda-bhashya",
+                "sanskrit-with-ramanuja-bhashya",
+            }:
+                root_pages = (_wikisource_manifest().get("routes", {}).get(
+                    "brahma-sutras/sanskrit-text", {}
+                ).get("pages") or {})
+                expected_root_files = [
+                    str((root_pages.get(f"{chapter}.{pada}") or {}).get("file", ""))
+                    for pada in range(1, 5)
+                ]
+                if edition_id == "sanskrit-with-ramanuja-bhashya":
+                    emitted_maps = re.findall(
+                        r'data-brahma-sutra-root-source-files="([^"]+)"', page_html
+                    )
+                    emitted_map = json.loads(unescape(emitted_maps[0])) if len(emitted_maps) == 1 else {}
+                    expected_map = {
+                        f"{chapter}.{pada}": expected_root_files[pada - 1]
+                        for pada in range(1, 5)
+                        if expected_root_files[pada - 1]
+                    }
+                    valid_root_mapping = emitted_map == expected_map and len(expected_map) == 4
+                else:
+                    emitted_root_files = re.findall(
+                        r'data-brahma-sutra-root-source-file="([^"]+)"', page_html
+                    )
+                    valid_root_mapping = emitted_root_files == expected_root_files and all(expected_root_files)
+                if not valid_root_mapping:
+                    errors.append(
+                        f"Brahma Sūtra {edition_id} chapter {chapter} does not pair every sourced Bhāṣya Pāda with its canonical root text"
+                    )
             if "library-wikisource-local" in page_html or "library-wikisource-api" in page_html:
                 continue
             expected_roots = _brahma_sutra_root_pairs(chapter).count("library-commentary-root-verse")

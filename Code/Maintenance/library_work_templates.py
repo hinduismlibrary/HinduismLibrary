@@ -3137,6 +3137,33 @@ def _text_page(
                 for record in wikisource_records
             )
             active_section_key = source_section_key if has_batched_source else ""
+            brahma_sutra_root_source_file = ""
+            brahma_sutra_root_source_files: dict[str, str] = {}
+            if work["id"] == "brahma-sutras" and edition["id"] in {
+                "sanskrit-with-vachaspati-misra-bhashya",
+                "sanskrit-with-govindananda-bhashya",
+                "sanskrit-with-ramanuja-bhashya",
+            }:
+                root_route = _wikisource_manifest().get("routes", {}).get(
+                    "brahma-sutras/sanskrit-text", {}
+                )
+                chapter_number = _first_outline_number(source_label or label)
+                if edition["id"] == "sanskrit-with-ramanuja-bhashya" and chapter_number:
+                    brahma_sutra_root_source_files = {
+                        f"{chapter_number}.{pada}": str((root_route.get("pages") or {}).get(
+                            f"{chapter_number}.{pada}", {}
+                        ).get("file", ""))
+                        for pada in range(1, 5)
+                    }
+                    brahma_sutra_root_source_files = {
+                        key: path for key, path in brahma_sutra_root_source_files.items() if path
+                    }
+                root_source_key = source_section_key
+                if not re.fullmatch(r"[1-4]\.[1-4]", root_source_key):
+                    pada_number = _first_outline_number(unit_id)
+                    root_source_key = f"{chapter_number}.{pada_number}" if chapter_number and pada_number else ""
+                root_record = (root_route.get("pages") or {}).get(root_source_key, {})
+                brahma_sutra_root_source_file = str(root_record.get("file", ""))
             if work["id"] == "mahabharata" and source_section_key and "." in source_section_key:
                 parva_number, _chapter_number = source_section_key.split(".", 1)
                 critical_text_url = f"https://indology.info/bombay/mahabharata/text/UD/MBh{int(parva_number):02d}.txt"
@@ -3162,6 +3189,16 @@ def _text_page(
                 content_html = f'<div class="library-sanskrit-content">{source_content}{source_link}</div>'
             elif wikisource_records:
                 source_hosts = []
+                root_source_attribute = (
+                    f' data-brahma-sutra-root-source-file="{escape(brahma_sutra_root_source_file, quote=True)}"'
+                    if brahma_sutra_root_source_file else ""
+                )
+                root_source_files_attribute = (
+                    " data-brahma-sutra-root-source-files=\""
+                    + escape(json.dumps(brahma_sutra_root_source_files, ensure_ascii=False, separators=(",", ":")), quote=True)
+                    + "\""
+                    if brahma_sutra_root_source_files else ""
+                )
                 for wikisource_record in wikisource_records:
                     source_url = str(wikisource_record.get("revisionUrl") or wikisource_record.get("url") or "")
                     record_section_key = str(wikisource_record.get("sourceSectionKey") or active_section_key)
@@ -3182,7 +3219,7 @@ def _text_page(
                             f'data-source-verse-start="{escape(verse_start, quote=True)}" '
                             f'data-source-verse-end="{escape(verse_end, quote=True)}" '
                             f'data-source-title="{escape(str(wikisource_record.get("title", "")), quote=True)}" '
-                            f'data-source-url="{escape(source_url, quote=True)}">'
+                            f'data-source-url="{escape(source_url, quote=True)}"{root_source_attribute}{root_source_files_attribute}>'
                             '<p lang="sa-Deva">संस्कृतपाठः लोड्यते…</p></div>'
                         )
                     else:
@@ -3503,7 +3540,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-7"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-9"></script>
 </body>
 </html>
 '''
@@ -3535,7 +3572,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-7"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-9"></script>
 </body>
 </html>
 '''
