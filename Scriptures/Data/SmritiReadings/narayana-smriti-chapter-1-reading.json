@@ -1,0 +1,1876 @@
+{
+  "title": "Nārāyaṇa Smṛti, chapter 1",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series. OCR witness, not a critical edition.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/narayana-ocr.txt",
+    "sha256": "b296bd1f7323cdc7cb7a8375f0b8095ff513d651b10c83257a5e0e15159f9d10",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition. Obvious running page headers, page numbers, isolated catchwords/artifacts, danda/parenthetical punctuation, and stray OCR markup are omitted; all other OCR spellings, apostrophes, whitespace token boundaries, and fused forms are preserved without silent repair. Printed verse numbers and numerals are often corrupt or duplicated; labels are normalized sequentially per chapter and anomalies are recorded in the reading uncertainties. English translations and per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanāgarī spelling is silently normalised or repaired. Running page headers, page numbers, danda/parenthetical punctuation, and obvious OCR markup were omitted, while all OCR spellings (including corruptions, fused words, and apostrophes) are retained. OCR-corrupt readings are marked in the glosses and listed in uncertainties. English translations are provisional close renderings of this OCR witness and frequently include bracketed uncertain senses or acknowledge unrecoverable corruption.",
+  "verses": [
+    {
+      "number": "1.invocation",
+      "translation": "Homage to Śrī Gaṇeśa.",
+      "words": [
+        {
+          "deva": "श्रीगणेशाय",
+          "gloss": "to Śrī Gaṇeśa"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        }
+      ]
+    },
+    {
+      "number": "1.title",
+      "translation": "Oṃ. The Nārāyaṇa Smṛti [OCR title spelling corrupt].",
+      "words": [
+        {
+          "deva": "ॐ",
+          "gloss": "oṃ"
+        },
+        {
+          "deva": "नारायणस््रतिः",
+          "gloss": "Nārāyaṇa Smṛti [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.heading",
+      "translation": "First chapter.",
+      "words": [
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "first chapter"
+        }
+      ]
+    },
+    {
+      "number": "1.topic",
+      "translation": "Dialogue between Nārāyaṇa and Durvāsas [OCR spelling corrupt].",
+      "words": [
+        {
+          "deva": "नारायणदुर्बाससो",
+          "gloss": "of Nārāyaṇa and Durvāsas [OCR fused]"
+        },
+        {
+          "deva": "सम्बादः",
+          "gloss": "dialogue [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.1",
+      "translation": "Once, in the Naimiṣa forest attended by Brahmā and the host of gods [OCR corrupt], Nārāyaṇa, the great yogin, questioned Durvāsas.",
+      "words": [
+        {
+          "deva": "एकदा",
+          "gloss": "once"
+        },
+        {
+          "deva": "नेमिपारण्ये",
+          "gloss": "in Naimiṣa forest [OCR corrupt]"
+        },
+        {
+          "deva": "तब्रह्मपिगणसेविते",
+          "gloss": "attended by Brahmā and the host of gods [OCR corrupt]"
+        },
+        {
+          "deva": "नारायणो",
+          "gloss": "Nārāyaṇa"
+        },
+        {
+          "deva": "महायोगी",
+          "gloss": "the great yogin"
+        },
+        {
+          "deva": "दृर्वाससमप्रच्छत",
+          "gloss": "questioned Durvāsas [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "translation": "Blessed sage-lion, when in the Kali age dharma has become corrupted on the earth [OCR corrupt]—",
+      "words": [
+        {
+          "deva": "भगवन्",
+          "gloss": "O blessed one"
+        },
+        {
+          "deva": "मुनिशादूल",
+          "gloss": "O sage-lion [OCR corrupt]"
+        },
+        {
+          "deva": "सर्व॑धरममभरर्तावर",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कटे",
+          "gloss": "uncertain OCR form (cf. in a cart)"
+        },
+        {
+          "deva": "कलियुगे",
+          "gloss": "in the Kali age"
+        },
+        {
+          "deva": "पुण्यधम",
+          "gloss": "virtuous dharma [OCR corrupt]"
+        },
+        {
+          "deva": "दुप्ते",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "भुवस्स्थरे",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "translation": "—what is the procedure of expiation that removes all sins? How many kinds of sins are declared? Tell me in detail.",
+      "words": [
+        {
+          "deva": "सवेपापप्रशमनी",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "प्रायध्ित्तविधिः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कथम्",
+          "gloss": "how"
+        },
+        {
+          "deva": "पापाः",
+          "gloss": "sinners"
+        },
+        {
+          "deva": "कतिविधाः",
+          "gloss": "how many kinds"
+        },
+        {
+          "deva": "प्रोक्ता",
+          "gloss": "declared"
+        },
+        {
+          "deva": "विस्तरेण",
+          "gloss": "in detail"
+        },
+        {
+          "deva": "वदस्व",
+          "gloss": "tell"
+        },
+        {
+          "deva": "मे",
+          "gloss": "my"
+        }
+      ]
+    },
+    {
+      "number": "1.durvasa-uvaca",
+      "translation": "Durvāsas said:",
+      "words": [
+        {
+          "deva": "दुर्वासा",
+          "gloss": "Durvāsas"
+        },
+        {
+          "deva": "उवाच",
+          "gloss": "said"
+        }
+      ]
+    },
+    {
+      "number": "1.4",
+      "translation": "O Nārāyaṇa, great yogin, hear from me in detail: in the Kṛta age dharma had four feet and waxed strong [OCR corrupt].",
+      "words": [
+        {
+          "deva": "नारायण",
+          "gloss": "Nārāyaṇa"
+        },
+        {
+          "deva": "महायोगिन",
+          "gloss": "O great yogin"
+        },
+        {
+          "deva": "श्रृणु",
+          "gloss": "hear"
+        },
+        {
+          "deva": "विस्तरतो",
+          "gloss": "in detail"
+        },
+        {
+          "deva": "मम",
+          "gloss": "my"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when done"
+        },
+        {
+          "deva": "युगे",
+          "gloss": "age"
+        },
+        {
+          "deva": "चतुष्पादो",
+          "gloss": "four-footed"
+        },
+        {
+          "deva": "धमो",
+          "gloss": "uncertain OCR form (cf. homage)"
+        },
+        {
+          "deva": "वद्ध",
+          "gloss": "uncertain OCR form (cf. speaking)"
+        },
+        {
+          "deva": "ति",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "वद्ध",
+          "gloss": "uncertain OCR form (cf. speaking)"
+        },
+        {
+          "deva": "तिते",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.5",
+      "translation": "When the Tretā age arrived, dharma became three-footed; when Dvāpara arrived, it stood on two feet.",
+      "words": [
+        {
+          "deva": "त्रेतायुगे",
+          "gloss": "in the Tretā age"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "सम्प्राप्ते",
+          "gloss": "having arrived"
+        },
+        {
+          "deva": "पाददीनो",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "भवेद्वरषः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "दवापरे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "समनुप्राप्ते",
+          "gloss": "has fully arrived"
+        },
+        {
+          "deva": "द्विपादाभ्यां",
+          "gloss": "on two feet"
+        },
+        {
+          "deva": "बृषस्स्थितः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.6",
+      "translation": "When the Kali age arrived, it stood on one foot. Thus the Kṛta age is the highest, the middle one comes after it—",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "कलियुगे",
+          "gloss": "in the Kali age"
+        },
+        {
+          "deva": "प्राप्ते",
+          "gloss": "when arrived"
+        },
+        {
+          "deva": "पादेनकेन",
+          "gloss": "on one foot"
+        },
+        {
+          "deva": "तिष्ठति",
+          "gloss": "remains"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "कृतो",
+          "gloss": "made"
+        },
+        {
+          "deva": "युगःधेष्ठो",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "मध्यमस्तदनन्तरम्",
+          "gloss": "the middle one after that"
+        }
+      ]
+    },
+    {
+      "number": "1.7",
+      "translation": "—the inferior is the Dvāpara age, and the lowest of all is the Kali age [OCR corrupt]. In the Kṛta age sins were [abandoned?] [heavily corrupt].",
+      "words": [
+        {
+          "deva": "अधमो",
+          "gloss": "the inferior"
+        },
+        {
+          "deva": "द्वापरयुगः",
+          "gloss": "Dvāpara age"
+        },
+        {
+          "deva": "क्रिम्स्यादधमाधमः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when done"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when done"
+        },
+        {
+          "deva": "युगे",
+          "gloss": "age"
+        },
+        {
+          "deva": "पपे",
+          "gloss": "uncertain OCR form (cf. sinful)"
+        },
+        {
+          "deva": "तहेशं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "संपरिव्यजेत",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.8",
+      "translation": "In the Tretā age by mere remembrance? [OCR corrupt], in Dvāpara by [some act?], in the Kali age the doer is [ruined?] [heavily corrupt].",
+      "words": [
+        {
+          "deva": "त्रेतायां",
+          "gloss": "in Tretā"
+        },
+        {
+          "deva": "म्राममात्रं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "द्वापरे",
+          "gloss": "in Dvāpara"
+        },
+        {
+          "deva": "कुटमुसरजेत्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कलौ",
+          "gloss": "in Kali"
+        },
+        {
+          "deva": "युगे",
+          "gloss": "age"
+        },
+        {
+          "deva": "विरोपण",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कर्तारं",
+          "gloss": "the doer"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "परिव्यजेन",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.9",
+      "translation": "In Kṛta, Tretā and Dvāpara there is expiation ending in death; when the Kali age arrives there is no expiation ending in death [OCR corrupt].",
+      "words": [
+        {
+          "deva": "कृतत्रेताद्वापरे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "षु",
+          "gloss": "among (continuation)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "मरणान्तादि",
+          "gloss": "ending in death etc."
+        },
+        {
+          "deva": "निष्कृतिः",
+          "gloss": "expiation"
+        },
+        {
+          "deva": "करौ",
+          "gloss": "the two hands"
+        },
+        {
+          "deva": "युगे",
+          "gloss": "age"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "सम्प्राप्ते",
+          "gloss": "having arrived"
+        },
+        {
+          "deva": "मरणान्ता",
+          "gloss": "ending in death"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "निष्कतिः",
+          "gloss": "expiation [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.10",
+      "translation": "Sins are declared ninefold; listen attentively [OCR corrupt]: killing a brāhmaṇa, drinking liquor, theft, and illicit union with the guru's wife [OCR corrupt]—",
+      "words": [
+        {
+          "deva": "पापा",
+          "gloss": "sinful"
+        },
+        {
+          "deva": "नवविधाः",
+          "gloss": "ninefold"
+        },
+        {
+          "deva": "प्रोक्ताः",
+          "gloss": "declared"
+        },
+        {
+          "deva": "सावधानतया",
+          "gloss": "attentively"
+        },
+        {
+          "deva": "शु",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ब्रह्महत्या",
+          "gloss": "brāhmaṇa-killing"
+        },
+        {
+          "deva": "सुरापानं",
+          "gloss": "liquor-drinking"
+        },
+        {
+          "deva": "स्तेयं",
+          "gloss": "theft"
+        },
+        {
+          "deva": "गुवङ्धनागमः",
+          "gloss": "union with guru's wife? [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.11",
+      "translation": "These are the great sinners who commit these [sins]; by extension what is called their secondary form is stated.",
+      "words": [
+        {
+          "deva": "य",
+          "gloss": "who"
+        },
+        {
+          "deva": "एतं",
+          "gloss": "this"
+        },
+        {
+          "deva": "स्वह",
+          "gloss": "own? [OCR corrupt parenthetical]"
+        },
+        {
+          "deva": "संयोगी",
+          "gloss": "associated"
+        },
+        {
+          "deva": "महापातकिनस्त्विमे",
+          "gloss": "these great sinners"
+        },
+        {
+          "deva": "अतिदेशादमीषां",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "यदातिदेशिकमुच्यते",
+          "gloss": "what is called their secondary form"
+        }
+      ]
+    },
+    {
+      "number": "1.12",
+      "translation": "Of those secret? sins and likewise of cow-killing etc., whatever sin is called upapātaka [minor sin]—",
+      "words": [
+        {
+          "deva": "एतत्मरकाशपापानां",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "रहस्यानां",
+          "gloss": "of secret"
+        },
+        {
+          "deva": "तथेव",
+          "gloss": "uncertain OCR gloss: likewise (OCR of तथैव)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गोवधादिकमेनोयदुपातकमुच्यते",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.13",
+      "translation": "From selling [sacrificial?] offerings etc. [OCR corrupt] comes sin to oneself; they call it saṅkarīkaraṇa—abduction of a maiden and so on.",
+      "words": [
+        {
+          "deva": "यज्ञात",
+          "gloss": "from sacrifice? [OCR corrupt]"
+        },
+        {
+          "deva": "तिटधन्यादि",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विक्रयात्पापमात्मनः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "सङ्करीकरणं",
+          "gloss": "saṅkarīkaraṇa (causing mixture)"
+        },
+        {
+          "deva": "प्राहुः",
+          "gloss": "they declare"
+        },
+        {
+          "deva": "कल्यापहरणादिकम्",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.14",
+      "translation": "Defilement, going to a Caṇḍāla woman and so on; they call it apātrikaraṇa—eating food from a wicked person and so on.",
+      "words": [
+        {
+          "deva": "मलिनीकरणं",
+          "gloss": "defilement"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "चण्डाटीगमनादिकम्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "अपात्रीकरणं",
+          "gloss": "apātrīkaraṇa"
+        },
+        {
+          "deva": "प्राहुः",
+          "gloss": "they declare"
+        },
+        {
+          "deva": "दुरज्नादेस्तु",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "भोजनम्",
+          "gloss": "food"
+        }
+      ]
+    },
+    {
+      "number": "1.15",
+      "translation": "They call it jātibhraṃśakara—[association with] lowly people etc.; it is declared prakīrṇaka. Thus sins are ninefold in order.",
+      "words": [
+        {
+          "deva": "जातिभ्रंशकरं",
+          "gloss": "causing loss of caste"
+        },
+        {
+          "deva": "प्राहुस्तथा",
+          "gloss": "declare so"
+        },
+        {
+          "deva": "दुमरणादिकम्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "प्रकीर्णकमिति",
+          "gloss": "prakīrṇaka, as declared"
+        },
+        {
+          "deva": "प्रोक्तः",
+          "gloss": "declared"
+        },
+        {
+          "deva": "पापानि",
+          "gloss": "sins"
+        },
+        {
+          "deva": "नवधा",
+          "gloss": "ninefold"
+        },
+        {
+          "deva": "क्रमात्",
+          "gloss": "in order"
+        }
+      ]
+    },
+    {
+      "number": "1.16",
+      "translation": "For great sins, the expiation in the Kali age is [giving] ten thousand cows and so on when a brāhmaṇa is killed.",
+      "words": [
+        {
+          "deva": "महतां",
+          "gloss": "of the great"
+        },
+        {
+          "deva": "पातकानान्तु",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "प्रायधित्तं",
+          "gloss": "uncertain OCR form (cf. expiation)"
+        },
+        {
+          "deva": "कटी",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "युगे",
+          "gloss": "age"
+        },
+        {
+          "deva": "दथयुतैरेव",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "गोदानेम॑त्या",
+          "gloss": "by gift of cows [OCR corrupt]"
+        },
+        {
+          "deva": "विप्रवधे",
+          "gloss": "when a brāhmaṇa is killed"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when done"
+        }
+      ]
+    },
+    {
+      "number": "1.17",
+      "translation": "By giving ten thousand cows an expiation is declared; for drinking liquor a twice-born should undertake the vow of brahmahatyā? [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अमत्यायुतगोद्नेनिष्छृतिः",
+          "gloss": "by giving ten thousand cows, expiation [OCR corrupt]"
+        },
+        {
+          "deva": "परिकीतिता",
+          "gloss": "uncertain OCR form (cf. is declared)"
+        },
+        {
+          "deva": "सुरापानं",
+          "gloss": "liquor-drinking"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "त्वा",
+          "gloss": "you"
+        },
+        {
+          "deva": "ब्रह्महत्याव्रतं",
+          "gloss": "brahman-slaughter vow"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.18",
+      "translation": "For theft of gold likewise, and for approaching one's mother or [teacher's wife?]; in case of repetition the penalties are doubled etc., O best one.",
+      "words": [
+        {
+          "deva": "स्वण॑स्तेयेऽपि",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तदरत्स्यान्मातृगन्तुस्तभैव",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अभ्यासे",
+          "gloss": "with practice"
+        },
+        {
+          "deva": "द्विगुणादीनि",
+          "gloss": "doubled etc."
+        },
+        {
+          "deva": "कल्पनीयानि",
+          "gloss": "are to be arranged"
+        },
+        {
+          "deva": "सत्तम",
+          "gloss": "O best one"
+        }
+      ]
+    },
+    {
+      "number": "1.19",
+      "translation": "When cow-killing is done by a brāhmaṇa, [the penance is] Pārāka; and knowingly Cāndrāyaṇa; otherwise he is not released from his own sin [OCR corrupt].",
+      "words": [
+        {
+          "deva": "गोवधे",
+          "gloss": "for the killing of a cow"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when done"
+        },
+        {
+          "deva": "विप्रेरमया",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "पराककम्",
+          "gloss": "Pārāka [OCR corrupt]"
+        },
+        {
+          "deva": "मत्या",
+          "gloss": "knowingly"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "cāndrāyaṇa"
+        },
+        {
+          "deva": "काय",
+          "gloss": "uncertain OCR form (cf. for the body)"
+        },
+        {
+          "deva": "नान्यथा",
+          "gloss": "not otherwise"
+        },
+        {
+          "deva": "मुच्यते",
+          "gloss": "is freed"
+        },
+        {
+          "deva": "स्वघान्",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.20",
+      "translation": "For selling sesame? Cāndrāyaṇa; for selling ... Tapta; for misappropriating a deposit a brāhmaṇa should perform Cāndrāyaṇa.",
+      "words": [
+        {
+          "deva": "तिलटविक्रयणे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "चन्द्रं",
+          "gloss": "moon"
+        },
+        {
+          "deva": "तप्तः",
+          "gloss": "heated"
+        },
+        {
+          "deva": "तण्ड्खविक्रये",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "निक्षेपहरण",
+          "gloss": "stealing a deposit"
+        },
+        {
+          "deva": "विप्रश्चान्द्रायणमथाचरेत",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.21",
+      "translation": "For a brāhmaṇa going to a Caṇḍāla woman unknowingly for a month, then performing Setusnāna, he obtains purification, no doubt.",
+      "words": [
+        {
+          "deva": "चण्डालीगमने",
+          "gloss": "in approaching a caṇḍālī woman"
+        },
+        {
+          "deva": "विप्रस्त्वज्ञानान्मासमात्रतः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "सेतुम्नानं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "शुद्धिमाप्रोत्यसंशयः",
+          "gloss": "obtains purification, no doubt [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.22",
+      "translation": "For repeating [the offence] for two months knowingly, a year of Setumajjana?; if food touched by an outcaste is eaten inadvertently...",
+      "words": [
+        {
+          "deva": "मत्या",
+          "gloss": "knowingly"
+        },
+        {
+          "deva": "द्विमासमभ्यासे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "वत्सरं",
+          "gloss": "a year"
+        },
+        {
+          "deva": "सेतुमजञ्जनम्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "व्यतिपातादिदुष्टान्नभोजने",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कृते",
+          "gloss": "when done"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        }
+      ]
+    },
+    {
+      "number": "1.23",
+      "translation": "...performing two Prājāpatyas he obtains purification, no doubt; a brāhmaṇa who knowingly [commits it] is separated from his breaths [OCR corrupt].",
+      "words": [
+        {
+          "deva": "प्राजापस्यद्रयं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "करत्वा",
+          "gloss": "having done [OCR corrupt]"
+        },
+        {
+          "deva": "युद्धिमाप्रोत्यसंशयः",
+          "gloss": "obtains purification, no doubt [OCR corrupt]"
+        },
+        {
+          "deva": "विदय",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "द्ग्न्यादिभिर्विप्रो",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "मत्या",
+          "gloss": "knowingly"
+        },
+        {
+          "deva": "प्राणेर्वियुज्यते",
+          "gloss": "is separated from his breaths"
+        }
+      ]
+    },
+    {
+      "number": "1.24",
+      "translation": "For purification from that sin, [he should perform] according to rule; knowingly [he should perform] white? Kṛcchras and then perform reconsecration [OCR corrupt].",
+      "words": [
+        {
+          "deva": "तत्पापस्य",
+          "gloss": "of that sin"
+        },
+        {
+          "deva": "विश्चुद्धयथ",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तघ्पत्रादियथाविधि",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "मत्या",
+          "gloss": "knowingly"
+        },
+        {
+          "deva": "स्वशीतिकृच्द्राणि",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "छ्रत्वा",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "संस्कारमाचरेत्",
+          "gloss": "should perform reconsecration"
+        }
+      ]
+    },
+    {
+      "number": "1.25",
+      "translation": "For [accepting gifts?] ignorantly, ten Kṛcchras—thus the sages declare; accepting a gift [one should perform] a lakh of Gāyatrī japa [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अमन्या",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "दशङ्ृच्छ्राणीव्येवमाहुमहषंयः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तुाप्रतिग्रहे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "टक्षगायत्रीजपमाचरेत॒",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.26",
+      "translation": "In receiving gold and a cow? a wise man should mutter [a lakh?]; for accepting a Kalpataru? one should perform ten thousand? japa [OCR corrupt].",
+      "words": [
+        {
+          "deva": "दिरण्यगभग्रहणे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "व्वष्टटक्रं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "जपेद्बुधः",
+          "gloss": "the wise should mutter"
+        },
+        {
+          "deva": "प्रतिग्रहे",
+          "gloss": "in accepting gifts"
+        },
+        {
+          "deva": "कल्पतरोग्रटक्षजपं",
+          "gloss": "a lakh of japa for Kalpataru [OCR corrupt]"
+        },
+        {
+          "deva": "चरेत",
+          "gloss": "should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.27",
+      "translation": "Having accepted cows ... a lowly brāhmaṇa should do nine hundred thousand? japa of the goddess, bathing at dawn [OCR corrupt].",
+      "words": [
+        {
+          "deva": "गवां",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "चंव",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "सदहन्र'",
+          "gloss": "with a hundred? [OCR corrupt]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "प्रतिगृह्य",
+          "gloss": "having accepted"
+        },
+        {
+          "deva": "द्विजाधमः",
+          "gloss": "the lowest twice-born"
+        },
+        {
+          "deva": "नवटक्षं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "जपं",
+          "gloss": "recitation"
+        },
+        {
+          "deva": "देव्याः",
+          "gloss": "of the goddess"
+        },
+        {
+          "deva": "प्रातस्स्नात्वा",
+          "gloss": "bathing at dawn"
+        },
+        {
+          "deva": "समाचरेत्",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.28",
+      "translation": "Having accepted a wish-granting cow of gold? a lowly brāhmaṇa should mutter eight hundred thousand? japa of the goddess for removing that sin.",
+      "words": [
+        {
+          "deva": "हिरण्यकामधेनु",
+          "gloss": "wish-granting cow of gold"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "प्रतिग्रह्य",
+          "gloss": "having accepted"
+        },
+        {
+          "deva": "द्विजाधमः",
+          "gloss": "the lowest twice-born"
+        },
+        {
+          "deva": "अष्लक्षं",
+          "gloss": "eight lakh [OCR corrupt]"
+        },
+        {
+          "deva": "जपेह",
+          "gloss": "should mutter [OCR corrupt]"
+        },
+        {
+          "deva": "वीं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तटपापस्यापसुत्तये",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.29",
+      "translation": "Thus for accepting gold and a horse, an evil-minded man, having done eight hundred thousand japa, obtains purification [OCR corrupt].",
+      "words": [
+        {
+          "deva": "दिरण्याश्वस्य",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "ग्रहण",
+          "gloss": "eclipse"
+        },
+        {
+          "deva": "मूमुराघमः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "अष्टखक्षजपं",
+          "gloss": "eight lakh japa [OCR corrupt]"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having made"
+        },
+        {
+          "deva": "शुद्धिमाप्नोति",
+          "gloss": "he obtains purity"
+        },
+        {
+          "deva": "पृवजः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.30",
+      "translation": "Having accepted a golden horse-chariot he should do ten thousand? japa; having accepted a golden elephant, ten thousand? japa and becomes pure.",
+      "words": [
+        {
+          "deva": "हिरण्याश्वरथं",
+          "gloss": "golden horse-chariot"
+        },
+        {
+          "deva": "गृह्य",
+          "gloss": "having taken"
+        },
+        {
+          "deva": "वसुखश्चजपं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "चरेन्",
+          "gloss": "he should behave"
+        },
+        {
+          "deva": "हेमस्तम्बेरमं",
+          "gloss": "golden elephant [OCR corrupt]"
+        },
+        {
+          "deva": "गृह्य",
+          "gloss": "having taken"
+        },
+        {
+          "deva": "वसुटक्षजपच्छुचिः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.31",
+      "translation": "For accepting a golden elephant-chariot, O joy of sages, by a lakh of Kūṣmāṇḍa fire-offerings? he becomes pure [OCR corrupt].",
+      "words": [
+        {
+          "deva": "हेमहस्तिरथस्येव",
+          "gloss": "of a golden elephant-chariot [OCR corrupt]"
+        },
+        {
+          "deva": "प्रहणे",
+          "gloss": "uncertain OCR form (cf. in the breath)"
+        },
+        {
+          "deva": "मुनिनन्दन",
+          "gloss": "O joy of sages"
+        },
+        {
+          "deva": "कूष्माण्डलक्षटोमेन",
+          "gloss": "with a lakh of Kūṣmāṇḍa offerings? [OCR corrupt]"
+        },
+        {
+          "deva": "शुद्धोमवति",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पृववन्",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.32",
+      "translation": "For accepting ... [OCR corrupt], O joy of brāhmaṇas, by ... japa he should act properly.",
+      "words": [
+        {
+          "deva": "पच्चराङ्कख्दानस्य",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ग्रहण",
+          "gloss": "eclipse"
+        },
+        {
+          "deva": "विप्रनन्दनः",
+          "gloss": "O joy of brāhmaṇas"
+        },
+        {
+          "deva": "दृशटशक्षजपाद्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "व्याः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "सम्यगेव",
+          "gloss": "just properly"
+        },
+        {
+          "deva": "समाचरेन",
+          "gloss": "should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.33",
+      "translation": "Having accepted land as a gift, he should perform ten thousand japa; for accepting the Viśvacakra, and for removing that sin—",
+      "words": [
+        {
+          "deva": "प्रतिगृह्य",
+          "gloss": "having accepted"
+        },
+        {
+          "deva": "धरादानं",
+          "gloss": "gift of land"
+        },
+        {
+          "deva": "दशक्षजपं",
+          "gloss": "ten lakh japa [OCR corrupt]"
+        },
+        {
+          "deva": "चरेत्",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "विश्वचक्रस्य",
+          "gloss": "of the Viśvacakra"
+        },
+        {
+          "deva": "प्रहणे",
+          "gloss": "uncertain OCR form (cf. in the breath)"
+        },
+        {
+          "deva": "तत्पापप्रशमाय",
+          "gloss": "for removing that sin"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.34",
+      "translation": "—by [a lakh?] of abhiṣeka he obtains purification of Śambhu; for accepting a Kalpasajñā creeper? [OCR corrupt], O joy of brāhmaṇas—",
+      "words": [
+        {
+          "deva": "प्रयुतेनाभिषेकेण",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "शम्भोश्डुद्धिमवाप्तुयान्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "लतायाः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कल्पसज्ञायाः",
+          "gloss": "Kalpasajñā creeper [OCR corrupt]"
+        },
+        {
+          "deva": "गहणं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विप्रनन्दन",
+          "gloss": "O joy of brāhmaṇas"
+        }
+      ]
+    },
+    {
+      "number": "1.35",
+      "translation": "—ten times? Gāyatrī japa; for accepting a gift from the ocean? [OCR corrupt].",
+      "words": [
+        {
+          "deva": "क्षद्रादशवारं",
+          "gloss": "ten times? [OCR corrupt]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "गायत्रीजपमाचरेन्",
+          "gloss": "should perform Gāyatrī japa"
+        },
+        {
+          "deva": "सप्रसागरसंक्तप्य",
+          "gloss": "... [OCR corrupt]"
+        },
+        {
+          "deva": "द्ानस्यव",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "प्रतिग्रहे",
+          "gloss": "in accepting gifts"
+        }
+      ]
+    },
+    {
+      "number": "1.36",
+      "translation": "He should do a hundred? lakh japa of the goddess for purification from accepting a cow? [OCR corrupt].",
+      "words": [
+        {
+          "deva": "देव्या",
+          "gloss": "devyā (mantra word)"
+        },
+        {
+          "deva": "दादशलक्षं",
+          "gloss": "twelve lakh [OCR corrupt]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "जपं",
+          "gloss": "recitation"
+        },
+        {
+          "deva": "विप्रस्समाचरेत्",
+          "gloss": "a brāhmaṇa should perform"
+        },
+        {
+          "deva": "प्रतिग्रहे",
+          "gloss": "in accepting gifts"
+        },
+        {
+          "deva": "च्मधेनोस्तत्पापस्य",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विशुद्धये",
+          "gloss": "for purification"
+        }
+      ]
+    },
+    {
+      "number": "1.37",
+      "translation": "Likewise a brāhmaṇa should do a hundred? lakh japa of the goddess for accepting a great element-pot? [OCR corrupt].",
+      "words": [
+        {
+          "deva": "देवीद्रादशलक्षं",
+          "gloss": "twelve lakh of the goddess [OCR corrupt]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "जपं",
+          "gloss": "recitation"
+        },
+        {
+          "deva": "विप्रस्समाचरेत्",
+          "gloss": "a brāhmaṇa should perform"
+        },
+        {
+          "deva": "महाभूतघटस्यैव",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "हणे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विप्रनन्दन",
+          "gloss": "O joy of brāhmaṇas"
+        }
+      ]
+    },
+    {
+      "number": "1.38",
+      "translation": "Muttering a lakh of the goddess, he is released from that sin. Thus there are many such great sins; listen.",
+      "words": [
+        {
+          "deva": "लक्षमात्रं",
+          "gloss": "a lakh only"
+        },
+        {
+          "deva": "जपेदेवीं",
+          "gloss": "should mutter the goddess"
+        },
+        {
+          "deva": "तस्मात्पापासप्रमुच्यते",
+          "gloss": "he is freed from that sin [OCR corrupt]"
+        },
+        {
+          "deva": "एवमादिमहापापान्यनेकानि",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "दहि",
+          "gloss": "uncertain OCR form (cf. for)"
+        }
+      ]
+    },
+    {
+      "number": "1.39",
+      "translation": "Whatever brāhmaṇa knowingly accepts wealth by deceit? [OCR corrupt], a dwelling in hell is declared for a kalpa.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "धनखोमेन",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "प्रतिगृह्णाति",
+          "gloss": "receives"
+        },
+        {
+          "deva": "कामतः",
+          "gloss": "as they wish"
+        },
+        {
+          "deva": "नरके",
+          "gloss": "in hell"
+        },
+        {
+          "deva": "नियतं॑वासः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कल्पान्तं",
+          "gloss": "for a kalpa"
+        },
+        {
+          "deva": "परिकीतितः",
+          "gloss": "declared [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.40",
+      "translation": "From selling [liquor?], killing, stealing, going [to forbidden women?], etc.; from stealing, eating? association, accepting gifts with association [heavily corrupt].",
+      "words": [
+        {
+          "deva": "वधपानापहरणगमनाद्यौश्च",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विक्रयात्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "हरणाद्धोजनास्सङ्गात्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ग्रहणात्सहसङ्गतः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "1.41",
+      "translation": "Many sins are accumulated there and there by the great sages; expiation has also been declared, O joy of brāhmaṇas.",
+      "words": [
+        {
+          "deva": "पापान्यनेकान्युय्यन्ते",
+          "gloss": "many sins are accumulated [OCR corrupt]"
+        },
+        {
+          "deva": "तत्र॒",
+          "gloss": "uncertain OCR form (cf. there)"
+        },
+        {
+          "deva": "तत्र॒",
+          "gloss": "uncertain OCR form (cf. there)"
+        },
+        {
+          "deva": "महषिभिः",
+          "gloss": "by the great sages (OCR of महर्षिभिः; uncertain)"
+        },
+        {
+          "deva": "निष्करृतिश्चापि",
+          "gloss": "and expiation [OCR corrupt]"
+        },
+        {
+          "deva": "कथिता",
+          "gloss": "declared"
+        },
+        {
+          "deva": "द्रव्या",
+          "gloss": "substances? [OCR corrupt]"
+        },
+        {
+          "deva": "विप्रनन्दन",
+          "gloss": "O joy of brāhmaṇas"
+        }
+      ]
+    },
+    {
+      "number": "1.closing-question",
+      "translation": "I will tell you the supreme secret; what else do you wish to hear? [Unnumbered closing line.]",
+      "words": [
+        {
+          "deva": "वच्मि",
+          "gloss": "I speak"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "गुह्य",
+          "gloss": "uncertain OCR form (cf. secret)"
+        },
+        {
+          "deva": "किमन्यच्छ्रोतुमिच्छसि",
+          "gloss": "what else do you wish to hear?"
+        }
+      ]
+    },
+    {
+      "number": "1.colophon",
+      "translation": "Thus ends the first chapter named Pāpavivaraṇa in the Nārāyaṇa Smṛti [OCR spelling corrupt].",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "श्रीनारायणस्मृतौ",
+          "gloss": "in the Nārāyaṇa Smṛti"
+        },
+        {
+          "deva": "पापविवरणं",
+          "gloss": "Pāpavivaraṇa (description of sins)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "by name"
+        },
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "first chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "1.invocation",
+      "reading": "श्रीगणेशाय नमः",
+      "note": "Opening invocation retained with OCR spelling and without punctuation."
+    },
+    {
+      "unit": "1.title",
+      "reading": "ॐ नारायणस््रतिः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (1 type(s), 1 occurrence(s)): नारायणस््रतिः. Printed spellings are retained unchanged; English gloss and translation are provisional. OCR title reads नारायणस््रतिः (corrupt for नारायणस्मृतिः); trailing » omitted as markup artifact. Isolated line '- ~ ण क्क्व' at OCR line 7 omitted as an OCR artifact."
+    },
+    {
+      "unit": "1.topic",
+      "reading": "नारायणदुर्बाससो सम्बादः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): नारायणदुर्बाससो, सम्बादः. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.1",
+      "reading": "एकदा नेमिपारण्ये तब्रह्मपिगणसेविते\nनारायणो महायोगी दृर्वाससमप्रच्छत",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): नेमिपारण्ये, तब्रह्मपिगणसेविते, दृर्वाससमप्रच्छत. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.2",
+      "reading": "भगवन् मुनिशादूल सर्व॑धरममभरर्तावर\nकटे कलियुगे पुण्यधम दुप्ते भुवस्स्थरे",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (6 type(s), 6 occurrence(s)): मुनिशादूल, सर्व॑धरममभरर्तावर, कटे, पुण्यधम, दुप्ते, भुवस्स्थरे. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.3",
+      "reading": "सवेपापप्रशमनी प्रायध्ित्तविधिः कथम्\nपापाः कतिविधाः प्रोक्ता विस्तरेण वदस्व मे",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): सवेपापप्रशमनी, प्रायध्ित्तविधिः. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.4",
+      "reading": "नारायण महायोगिन श्रृणु विस्तरतो मम\nकृते युगे चतुष्पादो धमो वद्ध ति वद्ध तिते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 4 occurrence(s)): धमो, वद्ध, तिते. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.5",
+      "reading": "त्रेतायुगे तु सम्प्राप्ते पाददीनो भवेद्वरषः\nदवापरे समनुप्राप्ते द्विपादाभ्यां बृषस्स्थितः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): पाददीनो, भवेद्वरषः, दवापरे, बृषस्स्थितः. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.6",
+      "reading": "ततः कलियुगे प्राप्ते पादेनकेन तिष्ठति\nततः कृतो युगःधेष्ठो मध्यमस्तदनन्तरम्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (1 type(s), 1 occurrence(s)): युगःधेष्ठो. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.7",
+      "reading": "अधमो द्वापरयुगः क्रिम्स्यादधमाधमः\nकृते कृते युगे पपे तहेशं संपरिव्यजेत",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): क्रिम्स्यादधमाधमः, पपे, तहेशं, संपरिव्यजेत. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.8",
+      "reading": "त्रेतायां म्राममात्रं तु द्वापरे कुटमुसरजेत्\nकलौ युगे विरोपण कर्तारं तु परिव्यजेन",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): म्राममात्रं, कुटमुसरजेत्, विरोपण, परिव्यजेन. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.9",
+      "reading": "कृतत्रेताद्वापरे षु तु मरणान्तादि निष्कृतिः\nकरौ युगे तु सम्प्राप्ते मरणान्ता न निष्कतिः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): कृतत्रेताद्वापरे, निष्कतिः. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads ६, but the sequence and content require verse 9; labelled 1.9 in sequence."
+    },
+    {
+      "unit": "1.10",
+      "reading": "पापा नवविधाः प्रोक्ताः सावधानतया शु\nब्रह्महत्या सुरापानं स्तेयं गुवङ्धनागमः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): शु, गुवङ्धनागमः. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker is corrupt/ambiguous (॥१०५॥), apparently for verse 10; labelled 1.10 in sequence. The line ends with शु (apparently truncated शृणु)."
+    },
+    {
+      "unit": "1.11",
+      "reading": "य एतं स्वह संयोगी महापातकिनस्त्विमे\nअतिदेशादमीषां यदातिदेशिकमुच्यते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): स्वह, अतिदेशादमीषां. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.12",
+      "reading": "एतत्मरकाशपापानां रहस्यानां तथेव च\nगोवधादिकमेनोयदुपातकमुच्यते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): एतत्मरकाशपापानां, तथेव, गोवधादिकमेनोयदुपातकमुच्यते. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.13",
+      "reading": "यज्ञात तिटधन्यादि विक्रयात्पापमात्मनः\nसङ्करीकरणं प्राहुः कल्यापहरणादिकम्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): यज्ञात, तिटधन्यादि, विक्रयात्पापमात्मनः, कल्यापहरणादिकम्. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.14",
+      "reading": "मलिनीकरणं चेव चण्डाटीगमनादिकम्\nअपात्रीकरणं प्राहुः दुरज्नादेस्तु भोजनम्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): चण्डाटीगमनादिकम्, दुरज्नादेस्तु. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.15",
+      "reading": "जातिभ्रंशकरं प्राहुस्तथा दुमरणादिकम्\nप्रकीर्णकमिति प्रोक्तः पापानि नवधा क्रमात्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (1 type(s), 1 occurrence(s)): दुमरणादिकम्. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.16",
+      "reading": "महतां पातकानान्तु प्रायधित्तं कटी युगे\nदथयुतैरेव गोदानेम॑त्या विप्रवधे कृते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): पातकानान्तु, प्रायधित्तं, कटी, दथयुतैरेव, गोदानेम॑त्या. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.17",
+      "reading": "अमत्यायुतगोद्नेनिष्छृतिः परिकीतिता\nसुरापानं द्विजः त्वा ब्रह्महत्याव्रतं चरेत्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): अमत्यायुतगोद्नेनिष्छृतिः, परिकीतिता. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads ९७ (apparently OCR misread of १७); labelled 1.17 in sequence."
+    },
+    {
+      "unit": "1.18",
+      "reading": "स्वण॑स्तेयेऽपि तदरत्स्यान्मातृगन्तुस्तभैव च\nअभ्यासे द्विगुणादीनि कल्पनीयानि सत्तम",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): स्वण॑स्तेयेऽपि, तदरत्स्यान्मातृगन्तुस्तभैव. Printed spellings are retained unchanged; English gloss and translation are provisional. OCR line 56 page number and line 59 running header omitted; line breaks joined while preserving whitespace token boundaries."
+    },
+    {
+      "unit": "1.19",
+      "reading": "गोवधे च कृते विप्रेरमया तु पराककम्\nमत्या चान्द्रायणं काय नान्यथा मुच्यते स्वघान्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): विप्रेरमया, पराककम्, काय, स्वघान्. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads १६ (apparently OCR misread of १९); labelled 1.19 in sequence."
+    },
+    {
+      "unit": "1.20",
+      "reading": "तिलटविक्रयणे चन्द्रं तप्तः तण्ड्खविक्रये\nनिक्षेपहरण विप्रश्चान्द्रायणमथाचरेत",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): तिलटविक्रयणे, तण्ड्खविक्रये, विप्रश्चान्द्रायणमथाचरेत. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.21",
+      "reading": "चण्डालीगमने विप्रस्त्वज्ञानान्मासमात्रतः\nसेतुम्नानं ततः कृत्वा शुद्धिमाप्रोत्यसंशयः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): विप्रस्त्वज्ञानान्मासमात्रतः, सेतुम्नानं, शुद्धिमाप्रोत्यसंशयः. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.22",
+      "reading": "मत्या द्विमासमभ्यासे वत्सरं सेतुमजञ्जनम्\nव्यतिपातादिदुष्टान्नभोजने न कृते यदि",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): द्विमासमभ्यासे, सेतुमजञ्जनम्, व्यतिपातादिदुष्टान्नभोजने. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.23",
+      "reading": "प्राजापस्यद्रयं करत्वा युद्धिमाप्रोत्यसंशयः\nविदय द्ग्न्यादिभिर्विप्रो मत्या प्राणेर्वियुज्यते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): प्राजापस्यद्रयं, करत्वा, युद्धिमाप्रोत्यसंशयः, विदय, द्ग्न्यादिभिर्विप्रो. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.24",
+      "reading": "तत्पापस्य विश्चुद्धयथ तघ्पत्रादियथाविधि\nमत्या स्वशीतिकृच्द्राणि छ्रत्वा संस्कारमाचरेत्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): विश्चुद्धयथ, तघ्पत्रादियथाविधि, स्वशीतिकृच्द्राणि, छ्रत्वा. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads २५ (apparently OCR misread of २४); labelled 1.24 in sequence."
+    },
+    {
+      "unit": "1.25",
+      "reading": "अमन्या दशङ्ृच्छ्राणीव्येवमाहुमहषंयः\nतुाप्रतिग्रहे टक्षगायत्रीजपमाचरेत॒",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): अमन्या, दशङ्ृच्छ्राणीव्येवमाहुमहषंयः, तुाप्रतिग्रहे, टक्षगायत्रीजपमाचरेत॒. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads २६ (apparently OCR misread of २५); labelled 1.25 in sequence."
+    },
+    {
+      "unit": "1.26",
+      "reading": "दिरण्यगभग्रहणे व्वष्टटक्रं जपेद्बुधः\nप्रतिग्रहे कल्पतरोग्रटक्षजपं चरेत",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): दिरण्यगभग्रहणे, व्वष्टटक्रं, कल्पतरोग्रटक्षजपं. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.27",
+      "reading": "गवां चंव सदहन्र' तु प्रतिगृह्य द्विजाधमः\nनवटक्षं जपं देव्याः प्रातस्स्नात्वा समाचरेत्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): चंव, सदहन्र', नवटक्षं. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads २५ (apparently OCR misread of २७); labelled 1.27 in sequence."
+    },
+    {
+      "unit": "1.28",
+      "reading": "हिरण्यकामधेनु तु प्रतिग्रह्य द्विजाधमः\nअष्लक्षं जपेह वीं तटपापस्यापसुत्तये",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): अष्लक्षं, जपेह, वीं, तटपापस्यापसुत्तये. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.29",
+      "reading": "दिरण्याश्वस्य च तथा ग्रहण मूमुराघमः\nअष्टखक्षजपं कृत्वा शुद्धिमाप्नोति पृवजः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): दिरण्याश्वस्य, मूमुराघमः, अष्टखक्षजपं, पृवजः. Printed spellings are retained unchanged; English gloss and translation are provisional. OCR running header at line 88 omitted."
+    },
+    {
+      "unit": "1.30",
+      "reading": "हिरण्याश्वरथं गृह्य वसुखश्चजपं चरेन्\nहेमस्तम्बेरमं गृह्य वसुटक्षजपच्छुचिः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): वसुखश्चजपं, हेमस्तम्बेरमं, वसुटक्षजपच्छुचिः. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.31",
+      "reading": "हेमहस्तिरथस्येव प्रहणे मुनिनन्दन\nकूष्माण्डलक्षटोमेन शुद्धोमवति पृववन्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): हेमहस्तिरथस्येव, प्रहणे, कूष्माण्डलक्षटोमेन, शुद्धोमवति, पृववन्. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads ३९१ (corrupt); labelled 1.31 in sequence."
+    },
+    {
+      "unit": "1.32",
+      "reading": "पच्चराङ्कख्दानस्य ग्रहण विप्रनन्दनः\nदृशटशक्षजपाद् व्याः सम्यगेव समाचरेन",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): पच्चराङ्कख्दानस्य, दृशटशक्षजपाद्, व्याः. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.33",
+      "reading": "प्रतिगृह्य धरादानं दशक्षजपं चरेत्\nविश्वचक्रस्य प्रहणे तत्पापप्रशमाय च",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): दशक्षजपं, प्रहणे. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.34",
+      "reading": "प्रयुतेनाभिषेकेण शम्भोश्डुद्धिमवाप्तुयान्\nलतायाः कल्पसज्ञायाः गहणं विप्रनन्दन",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): प्रयुतेनाभिषेकेण, शम्भोश्डुद्धिमवाप्तुयान्, लतायाः, कल्पसज्ञायाः, गहणं. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.35",
+      "reading": "क्षद्रादशवारं तु गायत्रीजपमाचरेन्\nसप्रसागरसंक्तप्य द्ानस्यव प्रतिग्रहे",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): क्षद्रादशवारं, सप्रसागरसंक्तप्य, द्ानस्यव. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.36",
+      "reading": "देव्या दादशलक्षं तु जपं विप्रस्समाचरेत्\nप्रतिग्रहे च्मधेनोस्तत्पापस्य विशुद्धये",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): दादशलक्षं, च्मधेनोस्तत्पापस्य. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.37",
+      "reading": "देवीद्रादशलक्षं तु जपं विप्रस्समाचरेत्\nमहाभूतघटस्यैव हणे विप्रनन्दन",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): देवीद्रादशलक्षं, महाभूतघटस्यैव, हणे. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker is corrupt (२७)); labelled 1.37 in sequence."
+    },
+    {
+      "unit": "1.38",
+      "reading": "लक्षमात्रं जपेदेवीं तस्मात्पापासप्रमुच्यते\nएवमादिमहापापान्यनेकानि च सन्ति दहि",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): तस्मात्पापासप्रमुच्यते, एवमादिमहापापान्यनेकानि, दहि. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.39",
+      "reading": "यो विप्रो धनखोमेन प्रतिगृह्णाति कामतः\nनरके नियतं॑वासः कल्पान्तं परिकीतितः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): धनखोमेन, नियतं॑वासः, परिकीतितः. Printed spellings are retained unchanged; English gloss and translation are provisional. Printed verse marker reads ३६ (apparently OCR misread of ३९); labelled 1.39 in sequence."
+    },
+    {
+      "unit": "1.40",
+      "reading": "वधपानापहरणगमनाद्यौश्च विक्रयात्\nहरणाद्धोजनास्सङ्गात् ग्रहणात्सहसङ्गतः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): वधपानापहरणगमनाद्यौश्च, विक्रयात्, हरणाद्धोजनास्सङ्गात्, ग्रहणात्सहसङ्गतः. Printed spellings are retained unchanged; English gloss and translation are provisional. OCR page number line 115 and running header line 118 omitted."
+    },
+    {
+      "unit": "1.41",
+      "reading": "पापान्यनेकान्युय्यन्ते तत्र॒ तत्र॒ महषिभिः\nनिष्करृतिश्चापि कथिता द्रव्या विप्रनन्दन",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 6 occurrence(s)): पापान्यनेकान्युय्यन्ते, तत्र॒, महषिभिः, निष्करृतिश्चापि, द्रव्या. Printed spellings are retained unchanged; English gloss and translation are provisional."
+    },
+    {
+      "unit": "1.closing-question",
+      "reading": "वच्मि ते परमं गुह्य किमन्यच्छ्रोतुमिच्छसि",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): गुह्य, किमन्यच्छ्रोतुमिच्छसि. Printed spellings are retained unchanged; English gloss and translation are provisional. Unnumbered closing line after verse 41; retained as a non-numeric unit because no verse number is printed."
+    }
+  ]
+}
