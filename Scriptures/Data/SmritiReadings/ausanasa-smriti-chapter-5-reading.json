@@ -5,7 +5,7 @@
     "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
     "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
     "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
   },
   "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanagari spelling is silently normalised or repaired. OCR-corrupt or uncertain readings are marked in the gloss and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and frequently retain explicit bracketed uncertainty markers. Printed verse numerals are metadata only and are not included among the Sanskrit tokens.",
   "verses": [
@@ -1808,12 +1808,8 @@
           "gloss": "right"
         },
         {
-          "deva": "पातयेज्ञ",
+          "deva": "पातयेज्ञनु",
           "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
-        },
-        {
-          "deva": "नु",
-          "gloss": "indeed"
         },
         {
           "deva": "देवान्‌",
@@ -3473,7 +3469,7 @@
         },
         {
           "deva": "मैथुनम्‌",
-          "gloss": "unclear OCR form (unresolved)"
+          "gloss": "sexual intercourse"
         },
         {
           "deva": "महारौरवमासाद्य",
@@ -4704,8 +4700,8 @@
     },
     {
       "unit": "5.42",
-      "reading": "प्राचीनावीतकः पितयं वेश्वदेवं होमयेत्‌ पातयेज्ञ परिचरर्तद्‌ा",
-      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्राचीनावीतकः, पितयं, वेश्वदेवं, होमयेत्‌, पातयेज्ञ, परिचरर्तद्‌ा. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+      "reading": "प्राचीनावीतकः पितयं वेश्वदेवं होमयेत्‌ पातयेज्ञनु परिचरर्तद्‌ा",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्राचीनावीतकः, पितयं, वेश्वदेवं, होमयेत्‌, पातयेज्ञनु, परिचरर्तद्‌ा. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
     },
     {
       "unit": "5.43",
@@ -4884,8 +4880,8 @@
     },
     {
       "unit": "5.78",
-      "reading": "दस्वा मुक्ता मैथुनम्‌ महारौरवमासाद्य कीटयोनि",
-      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दस्वा, मुक्ता, मैथुनम्‌, महारौरवमासाद्य, कीटयोनि. The printed verse marker appears in the OCR witness as “५८” (not ७८); this unit is labeled sequentially as 5.78, and the numeral is excluded from the token list."
+      "reading": "दस्वा मुक्ता महारौरवमासाद्य कीटयोनि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दस्वा, मुक्ता, महारौरवमासाद्य, कीटयोनि. The printed verse marker appears in the OCR witness as “५८” (not ७८); this unit is labeled sequentially as 5.78, and the numeral is excluded from the token list."
     },
     {
       "unit": "5.79",

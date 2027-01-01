@@ -2766,34 +2766,47 @@ def main() -> None:
                         f"{work_id}/{kind}: expected one clean translated h1 {expected_title!r}, "
                         f"found {''.join(page.h1_text).strip()!r}"
                     )
-                expected_links = [
-                    project_local_path(base + f"english-translation/chapter-{number}/")
-                    for number, _, _ in smriti_reading_records
-                ]
-                actual_links = [project_local_path(href) for href in page.unit_links]
-                if actual_links != expected_links:
-                    errors.append(
-                        f"{work_id}/{kind}: translated chapter links do not match the reading chapters"
-                    )
                 if "Combined reader" in work_page_html:
                     errors.append(f"{work_id}: work page still exposes a separate combined reader link")
-                for number, chapter, reading in smriti_reading_records:
-                    chapter_route = base + f"english-translation/chapter-{number}/"
-                    chapter_file = route_file(chapter_route)
-                    if not chapter_file.is_file():
-                        errors.append(f"{work_id}/{kind}: missing translated chapter page {chapter_route}")
-                        continue
-                    chapter_html = chapter_file.read_text(encoding="utf-8")
-                    chapter_page = Page(chapter_html)
-                    if "library-brahma-chapter-page" not in chapter_page.body_classes:
-                        errors.append(f"{work_id}/{kind}: chapter {number} is not rendered as a reading page")
+                single_chapter = len(smriti_reading_records) == 1
+                if single_chapter:
+                    if page.unit_links:
+                        errors.append(f"{work_id}/{kind}: single-chapter translation must open directly without a contents list")
+                    if "library-brahma-chapter-page" not in page.body_classes:
+                        errors.append(f"{work_id}/{kind}: single-chapter translation is not rendered as a reading page")
+                    chapter = smriti_reading_records[0][1]
                     verse_count = len(chapter.get("verses") or [])
-                    if chapter_html.count('class="library-brahma-verse"') != verse_count:
+                    if page_html.count('class="library-brahma-verse"') != verse_count:
+                        errors.append(f"{work_id}/{kind}: single chapter should render {verse_count} translated verses")
+                    if "Word for word" not in page_html:
+                        errors.append(f"{work_id}/{kind}: single chapter is missing word-for-word glosses")
+                else:
+                    expected_links = [
+                        project_local_path(base + f"english-translation/chapter-{number}/")
+                        for number, _, _ in smriti_reading_records
+                    ]
+                    actual_links = [project_local_path(href) for href in page.unit_links]
+                    if actual_links != expected_links:
                         errors.append(
-                            f"{work_id}/{kind}: chapter {number} should render {verse_count} translated verses"
+                            f"{work_id}/{kind}: translated chapter links do not match the reading chapters"
                         )
-                    if "Word for word" not in chapter_html:
-                        errors.append(f"{work_id}/{kind}: chapter {number} is missing word-for-word glosses")
+                    for number, chapter, reading in smriti_reading_records:
+                        chapter_route = base + f"english-translation/chapter-{number}/"
+                        chapter_file = route_file(chapter_route)
+                        if not chapter_file.is_file():
+                            errors.append(f"{work_id}/{kind}: missing translated chapter page {chapter_route}")
+                            continue
+                        chapter_html = chapter_file.read_text(encoding="utf-8")
+                        chapter_page = Page(chapter_html)
+                        if "library-brahma-chapter-page" not in chapter_page.body_classes:
+                            errors.append(f"{work_id}/{kind}: chapter {number} is not rendered as a reading page")
+                        verse_count = len(chapter.get("verses") or [])
+                        if chapter_html.count('class="library-brahma-verse"') != verse_count:
+                            errors.append(
+                                f"{work_id}/{kind}: chapter {number} should render {verse_count} translated verses"
+                            )
+                        if "Word for word" not in chapter_html:
+                            errors.append(f"{work_id}/{kind}: chapter {number} is missing word-for-word glosses")
                 unit_count += len(smriti_reading_records)
                 edition_count += 1
                 continue

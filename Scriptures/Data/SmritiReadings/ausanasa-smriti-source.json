@@ -14,7 +14,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -289,7 +289,8 @@
           "number": "1.colophon",
           "deva": "इत्योशनसस्पतप प्रथमोऽध्यायः"
         }
-      ]
+      ],
+      "topic": "Duties and Conduct of Brahmacārins"
     },
     {
       "number": 2,
@@ -300,7 +301,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -445,7 +446,7 @@
         },
         {
           "number": "2.34",
-          "deva": "अन्तर्धाय महीं काष्ठे: पणेछाषटरतृणेन वा\nप्रतिचीनशिराः कुर्यात्‌ छृच्छमत्रवि सजने"
+          "deva": "अन्तर्धाय महीं काष्ठे पणेछाषटरतृणेन वा\nप्रतिचीनशिराः कुर्यात्‌ छृच्छमत्रवि सजने"
         },
         {
           "number": "2.35",
@@ -499,7 +500,8 @@
           "number": "2.colophon",
           "deva": "इत्योशनसस्मरतपै द्वितीयोऽध्यायः"
         }
-      ]
+      ],
+      "topic": "Purification and Conduct of Brahmacārins"
     },
     {
       "number": 3,
@@ -510,7 +512,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -835,7 +837,7 @@
         },
         {
           "number": "3.79",
-          "deva": "एष धमे: समासेन कीतितो ब्रह्मचारिणः\nबह्मणाभिहितः पूवग्रषीणां भावितात्मनाम्‌"
+          "deva": "एष धमे समासेन कीतितो ब्रह्मचारिणः\nबह्मणाभिहितः पूवग्रषीणां भावितात्मनाम्‌"
         },
         {
           "number": "3.80",
@@ -1027,7 +1029,7 @@
         },
         {
           "number": "3.127",
-          "deva": "उत्तानं वा विवत्त वा पितृपात्रं यदा भवेत्‌\nअभोज्यं तद्धवेदन्नं करुद्ध: पित्गणेश्च तः"
+          "deva": "उत्तानं वा विवत्त वा पितृपात्रं यदा भवेत्‌\nअभोज्यं तद्धवेदन्नं करुद्ध पित्गणेश्च तः"
         },
         {
           "number": "3.128",
@@ -1113,7 +1115,8 @@
           "number": "3.colophon",
           "deva": "इव्योशनसस्मरतो ठृतीयोऽभ्यायः"
         }
-      ]
+      ],
+      "topic": "Various Rules for Brahmacārins"
     },
     {
       "number": 4,
@@ -1124,7 +1127,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -1283,7 +1286,8 @@
           "number": "4.colophon",
           "deva": "इत्योशनसस्मृती चतुर्थोऽध्यायः"
         }
-      ]
+      ],
+      "topic": "Śrāddha: Selecting Brāhmaṇas"
     },
     {
       "number": 5,
@@ -1294,7 +1298,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -1371,7 +1375,7 @@
         },
         {
           "number": "5.17",
-          "deva": "अटव्यः पवता: पुण्या स्तीर्थान्यायतनानि च\nसर्वाण्यस्वामिकाल्याह नंदि तेषु परिह"
+          "deva": "अटव्यः पवता पुण्या स्तीर्थान्यायतनानि च\nसर्वाण्यस्वामिकाल्याह नंदि तेषु परिह"
         },
         {
           "number": "5.18",
@@ -1435,7 +1439,7 @@
         },
         {
           "number": "5.33",
-          "deva": "कुक्कुटः शूकरश्वानो बञ्या; श्राद्ध षु दृरतः\nवी मत्समश्चचि म्लेच्छं न ख्पुरोच्च रजस्वलाम्‌"
+          "deva": "कुक्कुटः शूकरश्वानो बञ्या श्राद्ध षु दृरतः\nवी मत्समश्चचि म्लेच्छं न ख्पुरोच्च रजस्वलाम्‌"
         },
         {
           "number": "5.34",
@@ -1471,7 +1475,7 @@
         },
         {
           "number": "5.42",
-          "deva": "प्राचीनावीतकः पितयं वेश्वदेवं तु होमयेत्‌\nदक्षिणं पातयेज्ञ।नु देवान्‌ परिचरर्तद्‌ा"
+          "deva": "प्राचीनावीतकः पितयं वेश्वदेवं तु होमयेत्‌\nदक्षिणं पातयेज्ञनु देवान्‌ परिचरर्तद्‌ा"
         },
         {
           "number": "5.43",
@@ -1705,7 +1709,8 @@
           "number": "5.colophon",
           "deva": "इत्योशनसस्मृतौ पन्चमोऽभ्यायः"
         }
-      ]
+      ],
+      "topic": "Śrāddha: Invitation and Offerings"
     },
     {
       "number": 6,
@@ -1716,7 +1721,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -1793,7 +1798,7 @@
         },
         {
           "number": "6.17",
-          "deva": "अ।दन्तजातमरणं सम्भवेद्यदि सत्तमाः\nएकरात्रं सपिण्डानां यदि चात्यन्तनिगु णः"
+          "deva": "अदन्तजातमरणं सम्भवेद्यदि सत्तमाः\nएकरात्रं सपिण्डानां यदि चात्यन्तनिगु णः"
         },
         {
           "number": "6.18",
@@ -1975,7 +1980,8 @@
           "number": "6.colophon",
           "deva": "इत्योशनसस्मरतो षष्टोऽध्यायः"
         }
-      ]
+      ],
+      "topic": "Ritual Impurity (Āśauca)"
     },
     {
       "number": 7,
@@ -1986,7 +1992,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -2093,7 +2099,8 @@
           "number": "7.colophon",
           "deva": "इत्यौशनस्मरतो सपमोऽध्यायः"
         }
-      ]
+      ],
+      "topic": "Funeral Rites for Householders"
     },
     {
       "number": 8,
@@ -2104,7 +2111,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -2169,7 +2176,7 @@
         },
         {
           "number": "8.14",
-          "deva": "जखाद्रवास।ः प्रयतो ध्यात्वा नारायणं हरिम्‌\nन्रह्यहत्यात्रतं चाथ चरेत्तत्पापशान्तये"
+          "deva": "जखाद्रवासः प्रयतो ध्यात्वा नारायणं हरिम्‌\nन्रह्यहत्यात्रतं चाथ चरेत्तत्पापशान्तये"
         },
         {
           "number": "8.15",
@@ -2209,7 +2216,7 @@
         },
         {
           "number": "8.24",
-          "deva": "स्वयं वा शिश्नव्ृषणे उत्कत्यादथवाञ्जट\nअ।तिष्टेदक्षिणामाशा मा निपातमजिद्यतः"
+          "deva": "स्वयं वा शिश्नव्ृषणे उत्कत्यादथवाञ्जट\nअतिष्टेदक्षिणामाशा मा निपातमजिद्यतः"
         },
         {
           "number": "8.25",
@@ -2255,7 +2262,8 @@
           "number": "8.colophon",
           "deva": "इत्यौशनसस्मृलौ अष्टमोऽध्यायः"
         }
-      ]
+      ],
+      "topic": "Expiation for Great Sins"
     },
     {
       "number": 9,
@@ -2266,7 +2274,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
         "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
       },
       "verses": [
         {
@@ -2455,7 +2463,7 @@
         },
         {
           "number": "9.45",
-          "deva": "क्षत्रिय स्तप्रकृच्छं. स्याद्‌ वेश्य श्चैव त्रिकृच्छकम्‌\nसुराभाण्डोदकं वापि पर्वा चान्द्रायणं चरेत्‌"
+          "deva": "क्षत्रिय स्तप्रकृच्छं स्याद्‌ वेश्य श्चैव त्रिकृच्छकम्‌\nसुराभाण्डोदकं वापि पर्वा चान्द्रायणं चरेत्‌"
         },
         {
           "number": "9.46",
@@ -2691,7 +2699,7 @@
         },
         {
           "number": "9.prose-01",
-          "deva": "तस्यान्ते वषभेकेन सहसखं गोदानमाचरेत्‌\nसप हत्वा माषमात्रं दद्यात्‌ सुवर्णरजतताम्रत्रपुखीसकास्या-\nसनामद्धिरेव मृरलनायुक्ताभिस्तेजसाश्वोच्छिष्टानां भस्मना त्रिः। प्रक्षा-\nलनं कनकरजतमणिशद्धशुक्तयुपलानां वज्रविदलरज्जुचम्मणाश्ाद्धिः\nशोचमिति"
+          "deva": "तस्यान्ते वषभेकेन सहसखं गोदानमाचरेत्‌\nसप हत्वा माषमात्रं दद्यात्‌ सुवर्णरजतताम्रत्रपुखीसकास्या-\nसनामद्धिरेव मृरलनायुक्ताभिस्तेजसाश्वोच्छिष्टानां भस्मना त्रिः प्रक्षा-\nलनं कनकरजतमणिशद्धशुक्तयुपलानां वज्रविदलरज्जुचम्मणाश्ाद्धिः\nशोचमिति"
         },
         {
           "number": "9.104",
@@ -2733,7 +2741,8 @@
           "number": "9.colophon2",
           "deva": "समाप्राचेयं ओशनसस्म्रतिः"
         }
-      ]
+      ],
+      "topic": "Expiation for Sexual Misconduct"
     }
   ]
 }

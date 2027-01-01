@@ -5,7 +5,7 @@
     "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
     "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
     "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
-    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, and corrupted trailing numeral symbols £/§), standalone dash/bullet artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. The tokenizer punctuation set (.,;:।॥) is omitted from the stored Devanāgarī; line-break hyphens and apostrophes within tokens are retained. All other OCR spellings, ZWNJ characters, accents, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
   },
   "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanagari spelling is silently normalised or repaired. OCR-corrupt or uncertain readings are marked in the gloss and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and frequently retain explicit bracketed uncertainty markers. Printed verse numerals are metadata only and are not included among the Sanskrit tokens.",
   "verses": [
@@ -245,7 +245,7 @@
         },
         {
           "deva": "परीवादो",
-          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+          "gloss": "blame / censure"
         },
         {
           "deva": "निन्दा",
@@ -4797,7 +4797,7 @@
         },
         {
           "deva": "काय्यं",
-          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+          "gloss": "should be done / given (uncertain OCR; perhaps कार्यम्)"
         },
         {
           "deva": "काम्यं",
@@ -5487,7 +5487,7 @@
         },
         {
           "deva": "भयात्‌",
-          "gloss": "from fear"
+          "gloss": "fear"
         },
         {
           "deva": "सन्ध्याराश्यो",
@@ -6260,8 +6260,8 @@
     },
     {
       "unit": "3.6",
-      "reading": "परीवादो प्रवत्तेते कर्णो परितोऽन्यतः",
-      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: परीवादो, प्रवत्तेते, कर्णो, परितोऽन्यतः."
+      "reading": "प्रवत्तेते कर्णो परितोऽन्यतः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्रवत्तेते, कर्णो, परितोऽन्यतः."
     },
     {
       "unit": "3.7",

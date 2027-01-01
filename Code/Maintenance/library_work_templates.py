@@ -4311,7 +4311,7 @@ def _smriti_chapter_records(work_id: str) -> list[tuple[int, dict, dict]]:
     return records
 
 
-def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int | None, following: int | None) -> str:
+def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int | None, following: int | None, *, single_chapter: bool = False) -> str:
     work_id = work["id"]
     number = int(chapter["number"])
     source_verses = {str(item["number"]): item for item in chapter.get("verses") or []}
@@ -4332,27 +4332,34 @@ def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int 
                 list(record.get("words") or []),
             )
         )
-    canonical = "https://hinduismlibrary.github.io" + _url(work_id, f"english-translation/chapter-{number}")
+    canonical_path = "english-translation" if single_chapter else f"english-translation/chapter-{number}"
+    canonical = "https://hinduismlibrary.github.io" + _url(work_id, canonical_path)
     title = escape(work["title"])
     deva_title = escape(work["sanskritTitleDeva"])
+    browser_title = f"{title} — English translation" if single_chapter else f"{title} — Chapter {number}"
+    page_h1 = f"{title} — English translation" if single_chapter else f"{deva_title} — Chapter {number}"
     heading = escape(str(chapter.get("heading_deva") or f"Chapter {number}"))
-    subtitle = escape(str(chapter.get("subtitle") or f"Chapter {number}"))
-    nav_links = [f'<a href="{escape(_url(work_id, "english-translation"), quote=True)}">{title} contents</a>']
-    if previous is not None:
-        nav_links.append(
-            f'<a href="{escape(_url(work_id, f"english-translation/chapter-{previous}"), quote=True)}">← Chapter {previous}</a>'
-        )
-    if following is not None:
-        nav_links.append(
-            f'<a href="{escape(_url(work_id, f"english-translation/chapter-{following}"), quote=True)}">Chapter {following} →</a>'
-        )
+    topic = str(chapter.get("topic") or "").strip()
+    subtitle = escape(topic or str(chapter.get("subtitle") or f"Chapter {number}"))
+    if single_chapter:
+        nav_links = [f'<a href="{escape(_url(work_id), quote=True)}">{title}</a>']
+    else:
+        nav_links = [f'<a href="{escape(_url(work_id, "english-translation"), quote=True)}">{title} contents</a>']
+        if previous is not None:
+            nav_links.append(
+                f'<a href="{escape(_url(work_id, f"english-translation/chapter-{previous}"), quote=True)}">← Chapter {previous}</a>'
+            )
+        if following is not None:
+            nav_links.append(
+                f'<a href="{escape(_url(work_id, f"english-translation/chapter-{following}"), quote=True)}">Chapter {following} →</a>'
+            )
     return f'''<!doctype html>
 <html lang="en" class="home-library-shell">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>{title} — Chapter {number} | Viveka Dṛṣṭi</title>
+  <title>{browser_title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
@@ -4361,7 +4368,7 @@ def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int 
   <main class="site-main"><article class="hp-home library-brahma-reader">
     <header class="hp-home-header">
       <p class="library-back">{" · ".join(nav_links)}</p>
-      <h1 class="hp-home-title">{deva_title} — Chapter {number}</h1>
+      <h1 class="hp-home-title">{page_h1}</h1>
       <p class="library-brahma-chapter-title" lang="sa-Deva">{heading}</p>
       <p class="library-brahma-chapter-subtitle" lang="en">{subtitle}</p>
     </header>
@@ -4380,10 +4387,15 @@ def _smriti_reader_index_page(work: dict, records: list[tuple[int, dict, dict]])
     work_id = work["id"]
     canonical = "https://hinduismlibrary.github.io" + _url(work_id, "english-translation")
     title = escape(work["title"])
+    def chapter_label(number: int, chapter: dict) -> str:
+        topic = str(chapter.get("topic") or "").strip()
+        if topic:
+            return f"Chapter {number} — {escape(topic)}"
+        return f"Chapter {number}"
+
     links = "".join(
         f'<li id="{escape(work_id)}-contents-chapter-{number}"><a class="library-unit-link" href="{escape(_url(work_id, f"english-translation/chapter-{number}"), quote=True)}">'
-        f'Chapter {number}'
-        + (f' — {escape(str(chapter.get("heading_deva")))}' if chapter.get("heading_deva") else "")
+        f'{chapter_label(number, chapter)}'
         + "</a></li>"
         for number, chapter, _ in records
     )
@@ -7585,18 +7597,25 @@ def _work_page(site: Path, work: dict) -> str:
     if reading_records:
         translation_dir = site / "pages" / "library-work" / work_id / english_id
         translation_dir.mkdir(parents=True, exist_ok=True)
-        (translation_dir / "index.html").write_text(
-            _smriti_reader_index_page(work, reading_records), encoding="utf-8"
-        )
-        for index, (chapter_number, chapter, reading) in enumerate(reading_records):
-            previous = reading_records[index - 1][0] if index > 0 else None
-            following = reading_records[index + 1][0] if index + 1 < len(reading_records) else None
-            chapter_dir = translation_dir / f"chapter-{chapter_number}"
-            chapter_dir.mkdir(parents=True, exist_ok=True)
-            (chapter_dir / "index.html").write_text(
-                _smriti_reader_page(work, chapter, reading, previous, following),
+        if len(reading_records) == 1:
+            chapter_number, chapter, reading = reading_records[0]
+            (translation_dir / "index.html").write_text(
+                _smriti_reader_page(work, chapter, reading, None, None, single_chapter=True),
                 encoding="utf-8",
             )
+        else:
+            (translation_dir / "index.html").write_text(
+                _smriti_reader_index_page(work, reading_records), encoding="utf-8"
+            )
+            for index, (chapter_number, chapter, reading) in enumerate(reading_records):
+                previous = reading_records[index - 1][0] if index > 0 else None
+                following = reading_records[index + 1][0] if index + 1 < len(reading_records) else None
+                chapter_dir = translation_dir / f"chapter-{chapter_number}"
+                chapter_dir.mkdir(parents=True, exist_ok=True)
+                (chapter_dir / "index.html").write_text(
+                    _smriti_reader_page(work, chapter, reading, previous, following),
+                    encoding="utf-8",
+                )
 
     contents = [link(escape(title + " — " + options[0]["label"]), _url(work_id, english_id))]
     sanskrit_options = [option for option in options if option["kind"] in {"sanskrit", "sanskrit-bhashya"}]

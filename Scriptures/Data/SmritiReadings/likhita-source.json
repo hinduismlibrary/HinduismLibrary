@@ -14,7 +14,7 @@
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/likhita-ocr.txt",
         "sha256": "d73511eadcf567b083c9e5388ab43a00ce6b1745f6b1084c9cba23f4497288ee",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Obvious running page headers, standalone page numbers, signature/page artifacts (including the stray ६२ and ०), printed verse numerals/dandas, scan-markup debris (including #, ›, ---4::4:--, |, backtick, stray leading hyphens, +, £^, and a stray ')' or ')' fragment), and the isolated debris line भ अ are omitted. Parentheses/brackets around OCR insertions are stripped in place while the enclosed Devanāgarī tokens are retained; the plus sign in one marginal heading was treated as a separator. Internal danda characters were removed in place (e.g. कुय।त्कुरापाणिः became कुयत्कुरापाणिः), and all other OCR spellings, apostrophes, quotes, equals signs, ZWNJs, and whitespace token boundaries are preserved without silent repair. The OCR has no chapter headings, so the work is presented as one chapter. Printed verse numbers are frequently missing or corrupt; numbered verses are labeled sequentially 1.1–1.96, while opening, title, section headings, and colophon use non-numeric labels. All anomalies and corrupt readings are recorded in the reading glosses and uncertainties. English translations and per-token glosses are provisional close renderings of this OCR witness; corruptions and ambiguities are marked heavily."
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Obvious running page headers, standalone page numbers, signature/page artifacts (including the stray ६२ and ०), printed verse numerals/dandas, scan-markup debris (including #, ›, ---4::4:--, |, backtick, stray leading hyphens, +, £^, and stray ')' fragments), and the isolated debris line भ अ are omitted. Parentheses/brackets around OCR insertions are stripped in place while the enclosed Devanāgarī tokens are retained; the plus sign in one marginal heading was treated as a separator. Internal danda characters were removed in place (e.g. कुय।त्कुरापाणिः became कुयत्कुरापाणिः), and all other OCR spellings, apostrophes, quotes, equals signs, ZWNJs, and whitespace token boundaries are preserved without silent repair. The OCR has no chapter headings, so the work is presented as one chapter. Printed verse numbers are frequently missing or corrupt; numbered verses are labeled sequentially 1.1–1.96, while opening, title, section headings, and colophon use non-numeric labels. All anomalies and corrupt readings are recorded in the reading glosses and uncertainties. English translations and per-token glosses are provisional close renderings of this OCR witness; corruptions and ambiguities are marked heavily."
       },
       "verses": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "number": "1.heading-kubjavamana",
-          "deva": "कुठ्जवामनादिषुपरिषेदनं गोवधसमं चण्डारघटोदकपानव"
+          "deva": "कुठ्जवामनादिषुपरिषेदनं गोवधसमंचण्डारघटोदकपानव"
         },
         {
           "number": "1.83",
