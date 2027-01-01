@@ -1,0 +1,1529 @@
+{
+  "title": "Vṛddha Hārīta Smṛti, chapter 1",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 2 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (vriddha-harita-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains eight chapters (1–8) and ends with the work and volume colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/vriddha-harita-smriti-ocr.txt",
+    "sha256": "f4d414b90d92cb401a4ec24231cf728c29984253b5d0b0d7709879d572d05ef3",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 2). Running page headers, repeated margin titles, standalone page numbers, stray OCR glyphs/markup (including |, ¦, !, ?, *, #, ©, ¢, quotes and brackets/parentheses), and trailing printed verse numerals are omitted; parenthetical OCR alternatives are retained as tokens with the parentheses removed. All other OCR spellings, accents, zero-width marks, apostrophes, embedded hyphens, internal digits, fused forms, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, missing, duplicated, or run together; numbered units are labeled sequentially N.1–N.m within each chapter and marker/line anomalies are recorded in the reading uncertainties. Translations and per-token glosses are provisional renderings of this OCR witness, not an emended edition; OCR uncertainties are marked heavily."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness’s printed token boundaries and order; no Devanāgarī spelling is silently normalized or repaired. Running page headers, standalone page numbers, repeated margin titles, and OCR markup artifacts were omitted, while all OCR spellings (including corruptions, fused words, internal digits, apostrophes, hyphens, and zero-width non-joiners) are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and frequently include bracketed uncertain senses or acknowledge unrecoverable corruption.",
+  "verses": [
+    {
+      "number": "1.title",
+      "translation": "Vṛddha Hārīta Smṛti [title; OCR spelling uncertain].",
+      "words": [
+        {
+          "deva": "वृद्धहारीतस्मतिः",
+          "gloss": "Vṛddha Hārīta Smṛti (title) [OCR uncertain: स्मतिः for स्मृतिः]"
+        }
+      ]
+    },
+    {
+      "number": "1.invocation",
+      "translation": "Obeisance to Śrī Gaṇeśa [OCR corrupt: likely श्रीगणेशाय नमः].",
+      "words": [
+        {
+          "deva": "श्रीगगेशायनमः",
+          "gloss": "Obeisance to Śrī Gaṇeśa [OCR corrupt: श्रीगगेशायनमः, likely श्रीगणेशाय नमः]"
+        }
+      ]
+    },
+    {
+      "number": "1.heading",
+      "translation": "The first chapter.",
+      "words": [
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "the first chapter"
+        }
+      ]
+    },
+    {
+      "number": "1.topic",
+      "translation": "Now, the description of the establishment of the five sacraments [OCR uncertain].",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पच्सस्कारप्रतिपादनव्णनम्‌",
+          "gloss": "description of the establishment of the five sacraments [OCR corrupt: पच्सस्कार...व्णनम् for पञ्चसंस्कार...वर्णनम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.1",
+      "translation": "Ambarīṣa, however, having gone to Hārīta's hermitage [unclear OCR: सपः], bowed to him, the great-souled one [OCR corrupt: बाखाकतदशप्रमप्‌].",
+      "words": [
+        {
+          "deva": "अम्बरीषस्तु",
+          "gloss": "Ambarīṣa, however"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "गत्वा",
+          "gloss": "having gone"
+        },
+        {
+          "deva": "हारीतस्याश्रमं",
+          "gloss": "to Hārīta's hermitage"
+        },
+        {
+          "deva": "सपः",
+          "gloss": "[OCR corrupt: सपः; meaning uncertain]"
+        },
+        {
+          "deva": "ववन्दे",
+          "gloss": "bowed to"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "मरातमानं",
+          "gloss": "the great-souled one [OCR corrupt: मरातमानं for महात्मानम्]"
+        },
+        {
+          "deva": "बाखाकतदशप्रमप्‌",
+          "gloss": "[OCR corrupt: बाखाकतदशप्रमप्‌; meaning uncertain]"
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "translation": "Having been questioned by him about his welfare and honoured [OCR corrupt], he sat upon the highest seat; then the descendant of Bhṛgu [Hārīta] spoke [OCR corrupt: विग्रमुबाच].",
+      "words": [
+        {
+          "deva": "संप्ष्टः",
+          "gloss": "questioned [OCR corrupt: संप्ष्टः, perhaps संपृष्टः]"
+        },
+        {
+          "deva": "कुशरस्तेन",
+          "gloss": "by him about welfare [OCR corrupt: कुशरस्तेन, perhaps कुशलं तेन]"
+        },
+        {
+          "deva": "पूजिवः",
+          "gloss": "honoured [OCR corrupt: पूजिवः, perhaps पूजितः]"
+        },
+        {
+          "deva": "परमासने",
+          "gloss": "on the highest seat"
+        },
+        {
+          "deva": "उपविष्ट",
+          "gloss": "seated"
+        },
+        {
+          "deva": "स्ततो",
+          "gloss": "then [fused स् + ततः; OCR uncertain]"
+        },
+        {
+          "deva": "विग्रमुबाच",
+          "gloss": "spoke [OCR corrupt: विग्रमुबाच; perhaps ? उवाच]"
+        },
+        {
+          "deva": "भृपनन्दनः",
+          "gloss": "descendant of Bhṛgu [OCR corrupt: भृपनन्दनः for भृगुनन्दनः]"
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "translation": "O blessed one, knower of truth and best among the learned [OCR uncertain: स्वेधम्मश्च], I ask you, O greatly blessed one, about the supreme imperishable dharma [OCR corrupt].",
+      "words": [
+        {
+          "deva": "भगवन्‌",
+          "gloss": "O blessed one"
+        },
+        {
+          "deva": "स्वेधम्मश्च",
+          "gloss": "and one's own dharma [OCR corrupt: स्वेधम्मश्च, perhaps स्वधर्मं च]"
+        },
+        {
+          "deva": "तत्ववेद",
+          "gloss": "knower of truth [OCR uncertain: तत्ववेद]"
+        },
+        {
+          "deva": "विदाम्बर",
+          "gloss": "best among the learned [OCR corrupt: विदाम्बर, perhaps विदां वर]"
+        },
+        {
+          "deva": "शृच्छामि",
+          "gloss": "I ask [OCR corrupt: शृच्छामि for पृच्छामि]"
+        },
+        {
+          "deva": "त्वां",
+          "gloss": "you"
+        },
+        {
+          "deva": "महामाग",
+          "gloss": "O greatly blessed one [OCR corrupt: महामाग for महाभाग]"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "धर्ममव्ययम्‌",
+          "gloss": "imperishable dharma [fused धर्मम् + अव्ययम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.4",
+      "translation": "Tell [me], O tiger among sages, [the duties] of the varṇas and āśramas, the occasional rites [OCR corrupt: भियनमित्तिकक्रिया कतठयरा], of women and of the king [OCR uncertain].",
+      "words": [
+        {
+          "deva": "ब्रूहि",
+          "gloss": "tell"
+        },
+        {
+          "deva": "वर्णाश्रमाणन्तु",
+          "gloss": "of the varṇas and āśramas, however [OCR fused वर्णाश्रमाणाम् + तु?]"
+        },
+        {
+          "deva": "भियनमित्तिकक्रिया",
+          "gloss": "occasional rites [OCR corrupt: भियनमित्तिकक्रिया, perhaps नैमित्तिकक्रियाः]"
+        },
+        {
+          "deva": "कतठयरा",
+          "gloss": "[OCR corrupt: कतठयरा; meaning uncertain]"
+        },
+        {
+          "deva": "मुनिशादूट्‌",
+          "gloss": "O tiger among sages [OCR corrupt: मुनिशादूट्‌ for मुनिशार्दूल]"
+        },
+        {
+          "deva": "र",
+          "gloss": "[isolated OCR fragment र; uncertain]"
+        },
+        {
+          "deva": "नारीणाश्च",
+          "gloss": "and of women [OCR spelling नारीणाश्च for नारीणां च]"
+        },
+        {
+          "deva": "नृपस्य",
+          "gloss": "of the king"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.5",
+      "translation": "You ought to tell [me], O Brahman, O you of good vows [OCR: सुत्रत for सुव्रत], the nature of the individual self and the Supreme, and the means of attaining the path of liberation [OCR uncertain].",
+      "words": [
+        {
+          "deva": "स्वरूप",
+          "gloss": "nature [OCR form; perhaps स्वरूपम्]"
+        },
+        {
+          "deva": "जीवपरयोः",
+          "gloss": "of the individual self and the Supreme"
+        },
+        {
+          "deva": "कथं",
+          "gloss": "how? / what? [OCR uncertain; perhaps कथम्]"
+        },
+        {
+          "deva": "मोक्षपथस्य",
+          "gloss": "of the path of liberation"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तसप्राप्ते",
+          "gloss": "for attaining that [OCR corrupt: तसप्राप्ते, perhaps तत्प्राप्ते]"
+        },
+        {
+          "deva": "साधनं",
+          "gloss": "the means"
+        },
+        {
+          "deva": "ब्रह्मन्‌",
+          "gloss": "O Brahman"
+        },
+        {
+          "deva": "वक्तुमर्हसि",
+          "gloss": "you ought to tell"
+        },
+        {
+          "deva": "सुत्रत",
+          "gloss": "O you of good vows [OCR corrupt: सुत्रत for सुव्रत]"
+        }
+      ]
+    },
+    {
+      "number": "1.6",
+      "translation": "Thus addressed by that king-sage, the brahmin-sage then spoke with great joy, having bowed to Janārdana [OCR corrupt: नमर्कय जनादंनम].",
+      "words": [
+        {
+          "deva": "एवमुक्तस्तु",
+          "gloss": "thus addressed, however [fused एवम् + उक्तः + तु]"
+        },
+        {
+          "deva": "विप्रषिस्तेन",
+          "gloss": "by that brahmin-sage [fused विप्रर्षिः + तेन; OCR corrupt]"
+        },
+        {
+          "deva": "राजर्षिणा",
+          "gloss": "by the king-sage"
+        },
+        {
+          "deva": "तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "उवाच",
+          "gloss": "spoke"
+        },
+        {
+          "deva": "परमप्रीदया",
+          "gloss": "with great joy [OCR corrupt: परमप्रीदया for परमप्रीत्या]"
+        },
+        {
+          "deva": "नमर्कय",
+          "gloss": "having bowed [OCR corrupt: नमर्कय, perhaps नमस्कृत्य]"
+        },
+        {
+          "deva": "जनादंनम",
+          "gloss": "to Janārdana [OCR corrupt: जनादंनम for जनार्दनम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.uvaca-harita-1",
+      "translation": "Hārīta spoke [OCR spelling uncertain].",
+      "words": [
+        {
+          "deva": "हारीन",
+          "gloss": "Hārīta [OCR corrupt: हारीन for हारीतः]"
+        },
+        {
+          "deva": "उवाच",
+          "gloss": "spoke"
+        }
+      ]
+    },
+    {
+      "number": "1.7",
+      "translation": "Listen, O king; I shall declare all that is beneficial [OCR corrupt: वेदोष], what was formerly said by Brahmā when I questioned him, O lord of the earth.",
+      "words": [
+        {
+          "deva": "श्रणु",
+          "gloss": "listen [OCR of शृणु]"
+        },
+        {
+          "deva": "राजन्‌",
+          "gloss": "O king"
+        },
+        {
+          "deva": "प्रवक्ष्यामि",
+          "gloss": "I shall declare"
+        },
+        {
+          "deva": "सबं",
+          "gloss": "all [OCR corrupt: सबं for सर्वम्]"
+        },
+        {
+          "deva": "वेदोष",
+          "gloss": "[OCR corrupt: वेदोष; perhaps वेदेषु or वेद-; sense uncertain]"
+        },
+        {
+          "deva": "हितम्‌",
+          "gloss": "beneficial"
+        },
+        {
+          "deva": "यदुक्तं",
+          "gloss": "what was said"
+        },
+        {
+          "deva": "ब्रह्मणा",
+          "gloss": "by Brahmā"
+        },
+        {
+          "deva": "पूव",
+          "gloss": "formerly [OCR of पूर्वम्]"
+        },
+        {
+          "deva": "पृच्छतो",
+          "gloss": "when questioning [OCR uncertain]"
+        },
+        {
+          "deva": "मम",
+          "gloss": "of me"
+        },
+        {
+          "deva": "भूपते",
+          "gloss": "O lord of the earth"
+        }
+      ]
+    },
+    {
+      "number": "1.8",
+      "translation": "I shall declare that here [OCR corrupt]: the supreme dharma—listen with a single mind—[he who is] the beginningless Supreme Person of all the gods [OCR uncertain].",
+      "words": [
+        {
+          "deva": "तदूत्रबीमि",
+          "gloss": "I shall declare that here [OCR corrupt: तदूत्रबीमि, perhaps तदत्र वक्ष्यामि]"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "धरम",
+          "gloss": "dharma [OCR of धर्मम्]"
+        },
+        {
+          "deva": "श्रणुष्वेकाममानसः",
+          "gloss": "listen with a single mind [OCR corrupt; perhaps शृणुष्वैकमनाः]"
+        },
+        {
+          "deva": "स्वंषामेव",
+          "gloss": "of all indeed [OCR corrupt: स्वंषामेव, perhaps सर्वेषामेव]"
+        },
+        {
+          "deva": "देवाना",
+          "gloss": "of the gods [OCR of देवानाम्]"
+        },
+        {
+          "deva": "मनादिः",
+          "gloss": "beginningless [fused म् + अनादिः; OCR uncertain]"
+        },
+        {
+          "deva": "पुश्षोत्तमः",
+          "gloss": "the Supreme Person [OCR corrupt: पुश्षोत्तमः for पुरुषोत्तमः]"
+        }
+      ]
+    },
+    {
+      "number": "1.9",
+      "translation": "He indeed is the Lord [OCR corrupt: दशरस्तु], the imperishable pervader of the world; Nārāyaṇa, Vāsudeva, Viṣṇu, Brahman, the Self, Hari [OCR uncertain].",
+      "words": [
+        {
+          "deva": "दशरस्तु",
+          "gloss": "the Lord indeed [OCR corrupt: दशरस्तु, perhaps ईश्वरस्तु]"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "एवान्ये",
+          "gloss": "alone / another [OCR uncertain: एवान्ये]"
+        },
+        {
+          "deva": "जगतो",
+          "gloss": "of the world"
+        },
+        {
+          "deva": "विभुरव्ययः",
+          "gloss": "the pervader, imperishable [fused विभुः + अव्ययः]"
+        },
+        {
+          "deva": "नारायणो",
+          "gloss": "Nārāyaṇa"
+        },
+        {
+          "deva": "वासुदेवो",
+          "gloss": "Vāsudeva"
+        },
+        {
+          "deva": "विष्णुब्रह्मात्मनो",
+          "gloss": "Viṣṇu, Brahman, the Self [OCR fused/uncertain]"
+        },
+        {
+          "deva": "हरिः",
+          "gloss": "Hari"
+        }
+      ]
+    },
+    {
+      "number": "1.10",
+      "translation": "He alone is the creator, Dhātṛ, Vidhātṛ, and the Supreme Lord; Hiraṇyagarbha [OCR corrupt], ... [unclear OCR: सिता गुणकः], without qualities and imperishable [OCR corrupt].",
+      "words": [
+        {
+          "deva": "खष्टा",
+          "gloss": "creator [OCR corrupt: खष्टा for स्रष्टा]"
+        },
+        {
+          "deva": "धाता",
+          "gloss": "Dhātṛ"
+        },
+        {
+          "deva": "विधाता",
+          "gloss": "Vidhātṛ"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone"
+        },
+        {
+          "deva": "परमेश्वरः",
+          "gloss": "the Supreme Lord"
+        },
+        {
+          "deva": "दिरण्यगभेः",
+          "gloss": "Hiraṇyagarbha [OCR corrupt: दिरण्यगभेः for हिरण्यगर्भः]"
+        },
+        {
+          "deva": "सिता",
+          "gloss": "[OCR uncertain: सिता; sense unclear]"
+        },
+        {
+          "deva": "गुणकः",
+          "gloss": "possessing qualities? [OCR uncertain: गुणकः]"
+        },
+        {
+          "deva": "निर्गुणोऽन्ययः",
+          "gloss": "without qualities, imperishable [OCR corrupt: अन्ययः for अव्ययः]"
+        }
+      ]
+    },
+    {
+      "number": "1.11",
+      "translation": "The Supreme Self, the supreme Brahman, the supreme light, higher than the highest; Indra, Prajāpati, the Sun, Śiva, Vidhi [OCR uncertain], the eternal one.",
+      "words": [
+        {
+          "deva": "परमात्मा",
+          "gloss": "the Supreme Self"
+        },
+        {
+          "deva": "प्रं",
+          "gloss": "supreme [OCR corrupt: प्रं for परं]"
+        },
+        {
+          "deva": "ब्रह्म",
+          "gloss": "Brahman"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "ज्योतिः",
+          "gloss": "light"
+        },
+        {
+          "deva": "परात्परः",
+          "gloss": "higher than the highest"
+        },
+        {
+          "deva": "इन्द्रः",
+          "gloss": "Indra"
+        },
+        {
+          "deva": "परजापतिः",
+          "gloss": "Prajāpati [OCR corrupt: परजापतिः]"
+        },
+        {
+          "deva": "सूयः",
+          "gloss": "the Sun [OCR corrupt: सूयः for सूर्यः]"
+        },
+        {
+          "deva": "शिवो",
+          "gloss": "Śiva"
+        },
+        {
+          "deva": "वद्धिः",
+          "gloss": "Vidhi? [OCR corrupt: वद्धिः, perhaps विधिः]"
+        },
+        {
+          "deva": "सनातनः",
+          "gloss": "the eternal one"
+        }
+      ]
+    },
+    {
+      "number": "1.12",
+      "translation": "… [heavily corrupt OCR: स््बात्मकः स्युह्‌ स्श्दू], creator of beings, Yamī and the Blessed Lord Viṣṇu [OCR corrupt: ष्णो], Sukunda [OCR uncertain] and Ananta indeed.",
+      "words": [
+        {
+          "deva": "स््बात्मकः",
+          "gloss": "[OCR corrupt: स््बात्मकः; perhaps सर्वात्मकः? sense uncertain]"
+        },
+        {
+          "deva": "स्युह्‌",
+          "gloss": "[OCR corrupt: स्युह्‌; sense uncertain]"
+        },
+        {
+          "deva": "स्श्दू",
+          "gloss": "[OCR corrupt: स्श्दू; sense uncertain]"
+        },
+        {
+          "deva": "भूतभावनः",
+          "gloss": "creator of beings"
+        },
+        {
+          "deva": "यमी",
+          "gloss": "Yamī [OCR uncertain; perhaps यमः]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भगवान्‌",
+          "gloss": "the Blessed Lord"
+        },
+        {
+          "deva": "ष्णो",
+          "gloss": "Viṣṇu [OCR corrupt: ष्णो, perhaps विष्णुः]"
+        },
+        {
+          "deva": "सुकुन्दोऽनन्त",
+          "gloss": "Sukunda and Ananta [OCR uncertain: सुकुन्दो]"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.13",
+      "translation": "He is Yajña, the lord of sacrifice and sacrificer, devoted to Brahman, the lord of Brahman; he alone is the lotus-eyed one, the Lord of Śrī, the protector and great ruler [OCR uncertain].",
+      "words": [
+        {
+          "deva": "यज्ञो",
+          "gloss": "Yajña"
+        },
+        {
+          "deva": "यज्ञपतियज्वा",
+          "gloss": "lord of sacrifice and sacrificer [fused; OCR uncertain]"
+        },
+        {
+          "deva": "ब्रह्मण्यो",
+          "gloss": "devoted to Brahman/brāhmaṇas"
+        },
+        {
+          "deva": "ब्रह्मणः",
+          "gloss": "of Brahman"
+        },
+        {
+          "deva": "पतिः",
+          "gloss": "lord"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone"
+        },
+        {
+          "deva": "पुण्डरीकाक्षः",
+          "gloss": "the lotus-eyed one"
+        },
+        {
+          "deva": "श्रीशो",
+          "gloss": "Lord of Śrī (Lakṣmī)"
+        },
+        {
+          "deva": "नाथो",
+          "gloss": "protector/lord"
+        },
+        {
+          "deva": "ऽधिपो",
+          "gloss": "ruler [OCR form with elided अ]"
+        },
+        {
+          "deva": "महान्‌",
+          "gloss": "great"
+        }
+      ]
+    },
+    {
+      "number": "1.14",
+      "translation": "… [OCR corrupt: सदसरमूद्धां] the self of the universe, having a thousand hands and feet [OCR uncertain]; having gone to that supreme abode of Hari [OCR corrupt: इरेः], they do not return [OCR corrupt: विवतन्ते].",
+      "words": [
+        {
+          "deva": "सदसरमूद्धां",
+          "gloss": "[OCR corrupt: सदसरमूद्धां; sense uncertain]"
+        },
+        {
+          "deva": "विश्वात्मा",
+          "gloss": "the self of the universe"
+        },
+        {
+          "deva": "सहस्रकरषादवान्‌",
+          "gloss": "having a thousand hands and feet [OCR corrupt: सहस्रकरषादवान्‌; perhaps सहस्रपादवान्]"
+        },
+        {
+          "deva": "यद्रत्वा",
+          "gloss": "having gone to which [OCR corrupt: यद्रत्वा, perhaps यद् गत्वा]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विवतन्ते",
+          "gloss": "they return [OCR corrupt: विवतन्ते, perhaps निवर्तन्ते]"
+        },
+        {
+          "deva": "तद्धाम",
+          "gloss": "that abode"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "इरेः",
+          "gloss": "of Hari [OCR corrupt: इरेः for हरेः]"
+        }
+      ]
+    },
+    {
+      "number": "1.15",
+      "translation": "This is to be accomplished by four auspicious means by the very great soul; by devotion to the fourth state [OCR corrupt], this is declared well accomplished [OCR uncertain].",
+      "words": [
+        {
+          "deva": "चतुर्भिः",
+          "gloss": "by four"
+        },
+        {
+          "deva": "शोभनोपायेः",
+          "gloss": "auspicious means [OCR form शोभनोपायेः for शोभनोपायैः]"
+        },
+        {
+          "deva": "साध्योऽयं",
+          "gloss": "this is to be accomplished [fused साध्यः + अयम्]"
+        },
+        {
+          "deva": "सुमहात्मनः",
+          "gloss": "of the very great soul"
+        },
+        {
+          "deva": "तुरीयपदयोभंक्तया",
+          "gloss": "by devotion to the fourth state [OCR corrupt: तुरीयपदयोभंक्तया; perhaps तुरीयपदभक्त्या]"
+        },
+        {
+          "deva": "सुसिद्धोऽय",
+          "gloss": "this is well accomplished [fused सुसिद्धः + अयम्; OCR form]"
+        },
+        {
+          "deva": "मुदाहतः",
+          "gloss": "declared [fused म् + उदाहृतः]"
+        }
+      ]
+    },
+    {
+      "number": "1.16",
+      "translation": "… [OCR corrupt: स्वीङुवन्ति] the learned always in their own true nature; for of all, indeed, service to Hari is always ... [unclear OCR: नेसर्मिकं].",
+      "words": [
+        {
+          "deva": "त",
+          "gloss": "him / that [OCR fragment; perhaps तम्]"
+        },
+        {
+          "deva": "स्वीङुवन्ति",
+          "gloss": "[OCR corrupt: स्वीङुवन्ति; sense uncertain]"
+        },
+        {
+          "deva": "विद्वांसः",
+          "gloss": "the learned"
+        },
+        {
+          "deva": "स्वस्वरूपतया",
+          "gloss": "in the nature of their own self"
+        },
+        {
+          "deva": "सद्‌ा",
+          "gloss": "always [OCR form सदा with ZWNJ]"
+        },
+        {
+          "deva": "नेसर्मिकं",
+          "gloss": "[OCR corrupt: नेसर्मिकं; perhaps नैर्मल्यम्?]"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "सवषां",
+          "gloss": "of all [OCR corrupt: सवषां for सर्वेषाम्]"
+        },
+        {
+          "deva": "दास्यमेव",
+          "gloss": "service alone"
+        },
+        {
+          "deva": "हरेः",
+          "gloss": "of Hari"
+        },
+        {
+          "deva": "सद्‌ा",
+          "gloss": "always [OCR form सदा with ZWNJ]"
+        }
+      ]
+    },
+    {
+      "number": "1.17",
+      "translation": "Lordship is of the other nature, as it were, of the individual self always; but by nature the self's form is lordship and service—thus is the condition [OCR corrupt].",
+      "words": [
+        {
+          "deva": "स्वाम्यं",
+          "gloss": "lordship"
+        },
+        {
+          "deva": "परस्रूपं",
+          "gloss": "the nature of the other [OCR corrupt: परस्रूपं for परस्वरूपम्]"
+        },
+        {
+          "deva": "स्यादस्य",
+          "gloss": "would be of him [fused स्यात् + अस्य]"
+        },
+        {
+          "deva": "जीवभ्य",
+          "gloss": "of the individual self [OCR corrupt: जीवभ्य, perhaps जीवस्य]"
+        },
+        {
+          "deva": "सव॑दा",
+          "gloss": "always [OCR corrupt: सव॑दा for सर्वदा]"
+        },
+        {
+          "deva": "प्रकृत्या",
+          "gloss": "by nature"
+        },
+        {
+          "deva": "त्वात्मनो",
+          "gloss": "but of the self [fused तु + आत्मनः]"
+        },
+        {
+          "deva": "रूपं",
+          "gloss": "form/nature"
+        },
+        {
+          "deva": "स्वाम्यं",
+          "gloss": "lordship"
+        },
+        {
+          "deva": "दास्यमिति",
+          "gloss": "service, thus [fused दास्यम् + इति]"
+        },
+        {
+          "deva": "खितिः",
+          "gloss": "state/condition [OCR corrupt: खितिः for स्थितिः]"
+        }
+      ]
+    },
+    {
+      "number": "1.18",
+      "translation": "Service alone is the supreme dharma, service alone is the supreme good; through service alone liberation would arise; otherwise hell would result [OCR uncertain].",
+      "words": [
+        {
+          "deva": "दास्यमेव",
+          "gloss": "service alone"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "धमं",
+          "gloss": "dharma [OCR corrupt: धमं for धर्मम्]"
+        },
+        {
+          "deva": "दास्यमेव",
+          "gloss": "service alone"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "हितम्‌",
+          "gloss": "good/welfare"
+        },
+        {
+          "deva": "द्‌ास्येनेव",
+          "gloss": "by service alone [OCR form द्‌ास्येनेव]"
+        },
+        {
+          "deva": "भवेन्मुक्तिरम्यथा",
+          "gloss": "liberation would arise; otherwise [OCR corrupt: ...रम्यथा for ...रन्यथा]"
+        },
+        {
+          "deva": "निरयं",
+          "gloss": "hell [OCR form निरयं for निरयम्]"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "would be"
+        }
+      ]
+    },
+    {
+      "number": "1.19",
+      "translation": "Service to Viṣṇu is the supreme [devotion?] ... [OCR corrupt: मक्तिपषां], but it would never be [so?]; for of those, O king, ... [OCR corrupt: संसं भिरयं ब्रह्मणा ...].",
+      "words": [
+        {
+          "deva": "विष्णोदास्यं",
+          "gloss": "service to Viṣṇu [fused विष्णोः दास्यम्?]"
+        },
+        {
+          "deva": "परा",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "मक्तिपषां",
+          "gloss": "[OCR corrupt: मक्तिपषां; perhaps भक्तिपराणाम्?]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "would be"
+        },
+        {
+          "deva": "कचित",
+          "gloss": "ever [OCR form कचित्]"
+        },
+        {
+          "deva": "तेषामेव",
+          "gloss": "of those indeed"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "संसं",
+          "gloss": "[OCR corrupt: संसं; perhaps संसार-? sense uncertain]"
+        },
+        {
+          "deva": "भिरयं",
+          "gloss": "[OCR corrupt: भिरयं; sense uncertain]"
+        },
+        {
+          "deva": "ब्रह्मणा",
+          "gloss": "by Brahman / of Brahman"
+        },
+        {
+          "deva": "नृप",
+          "gloss": "O king"
+        }
+      ]
+    },
+    {
+      "number": "1.20",
+      "translation": "Those lowest of men who are not servants of Nārāyaṇa will become caṇḍālas even while living; there is no doubt.",
+      "words": [
+        {
+          "deva": "नारायणस्य",
+          "gloss": "of Nārāyaṇa"
+        },
+        {
+          "deva": "दासा",
+          "gloss": "servants"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "are"
+        },
+        {
+          "deva": "नराधमाः",
+          "gloss": "the lowest of men"
+        },
+        {
+          "deva": "जीवन्त",
+          "gloss": "while living"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "चाण्डाला",
+          "gloss": "caṇḍālas"
+        },
+        {
+          "deva": "भविष्यन्ति",
+          "gloss": "they will become"
+        },
+        {
+          "deva": "न",
+          "gloss": "no"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        }
+      ]
+    },
+    {
+      "number": "1.21",
+      "translation": "Therefore, having taken recourse to supreme devotion to him, O best of kings, one should always ... [OCR corrupt: नित्यं नमिति सबं कर््यासीत्ये] Hari always.",
+      "words": [
+        {
+          "deva": "तस्मादास्य",
+          "gloss": "therefore of him / to him [fused तस्मात् + अस्य; OCR uncertain]"
+        },
+        {
+          "deva": "परां",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "मक्तिमालम्ब्य",
+          "gloss": "having resorted to devotion [OCR corrupt: मक्तिमालम्ब्य for भक्तिमालम्ब्य]"
+        },
+        {
+          "deva": "नृपसत्तम",
+          "gloss": "O best of kings"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "always"
+        },
+        {
+          "deva": "नमिति",
+          "gloss": "salutation / bows [OCR uncertain: नमिति]"
+        },
+        {
+          "deva": "सबं",
+          "gloss": "all [OCR corrupt: सबं for सर्वम्]"
+        },
+        {
+          "deva": "कर््यासीत्ये",
+          "gloss": "[OCR corrupt: कर््यासीत्ये; sense uncertain]"
+        },
+        {
+          "deva": "हरेः",
+          "gloss": "of Hari"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        }
+      ]
+    },
+    {
+      "number": "1.22",
+      "translation": "Having known his own nature, form, qualities, and glories, one should ... [OCR corrupt: समनरेयेद्] Viṣṇu throughout life, diligent [OCR uncertain].",
+      "words": [
+        {
+          "deva": "तस्य",
+          "gloss": "his"
+        },
+        {
+          "deva": "स्वरूपं",
+          "gloss": "own nature"
+        },
+        {
+          "deva": "रूपच्च",
+          "gloss": "and form [fused रूपम् + च]"
+        },
+        {
+          "deva": "गुणश्चापि",
+          "gloss": "and qualities too [OCR form गुणश्चापि for गुणाश्चापि]"
+        },
+        {
+          "deva": "विभूतयः",
+          "gloss": "glories/manifestations"
+        },
+        {
+          "deva": "ज्ञात्वा",
+          "gloss": "having known"
+        },
+        {
+          "deva": "समनरेयेद्विष्णँ",
+          "gloss": "one should ... Viṣṇu [OCR corrupt: समनरेयेद्; perhaps समनुस्मरेद् or समाराधयेद्; विष्णँ for विष्णुम्]"
+        },
+        {
+          "deva": "यावञ्जोव",
+          "gloss": "throughout life [OCR corrupt: यावञ्जोव for यावज्जीवम्]"
+        },
+        {
+          "deva": "मतन्द्रितः",
+          "gloss": "unwearied/diligent [fused म् + अतन्द्रितः]"
+        }
+      ]
+    },
+    {
+      "number": "1.23",
+      "translation": "One should meditate on him with the mind, glorify him with speech [OCR corrupt: सङ्कीतयेत्ममुम्‌], recite and offer oblation as a devotee ... [OCR corrupt: तद्रानेकविलक्षणः].",
+      "words": [
+        {
+          "deva": "तमेव",
+          "gloss": "him alone"
+        },
+        {
+          "deva": "मनसा",
+          "gloss": "with the mind"
+        },
+        {
+          "deva": "ध्यायेद्वाचा",
+          "gloss": "should meditate; with speech [fused ध्यायेत् + वाचा]"
+        },
+        {
+          "deva": "सङ्कीतयेत्ममुम्‌",
+          "gloss": "should glorify [OCR corrupt: सङ्कीतयेत्ममुम्‌; likely सङ्कीर्तयेत् + unclear fragment]"
+        },
+        {
+          "deva": "जपेश्च",
+          "gloss": "and should recite/mutter [OCR form जपेच्च]"
+        },
+        {
+          "deva": "जुहुयाद्धक्तो",
+          "gloss": "the devotee should offer oblation [fused जुहुयात् + भक्तः]"
+        },
+        {
+          "deva": "तद्रानेकविलक्षणः",
+          "gloss": "[OCR corrupt: तद्रानेकविलक्षणः; sense uncertain]"
+        }
+      ]
+    },
+    {
+      "number": "1.24",
+      "translation": "The wearing of the conch, discus, and upright mark (?), the Puṇḍra mark and so on, is the characteristic of service; and the naming of him is here declared Vaiṣṇava [OCR corrupt throughout].",
+      "words": [
+        {
+          "deva": "शङ्खचक्रोध्वं",
+          "gloss": "conch, discus, and upward [mark?] [OCR corrupt: शङ्खचक्रोध्वं; perhaps शङ्खचक्रोर्ध्वपुण्ड्र-]"
+        },
+        {
+          "deva": "पुण्डादिधारणं",
+          "gloss": "wearing of the puṇḍra and other marks [OCR corrupt: पुण्डादिधारणं for पुण्ड्रादिधारणम्]"
+        },
+        {
+          "deva": "दास्यलक्षणम्‌",
+          "gloss": "characteristic of service"
+        },
+        {
+          "deva": "तन्नामकरणन्चेव",
+          "gloss": "and indeed the naming/initiation [OCR corrupt: तन्नामकरणन्चेव for तन्नामकरणं चैव]"
+        },
+        {
+          "deva": "व्रेष्णवन्तदिहोच्यते",
+          "gloss": "that is here called Vaiṣṇava [OCR corrupt: व्रेष्णवन्तदिहोच्यते for वैष्णवं तदिहोच्यते]"
+        }
+      ]
+    },
+    {
+      "number": "1.25",
+      "translation": "Those brāhmaṇas who are non-Vaiṣṇavas, not servants of Hari, are the lowest of men; their dwelling is in hell even for hundreds of crores of kalpas [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अदेष्णवाश्च",
+          "gloss": "and the non-Vaiṣṇavas [OCR corrupt: अदेष्णवाश्च for अवैष्णवाश्च]"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "बिप्रा",
+          "gloss": "brāhmaṇas [OCR corrupt: बिप्रा for विप्राः]"
+        },
+        {
+          "deva": "हषदास्ते",
+          "gloss": "servants of Hari, they [OCR corrupt: हषदास्ते, perhaps हरिदासास्ते]"
+        },
+        {
+          "deva": "नराधमाः",
+          "gloss": "the lowest of men"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "नरके",
+          "gloss": "in hell"
+        },
+        {
+          "deva": "वासः",
+          "gloss": "dwelling"
+        },
+        {
+          "deva": "कर्पकोटिशतेरपि",
+          "gloss": "even for hundreds of crores of kalpas [OCR corrupt: कर्पकोटिशतेरपि for कल्पकोटिशतैरपि]"
+        }
+      ]
+    },
+    {
+      "number": "1.26",
+      "translation": "… [OCR corrupt: तदादि वषंसश्चारी], knowing the truth of the jewel of mantras [OCR uncertain], that Vaiṣṇava is worshipped by the world and goes to the supreme abode of Viṣṇu.",
+      "words": [
+        {
+          "deva": "तदादि",
+          "gloss": "beginning with that [OCR uncertain]"
+        },
+        {
+          "deva": "वषंसश्चारी",
+          "gloss": "[OCR corrupt: वषंसश्चारी; sense uncertain]"
+        },
+        {
+          "deva": "मन्त्ररल्नाथतत्ववित",
+          "gloss": "knower of the truth of the jewel of mantras [OCR corrupt: मन्त्ररल्नाथतत्ववित for मन्त्ररत्नार्थतत्त्ववित्?]"
+        },
+        {
+          "deva": "बेष्णवः",
+          "gloss": "a Vaiṣṇava [OCR corrupt: बेष्णवः for वैष्णवः]"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "जगत्पूज्यो",
+          "gloss": "worshippable by the world"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "विष्णोः",
+          "gloss": "of Viṣṇu"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "पदम्‌",
+          "gloss": "abode/state"
+        }
+      ]
+    },
+    {
+      "number": "1.27",
+      "translation": "Whatever brāhmaṇa does not bear the discus, even if learned in many Vedas, he is a caṇḍāla while living and after death would attain hell.",
+      "words": [
+        {
+          "deva": "अचक्रधारी",
+          "gloss": "one who does not bear the discus"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "a brāhmaṇa [OCR of विप्रः]"
+        },
+        {
+          "deva": "बहूवेदश्रतोऽपि",
+          "gloss": "even though versed in many Vedas [OCR corrupt: बहूवेदश्रतोऽपि for बहुवेदश्रुतोऽपि]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "जीवन्नेव",
+          "gloss": "even while living [fused जीवन् + एव]"
+        },
+        {
+          "deva": "चण्डालो",
+          "gloss": "a caṇḍāla"
+        },
+        {
+          "deva": "मृतो",
+          "gloss": "dead"
+        },
+        {
+          "deva": "निरयमाप्नुयात",
+          "gloss": "would attain hell [OCR form निरयमाप्नुयात्]"
+        }
+      ]
+    },
+    {
+      "number": "1.28",
+      "translation": "Therefore those sacraments of Hari are to be performed ... [OCR corrupt: धमेकाह्विणाम]; this alone is the supreme dharma, chief among all actions [OCR corrupt].",
+      "words": [
+        {
+          "deva": "तस्मात्ते",
+          "gloss": "therefore those [fused तस्मात् + ते]"
+        },
+        {
+          "deva": "हरिसंस्काराः",
+          "gloss": "the sacraments of Hari"
+        },
+        {
+          "deva": "कत्तन्या",
+          "gloss": "are to be performed [OCR corrupt: कत्तन्या for कर्तव्याः]"
+        },
+        {
+          "deva": "धमेकाह्विणाम",
+          "gloss": "[OCR corrupt: धमेकाह्विणाम; sense uncertain]"
+        },
+        {
+          "deva": "अयमेव",
+          "gloss": "this alone"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "धम्म",
+          "gloss": "dharma [OCR corrupt: धम्म for धर्मः]"
+        },
+        {
+          "deva": "प्रधानं",
+          "gloss": "chief/principal"
+        },
+        {
+          "deva": "सर्बकम्मेणाम",
+          "gloss": "of all actions [OCR corrupt: सर्बकम्मेणाम for सर्वकर्मणाम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.colophon",
+      "translation": "Thus ends the first chapter named 'The Exposition of the Five Sacraments' in the distinguished Vṛddha Hārīta Smṛti, the Dharmaśāstra [OCR corrupt].",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "ब्रद्धहरीतस्मत्यां",
+          "gloss": "in the Vṛddha Hārīta Smṛti [OCR corrupt: ब्रद्धहरीतस्मत्यां for वृद्धहारीतस्मृतौ]"
+        },
+        {
+          "deva": "विशिष्टधम्मशाखे",
+          "gloss": "in the distinguished Dharmaśāstra [OCR corrupt: विशिष्टधम्मशाखे for विशिष्टधर्मशास्त्रे?]"
+        },
+        {
+          "deva": "पच्चसंस्कार-",
+          "gloss": "the five sacraments [OCR corrupt: पच्चसंस्कार- for पञ्चसंस्कार-]"
+        },
+        {
+          "deva": "प्रतिपादनं",
+          "gloss": "exposition/establishment"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "named"
+        },
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "the first chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "1.title",
+      "reading": "वृद्धहारीतस्मतिः",
+      "note": "Non-numeric OCR unit (1.title) retained in sequence; spelling and punctuation artifacts recorded as in witness. OCR-corrupt/uncertain token forms flagged in glosses: वृद्धहारीतस्मतिः. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.invocation",
+      "reading": "श्रीगगेशायनमः",
+      "note": "Non-numeric OCR unit (1.invocation) retained in sequence; spelling and punctuation artifacts recorded as in witness. OCR-corrupt/uncertain token forms flagged in glosses: श्रीगगेशायनमः. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.heading",
+      "reading": "प्रथमोऽध्यायः",
+      "note": "Non-numeric OCR unit (1.heading) retained in sequence; spelling and punctuation artifacts recorded as in witness. OCR-corrupt or ambiguous tokens are retained as printed; glosses and translation are provisional where marked."
+    },
+    {
+      "unit": "1.topic",
+      "reading": "अथ पच्सस्कारप्रतिपादनव्णनम्‌",
+      "note": "Non-numeric OCR unit (1.topic) retained in sequence; spelling and punctuation artifacts recorded as in witness. OCR-corrupt/uncertain token forms flagged in glosses: पच्सस्कारप्रतिपादनव्णनम्‌. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.1",
+      "reading": "अम्बरीषस्तु तं गत्वा हारीतस्याश्रमं सपः / ववन्दे तं मरातमानं बाखाकतदशप्रमप्‌",
+      "note": "Printed marker 1 retained on source line 10; unit labeled 1.1. OCR-corrupt/uncertain token forms flagged in glosses: सपः, मरातमानं, बाखाकतदशप्रमप्‌. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.2",
+      "reading": "संप्ष्टः कुशरस्तेन पूजिवः परमासने / उपविष्ट स्ततो विग्रमुबाच भृपनन्दनः",
+      "note": "Printed marker 2 retained on source line 12; unit labeled 1.2. OCR-corrupt/uncertain token forms flagged in glosses: पूजिवः, संप्ष्टः, स्ततो, कुशरस्तेन, विग्रमुबाच, भृपनन्दनः. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.3",
+      "reading": "भगवन्‌ स्वेधम्मश्च तत्ववेद विदाम्बर / शृच्छामि त्वां महामाग परमं धर्ममव्ययम्‌",
+      "note": "Trailing printed marker reads 418 on source line 17 (expected 3); unit labeled sequentially as 1.3. OCR-corrupt/uncertain token forms flagged in glosses: महामाग, तत्ववेद, विदाम्बर, स्वेधम्मश्च, शृच्छामि. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.4",
+      "reading": "ब्रूहि वर्णाश्रमाणन्तु भियनमित्तिकक्रिया / कतठयरा मुनिशादूट्‌ र नारीणाश्च नृपस्य च",
+      "note": "Printed marker 4 retained on source line 25; unit labeled 1.4. OCR-corrupt/uncertain token forms flagged in glosses: मुनिशादूट्‌, वर्णाश्रमाणन्तु, र, कतठयरा, भियनमित्तिकक्रिया, नारीणाश्च. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.5",
+      "reading": "स्वरूप जीवपरयोः कथं मोक्षपथस्य च / तसप्राप्ते साधनं ब्रह्मन्‌ वक्तुमर्हसि सुत्रत",
+      "note": "Printed marker 5 retained on source line 28; unit labeled 1.5. OCR-corrupt/uncertain token forms flagged in glosses: कथं, तसप्राप्ते, स्वरूप, सुत्रत. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.6",
+      "reading": "एवमुक्तस्तु विप्रषिस्तेन राजर्षिणा तदा / उवाच परमप्रीदया नमर्कय जनादंनम",
+      "note": "Printed marker 6 retained on source line 31; unit labeled 1.6. OCR-corrupt/uncertain token forms flagged in glosses: विप्रषिस्तेन, नमर्कय, जनादंनम, परमप्रीदया. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.uvaca-harita-1",
+      "reading": "हारीन उवाच",
+      "note": "Non-numeric OCR unit (1.uvaca-harita-1) retained in sequence; spelling and punctuation artifacts recorded as in witness. OCR-corrupt/uncertain token forms flagged in glosses: हारीन. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.7",
+      "reading": "श्रणु राजन्‌ प्रवक्ष्यामि सबं वेदोष हितम्‌ / यदुक्तं ब्रह्मणा पूव पृच्छतो मम भूपते",
+      "note": "Printed marker 7 retained on source line 36; unit labeled 1.7. OCR-corrupt/uncertain token forms flagged in glosses: वेदोष, सबं, पूव, श्रणु, पृच्छतो. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.8",
+      "reading": "तदूत्रबीमि परं धरम श्रणुष्वेकाममानसः / स्वंषामेव देवाना मनादिः पुश्षोत्तमः",
+      "note": "Printed marker 8 retained on source line 38; unit labeled 1.8. OCR-corrupt/uncertain token forms flagged in glosses: देवाना, धरम, स्वंषामेव, पुश्षोत्तमः, श्रणुष्वेकाममानसः, तदूत्रबीमि, मनादिः. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.9",
+      "reading": "दशरस्तु स एवान्ये जगतो विभुरव्ययः / नारायणो वासुदेवो विष्णुब्रह्मात्मनो हरिः",
+      "note": "Trailing printed marker reads 6 on source line 40 (expected 9); unit labeled sequentially as 1.9. OCR-corrupt/uncertain token forms flagged in glosses: एवान्ये, दशरस्तु, विष्णुब्रह्मात्मनो. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.10",
+      "reading": "खष्टा धाता विधाता च स एव परमेश्वरः / दिरण्यगभेः सिता गुणकः निर्गुणोऽन्ययः",
+      "note": "Printed marker 10 retained on source line 42; unit labeled 1.10. OCR-corrupt/uncertain token forms flagged in glosses: खष्टा, निर्गुणोऽन्ययः, दिरण्यगभेः, सिता, गुणकः. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.11",
+      "reading": "परमात्मा प्रं ब्रह्म परं ज्योतिः परात्परः / इन्द्रः परजापतिः सूयः शिवो वद्धिः सनातनः",
+      "note": "Printed marker 11 retained on source line 44; unit labeled 1.11. OCR-corrupt/uncertain token forms flagged in glosses: परजापतिः, वद्धिः, सूयः, प्रं. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.12",
+      "reading": "स््बात्मकः स्युह्‌ स्श्दू भूतभावनः / यमी च भगवान्‌ ष्णो सुकुन्दोऽनन्त एव च",
+      "note": "Printed marker 12 retained on source line 46; unit labeled 1.12. OCR-corrupt/uncertain token forms flagged in glosses: ष्णो, सुकुन्दोऽनन्त, स््बात्मकः, स्युह्‌, स्श्दू, यमी. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.13",
+      "reading": "यज्ञो यज्ञपतियज्वा ब्रह्मण्यो ब्रह्मणः पतिः / स एव पुण्डरीकाक्षः श्रीशो नाथो ऽधिपो महान्‌",
+      "note": "Printed marker 13 retained on source line 48; unit labeled 1.13. OCR-corrupt/uncertain token forms flagged in glosses: ऽधिपो, यज्ञपतियज्वा. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.14",
+      "reading": "सदसरमूद्धां विश्वात्मा सहस्रकरषादवान्‌ / यद्रत्वा न विवतन्ते तद्धाम परमं इरेः",
+      "note": "Printed marker 14 retained on source line 50; unit labeled 1.14. OCR-corrupt/uncertain token forms flagged in glosses: विवतन्ते, यद्रत्वा, सहस्रकरषादवान्‌, सदसरमूद्धां, इरेः. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.15",
+      "reading": "चतुर्भिः शोभनोपायेः साध्योऽयं सुमहात्मनः / तुरीयपदयोभंक्तया सुसिद्धोऽय मुदाहतः",
+      "note": "Printed marker 15 retained on source line 60; unit labeled 1.15. OCR-corrupt/uncertain token forms flagged in glosses: शोभनोपायेः, तुरीयपदयोभंक्तया, सुसिद्धोऽय. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.16",
+      "reading": "त स्वीङुवन्ति विद्वांसः स्वस्वरूपतया सद्‌ा / नेसर्मिकं हि सवषां दास्यमेव हरेः सद्‌ा",
+      "note": "Printed marker 16 retained on source line 63; unit labeled 1.16. OCR-corrupt/uncertain token forms flagged in glosses: सवषां, नेसर्मिकं, स्वीङुवन्ति, त, सद्‌ा. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.17",
+      "reading": "स्वाम्यं परस्रूपं स्यादस्य जीवभ्य सव॑दा / प्रकृत्या त्वात्मनो रूपं स्वाम्यं दास्यमिति खितिः",
+      "note": "Printed marker 17 retained on source line 65; unit labeled 1.17. OCR-corrupt/uncertain token forms flagged in glosses: सव॑दा, जीवभ्य, खितिः, परस्रूपं. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.18",
+      "reading": "दास्यमेव परं धमं दास्यमेव परं हितम्‌ / द्‌ास्येनेव भवेन्मुक्तिरम्यथा निरयं भवेत्‌",
+      "note": "Printed marker 18 retained on source line 67; unit labeled 1.18. OCR-corrupt/uncertain token forms flagged in glosses: द्‌ास्येनेव, धमं, निरयं, भवेन्मुक्तिरम्यथा. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.19",
+      "reading": "विष्णोदास्यं परा मक्तिपषां तु न भवेत्‌ कचित / तेषामेव हि संसं भिरयं ब्रह्मणा नृप",
+      "note": "Trailing printed marker reads 16 on source line 69 (expected 19); unit labeled sequentially as 1.19. OCR-corrupt/uncertain token forms flagged in glosses: कचित, संसं, भिरयं, मक्तिपषां. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.20",
+      "reading": "नारायणस्य दासा ये न भवन्ति नराधमाः / जीवन्त एव चाण्डाला भविष्यन्ति न संशयः",
+      "note": "Printed marker 20 retained on source line 71; unit labeled 1.20. OCR-corrupt or ambiguous tokens are retained as printed; glosses and translation are provisional where marked."
+    },
+    {
+      "unit": "1.21",
+      "reading": "तस्मादास्य परां मक्तिमालम्ब्य नृपसत्तम / नित्यं नमिति सबं कर््यासीत्ये हरेः सदा",
+      "note": "Printed marker 21 retained on source line 73; unit labeled 1.21. OCR-corrupt/uncertain token forms flagged in glosses: सबं, नमिति, कर््यासीत्ये, मक्तिमालम्ब्य, तस्मादास्य. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.22",
+      "reading": "तस्य स्वरूपं रूपच्च गुणश्चापि विभूतयः / ज्ञात्वा समनरेयेद्विष्णँ यावञ्जोव मतन्द्रितः",
+      "note": "Trailing printed marker reads 24 on source line 75 (expected 22); unit labeled sequentially as 1.22. OCR-corrupt/uncertain token forms flagged in glosses: गुणश्चापि, समनरेयेद्विष्णँ, यावञ्जोव. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.23",
+      "reading": "तमेव मनसा ध्यायेद्वाचा सङ्कीतयेत्ममुम्‌ / जपेश्च जुहुयाद्धक्तो तद्रानेकविलक्षणः",
+      "note": "Printed marker 23 retained on source line 78; unit labeled 1.23. OCR-corrupt/uncertain token forms flagged in glosses: तद्रानेकविलक्षणः, जपेश्च, सङ्कीतयेत्ममुम्‌. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.24",
+      "reading": "शङ्खचक्रोध्वं पुण्डादिधारणं दास्यलक्षणम्‌ / तन्नामकरणन्चेव व्रेष्णवन्तदिहोच्यते",
+      "note": "Printed marker 24 retained on source line 80; unit labeled 1.24. OCR-corrupt/uncertain token forms flagged in glosses: तन्नामकरणन्चेव, पुण्डादिधारणं, शङ्खचक्रोध्वं, व्रेष्णवन्तदिहोच्यते. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.25",
+      "reading": "अदेष्णवाश्च ये बिप्रा हषदास्ते नराधमाः / तेषां तु नरके वासः कर्पकोटिशतेरपि",
+      "note": "Printed marker 25 retained on source line 83; unit labeled 1.25. OCR-corrupt/uncertain token forms flagged in glosses: अदेष्णवाश्च, हषदास्ते, कर्पकोटिशतेरपि, बिप्रा. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.26",
+      "reading": "तदादि वषंसश्चारी मन्त्ररल्नाथतत्ववित / बेष्णवः स जगत्पूज्यो याति विष्णोः परं पदम्‌",
+      "note": "Trailing printed marker reads 25 on source line 91 (expected 26); unit labeled sequentially as 1.26. OCR-corrupt/uncertain token forms flagged in glosses: मन्त्ररल्नाथतत्ववित, बेष्णवः, तदादि, वषंसश्चारी. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.27",
+      "reading": "अचक्रधारी यो विप्रो बहूवेदश्रतोऽपि वा / स जीवन्नेव चण्डालो मृतो निरयमाप्नुयात",
+      "note": "Trailing printed marker reads 26 on source line 94 (expected 27); unit labeled sequentially as 1.27. OCR-corrupt/uncertain token forms flagged in glosses: विप्रो, निरयमाप्नुयात, बहूवेदश्रतोऽपि. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.28",
+      "reading": "तस्मात्ते हरिसंस्काराः कत्तन्या धमेकाह्विणाम / अयमेव परं धम्म प्रधानं सर्बकम्मेणाम",
+      "note": "Trailing printed marker reads 27 on source line 96 (expected 28); unit labeled sequentially as 1.28. OCR-corrupt/uncertain token forms flagged in glosses: सर्बकम्मेणाम, धम्म, धमेकाह्विणाम, कत्तन्या. Printed spellings are retained unchanged; glosses and translation are provisional."
+    },
+    {
+      "unit": "1.colophon",
+      "reading": "इति ब्रद्धहरीतस्मत्यां विशिष्टधम्मशाखे पच्चसंस्कार- / प्रतिपादनं नाम प्रथमोऽध्यायः",
+      "note": "Non-numeric OCR unit (1.colophon) retained in sequence; spelling and punctuation artifacts recorded as in witness. OCR-corrupt/uncertain token forms flagged in glosses: ब्रद्धहरीतस्मत्यां, विशिष्टधम्मशाखे, पच्चसंस्कार-. Printed spellings are retained unchanged; glosses and translation are provisional."
+    }
+  ]
+}
