@@ -593,6 +593,9 @@ def verify_brahma_sutra_rendering() -> list[str]:
         "sanskrit-with-anandagiri-tika-bhashya",
         "sanskrit-with-amalananda-bhashya",
         "sanskrit-with-appayya-diksita-bhashya",
+        "sanskrit-with-baladeva-bhashya",
+        "sanskrit-with-vallabha-bhashya",
+        "sanskrit-with-vijnanabhikshu-bhashya",
     }
     source_route = _wikisource_manifest().get("routes", {}).get("brahma-sutras/sanskrit-text", {})
     for chapter, expected_count in expected_root_counts.items():
@@ -791,6 +794,9 @@ def verify_brahma_sutra_rendering() -> list[str]:
                 "sanskrit-with-anandagiri-tika-bhashya",
                 "sanskrit-with-amalananda-bhashya",
                 "sanskrit-with-appayya-diksita-bhashya",
+                "sanskrit-with-baladeva-bhashya",
+                "sanskrit-with-vallabha-bhashya",
+                "sanskrit-with-vijnanabhikshu-bhashya",
             }:
                 root_pages = (_wikisource_manifest().get("routes", {}).get(
                     "brahma-sutras/sanskrit-text", {}

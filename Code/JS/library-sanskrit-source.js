@@ -398,7 +398,7 @@
     if (!match || match[1] !== match[4] || match[2] !== match[5]) return [];
     const chapter = Number(match[1]);
     const pada = Number(match[2]);
-    const isAlignedBrahmaSutraEdition = ["sanskrit-with-nimbarka-bhashya", "sanskrit-with-madhva-bhashya"].includes(document.body?.dataset?.edition || "");
+    const isAlignedBrahmaSutraEdition = ["sanskrit-with-nimbarka-bhashya", "sanskrit-with-madhva-bhashya", "sanskrit-with-baladeva-bhashya", "sanskrit-with-vallabha-bhashya", "sanskrit-with-vijnanabhikshu-bhashya"].includes(document.body?.dataset?.edition || "");
     const first = Number(match[3]);
     const last = Number(match[6]);
     if (first < 1 || last < first) return [];
@@ -845,7 +845,7 @@
     const nodes = [];
     const isBrahmaSutraEdition = document.body?.dataset?.workId === "brahma-sutras";
     const isRamanujaBrahmaSutraEdition = document.body?.dataset?.edition === "sanskrit-with-ramanuja-bhashya";
-    const isAlignedBrahmaSutraEdition = ["sanskrit-with-nimbarka-bhashya", "sanskrit-with-madhva-bhashya"].includes(document.body?.dataset?.edition || "");
+    const isAlignedBrahmaSutraEdition = ["sanskrit-with-nimbarka-bhashya", "sanskrit-with-madhva-bhashya", "sanskrit-with-baladeva-bhashya", "sanskrit-with-vallabha-bhashya", "sanskrit-with-vijnanabhikshu-bhashya"].includes(document.body?.dataset?.edition || "");
     const isTaggedBrahmaSutraEdition = [
       "sanskrit-with-vachaspati-misra-bhashya",
       "sanskrit-with-govindananda-bhashya",
@@ -1275,7 +1275,7 @@
       const isRamanujaBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
         && document.body?.dataset?.edition === "sanskrit-with-ramanuja-bhashya";
       const isNimbarkaBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
-        && ["sanskrit-with-nimbarka-bhashya", "sanskrit-with-madhva-bhashya"]
+        && ["sanskrit-with-nimbarka-bhashya", "sanskrit-with-madhva-bhashya", "sanskrit-with-baladeva-bhashya", "sanskrit-with-vallabha-bhashya", "sanskrit-with-vijnanabhikshu-bhashya"]
           .includes(document.body?.dataset?.edition || "");
       const isTaggedBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
         && ["sanskrit-with-vachaspati-misra-bhashya", "sanskrit-with-govindananda-bhashya",

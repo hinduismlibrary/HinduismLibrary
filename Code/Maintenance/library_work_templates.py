@@ -24,6 +24,9 @@ _BRAHMA_SUTRA_PADA_EDITIONS = {
     "sanskrit-with-anandagiri-tika-bhashya",
     "sanskrit-with-amalananda-bhashya",
     "sanskrit-with-appayya-diksita-bhashya",
+    "sanskrit-with-baladeva-bhashya",
+    "sanskrit-with-vallabha-bhashya",
+    "sanskrit-with-vijnanabhikshu-bhashya",
 }
 _BRAHMA_SUTRA_PADA_READER_EDITIONS = _BRAHMA_SUTRA_PADA_EDITIONS | {"sanskrit-text"}
 _BRAHMA_SUTRA_PADA_ROOT_EDITIONS = _BRAHMA_SUTRA_PADA_EDITIONS | {"sanskrit-with-ramanuja-bhashya"}
@@ -7129,6 +7132,9 @@ def _text_page(
             "sanskrit-with-anandagiri-tika-bhashya",
             "sanskrit-with-amalananda-bhashya",
             "sanskrit-with-appayya-diksita-bhashya",
+            "sanskrit-with-baladeva-bhashya",
+            "sanskrit-with-vallabha-bhashya",
+            "sanskrit-with-vijnanabhikshu-bhashya",
         }:
             source_route = _wikisource_manifest().get("routes", {}).get(
                 "brahma-sutras/" + edition["id"], {}
@@ -7207,7 +7213,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-nimbarka-layers-10"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20270101-brahma-aligned-11"></script>
 </body>
 </html>
 '''
@@ -7239,7 +7245,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-nimbarka-layers-10"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20270101-brahma-aligned-11"></script>
 </body>
 </html>
 '''
