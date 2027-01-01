@@ -1,0 +1,936 @@
+{
+  "title": "Laghu Āśvalāyana Smṛti, chapter 4",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 3 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (laghu-asvalayana-ocr.txt). OCR witness, not a critical edition.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/laghu-asvalayana-ocr.txt",
+    "sha256": "0aaf1a625e5bc20deb77e6251321c41d9da6c2a62e69896fb919e2fffb2d77fd",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Obvious running page headers, standalone page numbers, verse/chapter numerals, and stray OCR markup artifacts are omitted; all other OCR spellings, whitespace token boundaries, and fused forms are preserved without silent repair. English translations and per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked heavily in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Sanskrit spelling is silently normalised or repaired. OCR-corrupt or ambiguous readings are marked heavily in the glosses and listed in uncertainties. English translations and per-token glosses are provisional close renderings of the OCR witness and occasionally include bracketed uncertain senses. Unit labels are sequential editorial verse units assigned from the source order (printed verse numerals are often OCR-corrupt); headings, prose fragments, colophons, and closing are non-numeric units.",
+  "verses": [
+    {
+      "number": "4.heading",
+      "translation": "Chapter Four.",
+      "words": [
+        {
+          "deva": "चतु्धोऽभ्यायः",
+          "gloss": "fourth chapter (uncertain OCR)"
+        }
+      ]
+    },
+    {
+      "number": "4.topic",
+      "translation": "Now the section on puṃsavana, anavalobhana, and sīmantonnayana.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पुंसवनानवलोभनसीमन्तोन्नयनप्रकरणम्‌",
+          "gloss": "section on puṃsavana, anavalobhana, and sīmantonnayana"
+        }
+      ]
+    },
+    {
+      "number": "4.1",
+      "translation": "One should perform the puṃsavana rite in the third month, the anavalobhana [then], and the sīmantonnayana in the fourth month; that would take place (uncertain OCR).",
+      "words": [
+        {
+          "deva": "कुर्यात्पुंसवनं",
+          "gloss": "should perform the puṃsavana rite"
+        },
+        {
+          "deva": "मासि",
+          "gloss": "in the month"
+        },
+        {
+          "deva": "ठृतीयेऽनवरोभनम्‌",
+          "gloss": "third [month], anavalobhana (uncertain OCR)"
+        },
+        {
+          "deva": "सीमन्तोन्नयनं",
+          "gloss": "sīmantonnayana ceremony"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and likewise (uncertain OCR)"
+        },
+        {
+          "deva": "चतुथं",
+          "gloss": "fourth"
+        },
+        {
+          "deva": "मासि",
+          "gloss": "in the month"
+        },
+        {
+          "deva": "तद्भवेत्‌",
+          "gloss": "that would take place"
+        }
+      ]
+    },
+    {
+      "number": "4.2",
+      "translation": "If not in the sixth or eighth, or ...; that ... and indeed just so long some say it should be, as long as there is the retention of the embryo (uncertain OCR).",
+      "words": [
+        {
+          "deva": "नो",
+          "gloss": "not"
+        },
+        {
+          "deva": "चेत्पष्ठेऽष्टमे",
+          "gloss": "if in the sixth or eighth (uncertain OCR)"
+        },
+        {
+          "deva": "वाऽपि",
+          "gloss": "or also"
+        },
+        {
+          "deva": "कव्यं",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "तदद्वय",
+          "gloss": "that ... (uncertain OCR)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "तावदेव",
+          "gloss": "just so long"
+        },
+        {
+          "deva": "भधेत्केचिद्यावत्स्याद्‌",
+          "gloss": "some say it should be ... as long as there is (uncertain OCR)"
+        },
+        {
+          "deva": "गभेधारणम्‌",
+          "gloss": "retention of the embryo"
+        }
+      ]
+    },
+    {
+      "number": "4.3",
+      "translation": "Puṣya, Āditya, Aśvinī, ... and Anurādhā are auspicious for puṃsavana etc. (uncertain OCR).",
+      "words": [
+        {
+          "deva": "पुष्यादित्याश्विनीदहस्तविधिमूलोत्तरामगाः",
+          "gloss": "Puṣya, Āditya, Aśvinī, ... (uncertain OCR)"
+        },
+        {
+          "deva": "हरिपृषानुराधाश्च",
+          "gloss": "Hari ... and Anurādhā (uncertain OCR)"
+        },
+        {
+          "deva": "शस्तं",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "पुंसवनादिकम्‌",
+          "gloss": "puṃsavana etc."
+        }
+      ]
+    },
+    {
+      "number": "4.4",
+      "translation": "Having performed the ābhyudayika śrāddha ending on the fourth [day], and first ... two māṣas of barley; having placed that ... and them (uncertain OCR).",
+      "words": [
+        {
+          "deva": "कृत्वाऽऽभ्युदयिकं",
+          "gloss": "having performed the ābhyudayika rite"
+        },
+        {
+          "deva": "श्राद्ध'",
+          "gloss": "śrāddha rite"
+        },
+        {
+          "deva": "चतुध्येन्तं",
+          "gloss": "ending on the fourth (uncertain OCR)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पूवेकम्‌",
+          "gloss": "first (uncertain OCR)"
+        },
+        {
+          "deva": "द्धिमाषो",
+          "gloss": "two māṣas (uncertain OCR)"
+        },
+        {
+          "deva": "यवं",
+          "gloss": "barley"
+        },
+        {
+          "deva": "तस्या",
+          "gloss": "of it"
+        },
+        {
+          "deva": "निधाय",
+          "gloss": "having placed"
+        },
+        {
+          "deva": "प्रस्तो",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तान्‌",
+          "gloss": "them"
+        }
+      ]
+    },
+    {
+      "number": "4.5",
+      "translation": "Three times: 'Drink,' thus the husband [says], for puṃsavana indeed; she [drinks] the water ... again indeed it would be three times; she should again sip water (uncertain OCR).",
+      "words": [
+        {
+          "deva": "त्रिः",
+          "gloss": "three times"
+        },
+        {
+          "deva": "पिबक्कि",
+          "gloss": "drink (uncertain OCR)"
+        },
+        {
+          "deva": "पिबसीति",
+          "gloss": "drink, thus (uncertain OCR)"
+        },
+        {
+          "deva": "पतिः",
+          "gloss": "the husband"
+        },
+        {
+          "deva": "पुंसवनं",
+          "gloss": "puṃsavana rite"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "्राक्ष्यापः",
+          "gloss": "water ... (uncertain OCR)"
+        },
+        {
+          "deva": "पुनरेव",
+          "gloss": "again indeed"
+        },
+        {
+          "deva": "स्यात्त्रिवारं",
+          "gloss": "would be three times"
+        },
+        {
+          "deva": "पुनराचमेत्‌",
+          "gloss": "should again sip water"
+        }
+      ]
+    },
+    {
+      "number": "4.6",
+      "translation": "One should sprinkle the darvi-juice in her right nostril: 'From you [comes] the womb,' thus with two sūktas; so much is stated.",
+      "words": [
+        {
+          "deva": "सिञ्चेद्‌",
+          "gloss": "should sprinkle"
+        },
+        {
+          "deva": "दर्वारसं",
+          "gloss": "darvi juice (uncertain OCR)"
+        },
+        {
+          "deva": "तस्या",
+          "gloss": "of her"
+        },
+        {
+          "deva": "दक्षिणे",
+          "gloss": "in the right"
+        },
+        {
+          "deva": "नासिकापुटे",
+          "gloss": "nostril"
+        },
+        {
+          "deva": "आ",
+          "gloss": "from"
+        },
+        {
+          "deva": "ते",
+          "gloss": "your"
+        },
+        {
+          "deva": "गभं",
+          "gloss": "womb"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "द्वाभ्यां",
+          "gloss": "with two"
+        },
+        {
+          "deva": "सूक्ताभ्यां",
+          "gloss": "sūktas"
+        },
+        {
+          "deva": "तावदुच्यते",
+          "gloss": "so much is stated"
+        }
+      ]
+    },
+    {
+      "number": "4.7",
+      "translation": "To Prajāpati: 'svāhā,' thus one should offer the oblation of the caru; ... the pleasing ... with that; one should utter the mantra 'What of yours ...' (uncertain OCR).",
+      "words": [
+        {
+          "deva": "प्रजापतये",
+          "gloss": "to Prajāpati"
+        },
+        {
+          "deva": "स्वाहेति",
+          "gloss": "svāhā, thus"
+        },
+        {
+          "deva": "जुहयादाहूति",
+          "gloss": "should offer the oblation"
+        },
+        {
+          "deva": "चरोः",
+          "gloss": "of the caru"
+        },
+        {
+          "deva": "गुविण्या",
+          "gloss": "of the ... (uncertain OCR)"
+        },
+        {
+          "deva": "हृद्यं",
+          "gloss": "pleasing? (uncertain OCR)"
+        },
+        {
+          "deva": "सषा",
+          "gloss": "with that (uncertain OCR)"
+        },
+        {
+          "deva": "यत्ते",
+          "gloss": "what of yours"
+        },
+        {
+          "deva": "मन्त्रमुदीरयेत्‌",
+          "gloss": "should utter the mantra"
+        }
+      ]
+    },
+    {
+      "number": "4.8",
+      "translation": "The Creator may grant; two mantras, two likewise; 'I [propitiate] Rākā,' and those; ... three mantras, one mantra of Prajāpati (uncertain OCR).",
+      "words": [
+        {
+          "deva": "धाता",
+          "gloss": "the Creator"
+        },
+        {
+          "deva": "ददातु",
+          "gloss": "may grant"
+        },
+        {
+          "deva": "मन्त्रौ",
+          "gloss": "two mantras"
+        },
+        {
+          "deva": "द्वौ",
+          "gloss": "two"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "thus"
+        },
+        {
+          "deva": "राकामहं",
+          "gloss": "I [propitiate] Rākā (uncertain OCR)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तौ",
+          "gloss": "those"
+        },
+        {
+          "deva": "नेजमेषत्रयो",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "मन्त्रा",
+          "gloss": "mantras"
+        },
+        {
+          "deva": "एको",
+          "gloss": "one"
+        },
+        {
+          "deva": "मन्त्रः",
+          "gloss": "mantra"
+        },
+        {
+          "deva": "प्रजापतेः",
+          "gloss": "of Prajāpati"
+        }
+      ]
+    },
+    {
+      "number": "4.9",
+      "translation": "Eight ghee oblations ... with an udumbara [spoon], with a pair ... not ... and (uncertain OCR).",
+      "words": [
+        {
+          "deva": "अष्टावाज्याहुतीहू",
+          "gloss": "eight ghee oblations ... (uncertain OCR)"
+        },
+        {
+          "deva": "त्वा",
+          "gloss": "you (uncertain)"
+        },
+        {
+          "deva": "व्रिशुशलरीकुशोः",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "ओौदुम्बरेण",
+          "gloss": "with an udumbara [spoon] (uncertain OCR)"
+        },
+        {
+          "deva": "युग्मेन",
+          "gloss": "with a pair (uncertain OCR)"
+        },
+        {
+          "deva": "गखुष्स्येरप्से)",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "सफटेन",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "4.10",
+      "translation": "With a filled thread ... here, together with the deity in one ... and 'raise three times,' thus, [he parts] the hair of the pregnant woman from the root with the sīmantonnayana.",
+      "words": [
+        {
+          "deva": "पूर्णसूत्रावृतेनैह",
+          "gloss": "with a filled thread ... here (uncertain OCR)"
+        },
+        {
+          "deva": "सदेवेकत्र",
+          "gloss": "together with the deity in one (uncertain OCR)"
+        },
+        {
+          "deva": "मेव",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "त्रिरुन्नयेति",
+          "gloss": "raise three times, thus (uncertain OCR)"
+        },
+        {
+          "deva": "गभिण्याः",
+          "gloss": "of the pregnant woman"
+        },
+        {
+          "deva": "सीमन्तेन",
+          "gloss": "with the parting of the hair"
+        },
+        {
+          "deva": "समूलतः",
+          "gloss": "from the root"
+        }
+      ]
+    },
+    {
+      "number": "4.11",
+      "translation": "With the hair divided, the woman's ... from the tip of the hair; the parting ... always bestowing auspiciousness (uncertain OCR).",
+      "words": [
+        {
+          "deva": "कृतकेशविभागं",
+          "gloss": "with the hair divided"
+        },
+        {
+          "deva": "स्याद्योषिद्धाखाग्रभागतः",
+          "gloss": "of the woman ... (uncertain OCR)"
+        },
+        {
+          "deva": "सीमन्तं",
+          "gloss": "the parting"
+        },
+        {
+          "deva": "सधवाचिह'",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "सोभाम्यदायकम्‌",
+          "gloss": "bestowing auspiciousness (uncertain OCR)"
+        }
+      ]
+    },
+    {
+      "number": "4.12",
+      "translation": "Standing ... with face toward the fire ... in the fourth ... having done ... in the pierced ... but it is restrained (uncertain OCR).",
+      "words": [
+        {
+          "deva": "तिष्ठन्पश्वालराङ्‌",
+          "gloss": "standing ... (uncertain OCR)"
+        },
+        {
+          "deva": "मुखोऽगनेरशवरन्भुभुवः",
+          "gloss": "with face toward fire ... (uncertain OCR)"
+        },
+        {
+          "deva": "स्वरोम्‌",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "चतुर्थ्यामूढतं",
+          "gloss": "in the fourth ... (uncertain OCR)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "विद्धायां",
+          "gloss": "in the pierced? (uncertain OCR)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "निरुध्यते",
+          "gloss": "is restrained (uncertain OCR)"
+        }
+      ]
+    },
+    {
+      "number": "4.13",
+      "translation": "With the Sāman tone the mantra, and Soma the king one should ...; of those standing in the sky etc. ... then one should bow (uncertain OCR).",
+      "words": [
+        {
+          "deva": "सामस्वरेण",
+          "gloss": "with the Sāman tone"
+        },
+        {
+          "deva": "मन्त्र",
+          "gloss": "mantra"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सोमं",
+          "gloss": "Soma"
+        },
+        {
+          "deva": "राजानमु्वरेत्‌",
+          "gloss": "the king one should ... (uncertain OCR)"
+        },
+        {
+          "deva": "खमीपस्थनचदीनाम",
+          "gloss": "of those standing in the sky etc. (uncertain OCR)"
+        },
+        {
+          "deva": "समुधायं",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "नमेदथ",
+          "gloss": "then should bow (uncertain OCR)"
+        }
+      ]
+    },
+    {
+      "number": "4.14",
+      "translation": "A woman having a husband and son should instruct the pregnant woman: 'Do not do ... ; [do] protection of the embryo; do ...' (uncertain OCR).",
+      "words": [
+        {
+          "deva": "पतिपुत्रवती",
+          "gloss": "having a husband and son"
+        },
+        {
+          "deva": "नारी",
+          "gloss": "woman"
+        },
+        {
+          "deva": "गभिण्या(णी)मुपदेशयेत्‌",
+          "gloss": "should instruct the pregnant woman"
+        },
+        {
+          "deva": "मा",
+          "gloss": "do not"
+        },
+        {
+          "deva": "कुर",
+          "gloss": "do"
+        },
+        {
+          "deva": "क्टेशदं",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "कमं",
+          "gloss": "rite? (uncertain OCR)"
+        },
+        {
+          "deva": "गभंसंरक्षणं",
+          "gloss": "protection of the embryo"
+        },
+        {
+          "deva": "कुर",
+          "gloss": "do"
+        }
+      ]
+    },
+    {
+      "number": "4.15",
+      "translation": "Then [the rite] beginning with svistakṛt; the remainder of the offering should be completed; as before, having made the offerings of fruit, [he gives] the dakṣiṇā to the teacher.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "स्विष्टकृदादि",
+          "gloss": "beginning with svistakṛt"
+        },
+        {
+          "deva": "स्याद्धोमशेषं",
+          "gloss": "would be the remainder of the offering"
+        },
+        {
+          "deva": "समापयेत्‌",
+          "gloss": "should complete"
+        },
+        {
+          "deva": "पू्ेवत्फलदानानि",
+          "gloss": "as before, the offerings of fruit (uncertain OCR)"
+        },
+        {
+          "deva": "कृत्वाऽऽचार्याय",
+          "gloss": "having given to the teacher"
+        },
+        {
+          "deva": "दक्षिणाम्‌",
+          "gloss": "the dakṣiṇā"
+        }
+      ]
+    },
+    {
+      "number": "4.16",
+      "translation": "A bull yoked with a cow he should give according to his wealth; he should feed the twice-born according to ability, for the sake of ... (uncertain OCR).",
+      "words": [
+        {
+          "deva": "वृषभं",
+          "gloss": "a bull"
+        },
+        {
+          "deva": "घेनुसंयुक्तं",
+          "gloss": "yoked with a cow (uncertain OCR)"
+        },
+        {
+          "deva": "ददाद्विभवसारतः",
+          "gloss": "should give according to wealth (uncertain OCR)"
+        },
+        {
+          "deva": "भोजयेच्छक्तितो",
+          "gloss": "should feed according to ability"
+        },
+        {
+          "deva": "विघ्रान्कमेसादुगुण्यहेतवे",
+          "gloss": "the twice-born ... for the sake of ... (uncertain OCR)"
+        }
+      ]
+    },
+    {
+      "number": "4.17",
+      "translation": "The tasting which is puṃsavana, and the oblation of anavalobhana, this ... ; by the teacher ... it is stated (uncertain OCR).",
+      "words": [
+        {
+          "deva": "प्राशनं",
+          "gloss": "tasting"
+        },
+        {
+          "deva": "यत्पुसवन",
+          "gloss": "which is puṃsavana (uncertain OCR)"
+        },
+        {
+          "deva": "होमश्चानवलोभनम्‌",
+          "gloss": "and the oblation of anavalobhana (uncertain OCR)"
+        },
+        {
+          "deva": "प्रतिगभमिदं",
+          "gloss": "this ... (uncertain OCR)"
+        },
+        {
+          "deva": "कछर्यांदाचा्येणेह",
+          "gloss": "by the teacher ... (uncertain OCR)"
+        },
+        {
+          "deva": "भाषितम्‌",
+          "gloss": "stated"
+        }
+      ]
+    },
+    {
+      "number": "4.18",
+      "translation": "And the anointing oblation, ... in water, cleansing; sīmantonnayana and that ... is not declared as ... (uncertain OCR).",
+      "words": [
+        {
+          "deva": "आंज्यहोमश्च",
+          "gloss": "and the anointing oblation (uncertain OCR)"
+        },
+        {
+          "deva": "शर्खीकुशल्यप्सु",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "निमल्ननम्‌",
+          "gloss": "cleansing (uncertain OCR)"
+        },
+        {
+          "deva": "सीमन्तोन्नयनं",
+          "gloss": "sīmantonnayana ceremony"
+        },
+        {
+          "deva": "तश्च",
+          "gloss": "and that"
+        },
+        {
+          "deva": "प्रतिगमं",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "स्मृतम्‌",
+          "gloss": "remembered/declared"
+        }
+      ]
+    },
+    {
+      "number": "4.19",
+      "translation": "Puṃsavana is not principal but auxiliary, and anavalobhana and sīmantonnayana likewise; some ... elevation, thus (uncertain OCR).",
+      "words": [
+        {
+          "deva": "प्रधानं",
+          "gloss": "principal"
+        },
+        {
+          "deva": "पुंसवनं",
+          "gloss": "puṃsavana rite"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्यादङ्ग",
+          "gloss": "would be auxiliary"
+        },
+        {
+          "deva": "चानवरोभनम्‌",
+          "gloss": "and anavalobhana"
+        },
+        {
+          "deva": "सीमन्तं",
+          "gloss": "sīmantonnayana"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथेव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "स्याक्रेचिदुन्नयनं",
+          "gloss": "some ... elevation (uncertain OCR)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "thus"
+        }
+      ]
+    },
+    {
+      "number": "4.colophon",
+      "translation": "Thus ends the section on puṃsavana, anavalobhana, and sīmantonnayana in the Āśvalāyana Dharmaśāstra (uncertain OCR).",
+      "words": [
+        {
+          "deva": "इत्याश्वलायनधमेशाखे",
+          "gloss": "thus in the Āśvalāyana Dharmaśāstra (uncertain OCR)"
+        },
+        {
+          "deva": "पुंसवनानवलरोभनसीमन्तो",
+          "gloss": "puṃsavana, anavalobhana, sīmantonnayana (uncertain OCR)"
+        },
+        {
+          "deva": "कलयन",
+          "gloss": "section? (uncertain OCR)"
+        },
+        {
+          "deva": "प्रकरणम्‌",
+          "gloss": "section"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "4.heading",
+      "reading": "चतु्धोऽभ्यायः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.1",
+      "reading": "ठृतीयेऽनवरोभनम्‌ चेव",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.2",
+      "reading": "चेत्पष्ठेऽष्टमे कव्यं तदद्वय भधेत्केचिद्यावत्स्याद्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.3",
+      "reading": "पुष्यादित्याश्विनीदहस्तविधिमूलोत्तरामगाः हरिपृषानुराधाश्च",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.4",
+      "reading": "चतुध्येन्तं पूवेकम्‌ द्धिमाषो प्रस्तो",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.5",
+      "reading": "पिबक्कि पिबसीति ्राक्ष्यापः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.6",
+      "reading": "दर्वारसं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.7",
+      "reading": "गुविण्या हृद्यं सषा",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.8",
+      "reading": "राकामहं नेजमेषत्रयो",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.9",
+      "reading": "अष्टावाज्याहुतीहू त्वा व्रिशुशलरीकुशोः ओौदुम्बरेण युग्मेन गखुष्स्येरप्से) सफटेन",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.10",
+      "reading": "पूर्णसूत्रावृतेनैह सदेवेकत्र मेव त्रिरुन्नयेति",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.11",
+      "reading": "स्याद्योषिद्धाखाग्रभागतः सधवाचिह' सोभाम्यदायकम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.12",
+      "reading": "तिष्ठन्पश्वालराङ्‌ मुखोऽगनेरशवरन्भुभुवः स्वरोम्‌ चतुर्थ्यामूढतं विद्धायां निरुध्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.13",
+      "reading": "राजानमु्वरेत्‌ खमीपस्थनचदीनाम समुधायं नमेदथ",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.14",
+      "reading": "क्टेशदं कमं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.15",
+      "reading": "पू्ेवत्फलदानानि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.16",
+      "reading": "घेनुसंयुक्तं ददाद्विभवसारतः विघ्रान्कमेसादुगुण्यहेतवे",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.17",
+      "reading": "यत्पुसवन होमश्चानवलोभनम्‌ प्रतिगभमिदं कछर्यांदाचा्येणेह",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.18",
+      "reading": "आंज्यहोमश्च शर्खीकुशल्यप्सु निमल्ननम्‌ प्रतिगमं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.19",
+      "reading": "स्याक्रेचिदुन्नयनं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "4.colophon",
+      "reading": "इत्याश्वलायनधमेशाखे पुंसवनानवलरोभनसीमन्तो कलयन",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional."
+    }
+  ]
+}
