@@ -358,3 +358,10 @@ Gītā page update: the Śaṅkara Sanskrit Chapter 1 reader now displays the pi
 - Split the Kena mūla, Kena Śaṅkara-bhāṣya, Kauṣītaki, and Maitrāyaṇīya sources at their native divisions; each edition keeps its shared contents targets while its Sanskrit text resolves to the correct source units. Added the 16-Pāda Ratnaprabhā GRETIL source mapping.
 - Expanded the Skanda exact chapter-page crosswalk by 402 verified native-page mappings, leaving 11 English subdivisions without separately attested boundaries. The clean build generated 109 work pages and 342 edition templates; focused source validators and the template/reader checks passed.
 - Still unresolved: five Madhva Upaniṣad commentary routes; Viṣṇu/Nandapaṇḍita and Baudhāyana/Govinda Svāmin; Kullūka's unproofread capture; Skanda's 11 unsplit English subdivisions; Garuḍa's 24 pending chapter transcriptions; Mārkaṇḍeya chapters 135–137; Agni chapter 369; Liṅga chapter 32; and Brahmavaivarta chapter 7. These remain source gaps and are not labeled complete.
+
+## Brahma Sūtra section reader pass
+
+- All Sanskrit Brahma Sūtra editions retain the shared 190-entry contents list and muted root-sūtra / normal commentary styling. Selecting an adhikaraṇa filters the reader to that section's root sūtras and attached commentary, excluding unnumbered opening material.
+- Printed source locators now take precedence over positional counting. This prevents Rāmānuja's opening verse from shifting the first sūtra and preserves the source numbering in Bhāmatī and Ratnaprabhā. A missing locator is inferred only when two adjacent printed locators establish an uninterrupted sequence. Śaṅkara's explicitly paired roots keep their verified sequence fallback.
+- Root-only routes now tag every canonical root with its locator, so their section links filter the selected Pāda directly. The reader resolves the Pāda from the URL if a fragment is absent.
+- This pass changes section isolation and presentation only. Pinned Brahma Sūtra bhāṣya sources remain Śaṅkara, Rāmānuja, Bhāmatī, and Ratnaprabhā; the other listed commentary options still lack pinned commentary text and are not described as complete editions.

@@ -782,6 +782,21 @@ def verify_brahma_sutra_rendering() -> list[str]:
                 )
             if "library-sanskrit-plain-verse" in page_html:
                 errors.append(f"Brahma Sūtra {edition_id} chapter {chapter} styles a Bhāṣya root as plain Sanskrit")
+            if not any(token in page_html for token in (
+                "library-wikisource-local",
+                "library-wikisource-api",
+                "library-critical-edition-loader",
+                "library-wikisource-loader",
+            )):
+                expected_locators = re.findall(
+                    r'data-sutra-locator="([^"]+)"',
+                    _brahma_sutra_root_pairs(chapter),
+                )
+                actual_locators = re.findall(r'data-sutra-locator="([^"]+)"', page_html)
+                if actual_locators != expected_locators or len(actual_locators) != expected_roots:
+                    errors.append(
+                        f"Brahma Sūtra {edition_id} chapter {chapter} is missing exact locator tags for its section-filtered root sūtras"
+                    )
     return errors
 
 
