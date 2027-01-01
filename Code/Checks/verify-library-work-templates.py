@@ -2801,6 +2801,60 @@ def main() -> None:
             continue
         work_page_html = work_file.read_text(encoding="utf-8")
         work_page = Page(work_page_html)
+        if work.get("group") == "smritis":
+            if "library-paired-work-page" not in work_page.body_classes:
+                errors.append(f"{work_id}: smṛti work page is not in the paired English | Sanskrit layout")
+            if "library-smriti-work-page" not in work_page.body_classes:
+                errors.append(f"{work_id}: smṛti work page is missing its smriti work-page marker")
+            pair_rows = re.findall(
+                r'<li class="library-bhashya-pair">(.*?)</li>',
+                work_page_html,
+                flags=re.DOTALL,
+            )
+            expected_pair_count = 1 + len(work.get("commentaries", []))
+            if len(pair_rows) != expected_pair_count:
+                errors.append(
+                    f"{work_id}: smṛti work page should pair the root text and "
+                    f"{len(work.get('commentaries', []))} commentaries "
+                    f"({expected_pair_count} pair rows); found {len(pair_rows)}"
+                )
+
+            def pair_targets(row: str) -> list[str]:
+                return [project_local_path(href) for href in re.findall(r'href="([^"]+)"', row)]
+
+            if pair_rows:
+                expected_root_targets = [
+                    project_local_path(base + "english-translation/"),
+                    project_local_path(base + "sanskrit-text/"),
+                ]
+                root_row = pair_rows[0]
+                if pair_targets(root_row) != expected_root_targets:
+                    errors.append(
+                        f"{work_id}: smṛti root pair row must stack English translation above Sanskrit text"
+                    )
+                if root_row.find("library-bhashya-pair-en") > root_row.find("library-bhashya-pair-sanskrit"):
+                    errors.append(f"{work_id}: smṛti root pair row order is not English above Sanskrit")
+            for commentary in work.get("commentaries", []):
+                expected_commentary_targets = [
+                    project_local_path(base + f"with-{commentary['id']}-bhashya/"),
+                    project_local_path(base + f"sanskrit-with-{commentary['id']}-bhashya/"),
+                ]
+                matched_row = next(
+                    (row for row in pair_rows[1:] if pair_targets(row) == expected_commentary_targets),
+                    None,
+                )
+                if matched_row is None:
+                    errors.append(
+                        f"{work_id}: smṛti bhāṣya {commentary['id']} is not paired English above Sanskrit"
+                    )
+                elif matched_row.find("library-bhashya-pair-en") > matched_row.find("library-bhashya-pair-sanskrit"):
+                    errors.append(
+                        f"{work_id}: smṛti bhāṣya {commentary['id']} pair row order is not English above Sanskrit"
+                    )
+            if any(text in work_page_html for text in ("English editions", "संस्कृतपाठाः")):
+                errors.append(f"{work_id}: smṛti work page retains old unpaired edition sections")
+            if not work.get("commentaries") and "Bhāṣyas" in work_page_html:
+                errors.append(f"{work_id}: smṛti work page shows an empty Bhāṣyas section")
         expected_options = {
             base + "english-translation/",
             base + "sanskrit-text/",

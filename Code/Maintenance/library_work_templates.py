@@ -7674,7 +7674,8 @@ def _work_page(site: Path, work: dict) -> str:
             for sect, group_options in groups
         )
 
-    paired_work = work_id in {"brahma-sutras", "bhagavad-gita"} or work_id in _PURANA_WORK_IDS
+    smriti_work = work.get("group") == "smritis"
+    paired_work = work_id in {"brahma-sutras", "bhagavad-gita"} or work_id in _PURANA_WORK_IDS or smriti_work
     if paired_work:
         sanskrit_by_commentary = {
             str(option["commentary"]["id"]): option
@@ -7718,20 +7719,33 @@ def _work_page(site: Path, work: dict) -> str:
             f'{escape(_sanskrit_edition_title(work, root_sanskrit_option))}</a>'
             '</li></ul></section>'
         )
-        groups = (
-            _brahma_sutra_sect_groups(options, "bhashya")
-            if work_id == "brahma-sutras"
-            else _gita_sect_groups(options, "bhashya")
-            if work_id == "bhagavad-gita"
-            else _purana_sect_groups(options, "bhashya", work_id)
-        )
-        commentary_section = (
-            '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
-            + paired_groups(groups)
-            + "</section>"
-            if groups
-            else ""
-        )
+        if smriti_work:
+            commentary_pairs = "".join(
+                paired_link(option) for option in options if option["kind"] == "bhashya"
+            )
+            commentary_section = (
+                '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
+                '<ul class="library-bhashya-pair-list">'
+                + commentary_pairs
+                + "</ul></section>"
+                if commentary_pairs
+                else ""
+            )
+        else:
+            groups = (
+                _brahma_sutra_sect_groups(options, "bhashya")
+                if work_id == "brahma-sutras"
+                else _gita_sect_groups(options, "bhashya")
+                if work_id == "bhagavad-gita"
+                else _purana_sect_groups(options, "bhashya", work_id)
+            )
+            commentary_section = (
+                '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
+                + paired_groups(groups)
+                + "</section>"
+                if groups
+                else ""
+            )
         sanskrit_section = ""
     else:
         root_section = (
@@ -7823,6 +7837,8 @@ def _work_page(site: Path, work: dict) -> str:
         if work_id == "bhagavad-gita"
         else " library-purana-work-page library-paired-work-page"
         if work_id in _PURANA_WORK_IDS
+        else " library-smriti-work-page library-paired-work-page"
+        if smriti_work
         else ""
     )
     return f'''<!doctype html>
