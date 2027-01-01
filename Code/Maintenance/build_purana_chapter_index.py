@@ -49,6 +49,7 @@ def source_record(record: dict, *, section_key: str = "", **extra) -> dict:
 
 
 def gap_record(*, source_key: str = "", label: str = "", reason: str = "", **extra) -> dict:
+    reason = reason.replace("Wikisource", "source site").replace("Wikitext", "source markup")
     return {
         "status": "source-gap",
         "source_key": source_key,
@@ -141,7 +142,7 @@ def build_work(work: dict, route: dict) -> dict:
                                 source_key=page_key,
                                 label=f"अध्यायः {deva_number(native)}",
                                 reason=(
-                                    "The Wikisource Ambikā-khaṇḍa range title lists "
+                                    "The Ambikā-khaṇḍa range title lists "
                                     "chapters 181–184, but the pinned source file ends "
                                     "at 183.70; no chapter 184 text is present."
                                 ),
@@ -200,8 +201,8 @@ def build_work(work: dict, route: dict) -> dict:
                     source_key=str(native),
                     label=f"अध्यायः {deva_number(native)}",
                     reason=(
-                        "No verified Sanskrit Wikisource chapter page is pinned; "
-                        "a printed scan is linked as a source lead only."
+                        "No verified Sanskrit chapter source is pinned; "
+                        "a printed scan is recorded as a source lead only."
                     ),
                     source_title=str(link.get("sourceTitle", "")),
                     source_url=str(link.get("url", "")),
@@ -295,7 +296,7 @@ def build_work(work: dict, route: dict) -> dict:
         if not re.search(r"[\u0900-\u097f]", body):
             chapter["status"] = "source-gap"
             chapter["gap_reason"] = (
-                "The pinned Wikisource page contains only an empty template/poem "
+                "The pinned source page contains only an empty template/poem "
                 "and a category link; no chapter text is present."
             )
 

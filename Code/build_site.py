@@ -219,7 +219,6 @@ def main():
                     ))
                     or relative in {
                         "purana-chapter-index.json",
-                        "purana-commentary-inventory.json",
                         "brahma-purana-contents-en.json",
                         "brahma-purana-extra-reader-data.json",
                         "smriti-sandarbha-source.json",

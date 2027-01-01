@@ -34,6 +34,11 @@ def main() -> int:
             errors.append(f"{work_id}: work page lacks the paired root English | Sanskrit row")
         if f'{work_id}/sanskrit-text/' not in work_html:
             errors.append(f"{work_id}: work page lacks the Sanskrit contents link")
+        commentaries = works.get(work_id, {}).get("commentaries", [])
+        if not commentaries and ">Bhāṣyas<" in work_html:
+            errors.append(f"{work_id}: work page shows a Bhāṣyas section without complete published commentaries")
+        if re.search(r"wikisource|gretil|wikipedia|wisdomlib", work_html, re.IGNORECASE):
+            errors.append(f"{work_id}: work page references or links to an external source site")
         contents_route = work_dir / "sanskrit-text" / "index.html"
         if not contents_route.is_file():
             errors.append(f"{work_id}: missing Sanskrit contents route")
@@ -43,6 +48,8 @@ def main() -> int:
                 errors.append(f"{work_id}: Sanskrit route is not a Purāṇa contents page")
             if "library-template-unit" in contents_html:
                 errors.append(f"{work_id}: Sanskrit contents page still embeds all chapters")
+            if re.search(r"wikisource|gretil|wikipedia|wisdomlib", contents_html, re.IGNORECASE):
+                errors.append(f"{work_id}: Sanskrit contents references an external source site")
         for chapter in purana["chapters"]:
             total += 1
             route = work_dir / chapter["route"] / "index.html"
@@ -50,6 +57,8 @@ def main() -> int:
                 errors.append(f"{work_id} chapter {chapter['chapter']}: missing route {route}")
                 continue
             html = route.read_text(encoding="utf-8")
+            if re.search(r"wikisource|gretil|wikipedia|wisdomlib", html, re.IGNORECASE):
+                errors.append(f"{work_id} chapter {chapter['chapter']}: references an external source site")
             if work_id != "brahma-purana":
                 if "library-purana-chapter-page" not in html:
                     errors.append(f"{work_id} chapter {chapter['chapter']}: missing static chapter page class")
@@ -75,13 +84,29 @@ def main() -> int:
                 errors.append(f"{work_id} chapter {chapter['chapter']}: no Devanāgarī chapter text")
             if 'lang="sa-Deva"' not in html:
                 errors.append(f"{work_id} chapter {chapter['chapter']}: missing sa-Deva language marker")
-        # Verify imported commentary routes and local chapter data.
+        # Verify imported commentary routes and local chapter data. Only
+        # witnesses covering a complete work or complete division are allowed.
+        division_keys: dict[str, set[str]] = {}
+        for chapter in purana["chapters"]:
+            if chapter.get("status") == "available":
+                division_keys.setdefault(str(chapter.get("division_id")), set()).add(
+                    str(chapter.get("source_key"))
+                )
+        all_keys = set().union(*division_keys.values()) if division_keys else set()
         for commentary in works.get(work_id, {}).get("commentaries", []):
             commentary_id = commentary["id"]
             data_file = COMMENTARIES / work_id / f"{commentary_id}.json.gz"
             if not data_file.is_file():
+                errors.append(f"{work_id}/{commentary_id}: missing local commentary data file")
                 continue
             commentary_data = json.loads(gzip.decompress(data_file.read_bytes()).decode("utf-8"))
+            covered = set(commentary_data.get("chapters") or {})
+            complete_work = all_keys <= covered
+            complete_division = any(keys and keys <= covered for keys in division_keys.values())
+            if not complete_work and not complete_division:
+                errors.append(
+                    f"{work_id}/{commentary_id}: commentary does not cover a complete work or division"
+                )
             expected_chapters = len(commentary_data.get("chapters") or {})
             route = work_dir / f"sanskrit-with-{commentary_id}-bhashya" / "index.html"
             if not route.is_file():
@@ -90,6 +115,8 @@ def main() -> int:
             route_html = route.read_text(encoding="utf-8")
             if "library-purana-sanskrit-contents" not in route_html:
                 errors.append(f"{work_id}/{commentary_id}: Sanskrit commentary route is not contents-only")
+            if re.search(r"wikisource|gretil|wikipedia|wisdomlib", route_html, re.IGNORECASE):
+                errors.append(f"{work_id}/{commentary_id}: commentary contents references an external source site")
             actual_chapters = route_html.count('class="library-unit-link"')
             if actual_chapters != expected_chapters:
                 errors.append(
@@ -102,6 +129,8 @@ def main() -> int:
                     errors.append(f"{work_id}/{commentary_id}: commentary chapter is missing bhāṣya page marker")
                 if "library-purana-commentary-text" not in chapter_html:
                     errors.append(f"{work_id}/{commentary_id}: commentary chapter has no rendered bhāṣya text")
+                if re.search(r"wikisource|gretil|wikipedia|wisdomlib", chapter_html, re.IGNORECASE):
+                    errors.append(f"{work_id}/{commentary_id}: commentary chapter references an external source site")
     if errors:
         print(f"Purāṇa chapter reader verification failed with {len(errors)} error(s):")
         for error in errors[:100]:

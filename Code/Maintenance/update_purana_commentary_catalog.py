@@ -12,7 +12,6 @@ from library_work_templates import _devanagari_to_iast  # noqa: E402
 
 CATALOG = ROOT / "Scriptures/Data/library-work-template-catalog.json"
 COMMENTARIES = ROOT / "Scriptures/Data/PuranaCommentaries"
-INVENTORY = ROOT / "Scriptures/Data/purana-commentary-inventory.json"
 
 PRESERVE_FIELDS = {
     "author",
@@ -29,12 +28,9 @@ def load_data(path: Path) -> dict:
 
 def main() -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
-    inventory = json.loads(INVENTORY.read_text(encoding="utf-8")).get("works", {})
     changed = 0
     for work in catalog.get("works", []):
         work_id = work.get("id", "")
-        if work_id in inventory:
-            work["commentaryInventory"] = inventory[work_id]
         directory = COMMENTARIES / work_id
         if not directory.is_dir():
             continue

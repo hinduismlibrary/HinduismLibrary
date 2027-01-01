@@ -746,6 +746,10 @@ def _brahma_purana_chapter_source(chapter: int) -> dict:
                         value -= 1
                     return "२०९." + str(value).translate(str.maketrans("0123456789", "०१२३४५६७८९"))
                 line = re.sub(r"२०९\.([०-९]+)", _remap_209, line)
+        # Drop external-link note artifacts embedded in the source markup;
+        # only the source text itself belongs in the reading edition.
+        line = re.sub(r"\[https?://[^\]]*\]", "", line)
+        line = re.sub(r"[ \t]+", " ", line)
         match = marker.search(line)
         matches_expected = False
         if match and source_chapter == 123:
@@ -7553,35 +7557,21 @@ def _gita_sect_groups(options: list[dict], kind: str) -> list[tuple[str, list[di
 
 _PURANA_SECT_GROUPS_BY_WORK = {
     "bhagavata-purana": (
-        ("Advaita", (
-            "sridhara", "madhusudana-sarasvati", "nilakantha", "hemadri",
-            "ganga-sahaya", "sukadeva", "sridharanuyayini", "sumanoranjini",
-        )),
-        ("Viśiṣṭādvaita", (
-            "viraraghava", "sudarsana-suri", "yadavarya",
-            "srinivasa-catuhsloki", "panghri-srinivasa",
-        )),
+        ("Advaita", ("sridhara", "ganga-sahaya", "sukadeva")),
+        ("Viśiṣṭādvaita", ("viraraghava",)),
         ("Dvaita", (
-            "madhva", "vijayadhvaja", "vyasatattvajna", "satyadharma-tirtha",
-            "satyabhinava-tirtha", "vamsapalli-srinivasa", "lingeri-srinivasa",
-            "chalari-sesa", "chatti-vyakhya", "tamraparni-anandatirtha",
+            "vyasatattvajna", "vamsapalli-srinivasa", "lingeri-srinivasa",
+            "chalari-sesa", "chatti-vyakhya",
         )),
-        ("Śuddhādvaita", ("vallabha",)),
         ("Gauḍīya Vaiṣṇava", (
-            "jiva-krama", "jiva-brhat-krama", "jiva-laghu-vaisnava-tosani",
-            "sanatana-brhad-vaisnava-tosani", "sanatana-digdarsini",
-            "visvanatha-cakravartin", "baladeva-vidyabhusana", "giridhara",
-            "vamsidhara", "srinatha-cakravartin", "narayana-bhatta",
-            "prabodhananda-sarasvati",
+            "jiva-laghu-vaisnava-tosani", "sanatana-brhad-vaisnava-tosani",
+            "visvanatha-cakravartin",
         )),
-        ("Other", ("radhakrishna", "vamana-pandita")),
     ),
     "visnu-purana": (
-        ("Advaita / Smārta", ("sridhara", "ratnagarbha")),
+        ("Advaita / Smārta", ("sridhara",)),
         ("Viśiṣṭādvaita", ("vishnucitta",)),
     ),
-    "linga-purana": (("Śaiva", ("shivatosini",)),),
-    "skanda-purana": (("Śaiva", ("ramananda",)),),
 }
 
 
@@ -7821,33 +7811,6 @@ def _work_page(site: Path, work: dict) -> str:
         if existing and not paired_work
         else ""
     )
-    inventory = work.get("commentaryInventory") or []
-    undigitized = [item for item in inventory if item.get("status") != "digitized"]
-    inventory_section = ""
-    if inventory:
-        digitized_count = len(inventory) - len(undigitized)
-        lead_items = "".join(
-            '<li>'
-            f'{escape(str(item.get("name", "")))}'
-            + (f' — {escape(str(item.get("author", "")))}' if item.get("author") else "")
-            + (f' ({escape(str(item.get("language", "")))})' if item.get("language") and item.get("language") != "Sanskrit" else "")
-            + f' <a href="{escape(str(item.get("sourceUrl", "")), quote=True)}" target="_blank" rel="noopener noreferrer">Pramāṇa record</a>'
-            "</li>"
-            for item in undigitized
-        )
-        details = (
-            '<details class="library-commentary-leads"><summary>'
-            f'Commentary witnesses not yet digitised ({len(undigitized)})</summary>'
-            '<p class="library-commentary-lead-note">These witnesses are recorded in the commentary inventory but no Sanskrit text is published for them here; no text has been reconstructed.</p>'
-            f'<ul class="hp-link-list">{lead_items}</ul></details>'
-            if undigitized
-            else ""
-        )
-        inventory_section = (
-            '<section class="hp-panel"><h2 class="hp-section-title">Commentary inventory</h2>'
-            f'<p>{digitized_count} commentary record(s) marked digitised in the source catalogue; '
-            f'{len(undigitized)} further record(s) catalogued.</p>{details}</section>'
-        )
     work_body_class = (
         " brahma-sutras-work-page library-paired-work-page"
         if work_id == "brahma-sutras"
@@ -7885,7 +7848,6 @@ def _work_page(site: Path, work: dict) -> str:
       {commentary_section}
       {sanskrit_section}
       {existing_section}
-      {inventory_section}
     </div></div>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
@@ -7921,15 +7883,6 @@ def _purana_chapter_page(work: dict, purana: dict, chapter: dict) -> str:
         root_html = (
             '<div class="library-purana-chapter-text" lang="sa-Deva">'
             f"{escape(text)}</div>"
-        )
-    source_url = str(chapter.get("source_url") or "")
-    source_html = ""
-    if source_url:
-        source_html = (
-            '<p class="library-source-attribution library-source-license" lang="en">'
-            f'<a href="{escape(source_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
-            "Sanskrit Wikisource</a>. "
-            f'License: {escape(str(purana.get("license") or ""))}.</p>'
         )
     # This is the Sanskrit root chapter reader: keep it to the one chapter's
     # root text.  Bhāṣya chapter readers are separate contents-driven routes.
@@ -7972,7 +7925,6 @@ def _purana_chapter_page(work: dict, purana: dict, chapter: dict) -> str:
       <p class="library-brahma-chapter-title" lang="sa-Deva">{escape(heading)}</p>
     </header>
     <section class="library-brahma-content" aria-label="{escape(heading, quote=True)}">
-      {source_html}
       {root_html}
       {commentary_html}
       <nav class="library-purana-chapter-nav" aria-label="Chapter navigation">{"".join(nav)}</nav>
@@ -8053,20 +8005,6 @@ def _purana_sanskrit_contents_page(work: dict, edition: dict) -> str:
         chapters = list(_purana_chapter_records(work_id))
     title = _sanskrit_edition_title(work, edition)
     canonical = "https://hinduismlibrary.github.io" + _url(work_id, edition["id"])
-    root_route = _wikisource_manifest().get("routes", {}).get(f"{work_id}/sanskrit-text", {})
-    license_name = str(root_route.get("license") or "").strip()
-    license_url = str(root_route.get("licenseUrl") or "").strip()
-    license_text = escape(license_name or "CC BY-SA 4.0 / GFDL as displayed by the source page")
-    if license_url:
-        license_text = (
-            f'<a href="{escape(license_url, quote=True)}" target="_blank" rel="noopener noreferrer">'
-            f"{license_text}</a>"
-        )
-    credit_html = (
-        '<p class="library-source-attribution library-source-license" lang="en">'
-        'Sanskrit source: <a href="https://sa.wikisource.org/" target="_blank" rel="noopener noreferrer">'
-        f"Sanskrit Wikisource</a>. License: {license_text}.</p>"
-    )
     body_classes = "home-page library-catalog-home vd-chrome-page library-edition-page library-sanskrit-edition library-purana-sanskrit-contents"
     if is_commentary:
         body_classes += " library-sanskrit-bhashya-edition"
@@ -8103,7 +8041,6 @@ def _purana_sanskrit_contents_page(work: dict, edition: dict) -> str:
     <header class="hp-home-header"><h1 class="hp-home-title" lang="sa-Deva">{escape(title)}</h1></header>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
       {contents_html}
-      {credit_html}
     </div></div>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>

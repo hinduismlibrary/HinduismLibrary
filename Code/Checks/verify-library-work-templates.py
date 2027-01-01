@@ -2487,6 +2487,15 @@ def main() -> None:
         route_work_id, _, route_edition_id = route_id.partition("/")
         if route_work_id in _SANSKRIT_CONTENTS_READER_WORKS and route_edition_id.startswith("sanskrit-"):
             continue
+        if route_work_id in _PURANA_WORK_IDS:
+            target = route_file(f"/advaita/pages/library-work/{route_id}/")
+            if target.is_file():
+                html = target.read_text(encoding="utf-8")
+                if "library-source-attribution" in html or re.search(
+                    r"wikisource|gretil|wikipedia|wisdomlib", html, re.IGNORECASE
+                ):
+                    errors.append(f"{route_id}: Purāṇa page exposes an external source credit or link")
+            continue
         target = route_file(f"/advaita/pages/library-work/{route_id}/")
         if not target.is_file():
             continue
