@@ -4378,7 +4378,7 @@ def _smriti_reader_index_page(work: dict, records: list[tuple[int, dict, dict]])
       <p class="library-back"><a href="{escape(_url(work_id), quote=True)}">{title}</a></p>
       <h1 class="hp-home-title">{title} — English translation</h1>
     </header>
-    <section class="hp-panel"><h2 class="hp-section-title">Chapters</h2><ul class="hp-link-list">{links}</ul></section>
+    <section class="hp-panel library-edition-contents" id="contents"><h2 class="hp-section-title">Chapters</h2><ul class="hp-link-list catalog-grid-list library-unit-list">{links}</ul></section>
   </article></main>
   <script>
   (function () {{

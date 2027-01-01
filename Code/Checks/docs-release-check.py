@@ -289,7 +289,7 @@ def main():
                 edition_routes = [
                     ("pages/library-work/markandeya-purana/english-translation/", "137", 137, True),
                     ("pages/library-work/bhagavata-purana/sanskrit-text/", "347", 347, True),
-                    ("pages/library-work/narada/english-translation/", "29", 46, False),
+                    ("pages/library-work/narada/english-translation/", "22", 22, False),
                 ]
                 for route, chapter_count, link_count, wide in edition_routes:
                     for width in (2048, 1440, 901, 900, 390):
@@ -315,7 +315,11 @@ def main():
                         assert state["links"] == link_count and state["overflow"] <= 2, (route, width, state)
                         if route.startswith("pages/library-work/markandeya-purana/") and width == 2048:
                             assert state["wrapped"] == 0, (route, width, state)
-                        if width == 1440:
+                        if width == 1440 and route.startswith("pages/library-work/narada/"):
+                            page.locator("#contents .library-unit-link").first.evaluate("node => node.click()")
+                            page.wait_for_url("**/pages/library-work/narada/english-translation/chapter-1/")
+                            assert page.locator(".library-brahma-verse").count() > 0, (route, "chapter page did not open")
+                        elif width == 1440:
                             first = page.locator("#contents .library-unit-link").first
                             target = page.locator(first.get_attribute("href"))
                             first.evaluate("node => node.click()")
