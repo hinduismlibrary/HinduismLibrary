@@ -4369,8 +4369,8 @@ def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int 
     <header class="hp-home-header">
       <p class="library-back">{" · ".join(nav_links)}</p>
       <h1 class="hp-home-title">{page_h1}</h1>
-      <p class="library-brahma-chapter-title" lang="sa-Deva">{heading}</p>
-      <p class="library-brahma-chapter-subtitle" lang="en">{subtitle}</p>
+      {"" if single_chapter else f'<p class="library-brahma-chapter-title" lang="sa-Deva">{heading}</p>'}
+      {"" if single_chapter else f'<p class="library-brahma-chapter-subtitle" lang="en">{subtitle}</p>'}
     </header>
     <section class="library-brahma-content" aria-label="Chapter {number} text">
       {''.join(verse_html)}
