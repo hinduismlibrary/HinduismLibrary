@@ -69,6 +69,47 @@
       "format_note": "The OCR text is predominantly Telugu script; the source is a Sanskrit edition printed in Telugu script and has not been converted to Devanāgarī."
     },
     {
+      "key": "ramanuja-10-commentaries-2pt",
+      "works": [
+        "ramanuja"
+      ],
+      "internet_archive_items": [
+        "SriBhashyaOfRamanujaWith10CommentariesIPt.V.Ananthacharya",
+        "SriBhashyaOfRamanujaWith10Commentaries2Pt.V.Ananthacharya"
+      ],
+      "item_urls": [
+        "https://archive.org/details/SriBhashyaOfRamanujaWith10CommentariesIPt.V.Ananthacharya",
+        "https://archive.org/details/SriBhashyaOfRamanujaWith10Commentaries2Pt.V.Ananthacharya"
+      ],
+      "item_titles": [
+        "Sri Bhashya Of Ramanuja With 10 Commentaries I Pt. V. Ananthacharya",
+        "Sri Bhashya Of Ramanuja With 10 Commentaries 2 Pt. V. Ananthacharya"
+      ],
+      "item_creator": "eGangotri (Internet Archive metadata; uploader/collection field, not asserted as editor)",
+      "edition_description": "Two Internet Archive parts titled Sri Bhashya of Ramanuja with 10 Commentaries, Part I and Part II. Bibliographic publication date and edition statement are not present in the item metadata reviewed.",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "reuse_basis": "CC0 1.0 as declared in both Internet Archive item metadata records.",
+      "source_status": "downloaded source OCR; unproofread; not yet mapped into the reader",
+      "coverage_note": "Two-part edition located as a full-work candidate. Its exact Adhyāya/pāda coverage and the identities/extent of all ten commentaries have not been independently established from the scan contents.",
+      "files": [
+        {
+          "path": "ramanuja-sri-bhashya-10-commentaries-pt-1-ia-ocr.txt",
+          "source_filename": "Sri Bhashya of Ramanuja with 10 Commentaries I - Pt. V. Ananthacharya_djvu.txt",
+          "download_url": "https://archive.org/download/SriBhashyaOfRamanujaWith10CommentariesIPt.V.Ananthacharya/Sri%20Bhashya%20of%20Ramanuja%20with%2010%20Commentaries%20I%20-%20Pt.%20V.%20Ananthacharya_djvu.txt",
+          "bytes": 2465137,
+          "sha256": "205765cee19350b78a15a37370a75cf119be4cbe4d805968fcb1a2e0a62aeef4"
+        },
+        {
+          "path": "ramanuja-sri-bhashya-10-commentaries-pt-2-ia-ocr.txt",
+          "source_filename": "Sri Bhashya of Ramanuja with 10 Commentaries 2 - Pt. V. Ananthacharya_djvu.txt",
+          "download_url": "https://archive.org/download/SriBhashyaOfRamanujaWith10Commentaries2Pt.V.Ananthacharya/Sri%20Bhashya%20of%20Ramanuja%20with%2010%20Commentaries%202%20-%20Pt.%20V.%20Ananthacharya_djvu.txt",
+          "bytes": 2606262,
+          "sha256": "add25acb70e5cc31ec67fa1230cea53aba31605aff30b72b433130a82525e944"
+        }
+      ],
+      "format_note": "Internet Archive DjVuTXT OCR in Devanāgarī; preserves source OCR output and is not a proofread transcription."
+    },
+    {
       "key": "nimbarka-1911",
       "works": [
         "nimbarka"
@@ -151,7 +192,50 @@
           "sha256": "86b01db735ada82597ec6de440e8fd3870c9d0b2a97dddf9128d702d192e8781",
           "archive_md5": "d93e4001d191a63bf2ff935e8d1b4361"
         }
-      ]
+      ],
+      "original_scan_item_url": "https://archive.org/details/Brahmasutra.Bhasya.of.Sri.Madhvacharya.with.Glosses.Sanskrit",
+      "original_scan_license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "original_scan_files": [
+        {
+          "name": "Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-1.djvu",
+          "bytes": 28950849
+        },
+        {
+          "name": "Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-2.djvu",
+          "bytes": 34591539
+        },
+        {
+          "name": "Brahmasutra.Bhasya.of.Sri.Madhvacharya-Voulme-3.djvu",
+          "bytes": 48330835
+        }
+      ],
+      "coverage_note": "Three-volume Sanskrit scan/OCR set explicitly titled for Madhva’s Brahmasūtra Bhāṣya with the glosses of Jayatīrtha, Vyāsatīrtha, and Rāghavendratīrtha. OCR is noisy; full line-by-line transcription and locator coverage have not been verified."
+    },
+    {
+      "key": "madhva-1922-volume-4",
+      "works": [
+        "madhva"
+      ],
+      "internet_archive_item": "in.ernet.dli.2015.284170",
+      "item_url": "https://archive.org/details/in.ernet.dli.2015.284170",
+      "item_title": "The Brahmasutra Bhashya Of Madhvacharya Vol Iv",
+      "item_creator": "R. Raghavendracharya",
+      "publication_year": 1922,
+      "edition_description": "Sanskrit edition, Government Branch Press, Mysore; 533-page scan/OCR item.",
+      "license_url": null,
+      "reuse_basis": "Internet Archive metadata reviewed did not provide a license URL. The publication year is recorded as source information; reuse status has not been independently established.",
+      "source_status": "downloaded source OCR; unproofread; separate witness, not mapped into reader",
+      "coverage_note": "The front matter identifies this as the fourth volume and describes material in Brahmasutra Adhyaya 1, Pada 3. It is not a full-work source by itself and does not establish the coverage of the separate three-volume set.",
+      "files": [
+        {
+          "path": "madhva-brahma-sutra-bhashya-1922-volume-4-ia-ocr.txt",
+          "source_filename": "2015.284170.The-Brahmasutra_djvu.txt",
+          "download_url": "https://archive.org/download/in.ernet.dli.2015.284170/2015.284170.The-Brahmasutra_djvu.txt",
+          "bytes": 1636324,
+          "sha256": "54d386d96cfa04f596b5471d8f6557fa896bff6128e74647ed31c31e800fbd43"
+        }
+      ],
+      "format_note": "Internet Archive DjVuTXT OCR in Devanagari; unproofread and affected by OCR errors."
     },
     {
       "key": "srikantha-dipika",
@@ -258,12 +342,42 @@
     {
       "work": "baladeva",
       "item_url": "https://archive.org/details/GovindaBhasyaByBaladevavidyabhusana",
-      "reason": "The available OCR is severely garbled and the Internet Archive item has no reuse licence metadata. The 1919 Vasu item is an English translation, not a clean Sanskrit source."
+      "reason": "A full Devanāgarī scan exists, but its OCR is unusable; a later Devanāgarī OCR is noisy and has no clear reuse license.",
+      "source_status": "found-online; not bundled",
+      "additional_item_urls": [
+        "https://archive.org/details/GovindaBhasya.KrsnadasBaba",
+        "https://archive.org/details/govinda-bhasya.-krsnadas-baba"
+      ],
+      "source_evidence": "The first item has a full Devanāgarī scan, Gonvindabhasya.pdf (68,798,601 bytes), but its IA OCR has 0 Devanāgarī characters and is image-noise. The second item has a noisy Devanāgarī IA OCR; front matter identifies a Vikrama Saṃvat 2011 edition (about 1954).",
+      "reuse_status": "No reuse license metadata for the identified editions; the later OCR is not bundled pending a clear reuse basis."
     },
     {
       "work": "vijnanabhikshu",
       "item_url": "https://archive.org/details/VijnmtabhyaTripathi",
-      "reason": "The available edition identifies a 1979 publication and has no reuse licence metadata; not copied into the repository."
+      "reason": "A complete Devanāgarī source exists online, but the identified 1979 edition and the repository transcription have no clear redistribution license.",
+      "source_status": "found-online; not bundled",
+      "additional_item_urls": [
+        "https://archive.org/details/vijnanamrtabhasya_1979",
+        "https://github.com/vishvAsa/AgamaH/tree/413e0490c0457c63f1393fe3d09290c21c956ca1/AryaH/hinduism/branches/sAnkhyam/vijnAna-bhixuH_brahma-sUtra-bhAShyam/sarva-prastutiH"
+      ],
+      "source_evidence": "The IA item provides a complete Devanāgarī OCR and scan of Kedāranātha Tripāṭhī’s 1979 BHU edition. The vishvAsa/AgamaH commit above contains 16 files covering four Adhyāyas and four Pādas each.",
+      "reuse_status": "The IA item has no reuse license metadata; the GitHub repository has no clear license. Not copied into this public repository pending a reuse basis."
+    },
+    {
+      "work": "madhva",
+      "item_url": "https://github.com/vishvAsa/mAdhvam/tree/a0b75c8288360b705a88409c155b0bfb12c22a35/tattvam/madhvaH/bhAShyam/sarva-prastutiH",
+      "reason": "A complete Devanagari transcription is organized into all four Adhyayas, all sixteen Padas, and 223 adhikarana files. The repository has no license file; its source index attributes the base text to SanskritDocuments.org and records terms prohibiting copying/reposting for website promotion or commercial use without permission.",
+      "source_status": "found-online; full four-adhyaya transcription",
+      "source_evidence": "The source tree has chapter folders for Adhyayas 1–4, four Pada folders per Adhyaya, and its final 4.4 file closes with the Brahmasutra-bhashya colophon for Adhyaya 4, Pada 4. A first-adhikarana file includes the Madhva bhashya and named Sanskrit commentaries.",
+      "reuse_status": "Do not copy the repository transcription into this site without permission. The old Internet Archive scan/OCR sources are separately recorded and may be used for source comparison.",
+      "source_revision": "a0b75c8288360b705a88409c155b0bfb12c22a35",
+      "adhikarana_file_count_by_adhyaya": {
+        "1": 40,
+        "2": 55,
+        "3": 93,
+        "4": 35
+      },
+      "adhikarana_file_count_total": 223
     }
   ],
   "commentary_coverage": [
@@ -341,8 +455,10 @@
       "source_paths": [
         "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-ia-ocr-volume-1.txt",
         "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-ia-ocr-volume-2.txt",
-        "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-ia-ocr-volume-3.txt"
-      ]
+        "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-ia-ocr-volume-3.txt",
+        "Scriptures/Data/BrahmaSutraSources/madhva-brahma-sutra-bhashya-1922-volume-4-ia-ocr.txt"
+      ],
+      "source_note": "The bundled three-volume IA OCR set and a separate 1922 vol. IV witness are unproofread; neither is mapped into the reader. A complete four-adhyaya Devanagari transcription was found in vishvAsa/mAdhvam but is not bundled because its source index states no-reposting terms and the repo has no license file."
     },
     {
       "id": "baladeva",
@@ -422,5 +538,28 @@
         "Scriptures/Data/BrahmaSutraSources/srikantha-shrikanthi-bhashya-appayya-dipika-ia-ocr.txt"
       ]
     }
-  ]
+  ],
+  "audit_updated_at_utc": "2027-01-01T14:43:34Z",
+  "source_audit_summary": {
+    "catalogued_commentaries": 15,
+    "online_sanskrit_source_identified": 15,
+    "repository_mapped_full_work_sources": 5,
+    "repository_mapped_source_routes": [
+      "shankara",
+      "ramanuja",
+      "nimbarka",
+      "vachaspati-misra",
+      "govindananda"
+    ],
+    "route_coverage_caveat": "Vācaspati Miśra’s four chapter pages are mapped, but the source manifest records 550 locator occurrences and 548 distinct locators; it is not a verified canonical 555-sūtra sequence.",
+    "independently_verified_complete": 0,
+    "not_bundled_due_unverified_reuse": 3,
+    "catalog_entries_removed": 0,
+    "bundled_in_this_folder": {
+      "internet_archive_ocr_text_files": 13,
+      "internet_archive_source_pdf_scans": 1
+    },
+    "definition": "Source location or an unproofread OCR/scan is not a complete, proofread, or independently verified reader transcription.",
+    "completion_interpretation": "independently_verified_complete=0 means no source was collated line by line in this audit; it does not mean no complete source witness exists. Rāmānuja has pinned complete Wikisource volumes, and a complete four-Adhyāya Madhva Sanskrit source tree was located externally but is not bundled because of its stated no-reposting terms."
+  }
 }
