@@ -1,0 +1,3688 @@
+{
+  "title": "Laghu Śaṅkha Smṛti, chapter 1",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 3 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (laghu-sankha-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains a single chapter (71 numbered verses) ending with its colophon.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/laghu-sankha-smriti-ocr.txt",
+    "sha256": "8bc032af6456287e8741ad85aff9c994147ba4975c0f4b3068055a9e3b685a59",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3), file laghu-sankha-smriti-ocr.txt. Opening word, title, invocation, chapter heading, topic heading, all 71 numbered verses, and the closing colophon are retained in order. Omitted as running headers, page numbers, and scan/markup artifacts: lines 3 (९), 5 (4 द--), 11 ([1), 29, 61 (९५४५५), 64, 100, 130 (८६), 133 (१४९२), 136, 173, 202 (१४९१४), 205, and 235; the leading page numeral ५ and trailing ॥/॥> around the title; standalone bars, backslashes, brackets, parentheses, and the parenthetical scanner numeral (१) at line 182; dandas/punctuation .,;:।॥; and trailing printed verse numerals. Parentheses embedded inside OCR tokens are retained. All other OCR spellings, accents, ZWNJs, apostrophes, fused forms, and whitespace token boundaries are preserved without silent repair. Printed verse markers are frequently corrupt, missing, duplicated, or displaced (see uncertainties for 1.5, 1.9, 1.19, 1.29, 1.34, 1.39, 1.45–1.46, 1.49, 1.51–1.52, 1.54, 1.59, 1.69–1.71); numbered units are normalized sequentially as 1.1–1.71. English translations and all per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked heavily in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; the tokenizer only strips .,;:।॥ and splits whitespace. No Devanāgarī spelling is silently normalized or repaired. Running headers, page numbers, scan/markup artifacts, and printed verse numerals are omitted from the witness text; parentheses embedded inside tokens are retained. OCR-corrupt readings are marked heavily in the glosses and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and often state explicitly where OCR damage makes the sense uncertain.",
+  "verses": [
+    {
+      "number": "1.opening",
+      "translation": "Now [opening word; OCR-corrupt].",
+      "words": [
+        {
+          "deva": "अयव",
+          "gloss": "now [OCR-corrupt form of अथ; uncertain]"
+        }
+      ]
+    },
+    {
+      "number": "1.title",
+      "translation": "The Laghu Śaṅkha Smṛti [OCR-corrupt title].",
+      "words": [
+        {
+          "deva": "ठधुराद्खस्स्रतिः",
+          "gloss": "Laghu Śaṅkha Smṛti [OCR-corrupt title form for लघुशङ्खस्मृतिः]"
+        }
+      ]
+    },
+    {
+      "number": "1.invocation",
+      "translation": "Homage to Śrī Gaṇeśa.",
+      "words": [
+        {
+          "deva": "श्रीगणेशाय",
+          "gloss": "to Śrī Gaṇeśa"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        }
+      ]
+    },
+    {
+      "number": "1.heading",
+      "translation": "First chapter.",
+      "words": [
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "first chapter"
+        }
+      ]
+    },
+    {
+      "number": "1.topic",
+      "translation": "Now the statement of the fruit of iṣṭāpūrta and karma [OCR-corrupt heading].",
+      "words": [
+        {
+          "deva": "अथेषटापूरतकमणोः",
+          "gloss": "of iṣṭāpūrta and karma [OCR-fused/corrupt; perhaps अथेष्टापूर्तकर्मणोः]"
+        },
+        {
+          "deva": "फलाभिधानवर्भनम्‌",
+          "gloss": "statement/description of the fruit [OCR-corrupt for फलाभिधानवर्णनम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.1",
+      "translation": "Iṣṭāpūrta is to be performed by a brāhmaṇa especially; by iṣṭa he obtains heaven, and by pūrta he obtains liberation [OCR corrupt in several places].",
+      "words": [
+        {
+          "deva": "इष्टपूतो",
+          "gloss": "iṣṭa-pūrta [OCR-corrupt for इष्टापूर्तं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed / but"
+        },
+        {
+          "deva": "कतं्यौ",
+          "gloss": "is to be done [OCR-corrupt for कर्तव्यं]"
+        },
+        {
+          "deva": "व्राह्मणेन",
+          "gloss": "by a brāhmaṇa [OCR form of ब्राह्मणेन]"
+        },
+        {
+          "deva": "विरोषतः",
+          "gloss": "especially [OCR-corrupt for विशेषतः]"
+        },
+        {
+          "deva": "इष्टेन",
+          "gloss": "by iṣṭa"
+        },
+        {
+          "deva": "छभते",
+          "gloss": "he obtains [OCR-corrupt for लभते]"
+        },
+        {
+          "deva": "स्वगं",
+          "gloss": "heaven [OCR-corrupt for स्वर्गं]"
+        },
+        {
+          "deva": "मों",
+          "gloss": "liberation [OCR-corrupt; probably मोक्षं]"
+        },
+        {
+          "deva": "पूतन",
+          "gloss": "by pūrta [OCR-corrupt; probably पूर्तेन]"
+        },
+        {
+          "deva": "विन्दति",
+          "gloss": "he obtains / attains"
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "translation": "Even for one day, O son of Kuntī, one should provide water standing on the ground; it carries families across where a cow's thirst is relieved [OCR uncertain in places].",
+      "words": [
+        {
+          "deva": "एकाहमपि",
+          "gloss": "even for one day [fused एकाहम् अपि]"
+        },
+        {
+          "deva": "कौन्तेय",
+          "gloss": "O son of Kuntī"
+        },
+        {
+          "deva": "भूमिष्ठमुदकं",
+          "gloss": "water standing on the ground [fused भूमिष्ठम् उदकम्]"
+        },
+        {
+          "deva": "कुर",
+          "gloss": "make / provide [imperative]"
+        },
+        {
+          "deva": "कुलानि",
+          "gloss": "families"
+        },
+        {
+          "deva": "तारयेत्सप्न",
+          "gloss": "it saves [fused तारयेत् + uncertain सप्न; OCR corrupt]"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "गोवितृपा",
+          "gloss": "satisfaction/thirstlessness of a cow [uncertain compound; cf. गो-वितृषा]"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "would be / becomes"
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "translation": "The worlds that are declared obtainable by the gift of land and by the gift of a cow, those worlds a mortal may attain by planting trees [OCR fused and corrupt in places].",
+      "words": [
+        {
+          "deva": "भूमिदानेन",
+          "gloss": "by the gift of land"
+        },
+        {
+          "deva": "यो",
+          "gloss": "which [OCR for ये]"
+        },
+        {
+          "deva": "छोका",
+          "gloss": "worlds [OCR-corrupt for लोकाः]"
+        },
+        {
+          "deva": "गोदानेन",
+          "gloss": "by the gift of a cow"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कीतिताः",
+          "gloss": "declared / praised [OCR for कीर्तिताः]"
+        },
+        {
+          "deva": "तास्छाकान्प्रापनुयुम््॑याः",
+          "gloss": "those worlds a mortal may attain [heavily fused/corrupt; perhaps ताँल्लोकान्प्राप्नुयान्मर्त्यः]"
+        },
+        {
+          "deva": "पादपानां",
+          "gloss": "of trees / plants"
+        },
+        {
+          "deva": "प्ररोहण",
+          "gloss": "planting / causing to grow [uncertain; perhaps प्ररोपणे]"
+        }
+      ]
+    },
+    {
+      "number": "1.4",
+      "translation": "Whoever restores fallen ponds, wells, tanks, and temples of the deities obtains the fruit of pūrta [OCR corrupt in the last compound].",
+      "words": [
+        {
+          "deva": "वापीकूपतडागानि",
+          "gloss": "ponds, wells, and tanks"
+        },
+        {
+          "deva": "देवतायतनानि",
+          "gloss": "temples/shrines of deities"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पतितान्युद्धरेयस्तु",
+          "gloss": "fallen ones he should raise up [fused पतितानि + उद्धरेत् + तु?]"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "पूतेफलमश्ुते",
+          "gloss": "obtains the fruit of pūrta [OCR-corrupt for पूर्तफलमश्नुते]"
+        }
+      ]
+    },
+    {
+      "number": "1.5",
+      "translation": "Agnihotra, austerity, truth, and likewise the preservation of the Vedas, hospitality, and Vaiśvadeva are called iṣṭa [OCR forms in places].",
+      "words": [
+        {
+          "deva": "अग्निहोत्रं",
+          "gloss": "Agnihotra"
+        },
+        {
+          "deva": "तपः",
+          "gloss": "austerity"
+        },
+        {
+          "deva": "सत्यं",
+          "gloss": "truth"
+        },
+        {
+          "deva": "वेदानां",
+          "gloss": "of the Vedas"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed [चैव]"
+        },
+        {
+          "deva": "धारणम्‌",
+          "gloss": "preservation / retention"
+        },
+        {
+          "deva": "आतिश्यं",
+          "gloss": "hospitality [OCR-corrupt for आतिथ्यं]"
+        },
+        {
+          "deva": "वश्रदेवं",
+          "gloss": "Vaiśvadeva [OCR-corrupt for वैश्वदेवं]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "इष्टमित्यभिधीयते",
+          "gloss": "is called iṣṭa [fused इष्टम् इति अभिधीयते]"
+        }
+      ]
+    },
+    {
+      "number": "1.6",
+      "translation": "Iṣṭāpūrta [belongs] to the twice-born; [it is] a common means of dharma; a person becomes entitled [to it?], but not in the Vedic [rite?] [OCR corrupt throughout].",
+      "words": [
+        {
+          "deva": "इष्रापूतो",
+          "gloss": "iṣṭāpūrta [OCR-corrupt for इष्टापूर्तं]"
+        },
+        {
+          "deva": "त",
+          "gloss": "but / indeed [OCR for तु]"
+        },
+        {
+          "deva": "द्विजातीनां",
+          "gloss": "of the twice-born"
+        },
+        {
+          "deva": "सामान्यो",
+          "gloss": "common [सामान्यः/सामान्यम्]"
+        },
+        {
+          "deva": "(ये)",
+          "gloss": "who / which [OCR parenthetical; perhaps यो]"
+        },
+        {
+          "deva": "धघमसाधने",
+          "gloss": "means of dharma [OCR-corrupt for धर्मसाधने]"
+        },
+        {
+          "deva": "अधिकारी",
+          "gloss": "entitled person"
+        },
+        {
+          "deva": "भवेश्नद्रः",
+          "gloss": "would become [fused/corrupt भवेत् + ?; uncertain]"
+        },
+        {
+          "deva": "पूत",
+          "gloss": "pūrta [OCR?] / purified"
+        },
+        {
+          "deva": "धमं",
+          "gloss": "dharma [OCR-corrupt for धर्मं]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वेदविके",
+          "gloss": "in the Vedic [rite?] [OCR-corrupt; perhaps वैदिके]"
+        }
+      ]
+    },
+    {
+      "number": "1.7",
+      "translation": "As long as the bones of a man remain in the Ganges, for so many thousand years he is honored in the world of heaven [OCR fused and corrupt in places].",
+      "words": [
+        {
+          "deva": "यावदस्थीनि",
+          "gloss": "as long as the bones [यावद् अस्थीनि]"
+        },
+        {
+          "deva": "गङ्गायां",
+          "gloss": "in the Ganges"
+        },
+        {
+          "deva": "तिष्ठन्ति",
+          "gloss": "remain / stand"
+        },
+        {
+          "deva": "पुरूपस्य",
+          "gloss": "of a man [OCR-corrupt for पुरुषस्य]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तावद्रषसहस्नाणिस्गेलोके",
+          "gloss": "for so many thousands of years in the world of heaven [heavily fused/corrupt; perhaps तावद्वर्षसहस्राणि स्वर्गलोके]"
+        },
+        {
+          "deva": "महीयते",
+          "gloss": "he is honored / magnified"
+        }
+      ]
+    },
+    {
+      "number": "1.8",
+      "translation": "To the gods and the fathers one should offer a handful of water in water; and for those dead without rites one should offer a handful of water on dry ground [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "देवतानां",
+          "gloss": "of the gods"
+        },
+        {
+          "deva": "पितृणां",
+          "gloss": "of the fathers"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "जटे",
+          "gloss": "in water [OCR-corrupt for जले]"
+        },
+        {
+          "deva": "दद्राजराञ्जलिम",
+          "gloss": "one should give a handful of water [heavily fused/corrupt; perhaps दद्याज्जलाञ्जलिम्]"
+        },
+        {
+          "deva": "असंस्करृतमृतानां",
+          "gloss": "of those dead without rites [OCR-corrupt for असंस्कृतमृतानां]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्थले",
+          "gloss": "on dry ground / on the spot"
+        },
+        {
+          "deva": "दयाजटाञ्जयिम्‌",
+          "gloss": "one should give a handful of water [OCR-corrupt; perhaps दद्याज्जलाञ्जलिम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.9",
+      "translation": "On the eleventh day, for whose dead person a bull is released, he is freed from the world of the dead and goes to the world of heaven [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "एकादशाहे",
+          "gloss": "on the eleventh [day]"
+        },
+        {
+          "deva": "प्रेतस्य",
+          "gloss": "of the dead person"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "चोस्प्रज",
+          "gloss": "is released [OCR-corrupt for चोत्सृज्यते?]"
+        },
+        {
+          "deva": "(ज्य)",
+          "gloss": "is released? [OCR parenthetical fragment; perhaps the ending -ज्यते]"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they / for him? [uncertain; maybe ते?]"
+        },
+        {
+          "deva": "वृपः",
+          "gloss": "a bull [OCR-corrupt for वृषः]"
+        },
+        {
+          "deva": "मुच्यते",
+          "gloss": "he is freed"
+        },
+        {
+          "deva": "व्रेतरोकाच्च",
+          "gloss": "and from the world of the dead [OCR-corrupt for प्रेतलोकाच्च]"
+        },
+        {
+          "deva": "स्वगटोकं",
+          "gloss": "to the world of heaven [OCR-corrupt for स्वर्गलोकं]"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "गच्छति",
+          "gloss": "goes"
+        }
+      ]
+    },
+    {
+      "number": "1.10",
+      "translation": "Many sons are to be desired; if even one goes to Gayā, or sacrifices with an Aśvamedha, or releases a dark bull [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "एष्टव्या",
+          "gloss": "to be desired [इष्टव्याः]"
+        },
+        {
+          "deva": "वहवः",
+          "gloss": "many [OCR-corrupt for बहवः]"
+        },
+        {
+          "deva": "पुत्रा",
+          "gloss": "sons"
+        },
+        {
+          "deva": "यद्येकोऽपि",
+          "gloss": "if even one [fused यदि एकः अपि]"
+        },
+        {
+          "deva": "गयां",
+          "gloss": "to Gayā"
+        },
+        {
+          "deva": "व्रजेत्‌",
+          "gloss": "would go"
+        },
+        {
+          "deva": "यजेत",
+          "gloss": "he should sacrifice"
+        },
+        {
+          "deva": "चाश्वमेधेन",
+          "gloss": "and with an Aśvamedha [fused च अश्वमेधेन]"
+        },
+        {
+          "deva": "नीं",
+          "gloss": "dark/blue [OCR-corrupt; perhaps नीलं]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "वपमुत्छजेत्‌",
+          "gloss": "he should release a bull [OCR-corrupt for वृषमुत्सृजेत्]"
+        }
+      ]
+    },
+    {
+      "number": "1.11",
+      "translation": "He is reddish in color, pale in face and tail; white in hooves and horns he is remembered as a black bull [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "खोदितो",
+          "gloss": "reddish? [OCR-corrupt; Bṛhaspati parallel reads लोहितो]"
+        },
+        {
+          "deva": "यतु",
+          "gloss": "who indeed [OCR for यस्तु]"
+        },
+        {
+          "deva": "वर्णन",
+          "gloss": "in color [OCR for वर्णेन]"
+        },
+        {
+          "deva": "मुखे",
+          "gloss": "in the face"
+        },
+        {
+          "deva": "पुच्छे",
+          "gloss": "in the tail"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / and"
+        },
+        {
+          "deva": "पाण्डुरः",
+          "gloss": "pale / whitish"
+        },
+        {
+          "deva": "श्वेतः",
+          "gloss": "white"
+        },
+        {
+          "deva": "प्ुरविपाणाभ्यां",
+          "gloss": "in hooves and horns [OCR-corrupt; perhaps खुरविषाणाभ्यां]"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed [वै]"
+        },
+        {
+          "deva": "नीटघ्रपः",
+          "gloss": "black bull [heavily OCR-corrupt; perhaps नीलवृषः]"
+        },
+        {
+          "deva": "स्मृतः",
+          "gloss": "is remembered / declared"
+        }
+      ]
+    },
+    {
+      "number": "1.12",
+      "translation": "The ninefold śrāddha at three fortnights, at six months, monthly and yearly—his fathers fall if a twice-born eats [the offering] in a calamity [OCR corrupt].",
+      "words": [
+        {
+          "deva": "नवश्राद्ध'",
+          "gloss": "ninefold śrāddha [OCR apostrophe]"
+        },
+        {
+          "deva": "त्रिपक्षे",
+          "gloss": "in three fortnights"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "षण्मासे",
+          "gloss": "at six months"
+        },
+        {
+          "deva": "मासिकेऽच्दिके",
+          "gloss": "monthly and yearly [OCR-corrupt for मासिकाब्दिके]"
+        },
+        {
+          "deva": "पतन्ति",
+          "gloss": "fall"
+        },
+        {
+          "deva": "पुरुष",
+          "gloss": "the fathers? [OCR-corrupt; perhaps पितरः] / men?"
+        },
+        {
+          "deva": "स्तस्य",
+          "gloss": "of him [fused स + तस्य? or स्तस्य?]"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "मुटक्तऽनापदि",
+          "gloss": "eats in calamity? [OCR-corrupt; perhaps भुङ्क्तेऽनापदि]"
+        },
+        {
+          "deva": "दिजः",
+          "gloss": "twice-born [OCR for द्विजः]"
+        }
+      ]
+    },
+    {
+      "number": "1.13",
+      "translation": "Whoever does not perform these sixteen ekodiṣṭa offerings is not freed from the state of the dead even by a hundred śrāddhas [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "यस्येतानि",
+          "gloss": "whoever these [fused यस्य एतानि]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुवीत",
+          "gloss": "he performs [OCR for कुर्वीत]"
+        },
+        {
+          "deva": "ण्कोदिष्टानि",
+          "gloss": "ekodiṣṭa offerings [OCR-corrupt prefix; perhaps एकोदिष्टानि]"
+        },
+        {
+          "deva": "पोडश",
+          "gloss": "sixteen [OCR for षोडश]"
+        },
+        {
+          "deva": "प्रेततो",
+          "gloss": "from the state of the dead [OCR for प्रेतत्वात्?]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "(त्वान्न)",
+          "gloss": "from the state [OCR parenthetical fragment -त्वात् / त्वान्न; uncertain]"
+        },
+        {
+          "deva": "विमुच्येत",
+          "gloss": "he would be freed"
+        },
+        {
+          "deva": "कृतेः",
+          "gloss": "by performed [OCR for कृतैः?]"
+        },
+        {
+          "deva": "श्राद्धशतैरपि",
+          "gloss": "even by a hundred śrāddhas [fused श्राद्धशतैः अपि]"
+        }
+      ]
+    },
+    {
+      "number": "1.14",
+      "translation": "A twice-born who abandons the ekodiṣṭa and performs the pārvaṇa—know him to be a killer of his mother and father [OCR corrupt].",
+      "words": [
+        {
+          "deva": "एकोदिषटं",
+          "gloss": "ekodiṣṭa offering [OCR for एकोदिष्टं]"
+        },
+        {
+          "deva": "परित्यज्य",
+          "gloss": "having abandoned"
+        },
+        {
+          "deva": "पावणं",
+          "gloss": "pārvaṇa [OCR for पार्वणं]"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "performs [कुरुते/कुर्वीत?]"
+        },
+        {
+          "deva": "दिजः",
+          "gloss": "twice-born [द्विजः]"
+        },
+        {
+          "deva": "अमूर",
+          "gloss": "him [OCR-corrupt; perhaps अमूढं / तम्?]"
+        },
+        {
+          "deva": "तद्धिजानीयास्स",
+          "gloss": "one should know him [fused तं विजानीयात् स?]"
+        },
+        {
+          "deva": "मात",
+          "gloss": "mother [मातृ?]"
+        },
+        {
+          "deva": "पितरघातकः",
+          "gloss": "killer of the father [पितृघातकः?]"
+        }
+      ]
+    },
+    {
+      "number": "1.15",
+      "translation": "After sapinḍīkaraṇa the son [should perform the rites] yearly; month by month, as for him, and likewise year by year [OCR corrupt].",
+      "words": [
+        {
+          "deva": "सपिण्डीकरणादृष्व",
+          "gloss": "after sapinḍīkaraṇa [OCR-corrupt for सपिण्डीकरणादूर्ध्वं]"
+        },
+        {
+          "deva": "प्रतिसंवत्सरं",
+          "gloss": "year by year"
+        },
+        {
+          "deva": "सुतः",
+          "gloss": "the son"
+        },
+        {
+          "deva": "प्रतिमासं",
+          "gloss": "month by month"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as / according to"
+        },
+        {
+          "deva": "तम्य",
+          "gloss": "of him [OCR-corrupt for तस्य]"
+        },
+        {
+          "deva": "प्रतिसंवत्सरं",
+          "gloss": "year by year"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        }
+      ]
+    },
+    {
+      "number": "1.16",
+      "translation": "After sapinḍīkaraṇa, wherever the offering is made, there he should perform the triad [on the day of death?]; the phrase is OCR-corrupt.",
+      "words": [
+        {
+          "deva": "सपिण्डीकरणादृध्व",
+          "gloss": "after sapinḍīkaraṇa [OCR for सपिण्डीकरणादूर्ध्वं]"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "यत्रोपदीयते",
+          "gloss": "wherever it is offered [fused यत्र उपदीयते]"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "त्रयं",
+          "gloss": "triad"
+        },
+        {
+          "deva": "कुर्याहनयित्वा",
+          "gloss": "he should perform; having ... [fused/corrupt कुर्यात् + अनयित्वा?]"
+        },
+        {
+          "deva": "मरतेऽहनि",
+          "gloss": "on the day of death [OCR मरतेऽहनि for मृतेऽहनि; syntax uncertain]"
+        }
+      ]
+    },
+    {
+      "number": "1.17",
+      "translation": "If his ending [death] is on the new-moon day or in the fortnight of the dead, after sapinḍīkaraṇa the pārvaṇa rule is declared for him [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अमावास्यां",
+          "gloss": "on the new-moon day"
+        },
+        {
+          "deva": "क्षयो",
+          "gloss": "ending/death [क्षयः]"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "व्रेतपस्मे",
+          "gloss": "in the fortnight of the dead [OCR-corrupt for प्रेतपक्षे]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise / or"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "सपिण्डीकरणादृध्वं",
+          "gloss": "after sapinḍīkaraṇa [OCR for सपिण्डीकरणादूर्ध्वं]"
+        },
+        {
+          "deva": "तस्योक्तः",
+          "gloss": "declared for him [fused तस्य उक्तः]"
+        },
+        {
+          "deva": "पावेणो",
+          "gloss": "pārvaṇa [OCR for पार्वणो]"
+        },
+        {
+          "deva": "विधिः",
+          "gloss": "rule/rite"
+        }
+      ]
+    },
+    {
+      "number": "1.18",
+      "translation": "By merely taking up the triple staff, the state of the dead does not arise; when the eleventh day has arrived, the pārvaṇa rite is prescribed [OCR corrupt].",
+      "words": [
+        {
+          "deva": "त्रिदष्डग्रहणादेव",
+          "gloss": "by merely the taking of the triple staff [OCR-corrupt for त्रिदण्डग्रहणादेव]"
+        },
+        {
+          "deva": "प्रेतस्य",
+          "gloss": "of the dead [perhaps प्रेतत्वं 'state of the dead'?]"
+        },
+        {
+          "deva": "नेव",
+          "gloss": "not indeed [न एव]"
+        },
+        {
+          "deva": "जायते",
+          "gloss": "arises"
+        },
+        {
+          "deva": "प्राप्ते",
+          "gloss": "when arrived"
+        },
+        {
+          "deva": "चेका",
+          "gloss": "and one [fused च एका? perhaps एकादशे?]"
+        },
+        {
+          "deva": "दृशदिने",
+          "gloss": "on the eleventh day? [OCR-corrupt; perhaps दशमे/एकादशे दिने]"
+        },
+        {
+          "deva": "पार्वणं",
+          "gloss": "pārvaṇa"
+        },
+        {
+          "deva": "तु",
+          "gloss": "indeed / but"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed"
+        }
+      ]
+    },
+    {
+      "number": "1.19",
+      "translation": "How should the son perform sapinḍīkaraṇa for the mother? With the paternal grandmother and the others, her sapinḍīkaraṇa is remembered [declared] [OCR corrupt].",
+      "words": [
+        {
+          "deva": "मातुः",
+          "gloss": "of the mother"
+        },
+        {
+          "deva": "सपिष्डीकरणं",
+          "gloss": "sapinḍīkaraṇa [OCR-corrupt for सपिण्डीकरणं]"
+        },
+        {
+          "deva": "कथं",
+          "gloss": "how"
+        },
+        {
+          "deva": "कायं",
+          "gloss": "to be done [कार्यं]"
+        },
+        {
+          "deva": "भवेत्मुतेः",
+          "gloss": "would be by the son? [fused भवेत् + सुतः? OCR-corrupt; perhaps भवेत्सुतः]"
+        },
+        {
+          "deva": "पितामहीसह",
+          "gloss": "together with the paternal grandmother [fused पितामही + सह]"
+        },
+        {
+          "deva": "द्यादिभि)स्तस्याः",
+          "gloss": "and the others, of her [heavily fused/corrupt; perhaps आदिभिः + तस्याः?]"
+        },
+        {
+          "deva": "सपिण्डीकरणं",
+          "gloss": "sapinḍīkaraṇa"
+        },
+        {
+          "deva": "स्मृतम्‌",
+          "gloss": "is remembered / declared"
+        }
+      ]
+    },
+    {
+      "number": "1.20",
+      "translation": "For the dead woman, sapinḍīkaraṇa [is declared]; even though dead, indeed it is not to be done ... [OCR severe; sense uncertain].",
+      "words": [
+        {
+          "deva": "कव्यं",
+          "gloss": "for the dead woman? [OCR-corrupt; perhaps प्रमीतायाः?]"
+        },
+        {
+          "deva": "प्रव्युप(तु",
+          "gloss": "[OCR-corrupt token प्रव्युप(तु]"
+        },
+        {
+          "deva": "प्रमी)",
+          "gloss": "[OCR-corrupt token प्रमी)]"
+        },
+        {
+          "deva": "तायाः",
+          "gloss": "of her? [OCR-corrupt for तायाः?]"
+        },
+        {
+          "deva": "सपिप्डीकरणं",
+          "gloss": "sapinḍīkaraṇa [OCR सपिप्डीकरणं]"
+        },
+        {
+          "deva": "खियाः",
+          "gloss": "of a woman [OCR-corrupt for स्त्रियाः/स्त्रियाः?]"
+        },
+        {
+          "deva": "मृताऽ(भर््राञ)पि",
+          "gloss": "even though dead [OCR-corrupt fused मृताऽ(भर््राञ)पि]"
+        },
+        {
+          "deva": "हि",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कतंव्यं",
+          "gloss": "to be done [OCR कतंव्यं for कर्तव्यं]"
+        },
+        {
+          "deva": "चसमन्त्राहतित्रतेः",
+          "gloss": "[heavily OCR-corrupt fused form; sense uncertain]"
+        }
+      ]
+    },
+    {
+      "number": "1.21",
+      "translation": "First the piṇḍa for the mother, then for the father, then for the father's father [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "मातुः",
+          "gloss": "of the mother"
+        },
+        {
+          "deva": "प्रथमतः",
+          "gloss": "first"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "rice-ball/piṇḍa"
+        },
+        {
+          "deva": "निर्विपेदुत्रिकायुतः",
+          "gloss": "he should offer; son? [heavily fused/corrupt; perhaps निर्वपेत् पुत्रिका? / निर्वपेत् सुतः]"
+        },
+        {
+          "deva": "दहितीयं",
+          "gloss": "second [OCR-corrupt for द्वितीयं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "पितुस्तप्यास्तीय",
+          "gloss": "for the father, and the third [heavily fused/corrupt; perhaps पितुस्तस्यास्तृतीयं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "पितुः",
+          "gloss": "of the father"
+        },
+        {
+          "deva": "पितुः",
+          "gloss": "of the father [i.e., grandfather?]"
+        }
+      ]
+    },
+    {
+      "number": "1.22",
+      "translation": "Then one joined with a knower of mantra, [though] bodily [impure?], is a defiler of the row; Yama declared him free of fault—he indeed is a purifier of the row [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now / then"
+        },
+        {
+          "deva": "चन्मन्त्रविदयुक्तः",
+          "gloss": "and a knower of mantra joined? [heavily fused/corrupt; possibly चेन्मन्त्रविदा युक्तः]"
+        },
+        {
+          "deva": "शारीरः",
+          "gloss": "bodily / physical"
+        },
+        {
+          "deva": "परदाक्तिदुपणेः",
+          "gloss": "row-defiler? [heavily OCR-corrupt; perhaps पङ्क्तिदूषकः / परदोष?]"
+        },
+        {
+          "deva": "अदोष",
+          "gloss": "faultless [अदोष?]"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "यमः",
+          "gloss": "Yama"
+        },
+        {
+          "deva": "प्राह",
+          "gloss": "declared / said"
+        },
+        {
+          "deva": "पङ्क्तिपावन",
+          "gloss": "purifier of the row"
+        },
+        {
+          "deva": "ण्व",
+          "gloss": "indeed? [heavily OCR-corrupt; perhaps एव]"
+        },
+        {
+          "deva": "सः",
+          "gloss": "he"
+        }
+      ]
+    },
+    {
+      "number": "1.23",
+      "translation": "Whatever pure [things] of a person remain in his stomach, O Bhārata, those alone of him are to be honored, not the bodies of embodied beings [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "यानि",
+          "gloss": "those which"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whom"
+        },
+        {
+          "deva": "पवित्राणि",
+          "gloss": "pure"
+        },
+        {
+          "deva": "कुभ्नौ",
+          "gloss": "in the stomach? [OCR-corrupt for कुक्षौ]"
+        },
+        {
+          "deva": "तिष्ठन्ति",
+          "gloss": "remain"
+        },
+        {
+          "deva": "भारत",
+          "gloss": "O Bhārata"
+        },
+        {
+          "deva": "तानि",
+          "gloss": "those"
+        },
+        {
+          "deva": "तस्येव",
+          "gloss": "of him indeed [तस्य एव?]"
+        },
+        {
+          "deva": "पूज्यानि",
+          "gloss": "to be honored [पूज्यानि]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शरीराणि",
+          "gloss": "bodies"
+        },
+        {
+          "deva": "देहिनाम",
+          "gloss": "of embodied beings"
+        }
+      ]
+    },
+    {
+      "number": "1.24",
+      "translation": "The remnant of the agnau-karaṇa should be caused to be given in the vessel of the fathers; but one should not give [it] to the fathers in the Vaiśvadeva [rite] [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अग्नोकरणशेषं",
+          "gloss": "remainder of the agnau-karaṇa [OCR for अग्नौकरणशेषं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "पितृपात्रे",
+          "gloss": "in the vessel of the fathers"
+        },
+        {
+          "deva": "प्रदापयेत्‌",
+          "gloss": "one should cause to be given"
+        },
+        {
+          "deva": "प्रतिपद्य",
+          "gloss": "having received / attended [uncertain; maybe प्रतिपद्य?]"
+        },
+        {
+          "deva": "पितणां",
+          "gloss": "of the fathers [पितॄणां OCR]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and / but"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दद्याद्रश्वदे",
+          "gloss": "one should give in the Vaiśvadeva [fused दद्यात् + ?; OCR-corrupt for दद्याद्वैश्वदेव?]"
+        },
+        {
+          "deva": "विके",
+          "gloss": "in the [Vaiśvadeva rite] [OCR fragment of वैश्वदेविके]"
+        }
+      ]
+    },
+    {
+      "number": "1.25",
+      "translation": "In earthen vessels and in [other] vessels a twice-born feeds [the fathers] at śrāddha; the giver of food, the taker away, and the eater go to hell [OCR corrupt].",
+      "words": [
+        {
+          "deva": "मृण्मयेषु",
+          "gloss": "in earthen [vessels]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पापु",
+          "gloss": "in vessels? [OCR-corrupt for पात्रेषु?]"
+        },
+        {
+          "deva": "श्राद्ध'",
+          "gloss": "śrāddha [OCR apostrophe]"
+        },
+        {
+          "deva": "भोजयते",
+          "gloss": "feeds / causes to be eaten"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "अन्नदाताऽपहर्तां",
+          "gloss": "giver of food and taker away [fused अन्नदाता + अपहर्ता]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भोक्ता",
+          "gloss": "eater"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "ब्रजेत्‌",
+          "gloss": "would go"
+        }
+      ]
+    },
+    {
+      "number": "1.26",
+      "translation": "Oils given by hand, salt, condiments and the like do not reach the giver; the eater eats the guilt [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "हस्तदत्तास्तु",
+          "gloss": "given by hand, but [fused हस्तदत्ताः तु]"
+        },
+        {
+          "deva": "ये",
+          "gloss": "those which"
+        },
+        {
+          "deva": "स्नेदा",
+          "gloss": "oils/fats [OCR for स्नेहाः]"
+        },
+        {
+          "deva": "खवणव्यञ्जनादयः",
+          "gloss": "salt, condiments, and the like [OCR-corrupt for लवणव्यञ्जनादयः]"
+        },
+        {
+          "deva": "दातारं",
+          "gloss": "the giver"
+        },
+        {
+          "deva": "नोपतिष्ठन्ति",
+          "gloss": "do not reach/approach"
+        },
+        {
+          "deva": "भोक्ता",
+          "gloss": "the eater"
+        },
+        {
+          "deva": "भुदक्तं",
+          "gloss": "what is eaten / eating [OCR-corrupt for भुङ्क्ते?]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "किल्विषम्‌",
+          "gloss": "guilt/sin"
+        }
+      ]
+    },
+    {
+      "number": "1.27",
+      "translation": "When food is offered in an iron vessel, the eater eats [it] as equal to excrement, and the giver goes to hell.",
+      "words": [
+        {
+          "deva": "आयसेन",
+          "gloss": "iron [आयसेन]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "पाजेण",
+          "gloss": "vessel [OCR for पात्रेण]"
+        },
+        {
+          "deva": "यदन्नमुपदीयते",
+          "gloss": "when food is offered [fused यद् अन्नम् उपदीयते]"
+        },
+        {
+          "deva": "भोक्ता",
+          "gloss": "the eater"
+        },
+        {
+          "deva": "विष्ठासमं",
+          "gloss": "equal to excrement [fused विष्ठा-समम्]"
+        },
+        {
+          "deva": "भुङक्ते",
+          "gloss": "eats [OCR for भुङ्क्ते]"
+        },
+        {
+          "deva": "दाता",
+          "gloss": "the giver"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "व्रजेत्‌",
+          "gloss": "would go"
+        }
+      ]
+    },
+    {
+      "number": "1.28",
+      "translation": "Whoever performs a śrāddha and eats at another śrāddha—greatly sinful—his fathers fall, and for that month they are semen-eaters [OCR uncertain].",
+      "words": [
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha [perhaps श्राद्धं]"
+        },
+        {
+          "deva": "कषेतरश्राद्धे",
+          "gloss": "in another śrāddha? [OCR-corrupt fused; perhaps कृत्वेतरश्राद्धे or कुर्वन्नितरश्राद्धे]"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "who indeed"
+        },
+        {
+          "deva": "मुङक्तंऽतिकिहटः",
+          "gloss": "eats, greatly sinful [heavily OCR-corrupt; perhaps भुङ्क्तेऽतिकिल्बिषी]"
+        },
+        {
+          "deva": "पतन्ति",
+          "gloss": "fall"
+        },
+        {
+          "deva": "पितरस्तस्य",
+          "gloss": "his fathers [fused पितरः तस्य]"
+        },
+        {
+          "deva": "तं",
+          "gloss": "that"
+        },
+        {
+          "deva": "मासं",
+          "gloss": "month"
+        },
+        {
+          "deva": "रेतपायिनः",
+          "gloss": "semen-drinkers/eaters [OCR-corrupt; perhaps रेतसो भुजः]"
+        }
+      ]
+    },
+    {
+      "number": "1.29",
+      "translation": "After eating śrāddha one should avoid eating again, travel, carrying loads, study, sexual intercourse, giving, receiving, and homa [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "पुनभ",
+          "gloss": "again [OCR for पुनर्/पुनः]"
+        },
+        {
+          "deva": "जनमध््रानं",
+          "gloss": "eating? and journey [OCR-corrupt fused; perhaps भोजनम् अध्वानम्]"
+        },
+        {
+          "deva": "भाराध्ययनमैथुनम्‌",
+          "gloss": "carrying loads, study, and sexual intercourse [OCR fused]"
+        },
+        {
+          "deva": "दानं",
+          "gloss": "giving"
+        },
+        {
+          "deva": "प्रतिप्रते",
+          "gloss": "receiving [OCR-corrupt for प्रतिग्रहः/प्रतिग्रहे]"
+        },
+        {
+          "deva": "होमः",
+          "gloss": "homa/oblation"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha [perhaps श्राद्धम्]"
+        },
+        {
+          "deva": "भुक्वा",
+          "gloss": "having eaten [OCR for भुक्त्वा]"
+        },
+        {
+          "deva": "वजयेत्‌",
+          "gloss": "one should avoid [OCR for वर्जयेत्]"
+        }
+      ]
+    },
+    {
+      "number": "1.30",
+      "translation": "Having set apart [a space] of the measure of a vyāma, one should offer the piṇḍas there, where the drops do not attain even contact [with them?] [OCR uncertain].",
+      "words": [
+        {
+          "deva": "व्याममात्रं",
+          "gloss": "of the measure of a vyāma (armspan/fathom)"
+        },
+        {
+          "deva": "समुस्सज्य",
+          "gloss": "having set apart / cast [OCR for समुत्सृज्य]"
+        },
+        {
+          "deva": "पिण्डांस्तत्र",
+          "gloss": "the piṇḍas there [fused पिण्डान् तत्र]"
+        },
+        {
+          "deva": "प्रदापयेत्‌",
+          "gloss": "one should cause to be given / offer"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "संस्पशनं",
+          "gloss": "contact / touching [संस्पर्शनं]"
+        },
+        {
+          "deva": "वाऽपि",
+          "gloss": "or even [वा अपि]"
+        },
+        {
+          "deva": "प्राप्नुवन्ति",
+          "gloss": "they attain / reach"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विन्दवः",
+          "gloss": "drops [बिन्दवः]"
+        }
+      ]
+    },
+    {
+      "number": "1.31",
+      "translation": "For those who die without sons, whether men or women, for them too the ekodiṣṭa is to be performed, not the pārvaṇa [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अपुत्रा",
+          "gloss": "without sons"
+        },
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "मृताः",
+          "gloss": "dead"
+        },
+        {
+          "deva": "केचि्पुरुषा",
+          "gloss": "some men [fused केचित् + पुरुषा]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "ल्ियोऽपि",
+          "gloss": "women also [OCR-corrupt for स्त्रियोऽपि]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "तेभ्यश्चापि",
+          "gloss": "and for them also [fused तेभ्यः च अपि]"
+        },
+        {
+          "deva": "प्रकतेन्यमेको",
+          "gloss": "the ekodiṣṭa is to be performed? [heavily fused/corrupt; perhaps प्रकर्तव्यम् + एको?]"
+        },
+        {
+          "deva": "दिष्टं",
+          "gloss": "ekodiṣṭa? [fragment of दिष्ट]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पावेणम्‌",
+          "gloss": "pārvaṇa [OCR for पार्वणम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.32",
+      "translation": "The śrāddha for the mother should be first, then for the fathers, then for the maternal grandfathers—thus the three śrāddhas are declared in order [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "मातुः",
+          "gloss": "of the mother"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "पूवंस्मासितृणां",
+          "gloss": "first; would be for the fathers? [heavily fused/corrupt; perhaps पूर्वं स्यात् पितॄणां]"
+        },
+        {
+          "deva": "तदनन्तरम्‌",
+          "gloss": "after that"
+        },
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "मालामहानां",
+          "gloss": "of the maternal grandfathers [OCR मालामहानां for मातामहानां]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "बृद्धो",
+          "gloss": "in order? / senior? [OCR बृद्धो for वृद्धौ]"
+        },
+        {
+          "deva": "श्राद्धत्रयं",
+          "gloss": "the three śrāddhas"
+        },
+        {
+          "deva": "स्परतम्‌",
+          "gloss": "are declared [OCR स्परतम् for स्मृतम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.33",
+      "translation": "Having eaten śrāddha, the twice-born should drink water ten times with the Sāvitrī; then he should worship the twilight; thereafter [japa/homa?] ... [OCR corrupt last clause].",
+      "words": [
+        {
+          "deva": "दशकृत्वः",
+          "gloss": "ten times"
+        },
+        {
+          "deva": "पिवेच्वापः",
+          "gloss": "and drink water [OCR-corrupt for पिबेच्चापः / पिबेत् च अपः]"
+        },
+        {
+          "deva": "सावित्र्याः",
+          "gloss": "of/with the Sāvitrī (Gāyatrī)"
+        },
+        {
+          "deva": "श्राद्धभुष्धिजः",
+          "gloss": "eater of śrāddha, twice-born [OCR-corrupt for श्राद्धभुक् द्विजः]"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "सन्ध्यामुपासीत",
+          "gloss": "he should attend/worship the twilight [fused सन्ध्याम् उपासीत]"
+        },
+        {
+          "deva": "श्चुभ्यते",
+          "gloss": "[uncertain OCR token; perhaps जपेत्/हुयात्?]"
+        },
+        {
+          "deva": "तदनन्तरम्‌",
+          "gloss": "after that"
+        }
+      ]
+    },
+    {
+      "number": "1.34",
+      "translation": "Cāndrāyaṇa for the ninefold śrāddha, Parāka for the monthly; for three fortnights there would be a kṛcchra, and one again in the yearly; thereafter there is no fault, as is the word of Śaṅkha [OCR corrupt].",
+      "words": [
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "Cāndrāyaṇa"
+        },
+        {
+          "deva": "नवश्राद्ध'",
+          "gloss": "for the ninefold śrāddha [OCR apostrophe]"
+        },
+        {
+          "deva": "पराको",
+          "gloss": "Parāka [penance]"
+        },
+        {
+          "deva": "मासिकेन",
+          "gloss": "for/by the monthly [māsika]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "पक्षत्रयेऽपि",
+          "gloss": "also in three fortnights [fused पक्षत्रये अपि]"
+        },
+        {
+          "deva": "कृच्छः",
+          "gloss": "kṛcchra penance [कृच्छ्रः]"
+        },
+        {
+          "deva": "स्यादेका",
+          "gloss": "would be one [fused स्यात् + एका?]"
+        },
+        {
+          "deva": "पुनराग्दिके",
+          "gloss": "again in the yearly [OCR-corrupt for पुनराब्दिके]"
+        },
+        {
+          "deva": "अत",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "उध्वं",
+          "gloss": "thereafter/above [ऊर्ध्वं]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दोषः",
+          "gloss": "fault"
+        },
+        {
+          "deva": "स्याच्छङ्कस्य",
+          "gloss": "would be; of Śaṅkha [fused स्यात् + शङ्कस्य]"
+        },
+        {
+          "deva": "वचनं",
+          "gloss": "word/statement"
+        },
+        {
+          "deva": "त(य)था",
+          "gloss": "as / thus [OCR parenthetical; यथा]"
+        }
+      ]
+    },
+    {
+      "number": "1.35",
+      "translation": "For those killed by snakes and by scorpions, fanged reptiles and the like, and for those who abandon themselves, one should not perform śrāddha [OCR corrupt].",
+      "words": [
+        {
+          "deva": "सत्रेविप्रहतानां",
+          "gloss": "of those killed by snakes? [OCR-corrupt; perhaps सर्पैर्विप्रहतानां]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "श्ङ्िदंष्िसरीखपेः",
+          "gloss": "by scorpions? fanged reptiles? [heavily OCR-corrupt; perhaps शङ्किदंष्ट्रिसरीसृपैः]"
+        },
+        {
+          "deva": "आर्मनस्त्यागिनां",
+          "gloss": "of those who abandon themselves [OCR-corrupt for आत्मनस्त्यागिनां]"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed [चैव]"
+        },
+        {
+          "deva": "श्राद्धमेपां",
+          "gloss": "their śrāddha [fused श्राद्धम् एषां]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कारयेत्‌",
+          "gloss": "one should cause to be performed"
+        }
+      ]
+    },
+    {
+      "number": "1.36",
+      "translation": "Water and the offering of piṇḍas, and whatever is given to brāhmaṇas, does not reach [them]; it dissolves in the ... [last words OCR-corrupt].",
+      "words": [
+        {
+          "deva": "उद्क़",
+          "gloss": "water [OCR-corrupt for उदकं]"
+        },
+        {
+          "deva": "पिण्डदानं",
+          "gloss": "offering of piṇḍas"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विप्रेभ्यो",
+          "gloss": "to brāhmaṇas [विप्रेभ्यः]"
+        },
+        {
+          "deva": "यच्च",
+          "gloss": "and whatever [fused यत् च]"
+        },
+        {
+          "deva": "दीयते",
+          "gloss": "is given"
+        },
+        {
+          "deva": "नोपतिष्ठति",
+          "gloss": "does not reach/approach [न उपतिष्ठति]"
+        },
+        {
+          "deva": "तद्सवमर",
+          "gloss": "that ... [heavily OCR-corrupt; maybe तद्? सर्वम्?]"
+        },
+        {
+          "deva": "तरिके",
+          "gloss": "in ... [uncertain OCR; maybe तीर्थे?]"
+        },
+        {
+          "deva": "प्रलीयते",
+          "gloss": "is dissolved / merges"
+        }
+      ]
+    },
+    {
+      "number": "1.37",
+      "translation": "The Nārāyaṇa offering should be made by men from fear of worldly afflictions; ... as Manu declared, not otherwise [OCR corrupt].",
+      "words": [
+        {
+          "deva": "नारायणवलिः",
+          "gloss": "the Nārāyaṇa offering [बलि]"
+        },
+        {
+          "deva": "कार्यो",
+          "gloss": "is to be done"
+        },
+        {
+          "deva": "खोकग्रहभयान्नरेः",
+          "gloss": "by men from fear of ... afflictions [heavily OCR-corrupt; perhaps लोकग्रहभयान्नरैः]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise / so"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whom / whose"
+        },
+        {
+          "deva": "भवेच्छ",
+          "gloss": "would be [भवेत्? OCR-added छ]"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who / which"
+        },
+        {
+          "deva": "नान्यथा",
+          "gloss": "not otherwise"
+        },
+        {
+          "deva": "वाऽ्रवीन्मनुः",
+          "gloss": "Manu indeed declared [OCR-corrupt for वाऽब्रवीन्मनुः]"
+        }
+      ]
+    },
+    {
+      "number": "1.38",
+      "translation": "In stealing a cow, land, or gold, [or] field, shop, or house, one who, with Yama in mind, gives up his life-breath: him they call a killer [or great sinner] here [OCR corrupt].",
+      "words": [
+        {
+          "deva": "गोभूदिरण्यह्रणे",
+          "gloss": "in stealing a cow, land, or gold [OCR-corrupt for गोभूहिरण्यहरणे]"
+        },
+        {
+          "deva": "क्षेत्रापणगरहस्य",
+          "gloss": "of field, shop, and house [OCR-corrupt for क्षेत्रापणगृहस्य]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यमुदिश्य",
+          "gloss": "with Yama in mind [fused यमम् उद्दिश्य]"
+        },
+        {
+          "deva": "त्येसप्रणिांरतमाहुवरह्यघातकम्‌",
+          "gloss": "one who abandons his life-breaths—him they call a killer here [heavily fused/corrupt; perhaps त्यजेत्प्राणान् तमाहुरिह घातकम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.39",
+      "translation": "Those who rise and run together, being engaged in a single task—if even one kills there, all of them are killers of a brāhmaṇa [OCR corrupt].",
+      "words": [
+        {
+          "deva": "उद्यताः",
+          "gloss": "risen/undertaking"
+        },
+        {
+          "deva": "सह्‌",
+          "gloss": "together [सह; OCR ZWNJ/mark]"
+        },
+        {
+          "deva": "धावन्त",
+          "gloss": "run"
+        },
+        {
+          "deva": "एककार्येष्वव",
+          "gloss": "in one and the same task [fused एककार्येषु + एव? / व्यवस्थिताः?]"
+        },
+        {
+          "deva": "स्थिताः",
+          "gloss": "established/engaged"
+        },
+        {
+          "deva": "यद्येकोऽपि",
+          "gloss": "if even one [fused यदि एकः अपि]"
+        },
+        {
+          "deva": "हनेत्तत्र",
+          "gloss": "kills there [fused हनेत् तत्र]"
+        },
+        {
+          "deva": "सवं",
+          "gloss": "all [OCR for सर्वे]"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "ब्रह्मघातकाः",
+          "gloss": "killers of a brāhmaṇa/Brahman [ब्रह्मघातकाः]"
+        }
+      ]
+    },
+    {
+      "number": "1.40",
+      "translation": "If among many [killers] one is a killer of Brahman, all of them desire purification; that one is a killer of Brahman [OCR corrupt].",
+      "words": [
+        {
+          "deva": "बहूनामेवकःयपु",
+          "gloss": "of many? ... [heavily OCR-corrupt fused token; perhaps बहूनाम् + एक?]"
+        },
+        {
+          "deva": "यद्येको",
+          "gloss": "if one"
+        },
+        {
+          "deva": "ममघाएतकः",
+          "gloss": "killer? [OCR-corrupt for ब्रह्मघातकः?]"
+        },
+        {
+          "deva": "स्वं",
+          "gloss": "all [OCR for सर्वे?]"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "गुद्धिभि(ख्च्डन्ति",
+          "gloss": "they seek purification [heavily OCR-corrupt; perhaps शुद्धिमिच्छन्ति]"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "एको",
+          "gloss": "one"
+        },
+        {
+          "deva": "ब्रह्मघातकः",
+          "gloss": "killer of Brahman"
+        }
+      ]
+    },
+    {
+      "number": "1.41",
+      "translation": "On contact with a great sinner, bathing alone is prescribed; but one who, having touched, eats—he should perform the Kṛcchra Sāntapana [penance] [OCR corrupt].",
+      "words": [
+        {
+          "deva": "महापातकसंस्पश",
+          "gloss": "contact with a great sinner [OCR महापातकसंस्पश for महापातकसंस्पर्शे]"
+        },
+        {
+          "deva": "स्ञानमेव",
+          "gloss": "bathing alone [OCR स्ञानमेव for स्नानमेव]"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed"
+        },
+        {
+          "deva": "संस्परस्तु",
+          "gloss": "but one who is touched [OCR-corrupt for संस्पृष्टस्तु]"
+        },
+        {
+          "deva": "यद्‌",
+          "gloss": "if/when"
+        },
+        {
+          "deva": "भुङन्तः",
+          "gloss": "eats [OCR भुङन्तः for भुङ्क्ते?]"
+        },
+        {
+          "deva": "बृ",
+          "gloss": "kṛ- [first part of corrupt/split कृच्छ्रं]"
+        },
+        {
+          "deva": "च्छर'",
+          "gloss": "-cchra [second part of corrupt/split कृच्छ्रं]"
+        },
+        {
+          "deva": "सांतपनं",
+          "gloss": "Sāntapana"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.42",
+      "translation": "Water in a well or pond touched by a caṇḍāla's vessel—[one] is purified by cow's urine and barley gruel in three nights [OCR corrupt in the last phrase].",
+      "words": [
+        {
+          "deva": "चाष्डालभाण्डसस्पृष्टं",
+          "gloss": "touched by a caṇḍāla's vessel [OCR चाष्डालभाण्डसस्पृष्टं]"
+        },
+        {
+          "deva": "वापीक्रुपगतं",
+          "gloss": "in a well/pond [OCR वापीक्रुपगतं for वापीकूपगतं]"
+        },
+        {
+          "deva": "जलम्‌",
+          "gloss": "water"
+        },
+        {
+          "deva": "गोमूत्रयावकाहारल्िराजेण",
+          "gloss": "whose food is cow's urine and barley gruel; in three nights? [heavily OCR-fused/corrupt; perhaps ...स्त्रिरात्रेण]"
+        },
+        {
+          "deva": "विद्युभ्यति",
+          "gloss": "is purified [OCR for विशुध्यति]"
+        }
+      ]
+    },
+    {
+      "number": "1.43",
+      "translation": "A twice-born who drinks water standing in a caṇḍāla's pot—he should eject it immediately; whoever [does not?] should perform Prājāpatya [OCR corrupt].",
+      "words": [
+        {
+          "deva": "चाष्डघट",
+          "gloss": "caṇḍāla's pot [OCR for चाण्डालघट]"
+        },
+        {
+          "deva": "मध्यस्थं",
+          "gloss": "standing/contained within [मध्यस्थम्]"
+        },
+        {
+          "deva": "यस्तोयं",
+          "gloss": "whatever water [fused यत् तोयम्]"
+        },
+        {
+          "deva": "प्रिवति",
+          "gloss": "he drinks [OCR for पिबति]"
+        },
+        {
+          "deva": "दिजः",
+          "gloss": "twice-born [द्विजः]"
+        },
+        {
+          "deva": "तरक्षणारक्षय(क्षिप)ते",
+          "gloss": "he should eject immediately [heavily OCR-corrupt; perhaps तत्क्षणात्क्षिपते or ... क्षिपते]"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "प्राजापरयं",
+          "gloss": "Prājāpatya [OCR-corrupt for प्राजापत्यं/प्राजापत्येन]"
+        },
+        {
+          "deva": "समाचरेत्‌",
+          "gloss": "should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.44",
+      "translation": "If he does not eject the water and it remains [or digests] in his body, Prājāpatya is not to be given; he should perform the Kṛcchra Sāntapana [penance] [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "क्षिपते",
+          "gloss": "he ejects"
+        },
+        {
+          "deva": "तोयं",
+          "gloss": "water"
+        },
+        {
+          "deva": "शरीरे",
+          "gloss": "in the body"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "of whom [or: which?]"
+        },
+        {
+          "deva": "जीयति",
+          "gloss": "lives/is digested [ungrammatical for जीर्यति]"
+        },
+        {
+          "deva": "प्राजापत्य",
+          "gloss": "Prājāpatya [प्राजापत्यं]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दातव्य",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "कुच्छ(च्छ)",
+          "gloss": "kṛcchra [OCR कुच्छ(च्छ) for कृच्छ्रं]"
+        },
+        {
+          "deva": "सांतपनं",
+          "gloss": "Sāntapana"
+        },
+        {
+          "deva": "रमृतम्‌",
+          "gloss": "is declared / should be performed [uncertain OCR; perhaps चरेत्/स्मृतम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.45",
+      "translation": "A brāhmaṇa should perform Sāntapana; a kṣatriya Prājāpatya; a vaiśya should perform half of that; for a śūdra it is to be assigned a quarter [OCR corrupt].",
+      "words": [
+        {
+          "deva": "्वरेटसांत्पनं",
+          "gloss": "should perform Sāntapana [OCR-corrupt for चरेत्सांतपनं]"
+        },
+        {
+          "deva": "विप्रः",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "प्राजापत्यं",
+          "gloss": "Prājāpatya"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "श्चस्ियः",
+          "gloss": "a kṣatriya [OCR-corrupt for क्षत्रियः]"
+        },
+        {
+          "deva": "तद्ध",
+          "gloss": "half of that? [OCR-corrupt; perhaps तदर्धं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "चरेद्रेश्यः",
+          "gloss": "a vaiśya should perform [OCR-corrupt for चरेद्वैश्यः]"
+        },
+        {
+          "deva": "पादं",
+          "gloss": "a quarter"
+        },
+        {
+          "deva": "शूद्रस्य",
+          "gloss": "of/for a śūdra"
+        },
+        {
+          "deva": "द्‌ःपयेत्‌",
+          "gloss": "should be assigned/caused to be given [OCR-corrupt for दापयेत्]"
+        }
+      ]
+    },
+    {
+      "number": "1.46",
+      "translation": "Whoever has contact with a caṇḍāla [or fallen person], even once, unintentionally or intentionally—he should perform Sāntapana for the purification of himself [OCR corrupt].",
+      "words": [
+        {
+          "deva": "यस्य",
+          "gloss": "whose / of whom"
+        },
+        {
+          "deva": "चाड",
+          "gloss": "caṇḍāla? [OCR fragment; perhaps चण्डाल?]"
+        },
+        {
+          "deva": "दि(लटी)",
+          "gloss": "contact? [heavily OCR-corrupt parenthetical token]"
+        },
+        {
+          "deva": "संयोगो",
+          "gloss": "contact / conjunction"
+        },
+        {
+          "deva": "भदेतकश्चि(कचि)दकामतः",
+          "gloss": "would be even once, whether unintended or intended [heavily fused/corrupt; perhaps भवेदेकश्चिदकामतः]"
+        },
+        {
+          "deva": "तरय",
+          "gloss": "of him? [OCR-corrupt for तस्य]"
+        },
+        {
+          "deva": "सातप",
+          "gloss": "Sāntapana? [OCR-corrupt for सांतपनं?]"
+        },
+        {
+          "deva": "च्छ",
+          "gloss": "and? [OCR fragment]"
+        },
+        {
+          "deva": "ररतं",
+          "gloss": "should be performed? [OCR-corrupt; perhaps चरेत्?]"
+        },
+        {
+          "deva": "शुद्धयथमात्मनः",
+          "gloss": "for the purification of himself [OCR-corrupt for शुद्ध्यर्थमात्मनः]"
+        }
+      ]
+    },
+    {
+      "number": "1.47",
+      "translation": "A brāhmaṇa touched by caṇḍāla water, having bathed, becomes pure; touched by his leftover food, he should perform Prājāpatya.",
+      "words": [
+        {
+          "deva": "चाण्डःटोद्‌कसंस्पृष्टः",
+          "gloss": "touched by caṇḍāla water [OCR-corrupt for चाण्डालोदकसंस्पृष्टः]"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "विश्युध्यति",
+          "gloss": "becomes pure [OCR for विशुध्यति]"
+        },
+        {
+          "deva": "तेनेबोच्िष्ट",
+          "gloss": "by that very one's leftover food [OCR-corrupt for तेनैवोच्छिष्ट]"
+        },
+        {
+          "deva": "ष्टः",
+          "gloss": "touched [OCR fragment of संस्पृष्टः]"
+        },
+        {
+          "deva": "प्राजापत्यं",
+          "gloss": "Prājāpatya"
+        },
+        {
+          "deva": "समाचरेत्‌",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.48",
+      "translation": "Up to the knee bathing alone is prescribed; up to the navel purification; above that three nights would be [required] for contact with bodily impurity [OCR corrupt].",
+      "words": [
+        {
+          "deva": "आजानु",
+          "gloss": "up to the knee"
+        },
+        {
+          "deva": "स्नानमाशं",
+          "gloss": "bathing only? [OCR-corrupt for स्नानमात्रं]"
+        },
+        {
+          "deva": "स्यादानाभेश्च",
+          "gloss": "would be; and up to the navel [fused स्यात् + आनाभेः + च]"
+        },
+        {
+          "deva": "विशोधनम्‌",
+          "gloss": "purification"
+        },
+        {
+          "deva": "अत",
+          "gloss": "therefore/then"
+        },
+        {
+          "deva": "उध्वं",
+          "gloss": "above [ऊर्ध्वं]"
+        },
+        {
+          "deva": "त्रिरा",
+          "gloss": "three nights [त्रिरात्रं]"
+        },
+        {
+          "deva": "स्याच्छुरीरस्पर्शने",
+          "gloss": "would be on contact with the body [fused स्यात् + शरीरस्पर्शने; OCR शुरीर]"
+        },
+        {
+          "deva": "मलम्‌",
+          "gloss": "impurity / dirt"
+        }
+      ]
+    },
+    {
+      "number": "1.49",
+      "translation": "A menstruating woman touched by a dog, a caṇḍāla, or a crow should remain without food for that [period]; having bathed after the time, she is purified [OCR corrupt].",
+      "words": [
+        {
+          "deva": "रजस्वखा",
+          "gloss": "a menstruating woman [OCR-corrupt for रजस्वला]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "संखा",
+          "gloss": "touched? [OCR-corrupt; perhaps स्पृष्टा]"
+        },
+        {
+          "deva": "श्वानचाष्डाखवायसेः",
+          "gloss": "by dog, caṇḍāla, and crow [OCR-corrupt for श्वानचण्डालवायसैः]"
+        },
+        {
+          "deva": "तावत्तिष्ठेन्निराह्ारः(रा)",
+          "gloss": "she should remain without food for that long [OCR form; निराहारा]"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "कारेन",
+          "gloss": "after the time? [OCR-corrupt; perhaps कालेन]"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "is purified"
+        }
+      ]
+    },
+    {
+      "number": "1.50",
+      "translation": "For breaking the bones of cows, cutting ... and knocking off a horn, he should take barley gruel [yāvaka] for half a month [OCR heavily corrupt; sense uncertain].",
+      "words": [
+        {
+          "deva": "अद्थिभङ्खं",
+          "gloss": "breaking of bones [OCR for अस्थिभङ्गं]"
+        },
+        {
+          "deva": "गवां",
+          "gloss": "of cows"
+        },
+        {
+          "deva": "एत्वा",
+          "gloss": "having done? [OCR-corrupt; printed एत्वा; perhaps कृत्वा]"
+        },
+        {
+          "deva": "चाण्डाटस्य",
+          "gloss": "of a caṇḍāla [OCR for चाण्डालस्य]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "च्छंदनम्‌",
+          "gloss": "cutting? / food? [OCR-corrupt; perhaps छेदनम् or भोजनम्]"
+        },
+        {
+          "deva": "पातनं",
+          "gloss": "causing to fall / destruction"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed [चैव]"
+        },
+        {
+          "deva": "शङ्खस्य",
+          "gloss": "of a horn? [OCR-corrupt; perhaps शृङ्गस्य; or of Śaṅkha/conch]"
+        },
+        {
+          "deva": "मासार्धं",
+          "gloss": "half a month"
+        },
+        {
+          "deva": "व्याप(याव)कं",
+          "gloss": "barley gruel? [OCR-corrupt; parenthetical; perhaps यावकं]"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "he should take / perform [चरेत्]"
+        }
+      ]
+    },
+    {
+      "number": "1.51",
+      "translation": "Whatever [grass/tree?] ... as long as it grows in that house; having given a good cow for that debt, thereafter he is freed from sin [OCR heavily corrupt].",
+      "words": [
+        {
+          "deva": "यवसखाववोटव्यो",
+          "gloss": "grass? ... [heavily OCR-corrupt; sense uncertain]"
+        },
+        {
+          "deva": "यावद्रोहेत",
+          "gloss": "as long as it grows/ascends [यावद् रोहति?]"
+        },
+        {
+          "deva": "तदुगृहे",
+          "gloss": "in that house? [fused तत्? + गृहे?; uncertain]"
+        },
+        {
+          "deva": "तद्र्णा'",
+          "gloss": "that debt? [OCR-corrupt; perhaps तद्ऋणं]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुगां",
+          "gloss": "a good cow? [uncertain; perhaps सुगां?]"
+        },
+        {
+          "deva": "दत्वा",
+          "gloss": "having given [दत्त्वा]"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "thereafter"
+        },
+        {
+          "deva": "पापादरमुच्यते",
+          "gloss": "he is released from sin [fused पापात् + विमुच्यते?; OCR पापादरमुच्यते]"
+        }
+      ]
+    },
+    {
+      "number": "1.52",
+      "translation": "Whoever yokes [an ox] to a plough or cart—when an evil consequence arises, then he incurs cow-killing [OCR corrupt].",
+      "words": [
+        {
+          "deva": "हरे",
+          "gloss": "to a plough? [OCR for हले]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "शकटे",
+          "gloss": "to a cart"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed [चैव]"
+        },
+        {
+          "deva": "दुब",
+          "gloss": "weak/ox? [OCR-corrupt; perhaps दुर्बलं? or दुःखं?]"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "नियोजयेत्‌",
+          "gloss": "yokes"
+        },
+        {
+          "deva": "प्रयवाये",
+          "gloss": "when evil consequence [OCR for प्रत्यवाये]"
+        },
+        {
+          "deva": "समुत्पन्नं",
+          "gloss": "arisen [समुत्पन्ने]"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "प्राप्नोति",
+          "gloss": "incurs/obtains"
+        },
+        {
+          "deva": "गोकधम्‌",
+          "gloss": "cow-killing [OCR for गोवधम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.53",
+      "translation": "For excessive carrying and excessive milking, and likewise for piercing the nostrils, and for obstructing a ... he should perform a vow reduced by a quarter [OCR corrupt].",
+      "words": [
+        {
+          "deva": "अतिवाह्यातिदोहाभ्यां",
+          "gloss": "excessive carrying and excessive milking [अतिवाह्य + अतिदोहाभ्याम्]"
+        },
+        {
+          "deva": "नास्िकाभैदने",
+          "gloss": "piercing the nostrils [OCR नास्िकाभैदने for नासिकाभेदने]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "नदौपवतसरोधे",
+          "gloss": "obstruction of ...? [heavily OCR-corrupt; uncertain]"
+        },
+        {
+          "deva": "पादोनं",
+          "gloss": "less by a quarter / three-quarters"
+        },
+        {
+          "deva": "त्रतमाचरेत्‌",
+          "gloss": "he should perform the vow [OCR त्रत for व्रत]"
+        }
+      ]
+    },
+    {
+      "number": "1.54",
+      "translation": "If one cow is killed by many accidentally, each of them should perform a quarter of the cow-killing penance, separately [OCR corrupt].",
+      "words": [
+        {
+          "deva": "एकं",
+          "gloss": "one [एका?]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and/if"
+        },
+        {
+          "deva": "बहुभिः",
+          "gloss": "by many"
+        },
+        {
+          "deva": "केश्िदेवादूठ्यापःदितं",
+          "gloss": "accidentally killed? [heavily fused/corrupt; perhaps काचिद्दैवाद्व्यापादिता]"
+        },
+        {
+          "deva": "कचित्‌",
+          "gloss": "some? / indeed? [काचित् / क्वचित् OCR]"
+        },
+        {
+          "deva": "कृच्यपादं",
+          "gloss": "quarter of the penance? [OCR for कृच्छ्रपादं? or पादं?]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "हयायाश्चरेयुस्ते",
+          "gloss": "of the cow-killing they should perform [heavily fused/corrupt; perhaps हत्यायाश्चरेयुस्ते]"
+        },
+        {
+          "deva": "प्रथक्परथ",
+          "gloss": "separately [OCR-corrupt for पृथक् पृथक् fused]"
+        },
+        {
+          "deva": "क्‌",
+          "gloss": "fragment of पृथक् [OCR corrupt]"
+        }
+      ]
+    },
+    {
+      "number": "1.55",
+      "translation": "In obstruction he should perform one quarter; in binding he should perform two quarters; in the yoke it would be lacking a quarter [three quarters]; in causing a fall [he should perform] all [four quarters] [OCR corrupt].",
+      "words": [
+        {
+          "deva": "एकपादं",
+          "gloss": "one quarter [of the penance]"
+        },
+        {
+          "deva": "चरेद्रोधे",
+          "gloss": "he should perform in obstruction [fused चरेत् + रोधे]"
+        },
+        {
+          "deva": "दरौ",
+          "gloss": "two [OCR for द्वौ]"
+        },
+        {
+          "deva": "पादौ",
+          "gloss": "quarters"
+        },
+        {
+          "deva": "बन्धने",
+          "gloss": "in binding"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "योक्त्रे",
+          "gloss": "in the yoke/halter"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पादहीनं",
+          "gloss": "lacking a quarter"
+        },
+        {
+          "deva": "स्याच्रेत्सवं",
+          "gloss": "would be; he should perform all [fused स्यात् + चरेत् + सर्वं; OCR-corrupt]"
+        },
+        {
+          "deva": "निपातने",
+          "gloss": "in causing to fall / death"
+        }
+      ]
+    },
+    {
+      "number": "1.56",
+      "translation": "In the first quarter [shave] the body hair; in the second, the shaving of the beard; in the third, the topknot is to be kept; in [the fourth,] causing fall, [he shaves] including the topknot [OCR corrupt].",
+      "words": [
+        {
+          "deva": "रोमाणि",
+          "gloss": "body hairs"
+        },
+        {
+          "deva": "प्रथमे",
+          "gloss": "in the first"
+        },
+        {
+          "deva": "पादे",
+          "gloss": "quarter"
+        },
+        {
+          "deva": "द्वितीये",
+          "gloss": "in the second"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "(चा)",
+          "gloss": "and? [OCR parenthetical चा]"
+        },
+        {
+          "deva": "श्मघातनम्‌",
+          "gloss": "shaving of beard? [OCR-corrupt; perhaps श्मश्रुवापनम्/श्मश्रुघातनम्]"
+        },
+        {
+          "deva": "ततीय",
+          "gloss": "in the third [तृतीये]"
+        },
+        {
+          "deva": "(ये)तु",
+          "gloss": "but [OCR parenthetical + तु; likely तृतीये तु]"
+        },
+        {
+          "deva": "रिःखा",
+          "gloss": "topknot? [OCR-corrupt for शिखा]"
+        },
+        {
+          "deva": "धार्या",
+          "gloss": "is to be kept/borne"
+        },
+        {
+          "deva": "सशिखं",
+          "gloss": "with the topknot [सशिखम्]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "निपातने",
+          "gloss": "in causing to fall / in death"
+        }
+      ]
+    },
+    {
+      "number": "1.57",
+      "translation": "For the protection of the hair, he should perform a twofold vow; when the twofold vow has been undertaken, the dakṣiṇā should be twofold [OCR corrupt].",
+      "words": [
+        {
+          "deva": "केशानां",
+          "gloss": "of the hairs"
+        },
+        {
+          "deva": "रक्ष",
+          "gloss": "protection [रक्षा?]"
+        },
+        {
+          "deva": "गार्थाय",
+          "gloss": "for the sake/purpose [OCR-corrupt for अर्थाय/अर्थं]"
+        },
+        {
+          "deva": "द्विगुणं",
+          "gloss": "twofold"
+        },
+        {
+          "deva": "व्रतमाचरेत्‌",
+          "gloss": "he should perform the vow [fused व्रतम् आचरेत्]"
+        },
+        {
+          "deva": "द्विगुणत्रते",
+          "gloss": "when the twofold vow [OCR for द्विगुणे व्रते?]"
+        },
+        {
+          "deva": "समादिष्ट",
+          "gloss": "undertaken / prescribed [समादिष्टे]"
+        },
+        {
+          "deva": "द्विगुणे(गा)दक्षिणा",
+          "gloss": "twofold indeed the dakṣiṇā [OCR-corrupt parenthetical; द्विगुणैव दक्षिणा?]"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "should be"
+        }
+      ]
+    },
+    {
+      "number": "1.58",
+      "translation": "If a king, prince, brāhmaṇa, or learned man does not give them shaving, there is no expiation [OCR uncertain].",
+      "words": [
+        {
+          "deva": "राजा",
+          "gloss": "king"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "राजपुत्रो",
+          "gloss": "prince"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "brāhmaṇa"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "बहुश्रुतः",
+          "gloss": "learned/much-hearing"
+        },
+        {
+          "deva": "अदत्वा",
+          "gloss": "not giving [अदत्त्वा]"
+        },
+        {
+          "deva": "वपनं",
+          "gloss": "shaving"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of/to them"
+        },
+        {
+          "deva": "प्रायधित्तं",
+          "gloss": "expiation [OCR for प्रायश्चित्तं]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists"
+        }
+      ]
+    },
+    {
+      "number": "1.59",
+      "translation": "For others, [in the matter of] nails and ears and their removal, and for protection in the evening, there is no fault in obstruction or binding [OCR corrupt in the first line].",
+      "words": [
+        {
+          "deva": "अन्येषां",
+          "gloss": "of others"
+        },
+        {
+          "deva": "नखकर्णाना",
+          "gloss": "of nails and ears [नखकर्णानाम्]"
+        },
+        {
+          "deva": "बादोनिर्माचने",
+          "gloss": "removal? ... [heavily OCR-corrupt; perhaps वारणे/निर्मोचने?]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "संगोपना्थाय",
+          "gloss": "for protection/guarding [OCR-corrupt for संगोपनार्थाय]"
+        },
+        {
+          "deva": "न",
+          "gloss": "no"
+        },
+        {
+          "deva": "दुष्येद्रोधवन्धयोः",
+          "gloss": "fault in obstruction and binding [OCR-corrupt for दोषो रोधबन्धयोः]"
+        }
+      ]
+    },
+    {
+      "number": "1.60",
+      "translation": "In the ... of cow-treatment, in releasing a stuck [calf?], when effort is made and [it] perishes, there is no expiation [OCR corrupt].",
+      "words": [
+        {
+          "deva": "यन्तरिते",
+          "gloss": "in ...? [OCR-corrupt; maybe यत्ने? or अन्तरिते?]"
+        },
+        {
+          "deva": "गोचिकित्साया",
+          "gloss": "of cow-treatment [गोचिकित्सायाः]"
+        },
+        {
+          "deva": "मूढगमांविमोचने",
+          "gloss": "in releasing a stuck/strategic calf? [OCR-corrupt; perhaps मूढगर्भविमोचने?]"
+        },
+        {
+          "deva": "यत्ने",
+          "gloss": "when effort [is made]"
+        },
+        {
+          "deva": "छते",
+          "gloss": "if [something]?"
+        },
+        {
+          "deva": "विपद्यत",
+          "gloss": "if [it] perishes/dies [विपद्यते]"
+        },
+        {
+          "deva": "प्रायध्ित्तं",
+          "gloss": "expiation [प्रायश्चित्तं]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists"
+        }
+      ]
+    },
+    {
+      "number": "1.61",
+      "translation": "When medicine, oil, or food is given to cows or brāhmaṇas, if some calamity occurs, there is no expiation [OCR corrupt in places].",
+      "words": [
+        {
+          "deva": "ओषधं",
+          "gloss": "medicine"
+        },
+        {
+          "deva": "स्नेहमाहारं",
+          "gloss": "oil and food [fused स्नेहम् आहारम्]"
+        },
+        {
+          "deva": "दत्तं",
+          "gloss": "given [दत्तम्]"
+        },
+        {
+          "deva": "गोत्राद्यणाय",
+          "gloss": "to a cow or brāhmaṇa? [heavily OCR-corrupt; perhaps गोब्राह्मणाय]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "कथ्ि(काचि)द्विपत्तिः",
+          "gloss": "some calamity [OCR-corrupt for काचिद्विपत्तिः]"
+        },
+        {
+          "deva": "स्यासप्रायध्िन्त",
+          "gloss": "would be; expiation [fused स्यात् + प्रायश्चित्तं; OCR-corrupt]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "विद्यते",
+          "gloss": "exists"
+        }
+      ]
+    },
+    {
+      "number": "1.62",
+      "translation": "Whether from affection, greed, fear, or ignorance, those who show favor [to them]—that sin goes to them [OCR corrupt].",
+      "words": [
+        {
+          "deva": "स्तेदाद्वा",
+          "gloss": "from affection or [OCR-corrupt for स्नेहाद्वा]"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if/or"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "खोभाद्धयादज्ञानतोऽपि",
+          "gloss": "from greed, fear, or ignorance also [OCR-corrupt for लोभाद्भयादज्ञानतोऽपि]"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कुबन्यनुम्रहं",
+          "gloss": "they show favor/kindness [OCR-corrupt for कुर्वन्त्यनुग्रहं]"
+        },
+        {
+          "deva": "ये",
+          "gloss": "those who"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but/indeed"
+        },
+        {
+          "deva": "तत्पापं",
+          "gloss": "that sin"
+        },
+        {
+          "deva": "तेषु",
+          "gloss": "to them"
+        },
+        {
+          "deva": "गच्छ॑ति",
+          "gloss": "goes [accent mark retained]"
+        }
+      ]
+    },
+    {
+      "number": "1.63",
+      "translation": "If [a child?] ... on the tenth day attains death, immediately purification would be; there is no mourning and no sūtaka impurity [OCR corrupt].",
+      "words": [
+        {
+          "deva": "वाखरस्वन्तदंशाहे",
+          "gloss": "on the tenth day? [heavily fused/corrupt; perhaps ... दशाहे]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "प्रेतत्वं",
+          "gloss": "state of the dead / death"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "गच्डति",
+          "gloss": "attains/goes [OCR-corrupt for गच्छति]"
+        },
+        {
+          "deva": "सद्य",
+          "gloss": "immediately"
+        },
+        {
+          "deva": "एव",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "विशुद्धिः",
+          "gloss": "purification"
+        },
+        {
+          "deva": "स्यान्नाशौचं",
+          "gloss": "would be; no mourning [fused स्यात् + न + आशौचं?]"
+        },
+        {
+          "deva": "नेव",
+          "gloss": "nor indeed [न एव / नैव]"
+        },
+        {
+          "deva": "सूतकम्‌",
+          "gloss": "sūtaka impurity"
+        }
+      ]
+    },
+    {
+      "number": "1.64",
+      "translation": "For one from the appearance of teeth [to tonsure], immediate; up to tonsure one night is declared?; three nights at initiation; ten nights thereafter [OCR corrupt].",
+      "words": [
+        {
+          "deva": "आदन्तजन्मनः",
+          "gloss": "from the birth of teeth [आदन्तजन्मनः]"
+        },
+        {
+          "deva": "सद्य",
+          "gloss": "immediately"
+        },
+        {
+          "deva": "आगच्रूडान्नेिकी",
+          "gloss": "up to tonsure one night? [heavily OCR-corrupt; maybe आचूडान्नैकरात्रकम्]"
+        },
+        {
+          "deva": "स्मरता",
+          "gloss": "is declared/remembered [स्मृतम्?]"
+        },
+        {
+          "deva": "त्रिरा",
+          "gloss": "three nights [त्रिरात्रं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "त्रतादेशा",
+          "gloss": "at vow-initiation [OCR for व्रतादेशे]"
+        },
+        {
+          "deva": "दशराच्रमतः",
+          "gloss": "ten nights after that [OCR for दशरात्रम् अतः?]"
+        },
+        {
+          "deva": "परम",
+          "gloss": "beyond/after [परम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.65",
+      "translation": "But for a given maiden and children? purification [is] a day; ... maternal uncle and śrotriya, as [prescribed] [heavily OCR-corrupt].",
+      "words": [
+        {
+          "deva": "अस्त्व",
+          "gloss": "let there be / but? [OCR-corrupt; perhaps अहः?]"
+        },
+        {
+          "deva": "दत्तकन्याया",
+          "gloss": "of/to a given/unmarried maiden? [दत्तकन्यायाः]"
+        },
+        {
+          "deva": "वारेषु",
+          "gloss": "on days? / in ...? [uncertain]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विशोधनम्‌",
+          "gloss": "purification"
+        },
+        {
+          "deva": "कु्वन्नेवाशनौ",
+          "gloss": "while doing? at eating? [heavily OCR-corrupt; cf. गुर्वन्तेवास्यनूचाने?]"
+        },
+        {
+          "deva": "यात",
+          "gloss": "goes? [याति / perhaps या?]"
+        },
+        {
+          "deva": "मातुलश्रोत्रिये",
+          "gloss": "for maternal uncle and śrotriya"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as / according to"
+        }
+      ]
+    },
+    {
+      "number": "1.66",
+      "translation": "When the elder brother is alive, he should not perform ādhāna; but when permitted he should perform [it], as is the word of Śaṅkha [OCR corrupt].",
+      "words": [
+        {
+          "deva": "ज्येष्ठो",
+          "gloss": "elder"
+        },
+        {
+          "deva": "भ्राता",
+          "gloss": "brother"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "तिष्टेदाधानं",
+          "gloss": "is alive / ādhāna [fused तिष्ठेत् + आधानम्?]"
+        },
+        {
+          "deva": "नव",
+          "gloss": "not indeed [OCR for नैव]"
+        },
+        {
+          "deva": "कारयेत्‌",
+          "gloss": "he should cause to be performed"
+        },
+        {
+          "deva": "अनुन्नातस्तु",
+          "gloss": "but when permitted [OCR-corrupt for अनुज्ञातस्तु]"
+        },
+        {
+          "deva": "कुर्वति",
+          "gloss": "he should perform [OCR for कुर्वीत]"
+        },
+        {
+          "deva": "शद्भस्य",
+          "gloss": "of Śaṅkha [OCR for शङ्खस्य]"
+        },
+        {
+          "deva": "व",
+          "gloss": "word [first part of split वचनं; OCR space]"
+        },
+        {
+          "deva": "चनं",
+          "gloss": "word [second part of split वचनं]"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        }
+      ]
+    },
+    {
+      "number": "1.67",
+      "translation": "Raw flesh, ghee, milk, oils, and things produced from fruits—these, having been removed from a Mleccha's vessel, are declared pure [OCR corrupt].",
+      "words": [
+        {
+          "deva": "आममांसं",
+          "gloss": "raw flesh"
+        },
+        {
+          "deva": "घृतं",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "क्षोद्रं",
+          "gloss": "milk? [OCR-corrupt for क्षीरं]"
+        },
+        {
+          "deva": "स्नेदाश्च",
+          "gloss": "and oils [OCR for स्नेहाश्च]"
+        },
+        {
+          "deva": "फटसंभवाः",
+          "gloss": "produced from fruits [OCR-corrupt for फलसंभवाः]"
+        },
+        {
+          "deva": "म्टेच्छभाण्डस्थिता",
+          "gloss": "situated in a Mleccha's vessel [OCR-corrupt for म्लेच्छभाण्डस्थिता]"
+        },
+        {
+          "deva": "ह्यते",
+          "gloss": "indeed these [OCR-corrupt for ह्येते]"
+        },
+        {
+          "deva": "निष्क्रान्ताः",
+          "gloss": "removed / taken out"
+        },
+        {
+          "deva": "श्चुचयः",
+          "gloss": "pure [OCR-corrupt for शुचयः]"
+        },
+        {
+          "deva": "स्मरताः",
+          "gloss": "are declared/remembered [OCR for स्मृताः]"
+        }
+      ]
+    },
+    {
+      "number": "1.68",
+      "translation": "By day in the shade of the kapittha tree? at night in curd and śamī, and in dhātrī fruits?—on the seventh day Lakṣmī [or Alakṣmī?] dwells there always [OCR corrupt].",
+      "words": [
+        {
+          "deva": "दिवा",
+          "gloss": "by day"
+        },
+        {
+          "deva": "कपिस्थच््ायासु",
+          "gloss": "in the shade of kapittha tree? [OCR-corrupt for कपित्थच्छायायाम्?]"
+        },
+        {
+          "deva": "रात्रौ",
+          "gloss": "at night"
+        },
+        {
+          "deva": "दधिशमीषु",
+          "gloss": "in curd and śamī [दधि-शमीषु]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धात्रीफटेषु",
+          "gloss": "in dhātrī fruits? [OCR-corrupt for धात्रीफलेषु]"
+        },
+        {
+          "deva": "सप्तम्यामलक््मीवसते",
+          "gloss": "on the seventh day, Alakṣmī/Lakṣmī dwells? [fused सप्तम्याम् + अलक्ष्मी? / लक्ष्मी? + वसते; OCR corrupt]"
+        },
+        {
+          "deva": "सद्‌ा",
+          "gloss": "always [सदा with ZWNJ]"
+        }
+      ]
+    },
+    {
+      "number": "1.69",
+      "translation": "... foot-water, dust of a broom, ... destroys the merit performed by day [OCR heavily corrupt].",
+      "words": [
+        {
+          "deva": "स(शू)पवातनखाभ्ान्तकेशवन्ध",
+          "gloss": "dog? wind? nails? ... hair-bond? [heavily OCR-corrupt compound]"
+        },
+        {
+          "deva": "प",
+          "gloss": "foot? [first part of split पादोदकम्?]"
+        },
+        {
+          "deva": "टोद्कम्‌",
+          "gloss": "water? [second part of split पादोदकम्?; OCR-corrupt]"
+        },
+        {
+          "deva": "माजनीरेणुतंस्मशशा",
+          "gloss": "broom-dust? ... cremation ground? [heavily OCR-corrupt fused token]"
+        },
+        {
+          "deva": "हरिति",
+          "gloss": "destroys? [OCR for हरति]"
+        },
+        {
+          "deva": "पुण्यं",
+          "gloss": "merit"
+        },
+        {
+          "deva": "दिवाकृतम्‌",
+          "gloss": "performed by day"
+        }
+      ]
+    },
+    {
+      "number": "1.70",
+      "translation": "A twice-born who performs japa, homa, and rites ... should know it to be demonic ... [OCR heavily corrupt; sense uncertain].",
+      "words": [
+        {
+          "deva": "अधेवासास्तु",
+          "gloss": "without faith? / with ... [OCR-corrupt; cf. अश्रद्धया? / अधिवास?]; but"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "कुर्याज्पदहोमक्रिया",
+          "gloss": "performs japa, homa, and rites [OCR-corrupt fused for कुर्याज् जपहोमक्रिया?]"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "ठत्सव",
+          "gloss": "that ... [OCR-corrupt for तत् सर्वं?]"
+        },
+        {
+          "deva": "राक्षसं",
+          "gloss": "demonic / of rākṣasas"
+        },
+        {
+          "deva": "विद्यादूवहिजानु",
+          "gloss": "he should know [OCR-corrupt; perhaps विद्याद् ...]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यक्तम्‌",
+          "gloss": "engaged/joined [युक्तम्]"
+        }
+      ]
+    },
+    {
+      "number": "1.71",
+      "translation": "Wherever one sees oneself defiled, without doubt, there and there [he should perform] three homas and [recite] Gāyatrī ... likewise [OCR corrupt].",
+      "words": [
+        {
+          "deva": "यत्र",
+          "gloss": "wherever"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "wherever"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "संकीणं",
+          "gloss": "defiled/mixed [OCR for संकीर्णं]"
+        },
+        {
+          "deva": "पश्यलयात्मन्यसंशयम्‌",
+          "gloss": "one sees oneself, without doubt [heavily fused/corrupt; perhaps पश्येदात्मानम् असंशयम्]"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "तिमो",
+          "gloss": "three homas? [OCR-corrupt; perhaps त्रिहोमो]"
+        },
+        {
+          "deva": "गायञ्यावतनं",
+          "gloss": "Gāyatrī ... [heavily OCR-corrupt; perhaps गायत्र्या अष्टसहस्रं?]"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        }
+      ]
+    },
+    {
+      "number": "1.colophon",
+      "translation": "Thus the Laghu Śaṅkha Smṛti [ends; OCR-corrupt colophon].",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "धुशद्धरम्तिः",
+          "gloss": "Laghu Śaṅkha Smṛti [heavily OCR-corrupt colophon for लघुशङ्खस्मृतिः]"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "1.opening",
+      "reading": "अयव",
+      "note": "Opening token अयव is retained exactly as printed; it is probably an OCR-corrupt form of अथ. OCR-corrupt/uncertain token form(s) retained as printed: अयव."
+    },
+    {
+      "unit": "1.title",
+      "reading": "ठधुराद्खस्स्रतिः",
+      "note": "Title token ठधुराद्खस्स्रतिः is retained exactly as printed; the leading page numeral ५ and markup ॥ and ॥> are omitted. OCR-corrupt/uncertain token form(s) retained as printed: ठधुराद्खस्स्रतिः."
+    },
+    {
+      "unit": "1.topic",
+      "reading": "अथेषटापूरतकमणोः फलाभिधानवर्भनम्‌",
+      "note": "Topic heading is OCR-corrupt and fused; both tokens are retained without emendation. OCR-corrupt/uncertain token form(s) retained as printed: अथेषटापूरतकमणोः, फलाभिधानवर्भनम्‌."
+    },
+    {
+      "unit": "1.1",
+      "reading": "इष्टपूतो तु कतं्यौ व्राह्मणेन विरोषतः / इष्टेन छभते स्वगं मों पूतन विन्दति",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: इष्टपूतो, कतं्यौ, व्राह्मणेन, विरोषतः, छभते, स्वगं, मों, पूतन."
+    },
+    {
+      "unit": "1.2",
+      "reading": "एकाहमपि कौन्तेय भूमिष्ठमुदकं कुर / कुलानि तारयेत्सप्न यत्र गोवितृपा भवेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: तारयेत्सप्न, गोवितृपा."
+    },
+    {
+      "unit": "1.3",
+      "reading": "भूमिदानेन यो छोका गोदानेन च कीतिताः / तास्छाकान्प्रापनुयुम््॑याः पादपानां प्ररोहण",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: यो, छोका, कीतिताः, तास्छाकान्प्रापनुयुम््॑याः, प्ररोहण."
+    },
+    {
+      "unit": "1.4",
+      "reading": "वापीकूपतडागानि देवतायतनानि च / पतितान्युद्धरेयस्तु स पूतेफलमश्ुते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: पूतेफलमश्ुते."
+    },
+    {
+      "unit": "1.5",
+      "reading": "अग्निहोत्रं तपः सत्यं वेदानां चेव धारणम्‌ / आतिश्यं वश्रदेवं च इष्टमित्यभिधीयते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: आतिश्यं, वश्रदेवं. The printed verse marker is corrupt (a lone backslash after the danda); the unit is labelled 1.5 sequentially."
+    },
+    {
+      "unit": "1.6",
+      "reading": "इष्रापूतो त द्विजातीनां सामान्यो (ये) धघमसाधने / अधिकारी भवेश्नद्रः पूत धमं न वेदविके",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: इष्रापूतो, त, (ये), धघमसाधने, भवेश्नद्रः, पूत, धमं, वेदविके."
+    },
+    {
+      "unit": "1.7",
+      "reading": "यावदस्थीनि गङ्गायां तिष्ठन्ति पुरूपस्य च / तावद्रषसहस्नाणिस्गेलोके महीयते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: पुरूपस्य, तावद्रषसहस्नाणिस्गेलोके."
+    },
+    {
+      "unit": "1.8",
+      "reading": "देवतानां पितृणां च जटे दद्राजराञ्जलिम / असंस्करृतमृतानां च स्थले दयाजटाञ्जयिम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: जटे, दद्राजराञ्जलिम, असंस्करृतमृतानां, दयाजटाञ्जयिम्‌."
+    },
+    {
+      "unit": "1.9",
+      "reading": "एकादशाहे प्रेतस्य यस्य चोस्प्रज (ज्य) ते वृपः / मुच्यते व्रेतरोकाच्च स्वगटोकं स गच्छति",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: चोस्प्रज, (ज्य), ते, वृपः, व्रेतरोकाच्च, स्वगटोकं. The printed verse marker reads £ (corrupt for ९); the unit is labelled 1.9 sequentially."
+    },
+    {
+      "unit": "1.10",
+      "reading": "एष्टव्या वहवः पुत्रा यद्येकोऽपि गयां व्रजेत्‌ / यजेत चाश्वमेधेन नीं वा वपमुत्छजेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: वहवः, नीं, वपमुत्छजेत्‌."
+    },
+    {
+      "unit": "1.11",
+      "reading": "खोदितो यतु वर्णन मुखे पुच्छे तु पाण्डुरः / श्वेतः प्ुरविपाणाभ्यां स वे नीटघ्रपः स्मृतः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: खोदितो, यतु, वर्णन, प्ुरविपाणाभ्यां, नीटघ्रपः."
+    },
+    {
+      "unit": "1.12",
+      "reading": "नवश्राद्ध' त्रिपक्षे च षण्मासे मासिकेऽच्दिके / पतन्ति पुरुष स्तस्य यो मुटक्तऽनापदि दिजः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: नवश्राद्ध', मासिकेऽच्दिके, पुरुष, मुटक्तऽनापदि, दिजः."
+    },
+    {
+      "unit": "1.13",
+      "reading": "यस्येतानि न कुवीत ण्कोदिष्टानि पोडश / प्रेततो न (त्वान्न) विमुच्येत कृतेः श्राद्धशतैरपि",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: कुवीत, ण्कोदिष्टानि, पोडश, प्रेततो, (त्वान्न), कृतेः."
+    },
+    {
+      "unit": "1.14",
+      "reading": "एकोदिषटं परित्यज्य पावणं कुरुते दिजः / अमूर तद्धिजानीयास्स मात पितरघातकः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: एकोदिषटं, पावणं, अमूर."
+    },
+    {
+      "unit": "1.15",
+      "reading": "सपिण्डीकरणादृष्व प्रतिसंवत्सरं सुतः / प्रतिमासं यथा तम्य प्रतिसंवत्सरं तथा",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: सपिण्डीकरणादृष्व, तम्य."
+    },
+    {
+      "unit": "1.16",
+      "reading": "सपिण्डीकरणादृध्व यत्र यत्रोपदीयते / तत्र तत्र त्रयं कुर्याहनयित्वा मरतेऽहनि",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: सपिण्डीकरणादृध्व, कुर्याहनयित्वा, मरतेऽहनि."
+    },
+    {
+      "unit": "1.17",
+      "reading": "अमावास्यां क्षयो यस्य व्रेतपस्मे तथा यदि / सपिण्डीकरणादृध्वं तस्योक्तः पावेणो विधिः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: व्रेतपस्मे, सपिण्डीकरणादृध्वं, पावेणो."
+    },
+    {
+      "unit": "1.18",
+      "reading": "त्रिदष्डग्रहणादेव प्रेतस्य नेव जायते / प्राप्ते चेका दृशदिने पार्वणं तु विधीयते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: त्रिदष्डग्रहणादेव, दृशदिने."
+    },
+    {
+      "unit": "1.19",
+      "reading": "मातुः सपिष्डीकरणं कथं कायं भवेत्मुतेः / पितामहीसह द्यादिभि)स्तस्याः सपिण्डीकरणं स्मृतम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: सपिष्डीकरणं, भवेत्मुतेः, द्यादिभि)स्तस्याः. The printed verse marker reads १६ (OCR-corrupt for १९); the unit is labelled 1.19 sequentially."
+    },
+    {
+      "unit": "1.20",
+      "reading": "कव्यं प्रव्युप(तु प्रमी) तायाः सपिप्डीकरणं खियाः / मृताऽ(भर््राञ)पि हि न कतंव्यं चसमन्त्राहतित्रतेः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: कव्यं, प्रव्युप(तु, प्रमी), तायाः, सपिप्डीकरणं, खियाः, मृताऽ(भर््राञ)पि, कतंव्यं, and 1 more."
+    },
+    {
+      "unit": "1.21",
+      "reading": "मातुः प्रथमतः पिण्डं निर्विपेदुत्रिकायुतः / दहितीयं तु पितुस्तप्यास्तीय तु पितुः पितुः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: निर्विपेदुत्रिकायुतः, दहितीयं, पितुस्तप्यास्तीय."
+    },
+    {
+      "unit": "1.22",
+      "reading": "अथ चन्मन्त्रविदयुक्तः शारीरः परदाक्तिदुपणेः / अदोष तं यमः प्राह पङ्क्तिपावन ण्व सः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: चन्मन्त्रविदयुक्तः, परदाक्तिदुपणेः, ण्व."
+    },
+    {
+      "unit": "1.23",
+      "reading": "यानि यस्य पवित्राणि कुभ्नौ तिष्ठन्ति भारत / तानि तस्येव पूज्यानि न शरीराणि देहिनाम",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: कुभ्नौ."
+    },
+    {
+      "unit": "1.24",
+      "reading": "अग्नोकरणशेषं तु पितृपात्रे प्रदापयेत्‌ / प्रतिपद्य पितणां च न दद्याद्रश्वदे विके",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: अग्नोकरणशेषं, प्रतिपद्य, पितणां, दद्याद्रश्वदे, विके."
+    },
+    {
+      "unit": "1.25",
+      "reading": "मृण्मयेषु च पापु श्राद्ध' भोजयते द्विजः / अन्नदाताऽपहर्तां च भोक्ता च नरकं ब्रजेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: पापु, श्राद्ध'."
+    },
+    {
+      "unit": "1.26",
+      "reading": "हस्तदत्तास्तु ये स्नेदा खवणव्यञ्जनादयः / दातारं नोपतिष्ठन्ति भोक्ता भुदक्तं च किल्विषम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: स्नेदा, खवणव्यञ्जनादयः, भुदक्तं."
+    },
+    {
+      "unit": "1.27",
+      "reading": "आयसेन तु पाजेण यदन्नमुपदीयते / भोक्ता विष्ठासमं भुङक्ते दाता च नरकं व्रजेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: पाजेण, भुङक्ते."
+    },
+    {
+      "unit": "1.28",
+      "reading": "श्राद्ध कषेतरश्राद्धे यस्तु मुङक्तंऽतिकिहटः / पतन्ति पितरस्तस्य तं मासं रेतपायिनः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: कषेतरश्राद्धे, मुङक्तंऽतिकिहटः, रेतपायिनः."
+    },
+    {
+      "unit": "1.29",
+      "reading": "पुनभ जनमध््रानं भाराध्ययनमैथुनम्‌ / दानं प्रतिप्रते होमः श्राद्ध भुक्वा वजयेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: पुनभ, जनमध््रानं, भाराध्ययनमैथुनम्‌, प्रतिप्रते, भुक्वा, वजयेत्‌. The printed verse marker reads २६ (OCR-corrupt for २९); the unit is labelled 1.29 sequentially."
+    },
+    {
+      "unit": "1.30",
+      "reading": "व्याममात्रं समुस्सज्य पिण्डांस्तत्र प्रदापयेत्‌ / यत्र संस्पशनं वाऽपि प्राप्नुवन्ति न विन्दवः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: समुस्सज्य."
+    },
+    {
+      "unit": "1.31",
+      "reading": "अपुत्रा ये मृताः केचि्पुरुषा वा ल्ियोऽपि वा / तेभ्यश्चापि प्रकतेन्यमेको दिष्टं न पावेणम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: ल्ियोऽपि, प्रकतेन्यमेको, दिष्टं, पावेणम्‌."
+    },
+    {
+      "unit": "1.32",
+      "reading": "मातुः श्राद्ध तु पूवंस्मासितृणां तदनन्तरम्‌ / ततो मालामहानां च बृद्धो श्राद्धत्रयं स्परतम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: पूवंस्मासितृणां, मालामहानां, बृद्धो, स्परतम्‌."
+    },
+    {
+      "unit": "1.33",
+      "reading": "दशकृत्वः पिवेच्वापः सावित्र्याः श्राद्धभुष्धिजः / ततः सन्ध्यामुपासीत श्चुभ्यते तदनन्तरम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: पिवेच्वापः, श्राद्धभुष्धिजः, श्चुभ्यते."
+    },
+    {
+      "unit": "1.34",
+      "reading": "चान्द्रायणं नवश्राद्ध' पराको मासिकेन तु / पक्षत्रयेऽपि कृच्छः स्यादेका पुनराग्दिके / अत उध्वं न दोषः स्याच्छङ्कस्य वचनं त(य)था",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: नवश्राद्ध', पुनराग्दिके, त(य)था. The printed marker ३४ follows the third physical line; lines 121, 122, and 124 are retained as one unit in witness order."
+    },
+    {
+      "unit": "1.35",
+      "reading": "सत्रेविप्रहतानां च श्ङ्िदंष्िसरीखपेः / आर्मनस्त्यागिनां चेव श्राद्धमेपां न कारयेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: सत्रेविप्रहतानां, श्ङ्िदंष्िसरीखपेः, आर्मनस्त्यागिनां."
+    },
+    {
+      "unit": "1.36",
+      "reading": "उद्क़ पिण्डदानं च विप्रेभ्यो यच्च दीयते / नोपतिष्ठति तद्सवमर तरिके प्रलीयते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: उद्क़, तद्सवमर, तरिके."
+    },
+    {
+      "unit": "1.37",
+      "reading": "नारायणवलिः कार्यो खोकग्रहभयान्नरेः / तथा यस्य भवेच्छ यो नान्यथा वाऽ्रवीन्मनुः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: खोकग्रहभयान्नरेः, भवेच्छ, वाऽ्रवीन्मनुः."
+    },
+    {
+      "unit": "1.38",
+      "reading": "गोभूदिरण्यह्रणे क्षेत्रापणगरहस्य च / यमुदिश्य त्येसप्रणिांरतमाहुवरह्यघातकम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: गोभूदिरण्यह्रणे, क्षेत्रापणगरहस्य, त्येसप्रणिांरतमाहुवरह्यघातकम्‌."
+    },
+    {
+      "unit": "1.39",
+      "reading": "उद्यताः सह्‌ धावन्त एककार्येष्वव स्थिताः / यद्येकोऽपि हनेत्तत्र सवं ते ब्रह्मघातकाः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: सह्‌, सवं. The printed verse marker reads ३६ (OCR-corrupt for ३९); the unit is labelled 1.39 sequentially."
+    },
+    {
+      "unit": "1.40",
+      "reading": "बहूनामेवकःयपु यद्येको ममघाएतकः / स्वं ते गुद्धिभि(ख्च्डन्ति स एको ब्रह्मघातकः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: बहूनामेवकःयपु, ममघाएतकः, स्वं, गुद्धिभि(ख्च्डन्ति."
+    },
+    {
+      "unit": "1.41",
+      "reading": "महापातकसंस्पश स्ञानमेव विधीयते / संस्परस्तु यद्‌ भुङन्तः बृ च्छर' सांतपनं चरेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: महापातकसंस्पश, स्ञानमेव, संस्परस्तु, भुङन्तः, बृ, च्छर'."
+    },
+    {
+      "unit": "1.42",
+      "reading": "चाष्डालभाण्डसस्पृष्टं वापीक्रुपगतं जलम्‌ / गोमूत्रयावकाहारल्िराजेण विद्युभ्यति",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: चाष्डालभाण्डसस्पृष्टं, वापीक्रुपगतं, गोमूत्रयावकाहारल्िराजेण, विद्युभ्यति."
+    },
+    {
+      "unit": "1.43",
+      "reading": "चाष्डघट मध्यस्थं यस्तोयं प्रिवति दिजः / तरक्षणारक्षय(क्षिप)ते यस्तु प्राजापरयं समाचरेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: चाष्डघट, प्रिवति, तरक्षणारक्षय(क्षिप)ते, प्राजापरयं."
+    },
+    {
+      "unit": "1.44",
+      "reading": "यदि न क्षिपते तोयं शरीरे यस्य जीयति / प्राजापत्य न दातव्य कुच्छ(च्छ) सांतपनं रमृतम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: कुच्छ(च्छ), रमृतम्‌."
+    },
+    {
+      "unit": "1.45",
+      "reading": "्वरेटसांत्पनं विप्रः प्राजापत्यं तु श्चस्ियः / तद्ध तु चरेद्रेश्यः पादं शूद्रस्य द्‌ःपयेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: ्वरेटसांत्पनं, श्चस्ियः, तद्ध, चरेद्रेश्यः, द्‌ःपयेत्‌. The printed verse marker reads ४६ (OCR-corrupt for ४५; verse 1.46 also prints ४६); the unit is labelled 1.45 sequentially."
+    },
+    {
+      "unit": "1.46",
+      "reading": "यस्य चाड दि(लटी) संयोगो भदेतकश्चि(कचि)दकामतः / तरय सातप च्छ ररतं शुद्धयथमात्मनः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: चाड, दि(लटी), भदेतकश्चि(कचि)दकामतः, तरय, सातप, च्छ, ररतं, शुद्धयथमात्मनः. The printed verse marker reads ४६ (duplicating the preceding marker); the unit is labelled 1.46 sequentially."
+    },
+    {
+      "unit": "1.47",
+      "reading": "चाण्डःटोद्‌कसंस्पृष्टः स्नात्वा विप्रो विश्युध्यति / तेनेबोच्िष्ट ष्टः प्राजापत्यं समाचरेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: चाण्डःटोद्‌कसंस्पृष्टः, विश्युध्यति, तेनेबोच्िष्ट, ष्टः."
+    },
+    {
+      "unit": "1.48",
+      "reading": "आजानु स्नानमाशं स्यादानाभेश्च विशोधनम्‌ / अत उध्वं त्रिरा स्याच्छुरीरस्पर्शने मलम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: स्नानमाशं, स्याच्छुरीरस्पर्शने."
+    },
+    {
+      "unit": "1.49",
+      "reading": "रजस्वखा तु संखा श्वानचाष्डाखवायसेः / तावत्तिष्ठेन्निराह्ारः(रा) स्नात्वा कारेन शुध्यति",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: रजस्वखा, संखा, श्वानचाष्डाखवायसेः, तावत्तिष्ठेन्निराह्ारः(रा), कारेन. The printed verse marker reads ४६ (OCR-corrupt for ४९); the unit is labelled 1.49 sequentially."
+    },
+    {
+      "unit": "1.50",
+      "reading": "अद्थिभङ्खं गवां एत्वा चाण्डाटस्य च च्छंदनम्‌ / पातनं चेव शङ्खस्य मासार्धं व्याप(याव)कं चरेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: अद्थिभङ्खं, एत्वा, चाण्डाटस्य, च्छंदनम्‌, शङ्खस्य, व्याप(याव)कं."
+    },
+    {
+      "unit": "1.51",
+      "reading": "यवसखाववोटव्यो यावद्रोहेत तदुगृहे / तद्र्णा' च सुगां दत्वा ततः पापादरमुच्यते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: यवसखाववोटव्यो, तदुगृहे, तद्र्णा', सुगां, पापादरमुच्यते. A parenthetical scanner numeral (१) after तदुगृहे is omitted as a markup artifact; the unit is labelled 1.51 from the printed marker ५१."
+    },
+    {
+      "unit": "1.52",
+      "reading": "हरे वा शकटे चेव दुब यो नियोजयेत्‌ / प्रयवाये समुत्पन्नं ततः प्राप्नोति गोकधम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: हरे, दुब, प्रयवाये, गोकधम्‌. The printed marker ५२ is attached to the preceding token in OCR (गोकधम्‌।५२); the numeral and punctuation are omitted while the word token is preserved."
+    },
+    {
+      "unit": "1.53",
+      "reading": "अतिवाह्यातिदोहाभ्यां नास्िकाभैदने तथा / नदौपवतसरोधे पादोनं त्रतमाचरेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: नास्िकाभैदने, नदौपवतसरोधे, त्रतमाचरेत्‌."
+    },
+    {
+      "unit": "1.54",
+      "reading": "एकं च बहुभिः केश्िदेवादूठ्यापःदितं कचित्‌ / कृच्यपादं तु हयायाश्चरेयुस्ते प्रथक्परथ क्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: केश्िदेवादूठ्यापःदितं, कचित्‌, कृच्यपादं, हयायाश्चरेयुस्ते, प्रथक्परथ, क्‌. The printed marker ५४ appears after stray bar marks (।|५४); the marks and numeral are omitted."
+    },
+    {
+      "unit": "1.55",
+      "reading": "एकपादं चरेद्रोधे दरौ पादौ बन्धने चरेत्‌ / योक्त्रे च पादहीनं स्याच्रेत्सवं निपातने",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: दरौ, स्याच्रेत्सवं."
+    },
+    {
+      "unit": "1.56",
+      "reading": "रोमाणि प्रथमे पादे द्वितीये च (चा) श्मघातनम्‌ / ततीय (ये)तु रिःखा धार्या सशिखं तु निपातने",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: (चा), श्मघातनम्‌, (ये)तु, रिःखा."
+    },
+    {
+      "unit": "1.57",
+      "reading": "केशानां रक्ष गार्थाय द्विगुणं व्रतमाचरेत्‌ / द्विगुणत्रते समादिष्ट द्विगुणे(गा)दक्षिणा भवेत्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: गार्थाय, द्विगुणत्रते, द्विगुणे(गा)दक्षिणा."
+    },
+    {
+      "unit": "1.58",
+      "reading": "राजा वा राजपुत्रो वा ब्राह्मणो वा बहुश्रुतः / अदत्वा वपनं तेषां प्रायधित्तं न विद्यते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: प्रायधित्तं."
+    },
+    {
+      "unit": "1.59",
+      "reading": "अन्येषां नखकर्णाना बादोनिर्माचने तथा / सायं संगोपना्थाय न दुष्येद्रोधवन्धयोः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: बादोनिर्माचने, संगोपना्थाय, दुष्येद्रोधवन्धयोः. The printed verse marker reads ५६ (OCR-corrupt for ५९); the unit is labelled 1.59 sequentially."
+    },
+    {
+      "unit": "1.60",
+      "reading": "यन्तरिते गोचिकित्साया मूढगमांविमोचने / यत्ने छते विपद्यत प्रायध्ित्तं न विद्यते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: यन्तरिते, मूढगमांविमोचने."
+    },
+    {
+      "unit": "1.61",
+      "reading": "ओषधं स्नेहमाहारं दत्तं गोत्राद्यणाय च / यदि कथ्ि(काचि)द्विपत्तिः स्यासप्रायध्िन्त न विद्यते",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: गोत्राद्यणाय, कथ्ि(काचि)द्विपत्तिः, स्यासप्रायध्िन्त."
+    },
+    {
+      "unit": "1.62",
+      "reading": "स्तेदाद्वा यदि वा खोभाद्धयादज्ञानतोऽपि वा / कुबन्यनुम्रहं ये तु तत्पापं तेषु गच्छ॑ति",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: स्तेदाद्वा, खोभाद्धयादज्ञानतोऽपि, कुबन्यनुम्रहं."
+    },
+    {
+      "unit": "1.63",
+      "reading": "वाखरस्वन्तदंशाहे तु प्रेतत्वं यदि गच्डति / सद्य एव विशुद्धिः स्यान्नाशौचं नेव सूतकम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: वाखरस्वन्तदंशाहे, गच्डति."
+    },
+    {
+      "unit": "1.64",
+      "reading": "आदन्तजन्मनः सद्य आगच्रूडान्नेिकी स्मरता / त्रिरा तु त्रतादेशा दशराच्रमतः परम",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: आगच्रूडान्नेिकी, त्रतादेशा, दशराच्रमतः."
+    },
+    {
+      "unit": "1.65",
+      "reading": "अस्त्व दत्तकन्याया वारेषु च विशोधनम्‌ / कु्वन्नेवाशनौ यात मातुलश्रोत्रिये यथा",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: अस्त्व, वारेषु, कु्वन्नेवाशनौ."
+    },
+    {
+      "unit": "1.66",
+      "reading": "ज्येष्ठो भ्राता यदा तिष्टेदाधानं नव कारयेत्‌ / अनुन्नातस्तु कुर्वति शद्भस्य व चनं यथा",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: नव, अनुन्नातस्तु, कुर्वति, शद्भस्य, व."
+    },
+    {
+      "unit": "1.67",
+      "reading": "आममांसं घृतं क्षोद्रं स्नेदाश्च फटसंभवाः / म्टेच्छभाण्डस्थिता ह्यते निष्क्रान्ताः श्चुचयः स्मरताः",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: क्षोद्रं, स्नेदाश्च, फटसंभवाः, म्टेच्छभाण्डस्थिता, ह्यते, श्चुचयः, स्मरताः."
+    },
+    {
+      "unit": "1.68",
+      "reading": "दिवा कपिस्थच््ायासु रात्रौ दधिशमीषु च / धात्रीफटेषु सप्तम्यामलक््मीवसते सद्‌ा",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: कपिस्थच््ायासु, धात्रीफटेषु, सप्तम्यामलक््मीवसते."
+    },
+    {
+      "unit": "1.69",
+      "reading": "स(शू)पवातनखाभ्ान्तकेशवन्ध प टोद्कम्‌ / माजनीरेणुतंस्मशशा हरिति पुण्यं दिवाकृतम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: स(शू)पवातनखाभ्ान्तकेशवन्ध, टोद्कम्‌, माजनीरेणुतंस्मशशा, हरिति. The printed verse marker reads ६£ (OCR-corrupt for ६९); the unit is labelled 1.69 sequentially."
+    },
+    {
+      "unit": "1.70",
+      "reading": "अधेवासास्तु यः कुर्याज्पदहोमक्रिया द्विजः / ठत्सव राक्षसं विद्यादूवहिजानु च यक्तम्‌",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: अधेवासास्तु, कुर्याज्पदहोमक्रिया, ठत्सव, विद्यादूवहिजानु. The printed verse marker reads 4० (mixed ASCII 4 and Devanagari ०, corrupt for ७०); the unit is labelled 1.70 sequentially."
+    },
+    {
+      "unit": "1.71",
+      "reading": "यत्र यत्र च संकीणं पश्यलयात्मन्यसंशयम्‌ / तत्र तत्र तिमो गायञ्यावतनं तथा",
+      "note": "OCR-corrupt/uncertain token form(s) retained as printed: संकीणं, पश्यलयात्मन्यसंशयम्‌, तिमो, गायञ्यावतनं. The printed marker ७१ is preceded by doubled dandas (।॥७१); punctuation and numeral are omitted."
+    },
+    {
+      "unit": "1.colophon",
+      "reading": "इति धुशद्धरम्तिः",
+      "note": "Colophon is reproduced in corrupt OCR spelling धुशद्धरम्तिः and is not emended. OCR-corrupt/uncertain token form(s) retained as printed: धुशद्धरम्तिः."
+    }
+  ]
+}
