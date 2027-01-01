@@ -21,6 +21,9 @@ _BRAHMA_SUTRA_PADA_EDITIONS = {
     "sanskrit-with-madhva-bhashya",
     "sanskrit-with-srikantha-bhashya",
     "sanskrit-with-sripati-bhashya",
+    "sanskrit-with-anandagiri-tika-bhashya",
+    "sanskrit-with-amalananda-bhashya",
+    "sanskrit-with-appayya-diksita-bhashya",
 }
 _BRAHMA_SUTRA_PADA_READER_EDITIONS = _BRAHMA_SUTRA_PADA_EDITIONS | {"sanskrit-text"}
 _BRAHMA_SUTRA_PADA_ROOT_EDITIONS = _BRAHMA_SUTRA_PADA_EDITIONS | {"sanskrit-with-ramanuja-bhashya"}
@@ -7115,6 +7118,9 @@ def _text_page(
             "sanskrit-with-madhva-bhashya",
             "sanskrit-with-srikantha-bhashya",
             "sanskrit-with-sripati-bhashya",
+            "sanskrit-with-anandagiri-tika-bhashya",
+            "sanskrit-with-amalananda-bhashya",
+            "sanskrit-with-appayya-diksita-bhashya",
         }:
             source_route = _wikisource_manifest().get("routes", {}).get(
                 "brahma-sutras/" + edition["id"], {}

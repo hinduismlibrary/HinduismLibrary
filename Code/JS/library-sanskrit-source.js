@@ -852,7 +852,10 @@
       "sanskrit-with-bhaskara-bhashya",
       "sanskrit-with-madhva-bhashya",
       "sanskrit-with-srikantha-bhashya",
-      "sanskrit-with-sripati-bhashya"
+      "sanskrit-with-sripati-bhashya",
+      "sanskrit-with-anandagiri-tika-bhashya",
+      "sanskrit-with-amalananda-bhashya",
+      "sanskrit-with-appayya-diksita-bhashya"
     ].includes(document.body?.dataset?.edition || "");
     const range = isBrahmaSutraEdition
       ? new URLSearchParams(window.location.search).get("sutra-range") || ""
@@ -1277,7 +1280,9 @@
       const isTaggedBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
         && ["sanskrit-with-vachaspati-misra-bhashya", "sanskrit-with-govindananda-bhashya",
           "sanskrit-with-bhaskara-bhashya", "sanskrit-with-madhva-bhashya",
-          "sanskrit-with-srikantha-bhashya", "sanskrit-with-sripati-bhashya"]
+          "sanskrit-with-srikantha-bhashya", "sanskrit-with-sripati-bhashya",
+          "sanskrit-with-anandagiri-tika-bhashya", "sanskrit-with-amalananda-bhashya",
+          "sanskrit-with-appayya-diksita-bhashya"]
           .includes(document.body?.dataset?.edition || "");
       const section = shankaraChapter
         ? extractGitaShankaraChapter(completeText, shankaraChapter)
