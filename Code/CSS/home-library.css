@@ -1410,7 +1410,7 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
   align-items: baseline !important;
   gap: .2rem .3rem !important;
   min-width: 0 !important;
-  line-height: 1.35 !important;
+  line-height: 1.28 !important;
 }
 
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-separator {
@@ -1467,15 +1467,15 @@ html body.brahma-sutras-work-page .library-bhashya-pair-list {
   margin: 0 !important;
   padding: 0 0 0 4px !important;
   display: grid !important;
-  gap: 1.15rem !important;
+  gap: 0.72rem !important;
 }
 html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair {
   list-style: none !important;
   margin: 0 !important;
-  padding: 0.05rem 0 0.05rem 0.85rem !important;
+  padding: 0.02rem 0 0.02rem 0.8rem !important;
   border: 0 !important;
   border-left: 3px solid #7a8c8c !important;
-  min-height: 2.7em;
+  min-height: 0;
   display: block !important;
   background: none !important;
 }
@@ -1491,10 +1491,10 @@ html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashy
   padding: 0 !important;
   border: 0 !important;
   margin: 0 !important;
-  line-height: 1.35 !important;
+  line-height: 1.28 !important;
 }
 html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair > a.library-bhashya-pair-sanskrit {
-  margin-top: 0.18rem !important;
+  margin-top: 0.06rem !important;
   font-size: 0.94em !important;
   text-decoration: none !important;
 }
