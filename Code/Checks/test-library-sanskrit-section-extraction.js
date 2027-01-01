@@ -6,12 +6,12 @@ const sourcePath = "Code/JS/library-sanskrit-source.js";
 const source = fs.readFileSync(sourcePath, "utf8");
 const instrumented = source.replace(
   /\}\)\(\);\s*$/,
-  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, cleanWikitext, commentaryBlocks, hasAttachedCommentary, displayRootText, rootOnlyBlocks, renderCommentaryText, renderPlainText };\n})();"
+  "window.__sanskritSourceTest = { extractSourceSection, extractGitaShankaraChapter, extractBrahmaSutraSourceChapter, brahmaSutraSourceRangeBlocks, cleanWikitext, commentaryBlocks, hasAttachedCommentary, displayRootText, rootOnlyBlocks, renderCommentaryText, renderPlainText };\n})();"
 );
 assert.notEqual(instrumented, source, "could not expose section extractor to the regression fixture");
 
 const windowStub = {
-  location: { pathname: "/advaita/pages/test/", origin: "https://example.test", hash: "" },
+  location: { pathname: "/advaita/pages/test/", origin: "https://example.test", hash: "", search: "" },
   addEventListener() {}
 };
 function elementStub() {
@@ -21,6 +21,7 @@ function elementStub() {
     dataset: {},
     className: "",
     textContent: "",
+    style: { setProperty() {} },
     set innerHTML(value) { this.value = String(value || ""); },
     append(child) { this.children.push(child); },
     replaceChildren(...children) { this.children = children; }
@@ -28,13 +29,15 @@ function elementStub() {
 }
 const documentStub = {
   currentScript: null,
-  body: { classList: { contains: () => false } },
+  body: { dataset: {}, classList: { contains: () => false, add() {} } },
   createElement: elementStub
 };
 vm.runInNewContext(instrumented, { window: windowStub, document: documentStub, URL, URLSearchParams });
 
 const extractSourceSection = windowStub.__sanskritSourceTest.extractSourceSection;
 const extractGitaShankaraChapter = windowStub.__sanskritSourceTest.extractGitaShankaraChapter;
+const extractBrahmaSutraSourceChapter = windowStub.__sanskritSourceTest.extractBrahmaSutraSourceChapter;
+const brahmaSutraSourceRangeBlocks = windowStub.__sanskritSourceTest.brahmaSutraSourceRangeBlocks;
 const cleanWikitext = windowStub.__sanskritSourceTest.cleanWikitext;
 const commentaryBlocks = windowStub.__sanskritSourceTest.commentaryBlocks;
 const hasAttachedCommentary = windowStub.__sanskritSourceTest.hasAttachedCommentary;
@@ -67,6 +70,31 @@ assert.doesNotMatch(eleventhChapter, /अध्यायद्वादशस्
 const ramanujaVolumeTwo = cleanWikitext(
   fs.readFileSync("Scriptures/Data/WikisourceSanskrit/1fbb607c6f755c56.txt", "utf8")
 );
+const ramanujaChapterThree = extractBrahmaSutraSourceChapter(ramanujaVolumeTwo, 3);
+assert.ok(ramanujaChapterThree.length > 100000, "Rāmānuja Adhyāya 3 must span to the real Adhyāya 4 boundary");
+assert.match(ramanujaChapterThree, /^३\.१\.१(?:\s|$)/u);
+assert.doesNotMatch(ramanujaChapterThree, /^४\.१\.१(?:\s|$)/mu, "Rāmānuja Adhyāya 3 must exclude Adhyāya 4");
+const ramanujaSutra339 = brahmaSutraSourceRangeBlocks(ramanujaChapterThree, "3.3.39-3.3.39");
+assert.equal(ramanujaSutra339.filter(block => block.type === "root").length, 1);
+assert.match(ramanujaSutra339[0].lines.join(" "), /आदरालोपः/u, "the requested Rāmānuja root sūtra is selected");
+assert.ok(ramanujaSutra339.some(block => block.type === "prose" && /अथ स्यात्/u.test(block.lines.join(" "))), "the source's opening argument stays with sūtra 3.3.39");
+assert.ok(ramanujaSutra339.some(block => block.type === "prose" && /ब्रह्मगुणत्वेन/u.test(block.lines.join(" "))), "the source's following Śrībhāṣya stays with sūtra 3.3.39");
+assert.doesNotMatch(ramanujaSutra339.map(block => block.lines.join(" ")).join(" "), /कामादीतरत्र/u, "sūtra 3.3.38 is excluded from the selected page");
+documentStub.body.dataset = { workId: "brahma-sutras", edition: "sanskrit-with-ramanuja-bhashya" };
+windowStub.location.search = "?sutra-range=3.3.39-3.3.39&adhikarana=25";
+const renderedRamanujaSutra339 = elementStub();
+renderedRamanujaSutra339.dataset.sourceTitle = "श्रीभाष्यम्/द्वितीयः भागः";
+renderedRamanujaSutra339.closest = () => null;
+renderCommentaryText(renderedRamanujaSutra339, ramanujaChapterThree, null);
+const renderedRamanujaBlocks = renderedRamanujaSutra339.children[0].children;
+assert.equal(renderedRamanujaBlocks[0].className, "library-commentary-verse", "Rāmānuja mūla uses the grey root-sūtra style");
+assert.match(renderedRamanujaBlocks[0].children[0].textContent, /आदरालोपः/u);
+assert.equal(renderedRamanujaBlocks[1].className, "library-commentary-prose", "Rāmānuja bhāṣya follows the root in normal text");
+assert.match(renderedRamanujaBlocks[1].textContent, /अथ स्यात्/u);
+assert.match(renderedRamanujaBlocks[1].textContent, /ब्रह्मगुणत्वेन/u);
+assert.equal(renderedRamanujaBlocks.filter(block => block.className === "library-commentary-verse").length, 1);
+documentStub.body.dataset = {};
+windowStub.location.search = "";
 const toDevanagariDigits = value => String(value).replace(/[0-9]/g, digit => "०१२३४५६७८९"[Number(digit)]);
 for (const chapter of [2, 3, 4]) {
   const ramanujaChapter = extractSourceSection(ramanujaVolumeTwo, String(chapter));
