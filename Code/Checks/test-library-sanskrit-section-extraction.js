@@ -145,6 +145,13 @@ const ramanujaCanonicalSutra3421 = brahmaSutraSourceRangeBlocks(
 );
 assert.ok(ramanujaCanonicalSutra3421.some(block => block.type === "prose" && /इदमिदानीं चिन्त्यते/u.test(block.lines.join(" "))), "a malformed doubled-dot source locator still maps to canonical 3.4.21");
 assert.doesNotMatch(ramanujaCanonicalSutra3421.map(block => block.lines.join(" ")).join(" "), /पुरुषार्थाधिकरणं समाप्तम्/u, "the preceding adhikaraṇa colophon is not included");
+const ramanujaCanonicalSutra1428 = brahmaSutraSourceRangeBlocks(
+  ramanujaChapterCache.get(1),
+  "1.4.28-1.4.28",
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-1-pada-4.txt", "utf8")
+);
+assert.match(ramanujaCanonicalSutra1428[0].lines.join(" "), /एतेन सर्वे व्याख्याता/u, "canonical root text fills the Rāmānuja witness's omitted root formula");
+assert.ok(ramanujaCanonicalSutra1428.some(block => block.type === "prose" && /पादचतुष्टयोक्तन्यायकलापेन/u.test(block.lines.join(" "))), "rootless Rāmānuja source 1.4.29 commentary maps to canonical sūtra 1.4.28");
 documentStub.body.dataset = { workId: "brahma-sutras", edition: "sanskrit-with-ramanuja-bhashya" };
 windowStub.location.search = "?sutra-range=3.3.39-3.3.39&adhikarana=25";
 const renderedRamanujaSutra339 = elementStub();

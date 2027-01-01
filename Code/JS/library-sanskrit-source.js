@@ -338,17 +338,23 @@
         if (canonicalIndex < canonical.length && sourceIndex < source.length) {
           const candidate = source[sourceIndex];
           const canonicalRoot = canonical[canonicalIndex];
-          const score = brahmaSutraRootSimilarity(candidate.root.lines.join(" "), canonicalRoot.lines.join(" "));
+          const canonicalNumber = Number(String(canonicalRoot.locator || "").split(".").at(-1));
+          const sourceParts = String(candidate.sourceLocator || "").split(".");
+          const samePada = sourceParts[0] === String(canonicalRoot.locator || "").split(".")[0]
+            && sourceParts[1] === String(canonicalRoot.locator || "").split(".")[1];
+          const sourceDistance = Math.abs(candidate.sourceSutra - canonicalNumber);
+          const score = candidate.root.lines.length
+            ? brahmaSutraRootSimilarity(candidate.root.lines.join(" "), canonicalRoot.lines.join(" "))
+            : samePada && sourceDistance <= 1 ? 0.72 - sourceDistance * 0.08 : 0;
           if (score >= 0.5) {
-            const canonicalNumber = Number(String(canonicalRoot.locator || "").split(".").at(-1));
-            const positionPenalty = Math.min(0.2, Math.abs(candidate.sourceSutra - canonicalNumber) * 0.01);
+            const positionPenalty = Math.min(0.2, sourceDistance * 0.01);
             setStep(canonicalIndex + 1, sourceIndex + 1, current + (1 - score) + positionPenalty, {
               type: "match",
               canonicalIndex,
               sourceIndex
             });
           }
-          if (canonicalIndex + 1 < canonical.length) {
+          if (candidate.root.lines.length && canonicalIndex + 1 < canonical.length) {
             const pairedText = `${canonicalRoot.lines.join(" ")} ${canonical[canonicalIndex + 1].lines.join(" ")}`;
             const pairScore = brahmaSutraRootSimilarity(candidate.root.lines.join(" "), pairedText);
             if (pairScore >= 0.55) {
@@ -436,9 +442,16 @@
           const sourceRange = `${sourceLocator}-${sourceLocator}`;
           const parsed = brahmaSutraSourceRangeBlocks(text, sourceRange, "", sourceOffset);
           const root = parsed.find(block => block.type === "root");
-          if (!root) continue;
+          const hasCommentary = parsed.some(block => block.type === "prose" && block.lines.some(Boolean));
+          if (!root && !hasCommentary) continue;
           const sourceSutra = Number(sourceLocator.split(".")[2]) || 0;
-          sourceBlocks.push({ sourceSutra, sourceLocator, sourceOffset, root, blocks: parsed });
+          sourceBlocks.push({
+            sourceSutra,
+            sourceLocator,
+            sourceOffset,
+            root: root || { type: "root", lines: [], locator: sourceLocator },
+            blocks: parsed
+          });
         }
         sourceBlocks.sort((left, right) => left.sourceOffset - right.sourceOffset);
         sourceByPada.set(cacheKey, sourceBlocks);
@@ -521,13 +534,19 @@
           break;
         }
       }
-      if ((!rootText || rootLine < 0) && !canonicalByLocator.has(locator)) return [];
       const commentary = segment
         .filter((_line, index) => segmentStart + index !== rootLine)
         .map(line => line.trim())
         .map(cleanBrahmaSutraAdhikaranaColophon)
         .filter(line => line && !brahmaSutraRangeLocator(line) && !isBrahmaSutraAdhikaranaHeading(line));
       const canonicalRoot = canonicalByLocator.get(locator);
+      if ((!rootText || rootLine < 0) && !canonicalRoot) {
+        if (commentary.length) {
+          blocks.push({ type: "prose", lines: [commentary.join(" ")] });
+          continue;
+        }
+        return [];
+      }
       blocks.push(canonicalRoot || { type: "root", lines: [rootText], locator });
       if (commentary.length) blocks.push({ type: "prose", lines: [commentary.join(" ")] });
     }
