@@ -113,7 +113,8 @@ assert.ok(ramanujaCanonicalSutra339.some(block => block.type === "prose" && /छ
 const ramanujaCanonicalSutra339Text = ramanujaCanonicalSutra339.map(block => block.lines.join(" ")).join(" ");
 assert.match(ramanujaCanonicalSutra339Text, /पुण्डरीकं वेश्म/u, "the quoted Chāndogya passage has its Sanskrit reading restored");
 assert.match(ramanujaCanonicalSutra339Text, /रूपेणाभिनिष्पद्यते/u, "the quoted Chāndogya passage has the complete verb restored");
-assert.doesNotMatch(ramanujaCanonicalSutra339Text, /पुण्डी#ाकं|रूपेणाभिनि#ेष्पद्यते/u, "the selected Śrībhāṣya does not render Wikisource transcription artifacts");
+assert.match(ramanujaCanonicalSutra339Text, /सर्वस्य वशी सर्वस्येशानः/u, "the quoted Bṛhadāraṇyaka passage has its Sanskrit reading restored");
+assert.doesNotMatch(ramanujaCanonicalSutra339Text, /पुण्डी#ाकं|रूपेणाभिनि#ेष्पद्यते|सवर्स्य/u, "the selected Śrībhāṣya does not render known transcription artifacts");
 assert.doesNotMatch(ramanujaCanonicalSutra339.map(block => block.lines.join(" ")).join(" "), /अथ स्यात्|आदरालोपः/u, "the next source-numbered sūtra and commentary are excluded");
 const ramanujaCanonicalSutra340 = brahmaSutraSourceRangeBlocks(
   ramanujaChapterThree,
