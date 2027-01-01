@@ -4352,7 +4352,7 @@ def _smriti_reader_index_page(work: dict, records: list[tuple[int, dict, dict]])
     canonical = "https://hinduismlibrary.github.io" + _url(work_id, "english-translation")
     title = escape(work["title"])
     links = "".join(
-        f'<li><a class="library-unit-link" href="{escape(_url(work_id, f"english-translation/chapter-{number}"), quote=True)}">'
+        f'<li id="{escape(work_id)}-contents-chapter-{number}"><a class="library-unit-link" href="{escape(_url(work_id, f"english-translation/chapter-{number}"), quote=True)}">'
         f'Chapter {number}'
         + (f' — {escape(str(chapter.get("heading_deva")))}' if chapter.get("heading_deva") else "")
         + "</a></li>"
@@ -4377,6 +4377,14 @@ def _smriti_reader_index_page(work: dict, records: list[tuple[int, dict, dict]])
     </header>
     <section class="hp-panel"><h2 class="hp-section-title">Chapters</h2><ul class="hp-link-list">{links}</ul></section>
   </article></main>
+  <script>
+  (function () {{
+    var m = location.hash.match(/^#([a-z0-9-]+)-contents-chapter-([0-9]+)$/);
+    if (m && m[1] === {json.dumps(work_id)}) {{
+      location.replace(location.pathname + "chapter-" + m[2] + "/");
+    }}
+  }})();
+  </script>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
 </body>
