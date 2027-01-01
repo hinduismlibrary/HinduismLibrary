@@ -4289,19 +4289,19 @@ def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int 
                 list(record.get("words") or []),
             )
         )
-    canonical = "https://hinduismlibrary.github.io" + _url(work_id, f"reader/chapter-{number}")
+    canonical = "https://hinduismlibrary.github.io" + _url(work_id, f"english-translation/chapter-{number}")
     title = escape(work["title"])
     deva_title = escape(work["sanskritTitleDeva"])
     heading = escape(str(chapter.get("heading_deva") or f"Chapter {number}"))
     subtitle = escape(str(chapter.get("subtitle") or f"Chapter {number}"))
-    nav_links = [f'<a href="{escape(_url(work_id, "reader"), quote=True)}">{title} contents</a>']
+    nav_links = [f'<a href="{escape(_url(work_id, "english-translation"), quote=True)}">{title} contents</a>']
     if previous is not None:
         nav_links.append(
-            f'<a href="{escape(_url(work_id, f"reader/chapter-{previous}"), quote=True)}">← Chapter {previous}</a>'
+            f'<a href="{escape(_url(work_id, f"english-translation/chapter-{previous}"), quote=True)}">← Chapter {previous}</a>'
         )
     if following is not None:
         nav_links.append(
-            f'<a href="{escape(_url(work_id, f"reader/chapter-{following}"), quote=True)}">Chapter {following} →</a>'
+            f'<a href="{escape(_url(work_id, f"english-translation/chapter-{following}"), quote=True)}">Chapter {following} →</a>'
         )
     return f'''<!doctype html>
 <html lang="en" class="home-library-shell">
@@ -4335,12 +4335,12 @@ def _smriti_reader_page(work: dict, chapter: dict, reading: dict, previous: int 
 
 def _smriti_reader_index_page(work: dict, records: list[tuple[int, dict, dict]]) -> str:
     work_id = work["id"]
-    canonical = "https://hinduismlibrary.github.io" + _url(work_id, "reader")
+    canonical = "https://hinduismlibrary.github.io" + _url(work_id, "english-translation")
     title = escape(work["title"])
-    deva_title = escape(work["sanskritTitleDeva"])
     links = "".join(
-        f'<li><a href="{escape(_url(work_id, f"reader/chapter-{number}"), quote=True)}">'
-        f'Chapter {number}' + (f' — {escape(str(chapter.get("subtitle") or ""))}' if chapter.get("subtitle") else "")
+        f'<li><a class="library-unit-link" href="{escape(_url(work_id, f"english-translation/chapter-{number}"), quote=True)}">'
+        f'Chapter {number}'
+        + (f' — {escape(str(chapter.get("heading_deva")))}' if chapter.get("heading_deva") else "")
         + "</a></li>"
         for number, chapter, _ in records
     )
@@ -4350,16 +4350,16 @@ def _smriti_reader_index_page(work: dict, records: list[tuple[int, dict, dict]])
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>{title} — Reader | Viveka Dṛṣṭi</title>
+  <title>{title} — English translation | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20261231-brahma-parity-3">
 </head>
-<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page">
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page" data-chapter-count="{len(records)}">
   <main class="site-main"><article class="hp-home">
     <header class="hp-home-header">
       <p class="library-back"><a href="{escape(_url(work_id), quote=True)}">{title}</a></p>
-      <h1 class="hp-home-title">{deva_title} — Reader</h1>
+      <h1 class="hp-home-title">{title} — English translation</h1>
     </header>
     <section class="hp-panel"><h2 class="hp-section-title">Chapters</h2><ul class="hp-link-list">{links}</ul></section>
   </article></main>
@@ -7223,6 +7223,39 @@ def _text_page(
 '''
 
 
+_BRAHMA_SUTRA_SECT_GROUPS = (
+    ("Advaita", ("shankara", "vachaspati-misra", "govindananda", "anandagiri-tika", "amalananda", "appayya-diksita")),
+    ("Viśiṣṭādvaita", ("ramanuja",)),
+    ("Dvaita", ("madhva",)),
+    ("Dvaitādvaita", ("nimbarka",)),
+    ("Śuddhādvaita", ("vallabha",)),
+    ("Bhedābheda", ("bhaskara", "vijnanabhikshu")),
+    ("Gauḍīya Vaiṣṇava", ("baladeva",)),
+    ("Śaiva", ("srikantha",)),
+    ("Vīraśaiva", ("sripati",)),
+)
+
+
+def _brahma_sutra_sect_groups(options: list[dict], kind: str) -> list[tuple[str, list[dict]]]:
+    by_id = {
+        str(option["commentary"]["id"]): option
+        for option in options
+        if option["kind"] == kind
+    }
+    grouped: list[tuple[str, list[dict]]] = []
+    seen: set[str] = set()
+    for sect, commentary_ids in _BRAHMA_SUTRA_SECT_GROUPS:
+        items = [by_id[commentary_id] for commentary_id in commentary_ids if commentary_id in by_id]
+        if not items:
+            continue
+        grouped.append((sect, items))
+        seen.update(str(item["commentary"]["id"]) for item in items)
+    remaining = [option for commentary_id, option in by_id.items() if commentary_id not in seen]
+    if remaining:
+        grouped.append(("Other", remaining))
+    return grouped
+
+
 def _work_page(site: Path, work: dict) -> str:
     title = escape(work["title"])
     canonical = "https://hinduismlibrary.github.io" + _url(work["id"])
@@ -7262,22 +7295,22 @@ def _work_page(site: Path, work: dict) -> str:
             }
         )
 
+    reading_records = _smriti_chapter_records(work_id)
     for option in options:
         output = site / "pages" / "library-work" / work_id / option["id"] / "index.html"
         output.parent.mkdir(parents=True, exist_ok=True)
         output.write_text(_text_page(work, option), encoding="utf-8")
 
-    reading_records = _smriti_chapter_records(work_id)
     if reading_records:
-        reader_dir = site / "pages" / "library-work" / work_id / "reader"
-        reader_dir.mkdir(parents=True, exist_ok=True)
-        (reader_dir / "index.html").write_text(
+        translation_dir = site / "pages" / "library-work" / work_id / english_id
+        translation_dir.mkdir(parents=True, exist_ok=True)
+        (translation_dir / "index.html").write_text(
             _smriti_reader_index_page(work, reading_records), encoding="utf-8"
         )
         for index, (chapter_number, chapter, reading) in enumerate(reading_records):
             previous = reading_records[index - 1][0] if index > 0 else None
             following = reading_records[index + 1][0] if index + 1 < len(reading_records) else None
-            chapter_dir = reader_dir / f"chapter-{chapter_number}"
+            chapter_dir = translation_dir / f"chapter-{chapter_number}"
             chapter_dir.mkdir(parents=True, exist_ok=True)
             (chapter_dir / "index.html").write_text(
                 _smriti_reader_page(work, chapter, reading, previous, following),
@@ -7285,35 +7318,73 @@ def _work_page(site: Path, work: dict) -> str:
             )
 
     contents = [link(escape(title + " — " + options[0]["label"]), _url(work_id, english_id))]
-    commentary_links = [
-        link(escape(title + " " + option["label"]), _url(work_id, option["id"]))
-        for option in options
-        if option["kind"] == "bhashya"
-    ]
     sanskrit_options = [option for option in options if option["kind"] in {"sanskrit", "sanskrit-bhashya"}]
-    sanskrit_links = [
-        link(escape(_sanskrit_edition_title(work, option)), _url(work_id, option["id"]))
-        for option in sanskrit_options
-    ]
-    commentary_section = (
-        '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
-        '<ul class="hp-link-list">' + "".join(commentary_links) + "</ul></section>"
-        if commentary_links
-        else ""
-    )
+
+    def grouped_links(
+        groups: list[tuple[str, list[dict]]],
+        render_link,
+    ) -> str:
+        return "".join(
+            '<section class="library-bhashya-group">'
+            f'<h3 class="hp-subsection-title">{escape(sect)}</h3>'
+            '<ul class="hp-link-list">'
+            + "".join(render_link(option) for option in group_options)
+            + "</ul></section>"
+            for sect, group_options in groups
+        )
+
+    if work_id == "brahma-sutras":
+        commentary_section = (
+            '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
+            + grouped_links(
+                _brahma_sutra_sect_groups(options, "bhashya"),
+                lambda option: link(escape(title + " " + option["label"]), _url(work_id, option["id"])),
+            )
+            + "</section>"
+        )
+        sanskrit_section = (
+            '<section class="hp-panel"><h2 class="hp-section-title" lang="sa-Deva">संस्कृतपाठाः</h2>'
+            '<section class="library-bhashya-group">'
+            '<h3 class="hp-subsection-title" lang="sa-Deva">मूलसूत्राणि</h3>'
+            '<ul class="hp-link-list">'
+            + "".join(
+                link(escape(_sanskrit_edition_title(work, option)), _url(work_id, option["id"]))
+                for option in sanskrit_options
+                if option["kind"] == "sanskrit"
+            )
+            + "</ul></section>"
+            + grouped_links(
+                _brahma_sutra_sect_groups(options, "sanskrit-bhashya"),
+                lambda option: link(escape(_sanskrit_edition_title(work, option)), _url(work_id, option["id"])),
+            )
+            + "</section>"
+        )
+    else:
+        commentary_links = [
+            link(escape(title + " " + option["label"]), _url(work_id, option["id"]))
+            for option in options
+            if option["kind"] == "bhashya"
+        ]
+        commentary_section = (
+            '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
+            '<ul class="hp-link-list">' + "".join(commentary_links) + "</ul></section>"
+            if commentary_links
+            else ""
+        )
+        sanskrit_links = [
+            link(escape(_sanskrit_edition_title(work, option)), _url(work_id, option["id"]))
+            for option in sanskrit_options
+        ]
+        sanskrit_section = (
+            '<section class="hp-panel"><h2 class="hp-section-title" lang="sa-Deva">संस्कृतपाठाः</h2>'
+            '<ul class="hp-link-list">' + "".join(sanskrit_links) + "</ul></section>"
+        )
     existing = work.get("existingEditions", [])
     existing_section = (
         '<section class="hp-panel"><h2 class="hp-section-title">Existing editions</h2><ul class="hp-link-list">'
         + "".join(link(escape(item["label"]), item["href"]) for item in existing)
         + "</ul></section>"
         if existing
-        else ""
-    )
-    reader_section = (
-        '<section class="hp-panel"><h2 class="hp-section-title">Combined reader</h2>'
-        f'<ul class="hp-link-list">{link("Read with Devanāgarī, IAST, English and Word for word", _url(work_id, "reader"))}</ul>'
-        "</section>"
-        if reading_records
         else ""
     )
     return f'''<!doctype html>
@@ -7336,9 +7407,8 @@ def _work_page(site: Path, work: dict) -> str:
     </header>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
       <section class="hp-panel"><h2 class="hp-section-title">English editions</h2><ul class="hp-link-list">{''.join(contents)}</ul></section>
-      {reader_section}
       {commentary_section}
-      <section class="hp-panel"><h2 class="hp-section-title" lang="sa-Deva">संस्कृतपाठाः</h2><ul class="hp-link-list">{''.join(sanskrit_links)}</ul></section>
+      {sanskrit_section}
       {existing_section}
     </div></div>
   </article></main>

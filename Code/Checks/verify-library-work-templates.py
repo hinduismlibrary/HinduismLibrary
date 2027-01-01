@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _BRAHMA_PURANA_TRANSLATED_CHAPTERS, _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_purana_chapter_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _BRAHMA_PURANA_TRANSLATED_CHAPTERS, _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_purana_chapter_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _smriti_chapter_records, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -2628,7 +2628,8 @@ def main() -> None:
         if not work_file.is_file():
             errors.append(f"{work_id}: missing work page")
             continue
-        work_page = Page(work_file.read_text(encoding="utf-8"))
+        work_page_html = work_file.read_text(encoding="utf-8")
+        work_page = Page(work_page_html)
         expected_options = {
             base + "english-translation/",
             base + "sanskrit-text/",
@@ -2679,6 +2680,45 @@ def main() -> None:
                 continue
             page_html = page_file.read_text(encoding="utf-8")
             page = Page(page_html)
+            smriti_reading_records = _smriti_chapter_records(work_id) if kind == "english" else []
+            if smriti_reading_records:
+                expected_title = work["title"] + " — English translation"
+                if "".join(page.h1_text).strip() != expected_title:
+                    errors.append(
+                        f"{work_id}/{kind}: expected one clean translated h1 {expected_title!r}, "
+                        f"found {''.join(page.h1_text).strip()!r}"
+                    )
+                expected_links = [
+                    project_local_path(base + f"english-translation/chapter-{number}/")
+                    for number, _, _ in smriti_reading_records
+                ]
+                actual_links = [project_local_path(href) for href in page.unit_links]
+                if actual_links != expected_links:
+                    errors.append(
+                        f"{work_id}/{kind}: translated chapter links do not match the reading chapters"
+                    )
+                if "Combined reader" in work_page_html:
+                    errors.append(f"{work_id}: work page still exposes a separate combined reader link")
+                for number, chapter, reading in smriti_reading_records:
+                    chapter_route = base + f"english-translation/chapter-{number}/"
+                    chapter_file = route_file(chapter_route)
+                    if not chapter_file.is_file():
+                        errors.append(f"{work_id}/{kind}: missing translated chapter page {chapter_route}")
+                        continue
+                    chapter_html = chapter_file.read_text(encoding="utf-8")
+                    chapter_page = Page(chapter_html)
+                    if "library-brahma-chapter-page" not in chapter_page.body_classes:
+                        errors.append(f"{work_id}/{kind}: chapter {number} is not rendered as a reading page")
+                    verse_count = len(chapter.get("verses") or [])
+                    if chapter_html.count('class="library-brahma-verse"') != verse_count:
+                        errors.append(
+                            f"{work_id}/{kind}: chapter {number} should render {verse_count} translated verses"
+                        )
+                    if "Word for word" not in chapter_html:
+                        errors.append(f"{work_id}/{kind}: chapter {number} is missing word-for-word glosses")
+                unit_count += len(smriti_reading_records)
+                edition_count += 1
+                continue
             contents_position = page_html.find('id="contents"')
             text_position = page_html.find('class="library-template-targets"')
             contents_only = kind == "sanskrit" and (
