@@ -1,0 +1,5000 @@
+{
+  "title": "Śāṇḍilya Smṛti, chapter 1",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (shandilya-ocr.txt). OCR witness, not a critical edition.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/shandilya-ocr.txt",
+    "sha256": "8c6ef5425608b388cb240814b8ac47f65e1023571a27428148c06758e4fc76ff",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 5). Obvious running page headers, standalone page numbers, verse/chapter numerals, stray OCR artifacts, and OCR markup are omitted; all other OCR spellings and whitespace token boundaries are preserved without silent repair. English translations and per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked heavily in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Sanskrit spelling is silently normalised or repaired. OCR-corrupt or ambiguous readings are marked in the glosses and listed in uncertainties. English translations are provisional close literal renderings based on this OCR witness and occasionally include bracketed uncertain senses. Unit labels are sequential editorial verse units assigned from the source order (printed verse numerals are often OCR-corrupt); headings, dialogue labels, prose fragment, colophon, and closing are non-numeric units.",
+  "verses": [
+    {
+      "number": "1.opening",
+      "translation": "Homage to Śrī Gaṇeśa.",
+      "words": [
+        {
+          "deva": "श्रीगणेशाय",
+          "gloss": "to Śrī Gaṇeśa"
+        },
+        {
+          "deva": "नमः",
+          "gloss": "homage"
+        }
+      ]
+    },
+    {
+      "number": "1.title",
+      "translation": "Om. The Śāṇḍilya [Smṛti] [unclear].",
+      "words": [
+        {
+          "deva": "ॐ",
+          "gloss": "om"
+        },
+        {
+          "deva": "शागिडस्यस्प्रति",
+          "gloss": "unclear OCR form (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.heading-001",
+      "translation": "Now the first chapter.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पथमोऽभ्यायः",
+          "gloss": "first chapter (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.1",
+      "translation": "Having bowed to the sage Śāṇḍilya, seated at Hari's blessed abode [unclear], the sages said [unclear].",
+      "words": [
+        {
+          "deva": "श्रीमत्तोदगिरेमृद्धि",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "श्रीमत्यायतने",
+          "gloss": "in the blessed abode (uncertain)"
+        },
+        {
+          "deva": "हरेः",
+          "gloss": "of Hari"
+        },
+        {
+          "deva": "शाण्डिल्यचऋषिमासीनं",
+          "gloss": "sage Śāṇḍilya seated (uncertain)"
+        },
+        {
+          "deva": "प्रणम्य",
+          "gloss": "having bowed"
+        },
+        {
+          "deva": "मुनयोऽनर्‌",
+          "gloss": "the sages [unclear] (uncertain)"
+        },
+        {
+          "deva": "वन्‌",
+          "gloss": "spoke (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.2",
+      "translation": "The blessed Ekāyana, heard from scripture [unclear], secret, eternal, and known as the inner essence of all the Vedas—this [is] thus.",
+      "words": [
+        {
+          "deva": "श्रीमदेकायनं",
+          "gloss": "blessed Ekāyana"
+        },
+        {
+          "deva": "शास्तर॑श्रुतं",
+          "gloss": "heard in scripture (uncertain)"
+        },
+        {
+          "deva": "गुह्य",
+          "gloss": "secret"
+        },
+        {
+          "deva": "सनातनम्‌",
+          "gloss": "eternal"
+        },
+        {
+          "deva": "ज्ञातं",
+          "gloss": "known"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सव",
+          "gloss": "all (uncertain)"
+        },
+        {
+          "deva": "वेदानां",
+          "gloss": "of the Vedas"
+        },
+        {
+          "deva": "अन्तस्सारमिदंत्विति",
+          "gloss": "inner essence, thus (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.3",
+      "translation": "The withdrawn Vedic action which is declared the remedy for existence; knowledge [unclear] and that whose deity is Brahman [unclear].",
+      "words": [
+        {
+          "deva": "निवृत्तं",
+          "gloss": "withdrawn"
+        },
+        {
+          "deva": "वेदिकं",
+          "gloss": "Vedic"
+        },
+        {
+          "deva": "कमं",
+          "gloss": "action"
+        },
+        {
+          "deva": "यसरोक्तं",
+          "gloss": "which is declared (uncertain)"
+        },
+        {
+          "deva": "भवभेषजम्‌",
+          "gloss": "remedy for existence"
+        },
+        {
+          "deva": "पश्टकारातमकं",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "तञ्च",
+          "gloss": "and that"
+        },
+        {
+          "deva": "ब्रह्मंकदेवतम्‌",
+          "gloss": "having Brahman as deity (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.4",
+      "translation": "We wish to hear from your lotus mouth the conduct of those established in family life, who serve the Pañcakāla [unclear].",
+      "words": [
+        {
+          "deva": "कुटुम्बाश्रमनिष्ठानां",
+          "gloss": "those established in family life"
+        },
+        {
+          "deva": "पच्चकाङनिषेविणाम्‌",
+          "gloss": "serving the Pañcakāla (uncertain)"
+        },
+        {
+          "deva": "आचारं",
+          "gloss": "conduct"
+        },
+        {
+          "deva": "त्वन्मुखाम्मोज",
+          "gloss": "from your lotus mouth (uncertain)"
+        },
+        {
+          "deva": "च्छोतुमिच्छामहे",
+          "gloss": "we wish to hear (uncertain)"
+        },
+        {
+          "deva": "वयम्‌",
+          "gloss": "we"
+        }
+      ]
+    },
+    {
+      "number": "1.5",
+      "translation": "Śāṇḍilya too, having bowed to Hari, the auspicious abode [unclear], the great sage spoke to those foremost sages who had fallen from [worldly] action [unclear].",
+      "words": [
+        {
+          "deva": "शाण्डिल्योऽपि",
+          "gloss": "Śāṇḍilya too"
+        },
+        {
+          "deva": "नमस्छृत्य",
+          "gloss": "having bowed (uncertain)"
+        },
+        {
+          "deva": "मङ्गखायतन",
+          "gloss": "auspicious abode (uncertain)"
+        },
+        {
+          "deva": "हरिम्‌",
+          "gloss": "Hari"
+        },
+        {
+          "deva": "अन्रवीत्समुनिश्रे्ठान्‌",
+          "gloss": "spoke to the foremost sages (uncertain)"
+        },
+        {
+          "deva": "भ्रष्ठकमां",
+          "gloss": "fallen from action (uncertain)"
+        },
+        {
+          "deva": "महामुनिः",
+          "gloss": "great sage"
+        }
+      ]
+    },
+    {
+      "number": "1.6",
+      "translation": "Many times this conduct has been declared by me before, having understood the categories as established in scripture [unclear].",
+      "words": [
+        {
+          "deva": "बहुशः",
+          "gloss": "many times"
+        },
+        {
+          "deva": "पुबमेवायं",
+          "gloss": "formerly this (uncertain)"
+        },
+        {
+          "deva": "समाचारो",
+          "gloss": "conduct"
+        },
+        {
+          "deva": "मयेरितः",
+          "gloss": "declared by me"
+        },
+        {
+          "deva": "पदार्थानधिङ्कत्यैव",
+          "gloss": "having understood categories (uncertain)"
+        },
+        {
+          "deva": "शास्रे",
+          "gloss": "in scripture"
+        },
+        {
+          "deva": "सप्र",
+          "gloss": "with (uncertain)"
+        },
+        {
+          "deva": "संस्थितान्‌",
+          "gloss": "established"
+        }
+      ]
+    },
+    {
+      "number": "1.7",
+      "translation": "This conduct of the Pañcakālins [unclear] has a very extensive form; today I shall speak briefly [unclear], according to scripture and according to understanding.",
+      "words": [
+        {
+          "deva": "महाविस्तररूपोऽयमाचारः",
+          "gloss": "this conduct of very extensive form"
+        },
+        {
+          "deva": "पच्चकाटिनाम्‌",
+          "gloss": "of the Pañcakālins (uncertain)"
+        },
+        {
+          "deva": "संक्षेपालसन्रबीम्यद्य",
+          "gloss": "briefly I shall speak today (uncertain)"
+        },
+        {
+          "deva": "यथाशस््र॑",
+          "gloss": "according to scripture (uncertain)"
+        },
+        {
+          "deva": "यथामति",
+          "gloss": "according to understanding"
+        }
+      ]
+    },
+    {
+      "number": "1.8",
+      "translation": "This is a secret, this knowledge, for the benefit of devotees; hence it is authoritative for devotees, the essence in our sacred texts.",
+      "words": [
+        {
+          "deva": "रहस्यमेतद्धिज्ञानं",
+          "gloss": "this secret knowledge (uncertain)"
+        },
+        {
+          "deva": "भक्तानां",
+          "gloss": "of devotees"
+        },
+        {
+          "deva": "हितमेव",
+          "gloss": "for benefit indeed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अतः",
+          "gloss": "hence"
+        },
+        {
+          "deva": "प्रमाणं",
+          "gloss": "authority"
+        },
+        {
+          "deva": "भक्तानां",
+          "gloss": "of devotees"
+        },
+        {
+          "deva": "सारं",
+          "gloss": "essence"
+        },
+        {
+          "deva": "स्वागमेषु",
+          "gloss": "in our sacred texts"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.9",
+      "translation": "Having entered householder life [unclear], I shall set forth the conduct in due course of time; for householders are the chief ones.",
+      "words": [
+        {
+          "deva": "कुटभ्वाश्रममाधिस्य",
+          "gloss": "having entered householder life (uncertain)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "कालक्रमेण",
+          "gloss": "in due course of time"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वष्टयाम्येव",
+          "gloss": "I shall set forth indeed (uncertain)"
+        },
+        {
+          "deva": "समाचारान्‌",
+          "gloss": "conduct"
+        },
+        {
+          "deva": "मुख्यास्ते",
+          "gloss": "they are chief"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "कुटुम्बिनः",
+          "gloss": "householders"
+        }
+      ]
+    },
+    {
+      "number": "1.10",
+      "translation": "O foremost sages, hear with minds fixed on none else the conduct endowed with auspiciousness, which I shall briefly set forth to you [unclear].",
+      "words": [
+        {
+          "deva": "आचारं",
+          "gloss": "conduct"
+        },
+        {
+          "deva": "मंगरोपेतं",
+          "gloss": "endowed with auspiciousness (uncertain)"
+        },
+        {
+          "deva": "सक्षेपासखनत्रवीमि",
+          "gloss": "briefly I shall speak (uncertain)"
+        },
+        {
+          "deva": "वः",
+          "gloss": "to you"
+        },
+        {
+          "deva": "अनन्यमनसस्सवं",
+          "gloss": "with minds fixed on none else (uncertain)"
+        },
+        {
+          "deva": "श्गुध्वं",
+          "gloss": "hear (uncertain)"
+        },
+        {
+          "deva": "मुनिपुङ्गवाः",
+          "gloss": "foremost sages"
+        }
+      ]
+    },
+    {
+      "number": "1.11",
+      "translation": "The purification of the body with its five senses, of the intellect and of the mind, and of actions concerning substance, place and time [unclear] is called conduct.",
+      "words": [
+        {
+          "deva": "पञ्चेन्द्रियस्य",
+          "gloss": "of the five senses"
+        },
+        {
+          "deva": "देहस्य",
+          "gloss": "of the body"
+        },
+        {
+          "deva": "बुद्धश्च",
+          "gloss": "and of the intellect"
+        },
+        {
+          "deva": "मनसस्तथा",
+          "gloss": "and of the mind"
+        },
+        {
+          "deva": "द्रतयदेशक्रियाणां",
+          "gloss": "of substance, place and action (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "दुद्धिराचार",
+          "gloss": "purification is conduct (uncertain)"
+        },
+        {
+          "deva": "इष्यते",
+          "gloss": "is called"
+        }
+      ]
+    },
+    {
+      "number": "1.12",
+      "translation": "Of what is to be stated, this verse is the brief aphorism; it has been uttered here; the explanation is stated in brief and in detail [unclear].",
+      "words": [
+        {
+          "deva": "वक्ष्यमाणस्य",
+          "gloss": "of what is to be stated"
+        },
+        {
+          "deva": "सूत्रं",
+          "gloss": "aphorism"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "स्तोके",
+          "gloss": "in brief (uncertain)"
+        },
+        {
+          "deva": "श्छोकोऽयमी",
+          "gloss": "this verse (uncertain)"
+        },
+        {
+          "deva": "रितः",
+          "gloss": "uttered (uncertain)"
+        },
+        {
+          "deva": "संक्षेपविस्तराभ्यां",
+          "gloss": "in brief and in detail"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "उयाख्यानमिद्मुच्यते",
+          "gloss": "this explanation is stated (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.13",
+      "translation": "In regard to prohibited things, non-attachment [unclear]; what is attached among the good [is] pure; in matters concerning the Lord alone [it is] pure—that is called purity.",
+      "words": [
+        {
+          "deva": "प्रतिषिद्ध",
+          "gloss": "prohibited"
+        },
+        {
+          "deva": "ष्वसक्त",
+          "gloss": "non-attachment (uncertain)"
+        },
+        {
+          "deva": "दहि",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "यत्सक्तं",
+          "gloss": "what is attached"
+        },
+        {
+          "deva": "शुद्ध",
+          "gloss": "pure"
+        },
+        {
+          "deva": "षु",
+          "gloss": "in (uncertain)"
+        },
+        {
+          "deva": "साधुषु",
+          "gloss": "among the good"
+        },
+        {
+          "deva": "भगवद्विषयेष्वेव",
+          "gloss": "in matters concerning the Lord alone"
+        },
+        {
+          "deva": "शुद्ध",
+          "gloss": "pure"
+        },
+        {
+          "deva": "तच्छोच्रमुच्यते",
+          "gloss": "that is called purity (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.14",
+      "translation": "The seen and the untouched [unclear], and the unseen and the touched [unclear]; there too [unclear]; purity of the skin is declared [unclear].",
+      "words": [
+        {
+          "deva": "सपश्यमष्परशन्त्ये",
+          "gloss": "seen and untouched (uncertain)"
+        },
+        {
+          "deva": "वास्पश्यं",
+          "gloss": "unseen (uncertain)"
+        },
+        {
+          "deva": "स्परश्यमेव",
+          "gloss": "touched indeed (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तत्राप्यदोद्टुपा",
+          "gloss": "there also [unclear] (uncertain)"
+        },
+        {
+          "deva": "सदधि",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "स्त्वक्शुद्ध",
+          "gloss": "skin-purity (uncertain)"
+        },
+        {
+          "deva": "ति",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "निगद्यते",
+          "gloss": "is declared"
+        }
+      ]
+    },
+    {
+      "number": "1.15",
+      "translation": "They never fall among heretics and the wicked [unclear]; the unrough [unclear] fall among the Bhāgavatas [unclear].",
+      "words": [
+        {
+          "deva": "पाषण्डपतिद्यषु",
+          "gloss": "among heretics and wicked (uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पतन्ति",
+          "gloss": "they fall"
+        },
+        {
+          "deva": "कदाचन",
+          "gloss": "ever"
+        },
+        {
+          "deva": "अरूक्षा",
+          "gloss": "unrough (uncertain)"
+        },
+        {
+          "deva": "सपतंती",
+          "gloss": "fall (uncertain)"
+        },
+        {
+          "deva": "दक्डयुद्धा",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "भागवतादिषु",
+          "gloss": "among Bhāgavatas and others"
+        }
+      ]
+    },
+    {
+      "number": "1.16",
+      "translation": "Only the enjoyable tastes of food [unclear] at the right time, in moderation—that tongue is declared completely pure.",
+      "words": [
+        {
+          "deva": "भोज्यानेव",
+          "gloss": "enjoyable indeed (uncertain)"
+        },
+        {
+          "deva": "रसान्नस्याञ्ञार्यन्द्र",
+          "gloss": "tastes of food [unclear] (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पटारसे",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "काले",
+          "gloss": "at the time"
+        },
+        {
+          "deva": "मितं",
+          "gloss": "measured"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "जिह्वा",
+          "gloss": "tongue"
+        },
+        {
+          "deva": "परिशुद्ध",
+          "gloss": "thoroughly pure"
+        },
+        {
+          "deva": "तिकीरत्यते",
+          "gloss": "is declared (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.17",
+      "translation": "The nose [unclear], drawn away from impure odours and directed to pure odours, not greedy when applied—that is declared purifying.",
+      "words": [
+        {
+          "deva": "अमेध्य",
+          "gloss": "impure"
+        },
+        {
+          "deva": "गन्धादाक्षिप्रा",
+          "gloss": "drawn from odour (uncertain)"
+        },
+        {
+          "deva": "मेध्यगन्धेषु",
+          "gloss": "among pure odours"
+        },
+        {
+          "deva": "योजिता",
+          "gloss": "applied"
+        },
+        {
+          "deva": "युक्त",
+          "gloss": "yoked"
+        },
+        {
+          "deva": "ष्वलोलृपानासा",
+          "gloss": "nose not greedy (uncertain)"
+        },
+        {
+          "deva": "सेह",
+          "gloss": "that (uncertain)"
+        },
+        {
+          "deva": "शद्धे",
+          "gloss": "pure (uncertain)"
+        },
+        {
+          "deva": "ति",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "कीत्यते",
+          "gloss": "is called"
+        }
+      ]
+    },
+    {
+      "number": "1.18",
+      "translation": "Twofold is the purification of the body, and that from the action of the senses [unclear], and the all-limbed [unclear]; thus [unclear] is thought.",
+      "words": [
+        {
+          "deva": "द्विविधा",
+          "gloss": "twofold"
+        },
+        {
+          "deva": "देहद्युद्धिश्च",
+          "gloss": "and purification of body (uncertain)"
+        },
+        {
+          "deva": "कमंन्द्रियवशात्तथा",
+          "gloss": "from action of senses (uncertain)"
+        },
+        {
+          "deva": "सर्वाज्गीणा",
+          "gloss": "all-limbed (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तथ्‌",
+          "gloss": "thus (uncertain)"
+        },
+        {
+          "deva": "म॒",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "विविध्याद्याजुमन्यते",
+          "gloss": "is thought [unclear] (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.19",
+      "translation": "Slander of others, harshness, quarrel, untruth, and causing excessive bondage [unclear], and recounting one's own praise.",
+      "words": [
+        {
+          "deva": "परापवादं",
+          "gloss": "slander of others"
+        },
+        {
+          "deva": "पारुष्यं",
+          "gloss": "harshness"
+        },
+        {
+          "deva": "विवादमनृतं",
+          "gloss": "quarrel and untruth"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "अतिबन्धप्रापं",
+          "gloss": "causing excessive bondage (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "निजपूजानुवर्णनम्‌",
+          "gloss": "recounting one's own praise"
+        }
+      ]
+    },
+    {
+      "number": "1.20",
+      "translation": "Disrespectful speech to him [unclear], abusive speech, recitation of false scripture [unclear], and speaking with the wicked.",
+      "words": [
+        {
+          "deva": "अस्य",
+          "gloss": "of him (uncertain)"
+        },
+        {
+          "deva": "ममंवचनं",
+          "gloss": "disrespectful speech (uncertain)"
+        },
+        {
+          "deva": "आक्षेपवचनं",
+          "gloss": "abusive speech"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "असच्छाख्ञानुपठनमसद्धिस्सह",
+          "gloss": "reciting false scripture with the wicked (uncertain)"
+        },
+        {
+          "deva": "भाषणम्‌",
+          "gloss": "speaking"
+        }
+      ]
+    },
+    {
+      "number": "1.21",
+      "translation": "Abandoning these and other evil speeches [unclear], those devoted to recitation and japa, intent on studying the dharma of liberation, [are] pleasant in speech.",
+      "words": [
+        {
+          "deva": "इत्यादि",
+          "gloss": "and so on"
+        },
+        {
+          "deva": "दुवंचो",
+          "gloss": "evil speeches (uncertain)"
+        },
+        {
+          "deva": "हित्वा",
+          "gloss": "having abandoned"
+        },
+        {
+          "deva": "स्वाध्यायजपतत्पराः",
+          "gloss": "devoted to recitation and japa"
+        },
+        {
+          "deva": "मोक्षधममथिपठने",
+          "gloss": "intent on studying dharma of liberation (uncertain)"
+        },
+        {
+          "deva": "निरता",
+          "gloss": "intent"
+        },
+        {
+          "deva": "प्रियवादिता",
+          "gloss": "pleasant in speech (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.22",
+      "translation": "Speech that is truthful, beneficial to others, [unclear], well-lettered [unclear], very pure, sealed by the jewel of silence [unclear].",
+      "words": [
+        {
+          "deva": "सत्यः",
+          "gloss": "truthful (uncertain)"
+        },
+        {
+          "deva": "परहितेस्सारव्यजप्तेटक्षणसङ्गतेः",
+          "gloss": "beneficial to others [unclear] (uncertain)"
+        },
+        {
+          "deva": "युक्ताक्षरस्सुपूता",
+          "gloss": "well-lettered and very pure (uncertain)"
+        },
+        {
+          "deva": "वाद्मौनरत्नेन",
+          "gloss": "with jewel of silence (uncertain)"
+        },
+        {
+          "deva": "मुद्रिता",
+          "gloss": "sealed"
+        }
+      ]
+    },
+    {
+      "number": "1.23",
+      "translation": "Pursuing hair and [unclear], cutting nails and hair [unclear], cutting grass, cutting trees and shrubs.",
+      "words": [
+        {
+          "deva": "केशकेटानुसरणा",
+          "gloss": "pursuing hair [unclear] (uncertain)"
+        },
+        {
+          "deva": "नखरोमावज्न्तनम्‌",
+          "gloss": "cutting nails and hair (uncertain)"
+        },
+        {
+          "deva": "तृणख्च्छेदनं",
+          "gloss": "cutting grass (uncertain)"
+        },
+        {
+          "deva": "वृक्षगुल्मानां",
+          "gloss": "of trees and shrubs"
+        },
+        {
+          "deva": "छेदनं",
+          "gloss": "cutting"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.24",
+      "translation": "Striking women, children, the elderly and the sick, and others; touching others' wives and others' wealth by one's own desire.",
+      "words": [
+        {
+          "deva": "खी",
+          "gloss": "women (uncertain)"
+        },
+        {
+          "deva": "बाख्बरद्धातुराणामन्येषां",
+          "gloss": "children, aged and sick and others (uncertain)"
+        },
+        {
+          "deva": "ताडनं",
+          "gloss": "striking"
+        },
+        {
+          "deva": "कधा",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "परदारपरद्रव्यपरामशं",
+          "gloss": "touching others' wives and wealth"
+        },
+        {
+          "deva": "स्वकामतः",
+          "gloss": "by one's own desire"
+        }
+      ]
+    },
+    {
+      "number": "1.25",
+      "translation": "Snapping the fingers [unclear], [unclear], beating with the palms [unclear], threatening and the like—these are to be excluded, auspicious or not [unclear].",
+      "words": [
+        {
+          "deva": "अङ्कल्यास्फोटनं",
+          "gloss": "snapping fingers (uncertain)"
+        },
+        {
+          "deva": "खीखा",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "पाणितालादि",
+          "gloss": "beating with palms etc. (uncertain)"
+        },
+        {
+          "deva": "हेखनम्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "तर्जनं",
+          "gloss": "threatening"
+        },
+        {
+          "deva": "चैवमादीनि",
+          "gloss": "and such-like"
+        },
+        {
+          "deva": "ब्रहिष्कार्या",
+          "gloss": "to be excluded (uncertain)"
+        },
+        {
+          "deva": "शुभानि",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "वे",
+          "gloss": "or (Vedic form) or they"
+        }
+      ]
+    },
+    {
+      "number": "1.26",
+      "translation": "Engaged in anointing and similar services for father and guru, and supporting the virtuous, the bound [unclear] and the sick.",
+      "words": [
+        {
+          "deva": "अभ्यञ्जनादिव्यापारे",
+          "gloss": "in anointing and similar service"
+        },
+        {
+          "deva": "युक्तः",
+          "gloss": "engaged"
+        },
+        {
+          "deva": "पित्रोगुरोस्तथा",
+          "gloss": "of father and guru"
+        },
+        {
+          "deva": "धारकः",
+          "gloss": "supporter"
+        },
+        {
+          "deva": "पुण्यशीरानां",
+          "gloss": "of the virtuous (uncertain)"
+        },
+        {
+          "deva": "बद्धानां",
+          "gloss": "of the bound (uncertain)"
+        },
+        {
+          "deva": "रोगिणामपि",
+          "gloss": "and of the sick"
+        }
+      ]
+    },
+    {
+      "number": "1.27",
+      "translation": "With bones given as desired [unclear], with all limbs softened [unclear], ... [unclear], and the throat [unclear].",
+      "words": [
+        {
+          "deva": "अस्थिनामिष्टदानेन",
+          "gloss": "by giving desired bones (uncertain)"
+        },
+        {
+          "deva": "सवदार्द्रीकृिताङ्कलिः",
+          "gloss": "all limbs softened (uncertain)"
+        },
+        {
+          "deva": "मिकाजातितुरसोवद्ध",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "नादवङ्कण्ठितः",
+          "gloss": "unclear OCR form (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.28",
+      "translation": "Always in the Lord's temple, devoted to cleansing and other rites [unclear], skilled in performing ... [unclear] of the guru of the world.",
+      "words": [
+        {
+          "deva": "भगवन्मन्दिरि",
+          "gloss": "in the Lord's temple"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "माजेनादिक्रियापरः",
+          "gloss": "devoted to cleansing rites (uncertain)"
+        },
+        {
+          "deva": "अ्ङ्कारादिकरणे",
+          "gloss": "in performing [unclear] (uncertain)"
+        },
+        {
+          "deva": "कुशलश",
+          "gloss": "skilled"
+        },
+        {
+          "deva": "जगद्गुरोः",
+          "gloss": "of the world's guru"
+        }
+      ]
+    },
+    {
+      "number": "1.29",
+      "translation": "Engaged in worship of the Lord's feet, and in service at his abode [unclear], attached to many scriptures [unclear], devoted to consecration and other rites.",
+      "words": [
+        {
+          "deva": "भगवत्पाद्पूजायां",
+          "gloss": "in worship of the Lord's feet"
+        },
+        {
+          "deva": "चरन्‌",
+          "gloss": "engaged"
+        },
+        {
+          "deva": "ताख्वने",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "पसक्तशहुभशास्नाणां",
+          "gloss": "attached to many scriptures (uncertain)"
+        },
+        {
+          "deva": "संस्कारादिक्रियापरः",
+          "gloss": "devoted to consecration and other rites"
+        }
+      ]
+    },
+    {
+      "number": "1.30",
+      "translation": "Engaged in japa, conversation and counting [unclear], purified; yoked to auspicious things, ... [unclear], considered [unclear].",
+      "words": [
+        {
+          "deva": "जपसङ्कथानुगणनव्यापारेण",
+          "gloss": "by japa, conversation and counting"
+        },
+        {
+          "deva": "पविन्रतः",
+          "gloss": "purified (uncertain)"
+        },
+        {
+          "deva": "युक्तस्तथा",
+          "gloss": "engaged and likewise (uncertain)"
+        },
+        {
+          "deva": "शुभैरन्येश्शयुद्धः",
+          "gloss": "with auspicious others [unclear] (uncertain)"
+        },
+        {
+          "deva": "पाणितलो",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "मतः",
+          "gloss": "considered"
+        }
+      ]
+    },
+    {
+      "number": "1.31",
+      "translation": "In the Lord's temple [unclear] the elders and other worthy and auspicious ones [unclear]; deceiving the deluded, striking the ground, fleeing.",
+      "words": [
+        {
+          "deva": "भगवन्मन्द्रि",
+          "gloss": "in the Lord's temple (uncertain)"
+        },
+        {
+          "deva": "वृद्धान्‌",
+          "gloss": "elders"
+        },
+        {
+          "deva": "पूञ्यानन्यांश्च",
+          "gloss": "and other worthy ones (uncertain)"
+        },
+        {
+          "deva": "मङ्गखान्‌",
+          "gloss": "auspicious ones (uncertain)"
+        },
+        {
+          "deva": "प्रतिघ्रसारणं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "मोहान्‌",
+          "gloss": "deluded ones"
+        },
+        {
+          "deva": "भूमिघातं",
+          "gloss": "striking the ground (uncertain)"
+        },
+        {
+          "deva": "पलायनम्‌",
+          "gloss": "fleeing"
+        }
+      ]
+    },
+    {
+      "number": "1.32",
+      "translation": "Touching all implements and all living beings, and scratching [unclear], and other evil actions.",
+      "words": [
+        {
+          "deva": "सर्वोपकरणानां",
+          "gloss": "of all implements"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all"
+        },
+        {
+          "deva": "प्राणिनां",
+          "gloss": "of living beings"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "स्पशनं",
+          "gloss": "touching (uncertain)"
+        },
+        {
+          "deva": "खङ्खनं",
+          "gloss": "scratching (uncertain)"
+        },
+        {
+          "deva": "चापि",
+          "gloss": "and also"
+        },
+        {
+          "deva": "तथान्या",
+          "gloss": "and other"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "दुष्करियाः",
+          "gloss": "evil actions (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.33",
+      "translation": "Having set aside the Lord's work [unclear], delighting in travel for success [unclear], and especially in accomplishing the purpose of the Bhāgavata.",
+      "words": [
+        {
+          "deva": "विसज्य",
+          "gloss": "having set aside"
+        },
+        {
+          "deva": "भगवत्कमं",
+          "gloss": "the Lord's work"
+        },
+        {
+          "deva": "सिद्धयथ",
+          "gloss": "for success (uncertain)"
+        },
+        {
+          "deva": "गमने",
+          "gloss": "in going"
+        },
+        {
+          "deva": "रतम्‌",
+          "gloss": "delighting"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "भागवतस्यार्थां",
+          "gloss": "the purpose of the Bhāgavata"
+        },
+        {
+          "deva": "सिद्धयथं",
+          "gloss": "for accomplishing"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        }
+      ]
+    },
+    {
+      "number": "1.34",
+      "translation": "Attached to circumambulation, devoted to pilgrimage to sacred places, and to seeing [the deity], and always for experiencing the Lord's action [unclear].",
+      "words": [
+        {
+          "deva": "प्रदक्षिणक्रियासक्तः",
+          "gloss": "attached to circumambulation"
+        },
+        {
+          "deva": "तीथयात्रापर",
+          "gloss": "devoted to pilgrimage (uncertain)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "दशनाथ",
+          "gloss": "for seeing (uncertain)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "and"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "कमवानुभवाय",
+          "gloss": "for experiencing action (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.35",
+      "translation": "Engaged in visiting temples [unclear], in gentle order [unclear], and avoiding touching the hands of great devotees.",
+      "words": [
+        {
+          "deva": "दिड्यायतनयात्रायामभियुक्त",
+          "gloss": "engaged in visiting temples (uncertain)"
+        },
+        {
+          "deva": "म्रदुक्रमम्‌",
+          "gloss": "gentle order (uncertain)"
+        },
+        {
+          "deva": "महाभागवतानां",
+          "gloss": "of great devotees"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "करसंष्पशवर्जितम्‌",
+          "gloss": "avoiding hand-contact"
+        }
+      ]
+    },
+    {
+      "number": "1.36",
+      "translation": "Quickly for the worship and sight of single-minded true devotees, and such-like [actions] [unclear] auspicious.",
+      "words": [
+        {
+          "deva": "सद्धक्तानामनन्यानां",
+          "gloss": "of single-minded true devotees"
+        },
+        {
+          "deva": "पूजार्थं",
+          "gloss": "for worship"
+        },
+        {
+          "deva": "दर्शनाय",
+          "gloss": "for sight"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सत्वरं",
+          "gloss": "quickly"
+        },
+        {
+          "deva": "चेवमादीनि",
+          "gloss": "and such-like"
+        },
+        {
+          "deva": "कवन",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "पादट्यं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "शुभम",
+          "gloss": "auspicious"
+        }
+      ]
+    },
+    {
+      "number": "1.37",
+      "translation": "Excreting and cleaning [unclear], and not otherwise [unclear]; always pure—the place of the anus [is] known [unclear].",
+      "words": [
+        {
+          "deva": "उश्चारं",
+          "gloss": "excreting (uncertain)"
+        },
+        {
+          "deva": "घ्सनं",
+          "gloss": "cleaning (uncertain)"
+        },
+        {
+          "deva": "कुवन्‌",
+          "gloss": "doing (uncertain)"
+        },
+        {
+          "deva": "कारणव",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नान्यथा",
+          "gloss": "not otherwise"
+        },
+        {
+          "deva": "गप्र",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "शुद्ध",
+          "gloss": "pure"
+        },
+        {
+          "deva": "पायुस्थानं",
+          "gloss": "place of the anus"
+        },
+        {
+          "deva": "विदु",
+          "gloss": "they know"
+        },
+        {
+          "deva": "धाः",
+          "gloss": "[unclear] (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.38",
+      "translation": "In due time [unclear] association ... following [unclear]; ... [unclear], pure urination [unclear].",
+      "words": [
+        {
+          "deva": "काले",
+          "gloss": "at the time"
+        },
+        {
+          "deva": "निजच्रीसंसगंरसयो",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "गानुवृत्तिमान",
+          "gloss": "following (uncertain)"
+        },
+        {
+          "deva": "अन्यदानुद्रणं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "गुप्रमुपस्थं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "शुद्धमूत्रितम्‌",
+          "gloss": "pure urination (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.39",
+      "translation": "Purification of the head, neck, eyes, nose and so on by [unclear]; that is declared the purification of the body, and it is called all-limbed.",
+      "words": [
+        {
+          "deva": "शिरकण्डाक्षिनासादिमङनिहंरणेऽनया",
+          "gloss": "removal of head/neck/eyes/nose etc. (uncertain OCR)"
+        },
+        {
+          "deva": "चुद्धिर्दहस्य",
+          "gloss": "purification of the body (uncertain)"
+        },
+        {
+          "deva": "सा",
+          "gloss": "she"
+        },
+        {
+          "deva": "सद्िस्सर्वाङ्गीणेति",
+          "gloss": "'all-limbed' purification (uncertain)"
+        },
+        {
+          "deva": "कीत्यते",
+          "gloss": "is called"
+        }
+      ]
+    },
+    {
+      "number": "1.40",
+      "translation": "Loss of dharma must not be made; dharma must be upheld. For dharma and adharma are for all [causes of] pleasure, pain and sin.",
+      "words": [
+        {
+          "deva": "धर्महानिर्न",
+          "gloss": "loss of dharma not"
+        },
+        {
+          "deva": "कत्तव्या",
+          "gloss": "to be made"
+        },
+        {
+          "deva": "कतंव्यो",
+          "gloss": "to be done (uncertain)"
+        },
+        {
+          "deva": "धमे",
+          "gloss": "in dharma"
+        },
+        {
+          "deva": "सङ्महः",
+          "gloss": "upholder (uncertain)"
+        },
+        {
+          "deva": "धर्माधर्मौ",
+          "gloss": "dharma and adharma"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "सर्वेषां",
+          "gloss": "of all"
+        },
+        {
+          "deva": "सुखदुःखोपपातकौ",
+          "gloss": "leading to pleasure, pain and sin (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.41",
+      "translation": "This alone is the true scripture [unclear], the eternal dharma; all other scriptures are deluding, and so are [their] acts.",
+      "words": [
+        {
+          "deva": "इदमेव",
+          "gloss": "this alone"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सच्छाल्रमयं",
+          "gloss": "true scripture (uncertain)"
+        },
+        {
+          "deva": "धर्मःसनातनः",
+          "gloss": "eternal dharma"
+        },
+        {
+          "deva": "अन्यानि",
+          "gloss": "other"
+        },
+        {
+          "deva": "सवंशाख्राणि",
+          "gloss": "all scriptures (uncertain)"
+        },
+        {
+          "deva": "मोहनानि",
+          "gloss": "deluding"
+        },
+        {
+          "deva": "क्रियास्तथा",
+          "gloss": "and acts likewise"
+        }
+      ]
+    },
+    {
+      "number": "1.42",
+      "translation": "All beings wander and do not go on the good path; the tāmasa and rājasa, and another [kind]—this is called sāttvika [unclear].",
+      "words": [
+        {
+          "deva": "भ्रमन्ति",
+          "gloss": "wander"
+        },
+        {
+          "deva": "सबेभूतानि",
+          "gloss": "all beings (uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गच्छन्ति",
+          "gloss": "go"
+        },
+        {
+          "deva": "सत्पथम्‌",
+          "gloss": "good path"
+        },
+        {
+          "deva": "तामस",
+          "gloss": "tāmasa"
+        },
+        {
+          "deva": "राजसं",
+          "gloss": "rājasa"
+        },
+        {
+          "deva": "चान्यमेततसास्िकमुच्यते",
+          "gloss": "and another; this is called sāttvika (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.43",
+      "translation": "This is to be abandoned, this is to be held [unclear], this is to be taken up, this is the highest—thus it is said in the Purāṇas and also in the Veda and Upaniṣads.",
+      "words": [
+        {
+          "deva": "इदं",
+          "gloss": "this"
+        },
+        {
+          "deva": "हेयमिदं",
+          "gloss": "this is to be abandoned"
+        },
+        {
+          "deva": "दहेयमुपदेयमिदं",
+          "gloss": "this is to be held and taken up (uncertain)"
+        },
+        {
+          "deva": "परम्‌",
+          "gloss": "highest"
+        },
+        {
+          "deva": "एवमुक्त",
+          "gloss": "thus said"
+        },
+        {
+          "deva": "पुराणेषु",
+          "gloss": "in the Purāṇas"
+        },
+        {
+          "deva": "वेदेपूपनिषत्छपि",
+          "gloss": "in Veda and Upaniṣads (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.44",
+      "translation": "Thus it is practiced by the good, and thus also by other doers [unclear]; directly Brahman, the supreme abode, the cause of all, the unchanging [unclear].",
+      "words": [
+        {
+          "deva": "एवे",
+          "gloss": "thus (uncertain)"
+        },
+        {
+          "deva": "साधुभिराचीणमेवमन्याप्यकारिभिः",
+          "gloss": "practiced by the good and others (uncertain)"
+        },
+        {
+          "deva": "साक्षाद्ब्रह्म",
+          "gloss": "directly Brahman"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "धाम",
+          "gloss": "abode"
+        },
+        {
+          "deva": "सवेकारणमन्ययम",
+          "gloss": "cause of all, unchanging (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.45",
+      "translation": "The son of Devakī [is] the highest [unclear]; all others are his agents [unclear]: gods, humans, beasts, deer, birds and crawling creatures.",
+      "words": [
+        {
+          "deva": "देवकीपुत्र",
+          "gloss": "son of Devakī"
+        },
+        {
+          "deva": "पवान्ये",
+          "gloss": "highest; others (uncertain)"
+        },
+        {
+          "deva": "सवं",
+          "gloss": "all"
+        },
+        {
+          "deva": "तत्कायकारिणः",
+          "gloss": "his agents (uncertain)"
+        },
+        {
+          "deva": "देवा",
+          "gloss": "gods"
+        },
+        {
+          "deva": "मनुष्याः",
+          "gloss": "humans"
+        },
+        {
+          "deva": "पशवः",
+          "gloss": "beasts"
+        },
+        {
+          "deva": "मृगपक्षिसरीसरपाः",
+          "gloss": "deer, birds and crawling creatures"
+        }
+      ]
+    },
+    {
+      "number": "1.46",
+      "translation": "All this belongs to Vāsudeva, the sustainer of the world [unclear], the ... of origination and cessation, and the giver of heaven and liberation [unclear].",
+      "words": [
+        {
+          "deva": "सवंमेतज्नगद्धातुर्वासुदेवस्य",
+          "gloss": "all this of Vāsudeva, sustainer of the world (uncertain)"
+        },
+        {
+          "deva": "चिम्ठतिः",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "प्रवृत्तेश्च",
+          "gloss": "and of origination"
+        },
+        {
+          "deva": "निवृत्तश्च",
+          "gloss": "and of cessation"
+        },
+        {
+          "deva": "स्वर्गदेमोक्षदैरपि",
+          "gloss": "giver of heaven and liberation (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.47",
+      "translation": "Only the Lord is to be propitiated according to the eternal Vedic dharma; he alone is in every way to be worshipped; there are no others who ferry across saṃsāra.",
+      "words": [
+        {
+          "deva": "आराध्यो",
+          "gloss": "to be propitiated"
+        },
+        {
+          "deva": "भगवानेव",
+          "gloss": "the Lord alone"
+        },
+        {
+          "deva": "वेदधमं",
+          "gloss": "Vedic dharma"
+        },
+        {
+          "deva": "स्सनातनेः",
+          "gloss": "eternal (uncertain)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "एव॒",
+          "gloss": "alone"
+        },
+        {
+          "deva": "सर्वथोपास्यो",
+          "gloss": "to be worshipped in every way"
+        },
+        {
+          "deva": "नान्ये",
+          "gloss": "not others"
+        },
+        {
+          "deva": "संसारतारणाः",
+          "gloss": "ferrymen across saṃsāra"
+        }
+      ]
+    },
+    {
+      "number": "1.48",
+      "translation": "The Lord is to be propitiated by both methods of knowledge [unclear]; knowledge is his very ... [unclear], and his action is supremely auspicious.",
+      "words": [
+        {
+          "deva": "उभाभ्यां",
+          "gloss": "by both"
+        },
+        {
+          "deva": "ज्ञानक्रमभ्यां",
+          "gloss": "by methods of knowledge"
+        },
+        {
+          "deva": "आराध्यो",
+          "gloss": "to be propitiated"
+        },
+        {
+          "deva": "भगवान्‌",
+          "gloss": "the Lord"
+        },
+        {
+          "deva": "प्रभुः",
+          "gloss": "master"
+        },
+        {
+          "deva": "तजक्षानमेव",
+          "gloss": "his very [unclear] (uncertain)"
+        },
+        {
+          "deva": "विज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "तत्कमे",
+          "gloss": "his action (uncertain)"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "शुभम्‌",
+          "gloss": "auspicious"
+        }
+      ]
+    },
+    {
+      "number": "1.49",
+      "translation": "Both those [paths], though distinct, are not productive of attainment [by themselves]; by both joined together there is attainment of the Lord; otherwise the net of saṃsāra.",
+      "words": [
+        {
+          "deva": "उभावपि",
+          "gloss": "both"
+        },
+        {
+          "deva": "विभक्तौ",
+          "gloss": "distinct"
+        },
+        {
+          "deva": "तौ",
+          "gloss": "those two"
+        },
+        {
+          "deva": "नतु",
+          "gloss": "but not"
+        },
+        {
+          "deva": "संप्राप्तिकारकौ",
+          "gloss": "productive of attainment"
+        },
+        {
+          "deva": "युक्ताभ्यां",
+          "gloss": "by both joined"
+        },
+        {
+          "deva": "भगवत्प्राप्तिः",
+          "gloss": "attainment of the Lord"
+        },
+        {
+          "deva": "संसारफटमन्यथा",
+          "gloss": "otherwise the net of saṃsāra (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.50",
+      "translation": "That alone is good scripture, and his alone are the learned; those are to be pitied who are without the method of attending at the Lord's feet.",
+      "words": [
+        {
+          "deva": "तच्छाख्लमेव",
+          "gloss": "that alone is scripture (uncertain)"
+        },
+        {
+          "deva": "सच्छात्रं",
+          "gloss": "good scripture (uncertain)"
+        },
+        {
+          "deva": "तदीया",
+          "gloss": "his"
+        },
+        {
+          "deva": "एव",
+          "gloss": "alone"
+        },
+        {
+          "deva": "पण्डिताः",
+          "gloss": "learned"
+        },
+        {
+          "deva": "शोच्या",
+          "gloss": "to be pitied"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "भगवत्पादपरिचर्याबिधि",
+          "gloss": "method of attending the Lord's feet"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        }
+      ]
+    },
+    {
+      "number": "1.51",
+      "translation": "Fools whose intellect is [unclear]—this world [unclear]—[they are] [unclear] without certainty about the sāttvika and [unclear].",
+      "words": [
+        {
+          "deva": "कृतङ्कयधियो",
+          "gloss": "fools of [unclear] intellect (uncertain)"
+        },
+        {
+          "deva": "मूढाः",
+          "gloss": "fools"
+        },
+        {
+          "deva": "अष्टो",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "तमिदं",
+          "gloss": "this [unclear] (uncertain)"
+        },
+        {
+          "deva": "जगत्‌",
+          "gloss": "world"
+        },
+        {
+          "deva": "इयादिसास्विकक्लाननिश्चयेन",
+          "gloss": "without certainty about sāttvika [unclear] (uncertain)"
+        },
+        {
+          "deva": "ददीषताः",
+          "gloss": "[unclear] (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.52",
+      "translation": "By non-difference the supreme intelligence is proclaimed [unclear]; thinking of others' wives, others' wealth, and harming others [is not].",
+      "words": [
+        {
+          "deva": "अभेदया",
+          "gloss": "by non-difference"
+        },
+        {
+          "deva": "परमा",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "बुद्धिश््द्धेति",
+          "gloss": "intelligence is called (uncertain)"
+        },
+        {
+          "deva": "परिकीर्यते",
+          "gloss": "is proclaimed"
+        },
+        {
+          "deva": "परदारपरद्रव्यपरदहिसानुचिन्तनम",
+          "gloss": "thinking of others' wives, wealth and harm"
+        }
+      ]
+    },
+    {
+      "number": "1.53",
+      "translation": "Enmity [unclear], ... [unclear], contemplating ... [unclear], far and variously come, thinking \"this is to be enjoyed.\"",
+      "words": [
+        {
+          "deva": "वेरानुबन्धनं",
+          "gloss": "enmity (uncertain)"
+        },
+        {
+          "deva": "वचेषेमरुभ्यत्थानुचिन्तनम्‌",
+          "gloss": "contemplating [unclear] (uncertain)"
+        },
+        {
+          "deva": "सुदूरं",
+          "gloss": "far"
+        },
+        {
+          "deva": "बहुधायातं",
+          "gloss": "variously come"
+        },
+        {
+          "deva": "भोक्तञ्यमितिचिन्तनप्‌",
+          "gloss": "thinking 'it is to be enjoyed' (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.54",
+      "translation": "Following evil talk, reflecting on evil ... [unclear]—abandoning these and other faults, [be] unwavering in action.",
+      "words": [
+        {
+          "deva": "असत्कथानुसरणमसत्कायं",
+          "gloss": "following evil talk, evil action (uncertain)"
+        },
+        {
+          "deva": "निरूपणम्‌",
+          "gloss": "reflection"
+        },
+        {
+          "deva": "इत्यादिदोषशूपाणि",
+          "gloss": "these and other faults (uncertain)"
+        },
+        {
+          "deva": "हित्वा",
+          "gloss": "having abandoned"
+        },
+        {
+          "deva": "कमणि",
+          "gloss": "in action"
+        },
+        {
+          "deva": "निश्चलम्‌",
+          "gloss": "unwavering"
+        }
+      ]
+    },
+    {
+      "number": "1.55",
+      "translation": "Bent on the Lord's work for success, pervaded by the Lord, free from dejection, fatigue and egoism.",
+      "words": [
+        {
+          "deva": "भगवत्कमेसिद्धथथ",
+          "gloss": "for success in the Lord's work (uncertain)"
+        },
+        {
+          "deva": "व्याप्तं",
+          "gloss": "pervaded"
+        },
+        {
+          "deva": "भगवत्परम्‌",
+          "gloss": "devoted to the Lord"
+        },
+        {
+          "deva": "अविषण्णमनायस्तमहङारविवजितम",
+          "gloss": "free from dejection, fatigue and egoism (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.56",
+      "translation": "Not attached to evil objects, with senses [unclear], day and night; subduing [them] with all effort, free from desire for external undertakings.",
+      "words": [
+        {
+          "deva": "असद्विषयसक्तानाभिद्द्रियाणामहनिशम्‌",
+          "gloss": "senses not attached to evil objects day and night (uncertain)"
+        },
+        {
+          "deva": "दमकं",
+          "gloss": "subduing (uncertain)"
+        },
+        {
+          "deva": "सवंयत्नेन",
+          "gloss": "with all effort (uncertain)"
+        },
+        {
+          "deva": "बाह्यारंभं",
+          "gloss": "external undertaking"
+        },
+        {
+          "deva": "विनिस्प्पृहम्‌",
+          "gloss": "free from desire (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.57",
+      "translation": "Always meditation on the Lord, association [unclear] free from feverishness; purified by the Ganges-like speech of the Lord's true devotees.",
+      "words": [
+        {
+          "deva": "सवदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "भगवद्ध्यानं",
+          "gloss": "meditation on the Lord"
+        },
+        {
+          "deva": "संसग",
+          "gloss": "association"
+        },
+        {
+          "deva": "विगतज्वरम्‌",
+          "gloss": "free from feverishness"
+        },
+        {
+          "deva": "भगवद्धक्तसद्वाक्यगङ्गाजल्पवित्रितम्‌",
+          "gloss": "purified by Ganges-like speech of true devotees (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.58",
+      "translation": "Grasping the truth, well-formed, destroying the form of ignorance [unclear], ... [unclear] and not ... [unclear].",
+      "words": [
+        {
+          "deva": "सदथग्राहकं",
+          "gloss": "grasping the truth (uncertain)"
+        },
+        {
+          "deva": "सुष्टमज्ञानरूपवि",
+          "gloss": "well-formed, destroying ignorance (uncertain)"
+        },
+        {
+          "deva": "चारकम्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "समथेमप्रधृष्यं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "धृष्टः",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "तुष्रमसङ्कि",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.59",
+      "translation": "Endowed with these and other qualities, the mind is held to be spotless; of the senses, of the body, and of the intellect and mind likewise.",
+      "words": [
+        {
+          "deva": "एवमादिगुणोपेतं",
+          "gloss": "endowed with these and other qualities"
+        },
+        {
+          "deva": "निमंटं",
+          "gloss": "spotless (uncertain)"
+        },
+        {
+          "deva": "मन",
+          "gloss": "mind"
+        },
+        {
+          "deva": "इष्यते",
+          "gloss": "is called"
+        },
+        {
+          "deva": "इन्द्रियाणां",
+          "gloss": "of the senses"
+        },
+        {
+          "deva": "सदेहानां",
+          "gloss": "of the body (uncertain)"
+        },
+        {
+          "deva": "बुद्ध",
+          "gloss": "intellect"
+        },
+        {
+          "deva": "श्चमनसस्तथा",
+          "gloss": "and of the mind likewise (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.60",
+      "translation": "Thus purification has been declared; now purification of substances is stated. By the will of the God of gods, nature consisting of the three guṇas.",
+      "words": [
+        {
+          "deva": "आख्याता",
+          "gloss": "declared"
+        },
+        {
+          "deva": "शुद्धिरेषाऽत्र",
+          "gloss": "this purification here"
+        },
+        {
+          "deva": "द्रन्याणामधुनोच्यते",
+          "gloss": "now purification of substances is stated (uncertain)"
+        },
+        {
+          "deva": "इच्छया",
+          "gloss": "by the will"
+        },
+        {
+          "deva": "देवदेवस्य",
+          "gloss": "of the God of gods"
+        },
+        {
+          "deva": "प्रकृतिस्त्रिगुणास्मिका",
+          "gloss": "nature consisting of three guṇas (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.61",
+      "translation": "The sages say [she is] for the creation of the world, ending in beings [unclear]; the whole world, with gods, demons and humans, is its modification.",
+      "words": [
+        {
+          "deva": "जगत्करणभूतान्ता",
+          "gloss": "for creation of the world, ending in beings (uncertain)"
+        },
+        {
+          "deva": "विधये",
+          "gloss": "for creation"
+        },
+        {
+          "deva": "त्याहुमंनीषिणः",
+          "gloss": "thus say the sages (uncertain)"
+        },
+        {
+          "deva": "तद्विकार",
+          "gloss": "its modification"
+        },
+        {
+          "deva": "जगत्सव",
+          "gloss": "the whole world (uncertain)"
+        },
+        {
+          "deva": "सदेवासुरमानुषम्‌",
+          "gloss": "with gods, demons and humans"
+        }
+      ]
+    },
+    {
+      "number": "1.62",
+      "translation": "All that is her form; [unclear] and the other two qualities; therefore this modification came to be, consisting of the three guṇas.",
+      "words": [
+        {
+          "deva": "तस्याः",
+          "gloss": "of her"
+        },
+        {
+          "deva": "स्वरूपं",
+          "gloss": "form"
+        },
+        {
+          "deva": "सवं",
+          "gloss": "all"
+        },
+        {
+          "deva": "तत्‌",
+          "gloss": "that"
+        },
+        {
+          "deva": "तहोषावितरौ",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "गुणौ",
+          "gloss": "two qualities"
+        },
+        {
+          "deva": "अतएव",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "विकारोऽयमभवत्‌",
+          "gloss": "this modification came to be"
+        },
+        {
+          "deva": "त्रिगुणात्मकः",
+          "gloss": "consisting of three guṇas"
+        }
+      ]
+    },
+    {
+      "number": "1.63",
+      "translation": "From knowledge the five elements are born, [and] from nature [unclear]; having presided over the five elements, he ... [unclear] according to scripture.",
+      "words": [
+        {
+          "deva": "विद्यायाः",
+          "gloss": "from knowledge (uncertain)"
+        },
+        {
+          "deva": "पच्वभूतानि",
+          "gloss": "five elements (uncertain)"
+        },
+        {
+          "deva": "जायन्ते",
+          "gloss": "are born"
+        },
+        {
+          "deva": "प्रकृतेः",
+          "gloss": "from nature"
+        },
+        {
+          "deva": "कि",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "पश्चभूतान्यधिष्ठाय",
+          "gloss": "presiding over five elements (uncertain)"
+        },
+        {
+          "deva": "वज(त)येच्छास्रवत्मना",
+          "gloss": "sets in motion according to scripture (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.64",
+      "translation": "The rājasa and tāmasa—that is to be known by the best of the learned; substance is destroyed by rajas and tamas; the Vaiṣṇava [state] is in the nature of action [unclear].",
+      "words": [
+        {
+          "deva": "राजसं",
+          "gloss": "rājasa"
+        },
+        {
+          "deva": "तामसं",
+          "gloss": "tāmasa"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "तज्ज्ञेयं",
+          "gloss": "that is to be known"
+        },
+        {
+          "deva": "पण्डितेवरेः",
+          "gloss": "by the best of the learned (uncertain)"
+        },
+        {
+          "deva": "दरव्यं",
+          "gloss": "substance (uncertain)"
+        },
+        {
+          "deva": "रजस्तमोध्वस्तं",
+          "gloss": "destroyed by rajas and tamas (uncertain)"
+        },
+        {
+          "deva": "वेष्णवेः",
+          "gloss": "Vaiṣṇava (uncertain)"
+        },
+        {
+          "deva": "कर्मवत्म॑नि",
+          "gloss": "in the nature of action (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.65",
+      "translation": "He who out of delusion joins [himself to it], for him that is also the fruit of actions; himself he eats what is forbidden, the deluded-minded one.",
+      "words": [
+        {
+          "deva": "संयोजयति",
+          "gloss": "joins"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "मोहात्‌",
+          "gloss": "from delusion"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of it"
+        },
+        {
+          "deva": "साऽपि",
+          "gloss": "that also"
+        },
+        {
+          "deva": "फलक्रियाः",
+          "gloss": "fruit of actions"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "तदश्नीयात्‌",
+          "gloss": "he eats that"
+        },
+        {
+          "deva": "निपिद्धां",
+          "gloss": "forbidden (uncertain)"
+        },
+        {
+          "deva": "मुग्धचेतनः",
+          "gloss": "deluded-minded"
+        }
+      ]
+    },
+    {
+      "number": "1.66",
+      "translation": "Not knowing the enjoyer seated within the heart, he is not sāttvika; whatever substance he eats, tāmasa or sāttvika.",
+      "words": [
+        {
+          "deva": "अजानन्‌",
+          "gloss": "not knowing"
+        },
+        {
+          "deva": "हृदयान्तःस्थं",
+          "gloss": "seated within the heart"
+        },
+        {
+          "deva": "भोक्तारं",
+          "gloss": "enjoyer"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "साचस्विकः",
+          "gloss": "sāttvika (OCR corrupt, uncertain)"
+        },
+        {
+          "deva": "यादृशं",
+          "gloss": "whatever kind"
+        },
+        {
+          "deva": "द्रव्यमश्नाति",
+          "gloss": "substance he eats"
+        },
+        {
+          "deva": "तामसं",
+          "gloss": "tāmasa"
+        },
+        {
+          "deva": "सात्विक",
+          "gloss": "sāttvika"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        }
+      ]
+    },
+    {
+      "number": "1.67",
+      "translation": "He attains a form of that kind; hence ... [unclear]; and thus ... [unclear] he [performs] action, not enjoying [unclear].",
+      "words": [
+        {
+          "deva": "तादशं",
+          "gloss": "of that kind"
+        },
+        {
+          "deva": "रूपभाप्रोति",
+          "gloss": "he attains a form (uncertain)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "क्षमेति",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "(मवे)",
+          "gloss": "[unclear OCR] (uncertain)"
+        },
+        {
+          "deva": "त्तथा",
+          "gloss": "and so (uncertain)"
+        },
+        {
+          "deva": "बिश्चद्ध",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "भोल्यमुदिषर",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "अचोष्यैव",
+          "gloss": "not enjoying (uncertain)"
+        },
+        {
+          "deva": "कमं",
+          "gloss": "action"
+        },
+        {
+          "deva": "सः",
+          "gloss": "he"
+        }
+      ]
+    },
+    {
+      "number": "1.68",
+      "translation": "If he himself eats from joy, he is openly a thief, sin-born; forbidden things ... [unclear] approved by rākṣasas and ghosts and the like.",
+      "words": [
+        {
+          "deva": "यद्यश्नाति",
+          "gloss": "if he eats"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "मोदात्‌",
+          "gloss": "from joy"
+        },
+        {
+          "deva": "साक्षास्स्तेनः",
+          "gloss": "openly a thief (uncertain)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "पापज्त्‌",
+          "gloss": "sin-born (uncertain)"
+        },
+        {
+          "deva": "निषिद्धवस्तुतदरोद्र",
+          "gloss": "forbidden things [unclear] (uncertain)"
+        },
+        {
+          "deva": "रश्षाप्रेतादिसम्मतम्‌",
+          "gloss": "approved by rākṣasas and ghosts (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.69",
+      "translation": "Directly ... [unclear] that sāttvika, resplendent with good qualities; from the prohibition of ... [unclear] they call it the supreme sāttvika.",
+      "words": [
+        {
+          "deva": "साक्षादूद्रज्यविद्ुद्ध",
+          "gloss": "directly [unclear] (uncertain)"
+        },
+        {
+          "deva": "यत्त्‌",
+          "gloss": "that (uncertain)"
+        },
+        {
+          "deva": "सात्विक",
+          "gloss": "sāttvika"
+        },
+        {
+          "deva": "सदूगुणोज्ज्वल्म्‌",
+          "gloss": "resplendent with good qualities (uncertain)"
+        },
+        {
+          "deva": "निषिद्धव्जनादेव",
+          "gloss": "from prohibition [unclear] (uncertain)"
+        },
+        {
+          "deva": "वदधते",
+          "gloss": "they call (uncertain)"
+        },
+        {
+          "deva": "सात्विकं",
+          "gloss": "sāttvika"
+        },
+        {
+          "deva": "परम",
+          "gloss": "supreme"
+        }
+      ]
+    },
+    {
+      "number": "1.70",
+      "translation": "For the purified sāttvika, knowledge becomes spotless, having examined the scriptural view [unclear], the abundance of pure substances.",
+      "words": [
+        {
+          "deva": "साच्िकस्य",
+          "gloss": "of the sāttvika (uncertain)"
+        },
+        {
+          "deva": "विशुद्ध",
+          "gloss": "purified"
+        },
+        {
+          "deva": "यौव",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "ज्ञानं",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "भवति",
+          "gloss": "becomes"
+        },
+        {
+          "deva": "निमंलम्‌",
+          "gloss": "spotless (uncertain)"
+        },
+        {
+          "deva": "शाखरटृष्टिं",
+          "gloss": "scriptural view (uncertain)"
+        },
+        {
+          "deva": "समीक्ष्यव",
+          "gloss": "having examined (uncertain)"
+        },
+        {
+          "deva": "श्द्धानां",
+          "gloss": "of the pure (uncertain)"
+        },
+        {
+          "deva": "द्रन्यसम्पदम",
+          "gloss": "abundance of substances (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.71",
+      "translation": "But in the compendium the purification of substances is also intended; I shall state the purification of place briefly according to the āgama.",
+      "words": [
+        {
+          "deva": "यन्नस्तु॒",
+          "gloss": "but [unclear] (uncertain)"
+        },
+        {
+          "deva": "सङ्ग्रहे",
+          "gloss": "in the compendium"
+        },
+        {
+          "deva": "सद्धिः",
+          "gloss": "purification (uncertain)"
+        },
+        {
+          "deva": "द्र्यशचुद्धिरपीष्यते",
+          "gloss": "purification of substances is intended (uncertain)"
+        },
+        {
+          "deva": "वक्ष्यामि",
+          "gloss": "I shall state"
+        },
+        {
+          "deva": "देशश्चुद्धि",
+          "gloss": "purification of place (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "संक्षेपेण",
+          "gloss": "briefly"
+        },
+        {
+          "deva": "यथागमम्‌",
+          "gloss": "according to the āgama"
+        }
+      ]
+    },
+    {
+      "number": "1.72",
+      "translation": "That which is for the benefit of ... [unclear], of those desiring the good path; free from barbarians and heretics, ... [unclear], ruled by Īśvara.",
+      "words": [
+        {
+          "deva": "या",
+          "gloss": "that which"
+        },
+        {
+          "deva": "सत्रा(ता)ञुपकाराय",
+          "gloss": "for benefit of [unclear] (uncertain)"
+        },
+        {
+          "deva": "भवेत्सद्‌गतिकाङ्क्चणाम्‌",
+          "gloss": "of those desiring the good path (uncertain)"
+        },
+        {
+          "deva": "म्रेच्छपाषण्डरहितभ्टामिकेश्वरपाठितम्‌",
+          "gloss": "free from barbarians and heretics, ruled by Īśvara (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.73",
+      "translation": "Served always by the righteous, inhabited [or frequented] by ... [unclear], ... [unclear], frequented by deer and peacocks.",
+      "words": [
+        {
+          "deva": "धार्मिकेस्तेवितं",
+          "gloss": "served by the righteous (uncertain)"
+        },
+        {
+          "deva": "शश्वद्‌",
+          "gloss": "always"
+        },
+        {
+          "deva": "ठ्याधरसिहादि",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "षजितम्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "निदन्वदस्युरदितं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "सारंगरशिखिसेवितम्‌",
+          "gloss": "frequented by deer and peacocks (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.74",
+      "translation": "Known as the land of liberation, ... [unclear] approved by the good; with the divine river, temple steps and wells and other clear water; and...",
+      "words": [
+        {
+          "deva": "मोक्षभूमिरितिरूयातमराभे",
+          "gloss": "known as land of liberation [unclear] (uncertain)"
+        },
+        {
+          "deva": "साधुसम्मतम",
+          "gloss": "approved by the good"
+        },
+        {
+          "deva": "दिव्यापगा",
+          "gloss": "divine river"
+        },
+        {
+          "deva": "देवघातवाप्यादिविमलोदकम्‌",
+          "gloss": "with temple steps, wells and clear water (uncertain)"
+        },
+        {
+          "deva": "अ",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.75",
+      "translation": "Adorned with abundant ... [unclear] and coconut trees; well-supplied with ... [unclear], firewood [unclear] and ... water.",
+      "words": [
+        {
+          "deva": "प्रभूतकदखीचुतनालिकेरादिमण्डितम्‌",
+          "gloss": "adorned with abundant [unclear] and coconut trees (uncertain)"
+        },
+        {
+          "deva": "सुसमरद्धसमित्काए्ठसम्पन्नकुयुमोदकम्‌",
+          "gloss": "well-supplied with [unclear] and water (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.76",
+      "translation": "With ... [unclear] ... [unclear], full of cattle [unclear], with flowers and ... lotuses [unclear].",
+      "words": [
+        {
+          "deva": "आसन्नधोजटरं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "रूढपटाशतुरुसीङ्कशम्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "गोसदखसमाकीण",
+          "gloss": "full of cattle (uncertain)"
+        },
+        {
+          "deva": "सपुष्पं",
+          "gloss": "with flowers"
+        },
+        {
+          "deva": "सोत्पराम्बुजम्‌",
+          "gloss": "with lotuses (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.77",
+      "translation": "Endowed with these and other qualities, if a person [unclear] is chosen [to dwell] in a secluded part of the land, free from seen faults.",
+      "words": [
+        {
+          "deva": "एवमादिगुणोपेत्तं",
+          "gloss": "endowed with these and other qualities (uncertain)"
+        },
+        {
+          "deva": "भूतखं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "रुभ्यते",
+          "gloss": "is chosen (uncertain)"
+        },
+        {
+          "deva": "विविक्तदेशमूभागे",
+          "gloss": "in a secluded part of the land (uncertain)"
+        },
+        {
+          "deva": "दृष्टदोषविवनिते",
+          "gloss": "free from seen faults (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.78",
+      "translation": "Having made a temple or ... [unclear], provided with one's own strength [unclear], ... [unclear] and charming all around.",
+      "words": [
+        {
+          "deva": "प्रासादं",
+          "gloss": "temple"
+        },
+        {
+          "deva": "पणशाखां",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "कृट्वा",
+          "gloss": "having made (uncertain)"
+        },
+        {
+          "deva": "निजवलान्वितम्‌",
+          "gloss": "provided with one's own strength (uncertain)"
+        },
+        {
+          "deva": "अविस्तमनि्बधिं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "परितोऽपि",
+          "gloss": "all around (uncertain)"
+        },
+        {
+          "deva": "मनोहरम्‌",
+          "gloss": "charming"
+        }
+      ]
+    },
+    {
+      "number": "1.79",
+      "translation": "There too [a place] free from leavings, urine, excrement, hair, insects and the like; [free from] dung, dust and water [unclear], and wood and grass [unclear], with the mind...",
+      "words": [
+        {
+          "deva": "तत्राप्युच्छिष्टमूत्रासरक्‌",
+          "gloss": "there too free from leavings, urine and excrement (uncertain)"
+        },
+        {
+          "deva": "केशकीटादिव",
+          "gloss": "hair, insects and the like"
+        },
+        {
+          "deva": "जितम्‌",
+          "gloss": "free from (uncertain)"
+        },
+        {
+          "deva": "करीषमरजलादिप्ते",
+          "gloss": "dung, dust and water [unclear] (uncertain)"
+        },
+        {
+          "deva": "काष्ठताग्रोण",
+          "gloss": "wood and grass (uncertain)"
+        },
+        {
+          "deva": "चेतसः",
+          "gloss": "of the mind"
+        }
+      ]
+    },
+    {
+      "number": "1.80",
+      "translation": "Having stood in a place that produces joy ... [unclear], the Lord's rites are to be performed with effort; that purification which is within reach [unclear].",
+      "words": [
+        {
+          "deva": "सप्रीतिजनके",
+          "gloss": "producing joy (uncertain)"
+        },
+        {
+          "deva": "स्थित्वा",
+          "gloss": "having stood"
+        },
+        {
+          "deva": "भृतङे",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "भगवच्करिया",
+          "gloss": "the Lord's rites (uncertain)"
+        },
+        {
+          "deva": "कर्तव्यमिति",
+          "gloss": "'is to be performed'"
+        },
+        {
+          "deva": "यत्नेन",
+          "gloss": "with effort"
+        },
+        {
+          "deva": "या",
+          "gloss": "that which"
+        },
+        {
+          "deva": "शुद्धिम्‌",
+          "gloss": "purification"
+        },
+        {
+          "deva": "तिगोचरा",
+          "gloss": "within reach (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.81",
+      "translation": "This purification of the body [unclear] is taught in the true scripture, free from ... looking at unworthy persons [unclear].",
+      "words": [
+        {
+          "deva": "देदाञ्चद्धिरितिखूथाता",
+          "gloss": "purification of the body [unclear] (uncertain)"
+        },
+        {
+          "deva": "सेयं",
+          "gloss": "this"
+        },
+        {
+          "deva": "सच्छास्रवत्मनि",
+          "gloss": "in the true scripture (uncertain)"
+        },
+        {
+          "deva": "अनार्यजनसंरोधवीक्षणादितिवरजितम्‌",
+          "gloss": "free from obstructing and seeing unworthy people (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.82",
+      "translation": "Joined with great faith, free from hypocrisy and greed, the self [unclear] for the accomplishment of what is manifest, intent on seeing the form [unclear].",
+      "words": [
+        {
+          "deva": "श्रद्धातिरेकसंयुक्त",
+          "gloss": "joined with great faith"
+        },
+        {
+          "deva": "दम्भलोभविवनितम्‌",
+          "gloss": "free from hypocrisy and greed (uncertain)"
+        },
+        {
+          "deva": "आत्मां",
+          "gloss": "self"
+        },
+        {
+          "deva": "व्यक्तसंसिद्धि",
+          "gloss": "manifest success"
+        },
+        {
+          "deva": "रूपारोकन",
+          "gloss": "seeing the form (uncertain)"
+        },
+        {
+          "deva": "तरपरम्‌",
+          "gloss": "intent on [unclear] (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.83",
+      "translation": "With ... [unclear], with inner faculty [unclear] and joy, ... [unclear] to be meditated on, the lotus feet ... by the yogin.",
+      "words": [
+        {
+          "deva": "अचश्वला",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "विषण्णान्तः",
+          "gloss": "[unclear] inner (uncertain)"
+        },
+        {
+          "deva": "करणायत्प्रीति",
+          "gloss": "inner organ with joy (uncertain)"
+        },
+        {
+          "deva": "संयुतम्‌",
+          "gloss": "joined"
+        },
+        {
+          "deva": "संकठपपूवेकं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "ध्येयं",
+          "gloss": "to be meditated on"
+        },
+        {
+          "deva": "पद्‌ाब्जन्यास",
+          "gloss": "lotus feet (uncertain)"
+        },
+        {
+          "deva": "योगि",
+          "gloss": "by the yogin (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "1.84",
+      "translation": "With great mind concentrated on the mantra of the substance and on mantras, ... [unclear], pure, of silent [speech?], not false.",
+      "words": [
+        {
+          "deva": "द्रव्यमन्त्रे",
+          "gloss": "in the substance-mantra"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मन्त्रेषु",
+          "gloss": "in mantras"
+        },
+        {
+          "deva": "समाहितमहामति",
+          "gloss": "great mind concentrated (uncertain)"
+        },
+        {
+          "deva": "गुप्संसाररदिवं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "शुद्धमौनमवितथम्‌",
+          "gloss": "pure, silent, not false (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.85",
+      "translation": "This is the great happiness of enjoyment and liberation in the sphere of ... [unclear], with form ... [unclear].",
+      "words": [
+        {
+          "deva": "पुवमन्तराक्षरश्मन्तरन्तु",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "खयरूपसमापि",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "रसादय",
+          "gloss": "tastes etc."
+        },
+        {
+          "deva": "त्सृविषये",
+          "gloss": "in the sphere of [unclear] (uncertain)"
+        },
+        {
+          "deva": "भोगमोक्षमहासुखम्‌",
+          "gloss": "great happiness of enjoyment and liberation"
+        }
+      ]
+    },
+    {
+      "number": "1.86",
+      "translation": "Endowed with these and other qualities, shining with devotion and knowledge, [and] auspicious [unclear], with the chosen mantra [unclear], the substance and the supreme action are auspicious.",
+      "words": [
+        {
+          "deva": "एवमा",
+          "gloss": "thus [unclear] (uncertain)"
+        },
+        {
+          "deva": "दिगुणोपेतं",
+          "gloss": "endowed with qualities (uncertain)"
+        },
+        {
+          "deva": "भक्तिज्ञानोज्ज्वटं",
+          "gloss": "shining with devotion and knowledge (uncertain)"
+        },
+        {
+          "deva": "कतम्‌",
+          "gloss": "action (uncertain)"
+        },
+        {
+          "deva": "इशटमन्त्रण",
+          "gloss": "with chosen mantra (uncertain)"
+        },
+        {
+          "deva": "द्रव्यं",
+          "gloss": "substance"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "कम",
+          "gloss": "action"
+        },
+        {
+          "deva": "मङ्गटम",
+          "gloss": "auspicious (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.87",
+      "translation": "Body, senses, inner organ, intellect and the earth [unclear], ... [unclear]; beyond that [is] the supreme goal [unclear].",
+      "words": [
+        {
+          "deva": "देहेन्द्रियान्तःकरणवुद्धिभूम्यथसिद्धिङकन",
+          "gloss": "body, senses, inner organ, intellect and earth (uncertain)"
+        },
+        {
+          "deva": "अव्राक्तटक्षणोपेतकमभागमतः",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "परम्‌",
+          "gloss": "highest"
+        }
+      ]
+    },
+    {
+      "number": "1.88",
+      "translation": "Joined with ... purification [unclear], completely full ... [unclear]; pure beings ... [unclear]; the faithful one [should] begin the action.",
+      "words": [
+        {
+          "deva": "सत्रसंगुद्धिसयुक्ता",
+          "gloss": "joined with purification (uncertain)"
+        },
+        {
+          "deva": "परिपूर्णा",
+          "gloss": "completely full"
+        },
+        {
+          "deva": "भवैच्िया",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "सप्नंते",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "विमला",
+          "gloss": "pure"
+        },
+        {
+          "deva": "भावा",
+          "gloss": "beings"
+        },
+        {
+          "deva": "श्रद्धावान्‌",
+          "gloss": "faithful"
+        },
+        {
+          "deva": "प्रारभक्कियाम्‌",
+          "gloss": "should begin the action (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.89",
+      "translation": "Beginning with the placing [unclear] ... the saṃskāra of the Pañcakālin [unclear]; a Brahmin should perform [it], ... or a ... [unclear].",
+      "words": [
+        {
+          "deva": "आधानादतिञयुटूधा",
+          "gloss": "beginning with placing [unclear] (uncertain)"
+        },
+        {
+          "deva": "मा",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "संस्कारः",
+          "gloss": "saṃskāra"
+        },
+        {
+          "deva": "पच्चकाटिनप्‌",
+          "gloss": "of the Pañcakālin (uncertain)"
+        },
+        {
+          "deva": "कुर्याद",
+          "gloss": "he should do"
+        },
+        {
+          "deva": "ब्राह्मण",
+          "gloss": "Brahmin"
+        },
+        {
+          "deva": "णवंतन्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "त्रंवि्यो",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "विद्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "धधी",
+          "gloss": "[unclear] (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.90",
+      "translation": "The faithful [Brahmin], devoted to the Lord's dharma, with senses free from passion and the like, should always worship those devoted to the Pañcakāra [unclear].",
+      "words": [
+        {
+          "deva": "श्रद्‌धावान",
+          "gloss": "faithful"
+        },
+        {
+          "deva": "मगवद्धम",
+          "gloss": "the Lord's dharma (uncertain)"
+        },
+        {
+          "deva": "रागादिरदहितेन्द्रियः",
+          "gloss": "senses free from passion etc. (uncertain)"
+        },
+        {
+          "deva": "ब्राह्मणः",
+          "gloss": "Brahmin"
+        },
+        {
+          "deva": "पुजयेन्निव्यं",
+          "gloss": "should always worship (uncertain)"
+        },
+        {
+          "deva": "पच्चकार्परायणान्‌",
+          "gloss": "devoted to the Pañcakāra (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.91",
+      "translation": "By giving clothes, cows, land, wealth, grain and so forth, he should always satisfy with supreme devotion the Bhāgavata men.",
+      "words": [
+        {
+          "deva": "वस््रगोभूमिदानेन",
+          "gloss": "by giving clothes, cows and land (uncertain)"
+        },
+        {
+          "deva": "धनधान्यादिभिस्तथा",
+          "gloss": "wealth, grain and so forth"
+        },
+        {
+          "deva": "तोापयेत्परया",
+          "gloss": "should satisfy with supreme (uncertain)"
+        },
+        {
+          "deva": "भक््या",
+          "gloss": "devotion (uncertain)"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "भागवतान्नरान्‌",
+          "gloss": "Bhāgavata men"
+        }
+      ]
+    },
+    {
+      "number": "1.92",
+      "translation": "There is doubt, \"Does success arise or not?\" for one devoted to Acyuta; here there is no doubt for those whose self is devoted to the service of his devotees.",
+      "words": [
+        {
+          "deva": "सिद्धिभवति",
+          "gloss": "success arises"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "नेति",
+          "gloss": "or not"
+        },
+        {
+          "deva": "संशयोऽच्युतसेविनम्‌",
+          "gloss": "doubt for one devoted to Acyuta"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संशयोऽत्र",
+          "gloss": "here doubt"
+        },
+        {
+          "deva": "तद्धक्तपरिचर्यारतात्मनाम",
+          "gloss": "for those devoted to serving his devotees (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.93",
+      "translation": "Merely by service of the Lord's feet the mind becomes pure; as by always worshipping the feet of true devotees, it is led [to that].",
+      "words": [
+        {
+          "deva": "केवलं",
+          "gloss": "merely"
+        },
+        {
+          "deva": "भगवत्पादसेवया",
+          "gloss": "by service of the Lord's feet"
+        },
+        {
+          "deva": "विमटं",
+          "gloss": "pure (uncertain)"
+        },
+        {
+          "deva": "मनः",
+          "gloss": "mind"
+        },
+        {
+          "deva": "नरायते",
+          "gloss": "is led (uncertain)"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "नित्यं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "सद्धक्तचरणाचनात्‌",
+          "gloss": "by worshipping feet of true devotees (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.94",
+      "translation": "One's own [self], refined by special purificatory rites born of happiness [unclear], if [so] disposed, should practice auspicious things [unclear] with a disciplined intellect for success.",
+      "words": [
+        {
+          "deva": "विशिष्टकुखुसंजातसंस्कारेर्संस्कृतो",
+          "gloss": "refined by special saṃskāras (uncertain)"
+        },
+        {
+          "deva": "निजः",
+          "gloss": "one's own"
+        },
+        {
+          "deva": "त्वदितो",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "सिद्‌धिम",
+          "gloss": "success"
+        },
+        {
+          "deva": "चरेत्छृच्छ्राणि",
+          "gloss": "should practice auspicious things (uncertain)"
+        },
+        {
+          "deva": "दान्तधीः",
+          "gloss": "disciplined intellect"
+        }
+      ]
+    },
+    {
+      "number": "1.95",
+      "translation": "If unable [to perform] austerity and ... [unclear], the wealthy one should practice giving; if unable in both, he should practice the repeated utterance of the Name.",
+      "words": [
+        {
+          "deva": "तपश्च्तंमशक्तश्चेद",
+          "gloss": "if unable to perform austerity (uncertain)"
+        },
+        {
+          "deva": "धनवान्दानमाचरेत्‌",
+          "gloss": "the wealthy should practice giving"
+        },
+        {
+          "deva": "उभयोरप्यशक्तस्सन्‌",
+          "gloss": "if unable in both"
+        },
+        {
+          "deva": "नामसंकीर्तनं",
+          "gloss": "repeated utterance of the Name"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "should perform"
+        }
+      ]
+    },
+    {
+      "number": "1.96",
+      "translation": "Having performed austerity according to ability, and given according to strength, and having meditated ... [unclear], he should recite [japa] for the appeasement of all misfortunes [unclear].",
+      "words": [
+        {
+          "deva": "यथाशक्ति",
+          "gloss": "according to ability"
+        },
+        {
+          "deva": "तपः",
+          "gloss": "austerity"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "दत्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "यथाबलम्‌",
+          "gloss": "according to strength"
+        },
+        {
+          "deva": "तथाङहमास्थि(तो)ध्यात्वा",
+          "gloss": "having meditated [unclear OCR] (uncertain)"
+        },
+        {
+          "deva": "जपेत्सर्वाधशान्तये",
+          "gloss": "should recite for appeasement of all [unclear] (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.97",
+      "translation": "By fasting, giving, serving true devotees, and by saṃkīrtana, japa and austerity, through faith he obtains purification.",
+      "words": [
+        {
+          "deva": "उपवासात्तथादानात्‌",
+          "gloss": "from fasting and giving"
+        },
+        {
+          "deva": "सद्धक्तानां",
+          "gloss": "of true devotees"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सेवनात्‌",
+          "gloss": "from service"
+        },
+        {
+          "deva": "सङ्कीतनाज्पात्तापच्छरद्धया",
+          "gloss": "by saṃkīrtana, japa, austerity, with faith (uncertain)"
+        },
+        {
+          "deva": "शद्धिमृच्छति",
+          "gloss": "obtains purification (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.98",
+      "translation": "Even one who is repulsed [unclear] should attend upon those devoted to the Pañcakāra [unclear], if he desires the Lord's dharma and through service the pacification of existence.",
+      "words": [
+        {
+          "deva": "उपासीत",
+          "gloss": "should attend upon"
+        },
+        {
+          "deva": "निरस्तोऽपि",
+          "gloss": "even if repulsed (uncertain)"
+        },
+        {
+          "deva": "पच्वकारूपरायणान",
+          "gloss": "those devoted to the Pañcakāra (uncertain)"
+        },
+        {
+          "deva": "यदीच्छेद्धगवद्धम",
+          "gloss": "if he desires the Lord's dharma (uncertain)"
+        },
+        {
+          "deva": "सेवया",
+          "gloss": "by service"
+        },
+        {
+          "deva": "मवशान्तये",
+          "gloss": "for pacification of existence (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.99",
+      "translation": "A young householder endowed with the conduct declared before, of the best [unclear], free from service of worldly existence [unclear].",
+      "words": [
+        {
+          "deva": "पूर्वोक्ता",
+          "gloss": "stated before (uncertain)"
+        },
+        {
+          "deva": "चारसम्पन्नं",
+          "gloss": "endowed with conduct (uncertain)"
+        },
+        {
+          "deva": "युवानं",
+          "gloss": "young"
+        },
+        {
+          "deva": "गृहमेधिनम्‌",
+          "gloss": "householder"
+        },
+        {
+          "deva": "उत्तमेवृ",
+          "gloss": "of the best (uncertain)"
+        },
+        {
+          "deva": "द्रसख्यं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भवसेवाविवजितम्‌",
+          "gloss": "free from worldly service (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.100",
+      "translation": "Of renowned conduct [unclear], devoted to Brahman, joined to the Lord's dharma, ... [unclear].",
+      "words": [
+        {
+          "deva": "प्रख्यात्चद्ध",
+          "gloss": "renowned (uncertain)"
+        },
+        {
+          "deva": "चरितं",
+          "gloss": "conduct"
+        },
+        {
+          "deva": "सदुन्रह्म",
+          "gloss": "devoted to Brahman (uncertain)"
+        },
+        {
+          "deva": "कपरायणम्‌",
+          "gloss": "devoted to (uncertain)"
+        },
+        {
+          "deva": "भगवद्धमसंयुक्तमर्थसेन्देहनोदकम्‌",
+          "gloss": "joined to Lord's dharma, [unclear] (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.101",
+      "translation": "Capable of teaching, ... [unclear], noble, clear in devotion, one by whom the people of the world are won over [unclear].",
+      "words": [
+        {
+          "deva": "प्रतिपादनसामथ्य",
+          "gloss": "capable of teaching"
+        },
+        {
+          "deva": "युक्तवत्पुत्रपातिकम्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "उद्वारं",
+          "gloss": "noble (uncertain)"
+        },
+        {
+          "deva": "भक्तिविवशं",
+          "gloss": "clear in devotion (uncertain)"
+        },
+        {
+          "deva": "वशीकृतजगज्ननम्‌",
+          "gloss": "having won the world's people (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.102",
+      "translation": "Pleasant of speech, grateful, with mind [unclear], [unclear] pupil [unclear], ... not struck [unclear] in the eye of knowledge.",
+      "words": [
+        {
+          "deva": "हृद्यवाक्यं",
+          "gloss": "pleasant in speech"
+        },
+        {
+          "deva": "कृतज्ञ",
+          "gloss": "grateful"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "द्‌",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "याद्रीकृतमानसम्‌",
+          "gloss": "with mind [unclear] (uncertain)"
+        },
+        {
+          "deva": "अशद्रशिष्यश्शुद्राणां",
+          "gloss": "[unclear] pupil (uncertain)"
+        },
+        {
+          "deva": "ज्ञानदृनेष्वनाहतम्‌",
+          "gloss": "[unclear] in knowledge (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.103",
+      "translation": "Not angry, ... [unclear], even in calamities, joined to devotion to the Lord, ... [unclear] agreeable.",
+      "words": [
+        {
+          "deva": "अक्रोधनमनुर्सतिक्तम",
+          "gloss": "not angry, [unclear] (uncertain)"
+        },
+        {
+          "deva": "तिषण्णं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "विपत्स्वपि",
+          "gloss": "even in calamities"
+        },
+        {
+          "deva": "भगवद्भक्तियुक्तष",
+          "gloss": "joined to devotion to the Lord (uncertain)"
+        },
+        {
+          "deva": "द्रश्मत्रेण",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "सुप्रियम्‌",
+          "gloss": "very agreeable"
+        }
+      ]
+    },
+    {
+      "number": "1.104",
+      "translation": "For benefiting the good, pervaded [unclear], free from [unclear]; ... inner organ [unclear] with senses [directed] toward objects.",
+      "words": [
+        {
+          "deva": "साधूनायुपकाराय",
+          "gloss": "for benefit of the good (uncertain)"
+        },
+        {
+          "deva": "व्याप्तं",
+          "gloss": "pervaded"
+        },
+        {
+          "deva": "क्टेशवजितम्‌",
+          "gloss": "free from [unclear] (uncertain)"
+        },
+        {
+          "deva": "ज()न्यु(न्तु)नानन्तरक्ताङ्ग",
+          "gloss": "[unclear OCR] inner organ (uncertain)"
+        },
+        {
+          "deva": "विषयम्राहकेन्द्रियम",
+          "gloss": "senses toward objects (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.105",
+      "translation": "Of gentle appearance and calm, free from sin and disease, ... [unclear] declared ... not ... arrogant.",
+      "words": [
+        {
+          "deva": "सौम्यवेषव्रशान्तं",
+          "gloss": "gentle appearance and calm (uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पापरोगविवर्जितम्‌",
+          "gloss": "free from sin and disease"
+        },
+        {
+          "deva": "अदुबेकाङ्गमाख्येयं",
+          "gloss": "[unclear] declared (uncertain)"
+        },
+        {
+          "deva": "अक्त",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "हन्नातिमानिनम्‌",
+          "gloss": "not arrogant (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.106",
+      "translation": "From taking on disciples itself [comes] the rite of establishment; in pacificatory and nourishing [rites], ... [unclear], delighting in the guru's presence [unclear].",
+      "words": [
+        {
+          "deva": "शिष्याणां",
+          "gloss": "of pupils"
+        },
+        {
+          "deva": "सङ्ग्रहादेव",
+          "gloss": "from accepting alone"
+        },
+        {
+          "deva": "प्रतिष्ठापनकर्मणि",
+          "gloss": "in rite of establishing"
+        },
+        {
+          "deva": "शान्तिके",
+          "gloss": "in pacificatory rites"
+        },
+        {
+          "deva": "पौष्टिके",
+          "gloss": "in nourishing rites"
+        },
+        {
+          "deva": "भीतं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "गुरुद््रषणे",
+          "gloss": "in guru's presence (uncertain)"
+        },
+        {
+          "deva": "रतम्‌",
+          "gloss": "delighting"
+        }
+      ]
+    },
+    {
+      "number": "1.107",
+      "translation": "Endowed with these and other qualities, a twice-born should choose a teacher; a teacher conforming to his mind, agreeable, conforming to the established conclusion.",
+      "words": [
+        {
+          "deva": "एवमादिगुभोपेतमाचाय",
+          "gloss": "endowed with such qualities, teacher (uncertain)"
+        },
+        {
+          "deva": "वरयेदद्विजः",
+          "gloss": "a twice-born should choose"
+        },
+        {
+          "deva": "आचायंचित्तानुगुणं",
+          "gloss": "teacher conforming to his mind (uncertain)"
+        },
+        {
+          "deva": "सिद्धान्तानुगुणा",
+          "gloss": "conforming to established conclusion"
+        },
+        {
+          "deva": "प्रिया",
+          "gloss": "agreeable"
+        }
+      ]
+    },
+    {
+      "number": "1.108",
+      "translation": "Elsewhere he may hear ... [unclear], knowing him; having taken leave of him he lives; in whom the supreme ... [unclear] success [comes] from knowledge [unclear].",
+      "words": [
+        {
+          "deva": "अन्यत्र",
+          "gloss": "elsewhere"
+        },
+        {
+          "deva": "श्णुयाज्ज्ञे",
+          "gloss": "he may hear, knowing (uncertain)"
+        },
+        {
+          "deva": "यमनुज्ञाप्यैव",
+          "gloss": "having taken leave of him"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "he lives"
+        },
+        {
+          "deva": "यस्मिन्‌",
+          "gloss": "in whom"
+        },
+        {
+          "deva": "परमविध्ायानघं",
+          "gloss": "[unclear] supreme (uncertain)"
+        },
+        {
+          "deva": "सिद्धिरबोधतः",
+          "gloss": "success from knowledge (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.109",
+      "translation": "The supreme knowledge is to be taken from the guru or from another [who is] endowed with virtues, ... [unclear], devoted to pure conduct.",
+      "words": [
+        {
+          "deva": "गुरोर्बाऽप्यन्यतो",
+          "gloss": "from guru or another"
+        },
+        {
+          "deva": "ग्राह्या",
+          "gloss": "to be taken"
+        },
+        {
+          "deva": "परा",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "विद्या",
+          "gloss": "knowledge"
+        },
+        {
+          "deva": "गुणान्वितान्‌",
+          "gloss": "endowed with virtues"
+        },
+        {
+          "deva": "परिड्युद्धकुखोद्‌भूतं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "विदुद्धाचारतत्परम्‌",
+          "gloss": "devoted to pure conduct (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.110",
+      "translation": "One who has turned away from great sin, the sin of [another's] wife and the like, controlled, peaceful, gentle, mild, bowed, devoted to the Lord.",
+      "words": [
+        {
+          "deva": "विरतं",
+          "gloss": "turned away"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "महापापात्‌",
+          "gloss": "from great sin"
+        },
+        {
+          "deva": "पित्रदारादिपाटकम्‌",
+          "gloss": "sin of another's wife and the like (uncertain)"
+        },
+        {
+          "deva": "दान्तं",
+          "gloss": "controlled"
+        },
+        {
+          "deva": "शान्तं",
+          "gloss": "peaceful"
+        },
+        {
+          "deva": "मृदु",
+          "gloss": "gentle"
+        },
+        {
+          "deva": "सौम्यं",
+          "gloss": "mild"
+        },
+        {
+          "deva": "प्रणतं",
+          "gloss": "bowed"
+        },
+        {
+          "deva": "भगवत्परम",
+          "gloss": "devoted to the Lord"
+        }
+      ]
+    },
+    {
+      "number": "1.111",
+      "translation": "With a mind ... [unclear], by devotion and power accomplishing all ends, ... [unclear] of great intellect, truthful, skilled of hand [unclear].",
+      "words": [
+        {
+          "deva": "सन्तप्रह्टदयं",
+          "gloss": "[unclear] mind (uncertain)"
+        },
+        {
+          "deva": "भक्तया",
+          "gloss": "by devotion"
+        },
+        {
+          "deva": "शक्त्या",
+          "gloss": "by power"
+        },
+        {
+          "deva": "सर्वाथसाधकम्‌",
+          "gloss": "accomplishing all ends (uncertain)"
+        },
+        {
+          "deva": "विभ्रवाक्यं",
+          "gloss": "[unclear] speech (uncertain)"
+        },
+        {
+          "deva": "महाबुद्धि",
+          "gloss": "great intellect"
+        },
+        {
+          "deva": "सत्यं",
+          "gloss": "truthful"
+        },
+        {
+          "deva": "कुशख्पाणिकम्‌",
+          "gloss": "skilled of hand (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.112",
+      "translation": "One endowed with these and other qualities, approached in the manner of a disciple, [tested] for a year, or half of that, or three months.",
+      "words": [
+        {
+          "deva": "एव्रमादिगुणोपेतं",
+          "gloss": "endowed with these and other qualities (uncertain)"
+        },
+        {
+          "deva": "शिष्यभावेन",
+          "gloss": "in manner of a disciple"
+        },
+        {
+          "deva": "संगतम्‌",
+          "gloss": "approached"
+        },
+        {
+          "deva": "संबर्छरं",
+          "gloss": "for a year (uncertain)"
+        },
+        {
+          "deva": "तदद्ध",
+          "gloss": "half of that (uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "मासत्रयमथापिवा",
+          "gloss": "or three months"
+        }
+      ]
+    },
+    {
+      "number": "1.113",
+      "translation": "Having tested [him] by various means, he should become compassionate and free from ... [unclear]; the gift of the knowledge of Brahman cannot be [made] even by the gods.",
+      "words": [
+        {
+          "deva": "परीक्ष्य",
+          "gloss": "having tested"
+        },
+        {
+          "deva": "विविधोपायः",
+          "gloss": "by various means (uncertain)"
+        },
+        {
+          "deva": "कृपया",
+          "gloss": "from compassion"
+        },
+        {
+          "deva": "निःसपहो",
+          "gloss": "free from [unclear] (uncertain)"
+        },
+        {
+          "deva": "भवेत्‌",
+          "gloss": "would become"
+        },
+        {
+          "deva": "बरह्मविदयाप्रदानस्य",
+          "gloss": "of the gift of Brahmavidyā (uncertain)"
+        },
+        {
+          "deva": "देवेरपि",
+          "gloss": "even by the gods"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "शक्ष्यते",
+          "gloss": "is able"
+        }
+      ]
+    },
+    {
+      "number": "1.114",
+      "translation": "Or recompense [is to be given] from compassion, according to ability, with honor; the disciple should not err toward the guru in speech, mind, body and action.",
+      "words": [
+        {
+          "deva": "प्रतिप्रदानमपि",
+          "gloss": "recompense also"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "दयात्‌",
+          "gloss": "from compassion"
+        },
+        {
+          "deva": "शक्तित",
+          "gloss": "according to ability (uncertain)"
+        },
+        {
+          "deva": "आदरात्‌",
+          "gloss": "with honor"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "प्रमाद्येद्‌",
+          "gloss": "should err"
+        },
+        {
+          "deva": "गुरोर्शिष्यो",
+          "gloss": "disciple toward guru"
+        },
+        {
+          "deva": "वाङमनःकायकमेभिः",
+          "gloss": "with speech, mind, body and action (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.115",
+      "translation": "Even [one] of devoted nature ... the teacher ... [unclear] as is stated: reviling, evil intent [unclear], hurting [unclear], acting hastily.",
+      "words": [
+        {
+          "deva": "अपि",
+          "gloss": "also"
+        },
+        {
+          "deva": "भक्तधात्मनाचाय",
+          "gloss": "[unclear] teacher (uncertain)"
+        },
+        {
+          "deva": "वत्तंतास्मिन्यथोच्यते",
+          "gloss": "[unclear] as is stated (uncertain)"
+        },
+        {
+          "deva": "आक्रोशकं",
+          "gloss": "reviling"
+        },
+        {
+          "deva": "दुश्टमावं",
+          "gloss": "evil intent (uncertain)"
+        },
+        {
+          "deva": "पिद्यनं",
+          "gloss": "hurting (uncertain)"
+        },
+        {
+          "deva": "सत्वरक्रियम्‌",
+          "gloss": "acting hastily (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.116",
+      "translation": "... [unclear], ... [unclear], much speaking, arrogant.",
+      "words": [
+        {
+          "deva": "लार्थेकसाधकं",
+          "gloss": "[unclear] accomplice (uncertain)"
+        },
+        {
+          "deva": "लुन्धमट्सं",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "स्वेकमघु",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "विचारपरिवादाथ",
+          "gloss": "[unclear] discussion (uncertain)"
+        },
+        {
+          "deva": "बेहुभाषितमुद्धतम्‌",
+          "gloss": "much speaking, arrogant (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.117",
+      "translation": "He should avoid one who insults others, or [even] the best of all, [and] the foolish, the sinners, the ... [unclear], and those turned away from the true āgama.",
+      "words": [
+        {
+          "deva": "परावमानिनं",
+          "gloss": "one who disrespects others"
+        },
+        {
+          "deva": "सर्वश्रष्ठ",
+          "gloss": "best of all (uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "परिवजयेत्‌",
+          "gloss": "should avoid"
+        },
+        {
+          "deva": "मूढैः",
+          "gloss": "by fools"
+        },
+        {
+          "deva": "पापरतैः",
+          "gloss": "by sinners"
+        },
+        {
+          "deva": "्ररैः",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "सदागमपराङ्‌",
+          "gloss": "turned away from true āgama (uncertain)"
+        },
+        {
+          "deva": "सुखः",
+          "gloss": "happy (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.118",
+      "translation": "One should not enter into relation [with them]; devotion is destroyed in their company; [rather] in the company of one delighting in the Lord's stories, with hymns, worship, japa and the like.",
+      "words": [
+        {
+          "deva": "संबन्धं",
+          "gloss": "relation"
+        },
+        {
+          "deva": "नाचरेद्धक्ति",
+          "gloss": "should not act; devotion (uncertain)"
+        },
+        {
+          "deva": "नश्यते",
+          "gloss": "is destroyed"
+        },
+        {
+          "deva": "तंस्तु",
+          "gloss": "in their (uncertain)"
+        },
+        {
+          "deva": "सङ्गमे",
+          "gloss": "company"
+        },
+        {
+          "deva": "भगवत्कथानिरतंस्तोत्रपूजाजपादिभिः",
+          "gloss": "delighting in Lord's stories with hymns, worship, japa (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.119",
+      "translation": "One who is ... [unclear], having abandoned disputes and ... [unclear]; of good conduct [unclear], ... and bathed [unclear], ... of equal appearance [unclear].",
+      "words": [
+        {
+          "deva": "अत्रत्रादकस्त्यक्तविवादाह्धाभवजितंः",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "सुशीटेसस्नानशीटश्च",
+          "gloss": "of good conduct [unclear] and bathed (uncertain)"
+        },
+        {
+          "deva": "बाद्यान्तस्तुल्यवेषटितंः",
+          "gloss": "[unclear] equal appearance (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.120",
+      "translation": "Pure within [unclear], [engaged in] recounting the Lord's virtues, ... [unclear], gentle speech, compassionate essence [unclear], always the wise one should dwell in company.",
+      "words": [
+        {
+          "deva": "ह्वे",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "विशुद्ान्तं",
+          "gloss": "pure within (uncertain)"
+        },
+        {
+          "deva": "भगवद्गुणमेटनंः",
+          "gloss": "recounting Lord's virtues (uncertain)"
+        },
+        {
+          "deva": "सलयवाग्मिदयासारे",
+          "gloss": "gentle speech, compassionate essence (uncertain)"
+        },
+        {
+          "deva": "स्सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "संगं",
+          "gloss": "company"
+        },
+        {
+          "deva": "वसेद्बुधः",
+          "gloss": "the wise should dwell"
+        }
+      ]
+    },
+    {
+      "number": "1.121",
+      "translation": "A brahmacārin, a householder, a forest-dweller and a yati likewise; by compassion all those who toil [unclear]... dharma [unclear] a woman [unclear].",
+      "words": [
+        {
+          "deva": "ब्रह्मचारी",
+          "gloss": "brahmacārin"
+        },
+        {
+          "deva": "गृहस्थश्च",
+          "gloss": "and householder"
+        },
+        {
+          "deva": "वानप्रस्था",
+          "gloss": "forest-dweller (uncertain)"
+        },
+        {
+          "deva": "यतिस्तथा",
+          "gloss": "and yati likewise"
+        },
+        {
+          "deva": "कृपया",
+          "gloss": "from compassion"
+        },
+        {
+          "deva": "श्रमिणस्सर्वे",
+          "gloss": "all those who toil"
+        },
+        {
+          "deva": "घम",
+          "gloss": "dharma (uncertain)"
+        },
+        {
+          "deva": "त्र",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "युम्स्वराङ्गने",
+          "gloss": "[unclear] woman (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.122",
+      "translation": "A householder, or one of his own dharma [unclear], the great-minded one may protect; or he may protect; the householder's stage is the best of all [unclear].",
+      "words": [
+        {
+          "deva": "गृहस्थो",
+          "gloss": "householder"
+        },
+        {
+          "deva": "वाऽपि",
+          "gloss": "or also"
+        },
+        {
+          "deva": "स्वभ्यो",
+          "gloss": "one of his own (uncertain)"
+        },
+        {
+          "deva": "धमः",
+          "gloss": "dharma (uncertain)"
+        },
+        {
+          "deva": "त्र",
+          "gloss": "[unclear] (uncertain)"
+        },
+        {
+          "deva": "यान्महामतिः",
+          "gloss": "the great-minded one (uncertain)"
+        },
+        {
+          "deva": "परित्राडपि",
+          "gloss": "may protect also (uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "त्रयान्‌",
+          "gloss": "three? / protect? (uncertain OCR)"
+        },
+        {
+          "deva": "सवश्रषठो",
+          "gloss": "best of all (uncertain)"
+        },
+        {
+          "deva": "गृहाश्रमी",
+          "gloss": "householder stage (uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "1.colophon",
+      "translation": "Thus ends the first chapter named \"Description of the procedure of worship of the Lord\" in the auspicious Śāṇḍilya Dharmaśāstra.",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "श्री",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "शाण्डिल्य",
+          "gloss": "Śāṇḍilya"
+        },
+        {
+          "deva": "धममशास्त्र",
+          "gloss": "Dharmaśāstra (uncertain)"
+        },
+        {
+          "deva": "मगवत्पृजाविधिवर्णनं",
+          "gloss": "description of procedure of worship of the Lord (uncertain)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "name"
+        },
+        {
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "first chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "1.title",
+      "reading": "शागिडस्यस्प्रति",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.heading-001",
+      "reading": "पथमोऽभ्यायः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.1",
+      "reading": "श्रीमत्तोदगिरेमृद्धि श्रीमत्यायतने शाण्डिल्यचऋषिमासीनं मुनयोऽनर्‌ वन्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.2",
+      "reading": "श्रीमदेकायनं शास्तर॑श्रुतं सव अन्तस्सारमिदंत्विति",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.3",
+      "reading": "यसरोक्तं भवभेषजम्‌ पश्टकारातमकं ब्रह्मंकदेवतम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.4",
+      "reading": "कुटुम्बाश्रमनिष्ठानां पच्चकाङनिषेविणाम्‌ त्वन्मुखाम्मोज च्छोतुमिच्छामहे",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.5",
+      "reading": "शाण्डिल्योऽपि नमस्छृत्य मङ्गखायतन अन्रवीत्समुनिश्रे्ठान्‌ भ्रष्ठकमां",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.6",
+      "reading": "बहुशः पुबमेवायं समाचारो मयेरितः पदार्थानधिङ्कत्यैव शास्रे सप्र",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.7",
+      "reading": "महाविस्तररूपोऽयमाचारः पच्चकाटिनाम्‌ संक्षेपालसन्रबीम्यद्य यथाशस््र॑",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.8",
+      "reading": "रहस्यमेतद्धिज्ञानं हितमेव सारं स्वागमेषु",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.9",
+      "reading": "कुटभ्वाश्रममाधिस्य कालक्रमेण वष्टयाम्येव समाचारान्‌ मुख्यास्ते कुटुम्बिनः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६ differs from assigned sequential label 9 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.10",
+      "reading": "मंगरोपेतं सक्षेपासखनत्रवीमि अनन्यमनसस्सवं श्गुध्वं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.11",
+      "reading": "पञ्चेन्द्रियस्य देहस्य बुद्धश्च मनसस्तथा द्रतयदेशक्रियाणां दुद्धिराचार",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.12",
+      "reading": "वक्ष्यमाणस्य स्तोके श्छोकोऽयमी रितः संक्षेपविस्तराभ्यां उयाख्यानमिद्मुच्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.13",
+      "reading": "प्रतिषिद्ध ष्वसक्त दहि यत्सक्तं षु भगवद्विषयेष्वेव तच्छोच्रमुच्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.14",
+      "reading": "सपश्यमष्परशन्त्ये वास्पश्यं स्परश्यमेव तत्राप्यदोद्टुपा सदधि स्त्वक्शुद्ध ति",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral १९४ differs from assigned sequential label 14 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.15",
+      "reading": "पाषण्डपतिद्यषु अरूक्षा सपतंती दक्डयुद्धा भागवतादिषु",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.16",
+      "reading": "भोज्यानेव रसान्नस्याञ्ञार्यन्द्र पटारसे मितं परिशुद्ध तिकीरत्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.17",
+      "reading": "अमेध्य गन्धादाक्षिप्रा मेध्यगन्धेषु योजिता ष्वलोलृपानासा सेह शद्धे ति कीत्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 9 token type(s), 9 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.18",
+      "reading": "देहद्युद्धिश्च कमंन्द्रियवशात्तथा सर्वाज्गीणा तथ्‌ म॒ विविध्याद्याजुमन्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.19",
+      "reading": "परापवादं विवादमनृतं अतिबन्धप्रापं निजपूजानुवर्णनम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral १६ differs from assigned sequential label 19 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.20",
+      "reading": "अस्य ममंवचनं आक्षेपवचनं असच्छाख्ञानुपठनमसद्धिस्सह",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.21",
+      "reading": "दुवंचो स्वाध्यायजपतत्पराः मोक्षधममथिपठने प्रियवादिता",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.22",
+      "reading": "सत्यः परहितेस्सारव्यजप्तेटक्षणसङ्गतेः युक्ताक्षरस्सुपूता वाद्मौनरत्नेन",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.23",
+      "reading": "केशकेटानुसरणा नखरोमावज्न्तनम्‌ तृणख्च्छेदनं वृक्षगुल्मानां छेदनं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.24",
+      "reading": "खी बाख्बरद्धातुराणामन्येषां कधा परदारपरद्रव्यपरामशं स्वकामतः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.25",
+      "reading": "अङ्कल्यास्फोटनं खीखा पाणितालादि हेखनम्‌ तर्जनं चैवमादीनि ब्रहिष्कार्या",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.26",
+      "reading": "अभ्यञ्जनादिव्यापारे पित्रोगुरोस्तथा धारकः पुण्यशीरानां बद्धानां रोगिणामपि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.27",
+      "reading": "अस्थिनामिष्टदानेन सवदार्द्रीकृिताङ्कलिः मिकाजातितुरसोवद्ध नादवङ्कण्ठितः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral २५७ differs from assigned sequential label 27 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.28",
+      "reading": "भगवन्मन्दिरि माजेनादिक्रियापरः अ्ङ्कारादिकरणे कुशलश जगद्गुरोः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.29",
+      "reading": "भगवत्पाद्पूजायां ताख्वने पसक्तशहुभशास्नाणां संस्कारादिक्रियापरः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral २६ differs from assigned sequential label 29 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.30",
+      "reading": "जपसङ्कथानुगणनव्यापारेण पविन्रतः युक्तस्तथा शुभैरन्येश्शयुद्धः पाणितलो",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.31",
+      "reading": "भगवन्मन्द्रि पूञ्यानन्यांश्च मङ्गखान्‌ प्रतिघ्रसारणं मोहान्‌ भूमिघातं पलायनम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.32",
+      "reading": "सर्वोपकरणानां स्पशनं खङ्खनं तथान्या दुष्करियाः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.33",
+      "reading": "विसज्य भगवत्कमं सिद्धयथ भागवतस्यार्थां सिद्धयथं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.34",
+      "reading": "प्रदक्षिणक्रियासक्तः तीथयात्रापर दशनाथ कमवानुभवाय",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.35",
+      "reading": "दिड्यायतनयात्रायामभियुक्त म्रदुक्रमम्‌ महाभागवतानां करसंष्पशवर्जितम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.36",
+      "reading": "सद्धक्तानामनन्यानां पूजार्थं दर्शनाय चेवमादीनि कवन पादट्यं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.37",
+      "reading": "उश्चारं घ्सनं कुवन्‌ कारणव गप्र पायुस्थानं विदु धाः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 8 token type(s), 8 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.38",
+      "reading": "निजच्रीसंसगंरसयो गानुवृत्तिमान अन्यदानुद्रणं गुप्रमुपस्थं शुद्धमूत्रितम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.39",
+      "reading": "शिरकण्डाक्षिनासादिमङनिहंरणेऽनया चुद्धिर्दहस्य सद्िस्सर्वाङ्गीणेति कीत्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ३६ differs from assigned sequential label 39 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.40",
+      "reading": "धर्महानिर्न कत्तव्या कतंव्यो धमे सङ्महः सुखदुःखोपपातकौ",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.41",
+      "reading": "सच्छाल्रमयं धर्मःसनातनः सवंशाख्राणि मोहनानि क्रियास्तथा",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ४९ differs from assigned sequential label 41 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.42",
+      "reading": "सबेभूतानि सत्पथम्‌ तामस चान्यमेततसास्िकमुच्यते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.43",
+      "reading": "हेयमिदं दहेयमुपदेयमिदं एवमुक्त वेदेपूपनिषत्छपि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.44",
+      "reading": "एवे साधुभिराचीणमेवमन्याप्यकारिभिः साक्षाद्ब्रह्म सवेकारणमन्ययम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.45",
+      "reading": "देवकीपुत्र पवान्ये तत्कायकारिणः मृगपक्षिसरीसरपाः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.46",
+      "reading": "सवंमेतज्नगद्धातुर्वासुदेवस्य चिम्ठतिः प्रवृत्तेश्च स्वर्गदेमोक्षदैरपि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.47",
+      "reading": "आराध्यो भगवानेव वेदधमं स्सनातनेः सर्वथोपास्यो संसारतारणाः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ४५ differs from assigned sequential label 47 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.48",
+      "reading": "ज्ञानक्रमभ्यां आराध्यो तजक्षानमेव तत्कमे",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.49",
+      "reading": "विभक्तौ संप्राप्तिकारकौ युक्ताभ्यां भगवत्प्राप्तिः संसारफटमन्यथा",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ४६ differs from assigned sequential label 49 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.50",
+      "reading": "तच्छाख्लमेव सच्छात्रं शोच्या भगवत्पादपरिचर्याबिधि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.51",
+      "reading": "कृतङ्कयधियो अष्टो तमिदं इयादिसास्विकक्लाननिश्चयेन ददीषताः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.52",
+      "reading": "अभेदया बुद्धिश््द्धेति परिकीर्यते परदारपरद्रव्यपरदहिसानुचिन्तनम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.53",
+      "reading": "वेरानुबन्धनं वचेषेमरुभ्यत्थानुचिन्तनम्‌ सुदूरं बहुधायातं भोक्तञ्यमितिचिन्तनप्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.54",
+      "reading": "असत्कथानुसरणमसत्कायं इत्यादिदोषशूपाणि निश्चलम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.55",
+      "reading": "भगवत्कमेसिद्धथथ व्याप्तं भगवत्परम्‌ अविषण्णमनायस्तमहङारविवजितम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.56",
+      "reading": "असद्विषयसक्तानाभिद्द्रियाणामहनिशम्‌ दमकं सवंयत्नेन बाह्यारंभं विनिस्प्पृहम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.57",
+      "reading": "भगवद्ध्यानं संसग विगतज्वरम्‌ भगवद्धक्तसद्वाक्यगङ्गाजल्पवित्रितम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ७ differs from assigned sequential label 57 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.58",
+      "reading": "सदथग्राहकं सुष्टमज्ञानरूपवि चारकम्‌ समथेमप्रधृष्यं धृष्टः तुष्रमसङ्कि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.59",
+      "reading": "एवमादिगुणोपेतं निमंटं सदेहानां श्चमनसस्तथा",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ५६ differs from assigned sequential label 59 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.60",
+      "reading": "आख्याता शुद्धिरेषाऽत्र द्रन्याणामधुनोच्यते प्रकृतिस्त्रिगुणास्मिका",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.61",
+      "reading": "जगत्करणभूतान्ता विधये त्याहुमंनीषिणः तद्विकार जगत्सव सदेवासुरमानुषम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६९ differs from assigned sequential label 61 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.62",
+      "reading": "तहोषावितरौ गुणौ अतएव विकारोऽयमभवत्‌ त्रिगुणात्मकः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.63",
+      "reading": "विद्यायाः पच्वभूतानि प्रकृतेः कि पश्चभूतान्यधिष्ठाय वज(त)येच्छास्रवत्मना",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.64",
+      "reading": "पण्डितेवरेः दरव्यं रजस्तमोध्वस्तं वेष्णवेः कर्मवत्म॑नि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.65",
+      "reading": "संयोजयति फलक्रियाः तदश्नीयात्‌ निपिद्धां मुग्धचेतनः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.66",
+      "reading": "हृदयान्तःस्थं भोक्तारं साचस्विकः द्रव्यमश्नाति सात्विक",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.67",
+      "reading": "रूपभाप्रोति क्षमेति (मवे) त्तथा बिश्चद्ध भोल्यमुदिषर अचोष्यैव",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.68",
+      "reading": "यद्यश्नाति मोदात्‌ साक्षास्स्तेनः पापज्त्‌ निषिद्धवस्तुतदरोद्र रश्षाप्रेतादिसम्मतम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.69",
+      "reading": "साक्षादूद्रज्यविद्ुद्ध यत्त्‌ सात्विक सदूगुणोज्ज्वल्म्‌ निषिद्धव्जनादेव वदधते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६६ differs from assigned sequential label 69 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.70",
+      "reading": "साच्िकस्य विशुद्ध यौव निमंलम्‌ शाखरटृष्टिं समीक्ष्यव श्द्धानां द्रन्यसम्पदम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 8 token type(s), 8 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.71",
+      "reading": "यन्नस्तु॒ सङ्ग्रहे सद्धिः द्र्यशचुद्धिरपीष्यते देशश्चुद्धि यथागमम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.72",
+      "reading": "सत्रा(ता)ञुपकाराय भवेत्सद्‌गतिकाङ्क्चणाम्‌ म्रेच्छपाषण्डरहितभ्टामिकेश्वरपाठितम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.73",
+      "reading": "धार्मिकेस्तेवितं शश्वद्‌ ठ्याधरसिहादि षजितम्‌ निदन्वदस्युरदितं सारंगरशिखिसेवितम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ५३ differs from assigned sequential label 73 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.74",
+      "reading": "मोक्षभूमिरितिरूयातमराभे साधुसम्मतम दिव्यापगा देवघातवाप्यादिविमलोदकम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.75",
+      "reading": "प्रभूतकदखीचुतनालिकेरादिमण्डितम्‌ सुसमरद्धसमित्काए्ठसम्पन्नकुयुमोदकम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.76",
+      "reading": "आसन्नधोजटरं रूढपटाशतुरुसीङ्कशम्‌ गोसदखसमाकीण सपुष्पं सोत्पराम्बुजम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.77",
+      "reading": "एवमादिगुणोपेत्तं भूतखं रुभ्यते विविक्तदेशमूभागे दृष्टदोषविवनिते",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.78",
+      "reading": "पणशाखां कृट्वा निजवलान्वितम्‌ अविस्तमनि्बधिं परितोऽपि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.79",
+      "reading": "तत्राप्युच्छिष्टमूत्रासरक्‌ केशकीटादिव जितम्‌ करीषमरजलादिप्ते काष्ठताग्रोण चेतसः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ७६ differs from assigned sequential label 79 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.80",
+      "reading": "सप्रीतिजनके भृतङे भगवच्करिया तिगोचरा",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.81",
+      "reading": "देदाञ्चद्धिरितिखूथाता सेयं सच्छास्रवत्मनि अनार्यजनसंरोधवीक्षणादितिवरजितम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.82",
+      "reading": "श्रद्धातिरेकसंयुक्त दम्भलोभविवनितम्‌ आत्मां व्यक्तसंसिद्धि रूपारोकन तरपरम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.83",
+      "reading": "अचश्वला विषण्णान्तः करणायत्प्रीति संकठपपूवेकं पद्‌ाब्जन्यास योगि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.84",
+      "reading": "द्रव्यमन्त्रे समाहितमहामति गुप्संसाररदिवं शुद्धमौनमवितथम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.85",
+      "reading": "पुवमन्तराक्षरश्मन्तरन्तु खयरूपसमापि रसादय त्सृविषये भोगमोक्षमहासुखम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ८६ differs from assigned sequential label 85 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.86",
+      "reading": "एवमा दिगुणोपेतं भक्तिज्ञानोज्ज्वटं कतम्‌ इशटमन्त्रण मङ्गटम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.87",
+      "reading": "देहेन्द्रियान्तःकरणवुद्धिभूम्यथसिद्धिङकन अव्राक्तटक्षणोपेतकमभागमतः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ८७५ differs from assigned sequential label 87 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.88",
+      "reading": "सत्रसंगुद्धिसयुक्ता परिपूर्णा भवैच्िया सप्नंते विमला भावा श्रद्धावान्‌ प्रारभक्कियाम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 8 token type(s), 8 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.89",
+      "reading": "आधानादतिञयुटूधा मा पच्चकाटिनप्‌ कुर्याद णवंतन्‌ त्रंवि्यो विद्‌ धधी",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 8 token type(s), 8 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ८६ differs from assigned sequential label 89 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.90",
+      "reading": "श्रद्‌धावान मगवद्धम रागादिरदहितेन्द्रियः पुजयेन्निव्यं पच्चकार्परायणान्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६० differs from assigned sequential label 90 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.91",
+      "reading": "वस््रगोभूमिदानेन धनधान्यादिभिस्तथा तोापयेत्परया भक््या भागवतान्नरान्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६१ differs from assigned sequential label 91 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.92",
+      "reading": "सिद्धिभवति संशयोऽच्युतसेविनम्‌ तद्धक्तपरिचर्यारतात्मनाम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६२ differs from assigned sequential label 92 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.93",
+      "reading": "भगवत्पादसेवया विमटं नरायते सद्धक्तचरणाचनात्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६३ differs from assigned sequential label 93 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.94",
+      "reading": "विशिष्टकुखुसंजातसंस्कारेर्संस्कृतो निजः त्वदितो सिद्‌धिम चरेत्छृच्छ्राणि दान्तधीः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६४ differs from assigned sequential label 94 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.95",
+      "reading": "तपश्च्तंमशक्तश्चेद धनवान्दानमाचरेत्‌ उभयोरप्यशक्तस्सन्‌ नामसंकीर्तनं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६५ differs from assigned sequential label 95 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.96",
+      "reading": "तथाङहमास्थि(तो)ध्यात्वा जपेत्सर्वाधशान्तये",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६६ differs from assigned sequential label 96 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.97",
+      "reading": "उपवासात्तथादानात्‌ सद्धक्तानां सङ्कीतनाज्पात्तापच्छरद्धया शद्धिमृच्छति",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६५ differs from assigned sequential label 97 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.98",
+      "reading": "निरस्तोऽपि पच्वकारूपरायणान यदीच्छेद्धगवद्धम मवशान्तये",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६८ differs from assigned sequential label 98 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.99",
+      "reading": "पूर्वोक्ता चारसम्पन्नं गृहमेधिनम्‌ उत्तमेवृ द्रसख्यं भवसेवाविवजितम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ६६ differs from assigned sequential label 99 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.100",
+      "reading": "प्रख्यात्चद्ध सदुन्रह्म कपरायणम्‌ भगवद्धमसंयुक्तमर्थसेन्देहनोदकम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.101",
+      "reading": "प्रतिपादनसामथ्य युक्तवत्पुत्रपातिकम्‌ उद्वारं भक्तिविवशं वशीकृतजगज्ननम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.102",
+      "reading": "हृद्यवाक्यं कृतज्ञ द्‌ याद्रीकृतमानसम्‌ अशद्रशिष्यश्शुद्राणां ज्ञानदृनेष्वनाहतम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.103",
+      "reading": "अक्रोधनमनुर्सतिक्तम तिषण्णं विपत्स्वपि भगवद्भक्तियुक्तष द्रश्मत्रेण सुप्रियम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.104",
+      "reading": "साधूनायुपकाराय व्याप्तं क्टेशवजितम्‌ ज()न्यु(न्तु)नानन्तरक्ताङ्ग विषयम्राहकेन्द्रियम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.105",
+      "reading": "सौम्यवेषव्रशान्तं पापरोगविवर्जितम्‌ अदुबेकाङ्गमाख्येयं अक्त हन्नातिमानिनम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.106",
+      "reading": "सङ्ग्रहादेव प्रतिष्ठापनकर्मणि पौष्टिके भीतं गुरुद््रषणे",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.107",
+      "reading": "एवमादिगुभोपेतमाचाय वरयेदद्विजः आचायंचित्तानुगुणं सिद्धान्तानुगुणा",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral १०५ differs from assigned sequential label 107 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.108",
+      "reading": "श्णुयाज्ज्ञे यमनुज्ञाप्यैव परमविध्ायानघं सिद्धिरबोधतः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.109",
+      "reading": "गुरोर्बाऽप्यन्यतो गुणान्वितान्‌ परिड्युद्धकुखोद्‌भूतं विदुद्धाचारतत्परम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral १०६ differs from assigned sequential label 109 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.110",
+      "reading": "विरतं महापापात्‌ पित्रदारादिपाटकम्‌ भगवत्परम",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.111",
+      "reading": "सन्तप्रह्टदयं सर्वाथसाधकम्‌ विभ्रवाक्यं महाबुद्धि कुशख्पाणिकम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.112",
+      "reading": "एव्रमादिगुणोपेतं शिष्यभावेन संगतम्‌ संबर्छरं तदद्ध मासत्रयमथापिवा",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.113",
+      "reading": "विविधोपायः निःसपहो बरह्मविदयाप्रदानस्य देवेरपि",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.114",
+      "reading": "प्रतिप्रदानमपि शक्तित आदरात्‌ प्रमाद्येद्‌ गुरोर्शिष्यो वाङमनःकायकमेभिः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.115",
+      "reading": "भक्तधात्मनाचाय वत्तंतास्मिन्यथोच्यते आक्रोशकं दुश्टमावं पिद्यनं सत्वरक्रियम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 6 token type(s), 6 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.116",
+      "reading": "लार्थेकसाधकं लुन्धमट्सं स्वेकमघु विचारपरिवादाथ बेहुभाषितमुद्धतम्‌",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.117",
+      "reading": "परावमानिनं सर्वश्रष्ठ परिवजयेत्‌ पापरतैः ्ररैः सदागमपराङ्‌ सुखः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ११५५ differs from assigned sequential label 117 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.118",
+      "reading": "संबन्धं नाचरेद्धक्ति तंस्तु सङ्गमे भगवत्कथानिरतंस्तोत्रपूजाजपादिभिः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.119",
+      "reading": "अत्रत्रादकस्त्यक्तविवादाह्धाभवजितंः सुशीटेसस्नानशीटश्च बाद्यान्तस्तुल्यवेषटितंः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 3 token type(s), 3 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral १५६ differs from assigned sequential label 119 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.120",
+      "reading": "ह्वे विशुद्ान्तं भगवद्गुणमेटनंः सलयवाग्मिदयासारे स्सदा संगं वसेद्बुधः",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.121",
+      "reading": "वानप्रस्था श्रमिणस्सर्वे घम त्र युम्स्वराङ्गने",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+    },
+    {
+      "unit": "1.122",
+      "reading": "स्वभ्यो धमः त्र यान्महामतिः परित्राडपि त्रयान्‌ सवश्रषठो गृहाश्रमी",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 8 token type(s), 8 occurrence(s); the listed glosses and translation are provisional. Printed verse numeral ५२२ differs from assigned sequential label 122 (OCR numeral corruption or offset)."
+    },
+    {
+      "unit": "1.colophon",
+      "reading": "धममशास्त्र मगवत्पृजाविधिवर्णनं",
+      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 2 token type(s), 2 occurrence(s); the listed glosses and translation are provisional."
+    }
+  ]
+}
