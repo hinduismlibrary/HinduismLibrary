@@ -30,7 +30,8 @@ function elementStub() {
 const documentStub = {
   currentScript: null,
   body: { dataset: {}, classList: { contains: () => false, add() {} } },
-  createElement: elementStub
+  createElement: elementStub,
+  createTextNode: text => ({ textContent: String(text) })
 };
 vm.runInNewContext(instrumented, { window: windowStub, document: documentStub, URL, URLSearchParams });
 
@@ -175,6 +176,55 @@ assert.equal(renderedRamanujaBlocks[1].className, "library-commentary-prose", "R
 assert.match(renderedRamanujaBlocks[1].textContent, /छान्दोग्ये श्रूयते/u);
 assert.doesNotMatch(renderedRamanujaBlocks[1].textContent, /अथ स्यात्/u);
 assert.equal(renderedRamanujaBlocks.filter(block => block.className === "library-commentary-verse").length, 1);
+
+const nimbarkaRanges = Object.values(
+  JSON.parse(fs.readFileSync("Scriptures/Data/brahma-sutra-adhikarana-ranges.json", "utf8")).ranges
+);
+documentStub.body.dataset = { workId: "brahma-sutras", edition: "sanskrit-with-nimbarka-bhashya" };
+const nimbarkaPadaCache = new Map();
+for (const rangeRecord of nimbarkaRanges) {
+  const range = `${rangeRecord.start}-${rangeRecord.end}`;
+  const [chapter, pada] = rangeRecord.start.split(".").map(Number);
+  const padaKey = `${chapter}.${pada}`;
+  if (!nimbarkaPadaCache.has(padaKey)) {
+    nimbarkaPadaCache.set(padaKey, fs.readFileSync(
+      `Scriptures/Data/Pramana/Nimbarka/adhyaya-${String(chapter).padStart(2, "0")}-pada-${String(pada).padStart(2, "0")}.txt`,
+      "utf8"
+    ));
+  }
+  const rootText = fs.readFileSync(
+    `Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-${chapter}-pada-${pada}.txt`,
+    "utf8"
+  );
+  const blocks = brahmaSutraSourceRangeBlocks(nimbarkaPadaCache.get(padaKey), range, rootText);
+  const [firstSutra, lastSutra] = [rangeRecord.start, rangeRecord.end].map(locator => Number(locator.split(".")[2]));
+  const expectedLocators = Array.from(
+    { length: lastSutra - firstSutra + 1 },
+    (_item, index) => `${chapter}.${pada}.${firstSutra + index}`
+  );
+  const actualLocators = blocks.filter(block => block.type === "root").map(block => block.locator);
+  assert.equal(JSON.stringify(actualLocators), JSON.stringify(expectedLocators), `Nimbārka contents range ${range} must contain only its exact sūtras`);
+  assert.ok(blocks.some(block => block.type === "prose"), `Nimbārka range ${range} must keep its commentary`);
+}
+documentStub.body.dataset = { workId: "brahma-sutras", edition: "sanskrit-with-nimbarka-bhashya" };
+windowStub.location.search = "?sutra-range=1.1.1-1.1.1&adhikarana=1";
+const renderedNimbarkaSutra111 = elementStub();
+renderedNimbarkaSutra111.dataset.sourceTitle = "ब्रह्मसूत्राणि — वेदान्तपारिजातसौरभम्";
+renderedNimbarkaSutra111.closest = () => null;
+renderCommentaryText(
+  renderedNimbarkaSutra111,
+  nimbarkaPadaCache.get("1.1"),
+  null,
+  fs.readFileSync("Scriptures/Data/GRETILSanskrit/BrahmaSutras/adhyaya-1-pada-1.txt", "utf8")
+);
+const renderedNimbarkaBlocks = renderedNimbarkaSutra111.children[0].children;
+assert.equal(renderedNimbarkaBlocks[0].className, "library-commentary-verse", "Nimbārka mūla uses the grey root-sūtra style");
+assert.match(renderedNimbarkaBlocks[0].children[0].textContent, /अथातो ब्रह्मजिज्ञासा/u);
+assert.doesNotMatch(renderedNimbarkaBlocks[0].children[0].textContent, /जिज्ष/u, "the recurring typed jṣ error is normalized to jñ");
+assert.equal(renderedNimbarkaBlocks[1].className, "library-commentary-prose", "Nimbārka Saurabha follows the root in normal text");
+assert.equal(renderedNimbarkaBlocks[2].children[0].className, "library-commentary-layer-label", "the available Kaustubha layer stays separately labeled");
+assert.equal(renderedNimbarkaBlocks.filter(block => block.className === "library-commentary-verse").length, 1);
+
 const shankaraBoundaryFixture = [
   "२५ कामाद्यधिकरणम् / सू. ३९",
   "[[ROOT]]",

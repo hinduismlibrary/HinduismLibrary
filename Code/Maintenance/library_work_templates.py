@@ -1410,6 +1410,15 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
             return {**pages["2"], "sourceSectionKey": str(chapter)}
     if (
         work["id"] == "brahma-sutras"
+        and edition["id"] == "sanskrit-with-nimbarka-bhashya"
+    ):
+        chapter, pada = _chapter_numbers(label)
+        if chapter is None:
+            chapter = _first_outline_number(unit_id)
+        if chapter is not None and pada is not None:
+            return pages.get(f"{chapter}.{pada}")
+    if (
+        work["id"] == "brahma-sutras"
         and edition["id"] in {
             "sanskrit-with-vachaspati-misra-bhashya",
             "sanskrit-with-govindananda-bhashya",
@@ -3115,6 +3124,7 @@ def _text_page(
                     "sanskrit-with-vachaspati-misra-bhashya",
                     "sanskrit-with-govindananda-bhashya",
                     "sanskrit-with-ramanuja-bhashya",
+                    "sanskrit-with-nimbarka-bhashya",
                 }:
                     # Bhāmatī and Ratnaprabhā source files are isolated by
                     # explicit Pāda boundaries. Śrībhāṣya uses two volumes,
@@ -3143,6 +3153,7 @@ def _text_page(
                 "sanskrit-with-vachaspati-misra-bhashya",
                 "sanskrit-with-govindananda-bhashya",
                 "sanskrit-with-ramanuja-bhashya",
+                "sanskrit-with-nimbarka-bhashya",
             }:
                 root_route = _wikisource_manifest().get("routes", {}).get(
                     "brahma-sutras/sanskrit-text", {}
@@ -3305,6 +3316,7 @@ def _text_page(
             if edition["kind"] == "sanskrit" or edition["id"] in {
                 "sanskrit-with-vachaspati-misra-bhashya",
                 "sanskrit-with-govindananda-bhashya",
+                "sanskrit-with-nimbarka-bhashya",
             }:
                 padas = division.get("children") or division.get("units") or []
                 for pada_number, pada in enumerate(padas, 1):
@@ -3432,6 +3444,7 @@ def _text_page(
                                     "sanskrit-text",
                                     "sanskrit-with-vachaspati-misra-bhashya",
                                     "sanskrit-with-govindananda-bhashya",
+                                    "sanskrit-with-nimbarka-bhashya",
                                 }
                                 destination_fragment = (
                                     f"pada-{pada_number}"
@@ -3479,6 +3492,20 @@ def _text_page(
 
     if separate_reader and reader_division is None:
         contents_heading = escape(page_title)
+        nimbarka_source_credit_html = ""
+        if work["id"] == "brahma-sutras" and edition["id"] == "sanskrit-with-nimbarka-bhashya":
+            source_route = _wikisource_manifest().get("routes", {}).get(
+                "brahma-sutras/sanskrit-with-nimbarka-bhashya", {}
+            )
+            source_url = str(source_route.get("sourceUrl") or "https://grantha.jiva.org/index.php?e_no=837&show=entry")
+            nimbarka_source_credit_html = (
+                '<details class="library-source-credit-details"><summary>स्रोतः</summary>'
+                '<p class="library-source-attribution library-source-license" lang="en">'
+                'Typed Sanskrit e-text from <a href="' + escape(source_url, quote=True) + '" '
+                'target="_blank" rel="noopener noreferrer">Gaudiya Grantha Mandira</a>, represented in Pramāṇa. '
+                'Non-commercial reuse with credit and a source link; the underlying works are public domain.'
+                '</p></details>'
+            )
         return f'''<!doctype html>
 <html lang="sa-Deva" class="home-library-shell">
 <head>
@@ -3495,6 +3522,7 @@ def _text_page(
     <header class="hp-home-header"><h1 class="hp-home-title" lang="sa-Deva">{contents_heading}</h1></header>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
       <section class="hp-panel library-edition-contents" id="contents"><h2 class="hp-section-title" lang="{page_language}">{contents_label}</h2>{outline_html}</section>
+      {nimbarka_source_credit_html}
     </div></div>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
@@ -3540,7 +3568,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-9"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-nimbarka-layers-10"></script>
 </body>
 </html>
 '''
@@ -3572,7 +3600,7 @@ def _text_page(
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
   <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
-  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-adhikarana-ranges-9"></script>
+  <script src="/advaita/assets/js/library-sanskrit-source.js?v=20261231-nimbarka-layers-10"></script>
 </body>
 </html>
 '''

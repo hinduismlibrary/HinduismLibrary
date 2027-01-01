@@ -585,6 +585,7 @@ def verify_brahma_sutra_rendering() -> list[str]:
         "sanskrit-text",
         "sanskrit-with-vachaspati-misra-bhashya",
         "sanskrit-with-govindananda-bhashya",
+        "sanskrit-with-nimbarka-bhashya",
     }
     source_route = _wikisource_manifest().get("routes", {}).get("brahma-sutras/sanskrit-text", {})
     for chapter, expected_count in expected_root_counts.items():
@@ -1842,7 +1843,15 @@ def main() -> None:
                     shared_contents = contents_page.unit_link_texts
                 elif contents_page.unit_link_texts != shared_contents:
                     errors.append(f"{work_id}/{edition_id}: Sanskrit contents differ from the shared root-text contents")
-                if any(urlparse(href).scheme for href in contents_page.links):
+                external_links = [href for href in contents_page.links if urlparse(href).scheme]
+                if edition_id == "sanskrit-with-nimbarka-bhashya":
+                    expected_credit = "https://grantha.jiva.org/index.php?e_no=837&show=entry"
+                    if external_links != [expected_credit]:
+                        errors.append(f"{work_id}/{edition_id}: contents page should expose only the required source-credit link")
+                    html = contents_file.read_text(encoding="utf-8")
+                    if '<details class="library-source-credit-details">' not in html:
+                        errors.append(f"{work_id}/{edition_id}: required source credit is not tucked into the contents page")
+                elif external_links:
                     errors.append(f"{work_id}/{edition_id}: Sanskrit contents page contains an external link")
 
     errors.extend(verify_gita_verse_inventory())
