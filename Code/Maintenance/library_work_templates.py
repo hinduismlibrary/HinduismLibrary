@@ -5662,6 +5662,26 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
                 heading = f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>' if chapter is None else ""
                 rendered.append(heading + "".join(pairs))
             return "".join(rendered)
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id in {"desika", "hanumat"}:
+            data = _gita_local_bhashya_data(commentary_id)
+            by_chapter = data.get("chapters") or {}
+            chapters = [chapter] if chapter is not None else list(range(1, 19))
+            rendered = []
+            for number in chapters:
+                verses = _gita_chapter_verses(number)
+                chapter_map = by_chapter.get(str(number)) or {}
+                groups = []
+                for verse in verses:
+                    label = _gita_verse_number(verse)
+                    text = str(chapter_map.get(label) or "").strip()
+                    if text:
+                        groups.append(((label,), text))
+                heading = (
+                    f'<h3 class="library-gita-chapter-title" lang="sa-Deva">{_gita_sanskrit_chapter_title(number)}</h3>'
+                    if chapter is None else ""
+                )
+                rendered.append(heading + _gita_grouped_commentary_html(verses, groups))
+            return "".join(rendered)
         if edition["kind"] == "sanskrit-bhashya" and commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
             chapters = [chapter] if chapter is not None else list(range(1, 19))
             rendered = []
@@ -5800,8 +5820,9 @@ def _local_sanskrit_content(work: dict, edition: dict, label: str, unit_id: str)
 def _gita_commentary_has_local_chapters(commentary_id: str) -> bool:
     """Return whether all 18 Bhāṣya routes render the canonical root verses."""
     # The catalog item named Yāmuna is the standalone 32-stanza
-    # Gītārthasaṅgraha, not a verse-by-verse commentary on the Gītā.
-    if commentary_id == "yamuna":
+    # Gītārthasaṅgraha, not a verse-by-verse commentary on the Gītā;
+    # Desika's Rakṣā is its 32-stanza commentary.
+    if commentary_id in {"yamuna", "desika-raksha"}:
         return False
     catalog = _read_json(str(CATALOG))
     work = next(
@@ -5832,8 +5853,13 @@ def _gita_commentary_has_local_chapters(commentary_id: str) -> bool:
 
 def _local_sanskrit_source(work: dict, edition: dict) -> str:
     if work["id"] == "bhagavad-gita":
-        if edition["kind"] == "sanskrit-bhashya" and (edition.get("commentary") or {}).get("id") == "sridhara":
+        commentary_id = (edition.get("commentary") or {}).get("id")
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id == "sridhara":
             return "https://github.com/vishvAsa/mahAbhAratam/tree/8cd4d2bb95c93b9fa056f667a9faa11869cacbc5/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH"
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id in {"desika", "hanumat"}:
+            return "https://github.com/vishvAsa/mahAbhAratam/tree/a9c297444dae0f25cbe528f18cce6e0f6ce82c9d/vyAsaH/shlokashaH/bhagavad-gItA-parva/sarva-prastutiH"
+        if edition["kind"] == "sanskrit-bhashya" and commentary_id == "desika-raksha":
+            return "https://github.com/vishvAsa/mahAbhAratam/blob/a9c297444dae0f25cbe528f18cce6e0f6ce82c9d/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/yAmuna-gItArtha-sangrahaH/sarva-prastutiH.md"
         return "https://sa.wikisource.org/wiki/भगवद्गीता"
     purana_index = {
         "bhagavata-purana": ("purANam_vaiShNavam", "dc971cbbfd9be928560eea09ba2a859ddec1f711", "bhAgavatam"),
@@ -6159,6 +6185,116 @@ def _outline_chapter_count(outline: dict) -> int:
     return sum(division_count(division) for division in outline.get("divisions", []))
 
 
+_GITA_LOCAL_BHASHYA_FILES = {
+    "desika": "GitaBhashyas/desika-tatparya-candrika.json",
+    "hanumat": "GitaBhashyas/hanumat-paisacha-bhashya.json",
+    "desika-raksha": "GitaBhashyas/desika-raksha.json",
+}
+
+
+@lru_cache(maxsize=8)
+def _gita_local_bhashya_data(commentary_id: str) -> dict:
+    relative = _GITA_LOCAL_BHASHYA_FILES.get(commentary_id)
+    if not relative:
+        return {}
+    path = ROOT / "Scriptures/Data" / relative
+    if not path.is_file():
+        raise RuntimeError(f"Missing local Gītā commentary source: {relative}")
+    return _read_json(str(path))
+
+
+@lru_cache(maxsize=1)
+def _gita_raksha_data() -> dict:
+    data = _gita_local_bhashya_data("desika-raksha")
+    stanzas = data.get("stanzas") or {}
+    if sorted(stanzas, key=lambda value: int(value)) != [str(number) for number in range(1, 33)]:
+        raise RuntimeError("Gītārthasaṅgraha-rakṣā source must contain stanzas 1–32")
+    return data
+
+
+def _gita_raksha_contents_page(canonical: str, edition: dict) -> str:
+    """Link the 32 Yāmuna stanzas to the Gītārthasaṅgraha-rakṣā reader."""
+    reader_href = f"{BASE}/bhagavad-gita/{edition['id']}/chapters/chapter-1/"
+    items = "".join(
+        f'<li><a class="library-unit-link" lang="sa-Deva" href="{reader_href}#verse-{number}">श्लोकः {_deva_number(number)}</a></li>'
+        for number in range(1, 33)
+    )
+    return f'''<!doctype html>
+<html lang="sa-Deva" class="home-library-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>गीतार्थसङ्ग्रहरक्षा — विषयसूची | Viveka Dṛṣṭi</title>
+  <link rel="canonical" href="{escape(canonical, quote=True)}">
+  <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+</head>
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition">
+  <main class="site-main"><article class="hp-home">
+    <header class="hp-home-header">
+      <h1 class="hp-home-title" lang="sa-Deva">गीतार्थसङ्ग्रहरक्षा — विषयसूची</h1>
+    </header>
+    <section class="hp-panel library-edition-contents" id="contents">
+      <h2 class="hp-section-title" lang="sa-Deva">श्लोकाः</h2>
+      <ul class="hp-link-list catalog-grid-list library-unit-list">{items}</ul>
+    </section>
+  </article></main>
+  <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
+  <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+</body>
+</html>
+'''
+
+
+def _gita_raksha_reader_page(canonical: str, edition: dict) -> str:
+    """Render Yāmuna's stanzas paired with Deśika's Rakṣā commentary."""
+    data = _gita_raksha_data()
+    preface = str(data.get("preface") or "").strip()
+    stanza_pairs: list[str] = []
+    for number, stanza in _gita_yamuna_stanzas():
+        commentary = str((data.get("stanzas") or {}).get(str(number), {}).get("commentary") or "").strip()
+        pair = _gita_commentary_pair(stanza, commentary)
+        stanza_pairs.append(pair.replace('<div class="library-gita-commentary-pair">', f'<div id="verse-{number}" class="library-gita-commentary-pair">', 1))
+    conclusion = str(data.get("conclusion") or "").strip()
+    preface_html = (
+        '<p class="library-sanskrit-text library-gita-bhashya" lang="sa-Deva">'
+        + escape(_gita_normalize_commentary(preface))
+        + "</p>"
+        if preface else ""
+    )
+    conclusion_html = (
+        '<p class="library-sanskrit-text library-gita-bhashya" lang="sa-Deva">'
+        + escape(_gita_normalize_commentary(conclusion))
+        + "</p>"
+        if conclusion else ""
+    )
+    return f'''<!doctype html>
+<html lang="sa-Deva" class="home-library-shell">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>गीतार्थसङ्ग्रहरक्षा | Viveka Dṛṣṭi</title>
+  <link rel="canonical" href="{escape(canonical, quote=True)}">
+  <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
+</head>
+<body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-edition="{escape(edition['id'], quote=True)}">
+  <main class="site-main"><article class="hp-home">
+    <header class="hp-home-header">
+      <p class="library-back"><a href="{BASE}/bhagavad-gita/{edition['id']}/" lang="sa-Deva">विषयसूची</a></p>
+      <h1 class="hp-home-title" lang="sa-Deva">गीतार्थसङ्ग्रहरक्षा</h1>
+    </header>
+    <section class="library-sanskrit-content" lang="sa-Deva">{preface_html}{"".join(stanza_pairs)}{conclusion_html}</section>
+  </article></main>
+  <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
+  <script src="/advaita/assets/js/site.js?v=20261120-hide-devanagari-1"></script>
+</body>
+</html>
+'''
+
+
 def _gita_yamuna_stanzas() -> tuple[tuple[int, str], ...]:
     """Read the pinned 32-stanza Gītārthasaṅgraha witness."""
     source = ROOT / "Scriptures/Data/WikisourceSanskrit/78a7d8ed5c44b416.txt"
@@ -6195,7 +6331,7 @@ def _gita_yamuna_contents_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition">
   <main class="site-main"><article class="hp-home">
@@ -6232,7 +6368,7 @@ def _gita_yamuna_reader_page(canonical: str, edition: dict) -> str:
   <title>गीतार्थसंग्रहः | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-edition="{escape(edition['id'], quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -6255,6 +6391,8 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
     commentary_id = (edition.get("commentary") or {}).get("id", "")
     if commentary_id == "yamuna":
         return _gita_yamuna_contents_page(canonical, edition)
+    if commentary_id == "desika-raksha":
+        return _gita_raksha_contents_page(canonical, edition)
     has_commentary_chapters = (
         edition.get("kind") == "sanskrit-bhashya"
         and _gita_commentary_has_local_chapters(commentary_id)
@@ -6280,7 +6418,7 @@ def _gita_sanskrit_contents_page(canonical: str, edition: dict) -> str:
   <title>भगवद्गीता — विषयसूची | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition" data-chapter-count="18">
   <main class="site-main"><article class="hp-home">
@@ -6353,7 +6491,7 @@ def _gita_sanskrit_chapter_page(
   <title>{escape(document_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-gita-edition library-sanskrit-edition{edition_class}" data-chapter-number="{chapter}" data-edition="{escape(edition_id, quote=True)}">
   <main class="site-main"><article class="hp-home">
@@ -7160,7 +7298,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true">
   <main class="site-main"><article class="hp-home">
@@ -7200,7 +7338,7 @@ def _text_page(
   <title>{escape(reader_label)} — {escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="{body_classes} library-sanskrit-reader-full" data-chapter-count="{chapter_count}" data-work-id="{escape(work['id'], quote=True)}" data-edition="{escape(edition['id'], quote=True)}" data-hide-source-credit="true"{root_only_attr}{brahma_sutra_reader_attr}>
   <main class="site-main"><article class="hp-home">
@@ -7229,7 +7367,7 @@ def _text_page(
   <title>{escape(browser_title)} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="{body_classes}" data-chapter-count="{chapter_count}">
   <main class="site-main"><article class="hp-home">
@@ -7264,7 +7402,17 @@ _BRAHMA_SUTRA_SECT_GROUPS = (
 )
 
 
-def _brahma_sutra_sect_groups(options: list[dict], kind: str) -> list[tuple[str, list[dict]]]:
+_GITA_SECT_GROUPS = (
+    ("Advaita", ("shankara", "anandagiri", "sridhara", "madhusudana", "dhanapati", "nilakantha", "venkatanatha", "hanumat")),
+    ("Viśiṣṭādvaita", ("ramanuja", "desika", "desika-raksha", "yamuna")),
+    ("Dvaita", ("madhva", "jayatirtha")),
+    ("Śuddhādvaita", ("vallabha", "purushottama")),
+    ("Gauḍīya Vaiṣṇava", ("baladeva-vidyabhusana", "visvanatha-cakravartin")),
+    ("Śaiva", ("abhinavagupta",)),
+)
+
+
+def _sect_groups(options: list[dict], kind: str, groups: tuple[tuple[str, tuple[str, ...]], ...]) -> list[tuple[str, list[dict]]]:
     by_id = {
         str(option["commentary"]["id"]): option
         for option in options
@@ -7272,7 +7420,7 @@ def _brahma_sutra_sect_groups(options: list[dict], kind: str) -> list[tuple[str,
     }
     grouped: list[tuple[str, list[dict]]] = []
     seen: set[str] = set()
-    for sect, commentary_ids in _BRAHMA_SUTRA_SECT_GROUPS:
+    for sect, commentary_ids in groups:
         items = [by_id[commentary_id] for commentary_id in commentary_ids if commentary_id in by_id]
         if not items:
             continue
@@ -7282,6 +7430,14 @@ def _brahma_sutra_sect_groups(options: list[dict], kind: str) -> list[tuple[str,
     if remaining:
         grouped.append(("Other", remaining))
     return grouped
+
+
+def _brahma_sutra_sect_groups(options: list[dict], kind: str) -> list[tuple[str, list[dict]]]:
+    return _sect_groups(options, kind, _BRAHMA_SUTRA_SECT_GROUPS)
+
+
+def _gita_sect_groups(options: list[dict], kind: str) -> list[tuple[str, list[dict]]]:
+    return _sect_groups(options, kind, _GITA_SECT_GROUPS)
 
 
 def _work_page(site: Path, work: dict) -> str:
@@ -7361,7 +7517,8 @@ def _work_page(site: Path, work: dict) -> str:
             for sect, group_options in groups
         )
 
-    if work_id == "brahma-sutras":
+    paired_work = work_id in {"brahma-sutras", "bhagavad-gita"}
+    if paired_work:
         sanskrit_by_commentary = {
             str(option["commentary"]["id"]): option
             for option in options
@@ -7394,7 +7551,7 @@ def _work_page(site: Path, work: dict) -> str:
 
         root_english_option = next(option for option in options if option["kind"] == "english")
         root_sanskrit_option = next(option for option in sanskrit_options if option["kind"] == "sanskrit")
-        root_pair = (
+        root_section = (
             '<section class="hp-panel"><h2 class="hp-section-title">Root text</h2>'
             '<ul class="library-bhashya-pair-list">'
             '<li class="library-bhashya-pair">'
@@ -7404,15 +7561,24 @@ def _work_page(site: Path, work: dict) -> str:
             f'{escape(_sanskrit_edition_title(work, root_sanskrit_option))}</a>'
             '</li></ul></section>'
         )
+        groups = (
+            _brahma_sutra_sect_groups(options, "bhashya")
+            if work_id == "brahma-sutras"
+            else _gita_sect_groups(options, "bhashya")
+        )
         commentary_section = (
             '<section class="hp-panel"><h2 class="hp-section-title">Bhāṣyas</h2>'
-            + paired_groups(_brahma_sutra_sect_groups(options, "bhashya"))
+            + paired_groups(groups)
             + "</section>"
         )
         sanskrit_section = ""
-        root_section = root_pair
     else:
-        root_section = ""
+        root_section = (
+            '<section class="hp-panel"><h2 class="hp-section-title">English editions</h2>'
+            '<ul class="library-bhashya-pair-list"><li class="library-bhashya-pair">'
+            + ''.join(contents).replace('<li>', '').replace('</li>', '')
+            + '</li></ul></section>'
+        )
         commentary_links = [
             link(escape(title + " " + option["label"]), _url(work_id, option["id"]))
             for option in options
@@ -7437,10 +7603,16 @@ def _work_page(site: Path, work: dict) -> str:
         '<section class="hp-panel"><h2 class="hp-section-title">Existing editions</h2><ul class="hp-link-list">'
         + "".join(link(escape(item["label"]), item["href"]) for item in existing)
         + "</ul></section>"
-        if existing
+        if existing and not paired_work
         else ""
     )
-    work_body_class = " brahma-sutras-work-page" if work_id == "brahma-sutras" else ""
+    work_body_class = (
+        " brahma-sutras-work-page library-paired-work-page"
+        if work_id == "brahma-sutras"
+        else " bhagavad-gita-work-page library-paired-work-page"
+        if work_id == "bhagavad-gita"
+        else ""
+    )
     return f'''<!doctype html>
 <html lang="en" class="home-library-shell">
 <head>
@@ -7450,7 +7622,7 @@ def _work_page(site: Path, work: dict) -> str:
   <title>{title} | Viveka Dṛṣṭi</title>
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
-  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-brahma-pair-list-3">
+  <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-gita-pair-list-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-work-page{work_body_class}">
   <main class="site-main"><article class="hp-home">
@@ -7460,7 +7632,7 @@ def _work_page(site: Path, work: dict) -> str:
       <p class="library-script-name"><span lang="sa-Deva">{deva}</span><span lang="sa-Latn">{iast}</span></p>
     </header>
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
-      {root_section if work_id == "brahma-sutras" else '<section class="hp-panel"><h2 class="hp-section-title">English editions</h2><ul class="library-bhashya-pair-list"><li class="library-bhashya-pair">' + ''.join(contents).replace('<li>', '').replace('</li>', '') + '</li></ul></section>'}
+      {root_section}
       {commentary_section}
       {sanskrit_section}
       {existing_section}
@@ -7680,7 +7852,7 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                 )
             for edition in edition_definitions:
                 commentary_id = (edition.get("commentary") or {}).get("id", "")
-                if edition.get("kind") == "sanskrit-bhashya" and commentary_id == "yamuna":
+                if edition.get("kind") == "sanskrit-bhashya" and commentary_id in {"yamuna", "desika-raksha"}:
                     reader_route = (
                         site / "pages" / "library-work" / "bhagavad-gita"
                         / edition["id"] / "chapters" / "chapter-1"
@@ -7691,7 +7863,11 @@ def generate_library_work_template_pages(site: Path) -> tuple[int, int, int]:
                         f"{edition['id']}/chapters/chapter-1/"
                     )
                     (reader_route / "index.html").write_text(
-                        _gita_yamuna_reader_page(reader_url, edition),
+                        (
+                            _gita_yamuna_reader_page(reader_url, edition)
+                            if commentary_id == "yamuna"
+                            else _gita_raksha_reader_page(reader_url, edition)
+                        ),
                         encoding="utf-8",
                     )
                     continue

@@ -1461,15 +1461,15 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
   }
 }
 
-/* Brahma Sūtras work index: paired English/Sanskrit Bhāṣya entries with a vertical bar in place of bullets */
-html body.brahma-sutras-work-page .library-bhashya-pair-list {
+/* Brahma Sūtra and Gītā work indexes: paired English/Sanskrit Bhāṣya entries with a vertical bar in place of bullets */
+html body.library-paired-work-page .library-bhashya-pair-list {
   list-style: none !important;
   margin: 0 !important;
   padding: 0 0 0 4px !important;
   display: grid !important;
   gap: 0.72rem !important;
 }
-html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair {
+html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhashya-pair {
   list-style: none !important;
   margin: 0 !important;
   padding: 0.02rem 0 0.02rem 0.8rem !important;
@@ -1479,13 +1479,13 @@ html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashy
   display: block !important;
   background: none !important;
 }
-html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair::before,
-html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair::marker,
-html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair::after {
+html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhashya-pair::before,
+html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhashya-pair::marker,
+html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhashya-pair::after {
   content: none !important;
   display: none !important;
 }
-html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair > a {
+html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhashya-pair > a {
   display: block !important;
   width: auto !important;
   padding: 0 !important;
@@ -1493,7 +1493,7 @@ html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashy
   margin: 0 !important;
   line-height: 1.28 !important;
 }
-html body.brahma-sutras-work-page .library-bhashya-pair-list > li.library-bhashya-pair > a.library-bhashya-pair-sanskrit {
+html body.library-paired-work-page .library-bhashya-pair-list > li.library-bhashya-pair > a.library-bhashya-pair-sanskrit {
   margin-top: 0.06rem !important;
   font-size: 0.94em !important;
   text-decoration: none !important;

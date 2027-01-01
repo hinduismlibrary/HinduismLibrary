@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _BRAHMA_PURANA_TRANSLATED_CHAPTERS, _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_purana_chapter_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _smriti_chapter_records, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _BRAHMA_PURANA_TRANSLATED_CHAPTERS, _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_purana_chapter_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_local_bhashya_data, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _smriti_chapter_records, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -280,6 +280,17 @@ def verify_gita_reader_rendering() -> list[str]:
     root = SITE / "pages/library-work/bhagavad-gita"
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     gita = next(work for work in catalog.get("works", []) if work.get("id") == "bhagavad-gita")
+    work_page = (root / "index.html").read_text(encoding="utf-8")
+    if 'class="home-page library-catalog-home vd-chrome-page library-work-page bhagavad-gita-work-page library-paired-work-page"' not in work_page:
+        errors.append("Gītā work page is missing its paired-list body classes")
+    if re.findall(r'<h3 class="hp-subsection-title">(.*?)</h3>', work_page) != [
+        "Advaita", "Viśiṣṭādvaita", "Dvaita", "Śuddhādvaita", "Gauḍīya Vaiṣṇava", "Śaiva",
+    ]:
+        errors.append("Gītā work page sect groups are missing or out of order")
+    if work_page.count('class="library-bhashya-pair"') != 20:
+        errors.append("Gītā work page should pair the root text and 19 commentaries")
+    if any(text in work_page for text in ("English editions", "संस्कृतपाठाः", "Existing editions")):
+        errors.append("Gītā work page retains an old unpaired section")
     commentary_ids = [str(commentary["id"]) for commentary in gita.get("commentaries", [])]
     route_ids = [
         "english-translation",
@@ -358,6 +369,41 @@ def verify_gita_reader_rendering() -> list[str]:
                     reader_body = re.search(r"<body\b[^>]*>(.*?)</body>", reader_html, flags=re.DOTALL)
                     if reader_body and re.search(r"[A-Za-z]", re.sub(r"<[^>]+>", "", reader_body.group(1))):
                         errors.append("Gītārthasaṅgraha Sanskrit reader contains Latin-script body text")
+                continue
+            if commentary_id == "desika-raksha":
+                expected_raksha_labels = [f"श्लोकः {_deva_number(number)}" for number in range(1, 33)]
+                expected_reader = (
+                    "/advaita/pages/library-work/bhagavad-gita/"
+                    "sanskrit-with-desika-raksha-bhashya/chapters/chapter-1/"
+                )
+                expected_raksha_hrefs = [
+                    f"{expected_reader}#verse-{number}" for number in range(1, 33)
+                ]
+                if labels != expected_raksha_labels:
+                    errors.append("Gītārthasaṅgraha-rakṣā contents should link its 32 numbered stanzas")
+                if unit_href_pattern.findall(contents_html) != expected_raksha_hrefs:
+                    errors.append("Gītārthasaṅgraha-rakṣā contents links do not target the single reader page")
+                if any(re.search(r"[A-Za-z]", label) for label in labels):
+                    errors.append("Gītārthasaṅgraha-rakṣā contents contain Latin-script text")
+                reader_file = route_file(expected_reader)
+                if not reader_file.is_file():
+                    errors.append("Gītārthasaṅgraha-rakṣā single-page Sanskrit reader is missing")
+                else:
+                    reader_html = reader_file.read_text(encoding="utf-8")
+                    stanza_ids = re.findall(
+                        r'<div id="verse-(\d+)" class="library-gita-commentary-pair">',
+                        reader_html,
+                    )
+                    if stanza_ids != [str(number) for number in range(1, 33)]:
+                        errors.append("Gītārthasaṅgraha-rakṣā reader does not contain all 32 anchored stanza pairs in order")
+                    if reader_html.count("library-gita-root-verse") != 32 or reader_html.count("library-gita-bhashya") < 32:
+                        errors.append("Gītārthasaṅgraha-rakṣā reader must pair all 32 roots with commentary")
+                    reader_body = re.search(r"<body\b[^>]*>(.*?)</body>", reader_html, flags=re.DOTALL)
+                    if reader_body and re.search(
+                        r"[A-Za-z]",
+                        unescape(re.sub(r"<[^>]+>", "", reader_body.group(1))),
+                    ):
+                        errors.append("Gītārthasaṅgraha-rakṣā Sanskrit reader contains Latin-script body text")
                 continue
             if labels != expected_labels:
                 errors.append(f"Gītā {route_id} does not have the shared 18-chapter Sanskrit contents")
@@ -493,6 +539,14 @@ def verify_gita_reader_rendering() -> list[str]:
                     break
             if commentary_id in _GITA_WIKISOURCE_COMMENTARY_TITLES:
                 expected_commentaries = len(_gita_wikisource_commentary_groups(number, commentary_id))
+                rendered_commentaries = chapter_html.count("library-gita-bhashya")
+                if rendered_commentaries != expected_commentaries:
+                    errors.append(
+                        f"Gītā {edition_id} chapter {number} renders {rendered_commentaries} sourced bhāṣya blocks; expected {expected_commentaries}"
+                    )
+            elif commentary_id in {"desika", "hanumat"}:
+                chapter_map = (_gita_local_bhashya_data(commentary_id).get("chapters") or {}).get(str(number), {})
+                expected_commentaries = len(chapter_map)
                 rendered_commentaries = chapter_html.count("library-gita-bhashya")
                 if rendered_commentaries != expected_commentaries:
                     errors.append(
@@ -2867,6 +2921,8 @@ def main() -> None:
             sanskrit_title = (
                 "गीतार्थसंग्रहः — विषयसूची"
                 if work_id == "bhagavad-gita" and str(commentary.get("id")) == "yamuna"
+                else "गीतार्थसङ्ग्रहरक्षा — विषयसूची"
+                if work_id == "bhagavad-gita" and str(commentary.get("id")) == "desika-raksha"
                 else "भगवद्गीता — विषयसूची"
                 if work_id == "bhagavad-gita"
                 else work["sanskritTitleDeva"] + " — " + commentary["sanskritTitleDeva"]
@@ -2887,13 +2943,16 @@ def main() -> None:
                 )
                 is_sanskrit_route = route_id.startswith("sanskrit-")
                 separate_reader_route = is_sanskrit_route and work_id in _SANSKRIT_CONTENTS_READER_WORKS
-                is_yamuna_digest = work_id == "bhagavad-gita" and route_id == "sanskrit-with-yamuna-bhashya"
+                is_gita_digest = work_id == "bhagavad-gita" and route_id in {
+                    "sanskrit-with-yamuna-bhashya",
+                    "sanskrit-with-desika-raksha-bhashya",
+                }
                 expected_units = (
                     0 if separate_reader_route
-                    else 32 if is_yamuna_digest
+                    else 32 if is_gita_digest
                     else outline_unit_count(outline)
                 )
-                expected_links = 32 if is_yamuna_digest else outline_unit_count(outline)
+                expected_links = 32 if is_gita_digest else outline_unit_count(outline)
                 if not is_sanskrit_route and len(page.templates) != expected_units:
                     errors.append(f"{work_id}/{route_id}: expected {expected_units} unit templates, found {len(page.templates)}")
                 if is_sanskrit_route and len(page.templates) > expected_units:
@@ -2905,7 +2964,7 @@ def main() -> None:
                 if work_id == "bhagavad-gita" and is_sanskrit_route:
                     expected_gita_contents = (
                         [f"श्लोकः {_deva_number(number)}" for number in range(1, 33)]
-                        if is_yamuna_digest else [
+                        if is_gita_digest else [
                             f"अध्यायः {_deva_number(number)} — {_gita_sanskrit_chapter_title(number)}"
                             for number in range(1, 19)
                         ]
@@ -2914,7 +2973,7 @@ def main() -> None:
                     raw_labels = re.findall(r"<li>(.*?)</li>", route_html, flags=re.DOTALL)
                     labels = [unescape(re.sub(r"<[^>]+>", "", label)).strip() for label in raw_labels]
                     if labels != expected_gita_contents:
-                        description = "pinned Gītārthasaṅgraha stanza list" if is_yamuna_digest else "pinned Gītā chapter names"
+                        description = "pinned Gītārthasaṅgraha stanza list" if is_gita_digest else "pinned Gītā chapter names"
                         errors.append(f"{work_id}/{route_id}: Sanskrit contents do not match the {description}")
                 linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
                 if linked_targets != set(page.templates):

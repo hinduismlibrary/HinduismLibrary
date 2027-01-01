@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "routes": {
+    "bhagavad-gita/sanskrit-with-desika-bhashya": {
+      "source": "vishvAsa/mahAbhAratam sarva-prastutiH Markdown transcription",
+      "sourceEdition": "Tātparya-candrikā of Vedānta Deśika",
+      "license": "Public-domain Sanskrit text; repository transcription used with attribution",
+      "attribution": "Vedānta Deśika's Tātparya-candrikā transcribed in the vishvAsa/mahAbhAratam repository (GitHub).",
+      "sourceUrl": "https://github.com/vishvAsa/mahAbhAratam",
+      "sourceRevisionId": "vishvAsa/mahAbhAratam commit a9c297444dae0f25cbe528f18cce6e0f6ce82c9d",
+      "sourceQualityNote": "Commentary blocks collected from the repository's वेङ्कटनाथः and वेदान्तदेशिकः sections; unlisted verse units remain visible source gaps.",
+      "completenessNote": "Partial typed witness: available blocks are preserved and absent verses remain visible source gaps rather than filled by invention.",
+      "routeStatus": "partial-source",
+      "keyDepth": "1",
+      "chapterLabel": "अध्यायः",
+      "chapterNumbering": "Devanāgarī"
+    },
+    "bhagavad-gita/sanskrit-with-hanumat-bhashya": {
+      "source": "vishvAsa/mahAbhAratam sarva-prastutiH Markdown transcription",
+      "sourceEdition": "Paiśāca-bhāṣya of Hanumat",
+      "license": "Public-domain Sanskrit text; repository transcription used with attribution",
+      "attribution": "Hanumat's Paiśāca-bhāṣya transcribed in the vishvAsa/mahAbhAratam repository (GitHub).",
+      "sourceUrl": "https://github.com/vishvAsa/mahAbhAratam",
+      "sourceRevisionId": "vishvAsa/mahAbhAratam commit a9c297444dae0f25cbe528f18cce6e0f6ce82c9d",
+      "sourceQualityNote": "Typed witness contains 217 verse units in the repository's sarva-prastutiH edition; unlisted verse units remain visible source gaps.",
+      "completenessNote": "Partial typed witness: available blocks are preserved and absent verses remain visible source gaps rather than filled by invention.",
+      "routeStatus": "partial-source",
+      "keyDepth": "1",
+      "chapterLabel": "अध्यायः",
+      "chapterNumbering": "Devanāgarī"
+    },
+    "bhagavad-gita/sanskrit-with-desika-raksha-bhashya": {
+      "source": "vishvAsa/mahAbhAratam sarva-prastutiH Markdown transcription",
+      "sourceEdition": "Gītārthasaṅgraha-rakṣā of Vedānta Deśika",
+      "license": "Public-domain Sanskrit text; repository transcription used with attribution",
+      "attribution": "Vedānta Deśika's Gītārthasaṅgraha-rakṣā transcribed in the vishvAsa/mahAbhAratam repository (GitHub).",
+      "sourceUrl": "https://github.com/vishvAsa/mahAbhAratam/blob/a9c297444dae0f25cbe528f18cce6e0f6ce82c9d/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/yAmuna-gItArtha-sangrahaH/sarva-prastutiH.md",
+      "sourceRevisionId": "vishvAsa/mahAbhAratam commit a9c297444dae0f25cbe528f18cce6e0f6ce82c9d",
+      "sourceQualityNote": "Commentary on Yāmuna's 32 Gītārthasaṅgraha stanzas; all 32 stanzas have surviving commentary blocks.",
+      "routeStatus": "source-not-proofread",
+      "keyDepth": "1",
+      "chapterLabel": "श्लोकः",
+      "chapterNumbering": "Devanāgarī"
+    }
+  }
+}
