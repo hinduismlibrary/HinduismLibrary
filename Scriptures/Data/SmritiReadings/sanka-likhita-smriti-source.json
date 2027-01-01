@@ -1,0 +1,171 @@
+{
+  "workId": "sanka-likhita-smriti",
+  "title": "Śaṅkha-Likhita Smṛti",
+  "sanskritTitleDeva": "शङ्खलिखितस्मृति",
+  "sanskritTitleIast": "Śaṅkhalikhitasmṛti",
+  "route": "sanka-likhita-smriti/sanskrit-text",
+  "chapters": [
+    {
+      "number": 1,
+      "heading_deva": "शङ्खलिखितस्मृति",
+      "subtitle": "Śaṅkha-Likhita Smṛti",
+      "source": {
+        "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 3 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (sankha-likhita-ocr.txt). OCR witness, not a critical edition. The excerpt contains a single numbered sequence ending with its colophon.",
+        "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+        "localFile": "Scriptures/Data/SmritiSandarbha/sankha-likhita-ocr.txt",
+        "sha256": "347fbbee4402d7a2cbf26059c33aad6104b967c0a5f08232937b7eb76021d3a7",
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3), file sankha-likhita-ocr.txt. Obvious running page headers and page numbers (OCR lines 20, 49, and 83), scan/markup debris (lines 7–8 and 12), dandas/punctuation, printed verse numerals, and stray bars are omitted; dash markers around the title are removed, while all other OCR spellings, fused forms, accents, ZWNJs, embedded parentheses, and whitespace token boundaries are preserved without silent repair. The OCR excerpt has no legible chapter heading; it begins with the opening/title and closes with a corrupt colophon. Printed verse markers are corrupt or displaced in several places (including ५ for ७ at 1.7, ६ for ९ at 1.9, १६ for १९ at 1.19, २६ for २९ at 1.29, ३८ for ३० at 1.30, and २१ for ३१ at 1.31); verses are labeled sequentially 1.1–1.32 and single-line units 1.13, 1.20, and 1.27 are retained as they stand in the witness. English translations and per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked heavily in the glosses and uncertainties."
+      },
+      "verses": [
+        {
+          "number": "1.opening",
+          "deva": "अथ"
+        },
+        {
+          "number": "1.title",
+          "deva": "राङखयिंखतस्ष्रतिः"
+        },
+        {
+          "number": "1.invocation",
+          "deva": "श्रीगणेशाय नमः"
+        },
+        {
+          "number": "1.heading",
+          "deva": "अथ वश्वदेवमङ्घत्वेव भुञ्जानस्य काकयोनिवर्णनम्‌"
+        },
+        {
+          "number": "1.1",
+          "deva": "वासुदेवं नमस्कृ शद्धुस्य टिखितस्य च\nधर्मशाद्ं प्रवक्ष्यामि दध्नि चेव घृतं यथा"
+        },
+        {
+          "number": "1.2",
+          "deva": "वैश्वदेवेन ये हीना आतिथ्येन विवजिताः\nस्व ते वृषला ज्ञेय प्राप्तवेदा अपि द्विजाः"
+        },
+        {
+          "number": "1.3",
+          "deva": "अङ्कते बेश्वदेवे तु ये भुज्नम्ति द्विजातयः\nवृथा ते तेन पाकेन काकयोनि व्रजित वं"
+        },
+        {
+          "number": "1.4",
+          "deva": "अन्नं व्याहृतिभिह त्वा तथा मन्त्रैस्तु शाकटः\nअन्नं विभज्य भूतेभ्यस्ततोऽश्नीयाद नग्निमान्‌"
+        },
+        {
+          "number": "1.5",
+          "deva": "यो दद्याद्वरलिकरेशः सानाय्यं वा निषतेते\nदष्टो बाऽदष्पूर्ा वा स यज्ञः सवेकामिकः"
+        },
+        {
+          "number": "1.6",
+          "deva": "इष्टो बा यदि वा मूर द्रष्य पण्डित एव वा\nप्राप्तस्तु वेश्पदेवान्ते सोऽतिथिः स्वर्गसंक्रमः"
+        },
+        {
+          "number": "1.7",
+          "deva": "दातारः किं विचारेण गुणवाननिगुणी भवेत्‌\nसमं वषति पजेन्यः सस्यादपि तरणादपि"
+        },
+        {
+          "number": "1.8",
+          "deva": "यान्प्रासान्क्षुषितो भुडन्त ते प्रासाः क्रतुभिः समाः\nग्रासे तु हयमेधस्य फठं प्राप्नोति मानवः"
+        },
+        {
+          "number": "1.9",
+          "deva": "अद्धिश्वाऽउसनवाकपरेध फलः पुपेम॑नोरमै\nतृणेरञ्जलिभिश्चेव देवस्ृपयत्पुनः पितृन्‌"
+        },
+        {
+          "number": "1.10",
+          "deva": "पितृनभ्यचयेद्यप्तु तस्य नास्ति सुम॑यमः\nइदं तु परमं गुह्य ठ्याख्यातमनुपू्रशः"
+        },
+        {
+          "number": "1.11",
+          "deva": "स्वल्पग्रन्थप्रभूताथ शङ्खन लिखितेन च\nयथा हि सरण्मयं पात्र दुष्टं दोपशतेरपि"
+        },
+        {
+          "number": "1.12",
+          "deva": "पुनर्दाहिन श्च येत धर्मशासख्ररतश्रा दविजाः\nधर्मशार्प्रदीपोऽयं धायः पथानुदेशिकः"
+        },
+        {
+          "number": "1.13",
+          "deva": "निष्यन्दं सवशाश्ञाणां व्याधीनामिव भेषजम्‌"
+        },
+        {
+          "number": "1.14",
+          "deva": "परपाकनिवृत्तस्य परपाकरतस्य च\nअपचस्य तु भुक्त्वाऽन्नं द्विजश्चान्द्रायणं चरेत्‌"
+        },
+        {
+          "number": "1.15",
+          "deva": "परान्नन तु भुक्तेन मैथुनं योऽधिगच्छति\nयस्यान्नं तस्य ते पुत्रा अन्नाच्छकरं प्रवतेते"
+        },
+        {
+          "number": "1.16",
+          "deva": "अन्नात्तजो मनः प्राणाश्चक्षुः श्रोत्रं यशो बलम्‌\nधृति श्रुति तथा शुक्रं परान्नं बजयेद्‌ बुधः"
+        },
+        {
+          "number": "1.17",
+          "deva": "परान्नं परवस्ं च परयानं परखियः\nपरवेश्मनि वासश्च शक्रस्यापि श्रियं हरेत्‌"
+        },
+        {
+          "number": "1.18",
+          "deva": "आदिताभिस्तु यो विप्रो मस्स्यमांसानि मोजयेत्‌\nकाटरूपी कृष्णस्पां जायते ब्रह्मराक्षसः"
+        },
+        {
+          "number": "1.19",
+          "deva": "आदिताभ्रिसतु यो विप्रः शूद्रान्नानि च भुञ्खते\nपथ्च तस्य प्रणश्यत आत्मा ब्रह्म त्रयोऽप्रयः"
+        },
+        {
+          "number": "1.20",
+          "deva": "एतदथं विशेषेण ब्राह्मणान्पालयेन्नृपः"
+        },
+        {
+          "number": "1.21",
+          "deva": "प्रत्यूषं च प्रदोषे च यदृधोौये(यी)त ब्राह्मणः\nतेन राघ्र च राज्यं च वधते ब्रह्मतेजसा"
+        },
+        {
+          "number": "1.22",
+          "deva": "अग्र वृक्षस्य राजानो मूख ब्रक्षस्य ब्राह्मणाः\nतस्मान्मूलं न हिसीयान्मूखादग्रं प्रोहति"
+        },
+        {
+          "number": "1.23",
+          "deva": "फट बु्चस्य राजानः पुष्पं वृक्षस्य ब्राह्मणाः\nतस्मात्पुष्पं न दिसीयात्पुष्पात्संजायते फलम्‌"
+        },
+        {
+          "number": "1.24",
+          "deva": "गावो भूमिः कलत्रं च ब्रह्मघ्वह्रण तथा\nयस्तु न त्रायते राजा तमाहुब्रह्मघातकम्‌"
+        },
+        {
+          "number": "1.25",
+          "deva": "दुबेलानामनाथा्नां बालरृद्धतपखिनाम्‌\nअन्यायः परिभूतानां सवेषां पार्थिवो गतिः"
+        },
+        {
+          "number": "1.26",
+          "deva": "राजा पिता च माता राजा च परमो गुरुः\nराजा च सवभूतानां परित्राता गुरुमतः"
+        },
+        {
+          "number": "1.27",
+          "deva": "दावाप्निद्बद्ग्धानां राजा पृणेमिवाम्भसा"
+        },
+        {
+          "number": "1.28",
+          "deva": "पक्षिणां बटमाकाशं मःस्यानामुद्कं वर्प\nदुबेटस्य बर राजा बारस्य रुदितं बलम्‌"
+        },
+        {
+          "number": "1.29",
+          "deva": "बट मूखंस्य मौनत्वं तस्करस्यानृतं बलम्‌\nएते राजबराः सवं यज्ञेन परिरक्षिताः"
+        },
+        {
+          "number": "1.30",
+          "deva": "दृह य्निस्तेजसा च सूया दहति रश्मिना\nराजा दहति दण्डेन विप्रो दहति मन्युना"
+        },
+        {
+          "number": "1.31",
+          "deva": "मन्युप्रहरणा विप्राश्क्रप्रहरणो हरिः\nचक्रात्तीकष्णतरो मन्युस्तस्माद्धिप्रान्न कोपयेत्‌"
+        },
+        {
+          "number": "1.32",
+          "deva": "अग्निदं प्ररोहेत सूयेदग्धं तथेव च\nदण्ड्य्तु संप्रोहेत ब्रह्मशापहतो हतः"
+        },
+        {
+          "number": "1.colophon",
+          "deva": "इति शद्धछिखितस्मृतिधमेशाखं समाप्तम्‌"
+        }
+      ]
+    }
+  ]
+}
