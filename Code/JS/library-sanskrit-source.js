@@ -848,7 +848,11 @@
     const isNimbarkaBrahmaSutraEdition = document.body?.dataset?.edition === "sanskrit-with-nimbarka-bhashya";
     const isTaggedBrahmaSutraEdition = [
       "sanskrit-with-vachaspati-misra-bhashya",
-      "sanskrit-with-govindananda-bhashya"
+      "sanskrit-with-govindananda-bhashya",
+      "sanskrit-with-bhaskara-bhashya",
+      "sanskrit-with-madhva-bhashya",
+      "sanskrit-with-srikantha-bhashya",
+      "sanskrit-with-sripati-bhashya"
     ].includes(document.body?.dataset?.edition || "");
     const range = isBrahmaSutraEdition
       ? new URLSearchParams(window.location.search).get("sutra-range") || ""
@@ -1271,7 +1275,9 @@
       const isNimbarkaBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
         && document.body?.dataset?.edition === "sanskrit-with-nimbarka-bhashya";
       const isTaggedBrahmaSutra = document.body?.dataset?.workId === "brahma-sutras"
-        && ["sanskrit-with-vachaspati-misra-bhashya", "sanskrit-with-govindananda-bhashya"]
+        && ["sanskrit-with-vachaspati-misra-bhashya", "sanskrit-with-govindananda-bhashya",
+          "sanskrit-with-bhaskara-bhashya", "sanskrit-with-madhva-bhashya",
+          "sanskrit-with-srikantha-bhashya", "sanskrit-with-sripati-bhashya"]
           .includes(document.body?.dataset?.edition || "");
       const section = shankaraChapter
         ? extractGitaShankaraChapter(completeText, shankaraChapter)

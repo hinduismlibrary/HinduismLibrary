@@ -13,6 +13,17 @@ ROOT = Path(__file__).resolve().parents[2]
 CATALOG = ROOT / "Scriptures/Data/library-work-template-catalog.json"
 BRAHMA_SUTRA_ADHIKARANA_RANGES = ROOT / "Scriptures/Data/brahma-sutra-adhikarana-ranges.json"
 BASE = "/advaita/pages/library-work"
+_BRAHMA_SUTRA_PADA_EDITIONS = {
+    "sanskrit-with-vachaspati-misra-bhashya",
+    "sanskrit-with-govindananda-bhashya",
+    "sanskrit-with-nimbarka-bhashya",
+    "sanskrit-with-bhaskara-bhashya",
+    "sanskrit-with-madhva-bhashya",
+    "sanskrit-with-srikantha-bhashya",
+    "sanskrit-with-sripati-bhashya",
+}
+_BRAHMA_SUTRA_PADA_READER_EDITIONS = _BRAHMA_SUTRA_PADA_EDITIONS | {"sanskrit-text"}
+_BRAHMA_SUTRA_PADA_ROOT_EDITIONS = _BRAHMA_SUTRA_PADA_EDITIONS | {"sanskrit-with-ramanuja-bhashya"}
 HOME_LABEL_OVERRIDES = {
     "Mūlamadhyamakakārikā with Candrakīrti’s Commentary": "mulamadhyamakakarika",
 }
@@ -5003,19 +5014,7 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
             return {**pages["2"], "sourceSectionKey": str(chapter)}
     if (
         work["id"] == "brahma-sutras"
-        and edition["id"] == "sanskrit-with-nimbarka-bhashya"
-    ):
-        chapter, pada = _chapter_numbers(label)
-        if chapter is None:
-            chapter = _first_outline_number(unit_id)
-        if chapter is not None and pada is not None:
-            return pages.get(f"{chapter}.{pada}")
-    if (
-        work["id"] == "brahma-sutras"
-        and edition["id"] in {
-            "sanskrit-with-vachaspati-misra-bhashya",
-            "sanskrit-with-govindananda-bhashya",
-        }
+        and edition["id"] in _BRAHMA_SUTRA_PADA_EDITIONS
     ):
         chapter, pada = _chapter_numbers(label)
         if chapter is None:
@@ -6376,7 +6375,7 @@ _SANSKRIT_CONTENTS_READER_WORKS = {
 }
 
 
-def _brahma_sutra_root_pairs(chapter: int) -> str:
+def _brahma_sutra_root_pairs(chapter: int, pada: int | None = None) -> str:
     """Render the canonical Brahma Sūtras as muted roots for an unpaired bhāṣya route."""
     route = _wikisource_manifest().get("routes", {}).get("brahma-sutras/sanskrit-text", {})
     record = (route.get("pages") or {}).get(str(chapter), {})
@@ -6395,6 +6394,8 @@ def _brahma_sutra_root_pairs(chapter: int) -> str:
             if int(chapter_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))) != chapter:
                 continue
             pada_number = int(pada_text.translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+            if pada is not None and pada_number != pada:
+                continue
             sutra_number = re.match(r"[०-९0-9]+", sutra_text).group(0).translate(
                 str.maketrans("०१२३४५६७८९", "0123456789")
             )
@@ -6424,6 +6425,8 @@ def _brahma_sutra_root_pairs(chapter: int) -> str:
         if int(chapter_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))) != chapter:
             continue
         pada_number = int(pada_text.translate(str.maketrans("०१२३४५६७८९", "0123456789")))
+        if pada is not None and pada_number != pada:
+            continue
         sutra_number = sutra_text.translate(str.maketrans("०१२३४५६७८९", "0123456789"))
         if str(pada_number) != current_pada:
             roots.append(
@@ -6713,12 +6716,7 @@ def _text_page(
                 ).get("pages", {})
                 if edition["kind"] == "sanskrit":
                     record = brahma_pages.get(source_section_key)
-                elif edition["id"] in {
-                    "sanskrit-with-vachaspati-misra-bhashya",
-                    "sanskrit-with-govindananda-bhashya",
-                    "sanskrit-with-ramanuja-bhashya",
-                    "sanskrit-with-nimbarka-bhashya",
-                }:
+                elif edition["id"] in _BRAHMA_SUTRA_PADA_ROOT_EDITIONS:
                     # Bhāmatī and Ratnaprabhā source files are isolated by
                     # explicit Pāda boundaries. Śrībhāṣya uses two volumes,
                     # with Adhyāya locators inside volume 2. Resolve through
@@ -6742,12 +6740,7 @@ def _text_page(
             active_section_key = source_section_key if has_batched_source else ""
             brahma_sutra_root_source_file = ""
             brahma_sutra_root_source_files: dict[str, str] = {}
-            if work["id"] == "brahma-sutras" and edition["id"] in {
-                "sanskrit-with-vachaspati-misra-bhashya",
-                "sanskrit-with-govindananda-bhashya",
-                "sanskrit-with-ramanuja-bhashya",
-                "sanskrit-with-nimbarka-bhashya",
-            }:
+            if work["id"] == "brahma-sutras" and edition["id"] in _BRAHMA_SUTRA_PADA_ROOT_EDITIONS:
                 root_route = _wikisource_manifest().get("routes", {}).get(
                     "brahma-sutras/sanskrit-text", {}
                 )
@@ -6839,7 +6832,11 @@ def _text_page(
                 content_html = "".join(source_hosts)
             elif work["id"] == "brahma-sutras" and edition["kind"] == "sanskrit-bhashya":
                 chapter_number = _first_outline_number(source_label or label)
-                root_pairs = _brahma_sutra_root_pairs(chapter_number) if chapter_number is not None else ""
+                pada_match = re.fullmatch(r"pada-(\d+)", unit_id)
+                root_pairs = _brahma_sutra_root_pairs(
+                    chapter_number,
+                    int(pada_match.group(1)) if pada_match else None,
+                ) if chapter_number is not None else ""
                 content_html = f'<div class="library-sanskrit-content">{root_pairs}</div>'
             elif work["id"] == "garuda-purana" and source_route.get("sourceUrl"):
                 # The English Dutt chapter numbering is not a continuous
@@ -6906,11 +6903,7 @@ def _text_page(
 
         if reader_division and work["id"] == "brahma-sutras" and not parent_ids:
             chapter_label = display_label(source_label)
-            if edition["kind"] == "sanskrit" or edition["id"] in {
-                "sanskrit-with-vachaspati-misra-bhashya",
-                "sanskrit-with-govindananda-bhashya",
-                "sanskrit-with-nimbarka-bhashya",
-            }:
+            if edition["id"] in _BRAHMA_SUTRA_PADA_READER_EDITIONS:
                 padas = division.get("children") or division.get("units") or []
                 for pada_number, pada in enumerate(padas, 1):
                     unit_templates.append((
@@ -7057,15 +7050,9 @@ def _text_page(
                             if locator_match and re.fullmatch(r"[1-4]\.[1-4]\.\d+", end) and adhikarana_number:
                                 pada_number = int(locator_match.group(2))
                                 destination_query = f"?sutra-range={start}-{end}&adhikarana={adhikarana_number}"
-                                pada_reader_editions = {
-                                    "sanskrit-text",
-                                    "sanskrit-with-vachaspati-misra-bhashya",
-                                    "sanskrit-with-govindananda-bhashya",
-                                    "sanskrit-with-nimbarka-bhashya",
-                                }
                                 destination_fragment = (
                                     f"pada-{pada_number}"
-                                    if edition["id"] in pada_reader_editions
+                                    if edition["id"] in _BRAHMA_SUTRA_PADA_READER_EDITIONS
                                     else "chapter-text"
                                 )
                             else:
@@ -7123,6 +7110,27 @@ def _text_page(
                 'Non-commercial reuse with credit and a source link; the underlying works are public domain.'
                 '</p></details>'
             )
+        elif work["id"] == "brahma-sutras" and edition["id"] in {
+            "sanskrit-with-bhaskara-bhashya",
+            "sanskrit-with-madhva-bhashya",
+            "sanskrit-with-srikantha-bhashya",
+            "sanskrit-with-sripati-bhashya",
+        }:
+            source_route = _wikisource_manifest().get("routes", {}).get(
+                "brahma-sutras/" + edition["id"], {}
+            )
+            source_url = str(source_route.get("sourceUrl") or "")
+            attribution = str(source_route.get("attribution") or "")
+            license_name = str(source_route.get("license") or "")
+            if source_url and attribution:
+                nimbarka_source_credit_html = (
+                    '<details class="library-source-credit-details"><summary>स्रोतः</summary>'
+                    '<p class="library-source-attribution library-source-license" lang="en">'
+                    + escape(attribution) + ' '
+                    + escape(source_url)
+                    + ((" " + escape(license_name)) if license_name else "")
+                    + '</p></details>'
+                )
         return f'''<!doctype html>
 <html lang="sa-Deva" class="home-library-shell">
 <head>

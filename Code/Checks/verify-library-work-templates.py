@@ -586,6 +586,10 @@ def verify_brahma_sutra_rendering() -> list[str]:
         "sanskrit-with-vachaspati-misra-bhashya",
         "sanskrit-with-govindananda-bhashya",
         "sanskrit-with-nimbarka-bhashya",
+        "sanskrit-with-bhaskara-bhashya",
+        "sanskrit-with-madhva-bhashya",
+        "sanskrit-with-srikantha-bhashya",
+        "sanskrit-with-sripati-bhashya",
     }
     source_route = _wikisource_manifest().get("routes", {}).get("brahma-sutras/sanskrit-text", {})
     for chapter, expected_count in expected_root_counts.items():
@@ -777,13 +781,21 @@ def verify_brahma_sutra_rendering() -> list[str]:
                 "sanskrit-with-vachaspati-misra-bhashya",
                 "sanskrit-with-govindananda-bhashya",
                 "sanskrit-with-ramanuja-bhashya",
+                "sanskrit-with-bhaskara-bhashya",
+                "sanskrit-with-madhva-bhashya",
+                "sanskrit-with-srikantha-bhashya",
+                "sanskrit-with-sripati-bhashya",
             }:
                 root_pages = (_wikisource_manifest().get("routes", {}).get(
                     "brahma-sutras/sanskrit-text", {}
                 ).get("pages") or {})
+                route_pages = (_wikisource_manifest().get("routes", {}).get(
+                    f"brahma-sutras/{edition_id}", {}
+                ).get("pages") or {})
                 expected_root_files = [
                     str((root_pages.get(f"{chapter}.{pada}") or {}).get("file", ""))
                     for pada in range(1, 5)
+                    if f"{chapter}.{pada}" in route_pages
                 ]
                 if edition_id == "sanskrit-with-ramanuja-bhashya":
                     emitted_maps = re.findall(
@@ -791,16 +803,16 @@ def verify_brahma_sutra_rendering() -> list[str]:
                     )
                     emitted_map = json.loads(unescape(emitted_maps[0])) if len(emitted_maps) == 1 else {}
                     expected_map = {
-                        f"{chapter}.{pada}": expected_root_files[pada - 1]
+                        f"{chapter}.{pada}": str((root_pages.get(f"{chapter}.{pada}") or {}).get("file", ""))
                         for pada in range(1, 5)
-                        if expected_root_files[pada - 1]
+                        if (root_pages.get(f"{chapter}.{pada}") or {}).get("file")
                     }
                     valid_root_mapping = emitted_map == expected_map and len(expected_map) == 4
                 else:
                     emitted_root_files = re.findall(
                         r'data-brahma-sutra-root-source-file="([^"]+)"', page_html
                     )
-                    valid_root_mapping = emitted_root_files == expected_root_files and all(expected_root_files)
+                    valid_root_mapping = emitted_root_files == expected_root_files and all(expected_root_files) if expected_root_files else True
                 if not valid_root_mapping:
                     errors.append(
                         f"Brahma Sūtra {edition_id} chapter {chapter} does not pair every sourced Bhāṣya Pāda with its canonical root text"
