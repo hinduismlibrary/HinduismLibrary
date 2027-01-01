@@ -1,0 +1,749 @@
+{
+  "workId": "atri",
+  "title": "Atri Smṛti",
+  "sanskritTitleDeva": "अत्रिस्मृति",
+  "sanskritTitleIast": "Atrismṛti",
+  "route": "atri/sanskrit-text",
+  "chapters": [
+    {
+      "number": 1,
+      "heading_deva": "अत्रिस्मविः",
+      "subtitle": "Atri Smṛti (OCR title form)",
+      "source": {
+        "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+        "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+        "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+        "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+      },
+      "verses": [
+        {
+          "number": "1.opening",
+          "deva": "अथ"
+        },
+        {
+          "number": "1.title",
+          "deva": "अत्रिस्मविः"
+        },
+        {
+          "number": "1.invocation",
+          "deva": "श्रीगणशाय नमः"
+        },
+        {
+          "number": "1.1",
+          "deva": "अज्ञानतिमिरान्धस्य व्रतेनानेन केशव\nप्रसीद सुमुखो नाथ ज्ञानदृष्टिप्रदो भव"
+        },
+        {
+          "number": "1.2",
+          "deva": "हुताम्रिहोत्रमासीन मत्रि श्रुतवतां वरम्‌\nउपगम्य च प्रच्छन्ति ज्ुपयः शंसितव्रताः"
+        },
+        {
+          "number": "1.3",
+          "deva": "भगवन केन दानेन जपेन नियमेन च\nशध्यन्ते पातकयंक्ता स्तं त्रवीपि महामुने"
+        },
+        {
+          "number": "1.4",
+          "deva": "अपिख्यापितदोषाणां पापानां महतां तथा\nसवषां चोपपातानां शुद्धि वक्ष्यामि तत्वतः"
+        },
+        {
+          "number": "1.5",
+          "deva": "प्राणायामः पवित्रेश्च दानं्होमेजपे स्तथा\nदद्धिकामाः प्रसुच्यन्ते पापेभ्यश्च दविजषभाः पावकेभ्यो न संशय"
+        },
+        {
+          "number": "1.6",
+          "deva": "प्राणायामान्‌ पविच्रांश्च व्याहृतीः प्रणवन्तथा\nपवित्रपाणिरासीनऽउ्भ्यस्य ब्रह्म नैत्यकम्‌"
+        },
+        {
+          "number": "1.7",
+          "deva": "आवत्तयेत्सदायुक्तः विप्रः प्राणायामान्‌ पुनः पुनः\nआकंशाग्रादानखान्तात्तपस्तप्यत उत्तमम्‌"
+        },
+        {
+          "number": "1.unnumbered1",
+          "deva": "त्वकूचममांसस्धिरमेदोमनज्नास्थिभिः कृताः\nतथेग्द्रियकरता दोषाः दह्यन्ते प्राणनिग्रहात्‌"
+        },
+        {
+          "number": "1.8",
+          "deva": "निरोधाल्नायते वायुर्वायोरमिर्हिं जायते\nतपेनापो हि जायन्ते ततोऽन्तः रुध्यते त्रिभिः"
+        },
+        {
+          "number": "1.9",
+          "deva": "तथा चमं तथानङ्गा दोषा अभ्यरसतिं धमतः\nतथेन्द्रियकृता दोषा द्यन्ते प्राणनिग्रहान्‌"
+        },
+        {
+          "number": "1.10",
+          "deva": "प्राणायामेदंहेत दोषाद्धारणाभिश्च किल्विषम्‌\nप्रत्याहारेण विषयान्ध्यानेनानेश्वरान्‌ गुणान्‌"
+        },
+        {
+          "number": "1.11",
+          "deva": "न च तीव्रेण तपसा न स्वाध्यायेनचेल्यया\nमति गति गन्तुं सुराः द्विजाः शक्ता योगात्संप्राप्नुवन्त्याम"
+        },
+        {
+          "number": "1.12",
+          "deva": "योगात्सम्प्राप्यते ज्ञानं योगाद्धमस्य रक्षणम्‌\nयोगः परं तपो नित्यं तस्माद्युक्तः सदा भवेत्त्‌"
+        },
+        {
+          "number": "1.13",
+          "deva": "प्रणवाद्ा स्तथा वेदाः प्रणवे पयवस्थिताः\nवाङ्मयः प्रणवं सवं तस्मासमणवमभ्यसेत्‌"
+        },
+        {
+          "number": "1.14",
+          "deva": "प्रणवे विनियुक्तस्य व्याहृतीषु च सप्रसु\nत्रिपदायां च गायत्यां न भयं विद्यते कचित्‌"
+        },
+        {
+          "number": "1.15",
+          "deva": "एकाक्षरं परं ब्रह्य प्राणायामः परं तपः\nब्रह्माणी चेव गायत्री पावनं परमं त्रयम स्पृतम्‌"
+        },
+        {
+          "number": "1.16",
+          "deva": "समाहतीकां सव्याहृतिका सप्रणवां गायत्रीं शिरसा सह\nत्रिः पटठदायतः प्राणः प्राणायामः स उश्यते"
+        },
+        {
+          "number": "1.colophon",
+          "deva": "इत्यात्रेयस्मृत्यां प्रथयोऽध्यायः"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "heading_deva": "अथ दहितीयोऽध्यायः",
+      "subtitle": "Chapter 2 (OCR heading)",
+      "source": {
+        "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+        "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+        "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+        "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+      },
+      "verses": [
+        {
+          "number": "2.heading",
+          "deva": "अथ दहितीयोऽध्यायः"
+        },
+        {
+          "number": "2.1",
+          "deva": "प्राणायामां क्तु स्तथा यः कु्याद्यथाविधिरतन्द्रितः\nअहोरात्रिक्ृतात्पापात्तत्क्षणादेव शुध्यति"
+        },
+        {
+          "number": "2.2",
+          "deva": "कम्मणा मनसा वाचा यदेनः कुरुते निशि\nअतिष्ठत्‌ पूवसन्ध्यायां प्राणायामंस्तु शुध्यति"
+        },
+        {
+          "number": "2.3",
+          "deva": "प्राणायामेयं खं आत्मानं संयम्यास्ते पुनः पुनः\nदशद्वादशभिर्वापि चतुरविंशात्परं तपः"
+        },
+        {
+          "number": "2.4",
+          "deva": "कौत्सं जप्त्वाप इत्येतद्रासिष्ठ च तृचं प्रति\nकुष्माण्ड पावमानं च सुरापोऽपि विशुद्धति"
+        },
+        {
+          "number": "2.5",
+          "deva": "सकृजप्त्वास्य पानीयं वामीयं शिवसङ्कल्पमेव च\nसुवर्णमपषह्टलयापि क्षणाद्धवति निर्मल"
+        },
+        {
+          "number": "2.6",
+          "deva": "हविष्मांस्तु यमभ्यस्य न तमह भ इतीव च\nसुक्तं॑त॒ पौरुषं जप्त्वा मुच्यते गुरुतल्पगः"
+        },
+        {
+          "number": "2.7",
+          "deva": "सन्याहृतीकाः सप्रणवाः प्राणायामस्तु षोडश\nअपि श्रणहनं मासात्‌ पुनन्यहरहः कताः"
+        },
+        {
+          "number": "2.8",
+          "deva": "अपि वाप्सु निमलन्वा त्रिः पटठेदघमर्षणम्‌\nयथाश्चमेधः क्रतुराट्‌ तादृशं मनुर्रवीत्‌"
+        },
+        {
+          "number": "2.9",
+          "deva": "आरम्भयज्ञः श्चत्रस्य हबियंज्ञो विशामपि\nपरिचययज्ञः शूद्रस्तु जपयज्ञो द्विजोत्तमः"
+        },
+        {
+          "number": "2.10",
+          "deva": "आरम्भयज्ञाज्पयज्ञो विशिष्टो दशभिर्गुणः\nउपाह स्याच्छतगुणः सहस्रो मानसः स्मृतः"
+        },
+        {
+          "number": "2.11",
+          "deva": "उपुक्तुचरजिह्ानांदशनच्छद ईरितः\nअधरोष्ठविभागो बा विश्वासोपांश्चुखक्षणः\nनिविकारेण वक्रण मनसा मानसः स्मृतः"
+        },
+        {
+          "number": "2.12",
+          "deva": "सहस्रपरमां देवीं शतमध्यां दशावराम्‌\nगायत्रीं यः पटेद्विप्रो न स पापेन प्यते"
+        },
+        {
+          "number": "2.13",
+          "deva": "क्षत्रियो बाहुवोयण तरेदापदमात्मनः\nवित्तन वेश्यशृद्रौ तु जपहोमेरद्विजोत्तमः"
+        },
+        {
+          "number": "2.14",
+          "deva": "यथाशा रथदीनास्तु रथो वाश्वर्यथा विना\nएवं तपोऽप्यविद्यत्य विद्या वाप्यतपस्विनः"
+        },
+        {
+          "number": "2.15",
+          "deva": "यथान्नं मधुसंयुक्तं मधु वान्येन संयुतम\nएवं तपश्च विद्या च संयुक्तं भेषजं महत्‌"
+        },
+        {
+          "number": "2.16",
+          "deva": "विद्यातपोभ्यां संयुक्तं ब्राह्मणं जपतरपरम्‌\nकुत्सितेरपि वत्तन्तमेनो न प्रतिपद्यते"
+        },
+        {
+          "number": "2.colophon",
+          "deva": "इति आतच्रयस्मृतो द्वितीयोऽध्यायः"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "heading_deva": "तृतीयोऽध्यायः",
+      "subtitle": "Chapter 3 (from running header; body heading not captured)",
+      "source": {
+        "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+        "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+        "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+        "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+      },
+      "verses": [
+        {
+          "number": "3.1",
+          "deva": "यस्य अथा कायंशतं साग्रं कृतं वेदश्च साध्यते\nसर्ब तत्तस्य हिनस्ति वेदाम्निदेहत्यग्निरिवेन्धनम्‌"
+        },
+        {
+          "number": "3.2",
+          "deva": "यथा जातबखो वाग्निदहव्यारद्रानपि दुमान्‌\nतथा दहन्ति वेदज्ञाः कमंजन्दोषमात्मनः"
+        },
+        {
+          "number": "3.3",
+          "deva": "यथा मदादे लोष्टं सिप्र अप्सु सवं विनश्यति\nण्वमात्मक्रतं पापं त्रयी दहति देहिनः"
+        },
+        {
+          "number": "3.4",
+          "deva": "न वेद्बटमाभित्य पापकमरति रतो भवेत्‌\nअज्ञानाच्च प्रमदा दह्यते कमे नेतरत्‌"
+        },
+        {
+          "number": "3.5",
+          "deva": "तपस्तपति योऽरण्ये मुनिमूटफलराशनः\nभ्रु चमेकाच्च योऽधीते तज्च तच्छ तानि च तत्फलम्‌"
+        },
+        {
+          "number": "3.6",
+          "deva": "वेदाभ्यासो जन्वह यथाशक्त्या महायन्ञक्रियाक्षमाः\nनाशयन्त्याशु पापानि महापातकजान्यपि"
+        },
+        {
+          "number": "3.7",
+          "deva": "इतिहासपुराणाभ्यां वेदं समुपव दयत्‌\nविभेत्यल्पश्रुताद्रेदान्मामयं प्रतरिष्यति"
+        },
+        {
+          "number": "3.unnumbered1",
+          "deva": "अतिष्ठन गाः पदस्तोमाः सामनि व्याहतिस्तथा"
+        },
+        {
+          "number": "3.8",
+          "deva": "याजनाभ्यापनादानात्तथेवाहुः प्रतिग्रहात्‌\nविप्रेषु न भवेदोषो ज्वलनाकंसमा द्विजाः दिते"
+        },
+        {
+          "number": "3.9",
+          "deva": "शङ्कास्थाने सयुत्पन्ने भक्ष्यभोज्यप्रतिग्रह्‌\nआहारज्युद्धि वक्स्यामि तन्मे निगदतः श्णु"
+        },
+        {
+          "number": "3.10",
+          "deva": "सववेदपवित्राणि वक््याम्यह मतः परम\nयेषांजपेश्वहोमश्च ्युभ्यन्तिमिखिनाजनाः तिखकल्पश्चसंनता"
+        },
+        {
+          "number": "3.11",
+          "deva": "अघमपणः वेदवतं देवव्रतं शुद्धवत्यः शरत्समाः\nकुष्माण्डः पावमानश्च दुर्गां साविचधिरव च"
+        },
+        {
+          "number": "3.12",
+          "deva": "शतरुद्रं ऽथवशिरशं धमशिरं त्रिसुपणं महाव्रतम्‌\nअनिषदङ्गादयस्तोभासामानि व्याहृति स्तथा"
+        },
+        {
+          "number": "3.13",
+          "deva": "गारुडानि च सामानि गायत्रीं रेवक्तं तथा\nपुरुषत्रतच्च भावच्वच तथ वेदकुतानि च"
+        },
+        {
+          "number": "3.14",
+          "deva": "अच्छिङ्गा वाहेस्पस्यं च वाक्सृक्तन्वाख्तं वं क्था\nगोसूक्तभ्वाश्सुक्तच्व ईन्द्रशुद्धश्च सामनि"
+        },
+        {
+          "number": "3.15",
+          "deva": "त्रीण्याञ्यदोहानि रथन्तरच्व-अग्नत्र तं वामदेव्यं वृहञ्च\nएतानिजप्यानिपुनातिपापाल्नातिस्मरत्वंलटमतेयदिच्छेत"
+        },
+        {
+          "number": "3.16",
+          "deva": "अग्नेरपत्यं प्रथमं हिरण्यं भू्वेष्णवी 'सू्यसुताश्च गावः\nलोकाम्नयस्ते न भवर्तिदत्ताःयःकाञ्चनङ्गाच्वमटी च्वदश्यातो"
+        },
+        {
+          "number": "3.17",
+          "deva": "सवषामेव दानानामेकजन्मानुगं फलम्‌\nदाटकसितिधनूनां सप्तजन्मानुगं फटम"
+        },
+        {
+          "number": "3.18",
+          "deva": "सवकामफटा वृध्ा नवः पायसकदंमाः\nकाञ्चना यत्न प्रासादा स्तत्र गच्छन्ति गोप्रदाः"
+        },
+        {
+          "number": "3.19",
+          "deva": "वेशाख्यां पौणमास्यान्तु ब्राह्मणान्‌ सप्र पच्च वा\nतिलक्षौद्रेण संयुक्तां स्तपयित्वा यथाविधि"
+        },
+        {
+          "number": "3.20",
+          "deva": "प्रीयतां धमराजेति तद्रेश्मनिसवद्ध ते यद्वा मनसि वत्तते\nयावज्जीवकृतं पापं तत्क्षणादेव नश्यति"
+        },
+        {
+          "number": "3.21",
+          "deva": "सुबण गानि नाभं यो दद्यात्‌ सुमुखं कत मङ्गलम्‌ मागकम\nतिखेदंयत्तस्य पुष्पफटं पुण्यं च यन्‌ श्यणु"
+        },
+        {
+          "number": "3.unnumbered2",
+          "deva": "तिर्दृयात्त॒ यो भूमि तस्य पुण्य फलं णु"
+        },
+        {
+          "number": "3.22",
+          "deva": "सा सुकर्गधरा धेनुः सशैटवनकानना\nया तु सागरपयन्ता भवेदत्ता न संशयः"
+        },
+        {
+          "number": "3.23",
+          "deva": "तिखान्‌ कृष्णाजिने छृत्वा सुवर्णमघुसर्पिषा\nददाति यस्तु विप्राय सवं तरति दुष्कृतम्‌"
+        },
+        {
+          "number": "3.colophon",
+          "deva": "इति-आ्रेयस्मृतौ रतीयोऽध्यायः"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "heading_deva": "चतुर्थाऽध्यायः",
+      "subtitle": "Chapter 4 (from running header; body heading not captured)",
+      "source": {
+        "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+        "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+        "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+        "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+      },
+      "verses": [
+        {
+          "number": "4.heading",
+          "deva": "अथ रहस्य प्रायश्चित्तानि व्याख्यास्यामः"
+        },
+        {
+          "number": "4.prose1",
+          "deva": "सामान्यसीगमनरहस्ये रहस्य प्रक्राशे प्रकाशं पावनं अनुतिष्ठेत\nवा--समान्यमगम्यागमनन्दुरन्नभोजनान्तौ रहस्यौ रहस्यं प्रकाशं\nकवावनमनुतिष्ठेत अथवाप्पुनिमज्यन्‌ समन्दोऽयं निराघरत्य\nत्रिरात्यन्तरं शुद्ध त्‌ गोवन्यवधघे कन्यादूषणे इन्द्रञ्युद्धथा\nइत्यापः पीत्वा मुच्यते"
+        },
+        {
+          "number": "4.1",
+          "deva": "वेदस्येवगुणं वापि जप्त्वा सद्यः शोधनमुच्यते\nएकाद्शगुणान्वापि रस्द्रानावत्य शुध्यति"
+        },
+        {
+          "number": "4.prose2",
+          "deva": "महापातकोपपातकेभ्यो मणिनीकरणेभ्यो मुच्यते\nत्रिद्धिपदा नाम गायत्री वेदे बाजसनेयके\nत्रिः कृत्वोऽन्तजले प्रोक्ता सव॑पापं व्यपोहति"
+        },
+        {
+          "number": "4.prose3",
+          "deva": "नराह्मणी गमने स्नात्वोदकुम्भान्‌ ब्राह्मणाय दद्यात्‌\nक्षत्रियावेश्यागमने तापसां त्रिराव्रत्य द्धथति\nशृद्रागमने अघमषणं त्रिरावृत्य श्ुद्रथति\nगुरुदान्‌ गत्वा वृषभ द्रादशावृत्या शुद्धयति\nअपेयं पीत्वा अघमषणेनापः पीत्वा चिुद्धयति\nअशक्तः प्रायच्ित्तं सवेरात्रमनुशोच्य श्ुद्धयेत\nअप्रिसोम इन्द्रसोम इति जपित्वा कनयादृषी विमुच्यते\nसोम राजानमिति जपित्वा विषदा अच्चिदाश्च विमुच्यन्ते"
+        },
+        {
+          "number": "4.2",
+          "deva": "सवेषामेव पापानां सङ्करे समुपस्थिते"
+        },
+        {
+          "number": "4.3",
+          "deva": "दशसाहस्रमभ्यस्ता गायत्री शोधनी परा\nब्रह्महा गुरुतल्पी वाऽगम्या गामी तथेव च"
+        },
+        {
+          "number": "4.4",
+          "deva": "स्वणेम्तेयी च गोध्नी च तथा विखम्भघातकः\nशरणागतघाती च कूटसाक्षी त्वकाय्य्कन्‌"
+        },
+        {
+          "number": "4.5",
+          "deva": "ण्वमाद्यषु चान्येषु पापेष्वभिरतश्िरम्‌\nप्राणायामास्तु यः छुर्यात््‌ सूयस्योदयनं प्रति"
+        },
+        {
+          "number": "4.6",
+          "deva": "सूयस्योद यनं प्राप्य निम्मा धौतकस्मषाः\nभवन्ति भास्कराकारा विधूमा इव पावकाः"
+        },
+        {
+          "number": "4.7",
+          "deva": "न दहि ध्यानेन सटशं पवित्रमिह विद्यते\nश्रपाकेष्वपि भुञ्जानो ध्यानेनेवात्र छिप्यते"
+        },
+        {
+          "number": "4.8",
+          "deva": "ध्यानमेव व प रो धमो ध्यानमेव परं तपः\nध्यानमेव परं शौचं तस्माद्धथानपरो भवेत्‌"
+        },
+        {
+          "number": "4.9",
+          "deva": "सबेपापप्रसक्तोऽपि ध्यानं नियतमभ्यसेत्‌\nध्यायन्‌ निमिष मुच्यते\nसवदा ध्यानयुक्तश्च तपस्वी पंक्तिपावनः"
+        },
+        {
+          "number": "4.10",
+          "deva": "पुनस्तपस्वी भवति पंक्तिपावनपावनः"
+        },
+        {
+          "number": "4.colophon",
+          "deva": "इति आतत्रेयस्भृतौ चतुर्थाऽध्यायः"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "heading_deva": "पञ्चमोऽध्यायः",
+      "subtitle": "Chapter 5 (from running header; body heading not captured)",
+      "source": {
+        "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+        "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+        "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+        "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+      },
+      "verses": [
+        {
+          "number": "5.1",
+          "deva": "चतुरखं ब्राह्मणस्य त्रिकोण क्षत्रियस्य तु\nवत्तंखच्नवेव वेश्यस्य शूद्रस्याभ्युक्षणं स्मृतम्‌"
+        },
+        {
+          "number": "5.2",
+          "deva": "ह्या विष्णुश्च रुद्रश्च श्रीह ताशन एव च\nमण्डलान्युपजीवन्ति तस्मात्‌ कुर्वन्ति मण्डलम्‌"
+        },
+        {
+          "number": "5.3",
+          "deva": "यातुधानाः पिशाचाश्च कऋराश्चेव तु राक्षसाः\nहरन्ति रसमन्नस्य मण्डलेन विवजितम्‌\nगोमयं मण्डलं कृत्वा भोक्तव्यमिति निशितम्‌"
+        },
+        {
+          "number": "5.4",
+          "deva": "यत्र॒ कपतितस्यान्नं भुक्ता चान्द्रायणं चरेत्‌\nयतिश्च ब्रह्मचारी च पक्राञ्नस्वामिनावुभो"
+        },
+        {
+          "number": "5.5",
+          "deva": "तयोरन्नमदत्वा च मुक्ता चन्द्रायणं चरेत्‌\nयतिहस्ते जलं ददयाद्धेश्चं दद्यात्‌ पुनजल्म्‌"
+        },
+        {
+          "number": "5.6",
+          "deva": "तद्धेश्षं मेरुणा तुल्यं तज्ञ सागरोपमम्‌\nवामहस्ते यो भुडन््तं पयः पिवति वा द्विजः"
+        },
+        {
+          "number": "5.7",
+          "deva": "सुरापानेन तत्तुल्यं मनुः स्वायम्भुवोऽ्रवीत्‌\nहस्तदत्तास्तु ये स्नेहाहवणन्यञ्जनादि च"
+        },
+        {
+          "number": "5.8",
+          "deva": "दातारं नोपतिष्ठन्ति भोक्ता भुञ्जीत किल्विषम्‌\nअभोज्यं ब्राह्मणस्यान्नं वषटेन निमचन्तरितम्‌"
+        },
+        {
+          "number": "5.9",
+          "deva": "तथव वृषटस्यान्न' ब्राह्मणेन निमन्त्रितम्‌\nब्राह्मणान्न ददच्छुद्रः शूद्रान्नं ब्राह्मणो ददत्‌"
+        },
+        {
+          "number": "5.10",
+          "deva": "उभवेतावभोज्यान्नौ भुक्ता चान्द्रायणं चरेत्‌\nअमृतं तब्राह्मणस्यान्न' क्च॒त्रियान्न पयः स्मृतम्‌"
+        },
+        {
+          "number": "5.11",
+          "deva": "वेश्यस्य चान्नमेवान्न' शूद्रान्न' रुधिरं स्मृतम्‌\nशूद्रन्नेनोदरस्थेन योऽधिगच्छति मैथुनम्‌"
+        },
+        {
+          "number": "5.12",
+          "deva": "यस्यान्न' तस्यते पुत्रा अन्नाच्च्छक्रं प्रवत्तते\nशुद्रान्नरसपुष्टाङ्गोऽधीयानोऽपि च निव्यशः"
+        },
+        {
+          "number": "5.13",
+          "deva": "जहत्‌ चापि जपन्वापि गतिमूरद्धान्न विन्दति\nयस्तु वेद्मधीयानः शूद्रान्नमुपभुञ्जते"
+        },
+        {
+          "number": "5.14",
+          "deva": "शूद्रो वेदफलं याति शूद्रत्वं चाधिगच्छति\nमृतसूतक्रपुष्टाङ्गो द्विजः शूद्रान्नभो जोच जनम्‌"
+        },
+        {
+          "number": "5.15",
+          "deva": "अहमे्बं न जानामि काङ्कां योनिङ्गमिष्यति\nश्रानस्तु सप्तजन्मानि नवजन्मानि शूकरः"
+        },
+        {
+          "number": "5.16",
+          "deva": "गृध्रो द्रादश अष्रादश जन्मानि इत्येवं मनुरन्रवीत्‌\nपरपाक मुपासन्ते ये द्विजा गृहमेधिनः"
+        },
+        {
+          "number": "5.17",
+          "deva": "ते बे खरत्वमषतवं श्वत्वञ्चेवऽधि गच्छति\nश्राद्ध वत्वा च भुक्ता च मेथुनं योऽधिगच्छति"
+        },
+        {
+          "number": "5.18",
+          "deva": "भवन्ति पितरस्तस्य तन्मासे रेतसोभुजः\nउच न तु संस्प्रषठो द्रव्यहस्तः कथच्वन"
+        },
+        {
+          "number": "5.19",
+          "deva": "भूमौ निधाय तदन्यमाचान्तः इुचितामियात्‌\nस्पशन्ति बिन्दवः पादौ य आचामयतः परान्‌"
+        },
+        {
+          "number": "5.20",
+          "deva": "भूमिगस्ते समाज्ञया न तेरप्रयतो भवेत्‌\nआचान्तोऽप्यञ्ुचिक्तावदयावत्पात्रमनुद्ध तम्‌"
+        },
+        {
+          "number": "5.21",
+          "deva": "उद्ध तेप्यश्ुचिस्तावदययावन्मण्डखशोधनम्‌\nआसने पादमारोप्य ब्राह्मणो यस्तु भुञ्जते"
+        },
+        {
+          "number": "5.22",
+          "deva": "मुखेन वमितं चान्न' तुल्यं गोमांसभक्षणम्‌\nउपदंशान्न शेषं व भोजने मुखनिःसतम्‌"
+        },
+        {
+          "number": "5.23",
+          "deva": "द्िजातीनामभोज्यन्न भुक्ता चान्द्रायणं चरेत्‌\nपीतरोष तु यत्तोयं ब्राक्यणः पिवते पुनः"
+        },
+        {
+          "number": "5.24",
+          "deva": "अपेयं तद्धवेदापः पीत्वा चान्द्रायणं चरेत्‌\nअनुवंशन्तु भुज्जीत नानुवंशन्त॒॒ संविशेत्‌"
+        },
+        {
+          "number": "5.25",
+          "deva": "अनुवंशनतु भुञ्जानो दीघेमायुरवाप्नुयात्‌\nआप्रेपादस्त॒ भुञ्जीत नप्रपादम्तु संविरोत्‌"
+        },
+        {
+          "number": "5.26",
+          "deva": "आद्रपाद्र्तु भुञ्जानो दीघमायुरबाप्नुयात्‌\nअनाद्रपादः शयने दीर्घा ध्रियमवाप्तुयात्‌"
+        },
+        {
+          "number": "5.27",
+          "deva": "आयुष्यं प्राकुमुखो भुडन्तं यशस्यं दक्षिणामुखः\nश्रियं प्रयडमुख भुङ्क्त ऋतं भुत उदङ्मुखः"
+        },
+        {
+          "number": "5.28",
+          "deva": "शावे शवगरृहं गत्वा श्मशाने वान्तरेऽपि बा\nआतुरं व्यञ्नन कत्वा दृरस्थोऽप्यश्ुचिभवेत्‌"
+        },
+        {
+          "number": "5.29",
+          "deva": "अतिक्रान्ते दशाहे त॒ त्रिरात्रमडुचिभवेत्‌\nसम्बत्सरे व्यतीते तु सपरं वपो विशुभ्यति"
+        },
+        {
+          "number": "5.30",
+          "deva": "निदेशं ज्ञातिमरणं श्रुत्वा पुत्रस्य जन्म च\nसवासा जटमष्ट्युय शुद्धो अवति मानवः"
+        },
+        {
+          "number": "5.31",
+          "deva": "अ्ुद्ध' स्वयमप्यन्न' न शुद्धरतु यदि स्परशेत्‌\nविदुभ्यत्युपवासेन भुडन्तं कृषच्च्छण स द्विजः"
+        },
+        {
+          "number": "5.32",
+          "deva": "सूतके सूतकं स्पृध स्नानं शावे च सूतके\nसूतकेनेव शुद्धिः स्यानगृतस्याननिदैरो शुचिः"
+        },
+        {
+          "number": "5.33",
+          "deva": "सूतके सूतक स्पध्रा सानं शवे च सूतके\nभुक्ता पीत्वा तदज्ञानादुपवासस्त्यटं भवेन्‌"
+        },
+        {
+          "number": "5.34",
+          "deva": "म्रण्मयानाच्च पात्राणां दशाहे दाह युचि रिष्यते\nखानादिषु प्रयुक्तानां त्याग एव॒ विधीयते"
+        },
+        {
+          "number": "5.35",
+          "deva": "सूतके मृतके चंव मृतान्ते च प्रसूतके\nतस्मात्तु शङ्गताशोचे म्रताशोचं न शुष्यति"
+        },
+        {
+          "number": "5.36",
+          "deva": "सूतकाद्‌ गुणं शावं शावाद्दिगुणमात्तवम्‌\nआत्तवाद्‌ द्विगुणा सतिस्ततोऽधिशवदाहकः"
+        },
+        {
+          "number": "5.37",
+          "deva": "अनुगच्छयथा च्छया प्रेतं ज्ञातिमज्ञातिमेव वा\nसत्वा सचेलं स्रि घृतं प्राश्य विशुध्यति"
+        },
+        {
+          "number": "5.38",
+          "deva": "रजता शुध्यते नारी नदौ वेगेन शुध्यति\nभस्मना शुध्यते कास्यं पुनः पाकेन मृण्मयम्‌"
+        },
+        {
+          "number": "5.39",
+          "deva": "नोदन्वतोऽम्भसि स्नानं घ्ुरकम तथंव च\nअन्तवेत्ल्या रती पतिः कुवन्न प्रजा भवति ध्र वम्‌"
+        },
+        {
+          "number": "5.40",
+          "deva": "दम्पती शिद्युना साद्ध॒सूतके दशमेऽहनि\nक्षोर ल्ञानौकर्यात्ततः पूता पिता दानभोजनयोग्यता"
+        },
+        {
+          "number": "5.41",
+          "deva": "केशादि दूषिते तीरे न कुर्यात्तिरुतपणप्‌\nजलमध्ये जं देयं पितृणां जमिच्छताम्‌\nघनस्थाने न द्‌तव्यं पितृणां नोपगच्छति"
+        },
+        {
+          "number": "5.42",
+          "deva": "रात्रि कुर्यात्‌ त्रिभागन्तु द्वौ भागौ पूवं एव च\nउन्तरांशः प्रभातेन युज्यते सृत ्रृतु सूतके"
+        },
+        {
+          "number": "5.43",
+          "deva": "यदिपश्येदतुपूवं क्रूरवारे रतिः स्मृता\nइति पश्येत्तु भुक्तवा तु पादुकारोदणं रसृतम्‌\nसात्न्द्रत्रतमादाय देवताभ्यो निवेदयेत"
+        },
+        {
+          "number": "5.44",
+          "deva": "अपूप ख्वण मुद्ग गुडमिश्रं तथा हविः\nदत्तवा ब्राह्मणपल्लीभ्यो निशि भोजनमेव च"
+        },
+        {
+          "number": "5.45",
+          "deva": "चतुध ऽहनि कन्तेग्यं श्रुरकर्माति्नृतुशान्ति्च यल्नतः\nपुण्याहं वाचयित्व न्ते भोक्तव्यं होतव्य गुद्धि मिच्छता"
+        },
+        {
+          "number": "5.46",
+          "deva": "अपुण्याहे तु भुञ्जीत विप्रो धममजानतः\nतस्य जातिमयं भुडन्त प्रायश्चित्तं घ्‌वं भवत्‌"
+        },
+        {
+          "number": "5.47",
+          "deva": "विवाहे वितते तन्त्रे दोमकाट उपस्थिते\nकन्यागतुमतीं दृष्ट्रा कथं वन्ति याज्ञिकाः"
+        },
+        {
+          "number": "5.48",
+          "deva": "हविष्मत्या स्नापयित्वा त्वन्यवख्रमलङ्कृतम्‌\nयुञ्ञानामाह्ुति छत्वा ततः कमे प्रवत्तेते"
+        },
+        {
+          "number": "5.49",
+          "deva": "प्रथमेऽहनि चाण्डाटी द्वितीये ब्रह्मघातको\nतीये रजकी प्रोक्ता चतुर्थञहनि शुध्यति"
+        },
+        {
+          "number": "5.50",
+          "deva": "आत्तवाभिष्टटतां नारीं चण्डाटं पतितं श्युनम्‌\nभो्यान्तर तु संस्प्रश्यन्‌ प्रयुज्यन्ते\nस्नात्वा मान स्तृचं वाचस्पति जपेत्‌"
+        },
+        {
+          "number": "5.51",
+          "deva": "आत्तवाभिष्टटुतां नारीं ट्टा भुडन््त कामतः ऽन्धकातराः\nतदन्न हद्‌यित्वा तु कुशवारि पिवेदपः"
+        },
+        {
+          "number": "5.52",
+          "deva": "ये तां द्त्वा शर तुयो भुङ्क्तं प्राजापत्य विशोधनम्‌\nआत्तवाभिष्ठतां नारीं आत्तवाभिष्टुताभिधः"
+        },
+        {
+          "number": "5.53",
+          "deva": "भाषयित्वा तु समोहादुपवासम्तयोभषेत्‌\nउद्क्यायाः करेणाथ भुक्ता चान्द्रायणं चरेत्‌"
+        },
+        {
+          "number": "5.54",
+          "deva": "प्राजापत्यमसययाञ्न त्रिरात्रं स्परष्टमोजने\nतद्धक्तभोजनस्चेव त्रिगुणं सद्‌ भोजने"
+        },
+        {
+          "number": "5.55",
+          "deva": "चतुगुणं तदुच्छिष्रे पानीये त्वरद्धमेव च\nउद्क्यायाः समीपस्य मन्नं भुक्तात्वकामतः"
+        },
+        {
+          "number": "5.56",
+          "deva": "उपवासेन शुद्धिः स्यात्पिवेद्‌ ब्रह्म सुवज्रम्‌\nआत्तवा यदि चण्डाटमुच्छिश्टन तु पश्यति"
+        },
+        {
+          "number": "5.57",
+          "deva": "आस्नानकारं नाश्रीयादासीना वाग्यता वहिः\nपादछ्नच्छन्तु यः कुर्याद्‌ ब्रह्मकृच्छ' पिवेन्‌ पुनः"
+        },
+        {
+          "number": "5.58",
+          "deva": "ब्राह्मणान्‌ मोजयेत्पश्चाद्विप्राणा मनुशासनात्‌\nमृतसूतकसम्पकं ऋतु दृषा कथं भवेत्‌"
+        },
+        {
+          "number": "5.59",
+          "deva": "आस्नानकाटं नाश्नीयाद्‌ भुक्ता चान्द्रायणं चरेत्‌\nआत्तवाभिष्टुता नारी चण्डारं स्पशते यदि"
+        },
+        {
+          "number": "5.60",
+          "deva": "आत्तंवाभिष्टटुता नारीं आत्तवाभिप्टुता स्प्ररोत्‌\nसनात्वोपवास कुर्याज्न पञ्चगव्येन शुध्यति"
+        },
+        {
+          "number": "5.61",
+          "deva": "कृच्छमेकच्चरेत्सा तु तदथ चान्तरीकृते\nआतुरा या ऋृतुखराता सानकमं कथं भवेत्‌"
+        },
+        {
+          "number": "5.62",
+          "deva": "खात्वा सख्नास्वा पुनःसप्रश्य दश्कत्वस्त्वनातुराः\nवस्ब्रापनयनं करत्वा भस्मना परिमाजयेत्‌"
+        },
+        {
+          "number": "5.63",
+          "deva": "द्वा तु शक्तो दानं पुण्याहेन विङ्खुध्यति\nब्रह्मणानां करेर्मुक्तं तोयं शिरसि धारयेत्‌"
+        },
+        {
+          "number": "5.64",
+          "deva": "स्वतीर्थततटात्पुण्या द्विशिष्ठतरमुच्यते\nरजस्वरायाः प्रेतायाः संस्कारं नाचरेद्‌ दिजः"
+        },
+        {
+          "number": "5.65",
+          "deva": "ऊध्वं त्रिराच्रास्स्नातायाः शावधर्मण दाहयेत्‌\nरजस्वले च द स्पृष्टं चातुवर्णस्य याः सिय"
+        },
+        {
+          "number": "5.66",
+          "deva": "अतिकृच्छ' चरेत्पूव कृच्छमेकं क्रमेण तु\nरजस्वलायाः स्नाताया पुनरेव रजस्वखा"
+        },
+        {
+          "number": "5.67",
+          "deva": "विशतेर्दिवसादृध्वं त्रिरात्रम्युचिभवेत\nप्रसूतिका तु या नारी स्नानतो विशतेः परम"
+        },
+        {
+          "number": "5.68",
+          "deva": "रजस्वरा तु सा प्रोक्ता प्राक्त नेमित्तिकं रजः\nसुद्धा नारी ञ्जुद्रवासाः पुनरातवदशेने"
+        },
+        {
+          "number": "5.69",
+          "deva": "वख तु मलिनं दयक्त्वा तिलमप्ट्युय शुध्यति\nआतर स्नानसंप्राप्ती दशकरत्वस्त्वनातरः"
+        },
+        {
+          "number": "5.70",
+          "deva": "स्नात्वा स्नात्वा स्परेदेनं ततः शुद्धो भविष्यति\nचन्द्रसूयप्रहे नाद्यान्‌ स्नात्वा मुक्ते त॒ भुञ्जते"
+        },
+        {
+          "number": "5.71",
+          "deva": "असुक्तयो रस्तगयो रद्याद्‌ टधा परेऽहनि\nयस्य स्वजन्मनक्षते गद्यते शशिभास्करौ"
+        },
+        {
+          "number": "5.72",
+          "deva": "त्याधिः प्रवरे मृ्युश्च दारिद्य्च महद्वयम्‌\nतस्मादनं च होमच्च देवताभ्यचंनं जपम्‌"
+        },
+        {
+          "number": "5.73",
+          "deva": "कुर्यात्तस्मिन्‌ दिने युक्ते तस्य शान्तिभविष्यति\nसव गङ्गासमं तोयं राहूमस्ते दिवाकरे"
+        },
+        {
+          "number": "5.74",
+          "deva": "यो नरः स्नाति तत्तीथ ससुद्रं सेतुबन्धने\nउपोष्य रजनो मेकां राहूम्रस्ते दिवाकरे"
+        },
+        {
+          "number": "5.75",
+          "deva": "सप्तजन्मकृतं पापं तत्क्षणादेव नश्यति\nमोमेप्येवं सूयतुल्यं तस्मात सवं समाचरेत"
+        },
+        {
+          "number": "5.colophon",
+          "deva": "इति आत्रेयरम्रतो पच्वमोऽध्यायः"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "heading_deva": "स्वगसुखप्रापि फलम्",
+      "subtitle": "Chapter 6 (OCR running-header topic; body heading not captured)",
+      "source": {
+        "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+        "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+        "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+        "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+      },
+      "verses": [
+        {
+          "number": "6.1",
+          "deva": "खरा क्रतुशतेरेवं देवराजो महाद्युतिः\nस्वगुरु वग्मिनां श्रेष्ठः पयप्रच्छदु हस्प तिम्‌"
+        },
+        {
+          "number": "6.2",
+          "deva": "भगवन्‌ केन द नेन स्वगत सुखमेधते\nयदक्षयं महाभाग त्वं ब्रूहि वदताम्बर"
+        },
+        {
+          "number": "6.3",
+          "deva": "प्वं पृष्ठः स इन्द्रेण देवदेवपुरोहितः\nवाचस्पतिमहातेजो वृहस्पति रुवाच ह"
+        },
+        {
+          "number": "6.4",
+          "deva": "हिरण्यदानं गोदान भूमिदानच्च वासव\nएतत्प्रयच्छमानोऽपि स्वणतः सुखमेधते"
+        },
+        {
+          "number": "6.5",
+          "deva": "सुवण रजतं वस्रं मणिरनः बसूनि च\nवमेव च\nस भगदत्तं वसुवां यः प्रयच्छति"
+        },
+        {
+          "number": "6.6",
+          "deva": "फलाङ्कष्टं महीं दयात्‌ सबीजां सध्यमालिनीम्‌\nयावत्‌ सूर्यकरा लोके तावत्‌ सगे महीयते"
+        },
+        {
+          "number": "6.colophon",
+          "deva": "उति-आत्रेयस्रतौ धमेशाख' सम्पूणेम"
+        },
+        {
+          "number": "6.closing",
+          "deva": "शुभमस्तु\nॐ तत्सद्र हमणेनमः"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,825 @@
+{
+  "title": "Atri Smṛti, chapter 2",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+    "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness’s printed token boundaries and order; no Devanagari spelling is silently normalised or repaired. Parentheses around OCR alternative readings are removed while their enclosed tokens are retained. OCR-corrupt readings are glossed with explicit uncertainty markers and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and often retain bracketed or explicit uncertainty markers.",
+  "verses": [
+    {
+      "number": "2.heading",
+      "translation": "Now the second chapter.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "दहितीयोऽध्यायः",
+          "gloss": "second chapter [OCR for द्वितीयोऽध्यायः]"
+        }
+      ]
+    },
+    {
+      "number": "2.1",
+      "translation": "One who performs prāṇāyāmas according to rule, unwearied, is purified in that very moment from sin committed day and night.",
+      "words": [
+        {
+          "deva": "प्राणायामां",
+          "gloss": "prāṇāyāmas [corrupt accusative]"
+        },
+        {
+          "deva": "क्तु",
+          "gloss": "having done? [corrupt OCR]"
+        },
+        {
+          "deva": "स्तथा",
+          "gloss": "and likewise? [OCR form]"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "कु्याद्यथाविधिरतन्द्रितः",
+          "gloss": "should practice according to rule, unwearied [corrupt fused]"
+        },
+        {
+          "deva": "अहोरात्रिक्ृतात्पापात्तत्क्षणादेव",
+          "gloss": "from sin committed day and night, in that very moment [corrupt fused]"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "is purified"
+        }
+      ]
+    },
+    {
+      "number": "2.2",
+      "translation": "Whatever sin he commits by action, mind, or speech at night, [by] standing in the early twilight and [performing] prāṇāyāma he is purified.",
+      "words": [
+        {
+          "deva": "कम्मणा",
+          "gloss": "by action [OCR for कर्मणा]"
+        },
+        {
+          "deva": "मनसा",
+          "gloss": "by mind"
+        },
+        {
+          "deva": "वाचा",
+          "gloss": "by speech"
+        },
+        {
+          "deva": "यदेनः",
+          "gloss": "whatever sin"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "he commits"
+        },
+        {
+          "deva": "निशि",
+          "gloss": "at night"
+        },
+        {
+          "deva": "अतिष्ठत्‌",
+          "gloss": "standing? [corrupt OCR, cf. तिष्ठन्]"
+        },
+        {
+          "deva": "पूवसन्ध्यायां",
+          "gloss": "in the first twilight? [OCR for पूर्वसन्ध्यायाम्]"
+        },
+        {
+          "deva": "प्राणायामंस्तु",
+          "gloss": "prāṇāyāma indeed [fused]"
+        },
+        {
+          "deva": "शुध्यति",
+          "gloss": "is purified"
+        }
+      ]
+    },
+    {
+      "number": "2.3",
+      "translation": "This prāṇāyāma—having restrained the self, he sits again and again; by ten, twelve, or beyond twenty-four [repetitions] it is austerity.",
+      "words": [
+        {
+          "deva": "प्राणायामेयं",
+          "gloss": "this prāṇāyāma [OCR fused]"
+        },
+        {
+          "deva": "खं",
+          "gloss": "sky / ākāśa? [parenthetical OCR]"
+        },
+        {
+          "deva": "आत्मानं",
+          "gloss": "the self"
+        },
+        {
+          "deva": "संयम्यास्ते",
+          "gloss": "having restrained, sits"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "and again"
+        },
+        {
+          "deva": "दशद्वादशभिर्वापि",
+          "gloss": "or by ten or twelve"
+        },
+        {
+          "deva": "चतुरविंशात्परं",
+          "gloss": "or beyond twenty-four"
+        },
+        {
+          "deva": "तपः",
+          "gloss": "austerity"
+        }
+      ]
+    },
+    {
+      "number": "2.4",
+      "translation": "Having recited Kautsa, 'āpo', the Tṛca hymn, Kuṣmāṇḍa, and Pāvamāna, even a drinker of liquor is purified.",
+      "words": [
+        {
+          "deva": "कौत्सं",
+          "gloss": "the Kautsa hymn"
+        },
+        {
+          "deva": "जप्त्वाप",
+          "gloss": "having recited ap [the 'āpo' verse]? [fused]"
+        },
+        {
+          "deva": "इत्येतद्रासिष्ठ",
+          "gloss": "'iti etad' ... [corrupt OCR]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तृचं",
+          "gloss": "the Tṛca (three-verse hymn)"
+        },
+        {
+          "deva": "प्रति",
+          "gloss": "towards / with"
+        },
+        {
+          "deva": "कुष्माण्ड",
+          "gloss": "the Kuṣmāṇḍa hymn"
+        },
+        {
+          "deva": "पावमानं",
+          "gloss": "the Pāvamāna hymn"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुरापोऽपि",
+          "gloss": "even a drinker of liquor? [OCR fused]"
+        },
+        {
+          "deva": "विशुद्धति",
+          "gloss": "is purified [for विशुध्यति]"
+        }
+      ]
+    },
+    {
+      "number": "2.5",
+      "translation": "Having once recited [it] over drinking water—or [this alternative]—and the Śivasankalpa, even gold becomes stainless in a moment.",
+      "words": [
+        {
+          "deva": "सकृजप्त्वास्य",
+          "gloss": "having recited once ... [fused OCR]"
+        },
+        {
+          "deva": "पानीयं",
+          "gloss": "drinking water"
+        },
+        {
+          "deva": "वामीयं",
+          "gloss": "or this? [parenthetical OCR alternative]"
+        },
+        {
+          "deva": "शिवसङ्कल्पमेव",
+          "gloss": "and the Śivasankalpa hymn"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुवर्णमपषह्टलयापि",
+          "gloss": "even gold ... [corrupt OCR]"
+        },
+        {
+          "deva": "क्षणाद्धवति",
+          "gloss": "in a moment becomes [OCR for क्षणाद् भवति]"
+        },
+        {
+          "deva": "निर्मल",
+          "gloss": "pure / stainless"
+        }
+      ]
+    },
+    {
+      "number": "2.6",
+      "translation": "The haviṣmat, reciting [with the words] 'not that...' and the Puruṣa Sūkta, is freed [even] if he has violated his guru's bed.",
+      "words": [
+        {
+          "deva": "हविष्मांस्तु",
+          "gloss": "the possessor of oblation (haviṣmat), however"
+        },
+        {
+          "deva": "यमभ्यस्य",
+          "gloss": "reciting Yama? [corrupt OCR]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तमह",
+          "gloss": "that? [corrupt OCR]"
+        },
+        {
+          "deva": "भ",
+          "gloss": "bha? [parenthetical OCR]"
+        },
+        {
+          "deva": "इतीव",
+          "gloss": "thus, as it were"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सुक्तं॑त॒",
+          "gloss": "the Sūkta [with OCR accents; perhaps the Puruṣa Sūkta]"
+        },
+        {
+          "deva": "पौरुषं",
+          "gloss": "the Puruṣa hymn (Pauruṣa)"
+        },
+        {
+          "deva": "जप्त्वा",
+          "gloss": "having recited"
+        },
+        {
+          "deva": "मुच्यते",
+          "gloss": "is freed"
+        },
+        {
+          "deva": "गुरुतल्पगः",
+          "gloss": "one who has violated the guru's bed"
+        }
+      ]
+    },
+    {
+      "number": "2.7",
+      "translation": "The sixteen prāṇāyāmas together with the Vyāhṛtis and Praṇava—even [performed] ... after a month, again day by day—are performed.",
+      "words": [
+        {
+          "deva": "सन्याहृतीकाः",
+          "gloss": "with the Vyāhṛtis? [OCR for सव्याहृतिकाः]"
+        },
+        {
+          "deva": "सप्रणवाः",
+          "gloss": "with the Praṇava"
+        },
+        {
+          "deva": "प्राणायामस्तु",
+          "gloss": "the prāṇāyāma indeed"
+        },
+        {
+          "deva": "षोडश",
+          "gloss": "sixteen"
+        },
+        {
+          "deva": "अपि",
+          "gloss": "also / even"
+        },
+        {
+          "deva": "श्रणहनं",
+          "gloss": "?? [corrupt OCR]"
+        },
+        {
+          "deva": "मासात्‌",
+          "gloss": "after a month"
+        },
+        {
+          "deva": "पुनन्यहरहः",
+          "gloss": "again day by day [corrupt OCR]"
+        },
+        {
+          "deva": "कताः",
+          "gloss": "made / performed [for कृताः]"
+        }
+      ]
+    },
+    {
+      "number": "2.8",
+      "translation": "Or having immersed himself in water and recited the Aghamarṣaṇa three times—as the Aśvamedha, king of sacrifices [is praised]—such [purification] Manu declared.",
+      "words": [
+        {
+          "deva": "अपि",
+          "gloss": "even / also"
+        },
+        {
+          "deva": "वाप्सु",
+          "gloss": "in water [for वा अप्सु]"
+        },
+        {
+          "deva": "निमलन्वा",
+          "gloss": "immersed? [corrupt OCR, cf. निमज्ज्य]"
+        },
+        {
+          "deva": "त्रिः",
+          "gloss": "three times"
+        },
+        {
+          "deva": "पटठेदघमर्षणम्‌",
+          "gloss": "should recite the Aghamarṣaṇa hymn [OCR fused]"
+        },
+        {
+          "deva": "यथाश्चमेधः",
+          "gloss": "as the Aśvamedha sacrifice? [corrupt OCR]"
+        },
+        {
+          "deva": "क्रतुराट्‌",
+          "gloss": "king of sacrifices (Kratū rāj)"
+        },
+        {
+          "deva": "तादृशं",
+          "gloss": "of such a kind"
+        },
+        {
+          "deva": "मनुर्रवीत्‌",
+          "gloss": "Manu said [OCR for मनुरब्रवीत्]"
+        }
+      ]
+    },
+    {
+      "number": "2.9",
+      "translation": "The sacrifice of commencement [is for] the kṣatriya, the oblation-sacrifice for the vaiśya, the sacrifice of service for the śūdra, and recitation is for the best of the twice-born.",
+      "words": [
+        {
+          "deva": "आरम्भयज्ञः",
+          "gloss": "the sacrifice of commencement"
+        },
+        {
+          "deva": "श्चत्रस्य",
+          "gloss": "of a kṣatriya? [corrupt OCR, perhaps क्षत्रियस्य]"
+        },
+        {
+          "deva": "हबियंज्ञो",
+          "gloss": "the oblation-sacrifice? [corrupt OCR, cf. हविर्यज्ञ]"
+        },
+        {
+          "deva": "विशामपि",
+          "gloss": "of the vaiśyas also"
+        },
+        {
+          "deva": "परिचययज्ञः",
+          "gloss": "the service-sacrifice? [OCR for परिचर्यायज्ञ]"
+        },
+        {
+          "deva": "शूद्रस्तु",
+          "gloss": "for the śūdra however"
+        },
+        {
+          "deva": "जपयज्ञो",
+          "gloss": "the sacrifice of recitation (japa)"
+        },
+        {
+          "deva": "द्विजोत्तमः",
+          "gloss": "best of twice-born"
+        }
+      ]
+    },
+    {
+      "number": "2.10",
+      "translation": "The japa-sacrifice is superior to the commencement-sacrifice by ten times; [the whispered?] would be a hundredfold, the mental a thousandfold—so it is declared.",
+      "words": [
+        {
+          "deva": "आरम्भयज्ञाज्पयज्ञो",
+          "gloss": "the japa-sacrifice than the commencement-sacrifice [OCR fused]"
+        },
+        {
+          "deva": "विशिष्टो",
+          "gloss": "superior"
+        },
+        {
+          "deva": "दशभिर्गुणः",
+          "gloss": "by ten qualities / times"
+        },
+        {
+          "deva": "उपाह",
+          "gloss": "near? [corrupt OCR, perhaps उपांशु]"
+        },
+        {
+          "deva": "स्याच्छतगुणः",
+          "gloss": "would be a hundredfold"
+        },
+        {
+          "deva": "सहस्रो",
+          "gloss": "a thousandfold"
+        },
+        {
+          "deva": "मानसः",
+          "gloss": "mental"
+        },
+        {
+          "deva": "स्मृतः",
+          "gloss": "is declared"
+        }
+      ]
+    },
+    {
+      "number": "2.11",
+      "translation": "Uttered with [the lips/tongue]...; [japa] with division of the lower lip, or whispered...; without alteration, by mind—it is declared mental.",
+      "words": [
+        {
+          "deva": "उपुक्तुचरजिह्ानांदशनच्छद",
+          "gloss": "the tip of the tongue/lips? [corrupt fused OCR describing japa]"
+        },
+        {
+          "deva": "ईरितः",
+          "gloss": "uttered"
+        },
+        {
+          "deva": "अधरोष्ठविभागो",
+          "gloss": "division of the lower lip"
+        },
+        {
+          "deva": "बा",
+          "gloss": "or [for वा]"
+        },
+        {
+          "deva": "विश्वासोपांश्चुखक्षणः",
+          "gloss": "whispered ...? [corrupt OCR]"
+        },
+        {
+          "deva": "निविकारेण",
+          "gloss": "without alteration"
+        },
+        {
+          "deva": "वक्रण",
+          "gloss": "by speech? [corrupt OCR, perhaps वाचा]"
+        },
+        {
+          "deva": "मनसा",
+          "gloss": "by mind"
+        },
+        {
+          "deva": "मानसः",
+          "gloss": "mental"
+        },
+        {
+          "deva": "स्मृतः",
+          "gloss": "is declared"
+        }
+      ]
+    },
+    {
+      "number": "2.12",
+      "translation": "The divine Gāyatrī with a thousand [repetitions] as the highest, a hundred as the middle, and ten as the lowest: a brāhmaṇa who recites it is not touched by sin.",
+      "words": [
+        {
+          "deva": "सहस्रपरमां",
+          "gloss": "with a thousand as the highest"
+        },
+        {
+          "deva": "देवीं",
+          "gloss": "divine"
+        },
+        {
+          "deva": "शतमध्यां",
+          "gloss": "with a hundred as middle"
+        },
+        {
+          "deva": "दशावराम्‌",
+          "gloss": "with ten as the lowest"
+        },
+        {
+          "deva": "गायत्रीं",
+          "gloss": "Gāyatrī"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "पटेद्विप्रो",
+          "gloss": "a brāhmaṇa recites [OCR for पठेद् विप्रो]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "पापेन",
+          "gloss": "by sin"
+        },
+        {
+          "deva": "प्यते",
+          "gloss": "is touched? [OCR for लिप्यते]"
+        }
+      ]
+    },
+    {
+      "number": "2.13",
+      "translation": "A kṣatriya should cross his calamity by might of arms; a vaiśya and śūdra by wealth; the best of the twice-born by japa and oblation.",
+      "words": [
+        {
+          "deva": "क्षत्रियो",
+          "gloss": "a kṣatriya"
+        },
+        {
+          "deva": "बाहुवोयण",
+          "gloss": "by strength of arms? [corrupt OCR]"
+        },
+        {
+          "deva": "तरेदापदमात्मनः",
+          "gloss": "should cross his own calamity"
+        },
+        {
+          "deva": "वित्तन",
+          "gloss": "by wealth? [corrupt OCR]"
+        },
+        {
+          "deva": "वेश्यशृद्रौ",
+          "gloss": "vaiśya and śūdra [OCR for वैश्यशूद्रौ]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "however"
+        },
+        {
+          "deva": "जपहोमेरद्विजोत्तमः",
+          "gloss": "by japa and oblation, best of twice-born [corrupt fused]"
+        }
+      ]
+    },
+    {
+      "number": "2.14",
+      "translation": "As a chariot without a charioteer, or a horse without a rider, so austerity without learning, or learning without austerity, is [useless].",
+      "words": [
+        {
+          "deva": "यथाशा",
+          "gloss": "like ...? [corrupt OCR]"
+        },
+        {
+          "deva": "रथदीनास्तु",
+          "gloss": "chariot and horses? [corrupt OCR]"
+        },
+        {
+          "deva": "रथो",
+          "gloss": "chariot"
+        },
+        {
+          "deva": "वाश्वर्यथा",
+          "gloss": "or horse ... like [corrupt OCR]"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "तपोऽप्यविद्यत्य",
+          "gloss": "even austerity without learning? [corrupt OCR]"
+        },
+        {
+          "deva": "विद्या",
+          "gloss": "learning"
+        },
+        {
+          "deva": "वाप्यतपस्विनः",
+          "gloss": "and learning without austerity? [OCR fused]"
+        }
+      ]
+    },
+    {
+      "number": "2.15",
+      "translation": "As food mixed with honey, or honey mixed with something else, is [sweet]; so austerity and learning combined are a great medicine.",
+      "words": [
+        {
+          "deva": "यथान्नं",
+          "gloss": "as food"
+        },
+        {
+          "deva": "मधुसंयुक्तं",
+          "gloss": "mixed with honey"
+        },
+        {
+          "deva": "मधु",
+          "gloss": "honey"
+        },
+        {
+          "deva": "वान्येन",
+          "gloss": "or with something else"
+        },
+        {
+          "deva": "संयुतम",
+          "gloss": "mixed"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "तपश्च",
+          "gloss": "and austerity"
+        },
+        {
+          "deva": "विद्या",
+          "gloss": "learning"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "संयुक्तं",
+          "gloss": "combined"
+        },
+        {
+          "deva": "भेषजं",
+          "gloss": "medicine"
+        },
+        {
+          "deva": "महत्‌",
+          "gloss": "great"
+        }
+      ]
+    },
+    {
+      "number": "2.16",
+      "translation": "A brāhmaṇa endowed with learning and austerity, devoted to japa, does not incur the sin that attaches to the reproached [person].",
+      "words": [
+        {
+          "deva": "विद्यातपोभ्यां",
+          "gloss": "with learning and austerity"
+        },
+        {
+          "deva": "संयुक्तं",
+          "gloss": "endowed"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "जपतरपरम्‌",
+          "gloss": "devoted to japa? [corrupt OCR, cf. जपपरम्]"
+        },
+        {
+          "deva": "कुत्सितेरपि",
+          "gloss": "even from the reproached? [corrupt OCR]"
+        },
+        {
+          "deva": "वत्तन्तमेनो",
+          "gloss": "sin? [corrupt OCR, perhaps वर्तमानम् एनः]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "प्रतिपद्यते",
+          "gloss": "attaches / approaches"
+        }
+      ]
+    },
+    {
+      "number": "2.colophon",
+      "translation": "Thus the second chapter of the Ātreya Smṛti.",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "आतच्रयस्मृतो",
+          "gloss": "of the Ātreya Smṛti [OCR corrupt]"
+        },
+        {
+          "deva": "द्वितीयोऽध्यायः",
+          "gloss": "second chapter"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "2.heading",
+      "reading": "दहितीयोऽध्यायः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. OCR heading reads दहितीयोऽध्यायः for द्वितीयोऽध्यायः; retained uncorrected."
+    },
+    {
+      "unit": "2.1",
+      "reading": "प्राणायामां क्तु स्तथा कु्याद्यथाविधिरतन्द्रितः अहोरात्रिक्ृतात्पापात्तत्क्षणादेव",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.2",
+      "reading": "कम्मणा अतिष्ठत्‌ पूवसन्ध्यायां",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.3",
+      "reading": "प्राणायामेयं खं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.4",
+      "reading": "इत्येतद्रासिष्ठ सुरापोऽपि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.5",
+      "reading": "सकृजप्त्वास्य वामीयं सुवर्णमपषह्टलयापि क्षणाद्धवति",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.6",
+      "reading": "यमभ्यस्य तमह भ सुक्तं॑त॒",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.7",
+      "reading": "सन्याहृतीकाः श्रणहनं पुनन्यहरहः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. Printed marker reads ७ and is retained tentatively; line grouping follows the OCR order."
+    },
+    {
+      "unit": "2.8",
+      "reading": "निमलन्वा पटठेदघमर्षणम्‌ यथाश्चमेधः मनुर्रवीत्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.9",
+      "reading": "श्चत्रस्य हबियंज्ञो परिचययज्ञः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. Printed verse marker is corrupt (reads ६, probably ९); labeled sequentially as 2.9."
+    },
+    {
+      "unit": "2.10",
+      "reading": "आरम्भयज्ञाज्पयज्ञो उपाह",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.11",
+      "reading": "उपुक्तुचरजिह्ानांदशनच्छद विश्वासोपांश्चुखक्षणः वक्रण",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. Three OCR lines are grouped under the single printed marker ११; the grouping may combine or split material differently from the print."
+    },
+    {
+      "unit": "2.12",
+      "reading": "पटेद्विप्रो प्यते",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.13",
+      "reading": "बाहुवोयण वित्तन वेश्यशृद्रौ जपहोमेरद्विजोत्तमः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.14",
+      "reading": "यथाशा रथदीनास्तु वाश्वर्यथा तपोऽप्यविद्यत्य वाप्यतपस्विनः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.15",
+      "reading": "यथान्नं मधुसंयुक्तं मधु वान्येन संयुतम एवं तपश्च विद्या च संयुक्तं भेषजं महत्‌",
+      "note": "Reading follows the OCR witness; spelling and token boundaries are retained unchanged and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.16",
+      "reading": "जपतरपरम्‌ कुत्सितेरपि वत्तन्तमेनो",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "2.colophon",
+      "reading": "आतच्रयस्मृतो",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "title": "Atri Smṛti, chapter 6",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 1 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (atri-ocr.txt). OCR witness, not a critical edition. The excerpt contains chapters 1–6 and ends with the final colophon and closing blessing.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/atri-ocr.txt",
+    "sha256": "5c6d885d845db30d9b2e42523456d45cb2207a61cee5ab237ae0bbd917f6f66d",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 1). Running page headers, standalone page numbers, stray OCR glyphs/markup (including !, ?, |, #, *, +, ©, ^, \\, £, braces/brackets, and parentheses), and trailing printed verse numerals are omitted; parentheses around OCR alternatives are treated as separators while their enclosed tokens are retained. Line breaks and all other OCR spellings, accents, apostrophes, ZWNJ characters, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, displaced, or absent; numbered units are labeled sequentially within each chapter (N.1...) and marker or grouping anomalies are recorded in the reading uncertainties. Chapter 6’s printed heading is not captured; chapter 6 is included through the final colophon and closing lines."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness’s printed token boundaries and order; no Devanagari spelling is silently normalised or repaired. Parentheses around OCR alternative readings are removed while their enclosed tokens are retained. OCR-corrupt readings are glossed with explicit uncertainty markers and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and often retain bracketed or explicit uncertainty markers.",
+  "verses": [
+    {
+      "number": "6.1",
+      "translation": "King of the gods, Indra of great splendor, ... best of the eloquent ... addressed Bṛhaspati.",
+      "words": [
+        {
+          "deva": "खरा",
+          "gloss": "?? [corrupt OCR]"
+        },
+        {
+          "deva": "क्रतुशतेरेवं",
+          "gloss": "thus from a hundred sacrifices? [corrupt OCR]"
+        },
+        {
+          "deva": "देवराजो",
+          "gloss": "king of the gods (Indra)"
+        },
+        {
+          "deva": "महाद्युतिः",
+          "gloss": "of great splendor"
+        },
+        {
+          "deva": "स्वगुरु",
+          "gloss": "own guru? [corrupt OCR, perhaps स्वर्ग]"
+        },
+        {
+          "deva": "वग्मिनां",
+          "gloss": "?? [corrupt OCR, perhaps वाग्मिनां (of eloquent ones)]"
+        },
+        {
+          "deva": "श्रेष्ठः",
+          "gloss": "best"
+        },
+        {
+          "deva": "पयप्रच्छदु",
+          "gloss": "?? [corrupt OCR, perhaps प्रतिच्छन्द]"
+        },
+        {
+          "deva": "हस्प",
+          "gloss": "?? [corrupt OCR, part of बृहस्पति]"
+        },
+        {
+          "deva": "तिम्‌",
+          "gloss": "?? [corrupt OCR, part of बृहस्पतिम्]"
+        }
+      ]
+    },
+    {
+      "number": "6.2",
+      "translation": "O blessed one, by what gift ... does one enjoy inexhaustible happiness? O great-souled one, you are the best of speakers—tell [me].",
+      "words": [
+        {
+          "deva": "भगवन्‌",
+          "gloss": "O blessed one"
+        },
+        {
+          "deva": "केन",
+          "gloss": "by what"
+        },
+        {
+          "deva": "द",
+          "gloss": "?? [corrupt OCR, maybe part of दानेन]"
+        },
+        {
+          "deva": "नेन",
+          "gloss": "?? [corrupt OCR, part of दानेन]"
+        },
+        {
+          "deva": "स्वगत",
+          "gloss": "heavenly? [corrupt OCR, perhaps स्वर्गतः]"
+        },
+        {
+          "deva": "सुखमेधते",
+          "gloss": "enjoys happiness [OCR fused]"
+        },
+        {
+          "deva": "यदक्षयं",
+          "gloss": "which is imperishable"
+        },
+        {
+          "deva": "महाभाग",
+          "gloss": "O great-souled one"
+        },
+        {
+          "deva": "त्वं",
+          "gloss": "you"
+        },
+        {
+          "deva": "ब्रूहि",
+          "gloss": "tell"
+        },
+        {
+          "deva": "वदताम्बर",
+          "gloss": "best of speakers? [corrupt OCR, perhaps वदतां वर]"
+        }
+      ]
+    },
+    {
+      "number": "6.3",
+      "translation": "He, the preceptor of the gods, Vācaspati of great splendor, Bṛhaspati, was asked by Indra and said...",
+      "words": [
+        {
+          "deva": "प्वं",
+          "gloss": "?? [corrupt OCR, perhaps पूर्वम्]"
+        },
+        {
+          "deva": "पृष्ठः",
+          "gloss": "asked? [corrupt OCR, perhaps पृष्टः]"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "इन्द्रेण",
+          "gloss": "by Indra"
+        },
+        {
+          "deva": "देवदेवपुरोहितः",
+          "gloss": "preceptor of the gods"
+        },
+        {
+          "deva": "वाचस्पतिमहातेजो",
+          "gloss": "Vācaspati of great splendor [fused]"
+        },
+        {
+          "deva": "वृहस्पति",
+          "gloss": "Bṛhaspati [for बृहस्पति]"
+        },
+        {
+          "deva": "रुवाच",
+          "gloss": "said [for उवाच]"
+        },
+        {
+          "deva": "ह",
+          "gloss": "?? [stray OCR / particle]"
+        }
+      ]
+    },
+    {
+      "number": "6.4",
+      "translation": "O Vāsava, even one bestowing gifts of gold, cows, and land ... enjoys happiness.",
+      "words": [
+        {
+          "deva": "हिरण्यदानं",
+          "gloss": "gift of gold"
+        },
+        {
+          "deva": "गोदान",
+          "gloss": "gift of cows"
+        },
+        {
+          "deva": "भूमिदानच्च",
+          "gloss": "and gift of land"
+        },
+        {
+          "deva": "वासव",
+          "gloss": "O Vāsava (Indra)"
+        },
+        {
+          "deva": "एतत्प्रयच्छमानोऽपि",
+          "gloss": "even one bestowing this"
+        },
+        {
+          "deva": "स्वणतः",
+          "gloss": "?? [corrupt OCR, perhaps स्वर्गतः]"
+        },
+        {
+          "deva": "सुखमेधते",
+          "gloss": "enjoys happiness"
+        }
+      ]
+    },
+    {
+      "number": "6.5",
+      "translation": "Gold, silver, cloth, jewels, gems, and goods ... he who gives ...",
+      "words": [
+        {
+          "deva": "सुवण",
+          "gloss": "gold [OCR for सुवर्ण]"
+        },
+        {
+          "deva": "रजतं",
+          "gloss": "silver"
+        },
+        {
+          "deva": "वस्रं",
+          "gloss": "cloth [OCR for वस्त्रं]"
+        },
+        {
+          "deva": "मणिरनः",
+          "gloss": "jewels and gems? [OCR for मणिरत्नं]"
+        },
+        {
+          "deva": "बसूनि",
+          "gloss": "goods / wealth [OCR for वसूनि]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "वमेव",
+          "gloss": "?? [corrupt OCR]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "भगदत्तं",
+          "gloss": "?? [corrupt OCR, perhaps भगवद्दत्तं]"
+        },
+        {
+          "deva": "वसुवां",
+          "gloss": "possessing wealth? [corrupt OCR]"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "प्रयच्छति",
+          "gloss": "gives"
+        }
+      ]
+    },
+    {
+      "number": "6.6",
+      "translation": "He should give land with seed and ...; as long as the sun's rays [shine] in the world, so long is he honored in heaven.",
+      "words": [
+        {
+          "deva": "फलाङ्कष्टं",
+          "gloss": "?? [corrupt OCR, perhaps फलाङ्कुरं]"
+        },
+        {
+          "deva": "महीं",
+          "gloss": "land"
+        },
+        {
+          "deva": "दयात्‌",
+          "gloss": "should give [OCR for दद्यात्]"
+        },
+        {
+          "deva": "सबीजां",
+          "gloss": "with seed"
+        },
+        {
+          "deva": "सध्यमालिनीम्‌",
+          "gloss": "?? [corrupt OCR, perhaps सस्यमालिनीम् (with rows of crops)]"
+        },
+        {
+          "deva": "यावत्‌",
+          "gloss": "as long as"
+        },
+        {
+          "deva": "सूर्यकरा",
+          "gloss": "the sun's rays"
+        },
+        {
+          "deva": "लोके",
+          "gloss": "in the world"
+        },
+        {
+          "deva": "तावत्‌",
+          "gloss": "so long"
+        },
+        {
+          "deva": "सगे",
+          "gloss": "in heaven [OCR for स्वर्गे]"
+        },
+        {
+          "deva": "महीयते",
+          "gloss": "is honored"
+        }
+      ]
+    },
+    {
+      "number": "6.colophon",
+      "translation": "Thus the Dharmaśāstra in the Ātreya Smṛti is complete.",
+      "words": [
+        {
+          "deva": "उति-आत्रेयस्रतौ",
+          "gloss": "thus, in the Ātreya Smṛti [corrupt OCR]"
+        },
+        {
+          "deva": "धमेशाख'",
+          "gloss": "Dharmaśāstra? [corrupt OCR]"
+        },
+        {
+          "deva": "सम्पूणेम",
+          "gloss": "complete [OCR for सम्पूर्णम्]"
+        }
+      ]
+    },
+    {
+      "number": "6.closing",
+      "translation": "May there be auspiciousness. Oṃ. ... homage.",
+      "words": [
+        {
+          "deva": "शुभमस्तु",
+          "gloss": "may there be auspiciousness"
+        },
+        {
+          "deva": "ॐ",
+          "gloss": "Oṃ"
+        },
+        {
+          "deva": "तत्सद्र",
+          "gloss": "Tat Sat? [corrupt OCR]"
+        },
+        {
+          "deva": "हमणेनमः",
+          "gloss": "?? [corrupt OCR, perhaps ब्रह्मणे नमः]"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "6.1",
+      "reading": "खरा क्रतुशतेरेवं स्वगुरु वग्मिनां पयप्रच्छदु हस्प तिम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. Chapter 6 begins after the chapter-5 colophon without a captured body heading; the OCR running header “स्वगसुखप्रापि फलम् । ३५१” and standalone page/header lines are omitted."
+    },
+    {
+      "unit": "6.2",
+      "reading": "द नेन स्वगत सुखमेधते वदताम्बर",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "6.3",
+      "reading": "प्वं पृष्ठः ह",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "6.4",
+      "reading": "स्वणतः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional."
+    },
+    {
+      "unit": "6.5",
+      "reading": "सुवण वस्रं मणिरनः बसूनि वमेव भगदत्तं वसुवां",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. A parenthetical OCR fragment “(५ च” is retained as वमेव / च with the printed numeral omitted; the verse marker is corrupt (plus sign), and line grouping is provisional."
+    },
+    {
+      "unit": "6.6",
+      "reading": "फलाङ्कष्टं दयात्‌ सध्यमालिनीम्‌ सगे",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. The printed marker reads ५ again (probably corrupt or displaced); labeled sequentially as 6.6."
+    },
+    {
+      "unit": "6.colophon",
+      "reading": "उति-आत्रेयस्रतौ धमेशाख' सम्पूणेम",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. Final colophon is reproduced in corrupt OCR spelling; it declares the Dharmaśāstra in the Ātreya Smṛti complete."
+    },
+    {
+      "unit": "6.closing",
+      "reading": "तत्सद्र हमणेनमः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s)); printed spellings and token boundaries are retained unchanged, and glosses/translation are provisional. Closing blessing and homage lines after the final colophon are included in OCR order; stray punctuation is omitted and corrupt forms are retained."
+    }
+  ]
+}
