@@ -1,0 +1,5001 @@
+{
+  "title": "Ausanasa Smṛti, chapter 5",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 3 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (ausanasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains nine chapters and ends with the chapter-nine and work colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
+    "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanagari spelling is silently normalised or repaired. OCR-corrupt or uncertain readings are marked in the gloss and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and frequently retain explicit bracketed uncertainty markers. Printed verse numerals are metadata only and are not included among the Sanskrit tokens.",
+  "verses": [
+    {
+      "number": "5.heading",
+      "translation": "Now the Fifth Chapter.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पञ्चमोऽध्यायः",
+          "gloss": "fifth chapter"
+        }
+      ]
+    },
+    {
+      "number": "5.topic",
+      "translation": "Description of the section on śrāddha.",
+      "words": [
+        {
+          "deva": "श्राद्धप्रकरणवर्णनम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.1",
+      "translation": "First, purifying with cow dung and water, having assembled all the Brahmins, he should invite them with [honored] good persons. [uncertain: OCR reads गोमयेनोदकेः पूव शोधयित्वा समादितः / सन्निपात्य द्विजान् सर्वान् साधुभिः सन्निमन्त्रयेत्]",
+      "words": [
+        {
+          "deva": "गोमयेनोदकेः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पूव",
+          "gloss": "formerly / prior (OCR of pūrva; uncertain)"
+        },
+        {
+          "deva": "शोधयित्वा",
+          "gloss": "having purified"
+        },
+        {
+          "deva": "समादितः",
+          "gloss": "having begun / undertaken (OCR spelling)"
+        },
+        {
+          "deva": "सन्निपात्य",
+          "gloss": "having assembled"
+        },
+        {
+          "deva": "द्विजान्‌",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "सर्वान्‌",
+          "gloss": "all"
+        },
+        {
+          "deva": "साधुभिः",
+          "gloss": "by the good"
+        },
+        {
+          "deva": "सन्निमन्त्रयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.2",
+      "translation": "“Tomorrow my śrāddha will take place”—[thus] he should announce it on the previous day.",
+      "words": [
+        {
+          "deva": "श्वो",
+          "gloss": "tomorrow"
+        },
+        {
+          "deva": "भविष्यति",
+          "gloss": "will be"
+        },
+        {
+          "deva": "मे",
+          "gloss": "my"
+        },
+        {
+          "deva": "श्राद्धः",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "पूर्वद्युरभिवक्ष्यति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.3",
+      "translation": "If it is impossible [to announce it on the previous day], [he should do so] as prescribed on the [same] day; hearing it, his ancestors, when the śrāddha rite is imminent... [uncertain: OCR reads असम्भवे परेदवां यथोक्तरक्षणेयुतम् / तस्य ते पितरः श्रुत्वा श्राद्धकार उपस्थिते]",
+      "words": [
+        {
+          "deva": "असम्भवे",
+          "gloss": "in default"
+        },
+        {
+          "deva": "परेदवां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यथोक्तरक्षणेयुतम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "पितरः",
+          "gloss": "the fathers"
+        },
+        {
+          "deva": "श्रुत्वा",
+          "gloss": "having heard"
+        },
+        {
+          "deva": "श्राद्धकार",
+          "gloss": "śrāddha time"
+        },
+        {
+          "deva": "उपस्थिते",
+          "gloss": "when arrived"
+        }
+      ]
+    },
+    {
+      "number": "5.4",
+      "translation": "...having meditated on one another in mind, they come together with the speed of mind; those ancestors, moving in the sky, arrive at [the place of] the Brahmins.",
+      "words": [
+        {
+          "deva": "अन्योन्यमनसा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ध्यात्वा",
+          "gloss": "having meditated"
+        },
+        {
+          "deva": "सम्पतन्ति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "मनोजवाः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ब्राह्मणास्ते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "समायान्ति",
+          "gloss": "come together"
+        },
+        {
+          "deva": "पितरो",
+          "gloss": "the fathers"
+        },
+        {
+          "deva": "ह्यन्तरिक्षगाः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.5",
+      "translation": "They remain as air-formed beings and, having eaten, depart to the final destination; and those invited Brahmins, when the śrāddha rite is at hand [uncertain: OCR reads आमच्त्रिताश्च ये विप्राः]...",
+      "words": [
+        {
+          "deva": "वायुभूताश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तिष्ठन्ति",
+          "gloss": "stand"
+        },
+        {
+          "deva": "भुक्तवा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "यान्ति",
+          "gloss": "go"
+        },
+        {
+          "deva": "पराङ्गतिम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "आमच्त्रिताश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "विप्राः",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "श्राद्धकार",
+          "gloss": "śrāddha time"
+        },
+        {
+          "deva": "उपस्थिते",
+          "gloss": "when arrived"
+        }
+      ]
+    },
+    {
+      "number": "5.6",
+      "translation": "...should be restrained, wholly devoted to chastity, free from anger, unhurried, truthful, and composed.",
+      "words": [
+        {
+          "deva": "वसेरन्नियताः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सवं",
+          "gloss": "all (OCR of sarvam; uncertain)"
+        },
+        {
+          "deva": "ब्रह्यचर्यपरायणाः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "अक्रोधनोऽत्वरो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "सत्यवादी",
+          "gloss": "truth-speaking"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "composed"
+        }
+      ]
+    },
+    {
+      "number": "5.7",
+      "translation": "At śrāddha one should avoid [heavy labor?], sexual intercourse, travel, and [other distractions?]; an invited Brahmin who does otherwise... [uncertain: OCR reads भरमैथुनमध्वानं श्राद्धमुग्बजयेज्पम् / आमन्त्रितो ब्राह्मणो वं योऽन्यस्य कुरुते क्षणम्]",
+      "words": [
+        {
+          "deva": "भरमैथुनमध्वानं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्राद्धमुग्बजयेज्पम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "आमन्त्रितो",
+          "gloss": "having informed [OCR form; cf. आमन्त्र्य]"
+        },
+        {
+          "deva": "ब्राह्मणो",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "वं",
+          "gloss": "vaṃ"
+        },
+        {
+          "deva": "योऽन्यस्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "performs"
+        },
+        {
+          "deva": "क्षणम्‌",
+          "gloss": "moment"
+        }
+      ]
+    },
+    {
+      "number": "5.8",
+      "translation": "A twice-born who, though invited, through delusion invites another [in his place] is a greater sinner than [the one he replaced] and is born as a dung-worm. [uncertain: OCR reads आमन््रयिता यो मोदहादन्यं वा मन्त्रयेत् द्विजः / स तक्मादधिकः पापी विष्ठटाकीरो हि जायते]",
+      "words": [
+        {
+          "deva": "आमन््रयिता",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "मोदहादन्यं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "मन्त्रयेत्‌",
+          "gloss": "he should consecrate with mantra"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "तक्मादधिकः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पापी",
+          "gloss": "the sinner"
+        },
+        {
+          "deva": "विष्ठटाकीरो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "जायते",
+          "gloss": "is born"
+        }
+      ]
+    },
+    {
+      "number": "5.9",
+      "translation": "A Brahmin invited to a śrāddha who has sexual intercourse incurs the guilt of killing a Brahmin and is born in the wombs of lower beings.",
+      "words": [
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "निमन्त्रितो",
+          "gloss": "invited"
+        },
+        {
+          "deva": "विभ्रो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "मैथुनं",
+          "gloss": "sexual intercourse"
+        },
+        {
+          "deva": "योऽधिगच्छति",
+          "gloss": "who has"
+        },
+        {
+          "deva": "बरह्महत्यामवाप्नोति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तियग्योनिषु",
+          "gloss": "uncertain OCR form (cf. in animal births)"
+        },
+        {
+          "deva": "जायते",
+          "gloss": "is born"
+        }
+      ]
+    },
+    {
+      "number": "5.10",
+      "translation": "A Brahmin who, though invited, foolishly travels on a journey—his ancestors for that month become eaters of dust. [uncertain: OCR reads तन्मासं पा्चभोजनम्]",
+      "words": [
+        {
+          "deva": "निमन्तरितश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "विप्रो",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "ह्यध्वानं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "दुमतिः",
+          "gloss": "uncertain OCR form (cf. of wicked mind)"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "become"
+        },
+        {
+          "deva": "पितरस्तस्य",
+          "gloss": "his ancestors"
+        },
+        {
+          "deva": "तन्मासं",
+          "gloss": "for that month"
+        },
+        {
+          "deva": "पा्चभोजनम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.11",
+      "translation": "A twice-born who, though invited to a śrāddha, [acts improperly]—his ancestors for that month become filth-eaters. [uncertain: OCR reads निमन्त्रितश्च यः श्राद्ध प्रकुर्यास्कख्ह् द्विजः]",
+      "words": [
+        {
+          "deva": "निमन्त्रितश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "प्रकुर्यास्कख्ह्‌ं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "भवन्ति",
+          "gloss": "become"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "तन्मासं",
+          "gloss": "for that month"
+        },
+        {
+          "deva": "पितरो",
+          "gloss": "the fathers"
+        },
+        {
+          "deva": "मलभोजनाः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.12",
+      "translation": "Therefore, invited to a śrāddha, a twice-born should be self-restrained, free from anger, devoted to purity, and one who has conquered his senses.",
+      "words": [
+        {
+          "deva": "तस्मान्निमन्त्रितः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "नियतात्मा",
+          "gloss": "self-controlled, of restrained mind"
+        },
+        {
+          "deva": "भवेद्‌",
+          "gloss": "would be"
+        },
+        {
+          "deva": "दिजः",
+          "gloss": "twice-born (OCR of द्विजः; uncertain)"
+        },
+        {
+          "deva": "अक्रोधनः",
+          "gloss": "free from anger"
+        },
+        {
+          "deva": "शोचपरः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कर्तां",
+          "gloss": "doer"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "जितेन्द्रियः",
+          "gloss": "with senses conquered"
+        }
+      ]
+    },
+    {
+      "number": "5.13",
+      "translation": "Having gone to the southern direction, he should gather darbha grass with concentration; he should take darbha with roots, and ... [uncertain: OCR reads समूलान्नाहरेद्वारि दक्षिणाभ्रान् सुनिम॑लान्].",
+      "words": [
+        {
+          "deva": "शोभते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दक्षिणां",
+          "gloss": "dakṣiṇā"
+        },
+        {
+          "deva": "गत्वा",
+          "gloss": "having gone"
+        },
+        {
+          "deva": "दिशं",
+          "gloss": "direction"
+        },
+        {
+          "deva": "दर्भात्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "composed"
+        },
+        {
+          "deva": "समूलान्नाहरेद्वारि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दक्षिणाभ्रान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सुनिम॑लान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.14",
+      "translation": "He should plaster with cow dung a pure, secluded spot sloping southward and marked by auspicious signs. [uncertain: OCR reads दक्षिणाप्रवणं ज्िग्ध विभक्तशुभलक्षणम्]",
+      "words": [
+        {
+          "deva": "दक्षिणाप्रवणं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ज्िग्ध",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विभक्तशुभलक्षणम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "शुचि",
+          "gloss": "pure"
+        },
+        {
+          "deva": "देशं",
+          "gloss": "place"
+        },
+        {
+          "deva": "विविक्तश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "गोमयेनोपलेपयेत्‌",
+          "gloss": "let him smear with cow-dung"
+        }
+      ]
+    },
+    {
+      "number": "5.15",
+      "translation": "On riverbanks, at sacred tīrthas, on one's own land, on mountain slopes, and in secluded places, the ancestors are pleased with what is given.",
+      "words": [
+        {
+          "deva": "नदीतीरेषु",
+          "gloss": "at river banks"
+        },
+        {
+          "deva": "तीथषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्वभूमौ",
+          "gloss": "uncertain OCR form (cf. on the ground)"
+        },
+        {
+          "deva": "गिरिसानुषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विविक्तषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तुष्यन्ति",
+          "gloss": "are satisfied"
+        },
+        {
+          "deva": "दत्तेन",
+          "gloss": "by the dattaka (dattina/dattena)"
+        },
+        {
+          "deva": "पितरस्तथा",
+          "gloss": "the fathers likewise"
+        }
+      ]
+    },
+    {
+      "number": "5.16",
+      "translation": "But one should not offer the ancestral piṇḍas on another's land; on account of ownership he would be harmed; a man does so from delusion.",
+      "words": [
+        {
+          "deva": "परस्य",
+          "gloss": "of another"
+        },
+        {
+          "deva": "भूमिभागे",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पितृणां",
+          "gloss": "of the fathers"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "निवपेत्‌",
+          "gloss": "should offer/put"
+        },
+        {
+          "deva": "स्वामितवात्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "विहन्येत",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "मोहाद्यक्कियते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "man"
+        }
+      ]
+    },
+    {
+      "number": "5.17",
+      "translation": "Forests, holy mountains, sacred tīrthas, and shrines—all these are said to be unowned; [he may offer] there. [uncertain: OCR reads सर्वाण्यस्वामिकाल्याह नंदि तेषु परिह]",
+      "words": [
+        {
+          "deva": "अटव्यः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पवता",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पुण्या",
+          "gloss": "holy"
+        },
+        {
+          "deva": "स्तीर्थान्यायतनानि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सर्वाण्यस्वामिकाल्याह",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नंदि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तेषु",
+          "gloss": "in them"
+        },
+        {
+          "deva": "परिह",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.18",
+      "translation": "There the twice-born should [offer?] ...; all that is offered demonically? dries up, or [is lost?] with goats? [uncertain: OCR reads तिरश्चावकिरेत्तत्र सबेतो बन्धयेद् द्विजः / असुरोपदतं सवं तिः शुष्यत्यजेन वा]",
+      "words": [
+        {
+          "deva": "तिरश्चावकिरेत्तत्र",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सबेतो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बन्धयेद्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "असुरोपदतं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सवं",
+          "gloss": "all (OCR of sarvam; uncertain)"
+        },
+        {
+          "deva": "तिः",
+          "gloss": "ending of ... (OCR uncertain)"
+        },
+        {
+          "deva": "शुष्यत्यजेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        }
+      ]
+    },
+    {
+      "number": "5.19",
+      "translation": "Then he should prepare food with many preparations and seasonings, chewables, drinkables, and abundant, as well as he is able. [uncertain: OCR reads नेकन्यञ्जनमन्ययम् / यथा शत्तयुपकस्पयेत्]",
+      "words": [
+        {
+          "deva": "ततोऽन्नं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बहुसंस्कारं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नेकन्यञ्जनमन्ययम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चोष्यं",
+          "gloss": "suckable food"
+        },
+        {
+          "deva": "पेयं",
+          "gloss": "drinkable food"
+        },
+        {
+          "deva": "समृद्ध",
+          "gloss": "prosperity"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "शत्तयुपकस्पयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.20",
+      "translation": "Then, after midday has passed, approaching the Brahmins [who have bathed?], he should offer water for washing as is proper. [uncertain: OCR reads टप्तखोमनखान् द्विजान् / अभिगम्य यथामाग प्रयच्छहन्तधावनम्]",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "निवृत्ते",
+          "gloss": "when ceased"
+        },
+        {
+          "deva": "मध्याह्न",
+          "gloss": "midday"
+        },
+        {
+          "deva": "टप्तखोमनखान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजान्‌",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "अभिगम्य",
+          "gloss": "having approached"
+        },
+        {
+          "deva": "यथामाग",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रयच्छहन्तधावनम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.21",
+      "translation": "For them he should provide unguent, bathing, and bathing requisites separately; vessels of udumbara wood? and honor the deities first. [uncertain: OCR reads प्रथगिधम् / पात्ररोदुम्बरोद॑चाद्रश्वदेवं तु पूवकम्]",
+      "words": [
+        {
+          "deva": "तेटमभ्यञ्जनं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्नानं",
+          "gloss": "bathing"
+        },
+        {
+          "deva": "स्नानीयं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "प्रथगिधम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पात्ररोदुम्बरोद॑चाद्रश्वदेवं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पूवकम्‌",
+          "gloss": "previously / according to rule? [OCR corrupt for पूर्वकम्]"
+        }
+      ]
+    },
+    {
+      "number": "5.22",
+      "translation": "There, having bathed and returned, with palms joined, he should offer foot-water and sipping-water, with a covering, in due order. [uncertain: OCR reads प्रयुस्थानकृताञ्जलिः / सप्रच्छद्ययथाक्रमम्]",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "स्नात्वा",
+          "gloss": "having bathed"
+        },
+        {
+          "deva": "निव्त्तभ्यः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रयुस्थानकृताञ्जलिः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पाद्यमाचमनीयं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "सप्रच्छद्ययथाक्रमम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.23",
+      "translation": "Those Brahmins who were previously invited but who dispute here [uncertain: OCR reads ये चात्र विवदेरन् वे विप्राः पूर्वं निमन्त्रिताः]; their seats should face east and be spread with darbha. [uncertain: सदरभापहितानि च]",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "चात्र",
+          "gloss": "and here"
+        },
+        {
+          "deva": "विवदेरन्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "विप्राः",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "पूर्वं",
+          "gloss": "first"
+        },
+        {
+          "deva": "निमन्त्रिताः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्राङ्‌",
+          "gloss": "before"
+        },
+        {
+          "deva": "मुखान्यासनान्येषां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सदरभापहितानि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "5.24",
+      "translation": "Seats with darbha tips pointing south, sprinkled with sesame-water? [uncertain: तिरोदकेः], on them he should seat these Brahmins who are like gods.",
+      "words": [
+        {
+          "deva": "दक्षिणाग्रेकदर्भाणि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रोक्षितानि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तिरोदकेः",
+          "gloss": "unclear OCR form (unresolved; no reliable lexicon match) [OCR uncertain]"
+        },
+        {
+          "deva": "तेषुपवेशयेदेतान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ब्राह्मणान्‌",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "देवकल्पकान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.25",
+      "translation": "Having resolved [the offerings] with [the mantra] “asya...”, separately: two for the gods facing east, and three facing north. [uncertain: OCR reads अस्यन्भ्यमिति संकल्प्य स्वासिर॑स्थे प्रथक् प्रथक् / द्रौ देवे प्राङ् मुखौ पिग्ये त्रयश्चोदड मुखास्तथा]",
+      "words": [
+        {
+          "deva": "अस्यन्भ्यमिति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "संकल्प्य",
+          "gloss": "having resolved"
+        },
+        {
+          "deva": "स्वासिर॑स्थे",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रथक्‌",
+          "gloss": "separately"
+        },
+        {
+          "deva": "प्रथक्‌",
+          "gloss": "separately"
+        },
+        {
+          "deva": "द्रौ",
+          "gloss": "wood? (unclear OCR; uncertain)"
+        },
+        {
+          "deva": "देवे",
+          "gloss": "in the deity"
+        },
+        {
+          "deva": "प्राङ्‌",
+          "gloss": "before"
+        },
+        {
+          "deva": "मुखौ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पिग्ये",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "त्रयश्चोदड",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "मुखास्तथा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.26",
+      "translation": "One Brahmin each may be there, and likewise for the maternal ancestors; [he should consider] honor, place and time, purity, and the excellence of the Brahmins. [uncertain: OCR reads पङ्चंतान्विस्तरोहन्ति तस्मेनेहेत विस्तरम्]",
+      "words": [
+        {
+          "deva": "एककं",
+          "gloss": "one / single"
+        },
+        {
+          "deva": "व्रा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भवेत्तत्र",
+          "gloss": "should be there"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "मातामहेष्वपि",
+          "gloss": "among maternal ancestors also"
+        },
+        {
+          "deva": "सत्कियां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "देशकारौ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शौचं",
+          "gloss": "purification"
+        },
+        {
+          "deva": "ब्राह्मणसम्पदम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पङ्चंतान्विस्तरोहन्ति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तस्मेनेहेत",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विस्तरम्‌",
+          "gloss": "expanse / extensively (uncertain form)"
+        }
+      ]
+    },
+    {
+      "number": "5.27",
+      "translation": "Or he may feed a single Brahmin who has crossed the Veda, endowed with [good qualities?], and free from [faults?]. [uncertain: OCR reads भ्रुतिशीखादिसम्पन्नमरक्षणवि वजितम्]",
+      "words": [
+        {
+          "deva": "अथवा",
+          "gloss": "or"
+        },
+        {
+          "deva": "भोजयेदेकं",
+          "gloss": "he should feed one"
+        },
+        {
+          "deva": "ब्राह्मणं",
+          "gloss": "a brāhmaṇa"
+        },
+        {
+          "deva": "वेदपारगम्‌",
+          "gloss": "gone to the far shore of the Veda / Veda-knowing"
+        },
+        {
+          "deva": "भ्रुतिशीखादिसम्पन्नमरक्षणवि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वजितम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.28",
+      "translation": "Food in an auspicious vessel from a self-purified man; in a temple of the gods it proceeds [as offering?] in the three worlds. [uncertain: OCR reads देब्रतायतने चमे त्रिखोकात् सम्प्रवत्तते]",
+      "words": [
+        {
+          "deva": "प्रशस्तपात्रो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चान्नन्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सवेस्मात्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रयतात्मनः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "देब्रतायतने",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चमे",
+          "gloss": "and of me (OCR uncertain)"
+        },
+        {
+          "deva": "त्रिखोकात्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सम्प्रवत्तते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.29",
+      "translation": "After eating? he should place that food in the fire and give it to a brahmacārin; a mendicant or brahmacārin who has come for food. [uncertain: OCR reads प्राश्येदप्नौ / भिष्चुको ब्रह्मचारीव भोजनाथेमुपस्थितः]",
+      "words": [
+        {
+          "deva": "प्राश्येदप्नौ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तदन्नन्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दद्याच्च",
+          "gloss": "and he should give"
+        },
+        {
+          "deva": "ब्रह्मचारिणे",
+          "gloss": "to a brahmacārin"
+        },
+        {
+          "deva": "भिष्चुको",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ब्रह्मचारीव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भोजनाथेमुपस्थितः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.30",
+      "translation": "While they are seated, he should feed [them] the śrāddha food, even [the last?]; where a guest does not eat, that śrāddha does not become acceptable. [uncertain: OCR reads कामन्तमपि भोजयेत् / न तच्छद्ध' प्रकाश्यते]",
+      "words": [
+        {
+          "deva": "उपविष्टेषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यच्छाद्ध",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कामन्तमपि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भोजयेत्‌",
+          "gloss": "should feed"
+        },
+        {
+          "deva": "अतिथि",
+          "gloss": "guest"
+        },
+        {
+          "deva": "यत्र",
+          "gloss": "where"
+        },
+        {
+          "deva": "नाश्नाति",
+          "gloss": "he does not eat"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तच्छद्ध'",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रकाश्यते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.31",
+      "translation": "Therefore guests are to be honored in śrāddha rites; the śrāddha takes pleasure in guests, [and] in the twice-born who eat [it]. [uncertain: OCR reads प्रयन्नत्तीथेषु / अतीये रमते श्राद्धं]",
+      "words": [
+        {
+          "deva": "तस्मात्‌",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "प्रयन्नत्तीथेषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पूज्या",
+          "gloss": "to be honored"
+        },
+        {
+          "deva": "अ",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तिथयो",
+          "gloss": "tithis"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "अतीये",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "रमते",
+          "gloss": "delights"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "भुञ्जते",
+          "gloss": "eat"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "द्विजातयः",
+          "gloss": "twice-born"
+        }
+      ]
+    },
+    {
+      "number": "5.32",
+      "translation": "These go to the womb of a crow—no doubt: the deficient-limbed, the fallen, the leper, and the [merchant with a deformed nose?]. [uncertain: OCR reads काकयोनि ब्रजन्त्येते द्वा चव न संशयः / वणिक्युक्रसनासिकः]",
+      "words": [
+        {
+          "deva": "काकयोनि",
+          "gloss": "crow's womb"
+        },
+        {
+          "deva": "ब्रजन्त्येते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्वा",
+          "gloss": "uncertain OCR form (cf. having given)"
+        },
+        {
+          "deva": "चव",
+          "gloss": "and ? [unc.]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        },
+        {
+          "deva": "हीनाङ्गः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पतितः",
+          "gloss": "fallen"
+        },
+        {
+          "deva": "कुष्टी",
+          "gloss": "leprous [OCR form; cf. कुष्ठी]"
+        },
+        {
+          "deva": "वणिक्युक्रसनासिकः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.33",
+      "translation": "A cock, a boar, a dog, [and the like] are to be kept far from śrāddha; he should not touch a mleccha or a menstruating woman. [uncertain: OCR reads बञ्या; श्राद्ध षु दृरतः / वी मत्समश्चचि म्लेच्छं न ख्पुरोच्च रजस्वलाम्]",
+      "words": [
+        {
+          "deva": "कुक्कुटः",
+          "gloss": "a rooster"
+        },
+        {
+          "deva": "शूकरश्वानो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बञ्या",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "षु",
+          "gloss": "among (continuation)"
+        },
+        {
+          "deva": "दृरतः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वी",
+          "gloss": "vī (seed syllable?) (OCR uncertain)"
+        },
+        {
+          "deva": "मत्समश्चचि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "म्लेच्छं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ख्पुरोच्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "रजस्वलाम्‌",
+          "gloss": "menstruating"
+        }
+      ]
+    },
+    {
+      "number": "5.34",
+      "translation": "He should avoid one wearing blue/red-ochre robes and heretics; whatever sinful act is done there against the Brahmins... [uncertain: OCR reads यत् तत्र क्रियते कम पेतकं ब्राह्मणान् प्रति]",
+      "words": [
+        {
+          "deva": "नीटकाषायवसनं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पाषण्डांश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विवजयेत्‌",
+          "gloss": "should avoid (uncertain OCR; perhaps विवर्जयेत्)"
+        },
+        {
+          "deva": "यत्‌",
+          "gloss": "which"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there"
+        },
+        {
+          "deva": "क्रियते",
+          "gloss": "is done"
+        },
+        {
+          "deva": "कम",
+          "gloss": "action"
+        },
+        {
+          "deva": "पेतकं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ब्राह्मणान्‌",
+          "gloss": "brāhmaṇas"
+        },
+        {
+          "deva": "प्रति",
+          "gloss": "toward"
+        }
+      ]
+    },
+    {
+      "number": "5.35",
+      "translation": "Then the worship of the Viśvadevas should be performed; as they are seated, he should honor them all with incense and the like. [uncertain: OCR reads तत्सवेमेव कत्त्यं बेश्वदेवस्य पूजनम् / यथोपविष्टान् सर्वोस्तानलकर्याद्धिमूषणेः]",
+      "words": [
+        {
+          "deva": "तत्सवेमेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कत्त्यं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बेश्वदेवस्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पूजनम्‌",
+          "gloss": "worship"
+        },
+        {
+          "deva": "यथोपविष्टान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सर्वोस्तानलकर्याद्धिमूषणेः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.36",
+      "translation": "With the mantra “yā divyāḥ” he should place [the offering] in their hands; he should give fragrant garlands, incense, and the rest as he is able. [uncertain: OCR reads हस्तेव्वष्य]",
+      "words": [
+        {
+          "deva": "या",
+          "gloss": "who"
+        },
+        {
+          "deva": "दिव्या",
+          "gloss": "divine"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "मन्त्रेण",
+          "gloss": "with the mantra"
+        },
+        {
+          "deva": "हस्तेव्वष्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विनिक्षिपेत्‌",
+          "gloss": "he should deposit"
+        },
+        {
+          "deva": "प्रदद्याद्‌",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "गन्धमाल्यानि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "धूपादीनि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "शक्तितः",
+          "gloss": "according to ability"
+        }
+      ]
+    },
+    {
+      "number": "5.37",
+      "translation": "Then, with the sacred cord over the right shoulder (apasavya) and facing south for the ancestors, the wise one should invoke them with the mantra beginning “uśantas tava.” [uncertain: OCR reads आवाहनं ततः कुयादुशन्तस्तवेत्यचा बुधः]",
+      "words": [
+        {
+          "deva": "अपसव्यं",
+          "gloss": "apasavya (thread over right shoulder)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "पितृणां",
+          "gloss": "of the fathers"
+        },
+        {
+          "deva": "दक्षिणामुखः",
+          "gloss": "facing south"
+        },
+        {
+          "deva": "आवाहनं",
+          "gloss": "invocation"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "कुयादुशन्तस्तवेत्यचा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बुधः",
+          "gloss": "a wise man"
+        }
+      ]
+    },
+    {
+      "number": "5.38",
+      "translation": "Having invoked them and received permission, he should murmur “āyāntu naḥ...”; [with] “śaṃ no devīḥ” over the water vessel, and “tilaḥ (sesame) art thou”—then sesame seeds. [uncertain: OCR reads जपेदायन्तु न स्ततः / शन्नो देव्युदक पात्र तिलोऽसीति]",
+      "words": [
+        {
+          "deva": "आवाह्य",
+          "gloss": "having invoked"
+        },
+        {
+          "deva": "तदनुज्ञातो",
+          "gloss": "permitted by them (fused)"
+        },
+        {
+          "deva": "जपेदायन्तु",
+          "gloss": "he should recite 'Āyantu' (fused)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "स्ततः",
+          "gloss": "...? (uncertain OCR; स्ततः)"
+        },
+        {
+          "deva": "शन्नो",
+          "gloss": "'śaṃ no'"
+        },
+        {
+          "deva": "देव्युदक",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पात्र",
+          "gloss": "vessel"
+        },
+        {
+          "deva": "तिलोऽसीति",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तिलांस्तथा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.39",
+      "translation": "Having deposited [the offering] and given [it] into their hands as before, then, composed, he should place all the ... in a vessel. [uncertain: OCR reads क्षिप्त्वा चार्यं तथा पूर्व दस्वा हस्तेषु वे पुनः / संखरावांश्च ततः सर्वान् पात्रीकुर्यात् समाहितः]",
+      "words": [
+        {
+          "deva": "क्षिप्त्वा",
+          "gloss": "having thrown"
+        },
+        {
+          "deva": "चार्यं",
+          "gloss": "uncertain OCR form (cf. कार्यं: to be done)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "पूर्व",
+          "gloss": "the former"
+        },
+        {
+          "deva": "दस्वा",
+          "gloss": "uncertain OCR form (cf. having given)"
+        },
+        {
+          "deva": "हस्तेषु",
+          "gloss": "in their hands"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "संखरावांश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "सर्वान्‌",
+          "gloss": "all"
+        },
+        {
+          "deva": "पात्रीकुर्यात्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "composed"
+        }
+      ]
+    },
+    {
+      "number": "5.40",
+      "translation": "Together with the ancestors, having set down the vessel, he will make [the offering] in the fire and cover the food praised with ghee. [uncertain: OCR reads हयध्येपात्रं निधाय च / अम्नौ करिष्येसाद्ाय प्च्छदन्नं धृतष्टुतम्]",
+      "words": [
+        {
+          "deva": "पितभिः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सममेतेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "हयध्येपात्रं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "निधाय",
+          "gloss": "having placed"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अम्नौ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "करिष्येसाद्‌ाय",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्च्छदन्नं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "धृतष्टुतम्‌",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.41",
+      "translation": "Permitted with [the words] “kuruṣva” (“do it”), he should offer the oblation wearing the sacred thread in the normal position; the homa is to be performed by one wearing the yajñopavīta and holding kuśa grass.",
+      "words": [
+        {
+          "deva": "कुरष्वेति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ह्यनुज्ञातो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "जुहुयादुपवीतवत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यज्ञोपवीतिना",
+          "gloss": "by one wearing the sacred thread"
+        },
+        {
+          "deva": "होमः",
+          "gloss": "oblation"
+        },
+        {
+          "deva": "कन्तव्यं",
+          "gloss": "to be done [OCR form; cf. कर्तव्यं]"
+        },
+        {
+          "deva": "कुशपाणिना",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.42",
+      "translation": "With the sacred thread over the right shoulder (prācīnāvīta) he should make the homa for the ancestors; for the Viśvadevas [with the thread in normal position]; he should ... and wait upon the gods. [uncertain: OCR reads दक्षिणं पातयेज्ञ।नु देवान् परिचरर्तद्]",
+      "words": [
+        {
+          "deva": "प्राचीनावीतकः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पितयं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वेश्वदेवं",
+          "gloss": "Vaiśvadeva (OCR of वैश्वदेवं)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "होमयेत्‌",
+          "gloss": "uncertain OCR form (cf. should appease)"
+        },
+        {
+          "deva": "दक्षिणं",
+          "gloss": "right"
+        },
+        {
+          "deva": "पातयेज्ञ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नु",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "देवान्‌",
+          "gloss": "the gods"
+        },
+        {
+          "deva": "परिचरर्तद्‌ा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.43",
+      "translation": "He should offer to Soma, who has the ancestors [as his portion], with “svadhā namaḥ”; then to Agni Kavyavāhana (the carrier of offerings to the departed) with “svadhā.”",
+      "words": [
+        {
+          "deva": "सोमाय",
+          "gloss": "to Soma"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "पितृमते",
+          "gloss": "accompanied by the fathers"
+        },
+        {
+          "deva": "स्वधा",
+          "gloss": "svadhā"
+        },
+        {
+          "deva": "नम",
+          "gloss": "homage"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "त्रन्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "अग्नये",
+          "gloss": "to Agni"
+        },
+        {
+          "deva": "कञ्यवाहनाय",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्वधेति",
+          "gloss": "uncertain OCR/provisional form (cf. स्वधे: in svadha)"
+        },
+        {
+          "deva": "जुहुयात्ततः",
+          "gloss": "he should offer then"
+        }
+      ]
+    },
+    {
+      "number": "5.44",
+      "translation": "In the absence of fire, he should establish it in the hand of a Brahmin, or near Mahādeva, or in a cow-pen, with full preparation.",
+      "words": [
+        {
+          "deva": "अग्न्यभावे",
+          "gloss": "in absence of fire"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "विप्रस्य",
+          "gloss": "of a brahmin"
+        },
+        {
+          "deva": "पाणवेवोपपादयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "महादेवान्तिके",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वाथ",
+          "gloss": "or"
+        },
+        {
+          "deva": "गोष्ठे",
+          "gloss": "in the cow-pen"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "सुसमादितः",
+          "gloss": "well composed (OCR uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.45",
+      "translation": "Then, permitted by them, having circumambulated the gods, he should prepare the ground with cow dung and ... for his own deity. [uncertain: OCR reads गोमयेनोपक्िप्योव्यां कुर्यात् स्वस्यच देवतम्]",
+      "words": [
+        {
+          "deva": "ततस्तेरभ्यनुज्ञातो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "देवप्रदक्षिणम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "गोमयेनोपक्िप्योव्यां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "should do"
+        },
+        {
+          "deva": "स्वस्यच",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "देवतम्‌",
+          "gloss": "deity"
+        }
+      ]
+    },
+    {
+      "number": "5.46",
+      "translation": "A four-cornered maṇḍala, or an auspicious one elevated toward the south; he should ... its middle three times with water and with darbha. [uncertain: OCR reads मण्डं चतुरखं वा दक्षिण चोन्नतं शुभम् / त्रिरुदधिखेत्तस्य मध्यं दर्भणकेन चेव हि]",
+      "words": [
+        {
+          "deva": "मण्डं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चतुरखं",
+          "gloss": "four-cornered? (uncertain OCR; perhaps चतुरश्रम्)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "दक्षिण",
+          "gloss": "as dakṣiṇā fee"
+        },
+        {
+          "deva": "चोन्नतं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "शुभम्‌",
+          "gloss": "auspicious"
+        },
+        {
+          "deva": "त्रिरुदधिखेत्तस्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "मध्यं",
+          "gloss": "middle"
+        },
+        {
+          "deva": "दर्भणकेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        }
+      ]
+    },
+    {
+      "number": "5.47",
+      "translation": "Then, spreading darbha grass at that spot with tips pointing south, he should place three piṇḍas there, [with] the haviṣ offerings, composed.",
+      "words": [
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "संस्तीयं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तत्‌",
+          "gloss": "that"
+        },
+        {
+          "deva": "स्थाने",
+          "gloss": "place"
+        },
+        {
+          "deva": "दर्मान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "दक्षिणाग्रकान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "त्रीन्‌",
+          "gloss": "three"
+        },
+        {
+          "deva": "पिण्डान्निवेपेत्ततर",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "हविःरोषान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "composed"
+        }
+      ]
+    },
+    {
+      "number": "5.48",
+      "translation": "Then the piṇḍas there ... for those who share the remnant (lepa-bhāgin); among them with water, then having sipped water, having sipped three times ... [uncertain: OCR reads द् प्यपिण्डां स्ततस्तत्र निगरज्याल्छेपभागिनाम् / तेष्वद्भष्वथाचम्य त्रिराचम्य शनेरसून्]",
+      "words": [
+        {
+          "deva": "द्‌प्यपिण्डां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्ततस्तत्र",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "निगरज्याल्छेपभागिनाम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तेष्वद्भष्वथाचम्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "त्रिराचम्य",
+          "gloss": "having sipped three times"
+        },
+        {
+          "deva": "शनेरसून्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.49",
+      "translation": "He should pour the leftover water slowly near the piṇḍas; then, having ... he should ... those piṇḍas with composure. [uncertain: OCR reads अवक्षिप्यावहन्यात्तान् पिण्डान् यथा समाहितः]",
+      "words": [
+        {
+          "deva": "उदकं",
+          "gloss": "water"
+        },
+        {
+          "deva": "निनयेच्छेषं",
+          "gloss": "let him pour the remainder"
+        },
+        {
+          "deva": "शनेः",
+          "gloss": "uncertain OCR form (cf. slowly)"
+        },
+        {
+          "deva": "पिण्डान्तिके",
+          "gloss": "near the piṇḍas"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "अवक्षिप्यावहन्यात्तान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पिण्डान्‌",
+          "gloss": "morsels"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "composed"
+        }
+      ]
+    },
+    {
+      "number": "5.50",
+      "translation": "Then he should feed a twice-born according to rule with the food remaining after the piṇḍas; here he should reverence the six—the ancestors and the gods. [uncertain: OCR reads षडप्यत्र नमस्कुर्यात् पितृन् देवांश्च घमेवित्]",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पिण्डावरिष्टान्न",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विधिना",
+          "gloss": "rule"
+        },
+        {
+          "deva": "भोजयेद्‌",
+          "gloss": "should feed"
+        },
+        {
+          "deva": "द्िजम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "षडप्यत्र",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नमस्कुर्यात्‌",
+          "gloss": "should pay homage"
+        },
+        {
+          "deva": "पितृन्‌",
+          "gloss": "fathers / ancestors"
+        },
+        {
+          "deva": "देवांश्च",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "घमेवित्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.51",
+      "translation": "If during the śrāddha meal the lamp goes out, one should not eat the food again; having eaten, he should perform the cāndrāyaṇa vow.",
+      "words": [
+        {
+          "deva": "श्राद्धभोजनकाटे",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "दीपो",
+          "gloss": "lamp"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "विनश्यति",
+          "gloss": "perishes"
+        },
+        {
+          "deva": "पुनर",
+          "gloss": "uncertain OCR form (cf. again)"
+        },
+        {
+          "deva": "न्नं",
+          "gloss": "-food (split form of anna)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "भोक्तव्यं",
+          "gloss": "to be eaten"
+        },
+        {
+          "deva": "भुक्तवा",
+          "gloss": "having eaten"
+        },
+        {
+          "deva": "चान्द्रायणं",
+          "gloss": "cāndrāyaṇa"
+        },
+        {
+          "deva": "चरेत्‌",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "5.52",
+      "translation": "He should give various black-gram dishes and pastries, with sapid milk-rice; lentil soup, vegetables, fruits, milk, curds, ghee, and honey. [uncertain: OCR reads माषानपुपान्विविधान्दद्यात् सरसपायसम् / सूपशाकफखानिष्टान्]",
+      "words": [
+        {
+          "deva": "माषानपुपान्विविधान्दद्यात्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सरसपायसम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सूपशाकफखानिष्टान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पयो",
+          "gloss": "milk"
+        },
+        {
+          "deva": "दधि",
+          "gloss": "curds"
+        },
+        {
+          "deva": "घृतं",
+          "gloss": "ghee"
+        },
+        {
+          "deva": "मधु",
+          "gloss": "honey"
+        }
+      ]
+    },
+    {
+      "number": "5.53",
+      "translation": "And food according to desire, ... ; whatever is desired by the chief Brahmins, all that he should present. [uncertain: OCR reads विधिसम्भक््यपेयकम्]",
+      "words": [
+        {
+          "deva": "अन्नञ्चेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यथाकामं",
+          "gloss": "according to desire"
+        },
+        {
+          "deva": "विधिसम्भक््यपेयकम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यद्यदिष्टं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजेन्द्राणां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तत्तत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सव",
+          "gloss": "all (uncertain OCR form; cf. सर्व)"
+        },
+        {
+          "deva": "निवेदयेत्‌",
+          "gloss": "he should offer"
+        }
+      ]
+    },
+    {
+      "number": "5.54",
+      "translation": "Various grains and ... , various ... , and hot food should be given to the twice-born by one desiring prosperity. [uncertain: OCR reads धान्यांस्तिखाश्च विविधाः शकरा विविधा स्तथा / श्रय इच्छता]",
+      "words": [
+        {
+          "deva": "धान्यांस्तिखाश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विविधाः",
+          "gloss": "various"
+        },
+        {
+          "deva": "शकरा",
+          "gloss": "sugar? [unc.]"
+        },
+        {
+          "deva": "विविधा",
+          "gloss": "various"
+        },
+        {
+          "deva": "स्तथा",
+          "gloss": "and likewise (printed split/continuation of तथा)"
+        },
+        {
+          "deva": "उष्णमन्नं",
+          "gloss": "warm food"
+        },
+        {
+          "deva": "द्विजातिभ्यो",
+          "gloss": "to the twice-born"
+        },
+        {
+          "deva": "दातव्यं",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "श्रय",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "इच्छता",
+          "gloss": "by one desiring"
+        }
+      ]
+    },
+    {
+      "number": "5.55",
+      "translation": "Other than fruits, roots, and drinks, he should not let tears fall, should not become angry, and should not speak falsehood. [uncertain: OCR reads अन्यत्र फलमूटेभ्यः पानकेभ्य स्तथेव च / नाश्रूणि पातयेज्नातु न कप्यान्नानृतं वदेत्]",
+      "words": [
+        {
+          "deva": "अन्यत्र",
+          "gloss": "except"
+        },
+        {
+          "deva": "फलमूटेभ्यः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पानकेभ्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्तथेव",
+          "gloss": "and likewise (OCR uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "नाश्रूणि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पातयेज्नातु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कप्यान्नानृतं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वदेत्‌",
+          "gloss": "would speak"
+        }
+      ]
+    },
+    {
+      "number": "5.56",
+      "translation": "He should not [serve] food with his foot, nor shake it; what is given in anger or in haste,",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पादेन",
+          "gloss": "with the foot"
+        },
+        {
+          "deva": "स्रोदन्नं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चेनमवधूनयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "क्रोधेनेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "यदत्तं",
+          "gloss": "what is given"
+        },
+        {
+          "deva": "यद्‌",
+          "gloss": "whatever"
+        },
+        {
+          "deva": "दत्तं",
+          "gloss": "given"
+        },
+        {
+          "deva": "त्वरया",
+          "gloss": "in haste"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        }
+      ]
+    },
+    {
+      "number": "5.57",
+      "translation": "...and what is offered sinfully—the yātudhānas consume; he should not stand with [wet?] limbs in the presence of the twice-born. [uncertain: OCR reads यातुधाना विद्टुम्पन्ति / स्िन्नगात्रो न तिष्ठेत सन्निधौ तु दिजन्मनाम्]",
+      "words": [
+        {
+          "deva": "यातुधाना",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विद्टुम्पन्ति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यच्च",
+          "gloss": "and what"
+        },
+        {
+          "deva": "पापोपपादितम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्िन्नगात्रो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तिष्ठेत",
+          "gloss": "one should stand"
+        },
+        {
+          "deva": "सन्निधौ",
+          "gloss": "in presence (sannidhau)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "दिजन्मनाम्‌",
+          "gloss": "of the twice-born (OCR uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.58",
+      "translation": "He should not look at crows and the like, nor drive away birds; for the ancestors, assuming that form, come there desiring to eat.",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पश्येत",
+          "gloss": "sees (OCR uncertain; cf. पश्यति)"
+        },
+        {
+          "deva": "काकादीन्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पक्षिणस्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वारयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तद्रुपाः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पितर",
+          "gloss": "O fathers"
+        },
+        {
+          "deva": "स्तत्र",
+          "gloss": "there (OCR fused)"
+        },
+        {
+          "deva": "समायान्ति",
+          "gloss": "come together"
+        },
+        {
+          "deva": "बुभुत्सवः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.59",
+      "translation": "He should not give there by hand ...; nor in an iron vessel, nor again without faith. [uncertain: OCR reads प्रयक्षख्वणं तथा / नचायसेन पेण]",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दद्यात्तत्र",
+          "gloss": "gives there"
+        },
+        {
+          "deva": "हस्तेन",
+          "gloss": "with the hand"
+        },
+        {
+          "deva": "प्रयक्षख्वणं",
+          "gloss": "uncertain OCR form (cf. visible salt (pratyakṣa-lavaṇa))"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "नचायसेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पेण",
+          "gloss": "uncertain OCR form (cf. by another)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चेवाश्रद्धया",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        }
+      ]
+    },
+    {
+      "number": "5.60",
+      "translation": "With a golden vessel and with an udumbara-wood vessel he goes to the highest state, especially ... [uncertain: OCR reads काच्वनेन तु पाञेण / खडगेन तु विशेषतः].",
+      "words": [
+        {
+          "deva": "काच्वनेन",
+          "gloss": "with gold? [uncertain OCR; perhaps काञ्चनेन]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पाञेण",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "त्वौदुम्बरेण",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "उत्तमाधिपततं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "खडगेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        }
+      ]
+    },
+    {
+      "number": "5.61",
+      "translation": "But whoever feeds the ancestors at śrāddha in an earthenware vessel—he goes to a dreadful hell, and the eater and the officiating priest [too?]. [uncertain: OCR reads पिपृत् / भोक्ता चेव पुरोधसः]",
+      "words": [
+        {
+          "deva": "पात",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "मृण्मये",
+          "gloss": "in an earthen vessel"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "भोजयते",
+          "gloss": "feeds"
+        },
+        {
+          "deva": "पिपृत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "घोरं",
+          "gloss": "terrible"
+        },
+        {
+          "deva": "भोक्ता",
+          "gloss": "the enjoyer"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "पुरोधसः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.62",
+      "translation": "He should not [distribute] unevenly in the row, nor beg, nor ...; even from a beggar ... he himself goes to a dreadful hell. [uncertain: OCR reads न पडङ्त्तया विषमं दयान् न याचेत न वादयेत् / याचितादपि चात्मान]",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पडङ्त्तया",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विषमं",
+          "gloss": "unequal"
+        },
+        {
+          "deva": "दयान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "याचेत",
+          "gloss": "he should ask"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "वादयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "याचितादपि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चात्मान",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नरकं",
+          "gloss": "to hell"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "भीषणन्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.63",
+      "translation": "He should eat in silence; he should not speak of the prepared qualities; for the ancestors eat as long as the qualities of the offering are not spoken. [uncertain: OCR reads स्पृष्टं न ब्रूयात् प्रकृतान् गुणान् / यावन्नोक्ता हविगुणाः]",
+      "words": [
+        {
+          "deva": "भुञ्जीत",
+          "gloss": "he should eat"
+        },
+        {
+          "deva": "वाग्यतो",
+          "gloss": "restrained in speech"
+        },
+        {
+          "deva": "स्पृष्टं",
+          "gloss": "touched"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "ब्रूयात्‌",
+          "gloss": "should say"
+        },
+        {
+          "deva": "प्रकृतान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "गुणान्‌",
+          "gloss": "qualities"
+        },
+        {
+          "deva": "तावद्धि",
+          "gloss": "so long indeed"
+        },
+        {
+          "deva": "पितरोऽश्नन्ति",
+          "gloss": "the ancestors eat"
+        },
+        {
+          "deva": "यावन्नोक्ता",
+          "gloss": "as long as not spoken"
+        },
+        {
+          "deva": "हविगुणाः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.64",
+      "translation": "A twice-born should not ... and eat first; while many look on, the wise one takes away the guilt of the row. [uncertain: OCR reads नाप्रासनोपविष्टस्तु / पडन्त्या हरति किल्विषम्]",
+      "words": [
+        {
+          "deva": "नाप्रासनोपविष्टस्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "मुञ्जीत",
+          "gloss": "he should undertake (muñjīta)"
+        },
+        {
+          "deva": "प्रथम",
+          "gloss": "the first"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "वहूनां",
+          "gloss": "of many"
+        },
+        {
+          "deva": "पश्यतां",
+          "gloss": "of those watching"
+        },
+        {
+          "deva": "सौऽज्ञः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पडन्त्या",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "हरति",
+          "gloss": "removes"
+        },
+        {
+          "deva": "किल्विषम्‌",
+          "gloss": "guilt"
+        }
+      ]
+    },
+    {
+      "number": "5.65",
+      "translation": "An appointed twice-born should not reject anything at śrāddha; he should not refuse black gram, nor gaze at another's food. [uncertain: OCR reads न किचिदजयेत् श्राद्धं]",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "किचिदजयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्राद्धं",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "नियुक्तस्तु",
+          "gloss": "but when appointed"
+        },
+        {
+          "deva": "द्विजोत्तमः",
+          "gloss": "best twice-born"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "माषं",
+          "gloss": "one māṣa"
+        },
+        {
+          "deva": "प्रतिषेघेत",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चान्यस्यान्नमीक्षयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.66",
+      "translation": "A twice-born appointed at the ancestral rite who does not eat black gram—after death he goes to the [dust?] state for twenty-one generations. [uncertain: OCR reads मापं / पडुतां याति सन्ततामेक विशतिम्]",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "नाश्नाति",
+          "gloss": "he does not eat"
+        },
+        {
+          "deva": "द्विजो",
+          "gloss": "a twice-born"
+        },
+        {
+          "deva": "मापं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नियुक्तः",
+          "gloss": "is employed"
+        },
+        {
+          "deva": "पितृकम्मणि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "प्रेय",
+          "gloss": "after death / departing? (uncertain OCR; perhaps प्रेत्य)"
+        },
+        {
+          "deva": "पडुतां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "याति",
+          "gloss": "goes"
+        },
+        {
+          "deva": "सन्ततामेक",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विशतिम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.67",
+      "translation": "He should have them hear Vedic recitation, the Dharmaśāstras, Itihāsas and Purāṇas, and the auspicious śrāddha procedures. [uncertain: OCR reads धम्भेशाश्जाणि चेव हि]",
+      "words": [
+        {
+          "deva": "स्वाध्यायं",
+          "gloss": "Vedic recitation"
+        },
+        {
+          "deva": "श्रावयेदेषां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "धम्भेशाश्जाणि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "इतिहासपुराणानि",
+          "gloss": "the Itihāsas and Purāṇas"
+        },
+        {
+          "deva": "श्राद्धकल्पान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सुशोभनान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.68",
+      "translation": "Then he should give them permission; when they have eaten, he should scatter [food] on the ground before them; saying “svaditam” (“may it be savored”), he should then cause them to sip water. [uncertain: OCR reads अन्यसु्खछजेद् / ष्टा स्वदितमिव्येव तरप्ानाचामयेत्ततः]",
+      "words": [
+        {
+          "deva": "ततोऽन्यसु्खछजेद्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भुक्तष्वग्रतो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विकिरेद्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भुवि",
+          "gloss": "on earth"
+        },
+        {
+          "deva": "ष्टा",
+          "gloss": "(-ṣṭā, completion of upadraṣṭā 'overseer')"
+        },
+        {
+          "deva": "स्वदितमिव्येव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तरप्ानाचामयेत्ततः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.69",
+      "translation": "After they have sipped water, he should dismiss them with [the words] “...”; and the Brahmins thereafter [should say] “Be well.” [uncertain: OCR reads अभितो रम्यतामिति / स्वस्थाः स्मेति च तं ब्रुुत्राह्मणा]",
+      "words": [
+        {
+          "deva": "आचान्ताननुजानीयादभितो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "रम्यतामिति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्वस्थाः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्मेति",
+          "gloss": "are (sma + iti)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "ब्रुुत्राह्मणा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्तदनन्तरम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.70",
+      "translation": "Then he should announce to those who have eaten the satisfaction with the food; as they direct, so he should act, having taken leave of those twice-born. [uncertain: OCR reads अन्नरोषन्तु वेदयेत्]",
+      "words": [
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "भुक्तवतां",
+          "gloss": "of those who have eaten"
+        },
+        {
+          "deva": "तेषामन्नरोषन्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वेदयेत्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "ब्रूयात्तथा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कुर््यादनुज्ञातस्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ते्दिजेः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.71",
+      "translation": "To the fathers one should say “svaditam” (“may it be well-savored”), and speak kindly in the assembly; [at] the accomplishment ... “may it be ...” [uncertain: OCR reads सम्पन्नमिलयाभ्युदये दवेनोष्यत इत्यपि].",
+      "words": [
+        {
+          "deva": "पित्रोः",
+          "gloss": "of the parents"
+        },
+        {
+          "deva": "स्वदितमित्येवं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वाच्यं",
+          "gloss": "to be spoken"
+        },
+        {
+          "deva": "गोष्ठेषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सूनृतम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सम्पन्नमिलयाभ्युदये",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दवेनोष्यत",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "इत्यपि",
+          "gloss": "thus also"
+        }
+      ]
+    },
+    {
+      "number": "5.72",
+      "translation": "Having dismissed those Brahmins, silent, [honoring] the gods and ancestors, facing the southern quarter, he should ask the ancestors for boons. [uncertain: OCR reads बे देवपृतन्तु वाग्यतः / दक्ठिणां दिशमाकाह्ूुन् याचतेऽदो वरान् पितृन्]",
+      "words": [
+        {
+          "deva": "विसृज्य",
+          "gloss": "having dismissed"
+        },
+        {
+          "deva": "ब्राह्मणांसतान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बे",
+          "gloss": "uncertain OCR form (cf. in strength)"
+        },
+        {
+          "deva": "देवपृतन्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वाग्यतः",
+          "gloss": "restrained in speech"
+        },
+        {
+          "deva": "दक्ठिणां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दिशमाकाह्ूुन्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "याचतेऽदो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वरान्‌",
+          "gloss": "boons"
+        },
+        {
+          "deva": "पितृन्‌",
+          "gloss": "fathers / ancestors"
+        }
+      ]
+    },
+    {
+      "number": "5.73",
+      "translation": "“May our patrons prosper, and the Vedas and our lineage; may faith not depart from us, and may we have much to give.”",
+      "words": [
+        {
+          "deva": "दातारो",
+          "gloss": "donors"
+        },
+        {
+          "deva": "नोऽभिवधन्तां",
+          "gloss": "may they increase for us (unclear OCR form, uncertain)"
+        },
+        {
+          "deva": "वेदाः",
+          "gloss": "the Vedas"
+        },
+        {
+          "deva": "सन्ततिरेव",
+          "gloss": "uncertain OCR form (cf. offspring indeed)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "श्रद्धा",
+          "gloss": "faith"
+        },
+        {
+          "deva": "चनो",
+          "gloss": "and not (OCR uncertain)"
+        },
+        {
+          "deva": "मा",
+          "gloss": "do not"
+        },
+        {
+          "deva": "व्यगमद्‌",
+          "gloss": "may it fail / depart"
+        },
+        {
+          "deva": "बहु",
+          "gloss": "much"
+        },
+        {
+          "deva": "देयश्च",
+          "gloss": "and to be given (fused)"
+        },
+        {
+          "deva": "नोऽस्त्विति",
+          "gloss": "may be ours, thus (fused)"
+        }
+      ]
+    },
+    {
+      "number": "5.74",
+      "translation": "The piṇḍas he should give to the Brahmins as food or into the fire; ... a twice-born should not ... the leavings of a twice-born. [uncertain: OCR reads ्रक्षिपेव्सस्पु विद्रेषु द्विजोच्छिष्टं न माजयेत्]",
+      "words": [
+        {
+          "deva": "पिण्डास्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भोज्यं",
+          "gloss": "fit to be eaten"
+        },
+        {
+          "deva": "विप्रेभ्यो",
+          "gloss": "to brāhmaṇas"
+        },
+        {
+          "deva": "दद्यादग्नौ",
+          "gloss": "he should give in the fire (fused)"
+        },
+        {
+          "deva": "जेऽपि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "्रक्षिपेव्सस्पु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विद्रेषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजोच्छिष्टं",
+          "gloss": "leftover of a twice-born"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "माजयेत्‌",
+          "gloss": "he should cause to be built (OCR uncertain; cf. मापयेत्)"
+        }
+      ]
+    },
+    {
+      "number": "5.75",
+      "translation": "He should then give the middle piṇḍa to ...; having washed his hands and rinsed his mouth, he should feed his relatives. [uncertain: OCR reads दद्यात्पल्न्य सुताथकः / प्रक्षाल्य हस्तावाचम्य ज्ञातिरोषेण]",
+      "words": [
+        {
+          "deva": "मध्यमं",
+          "gloss": "middle"
+        },
+        {
+          "deva": "तं",
+          "gloss": "him"
+        },
+        {
+          "deva": "ततः",
+          "gloss": "then"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "दद्यात्पल्न्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सुताथकः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रक्षाल्य",
+          "gloss": "having washed"
+        },
+        {
+          "deva": "हस्तावाचम्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ज्ञातिरोषेण",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भोजयेत्‌",
+          "gloss": "should feed"
+        }
+      ]
+    },
+    {
+      "number": "5.76",
+      "translation": "And when the relatives are satisfied, he should then feed his own [people?]; afterwards he himself, with his wife/wives, should partake of the remaining food. [uncertain: OCR reads स्वान् भयान् / पल्लीभिः शाषमन्नं]",
+      "words": [
+        {
+          "deva": "ज्ञतिष्वपि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तुष्टेषु",
+          "gloss": "when [they are] pleased"
+        },
+        {
+          "deva": "स्वान्‌",
+          "gloss": "his own"
+        },
+        {
+          "deva": "भयान्‌",
+          "gloss": "fears"
+        },
+        {
+          "deva": "भोजयेत्ततः",
+          "gloss": "he should feed then"
+        },
+        {
+          "deva": "पश्चात्‌",
+          "gloss": "afterwards"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पल्लीभिः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "शाषमन्नं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "समाचरेत्‌",
+          "gloss": "he should perform"
+        }
+      ]
+    },
+    {
+      "number": "5.77",
+      "translation": "He should not look at ... until the sun has set; the married couple should ... that night. [uncertain: OCR reads नोद्धीक्षेत तदुच्छ यावन्नस्तं गतोरवि / ब्रह्म चय चरेतान्तु दम्पती रजनीं तु ताम्]",
+      "words": [
+        {
+          "deva": "नोद्धीक्षेत",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तदुच्छ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यावन्नस्तं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "गतोरविः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ब्रह्म",
+          "gloss": "Brahman"
+        },
+        {
+          "deva": "चय",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चरेतान्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दम्पती",
+          "gloss": "the couple"
+        },
+        {
+          "deva": "रजनीं",
+          "gloss": "night"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "ताम्‌",
+          "gloss": "that [parenthetical OCR reading]"
+        }
+      ]
+    },
+    {
+      "number": "5.78",
+      "translation": "After giving the śrāddha, whoever, being free, indulges in sexual intercourse—reaching the great Raurava hell, he is born again in the womb of an insect.",
+      "words": [
+        {
+          "deva": "दस्वा",
+          "gloss": "uncertain OCR form (cf. having given)"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "मुक्ता",
+          "gloss": "uncertain OCR form (cf. भुक्ता: enjoyed)"
+        },
+        {
+          "deva": "सेवते",
+          "gloss": "engages in"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "मैथुनम्‌",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "महारौरवमासाद्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कीटयोनि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ब्रजेत्‌",
+          "gloss": "should go"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        }
+      ]
+    },
+    {
+      "number": "5.79",
+      "translation": "Free from ... [uncertain: सुचिरकोधनः], calm, truthful, attentive, [engaged in] recitation of the Veda, sacrifice, and meditation—such a performer and eater he should dismiss. [uncertain: स्वाभ्यायजच्च तथा ध्यानं कर्तां भोक्ता विसजयेत्]",
+      "words": [
+        {
+          "deva": "सुचिरकोधनः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "शान्तः",
+          "gloss": "calm"
+        },
+        {
+          "deva": "सत्यवादी",
+          "gloss": "truth-speaking"
+        },
+        {
+          "deva": "समादितः",
+          "gloss": "having begun / undertaken (OCR spelling)"
+        },
+        {
+          "deva": "स्वाभ्यायजच्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "ध्यानं",
+          "gloss": "meditation"
+        },
+        {
+          "deva": "कर्तां",
+          "gloss": "doer"
+        },
+        {
+          "deva": "भोक्ता",
+          "gloss": "the enjoyer"
+        },
+        {
+          "deva": "विसजयेत्‌",
+          "gloss": "he should dismiss (OCR) [OCR-provisional]"
+        }
+      ]
+    },
+    {
+      "number": "5.80",
+      "translation": "Those twice-born who, having offered a śrāddha, eat [at] another śrāddha are equal to great sinners and go to many hells.",
+      "words": [
+        {
+          "deva": "श्राद्ध'",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "दत्वा",
+          "gloss": "having given"
+        },
+        {
+          "deva": "परं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "श्राद्ध'",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "भुञ्जते",
+          "gloss": "eat"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "द्विजातयः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "महापातकिना",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तुल्या",
+          "gloss": "equal"
+        },
+        {
+          "deva": "यान्ति",
+          "gloss": "go"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "नरकान्‌",
+          "gloss": "hells"
+        },
+        {
+          "deva": "वहून्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.81",
+      "translation": "This eternal rule of śrāddha has been fully stated to you; ... [uncertain: OCR reads आमं निवन्तेयन्नित्यमुदासीनो न तत्वतः].",
+      "words": [
+        {
+          "deva": "एष",
+          "gloss": "this"
+        },
+        {
+          "deva": "वोऽभिदहितः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सम्यक्‌",
+          "gloss": "properly"
+        },
+        {
+          "deva": "श्राद्धकल्पः",
+          "gloss": "śrāddha ritual"
+        },
+        {
+          "deva": "सनातनः",
+          "gloss": "eternal"
+        },
+        {
+          "deva": "आमं",
+          "gloss": "raw"
+        },
+        {
+          "deva": "निवन्तेयन्नित्यमुदासीनो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तत्वतः",
+          "gloss": "uncertain OCR form (cf. in truth)"
+        }
+      ]
+    },
+    {
+      "number": "5.82",
+      "translation": "A twice-born who is without fire? or a traveler? or afflicted by calamity should perform the raw śrāddha; a śūdra? ... with the gods? [uncertain: OCR reads अनमग्निरध््रगो वापि / आमश्राद्ध' द्विजः कुर्याद्वृषरस्तु सदेव हि]",
+      "words": [
+        {
+          "deva": "अनमग्निरध््रगो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or"
+        },
+        {
+          "deva": "तथेव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "व्यसनान्वितः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "आमश्राद्ध'",
+          "gloss": "raw śrāddha [OCR apostrophe]"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "इुर््याद्‌",
+          "gloss": "one should offer / perform (OCR corrupt for kuryāt?; uncertain)"
+        },
+        {
+          "deva": "वृषरस्तु",
+          "gloss": "but vṛṣalas (outcastes) (OCR uncertain)"
+        },
+        {
+          "deva": "सदेव",
+          "gloss": "uncertain OCR form (cf. O god)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        }
+      ]
+    },
+    {
+      "number": "5.83",
+      "translation": "A twice-born knowing the rule should perform the raw śrāddha with faith; by that he should make the offering in the fire and deposit the piṇḍas there itself.",
+      "words": [
+        {
+          "deva": "आमश्राद्ध",
+          "gloss": "raw shraddha (OCR uncertain)"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "कुय्याद्विधिज्ञः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्रद्धयान्वितः",
+          "gloss": "endowed with faith"
+        },
+        {
+          "deva": "तेनाग्नौ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "करणं",
+          "gloss": "the performance"
+        },
+        {
+          "deva": "कुयात्‌",
+          "gloss": "should make (uncertain OCR; perhaps कुर्यात्)"
+        },
+        {
+          "deva": "पिण्डांस्तेरेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "निवपेत्‌",
+          "gloss": "should offer/put"
+        }
+      ]
+    },
+    {
+      "number": "5.84",
+      "translation": "Whoever performs that śrāddha according to rule with a controlled mind, free of sin, goes to Viṣṇu's eternal abode.",
+      "words": [
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        },
+        {
+          "deva": "तदू",
+          "gloss": "uncertain OCR form (cf. then)"
+        },
+        {
+          "deva": "विधिना",
+          "gloss": "rule"
+        },
+        {
+          "deva": "कुर्य्याच्छाद्ध'",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "संयतमानसः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ठ्यपेतकल्मषो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "निव्यं",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "यात्यसौ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वष्णवं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पदम्‌",
+          "gloss": "state, abode"
+        }
+      ]
+    },
+    {
+      "number": "5.85",
+      "translation": "Therefore the foremost twice-born should perform the śrāddha with all effort; properly propitiated by that, the eternal Lord is [pleased]. [uncertain: OCR reads आराधितो भवेदी शस्तेन सम्यक् सनातनः]",
+      "words": [
+        {
+          "deva": "तस्मात्‌",
+          "gloss": "therefore"
+        },
+        {
+          "deva": "सर्बप्रयलनेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "इुर््याद्‌",
+          "gloss": "one should offer / perform (OCR corrupt for kuryāt?; uncertain)"
+        },
+        {
+          "deva": "द्विजोत्तमः",
+          "gloss": "best twice-born"
+        },
+        {
+          "deva": "आराधितो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भवेदी",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "शस्तेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सम्यक्‌",
+          "gloss": "properly"
+        },
+        {
+          "deva": "सनातनः",
+          "gloss": "eternal"
+        }
+      ]
+    },
+    {
+      "number": "5.86",
+      "translation": "Even a poor twice-born [uncertain: OCR reads अपिमूखफर्बापि / निधेनो द्विजः] should perform [it]; having ... the ancestors with sesame-water, [as] a foremost twice-born. [uncertain: तिरोदके स्तपयित्वा पितृन् स्ञासवा]",
+      "words": [
+        {
+          "deva": "अपिमूखफर्बापि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्कुर्याज्निधेनो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजः",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "तिरोदके",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्तपयित्वा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पितृन्‌",
+          "gloss": "fathers / ancestors"
+        },
+        {
+          "deva": "स्ञासवा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजोत्तमः",
+          "gloss": "best twice-born"
+        }
+      ]
+    },
+    {
+      "number": "5.87",
+      "translation": "One whose father is alive should not offer; or it is prescribed as ending with a homa; he should receive [the offering?] for them; some declare [this] for them. [uncertain: OCR reads न जीव सितृको ददयाद्धोमान्तं वा विधीयते / तेषां चापि समादद्यात्तेषां चके प्रचक्षते]",
+      "words": [
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "जीव",
+          "gloss": "live"
+        },
+        {
+          "deva": "सितृको",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ददयाद्धोमान्तं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "चापि",
+          "gloss": "and also"
+        },
+        {
+          "deva": "समादद्यात्तेषां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "चके",
+          "gloss": "unclear OCR form (uncertain)"
+        },
+        {
+          "deva": "प्रचक्षते",
+          "gloss": "they declare"
+        }
+      ]
+    },
+    {
+      "number": "5.88",
+      "translation": "Father, grandfather, and great-grandfather: for whichever of them has died, the offering should be given; ... [uncertain: OCR reads मान्यस्य ते न तु].",
+      "words": [
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "पितामहश्चैव",
+          "gloss": "and grandfather"
+        },
+        {
+          "deva": "तथेव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "प्रपितामहः",
+          "gloss": "great-grandfather"
+        },
+        {
+          "deva": "यो",
+          "gloss": "who"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "म्रियते",
+          "gloss": "dies"
+        },
+        {
+          "deva": "तस्मै",
+          "gloss": "to him"
+        },
+        {
+          "deva": "देयं",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "मान्यस्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        }
+      ]
+    },
+    {
+      "number": "5.89",
+      "translation": "He may also feed the living, according to wish, with devotion; but the Śruti is heard to say that one should not [give?] passing over the living. [uncertain: OCR reads म जीवन्तमतिक्रम्य ददाति श्रयते श्रुतिः]",
+      "words": [
+        {
+          "deva": "भोजयेद्धापि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "जीवन्त",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यथाकामं",
+          "gloss": "according to desire"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "भक्तितः",
+          "gloss": "with devotion"
+        },
+        {
+          "deva": "म",
+          "gloss": "ma"
+        },
+        {
+          "deva": "जीवन्तमतिक्रम्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ददाति",
+          "gloss": "gives"
+        },
+        {
+          "deva": "श्रयते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्रुतिः",
+          "gloss": "śruti"
+        }
+      ]
+    },
+    {
+      "number": "5.90",
+      "translation": "An adopted/designated son? should give for the sake of offspring; ... through a widow/wife? if produced by appointment (niyoga). [uncertain: OCR reads दामुष्यायणको / रीजहेतुस्तथादि सः / रिक्तया भाय्यया दच्यान्नियोगोत्पादितो यदि]",
+      "words": [
+        {
+          "deva": "दामुष्यायणको",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दद्याद्रीजहेतुस्तथादि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सः",
+          "gloss": "he"
+        },
+        {
+          "deva": "रिक्तया",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भाय्यया",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दच्यान्नियोगोत्पादितो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        }
+      ]
+    },
+    {
+      "number": "5.91",
+      "translation": "If a son is born from the seed without appointment (niyoga), he should offer the piṇḍa to the seed-provider (bījin); otherwise to the field-owner (kṣetrin). [uncertain: OCR reads शुक्रतो जायते विह / प्रदद्याद्री जिने पिण्डं कषेत्रिणे तु तदन्यथा]",
+      "words": [
+        {
+          "deva": "अनियुक्तः",
+          "gloss": "not authorized"
+        },
+        {
+          "deva": "सुतो",
+          "gloss": "son"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "शुक्रतो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "जायते",
+          "gloss": "is born"
+        },
+        {
+          "deva": "विह",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रदद्याद्री",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "जिने",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "कषेत्रिणे",
+          "gloss": "to the field-owner (OCR for kṣetrin; uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "तदन्यथा",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.92",
+      "translation": "He should offer two piṇḍas to both—to the field-owner and the seed-giver respectively; but if he intends one alone, [he should offer] the seed-giver's to the field-owner then. [uncertain: OCR reads टौ / कीन्तयेदथ वेकस्मिन्]",
+      "words": [
+        {
+          "deva": "टौ",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पिण्डौ",
+          "gloss": "piṇḍas"
+        },
+        {
+          "deva": "निवपेत्ताभ्यां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "क्षेत्रिणे",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वीजिने",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यथा",
+          "gloss": "as"
+        },
+        {
+          "deva": "कीन्तयेदथ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वेकस्मिन्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बीजिनं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कषेत्रिणे",
+          "gloss": "to the field-owner (OCR for kṣetrin; uncertain)"
+        },
+        {
+          "deva": "तत",
+          "gloss": "then"
+        }
+      ]
+    },
+    {
+      "number": "5.93",
+      "translation": "On the day [of death] it should be performed according to the procedure for a single offering (ekodiṣṭa); with impurity not observed, he may then desire an optional (kāmya) rite. [uncertain: OCR reads आशोचत्वनिरीक्षाणः]",
+      "words": [
+        {
+          "deva": "मृतेऽहनि",
+          "gloss": "on the day of death"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "कतंव्यमेकोदिष्टविधानतः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "आशोचत्वनिरीक्षाणः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "काम्यं",
+          "gloss": "optional"
+        },
+        {
+          "deva": "कामयते",
+          "gloss": "he desires"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        }
+      ]
+    },
+    {
+      "number": "5.94",
+      "translation": "In the forenoon the śrāddha should be performed by one seeking prosperity; ... there should be no external rite. [uncertain: OCR reads देवं ततस वेमेवं स्यान्न वे कार्या बहिः क्रिया]",
+      "words": [
+        {
+          "deva": "पूर्वाह्न",
+          "gloss": "in the forenoon"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "कतवयंश्राद्धमभ्युदयार्थिना",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "देवं",
+          "gloss": "the god"
+        },
+        {
+          "deva": "ततस",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वेमेवं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्यान्न",
+          "gloss": "he should be not"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "कार्या",
+          "gloss": "to be made"
+        },
+        {
+          "deva": "बहिः",
+          "gloss": "outside"
+        },
+        {
+          "deva": "क्रिया",
+          "gloss": "action"
+        }
+      ]
+    },
+    {
+      "number": "5.95",
+      "translation": "He should place darbha grass around, then feed the Brahmins; and he should cause [them] to recite, “May the Nāndīmukha ancestors be pleased.”",
+      "words": [
+        {
+          "deva": "दुर्भाश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "परितः",
+          "gloss": "all around"
+        },
+        {
+          "deva": "स्थाप्या",
+          "gloss": "is to be kept"
+        },
+        {
+          "deva": "स्तदा",
+          "gloss": "then"
+        },
+        {
+          "deva": "स",
+          "gloss": "he"
+        },
+        {
+          "deva": "भोजयेद्‌",
+          "gloss": "should feed"
+        },
+        {
+          "deva": "द्विजान्‌",
+          "gloss": "twice-born"
+        },
+        {
+          "deva": "नान्दीमुखाश्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पितरः",
+          "gloss": "the fathers"
+        },
+        {
+          "deva": "प्रीयन्तामिति",
+          "gloss": "uncertain OCR form (cf. may be pleased, thus)"
+        },
+        {
+          "deva": "वाचयेत्‌",
+          "gloss": "he should cause to recite"
+        }
+      ]
+    },
+    {
+      "number": "5.96",
+      "translation": "The mother's śrāddha should come first, then that of the fathers, then that of the maternal grandfathers—on the anniversary a triple śrāddha is prescribed; he should offer with the gods first and should not perform circumambulation. [uncertain: OCR reads देबपूवं प्रदद्याद् बे न कुयाद्प्रदक्षिणम्]",
+      "words": [
+        {
+          "deva": "मातश्राद्ध",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "पूव",
+          "gloss": "formerly / prior (OCR of pūrva; uncertain)"
+        },
+        {
+          "deva": "स्यात्‌",
+          "gloss": "should be"
+        },
+        {
+          "deva": "पितृणां",
+          "gloss": "of the fathers"
+        },
+        {
+          "deva": "तदनन्तरम्‌",
+          "gloss": "after that"
+        },
+        {
+          "deva": "ततो",
+          "gloss": "then"
+        },
+        {
+          "deva": "मातामहानाच्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वृद्धौ",
+          "gloss": "in increase"
+        },
+        {
+          "deva": "श्राद्धत्रयं",
+          "gloss": "three śrāddhas"
+        },
+        {
+          "deva": "स्म्रतम्‌",
+          "gloss": "may they remember (OCR uncertain; cf. स्मरतम्)"
+        },
+        {
+          "deva": "देबपूवं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रदद्याद्‌",
+          "gloss": "he should give"
+        },
+        {
+          "deva": "बे",
+          "gloss": "uncertain OCR form (cf. in strength)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुयाद्प्रदक्षिणम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "5.97",
+      "translation": "Facing east, wearing the sacred thread and composed, he should deposit the piṇḍas on prepared spots, ... in images, among the twice-born. [uncertain: OCR reads प्राडमुखो / स्थण्डिलेषु बिचिनोषु प्रतिमासु द्विजातिषु]",
+      "words": [
+        {
+          "deva": "प्राडमुखो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "निवपेत्‌",
+          "gloss": "should offer/put"
+        },
+        {
+          "deva": "पिण्डानुपवीती",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "समाहितः",
+          "gloss": "composed"
+        },
+        {
+          "deva": "स्थण्डिलेषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बिचिनोषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रतिमासु",
+          "gloss": "uncertain OCR/provisional form (cf. प्रतिमा: image)"
+        },
+        {
+          "deva": "द्विजातिषु",
+          "gloss": "among the twice-born"
+        }
+      ]
+    },
+    {
+      "number": "5.98",
+      "translation": "With flowers, incense, and offerings of food, having worshiped the Mātṛgaṇa (group of mother goddesses), the wise man should perform the triple śrāddha. [uncertain: OCR reads पुष्पभूपेश नेवदयभषणैरपि पूञ्य च]",
+      "words": [
+        {
+          "deva": "पुष्पभूपेश",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नेवदयभषणैरपि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पूञ्य",
+          "gloss": "uncertain OCR form (cf. having worshipped)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पूजयित्वा",
+          "gloss": "having worshipped"
+        },
+        {
+          "deva": "मातृगणं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कुर्याच्छाद्धत्रयं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "बुधः",
+          "gloss": "a wise man"
+        }
+      ]
+    },
+    {
+      "number": "5.99",
+      "translation": "Whoever ... and serves out the śrāddha—the mothers (Mātṛs), filled with anger, wish to harm him. [uncertain: OCR reads अक्त्वा माठ्यागच्च यःश्राद्ध' परिवेषयेत्]",
+      "words": [
+        {
+          "deva": "अक्त्वा",
+          "gloss": "having performed [uncertain]"
+        },
+        {
+          "deva": "माठ्यागच्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "यःश्राद्ध'",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "परिवेषयेत्‌",
+          "gloss": "should serve"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "क्रोधसमाविष्टा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "हिसामिच्छन्ति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "मातरः",
+          "gloss": "mothers"
+        }
+      ]
+    },
+    {
+      "number": "5.colophon",
+      "translation": "Here ends the Fifth Chapter of the Ausanasa Smṛti.",
+      "words": [
+        {
+          "deva": "इत्योशनसस्मृतौ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पन्चमोऽभ्यायः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "5.heading",
+      "reading": "अथ पञ्चमोऽध्यायः",
+      "note": "Chapter heading is reproduced in OCR spelling; surrounding markup punctuation is omitted."
+    },
+    {
+      "unit": "5.topic",
+      "reading": "श्राद्धप्रकरणवर्णनम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s), 1 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: श्राद्धप्रकरणवर्णनम्‌. Topic line is reproduced in OCR spelling and token order."
+    },
+    {
+      "unit": "5.1",
+      "reading": "गोमयेनोदकेः पूव समादितः सन्निमन्त्रयेत्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: गोमयेनोदकेः, पूव, समादितः, सन्निमन्त्रयेत्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.2",
+      "reading": "पूर्वद्युरभिवक्ष्यति",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s), 1 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पूर्वद्युरभिवक्ष्यति."
+    },
+    {
+      "unit": "5.3",
+      "reading": "परेदवां यथोक्तरक्षणेयुतम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: परेदवां, यथोक्तरक्षणेयुतम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.4",
+      "reading": "अन्योन्यमनसा सम्पतन्ति मनोजवाः ब्राह्मणास्ते ह्यन्तरिक्षगाः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अन्योन्यमनसा, सम्पतन्ति, मनोजवाः, ब्राह्मणास्ते, ह्यन्तरिक्षगाः."
+    },
+    {
+      "unit": "5.5",
+      "reading": "वायुभूताश्च पराङ्गतिम्‌ आमच्त्रिताश्च",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: वायुभूताश्च, पराङ्गतिम्‌, आमच्त्रिताश्च. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.6",
+      "reading": "वसेरन्नियताः सवं ब्रह्यचर्यपरायणाः अक्रोधनोऽत्वरो",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: वसेरन्नियताः, सवं, ब्रह्यचर्यपरायणाः, अक्रोधनोऽत्वरो."
+    },
+    {
+      "unit": "5.7",
+      "reading": "भरमैथुनमध्वानं श्राद्धमुग्बजयेज्पम्‌ आमन्त्रितो योऽन्यस्य",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: भरमैथुनमध्वानं, श्राद्धमुग्बजयेज्पम्‌, आमन्त्रितो, योऽन्यस्य. The printed verse marker is missing or illegible; this unit is labeled sequentially as 5.7. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.8",
+      "reading": "आमन््रयिता मोदहादन्यं तक्मादधिकः विष्ठटाकीरो",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: आमन््रयिता, मोदहादन्यं, तक्मादधिकः, विष्ठटाकीरो. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.9",
+      "reading": "विभ्रो बरह्महत्यामवाप्नोति तियग्योनिषु",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: विभ्रो, बरह्महत्यामवाप्नोति, तियग्योनिषु. The printed verse marker appears in the OCR witness as “६” (not ९); this unit is labeled sequentially as 5.9, and the numeral is excluded from the token list."
+    },
+    {
+      "unit": "5.10",
+      "reading": "निमन्तरितश्च ह्यध्वानं दुमतिः पा्चभोजनम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: निमन्तरितश्च, ह्यध्वानं, दुमतिः, पा्चभोजनम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.11",
+      "reading": "निमन्त्रितश्च प्रकुर्यास्कख्ह्‌ं मलभोजनाः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: निमन्त्रितश्च, प्रकुर्यास्कख्ह्‌ं, मलभोजनाः. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.12",
+      "reading": "तस्मान्निमन्त्रितः दिजः शोचपरः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: तस्मान्निमन्त्रितः, दिजः, शोचपरः."
+    },
+    {
+      "unit": "5.13",
+      "reading": "शोभते दर्भात्‌ समूलान्नाहरेद्वारि दक्षिणाभ्रान्‌ सुनिम॑लान्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: शोभते, दर्भात्‌, समूलान्नाहरेद्वारि, दक्षिणाभ्रान्‌, सुनिम॑लान्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.14",
+      "reading": "दक्षिणाप्रवणं ज्िग्ध विभक्तशुभलक्षणम्‌ विविक्तश्च",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दक्षिणाप्रवणं, ज्िग्ध, विभक्तशुभलक्षणम्‌, विविक्तश्च. The printed verse marker appears in the OCR witness as “५४” (not १४); this unit is labeled sequentially as 5.14, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.15",
+      "reading": "तीथषु स्वभूमौ गिरिसानुषु विविक्तषु",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: तीथषु, स्वभूमौ, गिरिसानुषु, विविक्तषु."
+    },
+    {
+      "unit": "5.16",
+      "reading": "भूमिभागे स्वामितवात्‌ विहन्येत मोहाद्यक्कियते",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: भूमिभागे, स्वामितवात्‌, विहन्येत, मोहाद्यक्कियते."
+    },
+    {
+      "unit": "5.17",
+      "reading": "अटव्यः पवता स्तीर्थान्यायतनानि सर्वाण्यस्वामिकाल्याह नंदि परिह",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अटव्यः, पवता, स्तीर्थान्यायतनानि, सर्वाण्यस्वामिकाल्याह, नंदि, परिह. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.18",
+      "reading": "तिरश्चावकिरेत्तत्र सबेतो बन्धयेद्‌ असुरोपदतं सवं तिः शुष्यत्यजेन",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: तिरश्चावकिरेत्तत्र, सबेतो, बन्धयेद्‌, असुरोपदतं, सवं, तिः, शुष्यत्यजेन. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.19",
+      "reading": "ततोऽन्नं बहुसंस्कारं नेकन्यञ्जनमन्ययम्‌ शत्तयुपकस्पयेत्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: ततोऽन्नं, बहुसंस्कारं, नेकन्यञ्जनमन्ययम्‌, शत्तयुपकस्पयेत्‌. The printed verse marker appears in the OCR witness as “१६” (not १९); this unit is labeled sequentially as 5.19, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.20",
+      "reading": "टप्तखोमनखान्‌ यथामाग प्रयच्छहन्तधावनम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: टप्तखोमनखान्‌, यथामाग, प्रयच्छहन्तधावनम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.21",
+      "reading": "तेटमभ्यञ्जनं स्नानीयं प्रथगिधम्‌ पात्ररोदुम्बरोद॑चाद्रश्वदेवं पूवकम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: तेटमभ्यञ्जनं, स्नानीयं, प्रथगिधम्‌, पात्ररोदुम्बरोद॑चाद्रश्वदेवं, पूवकम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.22",
+      "reading": "निव्त्तभ्यः प्रयुस्थानकृताञ्जलिः पाद्यमाचमनीयं सप्रच्छद्ययथाक्रमम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: निव्त्तभ्यः, प्रयुस्थानकृताञ्जलिः, पाद्यमाचमनीयं, सप्रच्छद्ययथाक्रमम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.23",
+      "reading": "विवदेरन्‌ निमन्त्रिताः मुखान्यासनान्येषां सदरभापहितानि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: विवदेरन्‌, निमन्त्रिताः, मुखान्यासनान्येषां, सदरभापहितानि. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.24",
+      "reading": "दक्षिणाग्रेकदर्भाणि प्रोक्षितानि तिरोदकेः तेषुपवेशयेदेतान्‌ देवकल्पकान्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दक्षिणाग्रेकदर्भाणि, प्रोक्षितानि, तिरोदकेः, तेषुपवेशयेदेतान्‌, देवकल्पकान्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.25",
+      "reading": "अस्यन्भ्यमिति स्वासिर॑स्थे द्रौ मुखौ पिग्ये त्रयश्चोदड मुखास्तथा",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अस्यन्भ्यमिति, स्वासिर॑स्थे, द्रौ, मुखौ, पिग्ये, त्रयश्चोदड, मुखास्तथा. The printed verse marker appears in the OCR witness as “२६” (not २५); this unit is labeled sequentially as 5.25, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.26",
+      "reading": "व्रा सत्कियां देशकारौ ब्राह्मणसम्पदम्‌ पङ्चंतान्विस्तरोहन्ति तस्मेनेहेत विस्तरम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: व्रा, सत्कियां, देशकारौ, ब्राह्मणसम्पदम्‌, पङ्चंतान्विस्तरोहन्ति, तस्मेनेहेत, विस्तरम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.27",
+      "reading": "भ्रुतिशीखादिसम्पन्नमरक्षणवि वजितम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: भ्रुतिशीखादिसम्पन्नमरक्षणवि, वजितम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.28",
+      "reading": "प्रशस्तपात्रो चान्नन्तु सवेस्मात्‌ प्रयतात्मनः देब्रतायतने चमे त्रिखोकात्‌ सम्प्रवत्तते",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (8 flagged occurrence(s), 8 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्रशस्तपात्रो, चान्नन्तु, सवेस्मात्‌, प्रयतात्मनः, देब्रतायतने, चमे, त्रिखोकात्‌, सम्प्रवत्तते. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.29",
+      "reading": "प्राश्येदप्नौ तदन्नन्तु भिष्चुको ब्रह्मचारीव भोजनाथेमुपस्थितः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्राश्येदप्नौ, तदन्नन्तु, भिष्चुको, ब्रह्मचारीव, भोजनाथेमुपस्थितः. The printed verse marker appears in the OCR witness as “२६” (not २९); this unit is labeled sequentially as 5.29, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.30",
+      "reading": "उपविष्टेषु यच्छाद्ध कामन्तमपि तच्छद्ध' प्रकाश्यते",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: उपविष्टेषु, यच्छाद्ध, कामन्तमपि, तच्छद्ध', प्रकाश्यते. The printed verse marker appears in the OCR witness as “३०.” (not ३०); this unit is labeled sequentially as 5.30, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.31",
+      "reading": "प्रयन्नत्तीथेषु अ अतीये",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्रयन्नत्तीथेषु, अ, अतीये. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.32",
+      "reading": "ब्रजन्त्येते द्वा चव हीनाङ्गः कुष्टी वणिक्युक्रसनासिकः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: ब्रजन्त्येते, द्वा, चव, हीनाङ्गः, कुष्टी, वणिक्युक्रसनासिकः. The printed verse marker appears in the OCR witness as “६२” (not ३२); this unit is labeled sequentially as 5.32, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.33",
+      "reading": "शूकरश्वानो बञ्या दृरतः वी मत्समश्चचि म्लेच्छं ख्पुरोच्च",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: शूकरश्वानो, बञ्या, दृरतः, वी, मत्समश्चचि, म्लेच्छं, ख्पुरोच्च. The printed verse marker appears in the OCR witness as “२३” (not ३३); this unit is labeled sequentially as 5.33, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.34",
+      "reading": "नीटकाषायवसनं पाषण्डांश्च विवजयेत्‌ पेतकं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: नीटकाषायवसनं, पाषण्डांश्च, विवजयेत्‌, पेतकं. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.35",
+      "reading": "तत्सवेमेव कत्त्यं बेश्वदेवस्य यथोपविष्टान्‌ सर्वोस्तानलकर्याद्धिमूषणेः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: तत्सवेमेव, कत्त्यं, बेश्वदेवस्य, यथोपविष्टान्‌, सर्वोस्तानलकर्याद्धिमूषणेः. The printed verse marker appears in the OCR witness as “२५” (not ३५); this unit is labeled sequentially as 5.35, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.36",
+      "reading": "हस्तेव्वष्य गन्धमाल्यानि धूपादीनि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: हस्तेव्वष्य, गन्धमाल्यानि, धूपादीनि. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.37",
+      "reading": "कुयादुशन्तस्तवेत्यचा",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s), 1 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: कुयादुशन्तस्तवेत्यचा. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.38",
+      "reading": "स्ततः देव्युदक तिलोऽसीति तिलांस्तथा",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: स्ततः, देव्युदक, तिलोऽसीति, तिलांस्तथा. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.39",
+      "reading": "चार्यं दस्वा संखरावांश्च पात्रीकुर्यात्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: चार्यं, दस्वा, संखरावांश्च, पात्रीकुर्यात्‌. The printed verse marker appears in the OCR witness as “३६” (not ३९); this unit is labeled sequentially as 5.39, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.40",
+      "reading": "पितभिः सममेतेन हयध्येपात्रं अम्नौ करिष्येसाद्‌ाय प्च्छदन्नं धृतष्टुतम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पितभिः, सममेतेन, हयध्येपात्रं, अम्नौ, करिष्येसाद्‌ाय, प्च्छदन्नं, धृतष्टुतम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.41",
+      "reading": "कुरष्वेति ह्यनुज्ञातो जुहुयादुपवीतवत्‌ कन्तव्यं कुशपाणिना",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: कुरष्वेति, ह्यनुज्ञातो, जुहुयादुपवीतवत्‌, कन्तव्यं, कुशपाणिना."
+    },
+    {
+      "unit": "5.42",
+      "reading": "प्राचीनावीतकः पितयं वेश्वदेवं होमयेत्‌ पातयेज्ञ परिचरर्तद्‌ा",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्राचीनावीतकः, पितयं, वेश्वदेवं, होमयेत्‌, पातयेज्ञ, परिचरर्तद्‌ा. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.43",
+      "reading": "त्रन्‌ कञ्यवाहनाय स्वधेति",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: त्रन्‌, कञ्यवाहनाय, स्वधेति."
+    },
+    {
+      "unit": "5.44",
+      "reading": "पाणवेवोपपादयेत्‌ महादेवान्तिके सुसमादितः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पाणवेवोपपादयेत्‌, महादेवान्तिके, सुसमादितः."
+    },
+    {
+      "unit": "5.45",
+      "reading": "ततस्तेरभ्यनुज्ञातो देवप्रदक्षिणम्‌ गोमयेनोपक्िप्योव्यां स्वस्यच",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: ततस्तेरभ्यनुज्ञातो, देवप्रदक्षिणम्‌, गोमयेनोपक्िप्योव्यां, स्वस्यच. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.46",
+      "reading": "मण्डं चतुरखं चोन्नतं त्रिरुदधिखेत्तस्य दर्भणकेन",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: मण्डं, चतुरखं, चोन्नतं, त्रिरुदधिखेत्तस्य, दर्भणकेन. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.47",
+      "reading": "संस्तीयं दर्मान्‌ दक्षिणाग्रकान्‌ पिण्डान्निवेपेत्ततर हविःरोषान्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: संस्तीयं, दर्मान्‌, दक्षिणाग्रकान्‌, पिण्डान्निवेपेत्ततर, हविःरोषान्‌."
+    },
+    {
+      "unit": "5.48",
+      "reading": "द्‌प्यपिण्डां स्ततस्तत्र निगरज्याल्छेपभागिनाम्‌ तेष्वद्भष्वथाचम्य शनेरसून्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: द्‌प्यपिण्डां, स्ततस्तत्र, निगरज्याल्छेपभागिनाम्‌, तेष्वद्भष्वथाचम्य, शनेरसून्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.49",
+      "reading": "शनेः अवक्षिप्यावहन्यात्तान्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: शनेः, अवक्षिप्यावहन्यात्तान्‌. The printed verse marker appears in the OCR witness as “४६” (not ४९); this unit is labeled sequentially as 5.49, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.50",
+      "reading": "पिण्डावरिष्टान्न द्िजम्‌ षडप्यत्र देवांश्च घमेवित्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पिण्डावरिष्टान्न, द्िजम्‌, षडप्यत्र, देवांश्च, घमेवित्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.51",
+      "reading": "श्राद्धभोजनकाटे पुनर न्नं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: श्राद्धभोजनकाटे, पुनर, न्नं."
+    },
+    {
+      "unit": "5.52",
+      "reading": "माषानपुपान्विविधान्दद्यात्‌ सरसपायसम्‌ सूपशाकफखानिष्टान्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: माषानपुपान्विविधान्दद्यात्‌, सरसपायसम्‌, सूपशाकफखानिष्टान्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.53",
+      "reading": "अन्नञ्चेव विधिसम्भक््यपेयकम्‌ यद्यदिष्टं द्विजेन्द्राणां तत्तत्‌ सव",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अन्नञ्चेव, विधिसम्भक््यपेयकम्‌, यद्यदिष्टं, द्विजेन्द्राणां, तत्तत्‌, सव. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.54",
+      "reading": "धान्यांस्तिखाश्च शकरा स्तथा श्रय",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: धान्यांस्तिखाश्च, शकरा, स्तथा, श्रय. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.55",
+      "reading": "फलमूटेभ्यः पानकेभ्य स्तथेव नाश्रूणि पातयेज्नातु कप्यान्नानृतं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: फलमूटेभ्यः, पानकेभ्य, स्तथेव, नाश्रूणि, पातयेज्नातु, कप्यान्नानृतं. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.56",
+      "reading": "स्रोदन्नं चेनमवधूनयेत्‌ क्रोधेनेव",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: स्रोदन्नं, चेनमवधूनयेत्‌, क्रोधेनेव."
+    },
+    {
+      "unit": "5.57",
+      "reading": "यातुधाना विद्टुम्पन्ति पापोपपादितम्‌ स्िन्नगात्रो दिजन्मनाम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: यातुधाना, विद्टुम्पन्ति, पापोपपादितम्‌, स्िन्नगात्रो, दिजन्मनाम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.58",
+      "reading": "पश्येत काकादीन्‌ पक्षिणस्तु वारयेत्‌ तद्रुपाः स्तत्र बुभुत्सवः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पश्येत, काकादीन्‌, पक्षिणस्तु, वारयेत्‌, तद्रुपाः, स्तत्र, बुभुत्सवः."
+    },
+    {
+      "unit": "5.59",
+      "reading": "प्रयक्षख्वणं नचायसेन पेण चेवाश्रद्धया",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्रयक्षख्वणं, नचायसेन, पेण, चेवाश्रद्धया. The printed verse marker appears in the OCR witness as “£” (not ५९); this unit is labeled sequentially as 5.59, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.60",
+      "reading": "काच्वनेन पाञेण त्वौदुम्बरेण उत्तमाधिपततं खडगेन",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: काच्वनेन, पाञेण, त्वौदुम्बरेण, उत्तमाधिपततं, खडगेन. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.61",
+      "reading": "पात पिपृत्‌ पुरोधसः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पात, पिपृत्‌, पुरोधसः. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.62",
+      "reading": "पडङ्त्तया दयान्‌ वादयेत्‌ याचितादपि चात्मान भीषणन्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पडङ्त्तया, दयान्‌, वादयेत्‌, याचितादपि, चात्मान, भीषणन्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.63",
+      "reading": "प्रकृतान्‌ हविगुणाः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्रकृतान्‌, हविगुणाः. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.64",
+      "reading": "नाप्रासनोपविष्टस्तु सौऽज्ञः पडन्त्या",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: नाप्रासनोपविष्टस्तु, सौऽज्ञः, पडन्त्या. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.65",
+      "reading": "किचिदजयेत्‌ प्रतिषेघेत चान्यस्यान्नमीक्षयेत्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: किचिदजयेत्‌, प्रतिषेघेत, चान्यस्यान्नमीक्षयेत्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.66",
+      "reading": "मापं पितृकम्मणि प्रेय पडुतां सन्ततामेक विशतिम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: मापं, पितृकम्मणि, प्रेय, पडुतां, सन्ततामेक, विशतिम्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.67",
+      "reading": "श्रावयेदेषां धम्भेशाश्जाणि श्राद्धकल्पान्‌ सुशोभनान्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: श्रावयेदेषां, धम्भेशाश्जाणि, श्राद्धकल्पान्‌, सुशोभनान्‌. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.68",
+      "reading": "ततोऽन्यसु्खछजेद्‌ भुक्तष्वग्रतो विकिरेद्‌ स्वदितमिव्येव तरप्ानाचामयेत्ततः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: ततोऽन्यसु्खछजेद्‌, भुक्तष्वग्रतो, विकिरेद्‌, स्वदितमिव्येव, तरप्ानाचामयेत्ततः. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.69",
+      "reading": "आचान्ताननुजानीयादभितो रम्यतामिति स्वस्थाः ब्रुुत्राह्मणा स्तदनन्तरम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: आचान्ताननुजानीयादभितो, रम्यतामिति, स्वस्थाः, ब्रुुत्राह्मणा, स्तदनन्तरम्‌. The printed verse marker appears in the OCR witness as “६६” (not ६९); this unit is labeled sequentially as 5.69, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.70",
+      "reading": "तेषामन्नरोषन्तु वेदयेत्‌ ब्रूयात्तथा कुर््यादनुज्ञातस्तु ते्दिजेः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: तेषामन्नरोषन्तु, वेदयेत्‌, ब्रूयात्तथा, कुर््यादनुज्ञातस्तु, ते्दिजेः. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.71",
+      "reading": "स्वदितमित्येवं गोष्ठेषु सूनृतम्‌ सम्पन्नमिलयाभ्युदये दवेनोष्यत",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: स्वदितमित्येवं, गोष्ठेषु, सूनृतम्‌, सम्पन्नमिलयाभ्युदये, दवेनोष्यत. The printed verse marker appears in the OCR witness as “५१” (not ७१); this unit is labeled sequentially as 5.71, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.72",
+      "reading": "ब्राह्मणांसतान्‌ बे देवपृतन्तु दक्ठिणां दिशमाकाह्ूुन्‌ याचतेऽदो",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: ब्राह्मणांसतान्‌, बे, देवपृतन्तु, दक्ठिणां, दिशमाकाह्ूुन्‌, याचतेऽदो. The printed verse marker appears in the OCR witness as “५२” (not ७२); this unit is labeled sequentially as 5.72, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.73",
+      "reading": "नोऽभिवधन्तां सन्ततिरेव चनो",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: नोऽभिवधन्तां, सन्ततिरेव, चनो. The printed verse marker appears in the OCR witness as “५३” (not ७३); this unit is labeled sequentially as 5.73, and the numeral is excluded from the token list."
+    },
+    {
+      "unit": "5.74",
+      "reading": "पिण्डास्तु जेऽपि ्रक्षिपेव्सस्पु विद्रेषु माजयेत्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पिण्डास्तु, जेऽपि, ्रक्षिपेव्सस्पु, विद्रेषु, माजयेत्‌. The printed verse marker appears in the OCR witness as “५४” (not ७४); this unit is labeled sequentially as 5.74, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.75",
+      "reading": "दद्यात्पल्न्य सुताथकः हस्तावाचम्य ज्ञातिरोषेण",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दद्यात्पल्न्य, सुताथकः, हस्तावाचम्य, ज्ञातिरोषेण. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.76",
+      "reading": "ज्ञतिष्वपि पल्लीभिः शाषमन्नं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: ज्ञतिष्वपि, पल्लीभिः, शाषमन्नं. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.77",
+      "reading": "नोद्धीक्षेत तदुच्छ यावन्नस्तं गतोरविः चय चरेतान्तु ताम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: नोद्धीक्षेत, तदुच्छ, यावन्नस्तं, गतोरविः, चय, चरेतान्तु, ताम्‌. The printed verse marker appears in the OCR witness as “५७” (not ७७); this unit is labeled sequentially as 5.77, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.78",
+      "reading": "दस्वा मुक्ता मैथुनम्‌ महारौरवमासाद्य कीटयोनि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दस्वा, मुक्ता, मैथुनम्‌, महारौरवमासाद्य, कीटयोनि. The printed verse marker appears in the OCR witness as “५८” (not ७८); this unit is labeled sequentially as 5.78, and the numeral is excluded from the token list."
+    },
+    {
+      "unit": "5.79",
+      "reading": "सुचिरकोधनः समादितः स्वाभ्यायजच्च विसजयेत्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सुचिरकोधनः, समादितः, स्वाभ्यायजच्च, विसजयेत्‌. The printed verse marker appears in the OCR witness as “५६” (not ७९); this unit is labeled sequentially as 5.79, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.80",
+      "reading": "महापातकिना वहून्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: महापातकिना, वहून्‌."
+    },
+    {
+      "unit": "5.81",
+      "reading": "वोऽभिदहितः निवन्तेयन्नित्यमुदासीनो तत्वतः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: वोऽभिदहितः, निवन्तेयन्नित्यमुदासीनो, तत्वतः. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.82",
+      "reading": "अनमग्निरध््रगो व्यसनान्वितः आमश्राद्ध' इुर््याद्‌ वृषरस्तु सदेव",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अनमग्निरध््रगो, व्यसनान्वितः, आमश्राद्ध', इुर््याद्‌, वृषरस्तु, सदेव. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.83",
+      "reading": "आमश्राद्ध कुय्याद्विधिज्ञः श्रद्धयान्वितः तेनाग्नौ कुयात्‌ पिण्डांस्तेरेव",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: आमश्राद्ध, कुय्याद्विधिज्ञः, श्रद्धयान्वितः, तेनाग्नौ, कुयात्‌, पिण्डांस्तेरेव."
+    },
+    {
+      "unit": "5.84",
+      "reading": "तदू कुर्य्याच्छाद्ध' संयतमानसः ठ्यपेतकल्मषो निव्यं यात्यसौ वष्णवं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: तदू, कुर्य्याच्छाद्ध', संयतमानसः, ठ्यपेतकल्मषो, निव्यं, यात्यसौ, वष्णवं."
+    },
+    {
+      "unit": "5.85",
+      "reading": "सर्बप्रयलनेन इुर््याद्‌ आराधितो भवेदी शस्तेन",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सर्बप्रयलनेन, इुर््याद्‌, आराधितो, भवेदी, शस्तेन. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.86",
+      "reading": "अपिमूखफर्बापि प्कुर्याज्निधेनो तिरोदके स्तपयित्वा स्ञासवा",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अपिमूखफर्बापि, प्कुर्याज्निधेनो, तिरोदके, स्तपयित्वा, स्ञासवा. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.87",
+      "reading": "सितृको ददयाद्धोमान्तं समादद्यात्तेषां चके",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सितृको, ददयाद्धोमान्तं, समादद्यात्तेषां, चके. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.88",
+      "reading": "मान्यस्य",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s), 1 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: मान्यस्य. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.89",
+      "reading": "भोजयेद्धापि जीवन्त जीवन्तमतिक्रम्य श्रयते",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: भोजयेद्धापि, जीवन्त, जीवन्तमतिक्रम्य, श्रयते. The printed verse marker appears in the OCR witness as “८६” (not ८९); this unit is labeled sequentially as 5.89, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.90",
+      "reading": "दामुष्यायणको दद्याद्रीजहेतुस्तथादि रिक्तया भाय्यया दच्यान्नियोगोत्पादितो",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दामुष्यायणको, दद्याद्रीजहेतुस्तथादि, रिक्तया, भाय्यया, दच्यान्नियोगोत्पादितो. The printed verse marker appears in the OCR witness as “६०” (not ९०); this unit is labeled sequentially as 5.90, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.91",
+      "reading": "शुक्रतो विह प्रदद्याद्री जिने कषेत्रिणे तदन्यथा",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: शुक्रतो, विह, प्रदद्याद्री, जिने, कषेत्रिणे, तदन्यथा. The printed verse marker appears in the OCR witness as “६१” (not ९१); this unit is labeled sequentially as 5.91, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.92",
+      "reading": "टौ निवपेत्ताभ्यां क्षेत्रिणे वीजिने कीन्तयेदथ वेकस्मिन्‌ बीजिनं कषेत्रिणे",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (8 flagged occurrence(s), 8 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: टौ, निवपेत्ताभ्यां, क्षेत्रिणे, वीजिने, कीन्तयेदथ, वेकस्मिन्‌, बीजिनं, कषेत्रिणे. The printed verse marker appears in the OCR witness as “६२” (not ९२); this unit is labeled sequentially as 5.92, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.93",
+      "reading": "कतंव्यमेकोदिष्टविधानतः आशोचत्वनिरीक्षाणः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: कतंव्यमेकोदिष्टविधानतः, आशोचत्वनिरीक्षाणः. The printed verse marker appears in the OCR witness as “६३” (not ९३); this unit is labeled sequentially as 5.93, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.94",
+      "reading": "कतवयंश्राद्धमभ्युदयार्थिना ततस वेमेवं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: कतवयंश्राद्धमभ्युदयार्थिना, ततस, वेमेवं. The printed verse marker appears in the OCR witness as “६४” (not ९४); this unit is labeled sequentially as 5.94, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.95",
+      "reading": "दुर्भाश्च नान्दीमुखाश्च प्रीयन्तामिति",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दुर्भाश्च, नान्दीमुखाश्च, प्रीयन्तामिति. The printed verse marker is missing or illegible; this unit is labeled sequentially as 5.95."
+    },
+    {
+      "unit": "5.96",
+      "reading": "मातश्राद्ध पूव मातामहानाच्च स्म्रतम्‌ देबपूवं बे कुयाद्प्रदक्षिणम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: मातश्राद्ध, पूव, मातामहानाच्च, स्म्रतम्‌, देबपूवं, बे, कुयाद्प्रदक्षिणम्‌. The printed verse marker appears in the OCR witness as “६६” (not ९६); this unit is labeled sequentially as 5.96, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.97",
+      "reading": "प्राडमुखो पिण्डानुपवीती स्थण्डिलेषु बिचिनोषु प्रतिमासु",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्राडमुखो, पिण्डानुपवीती, स्थण्डिलेषु, बिचिनोषु, प्रतिमासु. The printed verse marker appears in the OCR witness as “६७” (not ९७); this unit is labeled sequentially as 5.97, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.98",
+      "reading": "पुष्पभूपेश नेवदयभषणैरपि पूञ्य मातृगणं कुर्याच्छाद्धत्रयं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पुष्पभूपेश, नेवदयभषणैरपि, पूञ्य, मातृगणं, कुर्याच्छाद्धत्रयं. The printed verse marker appears in the OCR witness as “६८” (not ९८); this unit is labeled sequentially as 5.98, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.99",
+      "reading": "अक्त्वा माठ्यागच्च यःश्राद्ध' क्रोधसमाविष्टा हिसामिच्छन्ति",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अक्त्वा, माठ्यागच्च, यःश्राद्ध', क्रोधसमाविष्टा, हिसामिच्छन्ति. The printed verse marker appears in the OCR witness as “६६” (not ९९); this unit is labeled sequentially as 5.99, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "5.colophon",
+      "reading": "इत्योशनसस्मृतौ पन्चमोऽभ्यायः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: इत्योशनसस्मृतौ, पन्चमोऽभ्यायः. Colophon is reproduced in OCR spelling; surrounding punctuation/markup and the OCR dash before the work title are omitted as markup."
+    }
+  ]
+}

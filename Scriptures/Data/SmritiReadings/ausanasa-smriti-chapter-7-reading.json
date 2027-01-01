@@ -1,0 +1,1181 @@
+{
+  "title": "Ausanasa Smṛti, chapter 7",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 3 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (ausanasa-smriti-ocr.txt). OCR witness, not a critical edition. The excerpt contains nine chapters and ends with the chapter-nine and work colophons.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/ausanasa-smriti-ocr.txt",
+    "sha256": "780effadbd398116b63b20c4d32bd053f185e36ba13df88f369fac8d7e155288",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 3). Running page headers/footers, standalone page or signature numbers, stray scan glyphs/markup (including |, !, †, parentheses, backticks, carets, bullets, and corrupted trailing numeral symbols £/§), hyphen/dash artifacts, and the printed trailing verse numerals are omitted; parenthetical OCR alternatives are kept as tokens with the parentheses removed. All other OCR spellings, ZWNJ characters, accents, apostrophes, and whitespace token boundaries are preserved without silent repair. Printed verse numbers are frequently corrupt, shifted, or missing; numbered units are labeled sequentially N.1, N.2, ... in witness order and marker anomalies are recorded in the reading uncertainties. Unnumbered headings, prose, and colophons use non-numeric labels."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Devanagari spelling is silently normalised or repaired. OCR-corrupt or uncertain readings are marked in the gloss and listed in uncertainties. English translations are provisional close renderings based on this OCR witness and frequently retain explicit bracketed uncertainty markers. Printed verse numerals are metadata only and are not included among the Sanskrit tokens.",
+  "verses": [
+    {
+      "number": "7.heading",
+      "translation": "Now the seventh chapter.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "सप्रमोऽध्यायः",
+          "gloss": "seventh chapter (OCR uncertain; cf. सप्तमोऽध्यायः)"
+        }
+      ]
+    },
+    {
+      "number": "7.topic",
+      "translation": "Now the description of the funeral-rite procedure for householders.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "गृहस्थानां",
+          "gloss": "of householders"
+        },
+        {
+          "deva": "प्रेतकमेविधि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वर्णनम्‌",
+          "gloss": "description"
+        }
+      ]
+    },
+    {
+      "number": "7.1",
+      "translation": "For the fallen there should be no cremation, no final rite, and no collection of bones; no shedding of tears, no rice-ball offering, and no śrāddha or similar rite should ever be performed.",
+      "words": [
+        {
+          "deva": "पतितानां",
+          "gloss": "of the fallen"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "दाहः",
+          "gloss": "cremation / burning"
+        },
+        {
+          "deva": "स्यान्न",
+          "gloss": "he should be not"
+        },
+        {
+          "deva": "न्त्येष्िर्नास्थिसभ्वयः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चाश्रुपातः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पिण्डे",
+          "gloss": "in piṇḍa"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "काय",
+          "gloss": "uncertain OCR form (cf. for the body)"
+        },
+        {
+          "deva": "श्राद्धादिकं",
+          "gloss": "beginning with śrāddha"
+        },
+        {
+          "deva": "कचित्‌",
+          "gloss": "ever/at all (uncertain OCR for क्वचित्)"
+        }
+      ]
+    },
+    {
+      "number": "7.2",
+      "translation": "For one who kills himself by fire, poison, or the like, there is no impurity, nor is any water-offering or similar rite to be performed for him.",
+      "words": [
+        {
+          "deva": "व्यापादयेत्तथात्मानं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्वयं",
+          "gloss": "himself"
+        },
+        {
+          "deva": "योऽग्निविषादिभिः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सहितं",
+          "gloss": "accompanied"
+        },
+        {
+          "deva": "तस्य",
+          "gloss": "of him"
+        },
+        {
+          "deva": "नाशौचं",
+          "gloss": "no impurity"
+        },
+        {
+          "deva": "नचस्यादुद्‌कादिकम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.3",
+      "translation": "But if by some accident he dies by fire, poison, or the like, impurity is to be observed for him, and the water-offering and similar rites are to be performed.",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "कधित्प्रमादेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "म्रियतेऽभ्रिविषादिभिः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तस्याशौचं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विधातव्यं",
+          "gloss": "to be prescribed / performed"
+        },
+        {
+          "deva": "का्यञ्चेवोदकादिकम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.4",
+      "translation": "When a child is born, on that very day he may perform the acceptance rite (pratigraha) [uncertain: exact force of pratigraha] with gold, grain, a cow, garments, sesame, food, jaggery, and clarified butter [uncertain: OCR corrupt list].",
+      "words": [
+        {
+          "deva": "जाते",
+          "gloss": "when born"
+        },
+        {
+          "deva": "कुमारे",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तदह",
+          "gloss": "that I [fused OCR for तद् अहम्]"
+        },
+        {
+          "deva": "आमं",
+          "gloss": "raw"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "should do"
+        },
+        {
+          "deva": "प्रतिग्रहम्‌",
+          "gloss": "acceptance of a gift"
+        },
+        {
+          "deva": "दिर्यधान्यगोवासस्तिान्नगुडसपिषः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.5",
+      "translation": "Fruits, flowers, vegetables, salt, firewood, buttermilk, curds, ghee, oil, medicine, and milk.",
+      "words": [
+        {
+          "deva": "फलानीश्षुश्व",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "शाकच्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "खवणं",
+          "gloss": "vessel (OCR uncertain)"
+        },
+        {
+          "deva": "काष्ठमेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "तोयं",
+          "gloss": "water"
+        },
+        {
+          "deva": "द्धि",
+          "gloss": "for (hi) (OCR uncertain)"
+        },
+        {
+          "deva": "धृतं",
+          "gloss": "worn"
+        },
+        {
+          "deva": "तेखमौषधं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "क्षीरमेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "7.6",
+      "translation": "From the house of one in ritual impurity, dry food may always be taken; one who has established the sacred fire is to be cremated according to rule with the three fires.",
+      "words": [
+        {
+          "deva": "आशौचिनो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "गृहात्‌",
+          "gloss": "from the house"
+        },
+        {
+          "deva": "ग्राह्यं",
+          "gloss": "to be taken"
+        },
+        {
+          "deva": "शुष्कान्नञ्चेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नित्यशः",
+          "gloss": "always"
+        },
+        {
+          "deva": "अदिताग्नियंथान्यायं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दातव्यं",
+          "gloss": "to be given"
+        },
+        {
+          "deva": "त्रिभिरग्निभिः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.7",
+      "translation": "One who has not established the sacred fire [is cremated] with the household fire, and others with the common fire; when the body is absent, having made an effigy of [leaves?—uncertain: parāron?], then...",
+      "words": [
+        {
+          "deva": "अनाहिताग्निगृह्यण",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "छौकिकेनेतरदविजः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "देहाभावात्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "परारोन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कृत्वा",
+          "gloss": "having done"
+        },
+        {
+          "deva": "प्रतिकृति",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        }
+      ]
+    },
+    {
+      "number": "7.8",
+      "translation": "Cremation is to be performed according to rule by the sapindas endowed with faith; they should once sprinkle water with the name and family name, restraining their speech.",
+      "words": [
+        {
+          "deva": "दाहः",
+          "gloss": "cremation / burning"
+        },
+        {
+          "deva": "कायो",
+          "gloss": "body"
+        },
+        {
+          "deva": "यथान्यायं",
+          "gloss": "according to law"
+        },
+        {
+          "deva": "सपिण्डः",
+          "gloss": "sapiṇḍa"
+        },
+        {
+          "deva": "श्रद्धयान्वितः",
+          "gloss": "endowed with faith"
+        },
+        {
+          "deva": "सकृल्मसिष्चे",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "दुदकं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "by name"
+        },
+        {
+          "deva": "गोज्ेण",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वाग्यतः",
+          "gloss": "restrained in speech"
+        }
+      ]
+    },
+    {
+      "number": "7.9",
+      "translation": "For ten days the relatives, all wearing damp garments, should offer the rice-ball daily in the evening and morning according to rule.",
+      "words": [
+        {
+          "deva": "दशाहं",
+          "gloss": "ten days"
+        },
+        {
+          "deva": "बान्धवेः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "साद्ध'",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्वे",
+          "gloss": "own"
+        },
+        {
+          "deva": "चेवाद्रवाससः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "प्रतिदिनं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "दद्युः",
+          "gloss": "they should give"
+        },
+        {
+          "deva": "सायं",
+          "gloss": "in the evening"
+        },
+        {
+          "deva": "प्रातयंथाविपि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.10",
+      "translation": "For the deceased, at the house door he should feed four brahmins [or: on the fourth day—uncertain]; on the second day the shaving rite is to be performed together with all the relatives.",
+      "words": [
+        {
+          "deva": "प्रेताय",
+          "gloss": "to the preta"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "गृहद्वारि",
+          "gloss": "at the house door"
+        },
+        {
+          "deva": "चतुरो",
+          "gloss": "four"
+        },
+        {
+          "deva": "भोजयेद्‌",
+          "gloss": "should feed"
+        },
+        {
+          "deva": "दिजान्‌",
+          "gloss": "the twice-born (OCR for dvijān; uncertain)"
+        },
+        {
+          "deva": "द्वितीयेऽहनि",
+          "gloss": "on the second day"
+        },
+        {
+          "deva": "कतंन्यं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्षुरकमं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सबान्धवः",
+          "gloss": "with his relatives"
+        }
+      ]
+    },
+    {
+      "number": "7.11",
+      "translation": "The collection of the bones should be done by the kinsmen; previously he should feed brahmins in odd numbers, pure and with great faith.",
+      "words": [
+        {
+          "deva": "सवरस्थ्नां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "स्वयनं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ज्ञातिरेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भवेत्तथा",
+          "gloss": "uncertain OCR form (cf. it is, then)"
+        },
+        {
+          "deva": "त्रिपूवं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भोजयेद्विप्रानयुग्मान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "श्रद्धया",
+          "gloss": "with faith"
+        },
+        {
+          "deva": "शुचीन्‌",
+          "gloss": "pure"
+        }
+      ]
+    },
+    {
+      "number": "7.12",
+      "translation": "On the fifth, ninth, and eleventh days he should feed brahmins in odd numbers; the learned call this the navaśrāddha.",
+      "words": [
+        {
+          "deva": "पश्चमे",
+          "gloss": "uncertain OCR/provisional form (cf. पश्चमः: fifth (OCR uncertain))"
+        },
+        {
+          "deva": "नवमे",
+          "gloss": "in the ninth"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "तथेवेकाद्रोऽहनि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "अयुग्मान्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भोजयेद्विप्रान्‌",
+          "gloss": "he should feed the brāhmaṇas"
+        },
+        {
+          "deva": "नवश्राद्ध",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "तद्विदुः",
+          "gloss": "they know that"
+        }
+      ]
+    },
+    {
+      "number": "7.13",
+      "translation": "On the eleventh day he should perform [the rite] with devotion, directing it to the deceased; on the twelfth day, or on an unblemished day, it is to be performed.",
+      "words": [
+        {
+          "deva": "एकादशेहि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "छवींत",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रेतमुदिश्य",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भावतः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्वादशे",
+          "gloss": "on the twelfth"
+        },
+        {
+          "deva": "बाथ",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कर्तव्य",
+          "gloss": "to be done"
+        },
+        {
+          "deva": "मग्निदेसत्वथवाऽहनि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.14",
+      "translation": "One purificatory offering, one arghya, and one vessel for the rice-ball—thus it is to be done on the day of death and every month for a year.",
+      "words": [
+        {
+          "deva": "एकं",
+          "gloss": "one"
+        },
+        {
+          "deva": "पवित्र",
+          "gloss": "pure / pavitra"
+        },
+        {
+          "deva": "मेकं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पिण्डमात्रं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तथेव",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "एवं",
+          "gloss": "thus"
+        },
+        {
+          "deva": "मूतेऽहि",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कतव्यं",
+          "gloss": "to be done"
+        },
+        {
+          "deva": "प्रतिमासन्तु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "वत्सरम्‌",
+          "gloss": "for a year"
+        }
+      ]
+    },
+    {
+      "number": "7.15",
+      "translation": "The sapindikarana is declared complete after a full year; he should employ four vessels for the deceased and the others, O best of twice-born.",
+      "words": [
+        {
+          "deva": "सपिण्डीकरणं",
+          "gloss": "sapinḍīkaraṇa"
+        },
+        {
+          "deva": "प्रोक्तं",
+          "gloss": "declared"
+        },
+        {
+          "deva": "पूणं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "सम्वत्सरे",
+          "gloss": "year [OCR form; cf. सम्वत्सरं]"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "should do"
+        },
+        {
+          "deva": "चत्वारि",
+          "gloss": "four"
+        },
+        {
+          "deva": "पात्राणि",
+          "gloss": "vessels"
+        },
+        {
+          "deva": "व्रतादीनां",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "द्विजोत्तमाः",
+          "gloss": "O best of twice-born"
+        }
+      ]
+    },
+    {
+      "number": "7.16",
+      "translation": "Then he should pour the vessel intended for the deceased into the vessels of the fathers; with the two [verses] beginning 'ye samānā' he should offer the rice-balls in the same way.",
+      "words": [
+        {
+          "deva": "प्रेताथं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पितृपाजोषु",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पात्रमासेचयेत्ततः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "समाना",
+          "gloss": "samānā"
+        },
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "द्वाभ्यां",
+          "gloss": "with two"
+        },
+        {
+          "deva": "पिण्डानप्येवमेव",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "हि",
+          "gloss": "for"
+        }
+      ]
+    },
+    {
+      "number": "7.17",
+      "translation": "The sapindikarana śrāddha is performed with the gods first; there he should invoke the fathers, and then again designate the deceased.",
+      "words": [
+        {
+          "deva": "सपिण्डीकरणब्राद्ध'",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "देवपूर्वं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विधीयते",
+          "gloss": "is prescribed"
+        },
+        {
+          "deva": "पितुनावाहयेततत्र",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "पुनः",
+          "gloss": "again"
+        },
+        {
+          "deva": "प्रेतश्च",
+          "gloss": "the dead and"
+        },
+        {
+          "deva": "निर्दिशेत्‌",
+          "gloss": "should declare"
+        }
+      ]
+    },
+    {
+      "number": "7.18",
+      "translation": "For those deceased who have been incorporated into the sapinda group there should be no separate rite; whoever performs a separate rice-ball becomes a killer of his fathers.",
+      "words": [
+        {
+          "deva": "ये",
+          "gloss": "who"
+        },
+        {
+          "deva": "सपिण्डीकृताः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रेता",
+          "gloss": "the departed"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "स्यात्‌",
+          "gloss": "should be"
+        },
+        {
+          "deva": "पथक्‌",
+          "gloss": "separately (OCR of पृथक्; uncertain)"
+        },
+        {
+          "deva": "क्रिया",
+          "gloss": "action"
+        },
+        {
+          "deva": "यस्तु",
+          "gloss": "whoever"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "should do"
+        },
+        {
+          "deva": "प्रथक्‌",
+          "gloss": "separately"
+        },
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "पिवृहा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "त्वभिजायते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.19",
+      "translation": "When the father dies, the son should perform the rice-ball rite [uncertain: OCR 'piṇḍaśabdaṃ samāviśet']; he should give food with a water-pot daily according to the law for the deceased.",
+      "words": [
+        {
+          "deva": "मृते",
+          "gloss": "when dead"
+        },
+        {
+          "deva": "पितरि",
+          "gloss": "when the father"
+        },
+        {
+          "deva": "वे",
+          "gloss": "indeed"
+        },
+        {
+          "deva": "पुत्रः",
+          "gloss": "son"
+        },
+        {
+          "deva": "पिण्डशब्दं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "समाविशेत्‌",
+          "gloss": "should sit down"
+        },
+        {
+          "deva": "दश्याान्नं",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सोदङ्कम्भं",
+          "gloss": "with water pot (OCR uncertain)"
+        },
+        {
+          "deva": "प्रत्यहं",
+          "gloss": "daily"
+        },
+        {
+          "deva": "प्रेतधमेतः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.20",
+      "translation": "The annual rite is prescribed by the pārvaṇa procedure; it is to be performed every year—this is the eternal ordinance.",
+      "words": [
+        {
+          "deva": "पावेणेन",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "विधानेन",
+          "gloss": "procedure"
+        },
+        {
+          "deva": "साम्बत्सरिकमिष्यते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्रतिसम्बत्सरं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "कायं",
+          "gloss": "body"
+        },
+        {
+          "deva": "विद्धिरेष",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सनातनः",
+          "gloss": "eternal"
+        }
+      ]
+    },
+    {
+      "number": "7.21",
+      "translation": "For mother and father the sons should perform the rice-ball offering and the rest; in the absence of a son the wife should do it, and in her absence the brother.",
+      "words": [
+        {
+          "deva": "मातापित्रोः",
+          "gloss": "of mother and father"
+        },
+        {
+          "deva": "सुतेः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "कायं",
+          "gloss": "body"
+        },
+        {
+          "deva": "पिण्डदानादि",
+          "gloss": "pinda offering etc. (OCR uncertain; cf. पिण्डदानादिक) [OCR-provisional]"
+        },
+        {
+          "deva": "किश्चन",
+          "gloss": "anything / anyone"
+        },
+        {
+          "deva": "पल्ली",
+          "gloss": "mat/seat (uncertain)"
+        },
+        {
+          "deva": "कुर्यात्‌",
+          "gloss": "should do"
+        },
+        {
+          "deva": "सुताभावे",
+          "gloss": "in the absence of a son"
+        },
+        {
+          "deva": "पल्यभवे",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but"
+        },
+        {
+          "deva": "सोदरः",
+          "gloss": "a full brother"
+        }
+      ]
+    },
+    {
+      "number": "7.22",
+      "translation": "Thus has been properly declared to you the procedure of rites for householders; for women, service to their husbands is the duty, and nothing else is taught here.",
+      "words": [
+        {
+          "deva": "एष",
+          "gloss": "this"
+        },
+        {
+          "deva": "वः",
+          "gloss": "to you"
+        },
+        {
+          "deva": "कथितः",
+          "gloss": "declared"
+        },
+        {
+          "deva": "सम्यक्‌",
+          "gloss": "properly"
+        },
+        {
+          "deva": "गृहस्थानां",
+          "gloss": "of householders"
+        },
+        {
+          "deva": "यथाविधि",
+          "gloss": "according to rule"
+        },
+        {
+          "deva": "सखीणाच्च",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "भतृष्युश्ुषा",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "धमं",
+          "gloss": "dharma (OCR) [OCR-provisional]"
+        },
+        {
+          "deva": "नान्य",
+          "gloss": "not another (न अन्य) [OCR uncertain]"
+        },
+        {
+          "deva": "इहेष्यते",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.23",
+      "translation": "One who is always devoted to his own duty, with mind fixed on the Lord, attains that supreme abode which is declared by those who speak according to the Veda.",
+      "words": [
+        {
+          "deva": "यः",
+          "gloss": "who"
+        },
+        {
+          "deva": "स्वधमेपरो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "निलयमीश्वरापितमानसः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "प्राप्नोति",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "परमं",
+          "gloss": "supreme"
+        },
+        {
+          "deva": "स्थानं",
+          "gloss": "place"
+        },
+        {
+          "deva": "यदुक्तं",
+          "gloss": "what was stated"
+        },
+        {
+          "deva": "वेदसम्मितम्‌",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    },
+    {
+      "number": "7.colophon",
+      "translation": "Thus ends the seventh chapter of the Ausanasa Smṛti.",
+      "words": [
+        {
+          "deva": "इत्यौशनस्मरतो",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        },
+        {
+          "deva": "सपमोऽध्यायः",
+          "gloss": "OCR-unclear form (witness spelling retained; sense uncertain)"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "7.heading",
+      "reading": "सप्रमोऽध्यायः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s), 1 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सप्रमोऽध्यायः. Chapter heading is reproduced in OCR spelling; surrounding markup punctuation is omitted."
+    },
+    {
+      "unit": "7.topic",
+      "reading": "प्रेतकमेविधि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (1 flagged occurrence(s), 1 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्रेतकमेविधि. Topic line is reproduced in OCR spelling and token order."
+    },
+    {
+      "unit": "7.1",
+      "reading": "दाहः न्त्येष्िर्नास्थिसभ्वयः चाश्रुपातः काय कचित्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दाहः, न्त्येष्िर्नास्थिसभ्वयः, चाश्रुपातः, काय, कचित्‌."
+    },
+    {
+      "unit": "7.2",
+      "reading": "व्यापादयेत्तथात्मानं योऽग्निविषादिभिः नचस्यादुद्‌कादिकम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: व्यापादयेत्तथात्मानं, योऽग्निविषादिभिः, नचस्यादुद्‌कादिकम्‌."
+    },
+    {
+      "unit": "7.3",
+      "reading": "कधित्प्रमादेन म्रियतेऽभ्रिविषादिभिः तस्याशौचं का्यञ्चेवोदकादिकम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: कधित्प्रमादेन, म्रियतेऽभ्रिविषादिभिः, तस्याशौचं, का्यञ्चेवोदकादिकम्‌."
+    },
+    {
+      "unit": "7.4",
+      "reading": "कुमारे तदह दिर्यधान्यगोवासस्तिान्नगुडसपिषः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: कुमारे, तदह, दिर्यधान्यगोवासस्तिान्नगुडसपिषः. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "7.5",
+      "reading": "फलानीश्षुश्व शाकच्च खवणं काष्ठमेव द्धि तेखमौषधं क्षीरमेव",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (7 flagged occurrence(s), 7 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: फलानीश्षुश्व, शाकच्च, खवणं, काष्ठमेव, द्धि, तेखमौषधं, क्षीरमेव."
+    },
+    {
+      "unit": "7.6",
+      "reading": "आशौचिनो शुष्कान्नञ्चेव अदिताग्नियंथान्यायं त्रिभिरग्निभिः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: आशौचिनो, शुष्कान्नञ्चेव, अदिताग्नियंथान्यायं, त्रिभिरग्निभिः."
+    },
+    {
+      "unit": "7.7",
+      "reading": "अनाहिताग्निगृह्यण छौकिकेनेतरदविजः देहाभावात्‌ परारोन प्रतिकृति",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: अनाहिताग्निगृह्यण, छौकिकेनेतरदविजः, देहाभावात्‌, परारोन, प्रतिकृति. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "7.8",
+      "reading": "दाहः श्रद्धयान्वितः सकृल्मसिष्चे दुदकं गोज्ेण",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दाहः, श्रद्धयान्वितः, सकृल्मसिष्चे, दुदकं, गोज्ेण."
+    },
+    {
+      "unit": "7.9",
+      "reading": "बान्धवेः साद्ध' चेवाद्रवाससः प्रातयंथाविपि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: बान्धवेः, साद्ध', चेवाद्रवाससः, प्रातयंथाविपि. The printed verse marker appears in the OCR witness as “६” (not ९); this unit is labeled sequentially as 7.9, and the numeral is excluded from the token list."
+    },
+    {
+      "unit": "7.10",
+      "reading": "दिजान्‌ कतंन्यं श्षुरकमं",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: दिजान्‌, कतंन्यं, श्षुरकमं."
+    },
+    {
+      "unit": "7.11",
+      "reading": "सवरस्थ्नां स्वयनं ज्ञातिरेव भवेत्तथा त्रिपूवं भोजयेद्विप्रानयुग्मान्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सवरस्थ्नां, स्वयनं, ज्ञातिरेव, भवेत्तथा, त्रिपूवं, भोजयेद्विप्रानयुग्मान्‌."
+    },
+    {
+      "unit": "7.12",
+      "reading": "पश्चमे तथेवेकाद्रोऽहनि अयुग्मान्‌ भोजयेद्विप्रान्‌ नवश्राद्ध",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पश्चमे, तथेवेकाद्रोऽहनि, अयुग्मान्‌, भोजयेद्विप्रान्‌, नवश्राद्ध."
+    },
+    {
+      "unit": "7.13",
+      "reading": "एकादशेहि छवींत प्रेतमुदिश्य भावतः बाथ मग्निदेसत्वथवाऽहनि",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (6 flagged occurrence(s), 6 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: एकादशेहि, छवींत, प्रेतमुदिश्य, भावतः, बाथ, मग्निदेसत्वथवाऽहनि."
+    },
+    {
+      "unit": "7.14",
+      "reading": "मेकं पिण्डमात्रं मूतेऽहि प्रतिमासन्तु",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: मेकं, पिण्डमात्रं, मूतेऽहि, प्रतिमासन्तु."
+    },
+    {
+      "unit": "7.15",
+      "reading": "पूणं सम्वत्सरे व्रतादीनां",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पूणं, सम्वत्सरे, व्रतादीनां."
+    },
+    {
+      "unit": "7.16",
+      "reading": "प्रेताथं पितृपाजोषु पात्रमासेचयेत्ततः पिण्डानप्येवमेव",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: प्रेताथं, पितृपाजोषु, पात्रमासेचयेत्ततः, पिण्डानप्येवमेव."
+    },
+    {
+      "unit": "7.17",
+      "reading": "सपिण्डीकरणब्राद्ध' देवपूर्वं पितुनावाहयेततत्र",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सपिण्डीकरणब्राद्ध', देवपूर्वं, पितुनावाहयेततत्र. The printed verse marker appears in the OCR witness as “१५” (not १७); this unit is labeled sequentially as 7.17, and the numeral is excluded from the token list."
+    },
+    {
+      "unit": "7.18",
+      "reading": "सपिण्डीकृताः पथक्‌ पिवृहा त्वभिजायते",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सपिण्डीकृताः, पथक्‌, पिवृहा, त्वभिजायते."
+    },
+    {
+      "unit": "7.19",
+      "reading": "पिण्डशब्दं दश्याान्नं सोदङ्कम्भं प्रेतधमेतः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पिण्डशब्दं, दश्याान्नं, सोदङ्कम्भं, प्रेतधमेतः. The printed verse marker appears in the OCR witness as “१६” (not १९); this unit is labeled sequentially as 7.19, and the numeral is excluded from the token list. The English rendering explicitly marks one or more uncertain or OCR-corrupt readings."
+    },
+    {
+      "unit": "7.20",
+      "reading": "पावेणेन साम्बत्सरिकमिष्यते प्रतिसम्बत्सरं विद्धिरेष",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (4 flagged occurrence(s), 4 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: पावेणेन, साम्बत्सरिकमिष्यते, प्रतिसम्बत्सरं, विद्धिरेष."
+    },
+    {
+      "unit": "7.21",
+      "reading": "सुतेः पिण्डदानादि किश्चन पल्ली पल्यभवे",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सुतेः, पिण्डदानादि, किश्चन, पल्ली, पल्यभवे."
+    },
+    {
+      "unit": "7.22",
+      "reading": "सखीणाच्च भतृष्युश्ुषा धमं नान्य इहेष्यते",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (5 flagged occurrence(s), 5 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: सखीणाच्च, भतृष्युश्ुषा, धमं, नान्य, इहेष्यते."
+    },
+    {
+      "unit": "7.23",
+      "reading": "स्वधमेपरो निलयमीश्वरापितमानसः वेदसम्मितम्‌",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (3 flagged occurrence(s), 3 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: स्वधमेपरो, निलयमीश्वरापितमानसः, वेदसम्मितम्‌."
+    },
+    {
+      "unit": "7.colophon",
+      "reading": "इत्यौशनस्मरतो सपमोऽध्यायः",
+      "note": "OCR-corrupt or ambiguous token forms in this unit (2 flagged occurrence(s), 2 flagged type(s)); witness spellings are retained unchanged and the English glosses/translation are provisional. Flagged forms: इत्यौशनस्मरतो, सपमोऽध्यायः. Colophon is reproduced in OCR spelling; surrounding punctuation/markup and the OCR dash before the work title are omitted as markup."
+    }
+  ]
+}
