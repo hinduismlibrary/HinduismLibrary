@@ -1,0 +1,1560 @@
+{
+  "title": "Brahmokta Yājñavalkya Saṃhitā, chapter 5",
+  "source": {
+    "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 4 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series. OCR witness, not a critical edition.",
+    "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+    "localFile": "Scriptures/Data/SmritiSandarbha/brahmokta-yajnavalkya-ocr.txt",
+    "sha256": "7eb25ac8d0dcb2fa2468d7aa98e4a69ded67be550ea3e90e048615df7063ad7c",
+    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition, volume 4. Running page headers, standalone page numbers, and OCR markup/scan artifacts (including stray brackets, parenthetical scanner annotations, and isolated OCR debris) are omitted; all other OCR spellings, token boundaries, fused forms, and corruptions are preserved without silent repair. Printed verse numbers are frequently corrupt or omitted in the OCR; verse labels are normalized sequentially per chapter in reading order and numbering anomalies are recorded in the reading uncertainties. English translations and per-token glosses are original provisional renderings of this OCR witness; OCR-corrupt or ambiguous readings are marked in the glosses and uncertainties."
+  },
+  "translationMethod": "The word-for-word list keeps the OCR witness’s printed token boundaries and order; no Devanāgarī spelling is silently normalized or repaired. Running page headers, page numbers, and OCR markup/scan artifacts were omitted, while all OCR Sanskrit tokens (including corrupt, fused, and irregular forms) are retained. Tokenization removes only .,;:।॥ and splits on whitespace. OCR-corrupt readings are marked in the glosses and listed in uncertainties. English translations are provisional close renderings based on this OCR witness, with unresolved tokens marked [unclear].",
+  "verses": [
+    {
+      "number": "5.heading",
+      "translation": "Now the fifth chapter [OCR reads padmo].",
+      "words": [
+        {
+          "deva": "अथ",
+          "gloss": "now"
+        },
+        {
+          "deva": "पद्मो",
+          "gloss": "fifth [OCR corruption for pañcamo]"
+        },
+        {
+          "deva": "ऽध्यायः",
+          "gloss": "chapter [OCR form]"
+        }
+      ]
+    },
+    {
+      "number": "5.topic",
+      "translation": "Description of śrāddha.",
+      "words": [
+        {
+          "deva": "श्राद्धवर्णनम्",
+          "gloss": "śrāddha rites [OCR form; cf. श्राद्धकर्म्म]"
+        }
+      ]
+    },
+    {
+      "number": "5.1",
+      "translation": "Now, therefore I shall declare waters śrāddha and procedure / rule when materials are unavailable twice-born (printed dvijām) when traveling/away at the birth of a son.",
+      "words": [
+        {
+          "deva": "अथातः",
+          "gloss": "now, therefore"
+        },
+        {
+          "deva": "सम्प्रवक्ष्यामि",
+          "gloss": "I shall declare"
+        },
+        {
+          "deva": "आम",
+          "gloss": "waters [OCR form; cf. आप]"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "कल्पना",
+          "gloss": "procedure / rule [OCR form; cf. कल्पो]"
+        },
+        {
+          "deva": "द्रव्याभादठे",
+          "gloss": "when materials are unavailable [OCR form; cf. द्रव्यालाभे]"
+        },
+        {
+          "deva": "द्विजाभवै",
+          "gloss": "twice-born (printed dvijām) [OCR form; cf. द्विजाम्]"
+        },
+        {
+          "deva": "प्रवासे",
+          "gloss": "when traveling/away"
+        },
+        {
+          "deva": "पुत्रजन्मनि",
+          "gloss": "at the birth of a son"
+        }
+      ]
+    },
+    {
+      "number": "5.2",
+      "translation": "Raw shraddha (OCR uncertain) he should perform who the twilight [unclear] and moon [unclear] likewise.",
+      "words": [
+        {
+          "deva": "आमश्राद्ध",
+          "gloss": "raw shraddha (OCR uncertain)"
+        },
+        {
+          "deva": "प्रकुर्वीत",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "यस्यभार्यां",
+          "gloss": "who the twilight [OCR form; cf. यस्सन्ध्यां]"
+        },
+        {
+          "deva": "ग्जस्वटा",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "आपद्यनप्नो",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तीधं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "चन्द्र",
+          "gloss": "moon"
+        },
+        {
+          "deva": "सुयग्रहे",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        }
+      ]
+    },
+    {
+      "number": "5.3",
+      "translation": "Raw śrāddha he should employ [unclear] offering of piṇḍas (piṇḍa-dānam) and oil-cake jaggery and.",
+      "words": [
+        {
+          "deva": "आमश्राद्धं",
+          "gloss": "raw śrāddha"
+        },
+        {
+          "deva": "प्रबुठ्जाति",
+          "gloss": "he should employ [OCR form; cf. प्रयुञ्जीत]"
+        },
+        {
+          "deva": "शद्रकर्यात्सदेवहि",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "सक्तुभिः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पिण्डदानं",
+          "gloss": "offering of piṇḍas (piṇḍa-dānam)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पिण्याकेन",
+          "gloss": "oil-cake [OCR form; cf. पिण्याकं]"
+        },
+        {
+          "deva": "गुडन",
+          "gloss": "jaggery [OCR form; cf. गुडं]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        }
+      ]
+    },
+    {
+      "number": "5.4",
+      "translation": "To be done by Brahmā declared [unclear] with rice-pudding or in raw-food śrāddhas having taken likewise [unclear].",
+      "words": [
+        {
+          "deva": "कत्तव्यं",
+          "gloss": "to be done"
+        },
+        {
+          "deva": "ब्रह्मणा",
+          "gloss": "by Brahmā"
+        },
+        {
+          "deva": "प्रोक्तं",
+          "gloss": "declared"
+        },
+        {
+          "deva": "चरणा",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पायसेन",
+          "gloss": "with rice-pudding"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "आमश्राद्धमिदं",
+          "gloss": "in raw-food śrāddhas [OCR form; cf. आमश्राद्धेषु]"
+        },
+        {
+          "deva": "गृह्य",
+          "gloss": "having taken"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "पाकविवज्ितः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.5",
+      "translation": "Taptā [unclear] in an impure place those same uncertain OCR form (cf. should conduct) raw or if or having cooked [unclear] what is given.",
+      "words": [
+        {
+          "deva": "तप्नाः",
+          "gloss": "Taptā [OCR form; cf. तप्ता]"
+        },
+        {
+          "deva": "प्रश्नविदहीनम्तु",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "अमेद्ये",
+          "gloss": "in an impure place [OCR form; cf. अमेध्ये]"
+        },
+        {
+          "deva": "तानिवज",
+          "gloss": "those same [OCR form; cf. तानेव]"
+        },
+        {
+          "deva": "येत्",
+          "gloss": "uncertain OCR form (cf. should conduct)"
+        },
+        {
+          "deva": "आमं",
+          "gloss": "raw"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "यदि",
+          "gloss": "if"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पक्ष्वं",
+          "gloss": "having cooked [OCR form; cf. पक्त्वा]"
+        },
+        {
+          "deva": "चिप्रभ्प्रो",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "यत्प्रदीयते",
+          "gloss": "what is given"
+        }
+      ]
+    },
+    {
+      "number": "5.6",
+      "translation": "They not unpurified the performance should perform (OCR of कुर्याद्) those two vessel should deposit with raw food performs śrāddha a brāhmaṇa with the tīrtha he should feed.",
+      "words": [
+        {
+          "deva": "ते",
+          "gloss": "they"
+        },
+        {
+          "deva": "नाप्रो",
+          "gloss": "not unpurified [OCR form; cf. नाप्रयत]"
+        },
+        {
+          "deva": "करणं",
+          "gloss": "the performance"
+        },
+        {
+          "deva": "कुर्याद्र",
+          "gloss": "should perform (OCR of कुर्याद्)"
+        },
+        {
+          "deva": "मौ",
+          "gloss": "those two [OCR form; cf. तौ]"
+        },
+        {
+          "deva": "पात्र",
+          "gloss": "vessel"
+        },
+        {
+          "deva": "निधापयेत्",
+          "gloss": "should deposit"
+        },
+        {
+          "deva": "आमेन",
+          "gloss": "with raw food"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "performs"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "विप्रान्पक्चेन",
+          "gloss": "a brāhmaṇa with the tīrtha [OCR form; cf. विप्रस्तीर्थेन]"
+        },
+        {
+          "deva": "भोजयेत्",
+          "gloss": "he should feed"
+        }
+      ]
+    },
+    {
+      "number": "5.7",
+      "translation": "Those two by Brahmā declared / said (provisional) to hell not doubt father [unclear] where śrāddha is prescribed the svadhā call [unclear] procedure, however not is sown [unclear] and [unclear] people.",
+      "words": [
+        {
+          "deva": "तावुभौ",
+          "gloss": "those two"
+        },
+        {
+          "deva": "ब्रह्मणा",
+          "gloss": "by Brahmā"
+        },
+        {
+          "deva": "प्रोक्त",
+          "gloss": "declared / said (provisional)"
+        },
+        {
+          "deva": "नरकाहो",
+          "gloss": "to hell [OCR form; cf. नरकाय]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        },
+        {
+          "deva": "पिंडं",
+          "gloss": "father [OCR form; cf. पितरं]"
+        },
+        {
+          "deva": "निर्वापरदहितं",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "यत्र॒",
+          "gloss": "where"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "विधीयतेअ",
+          "gloss": "is prescribed [OCR form; cf. विधीयते]"
+        },
+        {
+          "deva": "स्वधावाचन",
+          "gloss": "the svadhā call [OCR form; cf. स्वधाकारः]"
+        },
+        {
+          "deva": "रोपोऽस्ति",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विकरस्तु",
+          "gloss": "procedure, however [OCR form; cf. विधिस्तु]"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "चप्यते",
+          "gloss": "is sown [OCR form; cf. उप्यते]"
+        },
+        {
+          "deva": "अप्नौकरणमध्य",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "आवाद्श्रमवते",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "जनम्",
+          "gloss": "people"
+        }
+      ]
+    },
+    {
+      "number": "5.8",
+      "translation": "Piṇḍa in the śrāddha to be done offering of piṇḍas (piṇḍa-dānam) marriage uncertain OCR form (cf. should conduct) at the solstice at the equinox and indeed in liquor among the Manus and so on (manv-ādiṣu) at yugādis.",
+      "words": [
+        {
+          "deva": "पिण्डं",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "श्राद्धे",
+          "gloss": "in the śrāddha"
+        },
+        {
+          "deva": "कत्तव्यं",
+          "gloss": "to be done"
+        },
+        {
+          "deva": "पिण्डदीनं",
+          "gloss": "offering of piṇḍas (piṇḍa-dānam) [OCR form; cf. पिण्डदानं]"
+        },
+        {
+          "deva": "विवज",
+          "gloss": "marriage [OCR form; cf. विवाह]"
+        },
+        {
+          "deva": "येत्",
+          "gloss": "uncertain OCR form (cf. should conduct)"
+        },
+        {
+          "deva": "अयने",
+          "gloss": "at the solstice"
+        },
+        {
+          "deva": "विषुवे",
+          "gloss": "at the equinox"
+        },
+        {
+          "deva": "चेव",
+          "gloss": "and indeed"
+        },
+        {
+          "deva": "मद्यमम",
+          "gloss": "in liquor [OCR form; cf. मद्ये]"
+        },
+        {
+          "deva": "मन्वादिपु",
+          "gloss": "among the Manus and so on (manv-ādiṣu) [OCR form; cf. मन्वादिषु]"
+        },
+        {
+          "deva": "युगादिषु",
+          "gloss": "at yugādis"
+        }
+      ]
+    },
+    {
+      "number": "5.9",
+      "translation": "Śrāddha he should perform which not not the offering of pindas without [unclear] on Bharaṇī (bharaṇyām) which not not beyond/across should avoid.",
+      "words": [
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कुव्वीत",
+          "gloss": "he should perform [OCR form; cf. कुर्वीत]"
+        },
+        {
+          "deva": "यन्न",
+          "gloss": "which not"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "पिण्डनिव्वंपनं",
+          "gloss": "the offering of pindas [OCR form; cf. पिण्डनिर्वापणं]"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "मद्यायुगादौ",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "भरण्यां",
+          "gloss": "on Bharaṇī (bharaṇyām)"
+        },
+        {
+          "deva": "यन्न",
+          "gloss": "which not"
+        },
+        {
+          "deva": "न॒",
+          "gloss": "not"
+        },
+        {
+          "deva": "परि",
+          "gloss": "beyond/across"
+        },
+        {
+          "deva": "वञ्जयेत्",
+          "gloss": "should avoid [OCR form]"
+        }
+      ]
+    },
+    {
+      "number": "5.10",
+      "translation": "Piṇḍa śrāddha not he should perform [unclear] life belonging to Yama/hellish or falling or on the paternal side especially.",
+      "words": [
+        {
+          "deva": "पिण्ड",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कुर्व्वीत",
+          "gloss": "he should perform"
+        },
+        {
+          "deva": "यदिच्छत्सुत",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "जीवितम्",
+          "gloss": "life"
+        },
+        {
+          "deva": "याम्यं",
+          "gloss": "belonging to Yama/hellish"
+        },
+        {
+          "deva": "वा",
+          "gloss": "or"
+        },
+        {
+          "deva": "पतकं",
+          "gloss": "falling [OCR form; cf. पतनं]"
+        },
+        {
+          "deva": "वापि",
+          "gloss": "or"
+        },
+        {
+          "deva": "पितनपक्षं",
+          "gloss": "on the paternal side [OCR form; cf. पितृपक्षे]"
+        },
+        {
+          "deva": "विशेषतः",
+          "gloss": "especially"
+        }
+      ]
+    },
+    {
+      "number": "5.11",
+      "translation": "There / then having resolved [unclear] always among the Manus and so on (manv-ādiṣu) and the yugādis (yugādayaḥ ca) held and Bharaṇī likewise.",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there / then"
+        },
+        {
+          "deva": "सङ्कट्पना",
+          "gloss": "having resolved [OCR form; cf. सङ्कल्प्य]"
+        },
+        {
+          "deva": "कुयात्पितणां",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पुष्टिदः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "सदा",
+          "gloss": "always"
+        },
+        {
+          "deva": "मन्वादिश्च",
+          "gloss": "among the Manus and so on (manv-ādiṣu) [OCR form; cf. मन्वादिषु]"
+        },
+        {
+          "deva": "युगादिश्च",
+          "gloss": "and the yugādis (yugādayaḥ ca) [OCR form; cf. युगादयश्च]"
+        },
+        {
+          "deva": "मधा",
+          "gloss": "held [OCR form; cf. मता]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "भरणी",
+          "gloss": "Bharaṇī"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        }
+      ]
+    },
+    {
+      "number": "5.12",
+      "translation": "Śrāddha there / then he should perform the offering of pindas without gives and one at Gayā (fused) [unclear].",
+      "words": [
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "तत्र",
+          "gloss": "there / then"
+        },
+        {
+          "deva": "॒प्रकुव्वींत",
+          "gloss": "he should perform [OCR form; cf. प्रकुर्वीत]"
+        },
+        {
+          "deva": "पिण्डनिव्वेपनं",
+          "gloss": "the offering of pindas [OCR form; cf. पिण्डनिर्वापणं]"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "यददाति",
+          "gloss": "gives [OCR form; cf. ददाति]"
+        },
+        {
+          "deva": "गयास्थस्य",
+          "gloss": "and one at Gayā (fused) [OCR form; cf. गयास्थश्च]"
+        },
+        {
+          "deva": "सवक्ामन्त्यमस्टते",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.13",
+      "translation": "Likewise [unclear] on the thirteenth especially (OCR uncertain) [unclear] on the twelfth day [unclear].",
+      "words": [
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "मघाभरण्योश्च",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "त्रयोदश्यां",
+          "gloss": "on the thirteenth"
+        },
+        {
+          "deva": "विशेपतः",
+          "gloss": "especially (OCR uncertain)"
+        },
+        {
+          "deva": "म्रप्ठपदस्य",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "द्वादश्यां",
+          "gloss": "on the twelfth day"
+        },
+        {
+          "deva": "पित्तभ्योऽपयतेयदि",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.14",
+      "translation": "There / then [unclear] śrāddha [unclear] when resolve performs on the twelfth (dvādaśyām) and [unclear].",
+      "words": [
+        {
+          "deva": "तत्र",
+          "gloss": "there / then"
+        },
+        {
+          "deva": "सङ्ल्पना",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "श्रद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "पिण्डनितव्वापरक्षणम्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "यदा",
+          "gloss": "when"
+        },
+        {
+          "deva": "सङ्कल्पं",
+          "gloss": "resolve"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "performs"
+        },
+        {
+          "deva": "द्वादस्यां",
+          "gloss": "on the twelfth (dvādaśyām) [OCR form; cf. द्वादश्यां]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "मघायुताम्",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.15",
+      "translation": "I resolve / intention content or grandfather on the paternal side on the thirteenth piṇḍa śrāddha not should perform / cause.",
+      "words": [
+        {
+          "deva": "अहं",
+          "gloss": "I"
+        },
+        {
+          "deva": "सङ्कल्प",
+          "gloss": "resolve / intention"
+        },
+        {
+          "deva": "सन्तुष्ट",
+          "gloss": "content [OCR form; cf. सन्तुष्टो]"
+        },
+        {
+          "deva": "व",
+          "gloss": "or"
+        },
+        {
+          "deva": "पितामहः",
+          "gloss": "grandfather"
+        },
+        {
+          "deva": "पितृपक्षे",
+          "gloss": "on the paternal side"
+        },
+        {
+          "deva": "त्रयोदश्यां",
+          "gloss": "on the thirteenth"
+        },
+        {
+          "deva": "पिण्ड",
+          "gloss": "piṇḍa"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "न",
+          "gloss": "not"
+        },
+        {
+          "deva": "कारयेत्",
+          "gloss": "should perform / cause"
+        }
+      ]
+    },
+    {
+      "number": "5.16",
+      "translation": "In the kṣatriya procedure / rule feet under the Maghā asterisms Maghā without [unclear] who / which śrāddha performs man.",
+      "words": [
+        {
+          "deva": "क्वन्वे",
+          "gloss": "in the kṣatriya [OCR form; cf. क्षत्रे]"
+        },
+        {
+          "deva": "कल्पना",
+          "gloss": "procedure / rule [OCR form; cf. कल्पो]"
+        },
+        {
+          "deva": "साद",
+          "gloss": "feet [OCR form; cf. पाद]"
+        },
+        {
+          "deva": "मघासह",
+          "gloss": "under the Maghā asterisms [OCR form; cf. मघासु]"
+        },
+        {
+          "deva": "मघां",
+          "gloss": "Maghā"
+        },
+        {
+          "deva": "विना",
+          "gloss": "without"
+        },
+        {
+          "deva": "कुहूपृण",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तुपञचम्यां",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who / which"
+        },
+        {
+          "deva": "श्राद्धः",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कुरुते",
+          "gloss": "performs"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "man"
+        }
+      ]
+    },
+    {
+      "number": "5.17",
+      "translation": "Bodily but / indeed better son delights [unclear] doubt on drinking middling piṇḍa grandfather he lives.",
+      "words": [
+        {
+          "deva": "कामिकं",
+          "gloss": "bodily [OCR form; cf. कायिकं]"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "वरं",
+          "gloss": "better"
+        },
+        {
+          "deva": "पुत्रं",
+          "gloss": "son"
+        },
+        {
+          "deva": "रमते",
+          "gloss": "delights"
+        },
+        {
+          "deva": "नघ्र",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        },
+        {
+          "deva": "प्राशन",
+          "gloss": "on drinking [OCR form; cf. प्राशने]"
+        },
+        {
+          "deva": "मध्यम",
+          "gloss": "middling"
+        },
+        {
+          "deva": "पिप्ड",
+          "gloss": "piṇḍa [OCR form; cf. पिण्ड]"
+        },
+        {
+          "deva": "पितामह",
+          "gloss": "grandfather"
+        },
+        {
+          "deva": "स॒",
+          "gloss": "he [accent mark]"
+        },
+        {
+          "deva": "जीवति",
+          "gloss": "lives"
+        }
+      ]
+    },
+    {
+      "number": "5.18",
+      "translation": "Woman is born here obtains not here doubt doer and [unclear].",
+      "words": [
+        {
+          "deva": "नारी",
+          "gloss": "woman"
+        },
+        {
+          "deva": "प्रसूयते",
+          "gloss": "is born"
+        },
+        {
+          "deva": "पत्र",
+          "gloss": "here [OCR form; cf. अत्र]"
+        },
+        {
+          "deva": "लभते",
+          "gloss": "obtains"
+        },
+        {
+          "deva": "नात्र",
+          "gloss": "not here"
+        },
+        {
+          "deva": "संशयः",
+          "gloss": "doubt"
+        },
+        {
+          "deva": "करपना",
+          "gloss": "doer [OCR form; cf. कर्ता]"
+        },
+        {
+          "deva": "च॒",
+          "gloss": "and"
+        },
+        {
+          "deva": "चयोदस्या",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "अगनस्टयायौपकरपते",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.19",
+      "translation": "[unclear] four hundred by a weapon but / indeed slain vaṃ of them śrāddha is given.",
+      "words": [
+        {
+          "deva": "प्रतिपसथ्तिष्ये",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तद्रञ्जंयित्वा",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "चतुदेशीम्",
+          "gloss": "four hundred [OCR form; cf. चतुश्शतम्]"
+        },
+        {
+          "deva": "शस्त्रेण",
+          "gloss": "by a weapon"
+        },
+        {
+          "deva": "तु",
+          "gloss": "but / indeed"
+        },
+        {
+          "deva": "हताये",
+          "gloss": "slain [OCR form; cf. हतास्]"
+        },
+        {
+          "deva": "वं",
+          "gloss": "vaṃ"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "श्राद्ध",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "प्रदीयते",
+          "gloss": "is given"
+        }
+      ]
+    },
+    {
+      "number": "5.20",
+      "translation": "On the paternal side on the fourteenth who / which śrāddha does man [unclear] roams.",
+      "words": [
+        {
+          "deva": "पितपक्षे",
+          "gloss": "on the paternal side [OCR form; cf. पितृपक्षे]"
+        },
+        {
+          "deva": "चतुदश्यां",
+          "gloss": "on the fourteenth"
+        },
+        {
+          "deva": "यः",
+          "gloss": "who / which"
+        },
+        {
+          "deva": "श्राद्धः",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "कुरते",
+          "gloss": "does"
+        },
+        {
+          "deva": "नरः",
+          "gloss": "man"
+        },
+        {
+          "deva": "सन्ततिस्तु॒",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "हनिष्यन्ति",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विनाशसखरहते",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "मरते",
+          "gloss": "roams [OCR form; cf. चरते]"
+        }
+      ]
+    },
+    {
+      "number": "5.21",
+      "translation": "Śrāddha gift / giving [unclear] eldest son perishes of the ancestors indeed [unclear].",
+      "words": [
+        {
+          "deva": "श्राद्धः",
+          "gloss": "śrāddha"
+        },
+        {
+          "deva": "दानं",
+          "gloss": "gift / giving"
+        },
+        {
+          "deva": "चटदः्यां",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विनाश्स्रनिपातने",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ज्येष्ठपुत्रो",
+          "gloss": "eldest son"
+        },
+        {
+          "deva": "विनश्यति",
+          "gloss": "perishes"
+        },
+        {
+          "deva": "पितरणाम्बा",
+          "gloss": "of the ancestors indeed [OCR form; cf. पितॄणान्तु]"
+        },
+        {
+          "deva": "अधोगतिः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.22",
+      "translation": "The healthy one, three father whose [unclear] grandfather [unclear].",
+      "words": [
+        {
+          "deva": "स्वस्थमृत्युः",
+          "gloss": "the healthy one, three [OCR form; cf. स्वस्थस्त्रीणि]"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "यस्य",
+          "gloss": "whose"
+        },
+        {
+          "deva": "शद्धघाती",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पितामहः",
+          "gloss": "grandfather"
+        },
+        {
+          "deva": "पावणञ्देति",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विङ्यच्रयःटश्खघादकाः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.23",
+      "translation": "Middle [unclear] and abandoning / leaving [unclear] grandfather and likewise below [unclear].",
+      "words": [
+        {
+          "deva": "मध्यमं",
+          "gloss": "middle"
+        },
+        {
+          "deva": "॑युग्मपिण्डौ",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "विहगं",
+          "gloss": "abandoning / leaving [OCR form; cf. विहाय]"
+        },
+        {
+          "deva": "वारिडद्धरेत्",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पितामहं",
+          "gloss": "grandfather"
+        },
+        {
+          "deva": "तथाप्यके",
+          "gloss": "and likewise below [OCR form; cf. तथाप्यधः]"
+        },
+        {
+          "deva": "चरयरते",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "शद््वातकाः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.24",
+      "translation": "[unclear] the other side [unclear] likewise father from one's own statement and [unclear].",
+      "words": [
+        {
+          "deva": "यथादविदह्गो",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पक्षाभ्यां",
+          "gloss": "the other side [OCR form; cf. पक्षान्तरं]"
+        },
+        {
+          "deva": "अगमाभ्रित्यतिष्टति",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तथा",
+          "gloss": "likewise"
+        },
+        {
+          "deva": "पिता",
+          "gloss": "father"
+        },
+        {
+          "deva": "स्वरक्ष",
+          "gloss": "from one's own statement [OCR form; cf. स्वोक्त]"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "पितामहसमाश्चितः",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.25",
+      "translation": "[unclear] uncertain OCR form (cf. we know) [unclear] who / which (pl.) of them recommended four ?",
+      "words": [
+        {
+          "deva": "मृत्का्ठोपटलंदेपु",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विद्",
+          "gloss": "uncertain OCR form (cf. we know)"
+        },
+        {
+          "deva": "दूघातविपादिभिः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "नखीद॑ण्टरिविप्न्ना",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who / which (pl.)"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "शस्ता",
+          "gloss": "recommended"
+        },
+        {
+          "deva": "चतुद",
+          "gloss": "four [OCR form]"
+        },
+        {
+          "deva": "शी",
+          "gloss": "? [unc.]"
+        }
+      ]
+    },
+    {
+      "number": "5.26",
+      "translation": "[unclear] deceased who / which (pl.) wild [unclear] who / which (pl.) of them recommended four ?",
+      "words": [
+        {
+          "deva": "जटादिपु",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "विपन्ना",
+          "gloss": "deceased [OCR form; cf. विपन्नः]"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who / which (pl.)"
+        },
+        {
+          "deva": "वन्हौ",
+          "gloss": "wild [OCR form; cf. वन्या]"
+        },
+        {
+          "deva": "पाकरकेदताः",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "पक्चिशस््रविपन्ना",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who / which (pl.)"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "शस्ता",
+          "gloss": "recommended"
+        },
+        {
+          "deva": "चतुद",
+          "gloss": "four [OCR form]"
+        },
+        {
+          "deva": "शी",
+          "gloss": "? [unc.]"
+        }
+      ]
+    },
+    {
+      "number": "5.27",
+      "translation": "[unclear] who / which (pl.) of them recommended four ?",
+      "words": [
+        {
+          "deva": "कण्ठपाशविपन्नये",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "योगिनीवापमृल्युना",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ततोवृष्टिविपन्ना",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "ये",
+          "gloss": "who / which (pl.)"
+        },
+        {
+          "deva": "तेपां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "शस्ता",
+          "gloss": "recommended"
+        },
+        {
+          "deva": "चतुद",
+          "gloss": "four [OCR form]"
+        },
+        {
+          "deva": "शी",
+          "gloss": "? [unc.]"
+        }
+      ]
+    },
+    {
+      "number": "5.28",
+      "translation": "[unclear] and [unclear] of them tired praise [unclear].",
+      "words": [
+        {
+          "deva": "विप्रशापहताये",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "च",
+          "gloss": "and"
+        },
+        {
+          "deva": "अग्भिद्ग्धारताश्चये",
+          "gloss": "unclear OCR form (unresolved)"
+        },
+        {
+          "deva": "तेषां",
+          "gloss": "of them"
+        },
+        {
+          "deva": "श्राद्रः",
+          "gloss": "tired [OCR form; cf. श्रान्तः]"
+        },
+        {
+          "deva": "प्रशंसन्ति",
+          "gloss": "praise"
+        },
+        {
+          "deva": "पितपक्षेचतुदंशी",
+          "gloss": "unclear OCR form (unresolved)"
+        }
+      ]
+    },
+    {
+      "number": "5.colophon",
+      "translation": "Thus the fifth chapter, named the procedure of śrāddha for the fireless, spoken by Brahmā in Yājñavalkya’s Yajus [text; OCR corrupt].",
+      "words": [
+        {
+          "deva": "इति",
+          "gloss": "thus"
+        },
+        {
+          "deva": "श्री",
+          "gloss": "Śrī"
+        },
+        {
+          "deva": "ब्रह्मोक्ते",
+          "gloss": "spoken by Brahmā [OCR form]"
+        },
+        {
+          "deva": "याज्ञवस्व्ये",
+          "gloss": "Yājñavalkya [OCR corrupt]"
+        },
+        {
+          "deva": "आत्मकत्पनाशस्त्रहते",
+          "gloss": "ātma-kalpa and ... [OCR corrupt]"
+        },
+        {
+          "deva": "यजुषा",
+          "gloss": "with a Yajus formula"
+        },
+        {
+          "deva": "निरभिःश्राद्धविधिवर्णन",
+          "gloss": "description of the procedure of śrāddha for the fireless [OCR corrupt]"
+        },
+        {
+          "deva": "नाम",
+          "gloss": "by name"
+        },
+        {
+          "deva": "पच्चमोऽध्यायः",
+          "gloss": "fifth chapter [OCR spelling]"
+        }
+      ]
+    }
+  ],
+  "uncertainties": [
+    {
+      "unit": "5.heading",
+      "reading": "अथ पद्मो ऽध्यायः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (2 type(s), 2 occurrence(s)): पद्मो (×1), ऽध्यायः (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Non-numeric unit retained in witness OCR spelling; English translation renders the non-numeric passage provisionally."
+    },
+    {
+      "unit": "5.topic",
+      "reading": "श्राद्धवर्णनम्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (1 type(s), 1 occurrence(s)): श्राद्धवर्णनम् (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Non-numeric unit retained in witness OCR spelling; English translation renders the non-numeric passage provisionally."
+    },
+    {
+      "unit": "5.1",
+      "reading": "अथातः सम्प्रवक्ष्यामि आम श्राद्ध च कल्पना\nद्रव्याभादठे द्विजाभवै प्रवासे पुत्रजन्मनि",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): आम (×1), कल्पना (×1), द्रव्याभादठे (×1), द्विजाभवै (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.2",
+      "reading": "आमश्राद्ध प्रकुर्वीत यस्यभार्यां ग्जस्वटा\nआपद्यनप्नो तीधं च चन्द्र सुयग्रहे तथा",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (6 type(s), 6 occurrence(s)): आमश्राद्ध (×1), यस्यभार्यां (×1), ग्जस्वटा (×1), आपद्यनप्नो (×1), तीधं (×1), सुयग्रहे (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.3",
+      "reading": "आमश्राद्धं प्रबुठ्जाति शद्रकर्यात्सदेवहि\nसक्तुभिः पिण्डदानं च पिण्याकेन गुडन च",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): प्रबुठ्जाति (×1), शद्रकर्यात्सदेवहि (×1), सक्तुभिः (×1), पिण्याकेन (×1), गुडन (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '३' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.4",
+      "reading": "कत्तव्यं ब्रह्मणा प्रोक्तं चरणा पायसेन वा\nआमश्राद्धमिदं गृह्य तथा पाकविवज्ितः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): चरणा (×1), आमश्राद्धमिदं (×1), पाकविवज्ितः (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '४' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.5",
+      "reading": "तप्नाः प्रश्नविदहीनम्तु अमेद्ये तानिवज येत्\nआमं वा यदि वा पक्ष्वं चिप्रभ्प्रो यत्प्रदीयते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (7 type(s), 7 occurrence(s)): तप्नाः (×1), प्रश्नविदहीनम्तु (×1), अमेद्ये (×1), तानिवज (×1), येत् (×1), पक्ष्वं (×1), चिप्रभ्प्रो (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '५' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.6",
+      "reading": "ते नाप्रो करणं कुर्याद्र मौ पात्र निधापयेत्\nआमेन कुरुते श्राद्ध विप्रान्पक्चेन भोजयेत्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): नाप्रो (×1), कुर्याद्र (×1), मौ (×1), विप्रान्पक्चेन (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '६' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.7",
+      "reading": "तावुभौ ब्रह्मणा प्रोक्त नरकाहो न संशयः\nपिंडं निर्वापरदहितं यत्र॒ श्राद्ध विधीयतेअ\nस्वधावाचन रोपोऽस्ति विकरस्तु न चप्यते\nअप्नौकरणमध्य च आवाद्श्रमवते जनम्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (11 type(s), 11 occurrence(s)): प्रोक्त (×1), नरकाहो (×1), पिंडं (×1), निर्वापरदहितं (×1), विधीयतेअ (×1), स्वधावाचन (×1), रोपोऽस्ति (×1), विकरस्तु (×1), चप्यते (×1), अप्नौकरणमध्य (×1), आवाद्श्रमवते (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '८' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.8",
+      "reading": "पिण्डं श्राद्धे कत्तव्यं पिण्डदीनं विवज येत्\nअयने विषुवे चेव मद्यमम मन्वादिपु युगादिषु",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): पिण्डदीनं (×1), विवज (×1), येत् (×1), मद्यमम (×1), मन्वादिपु (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '६' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.9",
+      "reading": "श्राद्ध कुव्वीत यन्न न पिण्डनिव्वंपनं विना\nमद्यायुगादौ भरण्यां यन्न न॒ परि वञ्जयेत्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): कुव्वीत (×1), पिण्डनिव्वंपनं (×1), मद्यायुगादौ (×1), वञ्जयेत् (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१०' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.10",
+      "reading": "पिण्ड श्राद्ध न कुर्व्वीत यदिच्छत्सुत जीवितम्\nयाम्यं वा पतकं वापि पितनपक्षं विशेषतः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (3 type(s), 3 occurrence(s)): यदिच्छत्सुत (×1), पतकं (×1), पितनपक्षं (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '११' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.11",
+      "reading": "तत्र सङ्कट्पना कुयात्पितणां पुष्टिदः सदा\nमन्वादिश्च युगादिश्च मधा च भरणी तथा",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (6 type(s), 6 occurrence(s)): सङ्कट्पना (×1), कुयात्पितणां (×1), पुष्टिदः (×1), मन्वादिश्च (×1), युगादिश्च (×1), मधा (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१२' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.12",
+      "reading": "श्राद्ध तत्र ॒प्रकुव्वींत पिण्डनिव्वेपनं विना\nयददाति गयास्थस्य सवक्ामन्त्यमस्टते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): ॒प्रकुव्वींत (×1), पिण्डनिव्वेपनं (×1), यददाति (×1), गयास्थस्य (×1), सवक्ामन्त्यमस्टते (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१३' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.13",
+      "reading": "तथा मघाभरण्योश्च त्रयोदश्यां विशेपतः\nम्रप्ठपदस्य द्वादश्यां पित्तभ्योऽपयतेयदि",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): मघाभरण्योश्च (×1), विशेपतः (×1), म्रप्ठपदस्य (×1), पित्तभ्योऽपयतेयदि (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१४' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.14",
+      "reading": "तत्र सङ्ल्पना श्रद्ध पिण्डनितव्वापरक्षणम्\nयदा सङ्कल्पं कुरुते द्वादस्यां च मघायुताम्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): सङ्ल्पना (×1), पिण्डनितव्वापरक्षणम् (×1), द्वादस्यां (×1), मघायुताम् (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१५' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.15",
+      "reading": "अहं सङ्कल्प सन्तुष्ट व पितामहः\nपितृपक्षे त्रयोदश्यां पिण्ड श्राद्ध न कारयेत्",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (1 type(s), 1 occurrence(s)): सन्तुष्ट (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१६' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.16",
+      "reading": "क्वन्वे कल्पना साद मघासह मघां विना\nकुहूपृण तुपञचम्यां यः श्राद्धः कुरुते नरः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (6 type(s), 6 occurrence(s)): क्वन्वे (×1), कल्पना (×1), साद (×1), मघासह (×1), कुहूपृण (×1), तुपञचम्यां (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१७' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.17",
+      "reading": "कामिकं तु वरं पुत्रं रमते नघ्र संशयः\nप्राशन मध्यम पिप्ड पितामह स॒ जीवति",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): कामिकं (×1), नघ्र (×1), प्राशन (×1), पिप्ड (×1), स॒ (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१८' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.18",
+      "reading": "नारी प्रसूयते पत्र लभते नात्र संशयः\nकरपना च॒ चयोदस्या अगनस्टयायौपकरपते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): पत्र (×1), करपना (×1), चयोदस्या (×1), अगनस्टयायौपकरपते (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '१६' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.19",
+      "reading": "प्रतिपसथ्तिष्ये तद्रञ्जंयित्वा चतुदेशीम्\nशस्त्रेण तु हताये वं तेषां श्राद्ध प्रदीयते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): प्रतिपसथ्तिष्ये (×1), तद्रञ्जंयित्वा (×1), चतुदेशीम् (×1), हताये (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२०' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.20",
+      "reading": "पितपक्षे चतुदश्यां यः श्राद्धः कुरते नरः\nसन्ततिस्तु॒ हनिष्यन्ति विनाशसखरहते मरते",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): पितपक्षे (×1), सन्ततिस्तु॒ (×1), हनिष्यन्ति (×1), विनाशसखरहते (×1), मरते (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२१' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.21",
+      "reading": "श्राद्धः दानं चटदः्यां विनाश्स्रनिपातने\nज्येष्ठपुत्रो विनश्यति पितरणाम्बा अधोगतिः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): चटदः्यां (×1), विनाश्स्रनिपातने (×1), पितरणाम्बा (×1), अधोगतिः (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२२' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.22",
+      "reading": "स्वस्थमृत्युः पिता यस्य शद्धघाती पितामहः\nपावणञ्देति विङ्यच्रयःटश्खघादकाः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): स्वस्थमृत्युः (×1), शद्धघाती (×1), पावणञ्देति (×1), विङ्यच्रयःटश्खघादकाः (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '३' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.23",
+      "reading": "मध्यमं ॑युग्मपिण्डौ च विहगं वारिडद्धरेत्\nपितामहं तथाप्यके चरयरते शद््वातकाः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (6 type(s), 6 occurrence(s)): ॑युग्मपिण्डौ (×1), विहगं (×1), वारिडद्धरेत् (×1), तथाप्यके (×1), चरयरते (×1), शद््वातकाः (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२४' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.24",
+      "reading": "यथादविदह्गो पक्षाभ्यां अगमाभ्रित्यतिष्टति\nतथा पिता स्वरक्ष च पितामहसमाश्चितः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): यथादविदह्गो (×1), पक्षाभ्यां (×1), अगमाभ्रित्यतिष्टति (×1), स्वरक्ष (×1), पितामहसमाश्चितः (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२५' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.25",
+      "reading": "मृत्का्ठोपटलंदेपु विद् दूघातविपादिभिः\nनखीद॑ण्टरिविप्न्ना ये तेषां शस्ता चतुद शी",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (6 type(s), 6 occurrence(s)): मृत्का्ठोपटलंदेपु (×1), विद् (×1), दूघातविपादिभिः (×1), नखीद॑ण्टरिविप्न्ना (×1), चतुद (×1), शी (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२६' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.26",
+      "reading": "जटादिपु विपन्ना ये वन्हौ पाकरकेदताः\nपक्चिशस््रविपन्ना ये तेषां शस्ता चतुद शी",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (7 type(s), 7 occurrence(s)): जटादिपु (×1), विपन्ना (×1), वन्हौ (×1), पाकरकेदताः (×1), पक्चिशस््रविपन्ना (×1), चतुद (×1), शी (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२५' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.27",
+      "reading": "कण्ठपाशविपन्नये योगिनीवापमृल्युना\nततोवृष्टिविपन्ना ये तेपां शस्ता चतुद शी",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): कण्ठपाशविपन्नये (×1), योगिनीवापमृल्युना (×1), ततोवृष्टिविपन्ना (×1), चतुद (×1), शी (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२८' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.28",
+      "reading": "विप्रशापहताये च अग्भिद्ग्धारताश्चये\nतेषां श्राद्रः प्रशंसन्ति पितपक्षेचतुदंशी",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (4 type(s), 4 occurrence(s)): विप्रशापहताये (×1), अग्भिद्ग्धारताश्चये (×1), श्राद्रः (×1), पितपक्षेचतुदंशी (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Printed verse marker reads '२६' (value None); label normalized sequentially to 5.0."
+    },
+    {
+      "unit": "5.colophon",
+      "reading": "इति श्री ब्रह्मोक्ते याज्ञवस्व्ये आत्मकत्पनाशस्त्रहते यजुषा\nनिरभिःश्राद्धविधिवर्णन नाम पच्चमोऽध्यायः",
+      "note": "OCR-corrupt or ambiguous token forms flagged in gloss (5 type(s), 5 occurrence(s)): ब्रह्मोक्ते (×1), याज्ञवस्व्ये (×1), आत्मकत्पनाशस्त्रहते (×1), निरभिःश्राद्धविधिवर्णन (×1), पच्चमोऽध्यायः (×1). Printed spellings are retained unchanged; gloss and translation are provisional. Non-numeric unit retained in witness OCR spelling; English translation renders the non-numeric passage provisionally."
+    }
+  ]
+}
