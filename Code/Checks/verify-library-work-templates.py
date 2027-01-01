@@ -17,7 +17,7 @@ ROOT = HERE.parents[3] if HERE.parent.name == "site-checks" else HERE.parents[2]
 SITE = ROOT / "site"
 CATALOG = SITE / "assets/data/library-work-template-catalog.json"
 sys.path.insert(0, str(ROOT / "Code/Maintenance"))
-from library_work_templates import _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
+from library_work_templates import _BRAHMA_PURANA_TRANSLATED_CHAPTERS, _GITA_CHAPTER_TITLES, _GITA_WIKISOURCE_COMMENTARY_TITLES, _SANSKRIT_CONTENTS_READER_WORKS, _brahma_purana_chapter_one_source, _brahma_purana_chapter_source, _brahma_sutra_adhikarana_ranges, _brahma_sutra_pada_root_counts, _brahma_sutra_root_pairs, _deva_number, _gita_chapter_verses, _gita_commentary_has_local_chapters, _gita_sanskrit_chapter_title, _gita_shankara_chapter, _gita_verse_number, _gita_wikisource_commentary_groups, _outline_chapter_count, _outline_for_edition, _sanskrit_edition_title, _sanskrit_outline_label, _wikisource_manifest, _wikisource_record, _wikisource_records_for_unit
 
 
 class Page(HTMLParser):
@@ -833,51 +833,1082 @@ def verify_brahma_sutra_rendering() -> list[str]:
     return errors
 
 
-def verify_brahma_chapter_one() -> list[str]:
-    """Check that the dedicated reader keeps all 56 source verses and both edition links."""
+def _verify_brahma_chapter_reader(
+    chapter: int, expected_verses: int, expected_speakers: int
+) -> list[str]:
+    """Check that a dedicated reader keeps every source verse and both edition links."""
     errors: list[str] = []
-    route = "/advaita/pages/library-work/brahma-purana/chapter-1/"
+    label = f"Brahma Purāṇa chapter {chapter}"
+    route = f"/advaita/pages/library-work/brahma-purana/chapter-{chapter}/"
     route_file_path = route_file(route)
     if not route_file_path.is_file():
-        return ["Brahma Purāṇa chapter 1 combined reader is missing"]
+        return [f"{label} combined reader is missing"]
     html = route_file_path.read_text(encoding="utf-8")
-    verse_labels = re.findall(r'<article class="library-brahma-verse" data-verse-number="(1\.\d+)">', html)
-    expected_labels = [f"1.{number}" for number in range(1, 57)]
+    verse_labels = re.findall(
+        rf'<article class="library-brahma-verse" data-verse-number="({chapter}\.\d+)">', html
+    )
+    expected_labels = [f"{chapter}.{number}" for number in range(1, expected_verses + 1)]
+    source = _brahma_purana_chapter_source(chapter)
+    expected_units = expected_verses + expected_speakers + (1 if source["colophon"] else 0)
     if verse_labels != expected_labels:
-        errors.append("Brahma Purāṇa chapter 1 reader must render verses 1.1–1.56 in source order")
-    if html.count('class="library-brahma-speaker-unit"') != 2:
-        errors.append("Brahma Purāṇa chapter 1 must keep both speaker text blocks aligned")
-    if html.count('class="library-brahma-word-for-word"') != 59:
-        errors.append("Brahma Purāṇa chapter 1 must render one Word for word disclosure for each reading unit")
+        errors.append(
+            f"{label} reader must render verses {chapter}.1–{chapter}.{expected_verses} in source order"
+        )
+    if html.count('class="library-brahma-speaker-unit"') != expected_speakers:
+        errors.append(f"{label} must keep all {expected_speakers} speaker text blocks aligned")
+    if html.count('class="library-brahma-word-for-word"') != expected_units:
+        errors.append(
+            f"{label} must render one Word for word disclosure for each of its {expected_units} reading units"
+        )
     for class_name in ("library-brahma-script-pair", "library-brahma-deva", "library-brahma-iast", "library-brahma-translation"):
-        if html.count(f'class="{class_name}"') != 59:
-            errors.append(f"Brahma Purāṇa chapter 1 must render {class_name} for all aligned reading units")
-    if any(f"<h3>{label}</h3>" in html for label in ("Devanāgarī", "IAST", "Translation")):
-        errors.append("Brahma Purāṇa chapter 1 must not repeat language labels above each text block")
-    if html.count("<summary>Word for word</summary>") != 59:
-        errors.append("Brahma Purāṇa chapter 1 must use the Word for word label for all disclosures")
+        if html.count(f'class="{class_name}"') != expected_units:
+            errors.append(f"{label} must render {class_name} for all aligned reading units")
+    if any(f"<h3>{heading}</h3>" in html for heading in ("Devanāgarī", "IAST", "Translation")):
+        errors.append(f"{label} must not repeat language labels above each text block")
+    if html.count("<summary>Word for word</summary>") != expected_units:
+        errors.append(f"{label} must use the Word for word label for all disclosures")
     rendered_headings = re.findall(r'<h2 class="library-brahma-verse-number">([^<]+)</h2>', html)
     if rendered_headings != expected_labels:
-        errors.append("Brahma Purāṇa chapter 1 must show only numbered verse headings")
-    if "library-brahma-source-notes" in html or "Uncertain source readings" in html or "This reading follows the 56 numbered verses" in html:
-        errors.append("Brahma Purāṇa chapter 1 must omit source notes and explanatory headings")
-    if "श्रीगणेशाय नमः" in html or "तत्रादौ नैमिषारण्य-वर्णनम्" in html:
-        errors.append("Brahma Purāṇa chapter 1 must start with numbered verse 1.1")
+        errors.append(f"{label} must show only numbered verse headings")
+    if (
+        "library-brahma-source-notes" in html
+        or "Uncertain source readings" in html
+        or "This reading follows the" in html
+    ):
+        errors.append(f"{label} must omit source notes and explanatory headings")
 
-    source = _brahma_purana_chapter_one_source()
     for edition_id in ("english-translation", "sanskrit-text"):
         edition_path = route_file(f"/advaita/pages/library-work/brahma-purana/{edition_id}/")
         if not edition_path.is_file():
             errors.append(f"Brahma Purāṇa {edition_id} index is missing")
             continue
         edition_html = edition_path.read_text(encoding="utf-8")
-        if "/advaita/pages/library-work/brahma-purana/chapter-1/" not in edition_html:
-            errors.append(f"Brahma Purāṇa {edition_id} chapter 1 link does not open the aligned reader")
-        if 'id="brahma-purana-english-translation-doc216071"' in edition_html or 'id="brahma-purana-sanskrit-text-doc216071"' in edition_html:
-            errors.append(f"Brahma Purāṇa {edition_id} still contains a duplicate blank chapter 1 target")
+        if route not in edition_html:
+            errors.append(f"Brahma Purāṇa {edition_id} chapter {chapter} link does not open the aligned reader")
     if [verse["number"] for verse in source["verses"]] != expected_labels:
-        errors.append("Brahma Purāṇa pinned chapter 1 source inventory changed from 56 numbered verses")
+        errors.append(
+            f"{label} pinned source inventory changed from {expected_verses} numbered verses"
+        )
+    if sum(1 for verse in source["verses"] if verse.get("speaker")) != expected_speakers:
+        errors.append(f"{label} pinned source speaker count changed from {expected_speakers}")
     return errors
+
+
+def verify_brahma_contents() -> list[str]:
+    errors: list[str] = []
+    expected_hrefs = sorted(
+        f"/advaita/pages/library-work/brahma-purana/chapter-{chapter}/"
+        for chapter in _BRAHMA_PURANA_TRANSLATED_CHAPTERS
+    )
+    for edition_id in ("english-translation", "sanskrit-text"):
+        edition_path = route_file(f"/advaita/pages/library-work/brahma-purana/{edition_id}/")
+        if not edition_path.is_file():
+            errors.append(f"Brahma Purāṇa {edition_id} contents are missing")
+            continue
+        html = edition_path.read_text(encoding="utf-8")
+        hrefs = re.findall(
+            r'<a class="library-unit-link"[^>]*href="([^"]*brahma-purana/chapter-\d+/)"', html
+        )
+        if sorted(hrefs) != expected_hrefs:
+            errors.append(f"Brahma Purāṇa {edition_id} reader links differ from translated chapters")
+        pending = html.count('class="library-unit-pending"')
+        if pending != 246 - len(_BRAHMA_PURANA_TRANSLATED_CHAPTERS):
+            errors.append(
+                f"Brahma Purāṇa {edition_id} has {pending} pending entries; expected "
+                f"{246 - len(_BRAHMA_PURANA_TRANSLATED_CHAPTERS)}"
+            )
+        if len(hrefs) + pending != 246:
+            errors.append(f"Brahma Purāṇa {edition_id} contents do not list all 246 chapters")
+    english_path = route_file("/advaita/pages/library-work/brahma-purana/english-translation/")
+    if english_path.is_file():
+        english_html = english_path.read_text(encoding="utf-8")
+        if "Chapter 1 - On the first creation" not in english_html or "Chapter 246 - " not in english_html:
+            errors.append("Brahma Purāṇa English contents do not show source chapter 1 through 246")
+    return errors
+
+
+def verify_brahma_chapter_one() -> list[str]:
+    return _verify_brahma_chapter_reader(1, 56, 2)
+
+
+def verify_brahma_chapter_two() -> list[str]:
+    return _verify_brahma_chapter_reader(2, 57, 3)
+
+
+def verify_brahma_chapter_three() -> list[str]:
+    return _verify_brahma_chapter_reader(3, 126, 6)
+
+
+def verify_brahma_chapter_four() -> list[str]:
+    return _verify_brahma_chapter_reader(4, 122, 7)
+
+
+def verify_brahma_chapter_five() -> list[str]:
+    return _verify_brahma_chapter_reader(5, 64, 2)
+
+
+def verify_brahma_chapter_six() -> list[str]:
+    return _verify_brahma_chapter_reader(6, 54, 6)
+
+
+def verify_brahma_chapter_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(7, 109, 11)
+
+
+def verify_brahma_chapter_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(8, 95, 6)
+
+
+def verify_brahma_chapter_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(9, 36, 1)
+
+
+def verify_brahma_chapter_ten() -> list[str]:
+    return _verify_brahma_chapter_reader(10, 68, 3)
+
+
+def verify_brahma_chapter_eleven() -> list[str]:
+    return _verify_brahma_chapter_reader(11, 61, 5)
+
+
+def verify_brahma_chapter_twelve() -> list[str]:
+    return _verify_brahma_chapter_reader(12, 51, 3)
+
+
+def verify_brahma_chapter_thirteen() -> list[str]:
+    return _verify_brahma_chapter_reader(13, 213, 3)
+
+
+def verify_brahma_chapter_fourteen() -> list[str]:
+    return _verify_brahma_chapter_reader(14, 57, 1)
+
+
+def verify_brahma_chapter_fifteen() -> list[str]:
+    return _verify_brahma_chapter_reader(15, 62, 3)
+
+
+def verify_brahma_chapter_sixteen() -> list[str]:
+    return _verify_brahma_chapter_reader(16, 59, 2)
+
+
+def verify_brahma_chapter_seventeen() -> list[str]:
+    return _verify_brahma_chapter_reader(17, 40, 6)
+
+
+def verify_brahma_chapter_eighteen() -> list[str]:
+    return _verify_brahma_chapter_reader(18, 62, 1)
+
+
+def verify_brahma_chapter_nineteen() -> list[str]:
+    return _verify_brahma_chapter_reader(19, 29, 1)
+
+
+def verify_brahma_chapter_twenty() -> list[str]:
+    return _verify_brahma_chapter_reader(20, 99, 1)
+
+
+def verify_brahma_chapter_twenty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(21, 27, 1)
+
+
+def verify_brahma_chapter_twenty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(22, 50, 1)
+
+
+def verify_brahma_chapter_twenty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(23, 44, 2)
+
+
+def verify_brahma_chapter_twenty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(24, 26, 1)
+
+
+def verify_brahma_chapter_twenty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(25, 86, 2)
+
+
+def verify_brahma_chapter_twenty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(26, 37, 6)
+
+
+def verify_brahma_chapter_twenty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(27, 80, 2)
+
+
+def verify_brahma_chapter_twenty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(28, 64, 3)
+
+
+def verify_brahma_chapter_twenty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(29, 61, 2)
+
+
+def verify_brahma_chapter_thirty() -> list[str]:
+    return _verify_brahma_chapter_reader(30, 92, 6)
+
+
+def verify_brahma_chapter_thirty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(31, 39, 3)
+
+
+def verify_brahma_chapter_thirty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(32, 109, 19)
+
+
+def verify_brahma_chapter_thirty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(33, 49, 5)
+
+
+def verify_brahma_chapter_thirty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(35, 64, 22)
+
+
+def verify_brahma_chapter_thirty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(36, 135, 5)
+
+
+def verify_brahma_chapter_thirty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(37, 30, 7)
+
+
+def verify_brahma_chapter_thirty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(38, 40, 14)
+
+
+def verify_brahma_chapter_forty() -> list[str]:
+    return _verify_brahma_chapter_reader(40, 137, 7)
+
+
+def verify_brahma_chapter_forty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(41, 93, 5)
+
+
+def verify_brahma_chapter_forty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(42, 49, 1)
+
+
+def verify_brahma_chapter_forty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(43, 89, 3)
+
+
+def verify_brahma_chapter_forty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(44, 79, 1)
+
+
+def verify_brahma_chapter_forty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(45, 89, 8)
+
+
+def verify_brahma_chapter_forty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(46, 30, 2)
+
+
+def verify_brahma_chapter_forty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(47, 98, 11)
+
+
+def verify_brahma_chapter_forty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(48, 12, 2)
+
+
+def verify_brahma_chapter_forty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(49, 71, 1)
+
+
+def verify_brahma_chapter_fifty() -> list[str]:
+    return _verify_brahma_chapter_reader(50, 59, 8)
+
+
+def verify_brahma_chapter_fifty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(51, 68, 8)
+
+
+def verify_brahma_chapter_fifty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(52, 19, 1)
+
+
+def verify_brahma_chapter_fifty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(53, 43, 10)
+
+
+def verify_brahma_chapter_fifty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(54, 25, 2)
+
+
+def verify_brahma_chapter_fifty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(55, 35, 4)
+
+
+def verify_brahma_chapter_fifty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(56, 74, 12)
+
+
+def verify_brahma_chapter_fifty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(57, 61, 1)
+
+
+def verify_brahma_chapter_fifty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(58, 77, 3)
+
+
+def verify_brahma_chapter_fifty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(59, 91, 13)
+
+
+def verify_brahma_chapter_sixty() -> list[str]:
+    return _verify_brahma_chapter_reader(60, 65, 3)
+
+
+def verify_brahma_chapter_sixty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(61, 57, 1)
+
+
+def verify_brahma_chapter_sixty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(62, 23, 1)
+
+
+def verify_brahma_chapter_sixty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(63, 22, 3)
+
+
+def verify_brahma_chapter_sixty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(64, 20, 1)
+
+
+def verify_brahma_chapter_sixty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(65, 99, 3)
+
+
+def verify_brahma_chapter_sixty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(66, 23, 5)
+
+
+def verify_brahma_chapter_sixty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(67, 81, 3)
+
+
+def verify_brahma_chapter_sixty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(68, 77, 2)
+
+
+def verify_brahma_chapter_sixty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(69, 43, 1)
+
+
+def verify_brahma_chapter_seventy() -> list[str]:
+    return _verify_brahma_chapter_reader(70, 41, 7)
+
+
+def verify_brahma_chapter_seventy_one() -> list[str]:
+    return _verify_brahma_chapter_reader(71, 42, 12)
+
+
+def verify_brahma_chapter_seventy_two() -> list[str]:
+    return _verify_brahma_chapter_reader(72, 36, 3)
+
+
+def verify_brahma_chapter_seventy_three() -> list[str]:
+    return _verify_brahma_chapter_reader(73, 69, 18)
+
+
+def verify_brahma_chapter_seventy_four() -> list[str]:
+    return _verify_brahma_chapter_reader(74, 88, 28)
+
+
+def verify_brahma_chapter_seventy_five() -> list[str]:
+    return _verify_brahma_chapter_reader(75, 50, 11)
+
+
+def verify_brahma_chapter_seventy_six() -> list[str]:
+    return _verify_brahma_chapter_reader(76, 22, 8)
+
+
+def verify_brahma_chapter_seventy_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(77, 15, 3)
+
+
+def verify_brahma_chapter_seventy_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(78, 77, 14)
+
+
+def verify_brahma_chapter_seventy_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(79, 22, 2)
+
+
+def verify_brahma_chapter_eighty() -> list[str]:
+    return _verify_brahma_chapter_reader(80, 93, 19)
+
+
+def verify_brahma_chapter_eighty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(81, 22, 3)
+
+
+def verify_brahma_chapter_eighty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(82, 16, 1)
+
+
+def verify_brahma_chapter_eighty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(83, 29, 10)
+
+
+def verify_brahma_chapter_eighty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(84, 20, 1)
+
+
+def verify_brahma_chapter_eighty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(85, 24, 11)
+
+
+def verify_brahma_chapter_eighty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(86, 50, 22)
+
+
+def verify_brahma_chapter_eighty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(87, 70, 11)
+
+
+def verify_brahma_chapter_eighty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(88, 26, 6)
+
+
+def verify_brahma_chapter_eighty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(89, 47, 8)
+
+
+def verify_brahma_chapter_ninety() -> list[str]:
+    return _verify_brahma_chapter_reader(90, 36, 14)
+
+
+def verify_brahma_chapter_ninety_one() -> list[str]:
+    return _verify_brahma_chapter_reader(91, 12, 1)
+
+
+def verify_brahma_chapter_ninety_two() -> list[str]:
+    return _verify_brahma_chapter_reader(92, 49, 13)
+
+
+def verify_brahma_chapter_ninety_three() -> list[str]:
+    return _verify_brahma_chapter_reader(93, 27, 8)
+
+
+def verify_brahma_chapter_ninety_four() -> list[str]:
+    return _verify_brahma_chapter_reader(94, 50, 14)
+
+
+def verify_brahma_chapter_ninety_five() -> list[str]:
+    return _verify_brahma_chapter_reader(95, 32, 15)
+
+
+def verify_brahma_chapter_ninety_six() -> list[str]:
+    return _verify_brahma_chapter_reader(96, 27, 5)
+
+
+def verify_brahma_chapter_ninety_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(97, 33, 8)
+
+
+def verify_brahma_chapter_ninety_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(98, 22, 3)
+
+
+def verify_brahma_chapter_ninety_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(99, 12, 4)
+
+
+def verify_brahma_chapter_one_hundred() -> list[str]:
+    return _verify_brahma_chapter_reader(100, 31, 4)
+
+
+def verify_brahma_chapter_one_hundred_one() -> list[str]:
+    return _verify_brahma_chapter_reader(101, 20, 6)
+
+
+def verify_brahma_chapter_one_hundred_two() -> list[str]:
+    return _verify_brahma_chapter_reader(102, 11, 1)
+
+
+def verify_brahma_chapter_one_hundred_three() -> list[str]:
+    return _verify_brahma_chapter_reader(103, 12, 1)
+
+
+def verify_brahma_chapter_one_hundred_four() -> list[str]:
+    return _verify_brahma_chapter_reader(104, 90, 40)
+
+
+def verify_brahma_chapter_one_hundred_five() -> list[str]:
+    return _verify_brahma_chapter_reader(105, 30, 5)
+
+
+def verify_brahma_chapter_one_hundred_six() -> list[str]:
+    return _verify_brahma_chapter_reader(106, 57, 12)
+
+
+def verify_brahma_chapter_one_hundred_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(107, 69, 23)
+
+
+def verify_brahma_chapter_one_hundred_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(108, 123, 48)
+
+
+def verify_brahma_chapter_one_hundred_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(109, 57, 12)
+
+
+def verify_brahma_chapter_one_hundred_ten() -> list[str]:
+    return _verify_brahma_chapter_reader(110, 229, 76)
+
+
+def verify_brahma_chapter_one_hundred_eleven() -> list[str]:
+    return _verify_brahma_chapter_reader(111, 86, 36)
+
+
+def verify_brahma_chapter_one_hundred_twelve() -> list[str]:
+    return _verify_brahma_chapter_reader(112, 28, 6)
+
+
+def verify_brahma_chapter_one_hundred_thirteen() -> list[str]:
+    return _verify_brahma_chapter_reader(113, 23, 1)
+
+
+def verify_brahma_chapter_one_hundred_fourteen() -> list[str]:
+    return _verify_brahma_chapter_reader(114, 25, 7)
+
+
+def verify_brahma_chapter_one_hundred_fifteen() -> list[str]:
+    return _verify_brahma_chapter_reader(115, 20, 4)
+
+
+def verify_brahma_chapter_one_hundred_sixteen() -> list[str]:
+    return _verify_brahma_chapter_reader(116, 25, 10)
+
+
+def verify_brahma_chapter_one_hundred_seventeen() -> list[str]:
+    return _verify_brahma_chapter_reader(117, 20, 9)
+
+
+def verify_brahma_chapter_thirty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(34, 101, 23)
+
+
+def verify_brahma_chapter_thirty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(39, 97, 19)
+
+
+def verify_brahma_chapter_one_hundred_eighteen() -> list[str]:
+    return _verify_brahma_chapter_reader(118, 33, 4)
+
+
+def verify_brahma_chapter_one_hundred_nineteen() -> list[str]:
+    return _verify_brahma_chapter_reader(119, 20, 9)
+
+
+def verify_brahma_chapter_one_hundred_twenty() -> list[str]:
+    return _verify_brahma_chapter_reader(120, 18, 4)
+
+
+def verify_brahma_chapter_one_hundred_twenty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(121, 26, 8)
+
+
+def verify_brahma_chapter_one_hundred_twenty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(122, 105, 22)
+
+
+def verify_brahma_chapter_one_hundred_twenty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(123, 217, 67)
+
+
+def verify_brahma_chapter_one_hundred_twenty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(124, 140, 44)
+
+
+def verify_brahma_chapter_one_hundred_twenty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(125, 56, 24)
+
+
+def verify_brahma_chapter_one_hundred_twenty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(126, 40, 13)
+
+
+def verify_brahma_chapter_one_hundred_twenty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(127, 64, 27)
+
+
+def verify_brahma_chapter_one_hundred_twenty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(128, 84, 15)
+
+
+def verify_brahma_chapter_one_hundred_twenty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(129, 127, 22)
+
+
+def verify_brahma_chapter_one_hundred_thirty() -> list[str]:
+    return _verify_brahma_chapter_reader(130, 34, 11)
+
+
+def verify_brahma_chapter_one_hundred_thirty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(131, 57, 9)
+
+
+def verify_brahma_chapter_one_hundred_thirty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(132, 9, 1)
+
+
+def verify_brahma_chapter_one_hundred_thirty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(133, 26, 7)
+
+
+def verify_brahma_chapter_one_hundred_thirty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(134, 16, 1)
+
+
+def verify_brahma_chapter_one_hundred_thirty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(135, 27, 5)
+
+
+def verify_brahma_chapter_one_hundred_thirty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(136, 43, 11)
+
+
+def verify_brahma_chapter_one_hundred_thirty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(137, 41, 7)
+
+
+def verify_brahma_chapter_one_hundred_thirty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(138, 41, 15)
+
+
+def verify_brahma_chapter_one_hundred_thirty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(139, 20, 6)
+
+
+def verify_brahma_chapter_one_hundred_forty() -> list[str]:
+    return _verify_brahma_chapter_reader(140, 40, 16)
+
+
+def verify_brahma_chapter_one_hundred_forty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(141, 30, 17)
+
+
+def verify_brahma_chapter_one_hundred_forty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(142, 14, 4)
+
+
+def verify_brahma_chapter_one_hundred_forty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(143, 17, 3)
+
+
+def verify_brahma_chapter_one_hundred_forty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(144, 27, 8)
+
+
+def verify_brahma_chapter_one_hundred_forty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(145, 14, 1)
+
+
+def verify_brahma_chapter_one_hundred_forty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(146, 45, 18)
+
+
+def verify_brahma_chapter_one_hundred_forty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(147, 23, 3)
+
+
+def verify_brahma_chapter_one_hundred_forty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(148, 27, 1)
+
+
+def verify_brahma_chapter_one_hundred_forty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(149, 19, 1)
+
+
+def verify_brahma_chapter_one_hundred_fifty() -> list[str]:
+    return _verify_brahma_chapter_reader(150, 23, 1)
+
+
+def verify_brahma_chapter_one_hundred_fifty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(151, 29, 3)
+
+
+def verify_brahma_chapter_one_hundred_fifty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(152, 42, 7)
+
+
+def verify_brahma_chapter_one_hundred_fifty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(153, 16, 1)
+
+
+def verify_brahma_chapter_one_hundred_fifty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(154, 34, 1)
+
+
+def verify_brahma_chapter_one_hundred_fifty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(155, 14, 1)
+
+
+def verify_brahma_chapter_one_hundred_fifty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(156, 11, 1)
+
+
+def verify_brahma_chapter_one_hundred_fifty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(157, 31, 5)
+
+
+def verify_brahma_chapter_one_hundred_fifty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(158, 40, 8)
+
+
+def verify_brahma_chapter_one_hundred_fifty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(159, 49, 24)
+
+
+def verify_brahma_chapter_one_hundred_sixty() -> list[str]:
+    return _verify_brahma_chapter_reader(160, 22, 5)
+
+
+def verify_brahma_chapter_one_hundred_sixty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(161, 78, 14)
+
+
+def verify_brahma_chapter_one_hundred_sixty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(162, 33, 5)
+
+
+def verify_brahma_chapter_one_hundred_sixty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(163, 53, 15)
+
+
+def verify_brahma_chapter_one_hundred_sixty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(164, 54, 12)
+
+
+def verify_brahma_chapter_one_hundred_sixty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(165, 48, 14)
+
+
+def verify_brahma_chapter_one_hundred_sixty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(166, 13, 2)
+
+
+def verify_brahma_chapter_one_hundred_sixty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(167, 33, 10)
+
+
+def verify_brahma_chapter_one_hundred_sixty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(168, 38, 7)
+
+
+def verify_brahma_chapter_one_hundred_sixty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(169, 49, 10)
+
+
+def verify_brahma_chapter_one_hundred_seventy() -> list[str]:
+    return _verify_brahma_chapter_reader(170, 89, 33)
+
+
+def verify_brahma_chapter_one_hundred_seventy_one() -> list[str]:
+    return _verify_brahma_chapter_reader(171, 48, 23)
+
+
+def verify_brahma_chapter_one_hundred_seventy_two() -> list[str]:
+    return _verify_brahma_chapter_reader(172, 20, 3)
+
+
+def verify_brahma_chapter_one_hundred_seventy_three() -> list[str]:
+    return _verify_brahma_chapter_reader(173, 39, 5)
+
+
+def verify_brahma_chapter_one_hundred_seventy_four() -> list[str]:
+    return _verify_brahma_chapter_reader(174, 33, 1)
+
+
+def verify_brahma_chapter_one_hundred_seventy_five() -> list[str]:
+    return _verify_brahma_chapter_reader(175, 90, 20)
+
+
+def verify_brahma_chapter_one_hundred_seventy_six() -> list[str]:
+    return _verify_brahma_chapter_reader(176, 63, 4)
+
+
+def verify_brahma_chapter_one_hundred_seventy_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(177, 30, 2)
+
+
+def verify_brahma_chapter_one_hundred_seventy_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(178, 194, 29)
+
+
+def verify_brahma_chapter_one_hundred_seventy_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(179, 75, 2)
+
+
+def verify_brahma_chapter_one_hundred_eighty() -> list[str]:
+    return _verify_brahma_chapter_reader(180, 42, 1)
+
+
+def verify_brahma_chapter_one_hundred_eighty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(181, 53, 8)
+
+
+def verify_brahma_chapter_one_hundred_eighty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(182, 32, 9)
+
+
+def verify_brahma_chapter_one_hundred_eighty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(183, 11, 5)
+
+
+def verify_brahma_chapter_one_hundred_eighty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(184, 60, 5)
+
+
+def verify_brahma_chapter_one_hundred_eighty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(185, 56, 11)
+
+
+def verify_brahma_chapter_one_hundred_eighty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(186, 13, 2)
+
+
+def verify_brahma_chapter_one_hundred_eighty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(187, 61, 11)
+
+
+def verify_brahma_chapter_one_hundred_eighty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(188, 49, 9)
+
+
+def verify_brahma_chapter_one_hundred_eighty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(189, 58, 6)
+
+
+def verify_brahma_chapter_one_hundred_ninety() -> list[str]:
+    return _verify_brahma_chapter_reader(190, 48, 9)
+
+
+def verify_brahma_chapter_one_hundred_ninety_one() -> list[str]:
+    return _verify_brahma_chapter_reader(191, 33, 1)
+
+
+def verify_brahma_chapter_one_hundred_ninety_two() -> list[str]:
+    return _verify_brahma_chapter_reader(192, 86, 9)
+
+
+def verify_brahma_chapter_one_hundred_ninety_three() -> list[str]:
+    return _verify_brahma_chapter_reader(193, 90, 9)
+
+
+def verify_brahma_chapter_one_hundred_ninety_four() -> list[str]:
+    return _verify_brahma_chapter_reader(194, 32, 4)
+
+
+def verify_brahma_chapter_one_hundred_ninety_five() -> list[str]:
+    return _verify_brahma_chapter_reader(195, 18, 1)
+
+
+def verify_brahma_chapter_one_hundred_ninety_six() -> list[str]:
+    return _verify_brahma_chapter_reader(196, 45, 1)
+
+
+def verify_brahma_chapter_one_hundred_ninety_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(197, 21, 4)
+
+
+def verify_brahma_chapter_one_hundred_ninety_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(198, 19, 4)
+
+
+def verify_brahma_chapter_one_hundred_ninety_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(199, 12, 1)
+
+
+def verify_brahma_chapter_two_hundred() -> list[str]:
+    return _verify_brahma_chapter_reader(200, 30, 11)
+
+
+def verify_brahma_chapter_two_hundred_one() -> list[str]:
+    return _verify_brahma_chapter_reader(201, 28, 7)
+
+
+def verify_brahma_chapter_two_hundred_two() -> list[str]:
+    return _verify_brahma_chapter_reader(202, 35, 4)
+
+
+def verify_brahma_chapter_two_hundred_three() -> list[str]:
+    return _verify_brahma_chapter_reader(203, 73, 16)
+
+
+def verify_brahma_chapter_two_hundred_four() -> list[str]:
+    return _verify_brahma_chapter_reader(204, 18, 4)
+
+
+def verify_brahma_chapter_two_hundred_five() -> list[str]:
+    return _verify_brahma_chapter_reader(205, 22, 9)
+
+
+def verify_brahma_chapter_two_hundred_six() -> list[str]:
+    return _verify_brahma_chapter_reader(206, 50, 7)
+
+
+def verify_brahma_chapter_two_hundred_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(207, 44, 10)
+
+
+def verify_brahma_chapter_two_hundred_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(208, 39, 10)
+
+
+def verify_brahma_chapter_two_hundred_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(209, 22, 3)
+
+
+def verify_brahma_chapter_two_hundred_ten() -> list[str]:
+    return _verify_brahma_chapter_reader(210, 58, 13)
+
+
+def verify_brahma_chapter_two_hundred_eleven() -> list[str]:
+    return _verify_brahma_chapter_reader(211, 12, 3)
+
+
+def verify_brahma_chapter_two_hundred_twelve() -> list[str]:
+    return _verify_brahma_chapter_reader(212, 95, 15)
+
+
+def verify_brahma_chapter_two_hundred_thirteen() -> list[str]:
+    return _verify_brahma_chapter_reader(213, 171, 13)
+
+
+def verify_brahma_chapter_two_hundred_fourteen() -> list[str]:
+    return _verify_brahma_chapter_reader(214, 128, 2)
+
+
+def verify_brahma_chapter_two_hundred_fifteen() -> list[str]:
+    return _verify_brahma_chapter_reader(215, 142, 10)
+
+
+def verify_brahma_chapter_two_hundred_sixteen() -> list[str]:
+    return _verify_brahma_chapter_reader(216, 89, 2)
+
+
+def verify_brahma_chapter_two_hundred_seventeen() -> list[str]:
+    return _verify_brahma_chapter_reader(217, 118, 11)
+
+
+def verify_brahma_chapter_two_hundred_eighteen() -> list[str]:
+    return _verify_brahma_chapter_reader(218, 32, 2)
+
+
+def verify_brahma_chapter_two_hundred_nineteen() -> list[str]:
+    return _verify_brahma_chapter_reader(219, 116, 8)
+
+
+def verify_brahma_chapter_two_hundred_twenty() -> list[str]:
+    return _verify_brahma_chapter_reader(220, 212, 8)
+
+
+def verify_brahma_chapter_two_hundred_twenty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(221, 170, 3)
+
+
+def verify_brahma_chapter_two_hundred_twenty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(222, 56, 2)
+
+
+def verify_brahma_chapter_two_hundred_twenty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(223, 65, 4)
+
+
+def verify_brahma_chapter_two_hundred_twenty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(224, 56, 8)
+
+
+def verify_brahma_chapter_two_hundred_twenty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(225, 63, 8)
+
+
+def verify_brahma_chapter_two_hundred_twenty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(226, 67, 4)
+
+
+def verify_brahma_chapter_two_hundred_twenty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(227, 50, 2)
+
+
+def verify_brahma_chapter_two_hundred_twenty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(228, 152, 30)
+
+
+def verify_brahma_chapter_two_hundred_twenty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(229, 88, 8)
+
+
+def verify_brahma_chapter_two_hundred_thirty() -> list[str]:
+    return _verify_brahma_chapter_reader(230, 82, 6)
+
+
+def verify_brahma_chapter_two_hundred_thirty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(231, 93, 4)
+
+
+def verify_brahma_chapter_two_hundred_thirty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(232, 40, 3)
+
+
+def verify_brahma_chapter_two_hundred_thirty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(233, 49, 1)
+
+
+def verify_brahma_chapter_two_hundred_thirty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(234, 75, 1)
+
+
+def verify_brahma_chapter_two_hundred_thirty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(235, 30, 2)
+
+
+def verify_brahma_chapter_two_hundred_thirty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(236, 69, 3)
+
+
+def verify_brahma_chapter_two_hundred_thirty_seven() -> list[str]:
+    return _verify_brahma_chapter_reader(237, 89, 7)
+
+
+def verify_brahma_chapter_two_hundred_thirty_eight() -> list[str]:
+    return _verify_brahma_chapter_reader(238, 57, 5)
+
+
+def verify_brahma_chapter_two_hundred_thirty_nine() -> list[str]:
+    return _verify_brahma_chapter_reader(239, 62, 6)
+
+
+def verify_brahma_chapter_two_hundred_forty() -> list[str]:
+    return _verify_brahma_chapter_reader(240, 112, 6)
+
+
+def verify_brahma_chapter_two_hundred_forty_one() -> list[str]:
+    return _verify_brahma_chapter_reader(241, 48, 4)
+
+
+def verify_brahma_chapter_two_hundred_forty_two() -> list[str]:
+    return _verify_brahma_chapter_reader(242, 58, 1)
+
+
+def verify_brahma_chapter_two_hundred_forty_three() -> list[str]:
+    return _verify_brahma_chapter_reader(243, 90, 4)
+
+
+def verify_brahma_chapter_two_hundred_forty_four() -> list[str]:
+    return _verify_brahma_chapter_reader(244, 49, 1)
+
+
+def verify_brahma_chapter_two_hundred_forty_five() -> list[str]:
+    return _verify_brahma_chapter_reader(245, 53, 1)
+
+
+def verify_brahma_chapter_two_hundred_forty_six() -> list[str]:
+    return _verify_brahma_chapter_reader(246, 40, 1)
 
 
 def verify_upanishad_source_mappings() -> list[str]:
@@ -1081,8 +2112,8 @@ def fail(message: str) -> None:
 def main() -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     works = catalog.get("works", [])
-    if len(works) != 109 or len({work.get("id") for work in works}) != len(works):
-        fail(f"Expected 109 unique library works; found {len(works)}.")
+    if len(works) != 143 or len({work.get("id") for work in works}) != len(works):
+        fail(f"Expected 143 unique library works; found {len(works)}.")
 
     errors: list[str] = []
     skanda_sources = _wikisource_manifest().get("routes", {}).get("skanda-purana/sanskrit-text", {})
@@ -1292,8 +2323,30 @@ def main() -> None:
         if 'class="library-source-attribution library-source-license"' not in html:
             errors.append(f"{route_id}: source license credit is not visible on the generated edition page")
     smriti_ids = {work["id"] for work in works if work.get("group") == "smritis"}
-    if len(smriti_ids) != 41 or not {"bhrgu", "guru", "taittira", "sankhya-smriti"}.issubset(smriti_ids) or {"yogisvara", "babhru"}.intersection(smriti_ids):
-        errors.append("Smṛti titles do not match the verified list update")
+    expected_smriti_ids = {
+        "manu", "naradiya-manusmriti", "atri", "atri-samhita", "prathama-visnu-smriti",
+        "visnu", "samvarta", "daksa", "angiras", "satatapa", "parasara",
+        "brihat-parasara-smriti", "laghu-harita-smriti", "vriddha-harita-smriti",
+        "yajnavalkya", "katyayana", "apastamba", "laghu-sankha-smriti", "sankha",
+        "likhita", "sanka-likhita-smriti", "vasistha", "ausanasa-samhita",
+        "ausanasa-smriti", "brhaspati", "laghu-vyasa-smriti", "vyasa",
+        "devala-smriti", "prajapati-smriti", "laghu-asvalayana-smriti",
+        "baudhayana", "gautama", "vriddha-gautama-smriti", "yama",
+        "laghu-yama-smriti", "brihad-yama-smriti", "aruna-smriti", "pulasya-smriti",
+        "budha-smriti", "vasistha-2-smriti", "brihad-yoga-yajnavalkya-smriti",
+        "brahmokta-yajnavalkya-samhita", "kasyapa", "vyaghrapada-smriti",
+        "kapila-smriti", "vadhula-smriti", "visvamitra-smriti", "lohita-smriti",
+        "narayana-smriti", "sandilya-smriti", "kanva-smriti", "dalbhya-smriti",
+        "aangirasa-smriti", "bharadvaja", "markandeya-smriti", "laugaksi",
+    }
+    legacy_smriti_ids = {
+        "usanas", "harita", "guru", "pracetas", "narada", "yogi", "pitamaha",
+        "sumantu", "bhrgu", "paithina", "vyaghra", "satyavrata", "gargya",
+        "karsnajini", "jabali", "jamadagni", "brahmasambhava", "taittira",
+        "sankhya-smriti",
+    }
+    if smriti_ids != expected_smriti_ids | legacy_smriti_ids or len(expected_smriti_ids) != 56:
+        errors.append("Smṛti titles do not match the Smṛti Sandarbha 56-text list plus retained legacy works")
     if _outline_chapter_count({"divisions": [{"label": "Canto 1", "unitLabel": "Chapter", "count": 19}]}) != 19:
         errors.append("Canto containers with chapter counts are not counted as chapters")
     if _sanskrit_outline_label({"id": "narada"}, "Chapter 15–16 — vāgdaṇḍapāruṣye") != "अध्यायः १५–१६ — वाग्दण्डपारुष्ये":
@@ -1640,8 +2693,12 @@ def main() -> None:
                 errors.append(f"{work_id}/{kind}: contents-only routes must not render text below the contents")
             outline = _outline_for_edition(work, {"id": edition_id, "kind": kind})
             expected_units = 0 if contents_only else outline_unit_count(outline)
-            expected_template_units = expected_units - (1 if work_id == "brahma-purana" else 0)
-            expected_links = outline_unit_count(outline)
+            if work_id == "brahma-purana":
+                expected_template_units = 0
+                expected_links = len(_BRAHMA_PURANA_TRANSLATED_CHAPTERS)
+            else:
+                expected_template_units = expected_units
+                expected_links = outline_unit_count(outline)
             if kind == "english" and len(page.templates) != expected_template_units:
                 errors.append(f"{work_id}/{kind}: expected {expected_template_units} unit templates, found {len(page.templates)}")
             if kind == "sanskrit" and len(page.templates) != expected_template_units:
@@ -1655,7 +2712,7 @@ def main() -> None:
             linked_targets = {href[1:] for href in page.unit_links if href.startswith("#")}
             if linked_targets != set(page.templates):
                 errors.append(f"{work_id}/{kind}: unit links do not exactly match template targets")
-            if set(page.slots) != expected_fields:
+            if work_id != "brahma-purana" and set(page.slots) != expected_fields:
                 errors.append(f"{work_id}/{kind}: text slots differ from {sorted(expected_fields)}")
             if len(page.slots) != expected_template_units * len(expected_fields):
                 errors.append(f"{work_id}/{kind}: expected {expected_template_units * len(expected_fields)} template slots, found {len(page.slots)}")
@@ -1857,7 +2914,253 @@ def main() -> None:
     errors.extend(verify_gita_verse_inventory())
     errors.extend(verify_gita_reader_rendering())
     errors.extend(verify_brahma_sutra_rendering())
+    errors.extend(verify_brahma_contents())
     errors.extend(verify_brahma_chapter_one())
+    errors.extend(verify_brahma_chapter_two())
+    errors.extend(verify_brahma_chapter_three())
+    errors.extend(verify_brahma_chapter_four())
+    errors.extend(verify_brahma_chapter_five())
+    errors.extend(verify_brahma_chapter_six())
+    errors.extend(verify_brahma_chapter_seven())
+    errors.extend(verify_brahma_chapter_eight())
+    errors.extend(verify_brahma_chapter_nine())
+    errors.extend(verify_brahma_chapter_ten())
+    errors.extend(verify_brahma_chapter_eleven())
+    errors.extend(verify_brahma_chapter_twelve())
+    errors.extend(verify_brahma_chapter_thirteen())
+    errors.extend(verify_brahma_chapter_fourteen())
+    errors.extend(verify_brahma_chapter_fifteen())
+    errors.extend(verify_brahma_chapter_sixteen())
+    errors.extend(verify_brahma_chapter_seventeen())
+    errors.extend(verify_brahma_chapter_eighteen())
+    errors.extend(verify_brahma_chapter_nineteen())
+    errors.extend(verify_brahma_chapter_twenty())
+    errors.extend(verify_brahma_chapter_twenty_one())
+    errors.extend(verify_brahma_chapter_twenty_two())
+    errors.extend(verify_brahma_chapter_twenty_three())
+    errors.extend(verify_brahma_chapter_twenty_four())
+    errors.extend(verify_brahma_chapter_twenty_five())
+    errors.extend(verify_brahma_chapter_twenty_six())
+    errors.extend(verify_brahma_chapter_twenty_seven())
+    errors.extend(verify_brahma_chapter_twenty_eight())
+    errors.extend(verify_brahma_chapter_twenty_nine())
+    errors.extend(verify_brahma_chapter_thirty())
+    errors.extend(verify_brahma_chapter_thirty_one())
+    errors.extend(verify_brahma_chapter_thirty_two())
+    errors.extend(verify_brahma_chapter_thirty_three())
+    errors.extend(verify_brahma_chapter_thirty_five())
+    errors.extend(verify_brahma_chapter_thirty_six())
+    errors.extend(verify_brahma_chapter_thirty_seven())
+    errors.extend(verify_brahma_chapter_thirty_eight())
+    errors.extend(verify_brahma_chapter_forty())
+    errors.extend(verify_brahma_chapter_forty_one())
+    errors.extend(verify_brahma_chapter_forty_two())
+    errors.extend(verify_brahma_chapter_forty_three())
+    errors.extend(verify_brahma_chapter_forty_four())
+    errors.extend(verify_brahma_chapter_forty_five())
+    errors.extend(verify_brahma_chapter_forty_six())
+    errors.extend(verify_brahma_chapter_forty_seven())
+    errors.extend(verify_brahma_chapter_forty_eight())
+    errors.extend(verify_brahma_chapter_forty_nine())
+    errors.extend(verify_brahma_chapter_fifty())
+    errors.extend(verify_brahma_chapter_fifty_one())
+    errors.extend(verify_brahma_chapter_fifty_two())
+    errors.extend(verify_brahma_chapter_fifty_three())
+    errors.extend(verify_brahma_chapter_fifty_four())
+    errors.extend(verify_brahma_chapter_fifty_five())
+    errors.extend(verify_brahma_chapter_fifty_six())
+    errors.extend(verify_brahma_chapter_fifty_seven())
+    errors.extend(verify_brahma_chapter_fifty_eight())
+    errors.extend(verify_brahma_chapter_fifty_nine())
+    errors.extend(verify_brahma_chapter_sixty())
+    errors.extend(verify_brahma_chapter_sixty_one())
+    errors.extend(verify_brahma_chapter_sixty_two())
+    errors.extend(verify_brahma_chapter_sixty_three())
+    errors.extend(verify_brahma_chapter_sixty_four())
+    errors.extend(verify_brahma_chapter_sixty_five())
+    errors.extend(verify_brahma_chapter_sixty_six())
+    errors.extend(verify_brahma_chapter_sixty_seven())
+    errors.extend(verify_brahma_chapter_sixty_eight())
+    errors.extend(verify_brahma_chapter_sixty_nine())
+    errors.extend(verify_brahma_chapter_seventy())
+    errors.extend(verify_brahma_chapter_seventy_one())
+    errors.extend(verify_brahma_chapter_seventy_two())
+    errors.extend(verify_brahma_chapter_seventy_three())
+    errors.extend(verify_brahma_chapter_seventy_four())
+    errors.extend(verify_brahma_chapter_seventy_five())
+    errors.extend(verify_brahma_chapter_seventy_six())
+    errors.extend(verify_brahma_chapter_seventy_seven())
+    errors.extend(verify_brahma_chapter_seventy_eight())
+    errors.extend(verify_brahma_chapter_seventy_nine())
+    errors.extend(verify_brahma_chapter_eighty())
+    errors.extend(verify_brahma_chapter_eighty_one())
+    errors.extend(verify_brahma_chapter_eighty_two())
+    errors.extend(verify_brahma_chapter_eighty_three())
+    errors.extend(verify_brahma_chapter_eighty_four())
+    errors.extend(verify_brahma_chapter_eighty_five())
+    errors.extend(verify_brahma_chapter_eighty_six())
+    errors.extend(verify_brahma_chapter_eighty_seven())
+    errors.extend(verify_brahma_chapter_eighty_eight())
+    errors.extend(verify_brahma_chapter_eighty_nine())
+    errors.extend(verify_brahma_chapter_ninety())
+    errors.extend(verify_brahma_chapter_ninety_one())
+    errors.extend(verify_brahma_chapter_ninety_two())
+    errors.extend(verify_brahma_chapter_ninety_three())
+    errors.extend(verify_brahma_chapter_ninety_four())
+    errors.extend(verify_brahma_chapter_ninety_five())
+    errors.extend(verify_brahma_chapter_ninety_six())
+    errors.extend(verify_brahma_chapter_ninety_seven())
+    errors.extend(verify_brahma_chapter_ninety_eight())
+    errors.extend(verify_brahma_chapter_ninety_nine())
+    errors.extend(verify_brahma_chapter_one_hundred())
+    errors.extend(verify_brahma_chapter_one_hundred_one())
+    errors.extend(verify_brahma_chapter_one_hundred_two())
+    errors.extend(verify_brahma_chapter_one_hundred_three())
+    errors.extend(verify_brahma_chapter_one_hundred_four())
+    errors.extend(verify_brahma_chapter_one_hundred_five())
+    errors.extend(verify_brahma_chapter_one_hundred_six())
+    errors.extend(verify_brahma_chapter_one_hundred_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_ten())
+    errors.extend(verify_brahma_chapter_one_hundred_eleven())
+    errors.extend(verify_brahma_chapter_one_hundred_twelve())
+    errors.extend(verify_brahma_chapter_one_hundred_thirteen())
+    errors.extend(verify_brahma_chapter_one_hundred_fourteen())
+    errors.extend(verify_brahma_chapter_one_hundred_fifteen())
+    errors.extend(verify_brahma_chapter_one_hundred_sixteen())
+    errors.extend(verify_brahma_chapter_one_hundred_seventeen())
+    errors.extend(verify_brahma_chapter_one_hundred_eighteen())
+    errors.extend(verify_brahma_chapter_thirty_four())
+    errors.extend(verify_brahma_chapter_thirty_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_nineteen())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_one())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_two())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_three())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_four())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_five())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_six())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_twenty_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_one())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_two())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_three())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_four())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_five())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_six())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_thirty_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_forty())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_one())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_two())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_three())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_four())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_five())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_six())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_forty_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_one())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_two())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_three())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_four())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_five())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_six())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_fifty_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_one())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_two())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_three())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_four())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_five())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_six())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_sixty_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_one())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_two())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_three())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_four())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_five())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_six())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_seventy_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_one())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_two())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_three())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_four())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_five())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_six())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_eighty_nine())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_one())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_two())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_three())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_four())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_five())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_six())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_seven())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_eight())
+    errors.extend(verify_brahma_chapter_one_hundred_ninety_nine())
+    errors.extend(verify_brahma_chapter_two_hundred())
+    errors.extend(verify_brahma_chapter_two_hundred_one())
+    errors.extend(verify_brahma_chapter_two_hundred_two())
+    errors.extend(verify_brahma_chapter_two_hundred_three())
+    errors.extend(verify_brahma_chapter_two_hundred_four())
+    errors.extend(verify_brahma_chapter_two_hundred_five())
+    errors.extend(verify_brahma_chapter_two_hundred_six())
+    errors.extend(verify_brahma_chapter_two_hundred_seven())
+    errors.extend(verify_brahma_chapter_two_hundred_eight())
+    errors.extend(verify_brahma_chapter_two_hundred_nine())
+    errors.extend(verify_brahma_chapter_two_hundred_ten())
+    errors.extend(verify_brahma_chapter_two_hundred_eleven())
+    errors.extend(verify_brahma_chapter_two_hundred_twelve())
+    errors.extend(verify_brahma_chapter_two_hundred_thirteen())
+    errors.extend(verify_brahma_chapter_two_hundred_fourteen())
+    errors.extend(verify_brahma_chapter_two_hundred_fifteen())
+    errors.extend(verify_brahma_chapter_two_hundred_sixteen())
+    errors.extend(verify_brahma_chapter_two_hundred_seventeen())
+    errors.extend(verify_brahma_chapter_two_hundred_eighteen())
+    errors.extend(verify_brahma_chapter_two_hundred_nineteen())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_one())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_two())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_three())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_four())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_five())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_six())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_seven())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_eight())
+    errors.extend(verify_brahma_chapter_two_hundred_twenty_nine())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_one())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_two())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_three())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_four())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_five())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_six())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_seven())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_eight())
+    errors.extend(verify_brahma_chapter_two_hundred_thirty_nine())
+    errors.extend(verify_brahma_chapter_two_hundred_forty())
+    errors.extend(verify_brahma_chapter_two_hundred_forty_one())
+    errors.extend(verify_brahma_chapter_two_hundred_forty_two())
+    errors.extend(verify_brahma_chapter_two_hundred_forty_three())
+    errors.extend(verify_brahma_chapter_two_hundred_forty_four())
+    errors.extend(verify_brahma_chapter_two_hundred_forty_five())
+    errors.extend(verify_brahma_chapter_two_hundred_forty_six())
     errors.extend(verify_upanishad_source_mappings())
     errors.extend(verify_bhamati_source_mappings())
 

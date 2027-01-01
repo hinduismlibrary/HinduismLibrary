@@ -1315,6 +1315,12 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
   font: 400 .94rem/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif !important;
 }
 
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page :is(.library-brahma-deva-line, .library-brahma-iast-line) {
+  display: block !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere !important;
+}
+
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-translation {
   max-width: 62rem !important;
   margin: .34rem 0 0 !important;
@@ -1387,10 +1393,10 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
 }
 
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-list li {
-  display: grid !important;
-  grid-template-columns: minmax(5.5rem, .75fr) minmax(0, 1.25fr) !important;
-  align-items: start !important;
-  gap: .45rem !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: baseline !important;
+  gap: .2rem .35rem !important;
   min-width: 0 !important;
   margin: 0 !important;
   padding: .16rem 0 !important;
@@ -1399,10 +1405,17 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
 }
 
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-word {
-  display: flex !important;
-  flex-direction: column !important;
+  display: inline-flex !important;
+  flex-wrap: wrap !important;
+  align-items: baseline !important;
+  gap: .2rem .3rem !important;
   min-width: 0 !important;
   line-height: 1.35 !important;
+}
+
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-separator {
+  color: var(--hl-muted) !important;
+  font: 400 .85rem/1.35 ui-sans-serif, system-ui, sans-serif !important;
 }
 
 html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-catalog-home.library-brahma-chapter-page .library-brahma-gloss-word [lang="sa-Deva"] {

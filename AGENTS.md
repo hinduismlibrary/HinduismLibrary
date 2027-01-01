@@ -18,3 +18,12 @@ The specialist skills are:
 Skills guide the agent; they do not enforce GitHub permissions or CI. Do not treat a skill’s presence as approval to merge, deploy, or publish. Keep production changes reviewable as a diff, and follow the user’s explicit release instructions.
 
 Canonical sources live in the five content/code folders. See `Code/Records/SITE_MAINTENANCE.md` and `Code/Records/ADVAITA_READER_AUDIT_METHODOLOGY.md`. Run `python3 Code/build_site.py` in a fresh checkout to assemble disposable `site/` and `tools/` outputs; make edits to source files, not the generated outputs.
+
+## Translation standard
+
+Every Sanskrit-to-English translation in this repository follows this rule:
+
+- Be strictly word-for-word faithful to the identified Sanskrit source: nothing added, nothing omitted, no explanatory paraphrase.
+- Make the English natural, elegant, and readable.
+- Whenever an English rendering sounds awkward, re-investigate the Sanskrit wording and grammar to find a more natural and elegant rendering of the actual sense; do not smooth over an ambiguity or add words absent from the Sanskrit.
+- Word-for-word glosses must cover every printed source token in exact order, preserving source spelling, token boundaries, and fused forms; mark genuine uncertainties explicitly rather than silently normalizing them.

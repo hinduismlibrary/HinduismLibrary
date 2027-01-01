@@ -165,18 +165,18 @@ def run() -> None:
                 assert page.locator(f".hp-home a[href='{project_path('/pages/indology/')}']").count() == 1
                 assert page.locator(f".hp-home a[href='{project_path('/pages/introduction-to-eastern-philosophy/')}']").count() == 0
                 assert page.locator("#buddhism .hp-link-list a").all_text_contents() == ["Mūlamadhyamakakārikā with Candrakīrti’s Commentary"]
-                assert page.locator(".hp-link-list a").count() == 95
-                assert page.locator(".hp-home a").count() == 95
+                assert page.locator(".hp-link-list a").count() == 129
+                assert page.locator(".hp-home a").count() == 129
                 assert page.locator("#prasthanatrayi .library-subgrid > .hp-link-list a").all_text_contents() == ["Brahma Sūtras", "Gītā"]
                 assert page.locator("#upanishads .hp-subsection-title").inner_text().strip() == "Upaniṣads (13)"
                 assert page.locator("#upanishads .hp-link-list li").count() == 13
                 assert page.locator("#puranas .catalog-purana-list li").count() == 20
-                assert page.locator("#smritis .catalog-smriti-list li").count() == 41
+                assert page.locator("#smritis .catalog-smriti-list li").count() == 56
                 hidden_sections = page.locator("#dharma, #advaita, #buddhism, #hindu-articles, #indology")
                 assert hidden_sections.count() == 5
                 assert hidden_sections.evaluate_all("nodes => nodes.every(node => node.hidden && getComputedStyle(node).display === 'none')")
                 assert page.locator(".vd-topic-directory .hp-panel:visible").count() == 4
-                assert page.locator(".hp-home a:visible").count() == 78
+                assert page.locator(".hp-home a:visible").count() == 93
                 assert page.locator("#dharma .hp-link-list a").all_text_contents() == ["Inquiry into Varṇa", "A Śāstric Lens of Varṇa — Part One", "Women’s Dharma"]
                 assert page.locator(".hp-link-list a").evaluate_all("nodes => nodes.every(a => a.getAttribute('href') && a.innerText.trim())")
                 assert page.locator(f"#dharma a[href='{project_path('/articles/hinduism-on-women/')}']").count() == 1
@@ -325,27 +325,30 @@ def run() -> None:
 
                 page.goto(base + "pages/library-work/brahma-purana/english-translation/", wait_until="domcontentloaded")
                 purana_links = page.locator("a.library-unit-link")
-                assert purana_links.count() == 131
-                assert purana_links.first.inner_text() == "Chapter 1 - On the First Creation (Ādisargavarṇanam)"
-                assert purana_links.last.inner_text() == "Chapter 138 - In praise of the (Brahmā-) Purāṇa"
+                assert purana_links.count() == 6
+                assert purana_links.first.inner_text() == "Chapter 1 - On the first creation"
+                assert purana_links.last.inner_text() == "Chapter 8 - Account of the solar race"
                 chapter_one_href = purana_links.first.get_attribute("href")
                 assert chapter_one_href.endswith("/pages/library-work/brahma-purana/chapter-1/")
+                chapter_two_href = purana_links.nth(1).get_attribute("href")
+                assert chapter_two_href.endswith("/pages/library-work/brahma-purana/chapter-2/")
                 purana_links.first.click()
                 page.wait_for_function("() => [...document.styleSheets].some(sheet => sheet.href?.includes('site-chrome.css') && sheet.cssRules.length > 0)")
                 assert page.locator(".library-brahma-verse[data-verse-number='1.1']").is_visible()
                 assert page.locator(".library-brahma-verse[data-verse-number='1.56']").count() == 1
                 assert page.locator('.library-brahma-verse[data-verse-number^="1."]').count() == 56
                 assert page.locator(".library-brahma-speaker-unit").count() == 2
-                assert page.locator(".library-brahma-word-for-word").count() == 61
-                assert page.locator(".library-brahma-word-for-word > summary").all_text_contents() == ["Word for word"] * 61
+                assert page.locator(".library-brahma-word-for-word").count() == 59
+                assert page.locator(".library-brahma-word-for-word > summary").all_text_contents() == ["Word for word"] * 59
                 assert page.locator(".library-brahma-verse-number").count() == 56
                 assert page.get_by_role("heading", name="Invocation").count() == 0
                 assert page.get_by_role("heading", name="Section heading").count() == 0
                 assert page.locator(".library-brahma-source-notes").count() == 0
-                assert page.locator(".library-brahma-script-pair").count() == 61
-                assert page.locator(".library-brahma-deva").count() == 61
-                assert page.locator(".library-brahma-iast").count() == 61
-                assert page.locator(".library-brahma-translation").count() == 61
+                assert page.locator(".library-brahma-script-pair").count() == 59
+                assert page.locator(".library-brahma-deva").count() == 59
+                assert page.locator(".library-brahma-iast").count() == 59
+                assert page.locator(".library-brahma-translation").count() == 59
+                assert page.get_by_role("link", name="Chapter 2 →").get_attribute("href") == "/advaita/pages/library-work/brahma-purana/chapter-2/"
                 first_gloss = page.locator(".library-brahma-verse[data-verse-number='1.1'] .library-brahma-word-for-word")
                 first_gloss.locator("summary").click()
                 assert first_gloss.locator(".library-brahma-gloss-list li").count() == 22
@@ -376,7 +379,48 @@ def run() -> None:
                 assert page.locator(".library-brahma-script-pair").first.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 2
                 assert page.locator(".library-brahma-word-for-word > summary").first.is_visible()
                 assert page.locator(".library-brahma-gloss-list").evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 1
-                report["brahma_purana_chapter_one"] = {"verses": 56, "paired_script_units": 61, "desktop_overflow": False, "mobile_overflow": False, "word_for_word": "opens"}
+                report["brahma_purana_chapter_one"] = {"verses": 56, "paired_script_units": 59, "desktop_overflow": False, "mobile_overflow": False, "word_for_word": "opens"}
+                page.set_viewport_size({"width": 1366, "height": 900})
+                page.get_by_role("link", name="Chapter 2 →").click()
+                page.wait_for_url("**/pages/library-work/brahma-purana/chapter-2/")
+                assert page.locator(".library-brahma-verse[data-verse-number='2.1']").is_visible()
+                assert page.locator(".library-brahma-verse[data-verse-number='2.57']").count() == 1
+                assert page.locator('.library-brahma-verse[data-verse-number^="2."]').count() == 57
+                assert page.locator(".library-brahma-speaker-unit").count() == 3
+                assert page.locator(".library-brahma-word-for-word").count() == 61
+                assert page.locator(".library-brahma-word-for-word > summary").all_text_contents() == ["Word for word"] * 61
+                assert page.locator(".library-brahma-verse-number").count() == 57
+                assert page.locator(".library-brahma-source-notes").count() == 0
+                assert page.locator(".library-brahma-script-pair").count() == 61
+                assert page.locator(".library-brahma-deva").count() == 61
+                assert page.locator(".library-brahma-iast").count() == 61
+                assert page.locator(".library-brahma-translation").count() == 61
+                assert page.get_by_role("link", name="← Chapter 1").get_attribute("href") == "/advaita/pages/library-work/brahma-purana/chapter-1/"
+                second_gloss = page.locator(".library-brahma-verse[data-verse-number='2.1'] .library-brahma-word-for-word")
+                second_gloss.locator("summary").click()
+                assert second_gloss.locator(".library-brahma-gloss-list li").count() == 11
+                page.screenshot(path=str(OUT / "brahma-purana-chapter-two.png"))
+                brahma_two_desktop = page.evaluate("""() => ({
+                    width: document.documentElement.scrollWidth,
+                    viewport: innerWidth,
+                    verseWidth: document.querySelector('.library-brahma-verse').getBoundingClientRect().width,
+                    contentLeft: document.querySelector('.library-brahma-content').getBoundingClientRect().left - document.querySelector('.library-brahma-reader > .hp-home-header').getBoundingClientRect().left,
+                    font: getComputedStyle(document.querySelector('.library-brahma-deva')).fontFamily,
+                    scriptColumns: getComputedStyle(document.querySelector('.library-brahma-script-pair')).gridTemplateColumns.split(' ').length,
+                    scriptOffset: document.querySelector('.library-brahma-iast').getBoundingClientRect().left - document.querySelector('.library-brahma-deva').getBoundingClientRect().left
+                })""")
+                assert brahma_two_desktop["width"] <= brahma_two_desktop["viewport"] + 2, brahma_two_desktop
+                assert brahma_two_desktop["verseWidth"] > 500, brahma_two_desktop
+                assert brahma_two_desktop["contentLeft"] <= 8, brahma_two_desktop
+                assert brahma_two_desktop["scriptColumns"] == 2, brahma_two_desktop
+                assert brahma_two_desktop["scriptOffset"] <= 320, brahma_two_desktop
+                assert "Noto Serif Devanagari" in brahma_two_desktop["font"], brahma_two_desktop
+                page.set_viewport_size({"width": 390, "height": 844})
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 2"), "Brahma Purāṇa chapter 2 overflows horizontally on mobile"
+                assert page.locator(".library-brahma-script-pair").first.evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 2
+                assert page.locator(".library-brahma-word-for-word > summary").first.is_visible()
+                assert page.locator(".library-brahma-gloss-list").evaluate("el => getComputedStyle(el).gridTemplateColumns.split(' ').length") == 1
+                report["brahma_purana_chapter_two"] = {"verses": 57, "paired_script_units": 61, "desktop_overflow": False, "mobile_overflow": False, "word_for_word": "opens"}
                 report["puranic_navigation"] = {"Brahma Purāṇa named source pages": 131}
 
                 page.set_viewport_size({"width": 390, "height": 844})

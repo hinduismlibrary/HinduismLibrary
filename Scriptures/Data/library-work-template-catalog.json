@@ -4561,7 +4561,7 @@
             "units": [
               {
                 "id": "doc216071",
-            "label": "Chapter 1 - On the First Creation (Ādisargavarṇanam)"
+                "label": "Chapter 1 - On the First Creation (Ādisargavarṇanam)"
               },
               {
                 "id": "doc216072",
@@ -26765,10 +26765,40 @@
       "sanskritTitleDeva": "व्यासस्मृति",
       "homepageHref": "https://en.wikipedia.org/w/index.php?search=Vyasa%20Smriti",
       "outline": {
-        "status": "scaffold",
-        "divisions": [],
-        "sources": [],
-        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+        "status": "edition-sourced",
+        "divisions": [
+          {
+            "id": "adhyayas",
+            "label": "Adhyāyas",
+            "unitLabel": "Adhyāya",
+            "units": [
+              {
+                "id": "chapter-1",
+                "label": "Chapter 1 — प्रथमोऽध्यायः"
+              },
+              {
+                "id": "chapter-2",
+                "label": "Chapter 2 — द्वितीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-3",
+                "label": "Chapter 3 — तृतीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-4",
+                "label": "Chapter 4 — चतुर्थोऽध्यायः"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Vedavyāsasmṛti",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83",
+            "locator": "Four adhyāyas"
+          }
+        ],
+        "note": null
       },
       "commentaries": [],
       "existingEditions": []
@@ -26892,10 +26922,52 @@
       "sanskritTitleDeva": "दक्षस्मृति",
       "homepageHref": "https://en.wikipedia.org/w/index.php?search=Daksha%20Smriti",
       "outline": {
-        "status": "scaffold",
-        "divisions": [],
-        "sources": [],
-        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+        "status": "edition-sourced",
+        "divisions": [
+          {
+            "id": "adhyayas",
+            "label": "Adhyāyas",
+            "unitLabel": "Adhyāya",
+            "units": [
+              {
+                "id": "chapter-1",
+                "label": "Chapter 1 — प्रथमोऽध्यायः"
+              },
+              {
+                "id": "chapter-2",
+                "label": "Chapter 2 — द्वितीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-3",
+                "label": "Chapter 3 — तृतीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-4",
+                "label": "Chapter 4 — चतुर्थोऽध्यायः"
+              },
+              {
+                "id": "chapter-5",
+                "label": "Chapter 5 — पञ्चमोऽध्यायः"
+              },
+              {
+                "id": "chapter-6",
+                "label": "Chapter 6 — षष्ठोऽध्यायः"
+              },
+              {
+                "id": "chapter-7",
+                "label": "Chapter 7 — सप्तमोऽध्यायः"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Dakṣasmṛti",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%A6%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83",
+            "locator": "Seven adhyāyas"
+          }
+        ],
+        "note": null
       },
       "commentaries": [],
       "existingEditions": []
@@ -26926,10 +26998,48 @@
       "sanskritTitleDeva": "शातातपस्मृति",
       "homepageHref": "https://en.wikipedia.org/w/index.php?search=Shatatapa%20Smriti",
       "outline": {
-        "status": "scaffold",
-        "divisions": [],
-        "sources": [],
-        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+        "status": "edition-sourced",
+        "divisions": [
+          {
+            "id": "adhyayas",
+            "label": "Adhyāyas",
+            "unitLabel": "Adhyāya",
+            "units": [
+              {
+                "id": "chapter-1",
+                "label": "Chapter 1 — प्रथमोऽध्यायः"
+              },
+              {
+                "id": "chapter-2",
+                "label": "Chapter 2 — द्वितीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-3",
+                "label": "Chapter 3 — तृतीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-4",
+                "label": "Chapter 4 — चतुर्थीऽध्यायः"
+              },
+              {
+                "id": "chapter-5",
+                "label": "Chapter 5 — पञ्चमोऽध्यायः"
+              },
+              {
+                "id": "chapter-6",
+                "label": "Chapter 6 — षष्ठोऽध्यायः"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Śātātapasmṛti",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%BE%E0%A4%A4%E0%A4%BE%E0%A4%A4%E0%A4%AA%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83",
+            "locator": "Six adhyāyas"
+          }
+        ],
+        "note": "Pinned Wikisource witness omits numbered verse 1.5."
       },
       "commentaries": [],
       "existingEditions": []
@@ -27146,10 +27256,96 @@
       "sanskritTitleDeva": "शङ्खस्मृति",
       "homepageHref": "https://en.wikipedia.org/w/index.php?search=Shankha%20Smriti",
       "outline": {
-        "status": "scaffold",
-        "divisions": [],
-        "sources": [],
-        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+        "status": "edition-sourced",
+        "divisions": [
+          {
+            "id": "adhyayas",
+            "label": "Adhyāyas",
+            "unitLabel": "Adhyāya",
+            "units": [
+              {
+                "id": "chapter-1",
+                "label": "Chapter 1 — प्रथमोऽध्यायः"
+              },
+              {
+                "id": "chapter-2",
+                "label": "Chapter 2 — द्वितीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-3",
+                "label": "Chapter 3 — तृतीयोऽध्यायः"
+              },
+              {
+                "id": "chapter-4",
+                "label": "Chapter 4 — चतुर्थोऽध्यायः"
+              },
+              {
+                "id": "chapter-5",
+                "label": "Chapter 5 — पञ्चमोऽध्यायः"
+              },
+              {
+                "id": "chapter-6",
+                "label": "Chapter 6 — षष्ठोऽध्यायः"
+              },
+              {
+                "id": "chapter-7",
+                "label": "Chapter 7 — सप्तमोऽध्यायः"
+              },
+              {
+                "id": "chapter-8",
+                "label": "Chapter 8 — अष्टमोऽध्यायः"
+              },
+              {
+                "id": "chapter-9",
+                "label": "Chapter 9 — नवमोऽध्यायः"
+              },
+              {
+                "id": "chapter-10",
+                "label": "Chapter 10 — दशमोऽध्यायः"
+              },
+              {
+                "id": "chapter-11",
+                "label": "Chapter 11 — एकादशोऽध्यायः"
+              },
+              {
+                "id": "chapter-12",
+                "label": "Chapter 12 — द्वादशोऽध्यायः"
+              },
+              {
+                "id": "chapter-13",
+                "label": "Chapter 13 — त्रयोदशोऽध्यायः"
+              },
+              {
+                "id": "chapter-14",
+                "label": "Chapter 14 — चतुर्द्दशोऽध्यायः"
+              },
+              {
+                "id": "chapter-15",
+                "label": "Chapter 15 — पञ्चदशोऽध्यायः"
+              },
+              {
+                "id": "chapter-16",
+                "label": "Chapter 16 — षड़शोऽध्यायः"
+              },
+              {
+                "id": "chapter-17",
+                "label": "Chapter 17 — सप्तदशोऽध्यायः"
+              },
+              {
+                "id": "chapter-18",
+                "label": "Chapter 18 — अष्टादशोऽध्यायः"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "name": "Śaṅkhasmṛti",
+            "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%99%E0%A5%8D%E0%A4%96%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%83",
+            "locator": "Eighteen adhyāyas"
+          }
+        ],
+        "note": null
       },
       "commentaries": [],
       "existingEditions": []
@@ -27187,35 +27383,122 @@
             "id": "vyavahara-kanda",
             "label": "Vyavahāra-kāṇḍa",
             "units": [
-              {"id": "chapter-1", "label": "Chapter 1"},
-              {"id": "chapter-2", "label": "Chapter 2"},
-              {"id": "chapter-3", "label": "Chapter 3"},
-              {"id": "chapter-4", "label": "Chapter 4"},
-              {"id": "chapter-5", "label": "Chapter 5"},
-              {"id": "chapter-6", "label": "Chapter 6"},
-              {"id": "chapter-7", "label": "Chapter 7"},
-              {"id": "chapter-8", "label": "Chapter 8"},
-              {"id": "chapter-9", "label": "Chapter 9"},
-              {"id": "chapter-10", "label": "Chapter 10"},
-              {"id": "chapter-11", "label": "Chapter 11"},
-              {"id": "chapter-12", "label": "Chapter 12"},
-              {"id": "chapter-13", "label": "Chapter 13"},
-              {"id": "chapter-14", "label": "Chapter 14"},
-              {"id": "chapter-15", "label": "Chapter 15"},
-              {"id": "chapter-16", "label": "Chapter 16"},
-              {"id": "chapter-17", "label": "Chapter 17"},
-              {"id": "chapter-18", "label": "Chapter 18"},
-              {"id": "chapter-19", "label": "Chapter 19"},
-              {"id": "chapter-20", "label": "Chapter 20"},
-              {"id": "chapter-21", "label": "Chapter 21"},
-              {"id": "chapter-22", "label": "Chapter 22"},
-              {"id": "chapter-23", "label": "Chapter 23"},
-              {"id": "chapter-24", "label": "Chapter 24"},
-              {"id": "chapter-25", "label": "Chapter 25"},
-              {"id": "chapter-26", "label": "Chapter 26"},
-              {"id": "chapter-27", "label": "Chapter 27"},
-              {"id": "chapter-28", "label": "Chapter 28"},
-              {"id": "chapter-29", "label": "Chapter 29"}
+              {
+                "id": "chapter-1",
+                "label": "Chapter 1"
+              },
+              {
+                "id": "chapter-2",
+                "label": "Chapter 2"
+              },
+              {
+                "id": "chapter-3",
+                "label": "Chapter 3"
+              },
+              {
+                "id": "chapter-4",
+                "label": "Chapter 4"
+              },
+              {
+                "id": "chapter-5",
+                "label": "Chapter 5"
+              },
+              {
+                "id": "chapter-6",
+                "label": "Chapter 6"
+              },
+              {
+                "id": "chapter-7",
+                "label": "Chapter 7"
+              },
+              {
+                "id": "chapter-8",
+                "label": "Chapter 8"
+              },
+              {
+                "id": "chapter-9",
+                "label": "Chapter 9"
+              },
+              {
+                "id": "chapter-10",
+                "label": "Chapter 10"
+              },
+              {
+                "id": "chapter-11",
+                "label": "Chapter 11"
+              },
+              {
+                "id": "chapter-12",
+                "label": "Chapter 12"
+              },
+              {
+                "id": "chapter-13",
+                "label": "Chapter 13"
+              },
+              {
+                "id": "chapter-14",
+                "label": "Chapter 14"
+              },
+              {
+                "id": "chapter-15",
+                "label": "Chapter 15"
+              },
+              {
+                "id": "chapter-16",
+                "label": "Chapter 16"
+              },
+              {
+                "id": "chapter-17",
+                "label": "Chapter 17"
+              },
+              {
+                "id": "chapter-18",
+                "label": "Chapter 18"
+              },
+              {
+                "id": "chapter-19",
+                "label": "Chapter 19"
+              },
+              {
+                "id": "chapter-20",
+                "label": "Chapter 20"
+              },
+              {
+                "id": "chapter-21",
+                "label": "Chapter 21"
+              },
+              {
+                "id": "chapter-22",
+                "label": "Chapter 22"
+              },
+              {
+                "id": "chapter-23",
+                "label": "Chapter 23"
+              },
+              {
+                "id": "chapter-24",
+                "label": "Chapter 24"
+              },
+              {
+                "id": "chapter-25",
+                "label": "Chapter 25"
+              },
+              {
+                "id": "chapter-26",
+                "label": "Chapter 26"
+              },
+              {
+                "id": "chapter-27",
+                "label": "Chapter 27"
+              },
+              {
+                "id": "chapter-28",
+                "label": "Chapter 28"
+              },
+              {
+                "id": "chapter-29",
+                "label": "Chapter 29"
+              }
             ]
           }
         ],
@@ -53547,6 +53830,788 @@
           "href": "/advaita/articles/mulamadhyamakakarika-with-chandrakirti/"
         }
       ]
+    },
+    {
+      "id": "naradiya-manusmriti",
+      "group": "smritis",
+      "title": "Nāradīya Manusmṛti",
+      "homeLabel": "Nāradīya Manu",
+      "sanskritTitleIast": "Nāradīyamanusmṛti",
+      "sanskritTitleDeva": "नारदीयमनुस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 1, item 2: Naradiya Manusmriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "atri-samhita",
+      "group": "smritis",
+      "title": "Atri Saṃhitā",
+      "homeLabel": "Atri Saṃhitā",
+      "sanskritTitleIast": "Atrisaṃhitā",
+      "sanskritTitleDeva": "अत्रिसंहिता",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 1, item 4: Atri Samhita"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "prathama-visnu-smriti",
+      "group": "smritis",
+      "title": "Prathama Viṣṇu Smṛti",
+      "homeLabel": "Prathama Viṣṇu",
+      "sanskritTitleIast": "Prathamaviṣṇusmṛti",
+      "sanskritTitleDeva": "प्रथमविष्णुस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 1, item 5: Prathama Vishnu Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "brihat-parasara-smriti",
+      "group": "smritis",
+      "title": "Bṛhat Parāśara Smṛti",
+      "homeLabel": "Bṛhat Parāśara",
+      "sanskritTitleIast": "Bṛhatparāśarasmṛti",
+      "sanskritTitleDeva": "बृहत्पराशरस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 2, item 12: Brihat Parasara Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "laghu-harita-smriti",
+      "group": "smritis",
+      "title": "Laghu Hārīta Smṛti",
+      "homeLabel": "Laghu Hārīta",
+      "sanskritTitleIast": "Laghuhārītasmṛti",
+      "sanskritTitleDeva": "लघुहारीतस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 2, item 13: Laghu Harita Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "vriddha-harita-smriti",
+      "group": "smritis",
+      "title": "Vṛddha Hārīta Smṛti",
+      "homeLabel": "Vṛddha Hārīta",
+      "sanskritTitleIast": "Vṛddhahārītasmṛti",
+      "sanskritTitleDeva": "वृद्धहारीतस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 2, item 14: Vriddha Harita Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "laghu-sankha-smriti",
+      "group": "smritis",
+      "title": "Laghu Śaṅkha Smṛti",
+      "homeLabel": "Laghu Śaṅkha",
+      "sanskritTitleIast": "Laghuśaṅkhasmṛti",
+      "sanskritTitleDeva": "लघुशङ्खस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 18: Laghu Sankha Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "sanka-likhita-smriti",
+      "group": "smritis",
+      "title": "Śaṅkha-Likhita Smṛti",
+      "homeLabel": "Śaṅkha-Likhita",
+      "sanskritTitleIast": "Śaṅkhalikhitasmṛti",
+      "sanskritTitleDeva": "शङ्खलिखितस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 21: Sanka-Likhita Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "ausanasa-samhita",
+      "group": "smritis",
+      "title": "Ausanasa Saṃhitā",
+      "homeLabel": "Ausanasa Saṃhitā",
+      "sanskritTitleIast": "Ausanasasaṃhitā",
+      "sanskritTitleDeva": "औशनससंहिता",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 23: Ausanasa Samhita"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "ausanasa-smriti",
+      "group": "smritis",
+      "title": "Ausanasa Smṛti",
+      "homeLabel": "Ausanasa",
+      "sanskritTitleIast": "Ausanasasmṛti",
+      "sanskritTitleDeva": "औशनसस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 24: Ausanasa Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "laghu-vyasa-smriti",
+      "group": "smritis",
+      "title": "Laghu Vyāsa Smṛti",
+      "homeLabel": "Laghu Vyāsa",
+      "sanskritTitleIast": "Laghuavyāsasmṛti",
+      "sanskritTitleDeva": "लघुव्यासस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 26: Laghu Vyasa Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "devala-smriti",
+      "group": "smritis",
+      "title": "Devala Smṛti",
+      "homeLabel": "Devala",
+      "sanskritTitleIast": "Devalasmṛti",
+      "sanskritTitleDeva": "देवलस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 28: Devala Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "prajapati-smriti",
+      "group": "smritis",
+      "title": "Prajāpati Smṛti",
+      "homeLabel": "Prajāpati",
+      "sanskritTitleIast": "Prajāpatismṛti",
+      "sanskritTitleDeva": "प्रजापतिस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 29: Prajapati Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "laghu-asvalayana-smriti",
+      "group": "smritis",
+      "title": "Laghu Āśvalāyana Smṛti",
+      "homeLabel": "Laghu Āśvalāyana",
+      "sanskritTitleIast": "Laghuāśvalāyanasmṛti",
+      "sanskritTitleDeva": "लघ्वाश्वलायनस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 3, item 30: Laghuasvalayana Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "vriddha-gautama-smriti",
+      "group": "smritis",
+      "title": "Vṛddha Gautama Smṛti",
+      "homeLabel": "Vṛddha Gautama",
+      "sanskritTitleIast": "Vṛddhagautamasmṛti",
+      "sanskritTitleDeva": "वृद्धगौतमस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 33: Vriddha Gautama Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "laghu-yama-smriti",
+      "group": "smritis",
+      "title": "Laghu Yama Smṛti",
+      "homeLabel": "Laghu Yama",
+      "sanskritTitleIast": "Laghuyamasmṛti",
+      "sanskritTitleDeva": "लघुयमस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 35: Laghu Yama Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "brihad-yama-smriti",
+      "group": "smritis",
+      "title": "Bṛhad Yama Smṛti",
+      "homeLabel": "Bṛhad Yama",
+      "sanskritTitleIast": "Bṛhadyamasmṛti",
+      "sanskritTitleDeva": "बृहद्यमस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 36: Brihad Yama Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "aruna-smriti",
+      "group": "smritis",
+      "title": "Aruṇa Smṛti",
+      "homeLabel": "Aruṇa",
+      "sanskritTitleIast": "Aruṇasmṛti",
+      "sanskritTitleDeva": "अरुणस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 37: Aruna Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "pulasya-smriti",
+      "group": "smritis",
+      "title": "Pulasya Smṛti",
+      "homeLabel": "Pulasya",
+      "sanskritTitleIast": "Pulasyasmṛti",
+      "sanskritTitleDeva": "पुलस्यस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 38: Pulasya Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "budha-smriti",
+      "group": "smritis",
+      "title": "Budha Smṛti",
+      "homeLabel": "Budha",
+      "sanskritTitleIast": "Budhasmṛti",
+      "sanskritTitleDeva": "बुधस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 39: Budha Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "vasistha-2-smriti",
+      "group": "smritis",
+      "title": "Vasiṣṭha Smṛti (2)",
+      "homeLabel": "Vasiṣṭha (2)",
+      "sanskritTitleIast": "Vasiṣṭhadvitīyasmṛti",
+      "sanskritTitleDeva": "वसिष्ठस्मृति (२)",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 40: Vasistha Smriti (2)"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "brihad-yoga-yajnavalkya-smriti",
+      "group": "smritis",
+      "title": "Bṛhad Yoga Yājñavalkya Smṛti",
+      "homeLabel": "Bṛhad Yoga Yājñavalkya",
+      "sanskritTitleIast": "Bṛhadyogayājñavalkyasmṛti",
+      "sanskritTitleDeva": "बृहद्योगयाज्ञवल्क्यस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 41: Brihad Yoga Yajnavalkya Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "brahmokta-yajnavalkya-samhita",
+      "group": "smritis",
+      "title": "Brahmokta Yājñavalkya Saṃhitā",
+      "homeLabel": "Brahmokta Yājñavalkya",
+      "sanskritTitleIast": "Brahmoktayājñavalkyasaṃhitā",
+      "sanskritTitleDeva": "ब्रह्मोक्तयाज्ञवल्क्यसंहिता",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 42: Brahmokta Yajnavalkya Samhita"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "vyaghrapada-smriti",
+      "group": "smritis",
+      "title": "Vyāghrapāda Smṛti",
+      "homeLabel": "Vyāghrapāda",
+      "sanskritTitleIast": "Vyāghrapādasmṛti",
+      "sanskritTitleDeva": "व्याघ्रपादस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 4, item 44: Vyaghrapada Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "kapila-smriti",
+      "group": "smritis",
+      "title": "Kapila Smṛti",
+      "homeLabel": "Kapila",
+      "sanskritTitleIast": "Kapilasmṛti",
+      "sanskritTitleDeva": "कपिलस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 45: Kapila Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "vadhula-smriti",
+      "group": "smritis",
+      "title": "Vādhūla Smṛti",
+      "homeLabel": "Vādhūla",
+      "sanskritTitleIast": "Vādhūlasmṛti",
+      "sanskritTitleDeva": "वाधूलस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 46: Vadhula Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "visvamitra-smriti",
+      "group": "smritis",
+      "title": "Viśvāmitra Smṛti",
+      "homeLabel": "Viśvāmitra",
+      "sanskritTitleIast": "Viśvāmitrasmṛti",
+      "sanskritTitleDeva": "विश्वामित्रस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 47: Visvamitra Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "lohita-smriti",
+      "group": "smritis",
+      "title": "Lohita Smṛti",
+      "homeLabel": "Lohita",
+      "sanskritTitleIast": "Lohitasmṛti",
+      "sanskritTitleDeva": "लोहितस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 48: Lohita Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "narayana-smriti",
+      "group": "smritis",
+      "title": "Nārāyaṇa Smṛti",
+      "homeLabel": "Nārāyaṇa",
+      "sanskritTitleIast": "Nārāyaṇasmṛti",
+      "sanskritTitleDeva": "नारायणस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 49: Narayana Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "sandilya-smriti",
+      "group": "smritis",
+      "title": "Śāṇḍilya Smṛti",
+      "homeLabel": "Śāṇḍilya",
+      "sanskritTitleIast": "Śāṇḍilyasmṛti",
+      "sanskritTitleDeva": "शाण्डिल्यस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 50: Sandilya Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "kanva-smriti",
+      "group": "smritis",
+      "title": "Kaṇva Smṛti",
+      "homeLabel": "Kaṇva",
+      "sanskritTitleIast": "Kaṇvasmṛti",
+      "sanskritTitleDeva": "कण्वस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 51: Kanva Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "dalbhya-smriti",
+      "group": "smritis",
+      "title": "Dālbhya Smṛti",
+      "homeLabel": "Dālbhya",
+      "sanskritTitleIast": "Dālbhyasmṛti",
+      "sanskritTitleDeva": "दाल्भ्यस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 52: Dalbhya Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "aangirasa-smriti",
+      "group": "smritis",
+      "title": "Āṅgirasa Smṛti",
+      "homeLabel": "Āṅgirasa",
+      "sanskritTitleIast": "Āṅgirasasmṛti",
+      "sanskritTitleDeva": "आङ्गिरसस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 5, item 53: Aangirasa Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
+    },
+    {
+      "id": "markandeya-smriti",
+      "group": "smritis",
+      "title": "Mārkaṇḍeya Smṛti",
+      "homeLabel": "Mārkaṇḍeya",
+      "sanskritTitleIast": "Mārkaṇḍeyasmṛti",
+      "sanskritTitleDeva": "मार्कण्डेयस्मृति",
+      "homepageHref": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+      "outline": {
+        "status": "scaffold",
+        "divisions": [],
+        "sources": [
+          {
+            "name": "Smṛti Sandarbha, Gurumandal Series",
+            "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
+            "locator": "Volume 6, item 55: Markandeya Smriti"
+          }
+        ],
+        "note": "No edition-specific table of contents is verified; the template does not invent a section or chapter label."
+      },
+      "commentaries": [],
+      "existingEditions": []
     }
   ]
 }
