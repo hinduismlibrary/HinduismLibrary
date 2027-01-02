@@ -2540,6 +2540,43 @@ def main() -> None:
     if _sanskrit_outline_label({"id": "naradiya-purana"}, "Chapter 56.41 - Description of Utpāta") != "अध्यायः ५६.४१":
         errors.append("Nāradiya Sanskrit contents must preserve decimal chapter subdivisions in Devanāgarī")
     work_by_id = {work["id"]: work for work in works}
+    purana_title_work_ids = {
+        "vayu-purana", "bhavisya-purana", "brahmavaivarta-purana", "varaha-purana",
+        "vamana-purana", "kurma-purana", "matsya-purana",
+    }
+    purana_chapter_index = {
+        work["id"]: work for work in json.loads(
+            (ROOT / "Scriptures/Data/purana-chapter-index.json").read_text(encoding="utf-8")
+        ).get("works", {}).values()
+    }
+    for title_work_id in purana_title_work_ids:
+        title_work = work_by_id.get(title_work_id)
+        if title_work is None:
+            errors.append(f"{title_work_id}: missing catalog work for English chapter titles")
+            continue
+        title_units = [
+            unit
+            for division in (title_work.get("outline") or {}).get("divisions", [])
+            for unit in division.get("units", [])
+        ]
+        expected_title_count = int(
+            (purana_chapter_index.get(title_work_id) or {}).get("chapter_count", 0)
+        )
+        if len(title_units) != expected_title_count:
+            errors.append(
+                f"{title_work_id}: English outline has {len(title_units)} named chapter units; "
+                f"expected {expected_title_count}"
+            )
+        bad_title_labels = [
+            str(unit.get("label", ""))
+            for unit in title_units
+            if not re.match(r"^Chapter \d+ - \S", str(unit.get("label", "")))
+        ]
+        if bad_title_labels:
+            errors.append(
+                f"{title_work_id}: English outline contains unnamed chapter labels: "
+                f"{bad_title_labels[:3]}"
+            )
     brahma = work_by_id["brahma-sutras"]
     brahma_chapters = brahma["outline"].get("divisions", [])
     brahma_sections = [section for chapter in brahma_chapters for section in chapter.get("children", [])]

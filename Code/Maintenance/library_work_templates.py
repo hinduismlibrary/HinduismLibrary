@@ -5145,6 +5145,17 @@ def _wikisource_record(work: dict, edition: dict, label: str, unit_id: str) -> d
         if chapter is None:
             chapter_match = re.search(r"(?:brahmaparvan|pratisargaparvan)-chapter-(\d+)", unit_id)
             chapter = int(chapter_match.group(1)) if chapter_match else None
+        bhaga_match = re.search(r"madhyamaparvan-bhaga-(\d+)-chapter-(\d+)", unit_id)
+        if bhaga_match:
+            source_prefix = 1 + int(bhaga_match.group(1))
+            return pages.get(f"{source_prefix}.{int(bhaga_match.group(2))}")
+        khanda_match = re.search(r"pratisargaparvan-khanda-(\d+)-chapter-(\d+)", unit_id)
+        if khanda_match:
+            source_prefix = 4 + int(khanda_match.group(1))
+            return pages.get(f"{source_prefix}.{int(khanda_match.group(2))}")
+        uttara_match = re.search(r"uttarparvan-chapter-(\d+)", unit_id)
+        if uttara_match:
+            return pages.get(f"9.{int(uttara_match.group(1))}")
         if chapter is not None and "brahmaparvan" in unit_id:
             return pages.get(f"1.{chapter}")
         if chapter is not None and "pratisargaparvan" in unit_id:
@@ -5496,7 +5507,7 @@ def _wikisource_records_for_unit(work: dict, edition: dict, label: str, unit_id:
             "uttaraparvan": ("9.",),
         }
         parvan = next((name for name in parvan_prefixes if name in unit_id), "")
-        if parvan:
+        if parvan and unit_id.endswith(f"{parvan}-entry"):
             prefixes = parvan_prefixes[parvan]
             source_keys = sorted(
                 (str(key) for key in pages if str(key).startswith(prefixes)),

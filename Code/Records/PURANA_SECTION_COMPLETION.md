@@ -80,3 +80,11 @@ Data files are under `Scriptures/Data/PuranaCommentaries/<work>/<id>.json.gz`; s
 - `python3 Code/Checks/verify-library-work-templates.py` — passed for all work pages and edition templates after the Purāṇa additions.
 - `python3 Code/Checks/verify-purana-chapter-readers.py` — validates all 20 chapter readers and every generated chapter route.
 - `python3 Code/build_site.py` — produces the static chapter routes and commentary edition pages from the committed source data.
+
+## English chapter names for the seven titled-outline gaps (2027-01-02)
+
+- Filled the English chapter outlines for the seven Purāṇas whose catalog outlines had no Wisdomlib-style chapter names: Vāyu (111), Bhaviṣya (585), Brahmavaivarta (276), Varāha (218), Vāmana (96), Kūrma (99), and Matsya (291) — 1,676 named chapters total.
+- Titles for Vāyu, Varāha, Vāmana, Kūrma, and Matsya were checked against the published AITM/Parimal English chapter headings where available and against the Sanskrit chapter colophons; titles for Brahmavaivarta were checked against the Nagar translation headings and Sanskrit colophons. Bhaviṣya's 585 titles were derived from the Sanskrit chapter topics/colophons, with narrative chapters (especially Pratisargaparvan) titled from their Sanskrit contents.
+- Bhaviṣya's English outline now exposes all nine source divisions — Brāhmaparvan; Madhyamaparvan Bhāgas 1–3; Pratisargaparvan Khaṇḍas 1–4; and Uttaraparvan — instead of two count-only divisions and two empty placeholders.
+- The curated titles live in `Scriptures/Data/purana-english-chapter-titles.json` and are installed into the catalog by `Code/Maintenance/sync_purana_english_chapter_titles.py`. No English translation text was invented; the English edition pages remain template/contents pages alongside the source-backed Sanskrit chapter readers.
+- `Code/Checks/verify-library-work-templates.py` now checks that these seven works expose the expected number of named `Chapter N - Title` units with no generic `Chapter N` labels remaining.

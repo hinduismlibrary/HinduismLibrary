@@ -390,3 +390,9 @@ Gītā page update: the Śaṅkara Sanskrit Chapter 1 reader now displays the pi
 - Printed source locators now take precedence over positional counting. This prevents Rāmānuja's opening verse from shifting the first sūtra and preserves the source numbering in Bhāmatī and Ratnaprabhā. A missing locator is inferred only when two adjacent printed locators establish an uninterrupted sequence. Śaṅkara's explicitly paired roots keep their verified sequence fallback.
 - Root-only routes now tag every canonical root with its locator, so their section links filter the selected Pāda directly. The reader resolves the Pāda from the URL if a fragment is absent.
 - This pass changes section isolation and presentation only. Pinned Brahma Sūtra bhāṣya sources remain Śaṅkara, Rāmānuja, Bhāmatī, and Ratnaprabhā; the other listed commentary options still lack pinned commentary text and are not described as complete editions.
+
+## Purāṇa English chapter titles (2027-01-02)
+
+- All seven Purāṇa catalog outlines that lacked Wisdomlib chapter naming now carry named chapter units: Vāyu (111), Bhaviṣya (585), Brahmavaivarta (276), Varāha (218), Vāmana (96), Kūrma (99), and Matsya (291).
+- `Scriptures/Data/purana-english-chapter-titles.json` stores the curated title inventory by source division; `Code/Maintenance/sync_purana_english_chapter_titles.py` installs it into the catalog. The build treats this file as build-only source data and omits it from the public asset tree.
+- Clean build validation: 11,628 public files, 143 work pages, 450 edition templates, and 57,166 linked unit templates; site size 986 MB. `verify-library-work-templates.py` validates 143 work pages, 450 edition templates, and 49,585 unit-template instances; `verify-purana-chapter-readers.py` validates 20 Purāṇa chapter readers and 7,135 chapter routes.
