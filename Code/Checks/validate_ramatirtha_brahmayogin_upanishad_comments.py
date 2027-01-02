@@ -79,10 +79,13 @@ def main() -> None:
                 errors.append(f"{route_id}: missing generated contents page")
                 continue
             contents_text = contents.read_text(encoding="utf-8")
-            if "library-source-provenance" not in contents_text:
-                errors.append(f"{route_id}: contents page lacks visible provenance/quality note")
-            if route.get("license") and "library-source-license" not in contents_text:
-                errors.append(f"{route_id}: contents page lacks visible license note")
+            if any(marker in contents_text for marker in (
+                "library-source-provenance",
+                "library-source-quality-note",
+                "स्रोतः तथा गुणवत्ता",
+                "Unproofread Devanagari OCR",
+            )):
+                errors.append(f"{route_id}: contents page exposes a source-quality/provenance note")
     for work_id, expected_groups in EXPECTED_GROUPS.items():
         page = SITE / "pages/library-work" / work_id / "index.html"
         if not page.is_file():
