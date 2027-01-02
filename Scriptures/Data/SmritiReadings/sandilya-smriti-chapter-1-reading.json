@@ -5,9 +5,28 @@
     "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
     "localFile": "Scriptures/Data/SmritiSandarbha/shandilya-ocr.txt",
     "sha256": "8c6ef5425608b388cb240814b8ac47f65e1023571a27428148c06758e4fc76ff",
-    "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 5). Obvious running page headers, standalone page numbers, verse/chapter numerals, stray OCR artifacts, and OCR markup are omitted; all other OCR spellings and whitespace token boundaries are preserved without silent repair. English translations and per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked heavily in the glosses and uncertainties."
+    "method": "The raw OCR witness is retained unchanged in Scriptures/Data/SmritiSandarbha/shandilya-ocr.txt. The title spelling, chapter heading, and verses 1.4–1.7 are provisionally normalized to readings shared by the two accessible transcriptions listed below. The English rendering of 1.2 is clarified from those transcriptions, while its OCR Devanāgarī is retained because the final segmentation and print reading are not verified. No image of the target printed scan was visually inspected. Verse 1.1 remains unresolved because the transcriptions differ in the opening pāda; verse 1.3 remains unresolved because the print transcriptions and a manuscript catalogue report different readings. The manuscript catalogue is evidence of manuscript variation, not a substitute witness for the 1955 print. All other Devanāgarī follows the OCR excerpt; English translations and glosses remain provisional where uncertainty is recorded.\n\nAccessible transcription references:\n- Jain Quantum, Smṛti Sandarbha Part 05, printed pp. 2763–2764: https://jainqq.org/booktext/Smruti_Sandarbh_Part_05/032671\n- Vishvasa, Śāṇḍilya Smṛti (page identifies source as “TW”): https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/smRtyAdi/shANDilyaH/\n- Comparison only, not the target print edition: Government Oriental Manuscripts Library catalogue, no. 2723, vol. 5, printed pp. 1991–1993: https://www.wisdomlib.org/uploads/ocr/essays/sanskrit-manuscripts-madras/dcsmm-vol-5.pdf#page=87",
+    "collationSources": [
+      {
+        "name": "Jain Quantum, Smṛti Sandarbha Part 05",
+        "url": "https://jainqq.org/booktext/Smruti_Sandarbh_Part_05/032671",
+        "locator": "printed pp. 2763–2764",
+        "role": "accessible transcription of target print"
+      },
+      {
+        "name": "Vishvasa, Śāṇḍilya Smṛti",
+        "url": "https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/smRtyAdi/shANDilyaH/",
+        "role": "accessible transcription; page identifies source as TW"
+      },
+      {
+        "name": "Government Oriental Manuscripts Library catalogue, no. 2723",
+        "url": "https://www.wisdomlib.org/uploads/ocr/essays/sanskrit-manuscripts-madras/dcsmm-vol-5.pdf#page=87",
+        "locator": "printed pp. 1991–1993",
+        "role": "manuscript-variant comparison only; not the target print"
+      }
+    ]
   },
-  "translationMethod": "The word-for-word list keeps the OCR witness's printed token boundaries and order; no Sanskrit spelling is silently normalised or repaired. OCR-corrupt or ambiguous readings are marked in the glosses and listed in uncertainties. English translations are provisional close literal renderings based on this OCR witness and occasionally include bracketed uncertain senses. Unit labels are sequential editorial verse units assigned from the source order (printed verse numerals are often OCR-corrupt); headings, dialogue labels, prose fragment, colophon, and closing are non-numeric units.",
+  "translationMethod": "The word-for-word lists follow the Sanskrit sequence. The title spelling, chapter heading, and verses 1.4–1.7 use provisional normalized readings shared by two accessible transcriptions of the Gurumandal Smṛti Sandarbha volume 5; the target printed scan has not been visually inspected. The English rendering of 1.2 uses those transcriptions, while its OCR Devanāgarī remains unchanged. The raw OCR remains preserved in shandilya-ocr.txt. Verse 1.1 and 1.3 remain unresolved. English translations are close, readable renderings; uncertainties and variant readings are recorded in the source notes.",
   "verses": [
     {
       "number": "1.opening",
@@ -25,15 +44,15 @@
     },
     {
       "number": "1.title",
-      "translation": "Om. The Śāṇḍilya [Smṛti] [unclear].",
+      "translation": "Oṃ. Śāṇḍilya Smṛti.",
       "words": [
         {
           "deva": "ॐ",
-          "gloss": "om"
+          "gloss": "Oṃ"
         },
         {
-          "deva": "शागिडस्यस्प्रति",
-          "gloss": "unclear OCR form (uncertain)"
+          "deva": "शाण्डिल्यस्मृति",
+          "gloss": "Śāṇḍilya Smṛti"
         }
       ]
     },
@@ -46,8 +65,8 @@
           "gloss": "now"
         },
         {
-          "deva": "पथमोऽभ्यायः",
-          "gloss": "first chapter (uncertain)"
+          "deva": "प्रथमोऽध्यायः",
+          "gloss": "the first chapter"
         }
       ]
     },
@@ -87,15 +106,15 @@
     },
     {
       "number": "1.2",
-      "translation": "The blessed Ekāyana, heard from scripture [unclear], secret, eternal, and known as the inner essence of all the Vedas—this [is] thus.",
+      "translation": "We have heard of the glorious Ekāyana scripture, secret and eternal, and know it as the inner essence of all the Vedas.",
       "words": [
         {
           "deva": "श्रीमदेकायनं",
-          "gloss": "blessed Ekāyana"
+          "gloss": "the glorious Ekāyana"
         },
         {
           "deva": "शास्तर॑श्रुतं",
-          "gloss": "heard in scripture (uncertain)"
+          "gloss": "scripture heard or received in tradition (OCR-corrupt)"
         },
         {
           "deva": "गुह्य",
@@ -115,7 +134,7 @@
         },
         {
           "deva": "सव",
-          "gloss": "all (uncertain)"
+          "gloss": "all (OCR-corrupt)"
         },
         {
           "deva": "वेदानां",
@@ -123,7 +142,7 @@
         },
         {
           "deva": "अन्तस्सारमिदंत्विति",
-          "gloss": "inner essence, thus (uncertain)"
+          "gloss": "as the inner essence; the final phrase is uncertain"
         }
       ]
     },
@@ -171,129 +190,145 @@
     },
     {
       "number": "1.4",
-      "translation": "We wish to hear from your lotus mouth the conduct of those established in family life, who serve the Pañcakāla [unclear].",
+      "translation": "We wish to hear from your lotus-like mouth the conduct of those devoted to the householder āśrama and observant of Pañcakāla.",
       "words": [
         {
-          "deva": "कुटुम्बाश्रमनिष्ठानां",
-          "gloss": "those established in family life"
+          "deva": "कुटुम्बाश्रमनिष्ठानाम्",
+          "gloss": "of those established in the householder āśrama"
         },
         {
-          "deva": "पच्चकाङनिषेविणाम्‌",
-          "gloss": "serving the Pañcakāla (uncertain)"
+          "deva": "पञ्चकालनिषेविणाम्",
+          "gloss": "of those devoted to Pañcakāla"
         },
         {
-          "deva": "आचारं",
+          "deva": "आचारम्",
           "gloss": "conduct"
         },
         {
-          "deva": "त्वन्मुखाम्मोज",
-          "gloss": "from your lotus mouth (uncertain)"
+          "deva": "त्वन्मुखाम्भोजात्",
+          "gloss": "from your lotus-like mouth"
         },
         {
-          "deva": "च्छोतुमिच्छामहे",
-          "gloss": "we wish to hear (uncertain)"
+          "deva": "श्रोतुमिच्छामहे",
+          "gloss": "we wish to hear"
         },
         {
-          "deva": "वयम्‌",
+          "deva": "वयम्",
           "gloss": "we"
         }
       ]
     },
     {
       "number": "1.5",
-      "translation": "Śāṇḍilya too, having bowed to Hari, the auspicious abode [unclear], the great sage spoke to those foremost sages who had fallen from [worldly] action [unclear].",
+      "translation": "Śāṇḍilya too, the great sage of noble deeds, bowed to Hari, the abode of auspiciousness, and addressed the foremost sages.",
       "words": [
         {
           "deva": "शाण्डिल्योऽपि",
           "gloss": "Śāṇḍilya too"
         },
         {
-          "deva": "नमस्छृत्य",
-          "gloss": "having bowed (uncertain)"
+          "deva": "नमस्कृत्य",
+          "gloss": "having bowed"
         },
         {
-          "deva": "मङ्गखायतन",
-          "gloss": "auspicious abode (uncertain)"
+          "deva": "मङ्गलायतनम्",
+          "gloss": "the abode of auspiciousness"
         },
         {
-          "deva": "हरिम्‌",
+          "deva": "हरिम्",
           "gloss": "Hari"
         },
         {
-          "deva": "अन्रवीत्समुनिश्रे्ठान्‌",
-          "gloss": "spoke to the foremost sages (uncertain)"
+          "deva": "अब्रवीत्",
+          "gloss": "spoke, addressed"
         },
         {
-          "deva": "भ्रष्ठकमां",
-          "gloss": "fallen from action (uncertain)"
+          "deva": "स",
+          "gloss": "that"
+        },
+        {
+          "deva": "मुनिश्रेष्ठान्",
+          "gloss": "the foremost sages"
+        },
+        {
+          "deva": "श्रेष्ठकर्मा",
+          "gloss": "of noble deeds"
         },
         {
           "deva": "महामुनिः",
-          "gloss": "great sage"
+          "gloss": "the great sage"
         }
       ]
     },
     {
       "number": "1.6",
-      "translation": "Many times this conduct has been declared by me before, having understood the categories as established in scripture [unclear].",
+      "translation": "I have often set forth this conduct before, treating the seven topics established in the śāstra.",
       "words": [
         {
           "deva": "बहुशः",
-          "gloss": "many times"
+          "gloss": "often, many times"
         },
         {
-          "deva": "पुबमेवायं",
-          "gloss": "formerly this (uncertain)"
+          "deva": "पूर्वम् एव",
+          "gloss": "previously, already"
         },
         {
-          "deva": "समाचारो",
-          "gloss": "conduct"
+          "deva": "अयम् समाचारः",
+          "gloss": "this conduct"
         },
         {
-          "deva": "मयेरितः",
-          "gloss": "declared by me"
+          "deva": "मया ईरितः",
+          "gloss": "was set forth by me"
         },
         {
-          "deva": "पदार्थानधिङ्कत्यैव",
-          "gloss": "having understood categories (uncertain)"
+          "deva": "पदार्थान्",
+          "gloss": "topics"
         },
         {
-          "deva": "शास्रे",
-          "gloss": "in scripture"
+          "deva": "अधिकृत्य एव",
+          "gloss": "having treated"
         },
         {
-          "deva": "सप्र",
-          "gloss": "with (uncertain)"
+          "deva": "शास्त्रे",
+          "gloss": "in the śāstra"
         },
         {
-          "deva": "संस्थितान्‌",
-          "gloss": "established"
+          "deva": "सप्त संस्थितान्",
+          "gloss": "established as seven"
         }
       ]
     },
     {
       "number": "1.7",
-      "translation": "This conduct of the Pañcakālins [unclear] has a very extensive form; today I shall speak briefly [unclear], according to scripture and according to understanding.",
+      "translation": "This conduct of those who observe Pañcakāla is extensive; today I shall explain it briefly, in accordance with śāstra and as I am able.",
       "words": [
         {
-          "deva": "महाविस्तररूपोऽयमाचारः",
-          "gloss": "this conduct of very extensive form"
+          "deva": "महाविस्तररूपः",
+          "gloss": "extensive in form"
         },
         {
-          "deva": "पच्चकाटिनाम्‌",
-          "gloss": "of the Pañcakālins (uncertain)"
+          "deva": "अयम् आचारः",
+          "gloss": "this conduct"
         },
         {
-          "deva": "संक्षेपालसन्रबीम्यद्य",
-          "gloss": "briefly I shall speak today (uncertain)"
+          "deva": "पञ्चकालिनाम्",
+          "gloss": "of those who observe Pañcakāla"
         },
         {
-          "deva": "यथाशस््र॑",
-          "gloss": "according to scripture (uncertain)"
+          "deva": "संक्षेपात्",
+          "gloss": "briefly"
+        },
+        {
+          "deva": "प्रब्रवीमि अद्य",
+          "gloss": "I shall explain today"
+        },
+        {
+          "deva": "यथाशास्त्रम्",
+          "gloss": "in accordance with śāstra"
         },
         {
           "deva": "यथामति",
-          "gloss": "according to understanding"
+          "gloss": "as I am able"
         }
       ]
     },
@@ -4373,48 +4408,48 @@
   "uncertainties": [
     {
       "unit": "1.title",
-      "reading": "शागिडस्यस्प्रति",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+      "reading": "ॐ शाण्डिल्यस्मृति",
+      "note": "The title spelling is normalized from the accessible print transcriptions. The prefix ॐ is retained from the OCR witness and has not been confirmed against the scan; the print title is not diplomatically verified."
     },
     {
       "unit": "1.heading-001",
-      "reading": "पथमोऽभ्यायः",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 1 token type(s), 1 occurrence(s); the listed glosses and translation are provisional."
+      "reading": "अथ प्रथमोऽध्यायः",
+      "note": "The heading is normalized from the accessible Jain Quantum and Vishvasa transcriptions; the target print scan was not visually checked."
     },
     {
       "unit": "1.1",
       "reading": "श्रीमत्तोदगिरेमृद्धि श्रीमत्यायतने शाण्डिल्यचऋषिमासीनं मुनयोऽनर्‌ वन्‌",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+      "note": "The OCR is corrupt and accessible transcriptions differ in the opening pāda (including मुनि / मूर्ध्नि). Keep unresolved until the target printed page image is checked."
     },
     {
       "unit": "1.2",
-      "reading": "श्रीमदेकायनं शास्तर॑श्रुतं सव अन्तस्सारमिदंत्विति",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+      "reading": "शास्तर॑श्रुतं सव अन्तस्सारमिदंत्विति",
+      "note": "The accessible print transcriptions agree in broad wording but differ in OCR details (गुह्य / गुह्यं; सर्व / सवं); a manuscript catalogue gives a different version (`ज्ञात्वा ... स्थितम्`). The target print scan and final word segmentation have not been checked."
     },
     {
       "unit": "1.3",
       "reading": "यसरोक्तं भवभेषजम्‌ पश्टकारातमकं ब्रह्मंकदेवतम्‌",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+      "note": "Do not reconstruct yet: accessible print transcriptions read पक्षकालात्मकं ... ब्रह्मकदैवतम्, while a manuscript catalogue records पञ्चकालात्मकं ... ब्रह्मैकदेवतम्."
     },
     {
       "unit": "1.4",
-      "reading": "कुटुम्बाश्रमनिष्ठानां पच्चकाङनिषेविणाम्‌ त्वन्मुखाम्मोज च्छोतुमिच्छामहे",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+      "reading": "पञ्चकालनिषेविणाम्‌ त्वन्मुखाम्मोज च्छोतुमिच्छामहे",
+      "note": "Normalized from the accessible print transcriptions. The manuscript catalogue has a different version of this verse; the target printed scan has not been checked."
     },
     {
       "unit": "1.5",
-      "reading": "शाण्डिल्योऽपि नमस्छृत्य मङ्गखायतन अन्रवीत्समुनिश्रे्ठान्‌ भ्रष्ठकमां",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 5 token type(s), 5 occurrence(s); the listed glosses and translation are provisional."
+      "reading": "नमस्छृत्य मङ्गखायतन अन्रवीत्समुनिश्रे्ठान् भ्रष्ठकमां",
+      "note": "Normalized from the accessible print transcriptions; the manuscript catalogue records small variants including अत्रवीत् / अब्रवीत्. The target printed scan has not been checked."
     },
     {
       "unit": "1.6",
-      "reading": "बहुशः पुबमेवायं समाचारो मयेरितः पदार्थानधिङ्कत्यैव शास्रे सप्र",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 7 token type(s), 7 occurrence(s); the listed glosses and translation are provisional."
+      "reading": "पुबमेवायं मयेरितः पदार्थानधिङ्कत्यैव शास्रे सप्र",
+      "note": "Normalized from the accessible print transcriptions; the manuscript catalogue has a different second pāda. The target print scan has not been checked."
     },
     {
       "unit": "1.7",
-      "reading": "महाविस्तररूपोऽयमाचारः पच्चकाटिनाम्‌ संक्षेपालसन्रबीम्यद्य यथाशस््र॑",
-      "note": "OCR-corrupt, ambiguous, or unattested token form(s) retained as printed: 4 token type(s), 4 occurrence(s); the listed glosses and translation are provisional."
+      "reading": "पच्चकाटिनाम्‌ संक्षेपालसन्रबीम्यद्य यथाशस््र॑",
+      "note": "Normalized from the accessible print transcriptions; the manuscript catalogue has a different wording in the second pāda. The target print scan has not been checked."
     },
     {
       "unit": "1.8",

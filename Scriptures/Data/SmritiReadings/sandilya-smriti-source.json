@@ -7,14 +7,33 @@
   "chapters": [
     {
       "number": 1,
-      "heading_deva": "अथ पथमोऽभ्यायः",
+      "heading_deva": "अथ प्रथमोऽध्यायः",
       "subtitle": "Chapter 1",
       "source": {
         "witness": "Smṛti Sandarbha (Gurumandal Series), Volume 5 OCR excerpt; Internet Archive item smriti-sandarbha-gurumandal-series (shandilya-ocr.txt). OCR witness, not a critical edition.",
         "url": "https://archive.org/details/smriti-sandarbha-gurumandal-series",
         "localFile": "Scriptures/Data/SmritiSandarbha/shandilya-ocr.txt",
         "sha256": "8c6ef5425608b388cb240814b8ac47f65e1023571a27428148c06758e4fc76ff",
-        "method": "Devanāgarī and token order follow the downloaded OCR excerpt of the Gurumandal Smṛti Sandarbha edition (volume 5). Obvious running page headers, standalone page numbers, verse/chapter numerals, stray OCR artifacts, and OCR markup are omitted; all other OCR spellings and whitespace token boundaries are preserved without silent repair. English translations and per-token glosses are original provisional renderings of this OCR witness; corruptions and ambiguities are marked heavily in the glosses and uncertainties."
+        "method": "The raw OCR witness is retained unchanged in Scriptures/Data/SmritiSandarbha/shandilya-ocr.txt. The title spelling, chapter heading, and verses 1.4–1.7 are provisionally normalized to readings shared by the two accessible transcriptions listed below. The English rendering of 1.2 is clarified from those transcriptions, while its OCR Devanāgarī is retained because the final segmentation and print reading are not verified. No image of the target printed scan was visually inspected. Verse 1.1 remains unresolved because the transcriptions differ in the opening pāda; verse 1.3 remains unresolved because the print transcriptions and a manuscript catalogue report different readings. The manuscript catalogue is evidence of manuscript variation, not a substitute witness for the 1955 print. All other Devanāgarī follows the OCR excerpt; English translations and glosses remain provisional where uncertainty is recorded.\n\nAccessible transcription references:\n- Jain Quantum, Smṛti Sandarbha Part 05, printed pp. 2763–2764: https://jainqq.org/booktext/Smruti_Sandarbh_Part_05/032671\n- Vishvasa, Śāṇḍilya Smṛti (page identifies source as “TW”): https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/smRtyAdi/shANDilyaH/\n- Comparison only, not the target print edition: Government Oriental Manuscripts Library catalogue, no. 2723, vol. 5, printed pp. 1991–1993: https://www.wisdomlib.org/uploads/ocr/essays/sanskrit-manuscripts-madras/dcsmm-vol-5.pdf#page=87",
+        "collationSources": [
+          {
+            "name": "Jain Quantum, Smṛti Sandarbha Part 05",
+            "url": "https://jainqq.org/booktext/Smruti_Sandarbh_Part_05/032671",
+            "locator": "printed pp. 2763–2764",
+            "role": "accessible transcription of target print"
+          },
+          {
+            "name": "Vishvasa, Śāṇḍilya Smṛti",
+            "url": "https://vishvasa.github.io/AgamaH_vaiShNavaH/pAncharAtrAgamaH/smRtyAdi/shANDilyaH/",
+            "role": "accessible transcription; page identifies source as TW"
+          },
+          {
+            "name": "Government Oriental Manuscripts Library catalogue, no. 2723",
+            "url": "https://www.wisdomlib.org/uploads/ocr/essays/sanskrit-manuscripts-madras/dcsmm-vol-5.pdf#page=87",
+            "locator": "printed pp. 1991–1993",
+            "role": "manuscript-variant comparison only; not the target print"
+          }
+        ]
       },
       "verses": [
         {
@@ -23,11 +42,11 @@
         },
         {
           "number": "1.title",
-          "deva": "ॐ शागिडस्यस्प्रति"
+          "deva": "ॐ शाण्डिल्यस्मृति"
         },
         {
           "number": "1.heading-001",
-          "deva": "अथ पथमोऽभ्यायः"
+          "deva": "अथ प्रथमोऽध्यायः"
         },
         {
           "number": "1.1",
@@ -43,19 +62,19 @@
         },
         {
           "number": "1.4",
-          "deva": "कुटुम्बाश्रमनिष्ठानां पच्चकाङनिषेविणाम्‌ आचारं त्वन्मुखाम्मोज च्छोतुमिच्छामहे वयम्‌"
+          "deva": "कुटुम्बाश्रमनिष्ठानां पञ्चकालनिषेविणाम् । आचारं त्वन्मुखाम्भोजाच्छ्रोतुमिच्छामहे वयम् ॥"
         },
         {
           "number": "1.5",
-          "deva": "शाण्डिल्योऽपि नमस्छृत्य मङ्गखायतन हरिम्‌ अन्रवीत्समुनिश्रे्ठान्‌ भ्रष्ठकमां महामुनिः"
+          "deva": "शाण्डिल्योऽपि नमस्कृत्य मङ्गलायतनं हरिम् । अब्रवीत्समुनिश्रेष्ठान् श्रेष्ठकर्मा महामुनिः ॥"
         },
         {
           "number": "1.6",
-          "deva": "बहुशः पुबमेवायं समाचारो मयेरितः पदार्थानधिङ्कत्यैव शास्रे सप्र संस्थितान्‌"
+          "deva": "बहुशः पूर्वमेवायं समाचारो मयेरितः । पदार्थानधिकृत्यैव शास्त्रे सप्त संस्थितान् ॥"
         },
         {
           "number": "1.7",
-          "deva": "महाविस्तररूपोऽयमाचारः पच्चकाटिनाम्‌ संक्षेपालसन्रबीम्यद्य यथाशस््र॑ यथामति"
+          "deva": "महाविस्तररूपोऽयमाचारः पञ्चकालिनाम् । संक्षेपात्प्रब्रवीम्यद्य यथाशास्त्रं यथामति ॥"
         },
         {
           "number": "1.8",
