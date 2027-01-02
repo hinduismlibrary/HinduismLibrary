@@ -2917,7 +2917,7 @@ def main() -> None:
             if paired_group == "upanishads":
                 upanishad_groups = (
                     ("Advaita", ("shankara", "ramatirtha", "brahmayogin")),
-                    ("Viśiṣṭādvaita", ("rangaramanuja",)),
+                    ("Viśiṣṭādvaita", ("rangaramanuja", "kuranarayana", "gopalananda")),
                     ("Dvaita", ("madhva",)),
                 )
                 commentary_ids = {

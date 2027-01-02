@@ -1,21 +1,26 @@
 # Madhva Upaniṣad Bhāṣya source audit
 
-Audit date: 2026-12-31
+Audit date: 2026-12-31; catalog/index update: 2027-01-02
 
 ## Result
 
-No fully verified Sanskrit transcription with a compatible reuse basis was found for the five unresolved Madhva-bhāṣya routes. No Sanskrit commentary files or route additions were created. The pinned Sanskrit text pages for the base Upaniṣads remain separate from the commentary routes.
+No fully verified Sanskrit transcription with a compatible reuse basis was found for any of Madhva's principal-Upaniṣad commentaries. No Sanskrit commentary files or local Sanskrit route additions were created. The pinned Sanskrit text pages for the base Upaniṣads remain separate from the commentary routes.
 
-The current progress ledger counts 220 unresolved edition units:
+The catalog now indexes Madhva's commentary on all ten principal Upaniṣads, adding index-listed (search-only) entries for Īśa, Kaṭha, Taittirīya, Aitareya, and Bṛhadāraṇyaka alongside the earlier five entries for Kena, Praśna, Muṇḍaka, Māṇḍūkya, and Chāndogya. None of the ten entries claims local text; the current generated shared-outline units are counted below (the earlier ledger's finer-grained 220-unit count described a previous outline; all ten routes remain search-only):
 
 | Route | Units | Finding |
 | --- | ---: | --- |
-| Kena Upaniṣad, Madhva bhāṣya | 34 | Modern Sanskrit editions found; no compatible license. |
-| Praśna Upaniṣad, Madhva bhāṣya | 6 | Modern Sanskrit editions found; no compatible license. |
-| Muṇḍaka Upaniṣad, Madhva bhāṣya | 6 | Included in the 1969 collected edition; no compatible license. No standalone older Sanskrit transcript located. |
-| Māṇḍūkya Upaniṣad, Madhva bhāṣya | 12 | Modern Sanskrit editions found; no compatible license. |
-| Chāndogya Upaniṣad, Madhva bhāṣya | 162 | Modern Sanskrit editions found; no compatible license. |
-| **Total** | **220** | No source text imported. |
+| Īśa Upaniṣad, Madhva bhāṣya | 18 | Index-listed only; no compatible complete Sanskrit transcription. |
+| Kena Upaniṣad, Madhva bhāṣya | 4 | Index-listed only; modern Sanskrit editions found, no compatible license. |
+| Kaṭha Upaniṣad, Madhva bhāṣya | 6 | Index-listed only; no compatible complete Sanskrit transcription. |
+| Praśna Upaniṣad, Madhva bhāṣya | 6 | Index-listed only; modern Sanskrit editions found, no compatible license. |
+| Muṇḍaka Upaniṣad, Madhva bhāṣya | 6 | Index-listed only; included in the 1969 collected edition, no compatible license; no standalone older Sanskrit transcript located. |
+| Māṇḍūkya Upaniṣad, Madhva bhāṣya | 12 | Index-listed only; modern Sanskrit editions found, no compatible license. |
+| Taittirīya Upaniṣad, Madhva bhāṣya | 3 | Index-listed only; no compatible complete Sanskrit transcription. |
+| Aitareya Upaniṣad, Madhva bhāṣya | 3 | Index-listed only; no compatible complete Sanskrit transcription. |
+| Chāndogya Upaniṣad, Madhva bhāṣya | 8 | Index-listed only; modern Sanskrit editions found, no compatible license. |
+| Bṛhadāraṇyaka Upaniṣad, Madhva bhāṣya | 6 | Index-listed only; no compatible complete Sanskrit transcription. |
+| **Total** | **72** | No source text imported. |
 
 The counts are the figures in `LIBRARY_EDITION_TEMPLATE_PROGRESS.md`; they describe the existing loader units, not a claim that each route has been transcribed.
 

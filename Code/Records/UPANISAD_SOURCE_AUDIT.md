@@ -42,3 +42,20 @@ The following additional complete commentary witnesses are now pinned in dedicat
 Chapter files are split only at printed chapter openings/colophons; OCR readings are retained without correction. Source-quality and license metadata are retained in the route manifests and are not displayed on the generated commentary contents pages. `python3 Code/Checks/validate_ramatirtha_brahmayogin_upanishad_comments.py` checks the route keys, hashes, reader file routing, school groups, and cross-work contamination.
 
 The five Madhva commentary routes remain unresolved for the reasons documented in `MADHVA_UPANISAD_SOURCE_AUDIT.md`; no new source was found that resolves them.
+
+
+## OCR commentary expansion (2027-01-02)
+
+A further 25 complete or scope-bounded commentary routes were imported from six pinned CC0 Internet Archive OCR witnesses (194 new chapter files):
+
+- **Upanishad Brahmayogin, Vivaraṇa** — 10 routes from *Upanishatsamgrahaḥ Part 1* (Ratna Publications, 2003 reprint; CC0 metadata): Īśa (18 mantras), Kena (4 Khaṇḍas), Kaṭha (6 Vallīs), Praśna (6 Praśnas), Muṇḍaka (6 Khaṇḍas), Māṇḍūkya (12 mantras), Taittirīya (3 Vallīs), Aitareya (3 adhyāyas), Chāndogya (8 adhyāyas), Bṛhadāraṇyaka (6 adhyāyas). Aitareya imports only the Aitareya Upaniṣad portion corresponding to source adhyāyas 4–6 (source adhyāyas 1–3 and 7 excluded and documented in the manifest); Māṇḍūkya includes the source's Gauḍapāda Kārikās and remaining Kārikā commentary, with all material after Mantra 12 kept on the Mantra 12 page.
+- **Upanishad Brahmayogin, Vivaraṇa on Śvetāśvatara** — 6 adhyāyas from *The Śaiva Upaniṣads* (Adyar Library, 1925; CC0 metadata).
+- **Raṅgarāmānuja, Prakāśikā** — Muṇḍaka (6 Khaṇḍas, Anandāśrama 62), Chāndogya (8 adhyāyas, Anandāśrama Press 1910), Bṛhadāraṇyaka (6 adhyāyas, Anandāśrama 64). The Bṛhadāraṇyaka OCR witness has a source gap at the start of adhyāya 6: Bṛhadāraṇyaka 6.1.1–6.1.2 are absent and OCR begins at 6.1.3; the gap is explicitly recorded in the manifest and page coverage. No text was supplied for the missing opening.
+- **Kūranārāyaṇa, Prakāśikā** — Īśa (18 mantras) and Māṇḍūkya (12 mantras) from Anandāśrama 62; all post-Mantra-12 material is kept on the Mantra 12 page.
+- **Gopālānanda Svāmin, Bhāṣya** — 9 routes from the Iśādi-daśopaniṣad OCR witness: Īśa (18), Kena (4), Kaṭha (6), Praśna (6), Muṇḍaka (6), Māṇḍūkya (12), Taittirīya (3), Aitareya (3), Chāndogya (8). The source scan's Bṛhadāraṇyaka is truncated mid-6.4 and is not imported.
+
+The importer `Code/Maintenance/import_upanishad_commentaries_ia.py` pins source SHA-256 values, splits contiguous line ranges, and removes only running headers, watermarks, bare page numbers and blank lines; OCR readings and source footnotes are preserved without silent correction. The six new manifest families are `brahmayogin-principal-upanishads-source-additions.json`, `brahmayogin-svetasvatara-source-additions.json`, `anandashram62-upanishad-commentaries-source-additions.json`, `rangaramanuja-chandogya-ocr-source-additions.json`, `rangaramanuja-brhadaranyaka-ocr-source-additions.json`, and `gopalananda-upanishads-source-additions.json`.
+
+Other partial witnesses remain unpublished: Raṅgarāmānuja's Taittirīya OCR lacks the Śikṣāvallī; Gopālānanda's Bṛhadāraṇyaka scan is truncated; Brahmayogin's Maitrāyaṇīya commentary in the 1921 Adyar volume covers only four of seven Prapāṭhakas. The Madhva Sanskrit-source blocker is unchanged; all ten principal Upaniṣads now carry index-listed Madhva catalog entries, but none has a local Sanskrit route (see `MADHVA_UPANISAD_SOURCE_AUDIT.md`).
+
+The shared school grouping is now Advaita (`shankara`, `ramatirtha`, `brahmayogin`), Viśiṣṭādvaita (`rangaramanuja`, `kuranarayana`, `gopalananda`), and Dvaita (`madhva`). `python3 Code/Checks/validate_ramatirtha_brahmayogin_upanishad_comments.py` validates all 32 imported commentary routes, 231 chapter files, hashes, generated reader targets, 13 work-page group sets, the recorded scope/gap notes, and the absence of visible provenance/quality blocks.

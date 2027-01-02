@@ -7893,7 +7893,7 @@ def _purana_sect_groups(options: list[dict], kind: str, work_id: str) -> list[tu
 
 _UPANISHAD_SECT_GROUPS = (
     ("Advaita", ("shankara", "ramatirtha", "brahmayogin")),
-    ("Viśiṣṭādvaita", ("rangaramanuja",)),
+    ("Viśiṣṭādvaita", ("rangaramanuja", "kuranarayana", "gopalananda")),
     ("Dvaita", ("madhva",)),
 )
 
