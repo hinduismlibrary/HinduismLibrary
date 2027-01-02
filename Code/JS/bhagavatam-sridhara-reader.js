@@ -550,7 +550,7 @@
     });
   }
 
-  function appendSynonyms(target, text) {
+  function appendSynonyms(target, text, preserveSanskrit) {
     const items = String(text || '')
       .split(/\s*;\s*/)
       .map((item) => item.trim())
@@ -563,6 +563,7 @@
         return;
       }
       const key = document.createElement('strong');
+      if (preserveSanskrit) key.lang = 'sa-Deva';
       key.textContent = item.slice(0, separator).trim();
       const gloss = item.slice(separator).trim();
       target.append(key, document.createTextNode(' ' + gloss));
@@ -750,7 +751,7 @@
     if (entry.synonyms) {
       const synonyms = document.createElement('p');
       synonyms.className = 'fh-wfw-list';
-      appendSynonyms(synonyms, entry.synonyms);
+      appendSynonyms(synonyms, entry.synonyms, chapterOneVerse);
       wordSections.push(makeDualSection('Bhāgavatam', 'gita-dual-gita', synonyms));
     } else {
       wordSections.push(makeDualSection('Bhāgavatam', 'gita-dual-gita', makeEmptyParagraph('No source text')));

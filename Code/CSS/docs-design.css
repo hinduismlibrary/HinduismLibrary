@@ -1025,3 +1025,38 @@ html body.vd-docs-reader.library-edition-page.library-sanskrit-edition:is(#vd-do
     font-size:1.12rem!important;
   }
 }
+
+/* Keep Bhāgavatam Canto 1 root verses muted after the documentation reset. */
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).fh-bhagavatam-firehymn-demo .fh-chapter-one-verse .fh-scripture-pair :is(.q-original,.q-translit),
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).fh-bhagavatam-firehymn-demo .fh-chapter-one-verse .fh-scripture-pair :is(.q-original,.q-translit) * {
+  color:var(--fh-muted)!important;
+  -webkit-text-fill-color:var(--fh-muted)!important;
+}
+
+
+/* Root-text Sanskrit keys are visible inside the Chapter 1 word-for-word disclosure. */
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).fh-bhagavatam-firehymn-demo .fh-chapter-one-verse .fh-controls .fh-wfw-list strong[lang$="-Deva"] {
+  display:inline!important;
+  color:var(--vd-reader-fg)!important;
+  -webkit-text-fill-color:var(--vd-reader-fg)!important;
+  font-family:"Kohinoor Devanagari","Noto Sans Devanagari","Nirmala UI","Mangal",var(--vd-docs-ui)!important;
+}
+
+/* Match the requested muted root-verse treatment in the library Chapter 1 reader. */
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-bhagavata-canto-one-reader .library-brahma-deva,
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-bhagavata-canto-one-reader .library-brahma-deva * {
+  color:var(--hl-muted)!important;
+  -webkit-text-fill-color:var(--hl-muted)!important;
+}
+
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-bhagavata-canto-one-reader .library-template-fields {
+  display:block!important;
+  width:100%!important;
+  max-width:64rem!important;
+}
+
+html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body).library-bhagavata-canto-one-reader .library-template-field {
+  width:100%!important;
+  border-top:0!important;
+  padding-top:0!important;
+}

@@ -202,7 +202,7 @@ def ensure_varna_theme(content: str, relative: str) -> str:
 
 
 
-DOCS_DESIGN_VERSION = "20261231-brahma-parity-2"
+DOCS_DESIGN_VERSION = "20270102-bhagavatam-library-c1-1"
 def ensure_docs_design(content: str, relative: str) -> str:
     """Apply the shared reading skin and mark each page for its matching rules."""
     if not BODY_TAG.search(content) or not HEAD_CLOSE.search(content):
