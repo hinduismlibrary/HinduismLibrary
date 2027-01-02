@@ -1060,3 +1060,9 @@ html body.vd-docs-reader:is(#vd-docs,body):is(#vd-docs,body):is(#vd-docs,body):i
   border-top:0!important;
   padding-top:0!important;
 }
+
+/* The Chapter 1 anchor opens a focused, one-chapter view. */
+html body.library-catalog-home.library-edition-page.library-bhagavata-canto-one-reader:has(#bhagavata-purana-doc1113137-doc1113138:target) .hp-directory.library-catalog-grid,
+html body.library-catalog-home.library-edition-page.library-bhagavata-canto-one-reader:has(#bhagavata-purana-doc1113137-doc1113138:target) .hp-home-header {
+  display:none!important;
+}
