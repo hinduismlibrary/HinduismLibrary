@@ -870,22 +870,35 @@ def _brahma_word_gloss(words: list[dict], *, source_text: str, label: str) -> st
     return '<ol class="library-brahma-gloss-list">' + "".join(rows) + "</ol>"
 
 
-def _brahma_script_block(deva: str) -> tuple[str, str]:
+def _brahma_script_block(deva: str, iast_text: str = "") -> tuple[str, str]:
     deva_lines = [line.strip() for line in deva.splitlines() if line.strip()]
+    iast_lines = [line.strip() for line in iast_text.splitlines() if line.strip()]
+    if iast_lines and len(iast_lines) != len(deva_lines):
+        raise RuntimeError("A paired Sanskrit reading must have matching Devanāgarī and IAST line counts.")
     deva_html = "".join(
         f'<span class="library-brahma-deva-line">{escape(line)}</span>' for line in deva_lines
     )
     iast_html = "".join(
+        f'<span class="library-brahma-iast-line">{escape(line)}</span>'
+        for line in iast_lines
+    ) if iast_lines else "".join(
         f'<span class="library-brahma-iast-line">{escape(_devanagari_to_iast(line))}</span>'
         for line in deva_lines
     )
     return deva_html, iast_html
 
 
-def _brahma_reading_unit(label: str, deva: str, translation: str, words: list[dict]) -> str:
-    deva_html, iast_html = _brahma_script_block(deva)
+def _brahma_reading_unit(
+    label: str,
+    deva: str,
+    translation: str,
+    words: list[dict],
+    *,
+    iast_text: str = "",
+) -> str:
+    deva_html, iast_html = _brahma_script_block(deva, iast_text)
     gloss_html = _brahma_word_gloss(words, source_text=deva, label=label)
-    heading = f'<h2 class="library-brahma-verse-number">{escape(label)}</h2>' if re.fullmatch(r"\d+\.\d+", label) else ""
+    heading = f'<h2 class="library-brahma-verse-number">{escape(label)}</h2>' if re.fullmatch(r"\d+(?:\.\d+){1,2}", label) else ""
     return f'''<article class="library-brahma-verse" data-verse-number="{escape(label, quote=True)}">
       {heading}
       <div class="library-brahma-script-pair" role="group" aria-label="Sanskrit and transliteration">
@@ -895,6 +908,71 @@ def _brahma_reading_unit(label: str, deva: str, translation: str, words: list[di
       <p class="library-brahma-translation" lang="en" aria-label="English translation">{escape(translation)}</p>
       <details class="library-brahma-word-for-word"><summary>Word for word</summary>{gloss_html}</details>
     </article>'''
+
+
+@lru_cache(maxsize=1)
+def _bhagavata_purana_chapter_one_reading() -> tuple[dict, ...]:
+    """Read the Firehymn-aligned Chapter 1 text and its independently written glosses."""
+    path = ROOT / "Scriptures/Data/bhagavatam-canto1-ch01-firehymn.md"
+    if not path.is_file():
+        raise RuntimeError("Bhāgavata Purāṇa Chapter 1 has no local Firehymn-aligned reading source.")
+    source = path.read_text(encoding="utf-8")
+    chunks = re.split(r"(?m)^## Text\s+(\d+)\s*$", source)
+    records: list[dict] = []
+    for index in range(1, len(chunks), 2):
+        number = int(chunks[index])
+        block = chunks[index + 1]
+        headings = list(re.finditer(r"(?m)^### ([^\n]+)\s*$", block))
+        fields: dict[str, str] = {}
+        for position, heading in enumerate(headings):
+            end = headings[position + 1].start() if position + 1 < len(headings) else len(block)
+            fields[heading.group(1).strip()] = block[heading.end():end].strip()
+        required = ("Devanagari", "Verse text", "Synonyms", "Translation")
+        if any(not fields.get(name) for name in required):
+            raise RuntimeError(f"Bhāgavata Purāṇa 1.1.{number} is missing a required reading field.")
+        words = []
+        for item in fields["Synonyms"].split(";"):
+            item = item.strip()
+            if not item:
+                continue
+            if " — " not in item:
+                raise RuntimeError(f"Bhāgavata Purāṇa 1.1.{number} has a malformed word-for-word entry: {item}")
+            deva, gloss = item.split(" — ", 1)
+            words.append({"deva": deva.strip(), "gloss": gloss.strip()})
+        records.append({
+            "number": number,
+            "deva": fields["Devanagari"],
+            "iast": fields["Verse text"],
+            "translation": fields["Translation"],
+            "words": words,
+        })
+    if [record["number"] for record in records] != list(range(1, 24)):
+        raise RuntimeError("Bhāgavata Purāṇa Chapter 1 must contain verses 1–23 in order.")
+    return tuple(records)
+
+
+def _bhagavata_purana_chapter_one_html() -> str:
+    verses = "".join(
+        _brahma_reading_unit(
+            f"1.1.{record['number']}",
+            record["deva"],
+            record["translation"],
+            record["words"],
+            iast_text=record["iast"],
+        )
+        for record in _bhagavata_purana_chapter_one_reading()
+    )
+    source_note = (
+        '<details class="library-source-credit-details"><summary>Text and translation source</summary>'
+        '<p class="library-source-attribution library-source-license" lang="en">'
+        'The displayed Devanāgarī, IAST, and English translation follow '
+        '<a href="https://firehymn.github.io/posts/srimad-bhagavatam-01/" '
+        'target="_blank" rel="noopener noreferrer">Firehymn’s Śrīmad Bhāgavatam, Canto 1</a>. '
+        'That page attributes its Sanskrit to Sanskrit Wikisource, says it was checked against '
+        'the Nirṇaya Sāgara (Bombay, 1916) edition, and follows Gītā Press verse numbering.'
+        '</p></details>'
+    )
+    return verses + source_note
 
 
 def _brahma_speaker_unit(deva: str, translation: str, words: list[dict]) -> str:
@@ -6949,6 +7027,8 @@ def _text_page(
     body_classes = "home-page library-catalog-home vd-chrome-page library-edition-page"
     if work["id"] == "bhagavad-gita":
         body_classes += " library-gita-edition"
+    if work["id"] == "bhagavata-purana" and edition["id"] == "english-translation":
+        body_classes += " library-brahma-chapter-page library-bhagavata-canto-one-reader"
     if is_sanskrit:
         body_classes += " library-sanskrit-edition"
     if edition["kind"] == "sanskrit-bhashya":
@@ -7351,6 +7431,20 @@ def _text_page(
                     '<p lang="sa-Deva">संस्कृतपाठः अन्विष्यते…</p>'
                     '</div>'
                 )
+        elif (
+            work["id"] == "bhagavata-purana"
+            and edition["id"] == "english-translation"
+            and unit_id == "bhagavata-purana-doc1113137-doc1113138"
+        ):
+            content_html = (
+                '<div class="library-template-fields"><section class="library-template-field" '
+                'data-template-slot="translation"><h3 lang="en">English translation</h3>'
+                '<div class="library-template-slot library-bhagavata-c1-slot">'
+                '<section class="library-brahma-content library-bhagavata-c1-reader" '
+                'aria-label="Śrīmad Bhāgavatam 1.1">'
+                + _bhagavata_purana_chapter_one_html()
+                + "</section></div></section></div>"
+            )
         else:
             content_html = fields()
         return_link = (
@@ -8129,7 +8223,7 @@ def _purana_chapter_page(work: dict, purana: dict, chapter: dict) -> str:
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
-  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-library-c1-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -8329,7 +8423,7 @@ def _purana_sanskrit_root_chapter_page(
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
-  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-library-c1-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page library-purana-sanskrit-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -8390,7 +8484,7 @@ def _purana_commentary_chapter_page(
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
-  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20261231-brahma-parity-2">
+  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-library-c1-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page library-sanskrit-bhashya-edition">
   <main class="site-main"><article class="hp-home library-brahma-reader">
