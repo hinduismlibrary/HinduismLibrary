@@ -8223,7 +8223,7 @@ def _purana_chapter_page(work: dict, purana: dict, chapter: dict) -> str:
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
-  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-library-c1-1">
+  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-c1-focused-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -8423,7 +8423,7 @@ def _purana_sanskrit_root_chapter_page(
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
-  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-library-c1-1">
+  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-c1-focused-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page library-purana-sanskrit-chapter-page">
   <main class="site-main"><article class="hp-home library-brahma-reader">
@@ -8484,7 +8484,7 @@ def _purana_commentary_chapter_page(
   <link rel="canonical" href="{escape(canonical, quote=True)}">
   <link rel="icon" type="image/svg+xml" href="/advaita/favicon.svg">
   <link rel="stylesheet" href="/advaita/assets/css/home-library.css?v=20270101-purana-verse-readers-2">
-  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-library-c1-1">
+  <link rel="stylesheet" href="/advaita/assets/css/docs-design.css?v=20270102-bhagavatam-c1-focused-1">
 </head>
 <body id="home-directory" class="home-page library-catalog-home vd-chrome-page library-edition-page library-brahma-chapter-page library-purana-chapter-page library-sanskrit-bhashya-edition">
   <main class="site-main"><article class="hp-home library-brahma-reader">
