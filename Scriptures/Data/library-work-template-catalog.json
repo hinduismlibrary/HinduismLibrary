@@ -2779,6 +2779,14 @@
           "sanskritTitleDeva": "शाङ्करभाष्यम्"
         },
         {
+          "id": "rangaramanuja",
+          "author": "Raṅgarāmānuja",
+          "work": "Bhāṣya",
+          "source": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29",
+          "status": "full Wikisource transcription (unproofread)",
+          "sanskritTitleDeva": "केनोपनिषद्भाष्यम्"
+        },
+        {
           "id": "madhva",
           "author": "Madhva",
           "work": "Bhāṣya",
@@ -2859,6 +2867,14 @@
           "source": "https://www.wisdomlib.org/hinduism/book",
           "status": "index-listed-edition",
           "sanskritTitleDeva": "शाङ्करभाष्यम्"
+        },
+        {
+          "id": "rangaramanuja",
+          "author": "Raṅgarāmānuja",
+          "work": "Bhāṣya",
+          "source": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "status": "full Wikisource transcription (unproofread)",
+          "sanskritTitleDeva": "कठोपनिषद्भाष्यम्"
         }
       ],
       "existingEditions": []
@@ -2922,6 +2938,14 @@
           "source": "https://www.wisdomlib.org/hinduism/book",
           "status": "index-listed-edition",
           "sanskritTitleDeva": "शाङ्करभाष्यम्"
+        },
+        {
+          "id": "rangaramanuja",
+          "author": "Raṅgarāmānuja",
+          "work": "Prakāśikā",
+          "source": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29",
+          "status": "full Wikisource transcription (unproofread)",
+          "sanskritTitleDeva": "प्रश्नोपनिषत्प्रकाशिका"
         },
         {
           "id": "madhva",
@@ -4232,7 +4256,16 @@
           }
         ]
       },
-      "commentaries": [],
+      "commentaries": [
+        {
+          "id": "rangaramanuja",
+          "author": "Raṅgarāmānuja",
+          "work": "Prakāśikā",
+          "source": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "status": "full Wikisource transcription (unproofread)",
+          "sanskritTitleDeva": "श्वेताश्वतरोपनिषत्प्रकाशिका"
+        }
+      ],
       "existingEditions": []
     },
     {
@@ -4278,7 +4311,24 @@
           }
         ]
       },
-      "commentaries": [],
+      "commentaries": [
+        {
+          "id": "brahmayogin",
+          "author": "Upanishad Brahmayogin",
+          "work": "Vivaraṇa",
+          "source": "https://archive.org/details/qDRG_the-samanya-vedanta-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogi",
+          "status": "full OCR transcription (unproofread)",
+          "sanskritTitleDeva": "कौषीतक्युपनिषद्विवरणम्"
+        },
+        {
+          "id": "rangaramanuja",
+          "author": "Raṅgarāmānuja",
+          "work": "Prakāśikā",
+          "source": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "status": "full Wikisource transcription (unproofread)",
+          "sanskritTitleDeva": "कौषीतक्युपनिषत्प्रकाशिका"
+        }
+      ],
       "existingEditions": []
     },
     {
@@ -4336,7 +4386,16 @@
           }
         ]
       },
-      "commentaries": [],
+      "commentaries": [
+        {
+          "id": "ramatirtha",
+          "author": "Rāmatīrtha",
+          "work": "Dīpikā",
+          "source": "https://archive.org/details/maitryupaniatmai00cowe",
+          "status": "full OCR transcription (unproofread)",
+          "sanskritTitleDeva": "मैत्रायण्युपनिषद्दीपिका"
+        }
+      ],
       "existingEditions": []
     },
     {

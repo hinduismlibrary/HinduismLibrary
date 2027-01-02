@@ -1,5 +1,20 @@
 # Library edition-template progress
 
+## Upaniṣad commentary update (2027-01-02)
+
+Seven complete source-bounded Sanskrit commentary routes were added across six Upaniṣads:
+
+- **Kena:** Raṅgarāmānuja's Bhāṣya (4 Khaṇḍas), Sanskrit Wikisource unproofread OCR.
+- **Kaṭha:** Raṅgarāmānuja's Bhāṣya (6 Vallīs), Sanskrit Wikisource unproofread OCR.
+- **Praśna:** Raṅgarāmānuja's Prakāśikā (6 Praśnas), Sanskrit Wikisource plus the missing printed page 1 transcribed from a CC0 Internet Archive scan of the same 1951 edition; the edition's Tippani is retained and noted.
+- **Śvetāśvatara:** Raṅgarāmānuja's Prakāśikā with Vīrarāghava's Pariṣkāra (6 Adhyāyas), Sanskrit Wikisource pp. 96–170; the combined layers are identified in the source note.
+- **Kauṣītaki:** Raṅgarāmānuja's Prakāśikā with Vīrarāghava's Pariṣkāra (4 Adhyāyas), Sanskrit Wikisource pp. 194–270, and Upanishad Brahmayogin's Vivaraṇa (4 Adhyāyas), 1921 Adyar OCR.
+- **Maitrāyaṇīya:** Rāmatīrtha's Dīpikā (7 Prapāṭhakas), OCR of Cowell's printed edition; the appended Anubhūtiprakāśa is excluded.
+
+The Upaniṣad work pages now group commentaries by **Advaita**, **Viśiṣṭādvaita**, and **Dvaita** where present; Kena, Kaṭha, Praśna, Śvetāśvatara, Kauṣītaki, and Maitrāyaṇīya all have paired commentary rows. Commentary contents pages display a visible source-quality/license note. Source files, revision IDs, per-chapter SHA-256 values, chapter mappings, and generated reader targets are checked by `python3 Code/Checks/validate_ramatirtha_brahmayogin_upanishad_comments.py`, and the shared template check passes with 143 work pages, 464 edition templates, and 49,108 unit-template instances.
+
+All seven new witnesses are explicitly marked unproofread OCR/transcriptions; source readings are not silently corrected. The five Madhva Upaniṣad commentary routes (Kena, Praśna, Muṇḍaka, Māṇḍūkya, Chāndogya) remain source gaps under `MADHVA_UPANISAD_SOURCE_AUDIT.md` because no compatible complete Sanskrit transcription was found; no text was invented from translations.
+
 ## Purāṇa section update (2027-01-01)
 
 All twenty Purāṇas now have source-backed full chapter indexes and static chapter readers. The index preserves divisions, native chapter labels, and explicit source gaps; Skanda's Ambikā range pages are split into chapter routes, and Bhaviṣya/Garuḍa retain all four/two-plus-one Parvan/Khaṇḍa recensions. Twenty-six substantial Sanskrit commentary witnesses are published: twenty-three for Bhāgavata, two for Viṣṇu, and one for Liṅga; highly partial fragments and commentary-inventory leads are omitted, and other Purāṇas show no Bhāṣyas section. See `PURANA_SECTION_COMPLETION.md` for counts, gaps, and validation results.
@@ -8,7 +23,7 @@ The Purāṇa catalog appears on the homepage in traditional order (Bhāgavata, 
 
 All Smṛti work pages now use the same paired `English | Sanskrit` vertical-bar format: each root row stacks the English translation above the Sanskrit text, and every catalogued bhāṣya row stacks its English edition above its Sanskrit edition. Works without a catalogued bhāṣya show only the paired root section. The Smṛti English-translation chapter readers keep the stacked Devanāgarī, IAST, English, and word-for-word layout. Devala Smṛti's completed reader files now use the catalogue id `devala-smriti`, so its translation is reachable from the paired work page.
 
-All 13 Upaniṣad work pages now use the same paired `English | Sanskrit` vertical-bar format: each root row stacks the English translation above the Sanskrit text, and every catalogued bhāṣya row stacks its English edition above its Sanskrit edition. Upaniṣad bhāṣya rows are grouped by school (Advaita, and Dvaita where present); the three works without a catalogued bhāṣya show only the paired root section.
+All 13 Upaniṣad work pages now use the same paired `English | Sanskrit` vertical-bar format: each root row stacks the English translation above the Sanskrit text, and every catalogued bhāṣya row stacks its English edition above its Sanskrit edition. Upaniṣad bhāṣya rows are grouped by school (Advaita, Viśiṣṭādvaita, and Dvaita where present); all 13 works now have at least one catalogued commentary route.
 
 Scope: add a work page, English translation template, Devanāgarī-only Sanskrit reader, named commentary choices where a text witness was identified, and an expandable contents map for every text from Prasthānatrayī downward.
 
@@ -35,18 +50,18 @@ Coverage limits remain visible here: 74 routes use a live Wikisource loader, whi
 | 1 | Prasthānatrayī — Vedānta | Brahma Sūtras | [`brahma-sutras`](/advaita/pages/library-work/brahma-sutras/) | edition-sourced | 16 | English + Sanskrit; 10 identified Bhāṣya/commentary template(s) |
 | 2 | Prasthānatrayī — Vedānta | Bhagavad Gītā | [`bhagavad-gita`](/advaita/pages/library-work/bhagavad-gita/) | local-edition-sourced | 18 | English + Sanskrit; 14 identified Bhāṣya/commentary template(s) |
 | 3 | Upaniṣads | Īśa Upaniṣad | [`isa-upanisad`](/advaita/pages/library-work/isa-upanisad/) | edition-sourced | 18 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
-| 4 | Upaniṣads | Kena Upaniṣad | [`kena-upanisad`](/advaita/pages/library-work/kena-upanisad/) | edition-sourced | 34 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
-| 5 | Upaniṣads | Kaṭha Upaniṣad | [`katha-upanisad`](/advaita/pages/library-work/katha-upanisad/) | edition-sourced | 6 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
-| 6 | Upaniṣads | Praśna Upaniṣad | [`prasna-upanisad`](/advaita/pages/library-work/prasna-upanisad/) | edition-outline-needs-review | 6 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 4 | Upaniṣads | Kena Upaniṣad | [`kena-upanisad`](/advaita/pages/library-work/kena-upanisad/) | edition-sourced | 34 | English + Sanskrit; 3 identified Bhāṣya/commentary template(s) |
+| 5 | Upaniṣads | Kaṭha Upaniṣad | [`katha-upanisad`](/advaita/pages/library-work/katha-upanisad/) | edition-sourced | 6 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 6 | Upaniṣads | Praśna Upaniṣad | [`prasna-upanisad`](/advaita/pages/library-work/prasna-upanisad/) | edition-outline-needs-review | 6 | English + Sanskrit; 3 identified Bhāṣya/commentary template(s) |
 | 7 | Upaniṣads | Muṇḍaka Upaniṣad | [`mundaka-upanisad`](/advaita/pages/library-work/mundaka-upanisad/) | edition-sourced | 6 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
 | 8 | Upaniṣads | Māṇḍūkya Upaniṣad | [`mandukya-upanisad`](/advaita/pages/library-work/mandukya-upanisad/) | edition-sourced | 12 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
-| 9 | Upaniṣads | Taittirīya Upaniṣad | [`taittiriya-upanisad`](/advaita/pages/library-work/taittiriya-upanisad/) | edition-sourced | 3 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
-| 10 | Upaniṣads | Aitareya Upaniṣad | [`aitareya-upanisad`](/advaita/pages/library-work/aitareya-upanisad/) | edition-outline-needs-review | 3 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 9 | Upaniṣads | Taittirīya Upaniṣad | [`taittiriya-upanisad`](/advaita/pages/library-work/taittiriya-upanisad/) | edition-sourced | 3 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 10 | Upaniṣads | Aitareya Upaniṣad | [`aitareya-upanisad`](/advaita/pages/library-work/aitareya-upanisad/) | edition-outline-needs-review | 3 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
 | 11 | Upaniṣads | Chāndogya Upaniṣad | [`chandogya-upanisad`](/advaita/pages/library-work/chandogya-upanisad/) | edition-sourced | 154 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
 | 12 | Upaniṣads | Bṛhadāraṇyaka Upaniṣad | [`brhadaranyaka-upanisad`](/advaita/pages/library-work/brhadaranyaka-upanisad/) | edition-sourced | 47 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
-| 13 | Upaniṣads | Śvetāśvatara Upaniṣad | [`svetasvatara-upanisad`](/advaita/pages/library-work/svetasvatara-upanisad/) | edition-outline-needs-review | 6 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
-| 14 | Upaniṣads | Kauṣītaki Upaniṣad | [`kausitaki-upanisad`](/advaita/pages/library-work/kausitaki-upanisad/) | edition-outline-needs-review | 4 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
-| 15 | Upaniṣads | Maitrāyaṇīya Upaniṣad | [`maitrayaniya-upanisad`](/advaita/pages/library-work/maitrayaniya-upanisad/) | edition-outline-needs-review | 7 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
+| 13 | Upaniṣads | Śvetāśvatara Upaniṣad | [`svetasvatara-upanisad`](/advaita/pages/library-work/svetasvatara-upanisad/) | edition-outline-needs-review | 6 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
+| 14 | Upaniṣads | Kauṣītaki Upaniṣad | [`kausitaki-upanisad`](/advaita/pages/library-work/kausitaki-upanisad/) | edition-outline-needs-review | 4 | English + Sanskrit; 2 identified Bhāṣya/commentary template(s) |
+| 15 | Upaniṣads | Maitrāyaṇīya Upaniṣad | [`maitrayaniya-upanisad`](/advaita/pages/library-work/maitrayaniya-upanisad/) | edition-outline-needs-review | 7 | English + Sanskrit; 1 identified Bhāṣya/commentary template(s) |
 | 16 | Itihāsas | Mahābhārata | [`mahabharata`](/advaita/pages/library-work/mahabharata/) | critical-edition-sourced | 1995 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
 | 17 | Itihāsas | Rāmāyaṇa | [`ramayana`](/advaita/pages/library-work/ramayana/) | critical-edition-sourced | 606 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |
 | 18 | Purāṇas | Brahma Purāṇa | [`brahma-purana`](/advaita/pages/library-work/brahma-purana/) | abridged-source | 37 | English + Sanskrit; 0 identified Bhāṣya/commentary template(s) |

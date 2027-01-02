@@ -30,3 +30,15 @@ python Code/Checks/validate-upanishad-native-source-splits.py
 ```
 
 The check verifies pinned-source and split-file hashes, native division counts and markers, the 34-item English Kena catalog count, and that every generated reader page routes to exactly its intended single local source file.
+
+## Commentary source additions (2027-01-02)
+
+The following additional complete commentary witnesses are now pinned in dedicated `*-source-additions.json` manifests:
+
+- **Raṅgarāmānuja** on Kena (4 Khaṇḍas), Kaṭha (6 Vallīs), Praśna (6 Praśnas), Śvetāśvatara (6 Adhyāyas), and Kauṣītaki (4 Adhyāyas): Sanskrit Wikisource Page-namespace revisions pinned per page in `Code/Maintenance/rangaramanuja-upanishad-source-pages.json`. Kena and Kaṭha pages are page-quality-level-1 (unproofread OCR). The Śvetāśvatara and Kauṣītaki sections come from a combined printed volume that also carries Vīrarāghava's Pariṣkāra; Prasna's edition carries a Tippani of unstated authorship. Those layers are disclosed in the route quality note rather than silently attributed. Prasna printed page 1 is absent from the Wikisource scan and is transcribed from PDF page 5 of the CC0 Internet Archive scan of the same 1951 edition (`rangaramanujaprasnopanishadbhasyadrkcvaradacharidttatacharya1951ocr`); footnotes on that page are omitted and noted in the manifest.
+- **Rāmatīrtha**, *Dīpikā* on Maitrāyaṇīya: seven Prapāṭhakas extracted from the Internet Archive OCR of E. B. Cowell's printed edition (`maitryupaniatmai00cowe`). OCR is unproofread; the separate `Anubhūtiprakāśa` appendix is excluded.
+- **Upanishad Brahmayogin**, *Vivaraṇa* on Kauṣītaki: four Adhyāyas from the 1921 Adyar *Samanya Vedanta Upanishads* OCR (`qDRG_the-samanya-vedanta-upanishads-with-the-commentary-of-shri-upanishad-brahma-yogi`, CC0 metadata). The partial Maitrāyaṇīya commentary in the same volume is not imported.
+
+Chapter files are split only at printed chapter openings/colophons; OCR readings are retained without correction. Visible source-quality and license notes appear on the generated commentary contents pages. `python3 Code/Checks/validate_ramatirtha_brahmayogin_upanishad_comments.py` checks the route keys, hashes, reader file routing, school groups, and cross-work contamination.
+
+The five Madhva commentary routes remain unresolved for the reasons documented in `MADHVA_UPANISAD_SOURCE_AUDIT.md`; no new source was found that resolves them.

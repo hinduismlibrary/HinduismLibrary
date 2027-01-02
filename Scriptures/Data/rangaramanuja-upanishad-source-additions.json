@@ -1,0 +1,3009 @@
+{
+  "schemaVersion": 1,
+  "source": "Sanskrit Wikisource; Prasna printed page 1 from an Internet Archive CC0 scan",
+  "note": "Pinned page-level revision records and per-chapter files for Raṅgarāmānuja's Upaniṣad commentaries. The source OCR/transcription is not independently proofread; OCR readings are preserved.",
+  "routes": {
+    "kena-upanisad/sanskrit-with-rangaramanuja-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "attribution": "Raṅgarāmānuja commentary transcribed on Sanskrit Wikisource from the printed editions; chapter files split from the pinned Page-namespace revisions.",
+      "sourceQualityNote": "The Kena witness is the Sanskrit Wikisource transcription of page-quality-level-1 (unproofread OCR) pages; the source readings, including OCR errors, are preserved without correction.",
+      "routeStatus": "source-not-proofread",
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/rangaramanuja-kena-khanda-1.txt",
+          "title": "kena-upanisad — प्रथमः खण्डः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29?oldid=201558",
+          "revisionId": 201558,
+          "sourceTimestamp": "2019-05-13T11:29:41Z",
+          "sourcePageSha256": "8c1be715a2532a3bf717517f6ba64e1750984a596b63c84d96b9071ccab6e8f9",
+          "sha256": "36f9b52e625fd2f4ceda63b843d2dbf0e39307426978f885d9938c477d33ffcd",
+          "coverage": "प्रथमः खण्डः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/१४",
+              "url": null,
+              "revisionId": 201813,
+              "timestamp": "2019-05-15T12:38:24Z",
+              "sha256": "43163e6a47309626411fba722f007eaff03a6e1cd232f0f7336f541c8300d866",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/१५",
+              "url": null,
+              "revisionId": 201811,
+              "timestamp": "2019-05-15T12:29:47Z",
+              "sha256": "03f8baa9dda29ed6cc8fdc10002428a0c6ef9b1cb97b224029d45daffc1f574d",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/१६",
+              "url": null,
+              "revisionId": 201810,
+              "timestamp": "2019-05-15T12:22:23Z",
+              "sha256": "301a3ed009abbd47b2900e693521e195fe0ff6b2fd4e2e0374ac7ac8b07ef391",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/१७",
+              "url": null,
+              "revisionId": 254395,
+              "timestamp": "2020-07-07T04:21:47Z",
+              "sha256": "68233bdd2e9f83a339cddb29635f234fec99363934c201a81a6274e78c05f4f8",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/१८",
+              "url": null,
+              "revisionId": 201809,
+              "timestamp": "2019-05-15T12:16:42Z",
+              "sha256": "5c3e74811194cf7edf79f3f53cacf5ccd52dca6094a7f7ae151cb5ece652c867",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/१९",
+              "url": null,
+              "revisionId": 201806,
+              "timestamp": "2019-05-15T12:11:07Z",
+              "sha256": "11ca1b9a93948ad3d9f39df0ba0b46c1ae84a9ad5a00548130c406430d1b647c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२०",
+              "url": null,
+              "revisionId": 201804,
+              "timestamp": "2019-05-15T12:02:55Z",
+              "sha256": "d37424dcc7cf26716bd70bb080605339261ce6a9164168e7750e88d6656a9705",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२१",
+              "url": null,
+              "revisionId": 201801,
+              "timestamp": "2019-05-15T11:36:37Z",
+              "sha256": "9139b642f6e18d0961fa1b2e4fc1a7b237d546e335e534cb301e1f2960ce1b7e",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२२",
+              "url": null,
+              "revisionId": 201798,
+              "timestamp": "2019-05-15T11:27:26Z",
+              "sha256": "3db10e7a76fe46a369c055a128eb481693cccf5b0897359d11a346f2dd661f56",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "2": {
+          "file": "WikisourceSanskrit/rangaramanuja-kena-khanda-2.txt",
+          "title": "kena-upanisad — द्वितीयः खण्डः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29?oldid=201558",
+          "revisionId": 201558,
+          "sourceTimestamp": "2019-05-13T11:29:41Z",
+          "sourcePageSha256": "8c1be715a2532a3bf717517f6ba64e1750984a596b63c84d96b9071ccab6e8f9",
+          "sha256": "9289e02219b6a7feb7096c71cd15dd5d55418efdb805e242b0d566ca4893ea26",
+          "coverage": "द्वितीयः खण्डः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२३",
+              "url": null,
+              "revisionId": 201793,
+              "timestamp": "2019-05-15T11:16:44Z",
+              "sha256": "16c6a893348fbfd9dabca952228902f505914b673ab965329eda2365a8e9398b",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२४",
+              "url": null,
+              "revisionId": 201792,
+              "timestamp": "2019-05-15T11:11:26Z",
+              "sha256": "e1b074092bc361bb96a67f578a34b7cdd75117293df7260f490393b442deed0c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२५",
+              "url": null,
+              "revisionId": 201785,
+              "timestamp": "2019-05-15T10:59:11Z",
+              "sha256": "c2114b08de87cf0b10a4c62e309dc01c288a5d9f7290ad398ce8330cbb97aba0",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२६",
+              "url": null,
+              "revisionId": 201783,
+              "timestamp": "2019-05-15T10:49:41Z",
+              "sha256": "e0bfcdc899d3ce41569a89d5e739302e6a8b4c34bb117c44e59969411adb152f",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२७",
+              "url": null,
+              "revisionId": 201779,
+              "timestamp": "2019-05-15T10:34:22Z",
+              "sha256": "d94f28b9eeee0e3cdb96172d99a7976335f502f26cd0f1062bdfc3a6ddc43010",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "3": {
+          "file": "WikisourceSanskrit/rangaramanuja-kena-khanda-3.txt",
+          "title": "kena-upanisad — तृतीयः खण्डः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29?oldid=201558",
+          "revisionId": 201558,
+          "sourceTimestamp": "2019-05-13T11:29:41Z",
+          "sourcePageSha256": "8c1be715a2532a3bf717517f6ba64e1750984a596b63c84d96b9071ccab6e8f9",
+          "sha256": "c6532db0c5fd6dfef098250ae44be91ea3387e6fde5562200c78b16449000b01",
+          "coverage": "तृतीयः खण्डः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२८",
+              "url": null,
+              "revisionId": 201776,
+              "timestamp": "2019-05-15T10:28:22Z",
+              "sha256": "43615bd6f69abe8a15599dd7b87c8eaf2c74a15511376ab0825652eb04645384",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/२९",
+              "url": null,
+              "revisionId": 201769,
+              "timestamp": "2019-05-15T10:12:50Z",
+              "sha256": "1ea149a62e9dabad88faf6e1856be67030ec5fe38c069bd0b6d05b61152e67ee",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३०",
+              "url": null,
+              "revisionId": 201767,
+              "timestamp": "2019-05-15T10:06:29Z",
+              "sha256": "bf3c7349b7dbb327975898c4836c3f57287c524041f01a3083f7d9193a374940",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३१",
+              "url": null,
+              "revisionId": 201761,
+              "timestamp": "2019-05-15T09:54:40Z",
+              "sha256": "376c15f74a6f2c5c384bb37f5c6cf7a557a76802ade4b2920859e9dc6137f337",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "4": {
+          "file": "WikisourceSanskrit/rangaramanuja-kena-khanda-4.txt",
+          "title": "kena-upanisad — चतुर्थः खण्डः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%AE%E0%A5%81%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A4%AE%E0%A5%8D%29?oldid=201558",
+          "revisionId": 201558,
+          "sourceTimestamp": "2019-05-13T11:29:41Z",
+          "sourcePageSha256": "8c1be715a2532a3bf717517f6ba64e1750984a596b63c84d96b9071ccab6e8f9",
+          "sha256": "cbf10a9b773cda5125725095d5e989fb1e56166720624ac1d311279d1702dcc0",
+          "coverage": "चतुर्थः खण्डः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३१",
+              "url": null,
+              "revisionId": 201761,
+              "timestamp": "2019-05-15T09:54:40Z",
+              "sha256": "376c15f74a6f2c5c384bb37f5c6cf7a557a76802ade4b2920859e9dc6137f337",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३२",
+              "url": null,
+              "revisionId": 201756,
+              "timestamp": "2019-05-15T09:44:52Z",
+              "sha256": "0c22792400551d8e9d640a9970172c62b1e5b551089837aebf3e4e53f6a32ebb",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३३",
+              "url": null,
+              "revisionId": 201754,
+              "timestamp": "2019-05-15T09:39:19Z",
+              "sha256": "17c03fe9094023f421f13440717fa0040a33ac055d9292609cd9a6cb01f3018b",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३४",
+              "url": null,
+              "revisionId": 201753,
+              "timestamp": "2019-05-15T09:32:50Z",
+              "sha256": "acfd3732957bdbcfe116f5f58bfb0f97699c0630cde19342d43733e005a75557",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३५",
+              "url": null,
+              "revisionId": 201752,
+              "timestamp": "2019-05-15T09:27:11Z",
+              "sha256": "ed01444063b00f0f7e5cf7e5c43ebf063c1aeef88e0ce955defa64607f1e12fd",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:केनोपनिषद्भाष्यम् (श्रीरङ्गरामानुजमुनिविरचितम्).djvu/३६",
+              "url": null,
+              "revisionId": 201747,
+              "timestamp": "2019-05-15T09:14:58Z",
+              "sha256": "16841a69c77a79558b10a1f5601dae01dc2f73aebd5ef1b5292fbd3242181a59",
+              "qualityLevel": 1
+            }
+          ]
+        }
+      },
+      "chapterLabels": {
+        "1": "अध्यायः १ — प्रथमः खण्डः",
+        "2": "अध्यायः २ — द्वितीयः खण्डः",
+        "3": "अध्यायः ३ — तृतीयः खण्डः",
+        "4": "अध्यायः ४ — चतुर्थः खण्डः"
+      }
+    },
+    "katha-upanisad/sanskrit-with-rangaramanuja-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "attribution": "Raṅgarāmānuja commentary transcribed on Sanskrit Wikisource from the printed editions; chapter files split from the pinned Page-namespace revisions.",
+      "sourceQualityNote": "The Katha witness is the Sanskrit Wikisource transcription of page-quality-level-1 (unproofread OCR) pages; the source readings, including OCR errors, are preserved without correction.",
+      "routeStatus": "source-not-proofread",
+      "pages": {
+        "1.1": {
+          "file": "WikisourceSanskrit/rangaramanuja-katha-valli-1.1.txt",
+          "title": "katha-upanisad — प्रथमाध्यायः — प्रथमा वल्ली (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=220177",
+          "revisionId": 220177,
+          "sourceTimestamp": "2019-12-24T04:29:51Z",
+          "sourcePageSha256": "0b66823c7a260c53103f62068d8b00f72d3112b59b91b8413b789495ba81edb7",
+          "sha256": "fdc86120d9fac0ff2200d1472dd3fe30076a6d81421a5e4d707a31a680b11b16",
+          "coverage": "प्रथमाध्यायः — प्रथमा वल्ली",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/२३",
+              "url": null,
+              "revisionId": 128665,
+              "timestamp": "2017-11-02T13:00:33Z",
+              "sha256": "7828453f301f5cb2013d3f788bbcd15727439518947c7e104853cf782ef873d6",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/२४",
+              "url": null,
+              "revisionId": 128717,
+              "timestamp": "2017-11-04T12:22:42Z",
+              "sha256": "3b73039d5b850ff055c128b2e89760848076f8ef220fd47c3607f9abe71a27fd",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/२५",
+              "url": null,
+              "revisionId": 128724,
+              "timestamp": "2017-11-04T12:28:59Z",
+              "sha256": "ec0c2178a404acb20b1407a011e92fe1fdf5eb97bac4e1800c3f2862fa7f86cf",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/२६",
+              "url": null,
+              "revisionId": 128729,
+              "timestamp": "2017-11-04T12:41:46Z",
+              "sha256": "68522a8b11c2ccfbfffb497c725ce3b1d33443e8291033790a2b8919dd4f717d",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/२७",
+              "url": null,
+              "revisionId": 128735,
+              "timestamp": "2017-11-04T12:50:26Z",
+              "sha256": "e1ceadfd21a160ec771bf1647675ce93a0705a974f8639207dc341a2c8ab9584",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/२८",
+              "url": null,
+              "revisionId": 128750,
+              "timestamp": "2017-11-04T13:10:25Z",
+              "sha256": "97cf52c625886cc968408d6fb7c6f1582026445ccb09079cf9b23840f6fff5d7",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/२९",
+              "url": null,
+              "revisionId": 130160,
+              "timestamp": "2017-11-21T12:28:12Z",
+              "sha256": "781f28e614dd79a88308d36d087f02a541181df640d557e94260b11dab89e6f0",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३०",
+              "url": null,
+              "revisionId": 130162,
+              "timestamp": "2017-11-21T12:37:37Z",
+              "sha256": "987705d8ef1943375f172a075ec4c3d034c3a622ebe4252dfadb6828f25f03f1",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३१",
+              "url": null,
+              "revisionId": 130163,
+              "timestamp": "2017-11-21T12:39:29Z",
+              "sha256": "d0f33b547536d304c503c52f5b884aac4e948eadf001f196ef9439cc4e27453e",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३२",
+              "url": null,
+              "revisionId": 130165,
+              "timestamp": "2017-11-21T12:45:12Z",
+              "sha256": "f706a1291cd356d0671eca723f19b8be307accad5f965a42c01cbe248453a210",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३३",
+              "url": null,
+              "revisionId": 130166,
+              "timestamp": "2017-11-21T12:46:58Z",
+              "sha256": "69f770363888637457e580ee2d53d3ec809e32275496d5f7855e17a22c832d99",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३४",
+              "url": null,
+              "revisionId": 130168,
+              "timestamp": "2017-11-21T12:50:31Z",
+              "sha256": "cb20369b3ae12ead22ba71e7943d9fa7a7d368516343bd2fe6a5a2e11de0ec17",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३५",
+              "url": null,
+              "revisionId": 130170,
+              "timestamp": "2017-11-21T12:52:50Z",
+              "sha256": "833b75761835152257034ad1e9d4398531ce45867dbfe0d1297f48523beb47ff",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३६",
+              "url": null,
+              "revisionId": 130172,
+              "timestamp": "2017-11-21T13:07:45Z",
+              "sha256": "6ce57f910f04209d6217f7e2b78a99b21c3bf0cf630286eaf275b581eccadf80",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३७",
+              "url": null,
+              "revisionId": 130441,
+              "timestamp": "2017-11-23T12:20:50Z",
+              "sha256": "21d52cf588931b17148086fe0f03b6f870854ee905e99b4f6f8d31244e2588f7",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३८",
+              "url": null,
+              "revisionId": 130442,
+              "timestamp": "2017-11-23T12:28:05Z",
+              "sha256": "6ad7ea36c2998e5d53cad3c9dd04dd2b564821855009cc495c06e6428c5315f4",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/३९",
+              "url": null,
+              "revisionId": 130443,
+              "timestamp": "2017-11-23T12:33:23Z",
+              "sha256": "da11cc0f529392a4f0877af1e20354c9a6df83806ed99bd9c5b244493599300f",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४०",
+              "url": null,
+              "revisionId": 130444,
+              "timestamp": "2017-11-23T12:37:56Z",
+              "sha256": "d0dea546bd9f6fa908caae5781072502faeb45d82a06cbc8c8284d0e5803a7a3",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४१",
+              "url": null,
+              "revisionId": 130445,
+              "timestamp": "2017-11-23T12:45:54Z",
+              "sha256": "f0e3cc476ced1dc02903e82d58a35ef9a66fd7b324b866b16f58bd3602eed110",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "1.2": {
+          "file": "WikisourceSanskrit/rangaramanuja-katha-valli-1.2.txt",
+          "title": "katha-upanisad — प्रथमाध्यायः — द्वितीया वल्ली (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=220177",
+          "revisionId": 220177,
+          "sourceTimestamp": "2019-12-24T04:29:51Z",
+          "sourcePageSha256": "0b66823c7a260c53103f62068d8b00f72d3112b59b91b8413b789495ba81edb7",
+          "sha256": "2ea308c760c7b32322c8672a97c59f16c28c8aeba58faae9e9238b87be50725b",
+          "coverage": "प्रथमाध्यायः — द्वितीया वल्ली",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४१",
+              "url": null,
+              "revisionId": 130445,
+              "timestamp": "2017-11-23T12:45:54Z",
+              "sha256": "f0e3cc476ced1dc02903e82d58a35ef9a66fd7b324b866b16f58bd3602eed110",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४२",
+              "url": null,
+              "revisionId": 130446,
+              "timestamp": "2017-11-23T12:53:24Z",
+              "sha256": "99735a76a2236745cda1899709bc8ce7e893055675d06b967c3c6d5daaceba3c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४३",
+              "url": null,
+              "revisionId": 130447,
+              "timestamp": "2017-11-23T12:58:19Z",
+              "sha256": "4997f6ff3245fb2ac1324f0c7e60e80ef30b960924861fce7d305828d2c5ec5a",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४४",
+              "url": null,
+              "revisionId": 130528,
+              "timestamp": "2017-11-25T12:17:38Z",
+              "sha256": "87a9bc905abcc1b1ce2e6d6aa424d6062c304d649dfb44b3ac4ee8d75d5ab1a9",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४५",
+              "url": null,
+              "revisionId": 130530,
+              "timestamp": "2017-11-25T12:20:44Z",
+              "sha256": "757865fb193bd462ab6af6469ac6d54982b76a55832a8e313426492679d127bb",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४६",
+              "url": null,
+              "revisionId": 130533,
+              "timestamp": "2017-11-25T12:23:26Z",
+              "sha256": "2587f72733b98fb38ddb989ceceacd04ad83e7f894c503a37ba761cdd73c07fb",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४७",
+              "url": null,
+              "revisionId": 130534,
+              "timestamp": "2017-11-25T12:24:50Z",
+              "sha256": "343c135fb0faf620f20de02dd9036b2e22271411b749411fd46ff1ea8f3d0d3b",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४८",
+              "url": null,
+              "revisionId": 130535,
+              "timestamp": "2017-11-25T12:26:41Z",
+              "sha256": "32ab4aa1eed29d5ebb4485375ef3d172a65643a469e4ce3803b42889c71a066b",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/४९",
+              "url": null,
+              "revisionId": 130536,
+              "timestamp": "2017-11-25T12:28:36Z",
+              "sha256": "eb2b73e8a083d486fd9b4d8135deffd02dbaeb1e3ab00a8e526560fcba2501cb",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५०",
+              "url": null,
+              "revisionId": 130537,
+              "timestamp": "2017-11-25T12:32:02Z",
+              "sha256": "f9ed5af9a33b15a0f638665f484fa3267addccc90461e3feb0522c977570cfeb",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५१",
+              "url": null,
+              "revisionId": 130538,
+              "timestamp": "2017-11-25T12:35:04Z",
+              "sha256": "ad39d29e347d422add6d5457d507f5fc89132f3d289b9ebea3fe4955b3304c17",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५२",
+              "url": null,
+              "revisionId": 130547,
+              "timestamp": "2017-11-25T16:07:28Z",
+              "sha256": "ca1974aee398931a8e3e5f2450e4ff5ab31e2f2c2a6729e4444a5041a020bde2",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५३",
+              "url": null,
+              "revisionId": 130540,
+              "timestamp": "2017-11-25T12:40:23Z",
+              "sha256": "f2e73bdae97799b2df06e52ffd52d20a3f0a0f53e26489d73c2311cb940bcabf",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५४",
+              "url": null,
+              "revisionId": 130541,
+              "timestamp": "2017-11-25T12:44:31Z",
+              "sha256": "c3434f83e4ef577e8a1b23b826e4757ff6f7831f8288c8c959ec6b43bd88d8e3",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५५",
+              "url": null,
+              "revisionId": 130542,
+              "timestamp": "2017-11-25T12:48:21Z",
+              "sha256": "dd8d3274656c71c2e351c00609f30cde60d611ca953466545690a4973bb0840c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५६",
+              "url": null,
+              "revisionId": 130543,
+              "timestamp": "2017-11-25T12:50:47Z",
+              "sha256": "e8f54318dc77c9538911dc3d752d99121e7cf95ab7fe94744cda32cb95cc83a6",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५७",
+              "url": null,
+              "revisionId": 130544,
+              "timestamp": "2017-11-25T12:54:38Z",
+              "sha256": "36f02cd930ec6c8abbf257792b84e232a61bc746cce439b81382a91847bb53c5",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५८",
+              "url": null,
+              "revisionId": 130545,
+              "timestamp": "2017-11-25T12:56:27Z",
+              "sha256": "45ecfa6334e78cf81ea28198b4260b99562dc254bcba5bc2f03d19e4eb00cd7d",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५९",
+              "url": null,
+              "revisionId": 130546,
+              "timestamp": "2017-11-25T12:59:58Z",
+              "sha256": "35223c763d0384774c287c68a43a2540f691a830e8174c6e48f987ba147b9834",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "1.3": {
+          "file": "WikisourceSanskrit/rangaramanuja-katha-valli-1.3.txt",
+          "title": "katha-upanisad — प्रथमाध्यायः — तृतीया वल्ली (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=220177",
+          "revisionId": 220177,
+          "sourceTimestamp": "2019-12-24T04:29:51Z",
+          "sourcePageSha256": "0b66823c7a260c53103f62068d8b00f72d3112b59b91b8413b789495ba81edb7",
+          "sha256": "06d21574966765c4e409a45cdaddaa9fd21dc08300f74f9fadb6d784cd03c810",
+          "coverage": "प्रथमाध्यायः — तृतीया वल्ली",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/५९",
+              "url": null,
+              "revisionId": 130546,
+              "timestamp": "2017-11-25T12:59:58Z",
+              "sha256": "35223c763d0384774c287c68a43a2540f691a830e8174c6e48f987ba147b9834",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६०",
+              "url": null,
+              "revisionId": 130995,
+              "timestamp": "2017-11-28T12:14:18Z",
+              "sha256": "371d610839e0666b7b02e957b83e64cc8ff45af6bbf48d3aa97da69e560f7f89",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६१",
+              "url": null,
+              "revisionId": 130998,
+              "timestamp": "2017-11-28T12:16:55Z",
+              "sha256": "d21211f981c47873c1f7c3975dc9440e48ab63e6076b065418a0edccd9ae7235",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६२",
+              "url": null,
+              "revisionId": 131002,
+              "timestamp": "2017-11-28T12:23:20Z",
+              "sha256": "0b58da722ca90eb217be345ca452fe5931f59f02013988d1954344a5e3e8e34a",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६३",
+              "url": null,
+              "revisionId": 131004,
+              "timestamp": "2017-11-28T12:28:02Z",
+              "sha256": "71a0665b4da16c483d6f10595b5f5dff14695480d7ee5b4f5ea0d90e5e9a228c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६४",
+              "url": null,
+              "revisionId": 131005,
+              "timestamp": "2017-11-28T12:31:16Z",
+              "sha256": "98df55c798cc4526629408c80afc5e2edeff0ed518b80ce882ffc540bafad214",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६५",
+              "url": null,
+              "revisionId": 131006,
+              "timestamp": "2017-11-28T12:33:00Z",
+              "sha256": "191c4b4bc5b1794d3182e4c16b98bb42eb2d6c2decdc93f5acceac597c9d6cd3",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६६",
+              "url": null,
+              "revisionId": 131012,
+              "timestamp": "2017-11-28T12:40:34Z",
+              "sha256": "c2e9aff3ef961aac955f47d9e5769d8a0b911152f4cdb11df27ba4777e1048f8",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६७",
+              "url": null,
+              "revisionId": 131014,
+              "timestamp": "2017-11-28T12:46:34Z",
+              "sha256": "10db80923f248b2c185c6b4245d4c1107ba34adaf76c28050e79db7bc70c8d9a",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "2.1": {
+          "file": "WikisourceSanskrit/rangaramanuja-katha-valli-2.1.txt",
+          "title": "katha-upanisad — द्वितीयाध्यायः — चतुर्थी वल्ली (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=220177",
+          "revisionId": 220177,
+          "sourceTimestamp": "2019-12-24T04:29:51Z",
+          "sourcePageSha256": "0b66823c7a260c53103f62068d8b00f72d3112b59b91b8413b789495ba81edb7",
+          "sha256": "e1edae10c49d501168c7922fa53882333623b8f14f9f820207545e6d64e3ee99",
+          "coverage": "द्वितीयाध्यायः — चतुर्थी वल्ली",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६७",
+              "url": null,
+              "revisionId": 131014,
+              "timestamp": "2017-11-28T12:46:34Z",
+              "sha256": "10db80923f248b2c185c6b4245d4c1107ba34adaf76c28050e79db7bc70c8d9a",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६८",
+              "url": null,
+              "revisionId": 131018,
+              "timestamp": "2017-11-28T12:52:56Z",
+              "sha256": "7917a84d8111b7025a52cd69cc020576dec26cadb0ed57b8d26c875a4dadea5c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/६९",
+              "url": null,
+              "revisionId": 131019,
+              "timestamp": "2017-11-28T13:00:23Z",
+              "sha256": "87bfac0f797d9801df922be3cb73cbeb40bea8e83775dce72358c8b8a21ecda6",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७०",
+              "url": null,
+              "revisionId": 131020,
+              "timestamp": "2017-11-28T13:03:20Z",
+              "sha256": "b47ff7c2a876ab92e158e25a732d9ffd79a8ac68e57cb98c3831263331d108a2",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७१",
+              "url": null,
+              "revisionId": 131216,
+              "timestamp": "2017-11-30T12:12:35Z",
+              "sha256": "e9f5abb69435874bc64fb105affef987a4430e49d30b62f73af7ea550b539116",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७२",
+              "url": null,
+              "revisionId": 131217,
+              "timestamp": "2017-11-30T12:15:35Z",
+              "sha256": "48230d4ae49e9e3aeab39fbb8b04d71b24d6eb4e3b97d204dc4f8a906b65a18c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७३",
+              "url": null,
+              "revisionId": 131218,
+              "timestamp": "2017-11-30T12:21:32Z",
+              "sha256": "1052804aa6123eff810b8fc2dd81d998c2d94993822b402f17cb5973d227b082",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "2.2": {
+          "file": "WikisourceSanskrit/rangaramanuja-katha-valli-2.2.txt",
+          "title": "katha-upanisad — द्वितीयाध्यायः — पञ्चमी वल्ली (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=220177",
+          "revisionId": 220177,
+          "sourceTimestamp": "2019-12-24T04:29:51Z",
+          "sourcePageSha256": "0b66823c7a260c53103f62068d8b00f72d3112b59b91b8413b789495ba81edb7",
+          "sha256": "54e45e89f466947f9f4e8357700e12190caf36f336069d85ecf6c5b233e443ee",
+          "coverage": "द्वितीयाध्यायः — पञ्चमी वल्ली",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७३",
+              "url": null,
+              "revisionId": 131218,
+              "timestamp": "2017-11-30T12:21:32Z",
+              "sha256": "1052804aa6123eff810b8fc2dd81d998c2d94993822b402f17cb5973d227b082",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७४",
+              "url": null,
+              "revisionId": 131223,
+              "timestamp": "2017-11-30T12:28:46Z",
+              "sha256": "317e332a743aeef32b44a8557e405e94f66086db8269df078051cb0fa6c27c5f",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७५",
+              "url": null,
+              "revisionId": 131225,
+              "timestamp": "2017-11-30T12:33:48Z",
+              "sha256": "eedd2e5ba4b486605f063e29d795ca16b0e13c248b18e6c8cf71e56848859efa",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७६",
+              "url": null,
+              "revisionId": 131230,
+              "timestamp": "2017-11-30T12:38:03Z",
+              "sha256": "b7d33e993ebbe757436b119c23344e2df8410b1112863acd09c1da5350358942",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७७",
+              "url": null,
+              "revisionId": 131231,
+              "timestamp": "2017-11-30T12:42:11Z",
+              "sha256": "7f706af46260f1a25bdfbbc30603867d3e75b3368d601d2aba18ba4a0b86e6ec",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७८",
+              "url": null,
+              "revisionId": 131232,
+              "timestamp": "2017-11-30T12:43:21Z",
+              "sha256": "bc53323097b1413c72e61f061401d19835de80bb2cf5d3d29e2c01eea93a165c",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७९",
+              "url": null,
+              "revisionId": 131233,
+              "timestamp": "2017-11-30T12:49:23Z",
+              "sha256": "abaa9547e8cabd60bce0523af345058c924da8dd2179ac396595de2b9382471e",
+              "qualityLevel": 1
+            }
+          ]
+        },
+        "2.3": {
+          "file": "WikisourceSanskrit/rangaramanuja-katha-valli-2.3.txt",
+          "title": "katha-upanisad — द्वितीयाध्यायः — षष्ठी वल्ली (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%95%E0%A4%A0%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A6%E0%A5%8D%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=220177",
+          "revisionId": 220177,
+          "sourceTimestamp": "2019-12-24T04:29:51Z",
+          "sourcePageSha256": "0b66823c7a260c53103f62068d8b00f72d3112b59b91b8413b789495ba81edb7",
+          "sha256": "b191674542ab1657107346d5afe1ee21359ec0c2a7ed5e873d9e423ab1b0959f",
+          "coverage": "द्वितीयाध्यायः — षष्ठी वल्ली",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/७९",
+              "url": null,
+              "revisionId": 131233,
+              "timestamp": "2017-11-30T12:49:23Z",
+              "sha256": "abaa9547e8cabd60bce0523af345058c924da8dd2179ac396595de2b9382471e",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८०",
+              "url": null,
+              "revisionId": 131234,
+              "timestamp": "2017-11-30T12:52:55Z",
+              "sha256": "9204dab8226b82713a6f07832aca053f50cd979b27426d2ab8040efaf9012ae3",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८१",
+              "url": null,
+              "revisionId": 131235,
+              "timestamp": "2017-11-30T12:57:50Z",
+              "sha256": "9ae2a6e311aab7273148800067bcb2e80d782b584c8827d67b11593ee2999e51",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८२",
+              "url": null,
+              "revisionId": 131236,
+              "timestamp": "2017-11-30T13:01:35Z",
+              "sha256": "cd7a59a3271b5e8ef9248c27313f9b7d930fd90733dd7b2edf6590392b42a19a",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८३",
+              "url": null,
+              "revisionId": 131366,
+              "timestamp": "2017-12-02T12:16:28Z",
+              "sha256": "0914877a3dfbd20bf3ded78abbbcbf382715d500280e5eb28c66eb41e073ea0f",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८४",
+              "url": null,
+              "revisionId": 131367,
+              "timestamp": "2017-12-02T12:19:47Z",
+              "sha256": "c2994815eba09700839d8b0c96c0a1cbadaae910f55aad1a8ee3859b4c5b9420",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८५",
+              "url": null,
+              "revisionId": 131368,
+              "timestamp": "2017-12-02T12:23:08Z",
+              "sha256": "b98cc94c32e6ed63eca4d4155bf08670da685e433982780f41b731b8d34ef2bd",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८६",
+              "url": null,
+              "revisionId": 131369,
+              "timestamp": "2017-12-02T12:29:22Z",
+              "sha256": "356043e85869df78fcfe3696ebe05314e2bd8a8a5666586e0d1416d456a0689a",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८७",
+              "url": null,
+              "revisionId": 131370,
+              "timestamp": "2017-12-02T12:31:05Z",
+              "sha256": "0aa33eac97d62e649d0eb0fec8e99b91ce3fab15c62fc38a92732f73a886b2f9",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८८",
+              "url": null,
+              "revisionId": 131371,
+              "timestamp": "2017-12-02T12:32:44Z",
+              "sha256": "bebb20bf5c0bb8eaf9df05935da86c6412d68a8ef6a9e19c242a325b92186adb",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:कठोपनिषद्भाष्यम्.pdf/८९",
+              "url": null,
+              "revisionId": 131372,
+              "timestamp": "2017-12-02T12:36:44Z",
+              "sha256": "12ceb48a107d6003ec09e9ab9e67df21ec57452183189156bfd0fb7007bb147f",
+              "qualityLevel": 1
+            }
+          ]
+        }
+      },
+      "chapterLabels": {
+        "1.1": "प्रथमाध्यायः — प्रथमा वल्ली",
+        "1.2": "प्रथमाध्यायः — द्वितीया वल्ली",
+        "1.3": "प्रथमाध्यायः — तृतीया वल्ली",
+        "2.1": "द्वितीयाध्यायः — चतुर्थी वल्ली",
+        "2.2": "द्वितीयाध्यायः — पञ्चमी वल्ली",
+        "2.3": "द्वितीयाध्यायः — षष्ठी वल्ली"
+      }
+    },
+    "prasna-upanisad/sanskrit-with-rangaramanuja-bhashya": {
+      "source": "Sanskrit Wikisource; printed page 1 from Internet Archive scan of the same 1951 edition",
+      "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "attribution": "Raṅgarāmānuja commentary transcribed on Sanskrit Wikisource from the printed editions; chapter files split from the pinned Page-namespace revisions.",
+      "sourceQualityNote": "The Prasna witness is the Sanskrit Wikisource transcription of printed pages 2–67 of the 1951 edition; pages 37, 38, 39 and 43 are page-quality-level-1 (unproofread OCR), while the rest are level 3. The printed edition also carries a Prasna-bhashya Tippani whose author is not named on the transcribed pages. Printed page 1 is absent from the Wikisource scan and was transcribed from page 5 of the CC0 Internet Archive scan of the same 1951 edition. OCR readings are preserved without correction.",
+      "routeStatus": "source-not-proofread",
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/rangaramanuja-prasna-1.txt",
+          "title": "prasna-upanisad — प्रथमः प्रश्नः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29?oldid=155813",
+          "revisionId": 155813,
+          "sourceTimestamp": "2018-08-07T03:57:01Z",
+          "sourcePageSha256": "15aaaf847fcf065fcf1090425b43aa182749d18985bf3a658e3d34f78854d983",
+          "sha256": "a9b17645fb35b2c41087eb38631cfd0c626f2965f83c1d0be049fdc27c6a80bf",
+          "coverage": "प्रथमः प्रश्नः",
+          "sourcePages": [
+            {
+              "title": "Internet Archive scan of the 1951 Prasna edition, PDF page 5 (printed p. 1)",
+              "url": "https://archive.org/details/rangaramanujaprasnopanishadbhasyadrkcvaradacharidttatacharya1951ocr",
+              "license": "CC0 1.0",
+              "transcription": "Manual transcription; Wikisource scan lacks printed p. 1."
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६",
+              "url": null,
+              "revisionId": 317833,
+              "timestamp": "2021-08-25T11:29:57Z",
+              "sha256": "8a6fe7f7d607d5479d793240fe779d0a73af7bb69318c0b74916b1f4833508fc",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/७",
+              "url": null,
+              "revisionId": 317837,
+              "timestamp": "2021-08-25T11:39:01Z",
+              "sha256": "b5de3609d25179c356a883513217f0256c3d7f1a686a584baf0cc95155264ca2",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/८",
+              "url": null,
+              "revisionId": 317844,
+              "timestamp": "2021-08-25T11:55:02Z",
+              "sha256": "7b7c10e17614f2777d80cb2f125f9fcf479f3124d9176758fd29e539c3bacf35",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/९",
+              "url": null,
+              "revisionId": 317856,
+              "timestamp": "2021-08-25T12:18:34Z",
+              "sha256": "6037af44a29d3bd675502cb706116a6c6b43db7412480329a500114382ea679a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१०",
+              "url": null,
+              "revisionId": 317857,
+              "timestamp": "2021-08-25T12:38:37Z",
+              "sha256": "a8352baabbd54a0b76a4a8d6b13485194ab1580ea5633ef6349ac04a333f1b87",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/११",
+              "url": null,
+              "revisionId": 317961,
+              "timestamp": "2021-08-26T05:51:06Z",
+              "sha256": "5645e98880d10dc3fa9bdf4eabe43682d2a442cc0cd6f90072b4dd003f16d7c0",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१२",
+              "url": null,
+              "revisionId": 317981,
+              "timestamp": "2021-08-26T09:05:06Z",
+              "sha256": "5c64f0e0ec8309700d379a6858e427862cb4b7ab55feebd7c6803d9fc111d56a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१३",
+              "url": null,
+              "revisionId": 317984,
+              "timestamp": "2021-08-26T09:20:02Z",
+              "sha256": "b9d11d536ed4fff0d492ce41d15519b01cad487c70430c5939f9a1653b401fa4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१४",
+              "url": null,
+              "revisionId": 318012,
+              "timestamp": "2021-08-26T10:53:19Z",
+              "sha256": "3c6dbc2d16580543e28ee9c71c0a09ba0cf236194de1be8c688c3109891e14aa",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१५",
+              "url": null,
+              "revisionId": 318020,
+              "timestamp": "2021-08-26T11:08:23Z",
+              "sha256": "084f6e3065b9cececdb3a114caec162b5538e49cef39673d33e05f87dc5ae497",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१६",
+              "url": null,
+              "revisionId": 318023,
+              "timestamp": "2021-08-26T11:47:41Z",
+              "sha256": "330faf6be579c0a6cc69d8008526f55354aa52b9c8537855fd34ba7520a772bb",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१७",
+              "url": null,
+              "revisionId": 318024,
+              "timestamp": "2021-08-26T12:00:08Z",
+              "sha256": "01b99276e53fd7d23127326bf9e11101ef61f67f41e80517c9088a13b263bd41",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१८",
+              "url": null,
+              "revisionId": 320795,
+              "timestamp": "2021-09-05T12:03:23Z",
+              "sha256": "e6281a986917f47adb62b70f0387ed29ea285cd2ab0ba5dd94763b62802b16ff",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/१९",
+              "url": null,
+              "revisionId": 318184,
+              "timestamp": "2021-08-27T05:53:18Z",
+              "sha256": "22fc5323e93cfdb8949a4b117bb2994ea13294718f7ccd06551c52253890a944",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२०",
+              "url": null,
+              "revisionId": 318185,
+              "timestamp": "2021-08-27T06:05:06Z",
+              "sha256": "b2b0f929755da3a136a1c3b96c0ef80a523f5149b36eee5d085dfbded981e694",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२१",
+              "url": null,
+              "revisionId": 318305,
+              "timestamp": "2021-08-27T10:27:22Z",
+              "sha256": "a4093c7c167cbaf73fd8bea73ae98c56a6b7749561fe778f9ef18b47c993ff7a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२२",
+              "url": null,
+              "revisionId": 318310,
+              "timestamp": "2021-08-27T10:42:07Z",
+              "sha256": "bbd7a600d885e20647403522c8226ac9704164c0e9704dfbc81ad6bb20baa220",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२३",
+              "url": null,
+              "revisionId": 320800,
+              "timestamp": "2021-09-05T12:26:26Z",
+              "sha256": "2603131461dd7f6afb190396c7b25836569a3ff7c2636125d7da5b3acbeda816",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२४",
+              "url": null,
+              "revisionId": 320804,
+              "timestamp": "2021-09-05T12:40:27Z",
+              "sha256": "25cf211e12808be941b7943ea3c7d626f8ed822582c2d30f1625dafe279724e0",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२५",
+              "url": null,
+              "revisionId": 320807,
+              "timestamp": "2021-09-05T12:56:06Z",
+              "sha256": "4f41a2da9fe26461b8b633bfe346cbc1925433855a1cae42b8a9818a708e250a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२६",
+              "url": null,
+              "revisionId": 320821,
+              "timestamp": "2021-09-06T04:37:05Z",
+              "sha256": "b3f2e1f461b9300bbeaa952e08a04707a752be15e5d7ac28cd1f903bb92d633a",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "2": {
+          "file": "WikisourceSanskrit/rangaramanuja-prasna-2.txt",
+          "title": "prasna-upanisad — द्वितीयः प्रश्नः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29?oldid=155813",
+          "revisionId": 155813,
+          "sourceTimestamp": "2018-08-07T03:57:01Z",
+          "sourcePageSha256": "15aaaf847fcf065fcf1090425b43aa182749d18985bf3a658e3d34f78854d983",
+          "sha256": "97e5fce7b9d0cbad16e45bb4c3a4edfc1f4c844181856eb3ff59f4d045a2ec62",
+          "coverage": "द्वितीयः प्रश्नः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२६",
+              "url": null,
+              "revisionId": 320821,
+              "timestamp": "2021-09-06T04:37:05Z",
+              "sha256": "b3f2e1f461b9300bbeaa952e08a04707a752be15e5d7ac28cd1f903bb92d633a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२७",
+              "url": null,
+              "revisionId": 320823,
+              "timestamp": "2021-09-06T04:59:13Z",
+              "sha256": "9e6c2a3e52ec502d3006d5fbcc9907d142cbf22fee5b129840a4bfe13ab8db01",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२८",
+              "url": null,
+              "revisionId": 320825,
+              "timestamp": "2021-09-06T05:14:57Z",
+              "sha256": "781741c6290be714b7680a3406f23d8aec91381aa4c3fcd18a28644bd99ab840",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/२९",
+              "url": null,
+              "revisionId": 320826,
+              "timestamp": "2021-09-06T05:26:02Z",
+              "sha256": "85eb9363e972f092b5332a2858091d03440f57edca15f2e63aadcc85faf84ff8",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३०",
+              "url": null,
+              "revisionId": 320832,
+              "timestamp": "2021-09-06T09:29:09Z",
+              "sha256": "08bf1621e8733bea32915796dfa757d8006867b3a22d498be0c42a0f0b2846f4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३१",
+              "url": null,
+              "revisionId": 320834,
+              "timestamp": "2021-09-06T09:49:27Z",
+              "sha256": "fa7a56177459ef0a874bd0d6cb1ba451e07a3a516c81cd3691389512c1101e7d",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३२",
+              "url": null,
+              "revisionId": 320836,
+              "timestamp": "2021-09-06T10:00:49Z",
+              "sha256": "1649f8d589ac646d2d13d0bd6bcfc87b8bc6f1a21f0c3a789aff48eac586d58a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३३",
+              "url": null,
+              "revisionId": 320838,
+              "timestamp": "2021-09-06T10:08:58Z",
+              "sha256": "df467bd16d5f6528f9a335dc24796dab71b3f241fa642abed9fa5944dd9ab42e",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३४",
+              "url": null,
+              "revisionId": 320840,
+              "timestamp": "2021-09-06T10:18:54Z",
+              "sha256": "43e8dfafedcaf5d0e2446afdc6a3ebe8a26dd7d0a7af5f36395e4b11ff6527ea",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३५",
+              "url": null,
+              "revisionId": 320852,
+              "timestamp": "2021-09-07T04:09:06Z",
+              "sha256": "cd42b03bcad7e4347e57bf6c0398691a3b44c5f7b8584bbc2cc96ef740701cf4",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "3": {
+          "file": "WikisourceSanskrit/rangaramanuja-prasna-3.txt",
+          "title": "prasna-upanisad — तृतीयः प्रश्नः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29?oldid=155813",
+          "revisionId": 155813,
+          "sourceTimestamp": "2018-08-07T03:57:01Z",
+          "sourcePageSha256": "15aaaf847fcf065fcf1090425b43aa182749d18985bf3a658e3d34f78854d983",
+          "sha256": "5a8aebbd87e7e74c77b3d2cbab2275411c128252fae14dec69ed9fffb013a020",
+          "coverage": "तृतीयः प्रश्नः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३५",
+              "url": null,
+              "revisionId": 320852,
+              "timestamp": "2021-09-07T04:09:06Z",
+              "sha256": "cd42b03bcad7e4347e57bf6c0398691a3b44c5f7b8584bbc2cc96ef740701cf4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३६",
+              "url": null,
+              "revisionId": 320853,
+              "timestamp": "2021-09-07T04:17:38Z",
+              "sha256": "10c49d7a940514005c34c1653e49040795d6b05ec9305c0a5ac26a2e27a5888a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३७",
+              "url": null,
+              "revisionId": 90456,
+              "timestamp": "2016-11-10T13:44:20Z",
+              "sha256": "a19e474426bcf4432f2278d9f8b90b2f89433772ad755256a4c7a8bb1d2fa8a4",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३८",
+              "url": null,
+              "revisionId": 90460,
+              "timestamp": "2016-11-10T14:02:13Z",
+              "sha256": "c3b56f37a3f7d6615c090a22db86744a76ec2fbbc7f71b0ed2009b0ead17e79b",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/३९",
+              "url": null,
+              "revisionId": 90463,
+              "timestamp": "2016-11-10T14:16:42Z",
+              "sha256": "e4853b5d918f0360aa69bcc3a9b1e0d6d43bc0d4ef18dc9f933790c56e2ac8d9",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४०",
+              "url": null,
+              "revisionId": 320855,
+              "timestamp": "2021-09-07T04:44:18Z",
+              "sha256": "950a3dda490ae5845875c997a84abfbabd62d9ca7ab55ef01acf6d9b050548e4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४१",
+              "url": null,
+              "revisionId": 320857,
+              "timestamp": "2021-09-07T04:56:05Z",
+              "sha256": "900cc931ed2403b4c7cc4199377b24558a7a1e79cfd59697ec9570b2492f1959",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४२",
+              "url": null,
+              "revisionId": 320859,
+              "timestamp": "2021-09-07T05:05:45Z",
+              "sha256": "d7e45f0f434365d1d3b8e0b4bdd21b6bafb86b444032de6b39720c87cd063e91",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "4": {
+          "file": "WikisourceSanskrit/rangaramanuja-prasna-4.txt",
+          "title": "prasna-upanisad — चतुर्थः प्रश्नः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29?oldid=155813",
+          "revisionId": 155813,
+          "sourceTimestamp": "2018-08-07T03:57:01Z",
+          "sourcePageSha256": "15aaaf847fcf065fcf1090425b43aa182749d18985bf3a658e3d34f78854d983",
+          "sha256": "b9e597e55dcc06730bb5c4aa40376d688b94e650430179ff8f3798736b0d4753",
+          "coverage": "चतुर्थः प्रश्नः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४२",
+              "url": null,
+              "revisionId": 320859,
+              "timestamp": "2021-09-07T05:05:45Z",
+              "sha256": "d7e45f0f434365d1d3b8e0b4bdd21b6bafb86b444032de6b39720c87cd063e91",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४३",
+              "url": null,
+              "revisionId": 320860,
+              "timestamp": "2021-09-07T05:06:40Z",
+              "sha256": "e3e609f9d1c30a9e43351d80b9038ca89d81fb13b773ee2d995cb0457ff678e6",
+              "qualityLevel": 1
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४४",
+              "url": null,
+              "revisionId": 320891,
+              "timestamp": "2021-09-08T05:14:15Z",
+              "sha256": "dec81737685334cea322d609f5b5b56268bb3d3ea0f5948892293a86f2c1a3a0",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४५",
+              "url": null,
+              "revisionId": 320892,
+              "timestamp": "2021-09-08T05:21:37Z",
+              "sha256": "2bb23d71bfda423345097736f36c2380b2f9c874bb1f6f4a159e946ff6450144",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४६",
+              "url": null,
+              "revisionId": 320893,
+              "timestamp": "2021-09-08T05:30:20Z",
+              "sha256": "c4cc582856afe195f24570584632d1c189dfbe359ec1db9f627fc3c7e8c43a0e",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४७",
+              "url": null,
+              "revisionId": 320895,
+              "timestamp": "2021-09-08T05:52:49Z",
+              "sha256": "7c2dcf63e50d94ac6e6734bf10f1ccb71aea2e04ea3f58cf15caeaf6b860241f",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४८",
+              "url": null,
+              "revisionId": 320896,
+              "timestamp": "2021-09-08T06:03:36Z",
+              "sha256": "d1a8237521381a882052b0f2d8d74dc7e01ae9f65fcba4d9136b5c388f7231ce",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/४९",
+              "url": null,
+              "revisionId": 320898,
+              "timestamp": "2021-09-08T06:15:22Z",
+              "sha256": "bbb1f39d600745b9c0bfcee5d7e6ec33b1b8cec538645e235834cf5c163e93fb",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५०",
+              "url": null,
+              "revisionId": 320900,
+              "timestamp": "2021-09-08T06:23:39Z",
+              "sha256": "2868a4d8949c0a7ea9e283b61f5cfce3aeea68b41ff295d6f8c185bf91c22474",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "5": {
+          "file": "WikisourceSanskrit/rangaramanuja-prasna-5.txt",
+          "title": "prasna-upanisad — पञ्चमः प्रश्नः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29?oldid=155813",
+          "revisionId": 155813,
+          "sourceTimestamp": "2018-08-07T03:57:01Z",
+          "sourcePageSha256": "15aaaf847fcf065fcf1090425b43aa182749d18985bf3a658e3d34f78854d983",
+          "sha256": "03ba42542c645f31a5efc2a01b6b6fac9b0ed4bfbe18f07a1dc70cbde82aa8c0",
+          "coverage": "पञ्चमः प्रश्नः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५०",
+              "url": null,
+              "revisionId": 320900,
+              "timestamp": "2021-09-08T06:23:39Z",
+              "sha256": "2868a4d8949c0a7ea9e283b61f5cfce3aeea68b41ff295d6f8c185bf91c22474",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५१",
+              "url": null,
+              "revisionId": 320912,
+              "timestamp": "2021-09-08T09:51:46Z",
+              "sha256": "be0ba0c9577f3ce15969ea13d1b65f78f8234ffcfd95fd95d7a58ece56476f7c",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५२",
+              "url": null,
+              "revisionId": 320914,
+              "timestamp": "2021-09-08T10:04:22Z",
+              "sha256": "3880d54dcef2adb6f14510c5dcb0c8744fad74816df2eb577546f1c18fa82636",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५३",
+              "url": null,
+              "revisionId": 320916,
+              "timestamp": "2021-09-08T10:23:21Z",
+              "sha256": "4898c50ebefee21dad221c35fe0e2d10795ca9c0189cba1d8d619a34be1feacd",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५४",
+              "url": null,
+              "revisionId": 320918,
+              "timestamp": "2021-09-08T10:44:32Z",
+              "sha256": "690d2784141740d719f157ba7eaf766e243727c8889e31e1665c63e59234c39a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५५",
+              "url": null,
+              "revisionId": 320919,
+              "timestamp": "2021-09-08T10:51:50Z",
+              "sha256": "8454bfa72566c273501212ee800847b6b0e4dcfbb9ad507971af446eb84149f0",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५६",
+              "url": null,
+              "revisionId": 320923,
+              "timestamp": "2021-09-08T11:33:30Z",
+              "sha256": "e446f3a0abbadf83cc65758010311c589f7c9f1e212b7028ec78c7c61a42eb48",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५७",
+              "url": null,
+              "revisionId": 320924,
+              "timestamp": "2021-09-08T11:41:31Z",
+              "sha256": "a7be66f49a41c435fc0476e567660534f0dd53ae3d467a90c7a11a9b0db5721f",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "6": {
+          "file": "WikisourceSanskrit/rangaramanuja-prasna-6.txt",
+          "title": "prasna-upanisad — षष्ठः प्रश्नः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A5%8D%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D_%28%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B0%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%81%E0%A4%9C%E0%A4%83%29?oldid=155813",
+          "revisionId": 155813,
+          "sourceTimestamp": "2018-08-07T03:57:01Z",
+          "sourcePageSha256": "15aaaf847fcf065fcf1090425b43aa182749d18985bf3a658e3d34f78854d983",
+          "sha256": "d330af6ae2d05b878646d503dff1c8707a1d22d1bb3e864c5e9f3bc55440db4a",
+          "coverage": "षष्ठः प्रश्नः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५७",
+              "url": null,
+              "revisionId": 320924,
+              "timestamp": "2021-09-08T11:41:31Z",
+              "sha256": "a7be66f49a41c435fc0476e567660534f0dd53ae3d467a90c7a11a9b0db5721f",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५८",
+              "url": null,
+              "revisionId": 320925,
+              "timestamp": "2021-09-08T11:51:28Z",
+              "sha256": "151c73082049d11a1a63620bd08172a24951d379465fd251961ebc3c9a0561bc",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/५९",
+              "url": null,
+              "revisionId": 320937,
+              "timestamp": "2021-09-09T07:09:56Z",
+              "sha256": "7b03141e9af0d9d5aebe951139571896d8ee2077965b9b7e6d4bf1243e3017c0",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६०",
+              "url": null,
+              "revisionId": 320938,
+              "timestamp": "2021-09-09T07:18:36Z",
+              "sha256": "491fe13f8b5b7c648e4e4069826733f44b54f355d3e707a0f5e67555f69fbe37",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६१",
+              "url": null,
+              "revisionId": 320939,
+              "timestamp": "2021-09-09T08:01:20Z",
+              "sha256": "afacb6967898c85d0331eef880152c03518ab231201fb50ccef79af012f2ddb1",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६२",
+              "url": null,
+              "revisionId": 320940,
+              "timestamp": "2021-09-09T08:09:06Z",
+              "sha256": "b3538e3b1ca7d0518128854ffa24e037079e39b1c9933747996f6f9d75f26a93",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६३",
+              "url": null,
+              "revisionId": 320942,
+              "timestamp": "2021-09-09T08:19:54Z",
+              "sha256": "acb2930974b98189cd2f44ec8fbabe79ed76f7e66d471a5cc501351b44ce7786",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६४",
+              "url": null,
+              "revisionId": 320944,
+              "timestamp": "2021-09-09T08:28:50Z",
+              "sha256": "5f8e83cbe9ce63ccaf873b57f232e992624ba5d9975476c491ef2c3274e11c62",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६५",
+              "url": null,
+              "revisionId": 320945,
+              "timestamp": "2021-09-09T09:13:47Z",
+              "sha256": "8606c35f67ca8dfa5de2e6f27c979c44ce3e0455dff44fe4d19d021a63f294f4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६६",
+              "url": null,
+              "revisionId": 320947,
+              "timestamp": "2021-09-09T09:24:51Z",
+              "sha256": "4ca7255ebdee2de4b3b3deb56bbbab675913b2f2d52d8f4ba7af07832610a340",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:प्रश्नोपनिषत् (श्रीरङ्गरामानुजः).pdf/६७",
+              "url": null,
+              "revisionId": 320949,
+              "timestamp": "2021-09-09T09:34:16Z",
+              "sha256": "78af690a9e0ac34e437949c5878e00fe194c40df872287539936c0df5cc0693a",
+              "qualityLevel": 3
+            }
+          ]
+        }
+      },
+      "chapterLabels": {
+        "1": "प्रथमः प्रश्नः",
+        "2": "द्वितीयः प्रश्नः",
+        "3": "तृतीयः प्रश्नः",
+        "4": "चतुर्थः प्रश्नः",
+        "5": "पञ्चमः प्रश्नः",
+        "6": "षष्ठः प्रश्नः"
+      },
+      "supplementalSources": [
+        {
+          "description": "Printed page 1 of the 1951 Prasna commentary, absent from the Wikisource scan.",
+          "url": "https://archive.org/details/rangaramanujaprasnopanishadbhasyadrkcvaradacharidttatacharya1951ocr",
+          "item": "rangaramanujaprasnopanishadbhasyadrkcvaradacharidttatacharya1951ocr",
+          "fileName": "RangaRamanuja-Prasnopanishad-Bhasya-DR-KC-Varadachari-DT-Tatacharya-1951-OCR.pdf",
+          "page": 5,
+          "printedPage": 1,
+          "license": "CC0 1.0",
+          "transcription": "Transcribed from the digital scan; footnotes omitted."
+        }
+      ]
+    },
+    "svetasvatara-upanisad/sanskrit-with-rangaramanuja-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "attribution": "Raṅgarāmānuja commentary transcribed on Sanskrit Wikisource from the printed editions; chapter files split from the pinned Page-namespace revisions.",
+      "sourceQualityNote": "The Svetasvatara witness is the Sanskrit Wikisource transcription of the printed volume's pages 96–170 (page-quality level 3). The edition presents Raṅgarāmānuja's Prakāśikā together with Vīrarāghava's Pariṣkāra; the running transcription does not consistently separate the two layers. Source readings are preserved without correction or independent proofreading.",
+      "routeStatus": "source-not-proofread",
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/rangaramanuja-svetasvatara-adhyaya-1.txt",
+          "title": "svetasvatara-upanisad — प्रथमोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "1b0c269547279e4af35ff548e33b519b2f53a02137678f447a2238fa219f75b7",
+          "coverage": "प्रथमोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/९६",
+              "url": null,
+              "revisionId": 311722,
+              "timestamp": "2021-06-05T16:15:20Z",
+              "sha256": "aea7b471c0dd3857ed548ba8ac5eafcdb51fc0bbcb8f3bef3b78d16de0bf9023",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/९७",
+              "url": null,
+              "revisionId": 311723,
+              "timestamp": "2021-06-05T16:30:18Z",
+              "sha256": "7f14782c5b9a5146e35894fcedd27e3ac84d704c256b06de4b0cfb4baa4480fa",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/९८",
+              "url": null,
+              "revisionId": 311724,
+              "timestamp": "2021-06-05T16:40:50Z",
+              "sha256": "6a4e4df1af580aca046e101f91032e803298b8d0b5a87251945407cd134f66e9",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/९९",
+              "url": null,
+              "revisionId": 311725,
+              "timestamp": "2021-06-05T17:06:50Z",
+              "sha256": "e7b9dc6dd27de867c580d99bb3e044f564231260904be9b4c8b3d6d56b2b1330",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१००",
+              "url": null,
+              "revisionId": 311743,
+              "timestamp": "2021-06-06T12:18:38Z",
+              "sha256": "f26e2d147fea47006ff8208c89c63d7a216804f3f10c87bf664bfe3425dbfb05",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०१",
+              "url": null,
+              "revisionId": 311767,
+              "timestamp": "2021-06-07T11:28:51Z",
+              "sha256": "41728c8f5516c8ae1debf2bfed0e9d83624faba8f903df6576b5e483f21d5ed3",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०२",
+              "url": null,
+              "revisionId": 311769,
+              "timestamp": "2021-06-07T11:37:36Z",
+              "sha256": "d7acd23ae0a9682d3676a37f1e6af55e020addcd317a696bd0551d97749e4857",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०३",
+              "url": null,
+              "revisionId": 311770,
+              "timestamp": "2021-06-07T12:59:01Z",
+              "sha256": "e6749f816821f874fbe1691d6a0d2d60d802f53ffd0ccaa9d12fc07a2eb08192",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०४",
+              "url": null,
+              "revisionId": 311771,
+              "timestamp": "2021-06-07T13:11:29Z",
+              "sha256": "6ee927618144f4ff05606eafa4ae0347134d5247e3bbc773d36bcade9c57951b",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०५",
+              "url": null,
+              "revisionId": 311772,
+              "timestamp": "2021-06-07T13:20:57Z",
+              "sha256": "961ff3677f67ab7836386e806f1e45041432f3b90fcaa66cf3cbc7611392307e",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०६",
+              "url": null,
+              "revisionId": 311800,
+              "timestamp": "2021-06-08T04:39:40Z",
+              "sha256": "cdcc74c6991d39eb8866c553c0c29992afa506f3319d05a305ee528827fd0109",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०७",
+              "url": null,
+              "revisionId": 311850,
+              "timestamp": "2021-06-09T05:17:07Z",
+              "sha256": "48b6e87b5a1f9c32963f66f8cdb656dc83d068bfcce9667f0152843ac68ae871",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०८",
+              "url": null,
+              "revisionId": 311854,
+              "timestamp": "2021-06-09T05:28:32Z",
+              "sha256": "6df9e6049ec9c43a866c9603e3016eb22e1f3408354f44111599113784a40210",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१०९",
+              "url": null,
+              "revisionId": 311855,
+              "timestamp": "2021-06-09T05:37:51Z",
+              "sha256": "363ecd52134cc6a30da5cb59c64c4ee7ada0bc3a3453e4bc8147bde6af5158a4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११०",
+              "url": null,
+              "revisionId": 311871,
+              "timestamp": "2021-06-09T11:17:16Z",
+              "sha256": "68901c6b17852aced34cba0edd51d65ef1b59fca79ccb19abcd3bd3474225387",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१११",
+              "url": null,
+              "revisionId": 311872,
+              "timestamp": "2021-06-09T11:23:40Z",
+              "sha256": "a00f88b209bea177328c4b000757cff41163f3e7c8dbfd85677264543f772ac8",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११२",
+              "url": null,
+              "revisionId": 311910,
+              "timestamp": "2021-06-10T07:23:42Z",
+              "sha256": "a23c808d360e5f2a52bacc818db882a439ba69fe6739a3bc0872407953b3be3a",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "2": {
+          "file": "WikisourceSanskrit/rangaramanuja-svetasvatara-adhyaya-2.txt",
+          "title": "svetasvatara-upanisad — द्वितीयोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "69c52acc37a8e4d9d33ac2ad2b3fd4b95aa10ede6df5ad89702da7273ada40bf",
+          "coverage": "द्वितीयोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११२",
+              "url": null,
+              "revisionId": 311910,
+              "timestamp": "2021-06-10T07:23:42Z",
+              "sha256": "a23c808d360e5f2a52bacc818db882a439ba69fe6739a3bc0872407953b3be3a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११३",
+              "url": null,
+              "revisionId": 311911,
+              "timestamp": "2021-06-10T07:33:58Z",
+              "sha256": "01a7819876e5203824801ecc274a723f67b21cfb1d7aa7488f81d4d9ab78d662",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११४",
+              "url": null,
+              "revisionId": 311912,
+              "timestamp": "2021-06-10T07:41:19Z",
+              "sha256": "ce7381f2dc093f23a22a725488fa234242ededd11d9c4ba4dcd5f09184b0625d",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११५",
+              "url": null,
+              "revisionId": 311913,
+              "timestamp": "2021-06-10T07:49:32Z",
+              "sha256": "2db228f698a8731178890af1af52bb640b761ac399f93d979ff2feced05decfd",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११६",
+              "url": null,
+              "revisionId": 311915,
+              "timestamp": "2021-06-10T07:58:41Z",
+              "sha256": "88ff872b33381d199ac28bcf5780e4f1c4d406de20145e8516d3f27a6fcf7e73",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११७",
+              "url": null,
+              "revisionId": 311936,
+              "timestamp": "2021-06-10T10:16:32Z",
+              "sha256": "0559f624d6dceb342f721ea1979bd3774a13e4dbd91789de9ff57aa6fdb8b483",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११८",
+              "url": null,
+              "revisionId": 311938,
+              "timestamp": "2021-06-10T10:30:07Z",
+              "sha256": "e78223c6cdea8ed779a250bdb6482607878f2dc2cacbe568569b391b12fb01fa",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/११९",
+              "url": null,
+              "revisionId": 311939,
+              "timestamp": "2021-06-10T10:38:38Z",
+              "sha256": "889e4d90c69749d5f36129df25649b1e168149b31eb3a8efdbcc9a33f50d1520",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२०",
+              "url": null,
+              "revisionId": 311943,
+              "timestamp": "2021-06-10T10:51:22Z",
+              "sha256": "829dbb1a59a07d8766ed61ad8d44a4f4043d57a3a6738a125f7d509a303c1a42",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "3": {
+          "file": "WikisourceSanskrit/rangaramanuja-svetasvatara-adhyaya-3.txt",
+          "title": "svetasvatara-upanisad — तृतीयोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "0f7faab32eb6a707a913302c7dca0b8182684772beb3e7232ef85506a28beed3",
+          "coverage": "तृतीयोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२१",
+              "url": null,
+              "revisionId": 311946,
+              "timestamp": "2021-06-10T11:55:32Z",
+              "sha256": "e5cbddbab9e537c61c65e69686ec3e2e561ec4fa213eafccba9f70624565a5af",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२२",
+              "url": null,
+              "revisionId": 311947,
+              "timestamp": "2021-06-10T12:13:52Z",
+              "sha256": "b879f2179a9edf55b67902bb2296c66ed87097611e4274c391f0f6d948d44694",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२३",
+              "url": null,
+              "revisionId": 311961,
+              "timestamp": "2021-06-10T13:16:17Z",
+              "sha256": "6b25c0b344902c3f6384c8037b30b3cb694352281198f2f284f99df6328b0d89",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२४",
+              "url": null,
+              "revisionId": 311962,
+              "timestamp": "2021-06-10T13:23:21Z",
+              "sha256": "3543070afaadc26ce44d79781817da900c97d281a5e829a6090fa5c5ba31fd37",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२५",
+              "url": null,
+              "revisionId": 311963,
+              "timestamp": "2021-06-10T13:31:39Z",
+              "sha256": "064f3ff62a562ac1c64e8e03c7e9f903e0d1508ca1170caf496bb209d1a72e8a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२६",
+              "url": null,
+              "revisionId": 311990,
+              "timestamp": "2021-06-11T07:17:58Z",
+              "sha256": "7907d2fa9b8093cc6565489283b26f21cef452a7f81ff4ffc7ba4196069f7397",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२७",
+              "url": null,
+              "revisionId": 311992,
+              "timestamp": "2021-06-11T07:33:08Z",
+              "sha256": "389036c9e6586ca67d9dd28f126a07282fc4436c088578836aab8518d0fc53ff",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२८",
+              "url": null,
+              "revisionId": 312115,
+              "timestamp": "2021-06-12T12:23:11Z",
+              "sha256": "2ff16731b9661f0fc1a823a56920a91ed370b76deb08a375d3aba7e221964587",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१२९",
+              "url": null,
+              "revisionId": 312122,
+              "timestamp": "2021-06-12T13:00:44Z",
+              "sha256": "399048fce42397123d2e08a2f2c029d2a627c6d44f4b175706fe2a4cb2382000",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३०",
+              "url": null,
+              "revisionId": 312227,
+              "timestamp": "2021-06-14T12:50:44Z",
+              "sha256": "97bb2c5dcc4a079bcd3905baa0b522064afd72f1bfef7ad86aa67b401547fa95",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३१",
+              "url": null,
+              "revisionId": 312551,
+              "timestamp": "2021-06-17T10:43:28Z",
+              "sha256": "3e3abb45aa72769b77a5a32194e8ad975c38e384209bbbdf4d27cff419daa4f0",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३२",
+              "url": null,
+              "revisionId": 312554,
+              "timestamp": "2021-06-17T10:56:34Z",
+              "sha256": "1e0e04cd3fc84f24b683ac25069c9fe54df30dbb5021173f2224baef3ad5d2bc",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३३",
+              "url": null,
+              "revisionId": 312558,
+              "timestamp": "2021-06-17T11:07:17Z",
+              "sha256": "080f75d936bd6a69dff31ac0bb821f3d22ad6aa43a5804d5346d6819d52c3879",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "4": {
+          "file": "WikisourceSanskrit/rangaramanuja-svetasvatara-adhyaya-4.txt",
+          "title": "svetasvatara-upanisad — चतुर्थोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "a91c6632b85a06cf906c1ef48e02d5bc487107596ff94b30364e319dd2c2eb04",
+          "coverage": "चतुर्थोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३४",
+              "url": null,
+              "revisionId": 312560,
+              "timestamp": "2021-06-17T11:16:42Z",
+              "sha256": "7cf08b8409821b89e146d91955dce2608ceb3b1769de59e5fe193c2633e39891",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३५",
+              "url": null,
+              "revisionId": 312561,
+              "timestamp": "2021-06-17T11:50:27Z",
+              "sha256": "d5d137b98199c72bcefe6370c0b80e9eeb7f17b73a375b0fa1e8d3d95540d415",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३६",
+              "url": null,
+              "revisionId": 312562,
+              "timestamp": "2021-06-17T11:58:12Z",
+              "sha256": "799f6827eb59df5373418d9be190779c2247b23218d2a1d3d8a44a8504352291",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३७",
+              "url": null,
+              "revisionId": 312563,
+              "timestamp": "2021-06-17T12:07:50Z",
+              "sha256": "33ec2e8ae25918d2818f91ecff4563b8d47ae20ce4b838cf92bbec729c9553bf",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३८",
+              "url": null,
+              "revisionId": 312565,
+              "timestamp": "2021-06-17T12:16:35Z",
+              "sha256": "3c2e8d1af72b34adff39250ab3044df8ac907b16664bcc24d99b5a74d6f2f65c",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१३९",
+              "url": null,
+              "revisionId": 312567,
+              "timestamp": "2021-06-17T12:29:10Z",
+              "sha256": "49566c921caa13814a8ea0460905482ec4ccf9aba368b6cb338e66e100a6dc6c",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४०",
+              "url": null,
+              "revisionId": 312568,
+              "timestamp": "2021-06-17T12:36:57Z",
+              "sha256": "ef90ef92d89ea95377855fd0a0136a825078acaa6c10f3e15f856a85bee2b144",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४१",
+              "url": null,
+              "revisionId": 312608,
+              "timestamp": "2021-06-18T10:02:45Z",
+              "sha256": "651f58c4051411e26d4e0630ec98d63cb33b6698e0ffc3e0719f1c7e2e0de036",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४२",
+              "url": null,
+              "revisionId": 312611,
+              "timestamp": "2021-06-18T10:09:26Z",
+              "sha256": "312295e6501ae04945e5063426474383c999c30d87f42823028bb3e3b04dabd8",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४३",
+              "url": null,
+              "revisionId": 312612,
+              "timestamp": "2021-06-18T10:15:18Z",
+              "sha256": "31f8ab1bc199d7d60500422c8b6622696ac73d65207e875b5d3628b267578a84",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४४",
+              "url": null,
+              "revisionId": 312615,
+              "timestamp": "2021-06-18T10:24:25Z",
+              "sha256": "d5d03e80577cd18e5083981ecfc59845e30628862215e85609cc17f4c6e68191",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४५",
+              "url": null,
+              "revisionId": 312617,
+              "timestamp": "2021-06-18T10:36:12Z",
+              "sha256": "093d7544e330d5160740fee387123dd810012ad0d8040e194374cb888427c176",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४६",
+              "url": null,
+              "revisionId": 312619,
+              "timestamp": "2021-06-18T10:46:20Z",
+              "sha256": "b931764664f718c442a52af21e8e384d6fbbe3ec49538f4be8acbd43706ba3f2",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४७",
+              "url": null,
+              "revisionId": 312621,
+              "timestamp": "2021-06-18T10:57:50Z",
+              "sha256": "462f10c2e79d20e5f7a07814900e41e1b41686163f773e04a91a8ef5146cebf6",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "5": {
+          "file": "WikisourceSanskrit/rangaramanuja-svetasvatara-adhyaya-5.txt",
+          "title": "svetasvatara-upanisad — पञ्चमोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "8685da8e99fb3424c2a2c28862a9c4cb6d7f92e1aa6ff3fe4c7463c44e226e64",
+          "coverage": "पञ्चमोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४७",
+              "url": null,
+              "revisionId": 312621,
+              "timestamp": "2021-06-18T10:57:50Z",
+              "sha256": "462f10c2e79d20e5f7a07814900e41e1b41686163f773e04a91a8ef5146cebf6",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४८",
+              "url": null,
+              "revisionId": 312622,
+              "timestamp": "2021-06-18T11:10:14Z",
+              "sha256": "ffbc7577918cad32e2a9e1261859608602a838341c88d603ca30718a801cbd89",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१४९",
+              "url": null,
+              "revisionId": 312623,
+              "timestamp": "2021-06-18T11:18:00Z",
+              "sha256": "b42150ba873f762f1aec7b6de7d5280b805b8ecb924f750fe3b13496ced1a5d2",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५०",
+              "url": null,
+              "revisionId": 312626,
+              "timestamp": "2021-06-18T11:30:04Z",
+              "sha256": "487dd2492d934c62d4343925194af5f9ae40a5d49e5a443eed8aeb221ae875b4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५१",
+              "url": null,
+              "revisionId": 312629,
+              "timestamp": "2021-06-18T11:57:43Z",
+              "sha256": "d72aaaead141b8745aedada59c510aca1df9c0f22c93b9a1fb1ef3462223b40e",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५२",
+              "url": null,
+              "revisionId": 312630,
+              "timestamp": "2021-06-18T12:02:53Z",
+              "sha256": "1b35462270bbbc872220e99c9fccb8606ff39373f814d9729f618d798165c888",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५३",
+              "url": null,
+              "revisionId": 312632,
+              "timestamp": "2021-06-18T12:30:48Z",
+              "sha256": "497208476d36d0024ca927a1adc2d372f115fa0c676f671984df60fcdc57a46e",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "6": {
+          "file": "WikisourceSanskrit/rangaramanuja-svetasvatara-adhyaya-6.txt",
+          "title": "svetasvatara-upanisad — षष्ठोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "fd26085800998f14de6dd13dd97da40a22d432ced6b8e5042974bf11d32c2761",
+          "coverage": "षष्ठोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५३",
+              "url": null,
+              "revisionId": 312632,
+              "timestamp": "2021-06-18T12:30:48Z",
+              "sha256": "497208476d36d0024ca927a1adc2d372f115fa0c676f671984df60fcdc57a46e",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५४",
+              "url": null,
+              "revisionId": 312665,
+              "timestamp": "2021-06-19T10:53:36Z",
+              "sha256": "e62849e4906a89114820bafb584ad4a765321d0d384d45e203389e294f2f2482",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५५",
+              "url": null,
+              "revisionId": 312666,
+              "timestamp": "2021-06-19T11:02:11Z",
+              "sha256": "1ecc728c7c387f3103fcb42e519332fce9d5324339557d3b0f32b08187627c35",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५६",
+              "url": null,
+              "revisionId": 312672,
+              "timestamp": "2021-06-19T12:31:57Z",
+              "sha256": "865b964b69d7ae18dc0b151ae4e0f53b446e55175f3bd29a5ffeff7b74386712",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५७",
+              "url": null,
+              "revisionId": 312677,
+              "timestamp": "2021-06-19T12:49:22Z",
+              "sha256": "34a431ce33cab26cc27d98340d834eaef05e2aebab0b1c48a235cd3d93d17556",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५८",
+              "url": null,
+              "revisionId": 312680,
+              "timestamp": "2021-06-19T12:59:03Z",
+              "sha256": "2dd952994c96953d70fbe0569666b2ca4d33951891eaeceda927fc2457fe7fa0",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१५९",
+              "url": null,
+              "revisionId": 312681,
+              "timestamp": "2021-06-19T13:15:52Z",
+              "sha256": "989d0f5366428eed5e8a970fe58fdb4cdd1a5d0a89718ba3e90ea3164ccf2a3e",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६०",
+              "url": null,
+              "revisionId": 312710,
+              "timestamp": "2021-06-20T08:53:55Z",
+              "sha256": "28812c760c3975affa7d1a95edcb736663bedf2227b8db8c861b6fc1edaffd2d",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६१",
+              "url": null,
+              "revisionId": 312711,
+              "timestamp": "2021-06-20T09:01:13Z",
+              "sha256": "d5ac02f9d9e3bfb71896691083ca0ff0a2e62c754258c0ba35046ec716094b13",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६२",
+              "url": null,
+              "revisionId": 312712,
+              "timestamp": "2021-06-20T09:08:14Z",
+              "sha256": "d8a513ff79c9bcc88fcee71c9c78f86b47ea185a2e00e329998316204ce545d2",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६३",
+              "url": null,
+              "revisionId": 312713,
+              "timestamp": "2021-06-20T09:24:53Z",
+              "sha256": "19bc3ad8ee5bc8830068360324513ccc21a14c96d996ff03a0a7909c25a35c7c",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६४",
+              "url": null,
+              "revisionId": 312714,
+              "timestamp": "2021-06-20T09:45:28Z",
+              "sha256": "59ad5f09fa31ba635af560a70bc53f66f2d49a2a8c4825785d3f14cab078761a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६५",
+              "url": null,
+              "revisionId": 312715,
+              "timestamp": "2021-06-20T10:17:59Z",
+              "sha256": "f521430b64fc11333045da053ff53c415b21805abf2b87d01ee711a8e84c70e7",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६६",
+              "url": null,
+              "revisionId": 312717,
+              "timestamp": "2021-06-20T10:29:28Z",
+              "sha256": "723872b0c17c07688f22be88b12f1634d9536581c6001b1d869136750eb10ec3",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६७",
+              "url": null,
+              "revisionId": 312718,
+              "timestamp": "2021-06-20T10:54:06Z",
+              "sha256": "b0855427f9097d9efc7c120af8c18d46cd55eede81259f7df29ed7968f9a0a4a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६८",
+              "url": null,
+              "revisionId": 312721,
+              "timestamp": "2021-06-20T10:59:39Z",
+              "sha256": "6c760792dee7f9c4abbe4854fa457fe29ad963e8d0529b521b7ff15f8f8dfd71",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१६९",
+              "url": null,
+              "revisionId": 312725,
+              "timestamp": "2021-06-20T11:04:09Z",
+              "sha256": "ee91f49006233b9e41ffa782315be1bbf20f1ac7f9439e7d7e8db99fa8d3d376",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१७०",
+              "url": null,
+              "revisionId": 312739,
+              "timestamp": "2021-06-20T11:37:22Z",
+              "sha256": "b60bc0f645c4bca86c19998681b9d0dda49a061bd5ee1e87445e6bf6d46c7fd5",
+              "qualityLevel": 3
+            }
+          ]
+        }
+      },
+      "chapterLabels": {
+        "1": "प्रथमोऽध्यायः",
+        "2": "द्वितीयोऽध्यायः",
+        "3": "तृतीयोऽध्यायः",
+        "4": "चतुर्थोऽध्यायः",
+        "5": "पञ्चमोऽध्यायः",
+        "6": "षष्ठोऽध्यायः"
+      },
+      "sourcePageByOutlineId": {
+        "chapter-1-entry": "1",
+        "chapter-2-entry": "2",
+        "chapter-3-entry": "3",
+        "chapter-4-entry": "4",
+        "chapter-5-entry": "5",
+        "chapter-6-entry": "6"
+      }
+    },
+    "kausitaki-upanisad/sanskrit-with-rangaramanuja-bhashya": {
+      "source": "Sanskrit Wikisource",
+      "license": "CC BY-SA 4.0 / GFDL as displayed by Wikisource",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "attribution": "Raṅgarāmānuja commentary transcribed on Sanskrit Wikisource from the printed editions; chapter files split from the pinned Page-namespace revisions.",
+      "sourceQualityNote": "The Kausitaki witness is the Sanskrit Wikisource transcription of the printed volume's pages 194–270 (page-quality level 3). The edition presents Raṅgarāmānuja's Prakāśikā together with Vīrarāghava's Pariṣkāra; chapter headings identify both layers. Source readings are preserved without correction or independent proofreading.",
+      "routeStatus": "source-not-proofread",
+      "pages": {
+        "1": {
+          "file": "WikisourceSanskrit/rangaramanuja-kausitaki-adhyaya-1.txt",
+          "title": "kausitaki-upanisad — प्रथमोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "68eb35f38bc1e2bfef519bd9c70438e554b25d7c8ae789cc75d52aa4241aff3b",
+          "coverage": "प्रथमोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१९४",
+              "url": null,
+              "revisionId": 313093,
+              "timestamp": "2021-06-29T05:25:16Z",
+              "sha256": "7f24d071282ef76146ba44fd5368830c849971718952c51687d1c44d63827b4d",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१९५",
+              "url": null,
+              "revisionId": 313094,
+              "timestamp": "2021-06-29T06:16:58Z",
+              "sha256": "a84daff36b662249a5e1f5a7d4344855dd5cc808566285e33d91de9ce7a1b557",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१९६",
+              "url": null,
+              "revisionId": 313095,
+              "timestamp": "2021-06-29T06:27:32Z",
+              "sha256": "4505e7757da4516bfe3e7fc0c7d476607a66978e415d0d31b4b5c3c92ccf2121",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१९७",
+              "url": null,
+              "revisionId": 313096,
+              "timestamp": "2021-06-29T06:38:22Z",
+              "sha256": "963a958ff0d7e5a178eba792c0bb90ee0bc13a7de31b86667578f224859e913b",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१९८",
+              "url": null,
+              "revisionId": 313097,
+              "timestamp": "2021-06-29T06:46:55Z",
+              "sha256": "acb5d5e18b4d01cd35329fb3e0494edbbb8210ee75faedcf0ec7c88535734924",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/१९९",
+              "url": null,
+              "revisionId": 313098,
+              "timestamp": "2021-06-29T06:58:14Z",
+              "sha256": "86a10611a5fcbf136e0f57fe428b456fb969489ba136f5e6499b09ae74423ed3",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२००",
+              "url": null,
+              "revisionId": 313099,
+              "timestamp": "2021-06-29T07:08:17Z",
+              "sha256": "0377f63916d2368d5b596612cfeea935f55f5e4806403cf71f3ca2b4d05c5dda",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०१",
+              "url": null,
+              "revisionId": 313159,
+              "timestamp": "2021-06-30T16:46:56Z",
+              "sha256": "a64dc25d40298d92d0ba5cb5be2b47451effebda9601c1bcfc67ab6dddbbbdae",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०२",
+              "url": null,
+              "revisionId": 313160,
+              "timestamp": "2021-06-30T17:20:30Z",
+              "sha256": "4b2fc4ca2d004e8040c92331da2328a3c58043a20f8394b79965bf65acb24052",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०३",
+              "url": null,
+              "revisionId": 313187,
+              "timestamp": "2021-07-01T05:03:26Z",
+              "sha256": "2accd5d8f7cfe078f4ee9bca47e7d3addd51214c15c88cfa501147b57d58cf71",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०४",
+              "url": null,
+              "revisionId": 313188,
+              "timestamp": "2021-07-01T05:09:10Z",
+              "sha256": "75544d037fb5bae6eb4c00f63c512b186a2ee9139d35f53727e04787a7f10bad",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०५",
+              "url": null,
+              "revisionId": 313192,
+              "timestamp": "2021-07-01T05:31:42Z",
+              "sha256": "9481bacb0133be93e8e09b0baba7da326a97396a845baff770a3a0b5a9b0365a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०६",
+              "url": null,
+              "revisionId": 313193,
+              "timestamp": "2021-07-01T05:43:41Z",
+              "sha256": "1bbf1019aea997f7d9d3100d3d08ff441e9a45cc8ae70f6eff0a77e18cab718d",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०७",
+              "url": null,
+              "revisionId": 313194,
+              "timestamp": "2021-07-01T05:50:34Z",
+              "sha256": "00e34445529852cb1e4935169a9f49082f0cedd687974df89a7044628425e4c5",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०८",
+              "url": null,
+              "revisionId": 313249,
+              "timestamp": "2021-07-02T11:41:58Z",
+              "sha256": "3da12c772a1f64ebb185785f026f67ecb911441327002dae801dbd2fde854e6a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२०९",
+              "url": null,
+              "revisionId": 313250,
+              "timestamp": "2021-07-02T11:47:45Z",
+              "sha256": "d400fe1f7acdda5012e25dda8ccba77d330a8786f386101a560404011b02637b",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१०",
+              "url": null,
+              "revisionId": 313251,
+              "timestamp": "2021-07-02T11:57:00Z",
+              "sha256": "ee56cf30f907dce3cb9e8089e9128c23cc73bda0407931a676ab912fb3ccfdb9",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२११",
+              "url": null,
+              "revisionId": 313252,
+              "timestamp": "2021-07-02T12:06:16Z",
+              "sha256": "a432b4eed49e4c1dd644be6ca05a412c42aa80c142c6699afcf5179c074d0a0f",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१२",
+              "url": null,
+              "revisionId": 313253,
+              "timestamp": "2021-07-02T12:13:20Z",
+              "sha256": "e49ba8920a1dc804c156cc244715a1623564358e15e0c47bd14793e433e72b79",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१३",
+              "url": null,
+              "revisionId": 313257,
+              "timestamp": "2021-07-02T12:21:31Z",
+              "sha256": "a0f6c2c7ee59ea44507368b434233199a702c75df3248ae1b874cd74b08f2da6",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१४",
+              "url": null,
+              "revisionId": 313259,
+              "timestamp": "2021-07-02T12:31:02Z",
+              "sha256": "a59b37d5d44a493e5f05178c82a0eca4fb5d969d6f9aadf16c66aa47ba07316a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१५",
+              "url": null,
+              "revisionId": 313262,
+              "timestamp": "2021-07-02T12:49:10Z",
+              "sha256": "eefd81639da55671059899c96d7c64ce0353dfe0938e0f7668850e7bfbbc9f04",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१६",
+              "url": null,
+              "revisionId": 313283,
+              "timestamp": "2021-07-02T14:55:38Z",
+              "sha256": "8675debeee04c5c5d0e702e1197cde8cf5b7ca7f0a279da6ea48b1a9b235b0d6",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१७",
+              "url": null,
+              "revisionId": 313285,
+              "timestamp": "2021-07-02T15:02:01Z",
+              "sha256": "84a54c322b0366c806cfe4a4d8d0d449bed053e04f4c4f7801c8adaaa7593fcb",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "2": {
+          "file": "WikisourceSanskrit/rangaramanuja-kausitaki-adhyaya-2.txt",
+          "title": "kausitaki-upanisad — द्वितीयोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "ca3434f77b447d32a7908f602ebd23b201c6fc55bacb01cb9cadccaea033eff3",
+          "coverage": "द्वितीयोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१८",
+              "url": null,
+              "revisionId": 313434,
+              "timestamp": "2021-07-06T11:35:50Z",
+              "sha256": "558b8861e793624cfdf3f9b3fa4749627ae1152f7f6e5fc5851bb8979929bc41",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२१९",
+              "url": null,
+              "revisionId": 313286,
+              "timestamp": "2021-07-02T15:11:11Z",
+              "sha256": "7cc486505f4277de65d4c98ab9f446a02ccb4ed40db48f9bb5fb0de588276e19",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२०",
+              "url": null,
+              "revisionId": 313289,
+              "timestamp": "2021-07-02T15:18:59Z",
+              "sha256": "8c81f69d26090a9026b376e4c6fe65ad75e8aea6444af6d5a8aede0896f1624c",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२१",
+              "url": null,
+              "revisionId": 313291,
+              "timestamp": "2021-07-02T16:17:26Z",
+              "sha256": "e1fd2c3a5efa7477fc77eccc84892cc886599c4d77aabc6c7807baccf34c5f17",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२२",
+              "url": null,
+              "revisionId": 313292,
+              "timestamp": "2021-07-02T16:26:31Z",
+              "sha256": "eb54b7799a9deaa81ad857cacd8a11478aeab47e975794e0139ff9835e312f27",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२३",
+              "url": null,
+              "revisionId": 313293,
+              "timestamp": "2021-07-02T17:10:58Z",
+              "sha256": "cccc525a390558737e5d6c8a85ae5aa8f3c3fd71092b68383095acf2c27f0fd7",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२४",
+              "url": null,
+              "revisionId": 313294,
+              "timestamp": "2021-07-02T17:28:53Z",
+              "sha256": "e45ef901e08e720baaa355e0ebfbe41802de04d185ef0fc5728ec6fd466b90e8",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२५",
+              "url": null,
+              "revisionId": 313309,
+              "timestamp": "2021-07-03T09:09:53Z",
+              "sha256": "5d520218aa3942a232e72d69d79fe827030d2242f60e38d9b2768de5e4717962",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२६",
+              "url": null,
+              "revisionId": 313310,
+              "timestamp": "2021-07-03T09:18:13Z",
+              "sha256": "bd545614c40b9a2ff78623be8e267217a4c86ddecba6b37fa2af46fe65013672",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२७",
+              "url": null,
+              "revisionId": 313311,
+              "timestamp": "2021-07-03T09:24:47Z",
+              "sha256": "55944a4e4644ebb675d702d1cca9dc22923e082a24f2675537415ff9ec47c89b",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "3": {
+          "file": "WikisourceSanskrit/rangaramanuja-kausitaki-adhyaya-3.txt",
+          "title": "kausitaki-upanisad — तृतीयोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "5c76d808b13ddfd6276560c8767cae0f4889365d24a6b3c00b7e955b5e9e03d1",
+          "coverage": "तृतीयोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२७",
+              "url": null,
+              "revisionId": 313311,
+              "timestamp": "2021-07-03T09:24:47Z",
+              "sha256": "55944a4e4644ebb675d702d1cca9dc22923e082a24f2675537415ff9ec47c89b",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२८",
+              "url": null,
+              "revisionId": 313312,
+              "timestamp": "2021-07-03T09:28:42Z",
+              "sha256": "afe65ae9c38f1e0728bff7c5b778a33398365e5bb14682e0507e03f4f90d2ee9",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२२९",
+              "url": null,
+              "revisionId": 313313,
+              "timestamp": "2021-07-03T09:36:44Z",
+              "sha256": "c27adf8374866e3b6a2eab94f714de58ff486352066baba37ae626cf467572e7",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३०",
+              "url": null,
+              "revisionId": 313322,
+              "timestamp": "2021-07-03T11:32:58Z",
+              "sha256": "e658412afdd5f9efb211bf58af29a50c25f1a9dd89028e262fae2fa54b9de043",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३१",
+              "url": null,
+              "revisionId": 313331,
+              "timestamp": "2021-07-03T11:49:54Z",
+              "sha256": "6c5f8d451330911c0d129e330ba0eb9d786f7e6848e31e20e2542c1821b49b58",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३२",
+              "url": null,
+              "revisionId": 313335,
+              "timestamp": "2021-07-03T11:59:00Z",
+              "sha256": "11cf897029715d6d7a885d2155c96be39d5849756573da255c6d4ba8b153d7bc",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३३",
+              "url": null,
+              "revisionId": 313337,
+              "timestamp": "2021-07-03T12:04:18Z",
+              "sha256": "9d5cffa98590aa768ab7180db7fbb6df86c3668b425bcf739fce63cae0b568be",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३४",
+              "url": null,
+              "revisionId": 313340,
+              "timestamp": "2021-07-03T12:31:27Z",
+              "sha256": "5bb51ac2953c31d64951db2b955133bb6b30e62c0f336c086560b02842fecce4",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३५",
+              "url": null,
+              "revisionId": 313341,
+              "timestamp": "2021-07-03T12:43:06Z",
+              "sha256": "985a2c4a7ddc1e8c5e49aaddf8f54c4c5f5c14c6df4f9b9f9956504a9b9f83dc",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३६",
+              "url": null,
+              "revisionId": 313349,
+              "timestamp": "2021-07-04T08:44:58Z",
+              "sha256": "52c82e29cdf0d63bf9337ef393c328cd2556ed58f7e82d3b975ca11237de7637",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३७",
+              "url": null,
+              "revisionId": 313350,
+              "timestamp": "2021-07-04T08:50:05Z",
+              "sha256": "9cecb5e099cfe781803c5421e99550d00b524e7bb865fffa10c14d7cb4fc9226",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३८",
+              "url": null,
+              "revisionId": 313352,
+              "timestamp": "2021-07-04T08:53:50Z",
+              "sha256": "26ff58c875ae91abdb79ec23b42b5f75bc789ddd3e927d54b352f901f06d36cb",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२३९",
+              "url": null,
+              "revisionId": 313353,
+              "timestamp": "2021-07-04T09:02:13Z",
+              "sha256": "7b01ad8c5accec34e41e82cd2e1a1c297ec275f21c08f3ea1f9846634c60fe83",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४०",
+              "url": null,
+              "revisionId": 313354,
+              "timestamp": "2021-07-04T09:10:22Z",
+              "sha256": "e0b4c7df32f263505395c97cf6a44a01777314ed0ee4eab1dfcb79e5729ee356",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४१",
+              "url": null,
+              "revisionId": 313356,
+              "timestamp": "2021-07-04T11:59:29Z",
+              "sha256": "d2baf57a2b1b2a448ab44b3f7d12cc058d02504f5f92ab06724c3987b6eba897",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४२",
+              "url": null,
+              "revisionId": 313357,
+              "timestamp": "2021-07-04T12:09:35Z",
+              "sha256": "1d1e31c68b259ee1dcd194dfc13032dec04f757cffc0f10966461aeaf8bf86ea",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४३",
+              "url": null,
+              "revisionId": 313358,
+              "timestamp": "2021-07-04T12:18:05Z",
+              "sha256": "a46a4be082d2bef3fdc538c6811c4e8ab3dcd26a039f3c9701e93957b3d8219a",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४४",
+              "url": null,
+              "revisionId": 313359,
+              "timestamp": "2021-07-04T12:28:09Z",
+              "sha256": "7f04709015dbc7ae660e365417d9517b82f891d9253f47fcbb005be0e1b7cf18",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४५",
+              "url": null,
+              "revisionId": 313378,
+              "timestamp": "2021-07-05T11:48:37Z",
+              "sha256": "eb349686c6a87445ff4eda1c5fc7f339ae90290e87cdb167a8a5a39ff0a5de36",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४६",
+              "url": null,
+              "revisionId": 313382,
+              "timestamp": "2021-07-05T12:01:02Z",
+              "sha256": "d4e564aa65ce04e9e6323c6ac4372413439167bd626efc77548f56e0cc32db76",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४७",
+              "url": null,
+              "revisionId": 313384,
+              "timestamp": "2021-07-05T12:09:53Z",
+              "sha256": "6ae32fb17601f7a709aa9185ba528474ef008d523b79ba738aa7d1508eb25a57",
+              "qualityLevel": 3
+            }
+          ]
+        },
+        "4": {
+          "file": "WikisourceSanskrit/rangaramanuja-kausitaki-adhyaya-4.txt",
+          "title": "kausitaki-upanisad — चतुर्थोऽध्यायः (Raṅgarāmānuja)",
+          "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D",
+          "revisionUrl": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%A4%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%AA%E0%A4%A8%E0%A4%BF%E0%A4%B7%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%B7%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A5%8D?oldid=155815",
+          "revisionId": 155815,
+          "sourceTimestamp": "2018-08-07T04:04:08Z",
+          "sourcePageSha256": "df8b405d59290281cd418b93b5ba096f56ce00018a39a142a2f2be8831bc831b",
+          "sha256": "f84473935c9538ca726a1f7909bfbc41e9b3722a9b613799b1e52b7d647c6227",
+          "coverage": "चतुर्थोऽध्यायः",
+          "sourcePages": [
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४८",
+              "url": null,
+              "revisionId": 313386,
+              "timestamp": "2021-07-05T12:26:01Z",
+              "sha256": "086ff5720247384987ca1d0204607b2f5bb553d828e2d128dde8b4dc6e0034f3",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२४९",
+              "url": null,
+              "revisionId": 313390,
+              "timestamp": "2021-07-05T16:12:53Z",
+              "sha256": "e244cf67c56c53508d895438977bc01264d687ee3ab3b3e90287214354f36ac3",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५०",
+              "url": null,
+              "revisionId": 313391,
+              "timestamp": "2021-07-05T16:16:52Z",
+              "sha256": "c2135f3b4426234b55d0804aa047284753e3b928a17e98e56f1d05b21784bfe8",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५१",
+              "url": null,
+              "revisionId": 313392,
+              "timestamp": "2021-07-05T16:22:17Z",
+              "sha256": "5ee765fbdc3bbbf9cbd594407ca7bb949ab24f961ad6f48ff91fcd9338655705",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५२",
+              "url": null,
+              "revisionId": 313393,
+              "timestamp": "2021-07-05T16:29:39Z",
+              "sha256": "e34f544413ef96f6265c29740ec46606e2bf045d30fb17991cb09cd15e4db970",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५३",
+              "url": null,
+              "revisionId": 313398,
+              "timestamp": "2021-07-06T04:52:36Z",
+              "sha256": "ad82a0ff308ca5d4ac264fe4bfa816767e458689b41b46fb79917d0d950ba234",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५४",
+              "url": null,
+              "revisionId": 313399,
+              "timestamp": "2021-07-06T05:01:40Z",
+              "sha256": "12cf8a46252a63e726805fd40d3f574b7220d6a150b5ee75655bc6a1f2bd8de7",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५५",
+              "url": null,
+              "revisionId": 313400,
+              "timestamp": "2021-07-06T05:11:48Z",
+              "sha256": "cdf4bf4b9e18e44f4aa4af49cd91d2515c208e53fe9f02bbaf65e7480474b8c2",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५६",
+              "url": null,
+              "revisionId": 313401,
+              "timestamp": "2021-07-06T05:19:50Z",
+              "sha256": "26e8f383df1c8c6cea808617769ac6400681d4b9962cf04884b2fa5957384a40",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५७",
+              "url": null,
+              "revisionId": 313402,
+              "timestamp": "2021-07-06T05:29:17Z",
+              "sha256": "1c1efa85434568ac5140cfe9ba22edb3cc1ba434f92767e5535bd2d945a35b76",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५८",
+              "url": null,
+              "revisionId": 313404,
+              "timestamp": "2021-07-06T05:34:29Z",
+              "sha256": "9ab7209a050ec8d9626b3547263d48a4de58fcc80fd669c78890302428c6ac9f",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२५९",
+              "url": null,
+              "revisionId": 313405,
+              "timestamp": "2021-07-06T05:40:19Z",
+              "sha256": "4ea3d210a0fd91f428cfb6fc49ac2c18662c8bdc9cfc3618747878b0ad9dcc2c",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६०",
+              "url": null,
+              "revisionId": 313408,
+              "timestamp": "2021-07-06T05:48:07Z",
+              "sha256": "715917848c37dc96b7053bb7fab5bcb6d2443c5b4af088fcbdaeaffa485f142c",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६१",
+              "url": null,
+              "revisionId": 313409,
+              "timestamp": "2021-07-06T05:56:32Z",
+              "sha256": "2fc82020fddf1127c8b218742ca985de524010a48d9965c7ee185c0f166ba2ec",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६२",
+              "url": null,
+              "revisionId": 313410,
+              "timestamp": "2021-07-06T06:01:37Z",
+              "sha256": "8c47296680b9c838f527b8740427de3f2b16e87c157f42233d878502637f8fac",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६३",
+              "url": null,
+              "revisionId": 313412,
+              "timestamp": "2021-07-06T06:10:32Z",
+              "sha256": "77e8d34a37fbf0f9bc9d369e5b72275619abefe8ea38b5ca369702c11fe03611",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६४",
+              "url": null,
+              "revisionId": 313414,
+              "timestamp": "2021-07-06T06:20:06Z",
+              "sha256": "d3909669a52f0057a52938032b8f04567114e70a5fed1c608f64de6d50d00193",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६५",
+              "url": null,
+              "revisionId": 313480,
+              "timestamp": "2021-07-07T03:39:13Z",
+              "sha256": "51c5c5ddc5f298c4eca9ff4ea99f9ad18376df3c0b5180a5cbac30e1690f4c1d",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६६",
+              "url": null,
+              "revisionId": 313484,
+              "timestamp": "2021-07-07T04:35:13Z",
+              "sha256": "9d4ff07cd945019e249283be21a75c07a05fb1e99c697f94b6597da42b21783b",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६७",
+              "url": null,
+              "revisionId": 313486,
+              "timestamp": "2021-07-07T04:45:20Z",
+              "sha256": "27636b8bca4480a8172a9713657b325a487e6309a27835080846357dfc68c292",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६८",
+              "url": null,
+              "revisionId": 313487,
+              "timestamp": "2021-07-07T05:08:05Z",
+              "sha256": "ad7e433794bc4922611ef57ceed3018fb6297fe6679b210c8bf62cbe855ce304",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२६९",
+              "url": null,
+              "revisionId": 313488,
+              "timestamp": "2021-07-07T05:16:37Z",
+              "sha256": "cac37ce4cafa63ddc9317f98ebe7458edf4bd0a55f5a96bcfc1799efe63334bd",
+              "qualityLevel": 3
+            },
+            {
+              "title": "पृष्ठम्:श्वेताश्वतराद्युपनिषत्पुरुषसूक्तभाष्यम्.pdf/२७०",
+              "url": null,
+              "revisionId": 313489,
+              "timestamp": "2021-07-07T05:21:25Z",
+              "sha256": "b52a921111358a7ab74e6f780c75e171abada4a9819b7fb625e8e64db435e5ae",
+              "qualityLevel": 3
+            }
+          ]
+        }
+      },
+      "chapterLabels": {
+        "1": "अध्यायः १",
+        "2": "अध्यायः २",
+        "3": "अध्यायः ३",
+        "4": "अध्यायः ४"
+      }
+    }
+  }
+}

@@ -7095,6 +7095,14 @@ def _text_page(
             + ". ".join(credit_parts) + ".</p>"
         )
 
+    quality_note = str(source_route.get("sourceQualityNote", "")).strip()
+    if quality_note and not separate_reader:
+        source_credit_html += (
+            '<p class="library-source-quality-note" lang="en">'
+            + escape(quality_note)
+            + "</p>"
+        )
+
     # Keep Gītā source and license details available, but out of the visible
     # chapter contents. Render them as plain text so source links do not look
     # like chapter navigation or send readers away from the library.
@@ -7113,6 +7121,23 @@ def _text_page(
             + "</details>"
         )
         source_credit_html = ""
+
+    reader_source_note_html = ""
+    if separate_reader and quality_note:
+        note_parts = [quality_note]
+        attribution = str(source_route.get("attribution", "")).strip().rstrip(". ")
+        if attribution and attribution not in quality_note:
+            note_parts.append(attribution)
+        license_name = str(source_route.get("license", "")).strip().rstrip(". ")
+        if license_name:
+            note_parts.append("License: " + license_name)
+        reader_source_note_html = (
+            '<section class="hp-panel library-source-provenance">'
+            '<h2 class="hp-section-title" lang="sa-Deva">स्रोतः तथा गुणवत्ता</h2>'
+            '<p class="library-source-attribution library-source-license" lang="en">'
+            + escape(" ".join(part.rstrip(".") + "." for part in note_parts))
+            + "</p></section>"
+        )
 
     def field(label: str, slot: str, language: str = "") -> str:
         lang_attr = f' lang="{language}"' if language else ""
@@ -7624,6 +7649,7 @@ def _text_page(
     <div class="hp-directory library-catalog-grid"><div class="hp-column">
       <section class="hp-panel library-edition-contents" id="contents"><h2 class="hp-section-title" lang="{page_language}">{contents_label}</h2>{outline_html}</section>
       {nimbarka_source_credit_html}
+      {reader_source_note_html}
     </div></div>
   </article></main>
   <script src="/advaita/assets/js/site-chrome.js?v=20261224-firehymn-reader-6"></script>
@@ -7787,7 +7813,8 @@ def _purana_sect_groups(options: list[dict], kind: str, work_id: str) -> list[tu
 
 
 _UPANISHAD_SECT_GROUPS = (
-    ("Advaita", ("shankara",)),
+    ("Advaita", ("shankara", "ramatirtha", "brahmayogin")),
+    ("Viśiṣṭādvaita", ("rangaramanuja",)),
     ("Dvaita", ("madhva",)),
 )
 
